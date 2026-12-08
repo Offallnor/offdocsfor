@@ -113,3 +113,16 @@ jobs:
           git pull -q origin "${GITHUB_REF_NAME}"
           ls innboks | grep -qviE '^(README|rapport)\.md$' || exit 0
           gh workflow run innboks.yml --ref "${GITHUB_REF_NAME}"
+
+      # Feiler en planlagt kjøring, skrives en sak med etiketten «driftsvarsel» (eller en kommentar på den åpne saken).
+      - name: Driftsvarsel ved feil
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LENKE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          tittel="Kudos-henting: feil"
+          tekst="Den ukentlige hentingen fra Kudos feilet. Se kjøringen: $LENKE"
+          gh label create driftsvarsel --color B60205 2>/dev/null || true
+          nr=$(gh issue list --state open --label driftsvarsel --search "in:title \"$tittel\"" --json number -q '.[0].number')
+          if [ -n "$nr" ]; then gh issue comment "$nr" --body "$tekst"; else gh issue create --title "$tittel" --body "$tekst" --label driftsvarsel; fi
