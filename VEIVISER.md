@@ -354,33 +354,34 @@ Teksten fra PDF-en har et merke, `[Side N]`, der hver side begynner. Lenken til 
 | 2015 | Prop. 115 L (2014-2015) Endringer i folketrygdloven mv. (stønader til enslig mor eller far og tilleggsstønader til tiltaksdeltakere) | Proposisjonen inneholder forslag til endringer i folketrygdlovens regler om stønader til enslig mor eller far. Det ene formålet med endringsforslagene er å forenkle regelverket og gjøre bestemmelsene lettere tilgjengelig | `dokumenter/proposisjoner/2015/07005d3f-prop-115-l-2014-2015.md` |
 | 2015 | Prop. 11 L (2015–2016) Endringer i folketrygdloven og enkelte andre lover (økning i grunnpensjon til gifte og samboende pensjonister og andre endringer) | Proposisjonen omhandler forslag om økt grunnpensjon til gifte og samboende pensjonister, endringer i reglene om barnetillegg til uføre, endringer i dagpengeregelverket og endringer i reglene om supplerende stønad. Det fo | `dokumenter/proposisjoner/2015/0cc49a31-prop-11-l-20152016.md` |
 
-### Tildelingsbrev (867)
+### Tildelingsbrev (890)
 
 Mappe: `dokumenter/tildelingsbrev/<år>/`. Søk i `dokumenter.tsv` (kolonnen `mottakere`) for å finne brevene til én mottaker. Brev og tillegg per mottaker og budsjettår:
 
 | Mottaker | Brev | År |
 |---|---|---|
-| Utdanningsdirektoratet | 107 | 2021 (41), 2022 (34), 2023 (9), 2024 (7), 2025 (11), 2026 (5) |
-| Integrerings- og mangfoldsdirektoratet | 90 | 2020 (11), 2021 (14), 2022 (18), 2023 (16), 2024 (16), 2025 (10), 2026 (5) |
+| Utdanningsdirektoratet | 108 | 2021 (41), 2022 (34), 2023 (9), 2024 (7), 2025 (11), 2026 (6) |
+| Integrerings- og mangfoldsdirektoratet | 91 | 2020 (11), 2021 (14), 2022 (18), 2023 (16), 2024 (16), 2025 (10), 2026 (6) |
 | NAV Arbeids- og velferdsetaten | 87 | 2020 (16), 2021 (9), 2022 (22), 2023 (14), 2024 (11), 2025 (10), 2026 (5) |
-| Arbeidstilsynet | 64 | 2020 (14), 2021 (17), 2022 (10), 2023 (2), 2024 (13), 2025 (6), 2026 (2) |
-| Direktoratet for høyere utdanning og kompetanse | 61 | 2020 (12), 2021 (13), 2022 (13), 2023 (6), 2024 (4), 2025 (8), 2026 (5) |
+| Arbeidstilsynet | 74 | 2020 (15), 2021 (17), 2022 (11), 2023 (4), 2024 (13), 2025 (9), 2026 (5) |
+| Direktoratet for høyere utdanning og kompetanse | 62 | 2020 (12), 2021 (13), 2022 (13), 2023 (6), 2024 (4), 2025 (8), 2026 (6) |
 | Trygderetten | 44 | 2020 (8), 2021 (6), 2022 (6), 2023 (8), 2024 (8), 2025 (6), 2026 (2) |
-| Norges forskningsråd | 36 | 2020 (1), 2021 (4), 2022 (7), 2023 (5), 2024 (4), 2025 (7), 2026 (8) |
+| Norges forskningsråd | 37 | 2020 (1), 2021 (4), 2022 (7), 2023 (5), 2024 (4), 2025 (7), 2026 (9) |
 | Statens lånekasse for utdanning | 25 | 2021 (8), 2022 (8), 2023 (3), 2024 (3), 2025 (2), 2026 (1) |
-| Statped | 22 | 2021 (7), 2022 (4), 2023 (3), 2024 (3), 2025 (4), 2026 (1) |
-| NOKUT | 21 | 2021 (1), 2022 (8), 2023 (2), 2024 (2), 2025 (6), 2026 (2) |
+| Statped | 23 | 2021 (7), 2022 (4), 2023 (3), 2024 (3), 2025 (4), 2026 (2) |
+| NOKUT | 22 | 2021 (1), 2022 (8), 2023 (2), 2024 (2), 2025 (6), 2026 (3) |
 | Universitetet i Bergen | 21 | 2021 (3), 2022 (7), 2023 (3), 2024 (3), 2025 (2), 2026 (3) |
 | Kunsthøgskolen i Oslo | 18 | 2021 (3), 2022 (6), 2023 (3), 2024 (2), 2025 (2), 2026 (2) |
 | OsloMet - storbyuniversitetet | 18 | 2021 (3), 2022 (5), 2023 (3), 2024 (2), 2025 (3), 2026 (2) |
+| Universitetet i Oslo | 18 | 2021 (2), 2022 (4), 2023 (3), 2024 (4), 2025 (2), 2026 (3) |
+| Foreldreutvalget for grunnopplæring | 17 | 2021 (2), 2022 (4), 2023 (3), 2024 (3), 2025 (3), 2026 (2) |
 | Høgskolen i Østfold | 17 | 2021 (2), 2022 (5), 2023 (3), 2024 (3), 2025 (2), 2026 (2) |
 | Høgskulen på Vestlandet | 17 | 2021 (3), 2022 (4), 2023 (3), 2024 (3), 2025 (2), 2026 (2) |
-| Universitetet i Oslo | 17 | 2021 (2), 2022 (4), 2023 (3), 2024 (4), 2025 (2), 2026 (2) |
+| Statens arbeidsmiljøinstitutt | 17 | 2020 (2), 2021 (2), 2022 (2), 2023 (5), 2024 (2), 2025 (2), 2026 (2) |
 | Universitetet i Stavanger | 17 | 2021 (3), 2022 (4), 2023 (3), 2024 (3), 2025 (2), 2026 (2) |
-| Foreldreutvalget for grunnopplæring | 16 | 2021 (2), 2022 (4), 2023 (3), 2024 (3), 2025 (3), 2026 (1) |
+| De nasjonale forskningsetiske komiteene (FEK) | 16 | 2021 (1), 2022 (4), 2023 (3), 2024 (2), 2025 (4), 2026 (2) |
 | Universitetet i Sørøst-Norge | 16 | 2021 (3), 2022 (4), 2023 (2), 2024 (2), 2025 (3), 2026 (2) |
 | Universitetet i Tromsø | 16 | 2021 (2), 2022 (5), 2023 (3), 2024 (2), 2025 (2), 2026 (2) |
-| De nasjonale forskningsetiske komiteene (FEK) | 15 | 2021 (1), 2022 (4), 2023 (3), 2024 (2), 2025 (4), 2026 (1) |
 | Høgskolen i Molde | 15 | 2021 (2), 2022 (4), 2023 (2), 2024 (3), 2025 (2), 2026 (2) |
 | Kunnskapssektorens tjenesteleverandør (Sikt) | 15 | 2022 (3), 2023 (2), 2024 (1), 2025 (5), 2026 (4) |
 | Sámi allaskuvla Samisk høgskole | 15 | 2021 (2), 2022 (4), 2023 (3), 2024 (2), 2025 (2), 2026 (2) |
@@ -393,7 +394,6 @@ Mappe: `dokumenter/tildelingsbrev/<år>/`. Søk i `dokumenter.tsv` (kolonnen `mo
 | Norges handelshøgskole | 14 | 2021 (2), 2022 (4), 2023 (2), 2024 (2), 2025 (2), 2026 (2) |
 | Norges idrettshøgskole | 14 | 2021 (2), 2022 (4), 2023 (2), 2024 (2), 2025 (2), 2026 (2) |
 | Norges musikkhøgskole | 14 | 2021 (2), 2022 (4), 2023 (2), 2024 (2), 2025 (2), 2026 (2) |
-| Statens arbeidsmiljøinstitutt | 14 | 2020 (2), 2021 (2), 2022 (2), 2023 (3), 2024 (2), 2025 (2), 2026 (1) |
 | Statens pensjonskasse | 14 | 2020 (6), 2021 (1), 2022 (1), 2023 (1), 2024 (1), 2025 (3), 2026 (1) |
 | Universitetet i Agder | 14 | 2021 (2), 2022 (4), 2023 (2), 2024 (2), 2025 (2), 2026 (2) |
 | Universitetet i Innlandet | 14 | 2021 (2), 2022 (4), 2023 (2), 2024 (2), 2025 (2), 2026 (2) |
@@ -403,7 +403,23 @@ Mappe: `dokumenter/tildelingsbrev/<år>/`. Søk i `dokumenter.tsv` (kolonnen `mo
 | Riksmekleren | 10 | 2020 (1), 2021 (1), 2022 (1), 2023 (1), 2024 (2), 2025 (3), 2026 (1) |
 | Norsk utenrikspolitisk institutt | 7 | 2021 (1), 2022 (1), 2023 (2), 2024 (1), 2025 (1), 2026 (1) |
 | (ukjent mottaker) | 1 | 2025 (1) |
+| Ansgar Høyskole AS | 1 | 2026 (1) |
+| Dronning Mauds minne høgskole for barnehagelærerutdanning | 1 | 2026 (1) |
+| Fjellhaug internasjonale høgskole AS | 1 | 2026 (1) |
+| Handelshøyskolen BI | 1 | 2026 (1) |
 | Havindustritilsynet | 1 | 2022 (1) |
+| Høgskulen for grøn utvikling - stiftelse | 1 | 2026 (1) |
+| Høyskolen Kristiania | 1 | 2026 (1) |
+| Høyskolen for dansekunst AS | 1 | 2026 (1) |
+| Høyskolen for ledelse og teologi AS | 1 | 2026 (1) |
+| Lovisenberg diakonale høgskole AS | 1 | 2026 (1) |
+| MF Vitenskapelig høyskole | 1 | 2026 (1) |
+| NLA Høgskolen AS | 1 | 2026 (1) |
+| Private høyskoler som mottar statstilskudd | 1 | 2026 (1) |
+| Stiftelsen Barratt Due Musikkinstitutt | 1 | 2026 (1) |
+| Stiftelsen Bergen arkitekthøgskole | 1 | 2026 (1) |
+| Stiftelsen Steinerhøyskolen | 1 | 2026 (1) |
+| VID vitenskapelige høgskole | 1 | 2026 (1) |
 
 <!-- AUTO-SLUTT -->
 
