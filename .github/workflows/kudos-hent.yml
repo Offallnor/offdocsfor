@@ -1,10 +1,10 @@
 name: Hent dokumenter fra Kudos
 
-# Hver uke: henter nye dokumenter (se dokumenter.json) fra DFØs Kudos og lagrer dem som tekst.
+# Hver dag: henter nye dokumenter (se dokumenter.json) fra DFØs Kudos og lagrer dem som tekst.
 # Se verktoy/kudos_hent.py. Endringene går rett i main.
 on:
   schedule:
-    - cron: "20 5 * * 2"
+    - cron: "20 5 * * *"
   workflow_dispatch:
     inputs:
       maks:
@@ -122,7 +122,7 @@ jobs:
           LENKE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           tittel="Kudos-henting: feil"
-          tekst="Den ukentlige hentingen fra Kudos feilet. Se kjøringen: $LENKE"
+          tekst="Den daglige hentingen fra Kudos feilet. Se kjøringen: $LENKE"
           gh label create driftsvarsel --color B60205 2>/dev/null || true
           nr=$(gh issue list --state open --label driftsvarsel --search "in:title \"$tittel\"" --json number -q '.[0].number')
           if [ -n "$nr" ]; then gh issue comment "$nr" --body "$tekst"; else gh issue create --title "$tittel" --body "$tekst" --label driftsvarsel; fi

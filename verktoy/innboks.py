@@ -10,7 +10,7 @@ beholdes. Filer som er lest inn, slettes fra innboksen. Resultatet står i innbo
 
 Er dokumentet ikke i basen, men filnavnet er fra regjeringen.no (nou2026 2026 0014, prp…, stm…), legges
 det til under «ta_med» i dokumenter.json, og innboks-nye.txt lages. Jobben henter det da fra Kudos og
-kjører innboksen på nytt. Har ikke Kudos fått dokumentet ennå, blir filen liggende til neste ukentlige
+kjører innboksen på nytt. Har ikke Kudos fått dokumentet ennå, blir filen liggende til neste daglige
 henting.
 """
 import csv, json, os, re, subprocess, sys, tempfile, time, zipfile
@@ -139,7 +139,7 @@ def main():
             tittel, fra_for = legg_til(navn)
             if tittel and fra_for:
                 rapport.append(f"- **{navn}**: venter – «{tittel}» er ikke kommet i Kudos ennå. "
-                               "Filen leses inn etter den ukentlige hentingen når dokumentet er kommet.")
+                               "Filen leses inn etter den daglige hentingen når dokumentet er kommet.")
             elif tittel:
                 nye.append(tittel)
                 rapport.append(f"- **{navn}**: venter – «{tittel}» er lagt til blant dokumentene som hentes fra Kudos.")
