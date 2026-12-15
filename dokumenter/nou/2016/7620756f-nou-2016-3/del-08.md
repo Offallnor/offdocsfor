@@ -1,1517 +1,210 @@
-# NOU 2016: 3, del 8 av 20 (side 96–106)
+# NOU 2016: 3, del 8 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 96]
-
-96
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-forskning. Det er likevel fortsatt et godt stykke opp til
-Europas ledende forskningsnasjoner som Sveits,
-Danmark, Nederland og Storbritannia. Ledende
-forskningsnasjoner kjennetegnes av tydelig politisk
-prioritering av vitenskapelig kvalitet, forskningsin­
-stitusjoner med høy grad av autonomi, som deltar i
-sterk konkurranse om forskningsmidler, og som
-ledes av anerkjente forskere med stor handlingsevne.
-Målt opp mot disse kriteriene har kommisjonen
-identifisert flere svakheter i det norske systemet.
-I stedet for å fastholde vitenskapelig kvalitet som
-en grunnleggende forskningspolitisk målsetting, er
-norsk forskningspolitikk kjennetegnet ved mange
-gode intensjoner konkretisert som øremerking av de
-offentlige forskningsbudsjettene til tematiske sat­
-singsområder. Kommisjonens vurdering er at norsk
-forskningspolitikk i for stor grad vektlegger andre
-forhold enn vitenskapelig kvalitet, og at denne vekt­
-leggingen må endres. Høy vitenskapelig kvalitet bør
-være et grunnleggende krav til all offentlig finansi­
-ert forskning.
-Kommisjonen ser at en drivkraft bak den poli­
-tiske overstyringen av forskningen er praktiseringen
-av sektorprinsippet for forskning, statsrådsansvaret
-og budsjettprosessen. Den forskningspolitiske koordi­
-neringen er svak. Myndighetene med koordinerings­
-ansvar (Kunnskapsdepartementet og Forsknings­
-rådet) ser ut til å akseptere en slik oppstykket poli­
-tikk for å sikre finansiering fra alle departementer.
-Kommisjonens vurdering er at regjeringen må sørge
-for en sterkere grad av koordinering, fordi systemet
-slik det fungerer i dag ikke fremmer kvalitet og effek­
-tivitet. Dette kan gjøres ved at Statsministerens kon­
-tor i større grad bruker sin særegne rolle som regje­
-ringens eneste faste fellesorgan (Smith 2015). Alter­
-nativt må ett departement få et større ansvar for
-forsknings- og innovasjonspolitikken, slik det er løst
-i ledende forsknings- og innovasjonsnasjoner som
-Sveits, Danmark og Storbritannia.
-Norges internasjonalt unike organisering av den
-nasjonale konkurransearenaen for forskning i ett
-forskningsråd med mange formål og oppgaver, fører
-etter kommisjonens syn til at hensynet til vitenskape­
-lig kvalitet svekkes. Kommisjonen mener en velfun­
-gerende konkurransearena er avgjørende for å heve
-kvaliteten på norsk forskning. Kommisjonen viser
-til at de ledende forskningsnasjonene i Europa har
-beholdt en tradisjonell arbeidsdeling mellom
-forskningsråd som hovedsakelig styrer midler til
-forskning av høyeste kvalitet, og mer innovasjonsret­
-tede råd som styrer midlene inn mot tematisk priori­
-terte områder. Kommisjonen mener at en slik tyde­
-liggjøring av ansvaret for vitenskapelig kvalitet bør
-vurderes, men har ikke gått inn i spørsmålet om
-
-hvordan offentlig finansiert anvendt forskning og
-oppdragsforskning organiseres.
-Dersom Norge skal beholde den nåværende
-organiseringen er det etter kommisjonens vurdering
-nødvendig å dempe kreftene som setter vitenskapelig
-kvalitet under press. Dette vil bl.a. innebære å rydde
-i Forskningsrådets mange oppgaver, sørge for vekst i
-virkemidler som fremmer vitenskapelig kvalitet
-(som FRIPRO og SFF), og forsterke mekanismer
-som sikrer finansiering av fremragende forskning og
-forhindrer finansiering av svak forskning. Det gjel­
-der også de tematiske områder hvor høy samfunns­
-nytte brukes som argument for å godta lav kvalitet.
-Programmene bør være færre, større, bredere og
-mer langsiktige. Kommisjonen foreslår at programstyrene ikke baseres på representativitet, men på
-faglig kompetanse, og at det strammes inn på krite­
-riene for tildeling av midler slik at kravet til viten­
-skapelig kvalitet blir dominerende.
-Kommisjonen er også kritisk til at internasjona­
-lisering av forskningen i så stor grad handler om å
-skaffe midler fra EUs forskningsprogram. EUs
-forskningsprogram har samme svakheter som den
-anvendte forskning innenlands med detaljerte førin­
-ger og kriterier som svekker hensynet til vitenskape­
-lig kvalitet. Forskning av høyere kvalitet stimuleres
-av European Research Council. Kommisjonen er
-derfor kritisk til at myndighetene ikke har fulgt opp
-Hægelandgruppens forslag om å øke insentivene
-knyttet til midler fra ERC. Generelt er god tilknyt­
-ning til den beste internasjonale forskning viktigst
-for kunnskapsproduksjonen.
-Forskningsrådets dobbeltrolle som bevilgende og
-rådgivende er etter kommisjonens vurdering uhel­
-dig. Kommisjonen viser til at de ledende forsknings­
-nasjonene har etablert uavhengige organer som gir
-regjeringen forskningspolitiske råd.
-Kommisjonen registrerer at norsk UH-sektor
-ikke har maktet å skape institusjoner i internasjo­
-nal toppklasse, selv om forskningen på en del områ­
-der er i toppklasse. Institusjonene har i for liten
-grad maktet å omstille ressurser fra områder med
-svak forskning til områder med forskning på inter­
-nasjonalt nivå. Tilsynelatende er dette et resultat
-både av nasjonalt styringsopplegg som ikke setter
-krav og belønner kvalitet tydelig nok, og interne forhold i institusjonene, med sterkt forsvar for bevaring
-av gamle aktiviteter. De styringsmessige forholdene
-omfatter et finansieringssystem som i liten grad gir
-insentiver til kvalitet, og at institusjonene har lite
-autonomi på viktige områder som økonomi og per­
-sonalforvaltning på grunn av deres tilknytnings­
-form til staten.
-Kommisjonen viser til at to offentlige utvalg har
-anbefalt fristilling av UH-institusjonene for bl.a. å
-
-[Side 97]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-fremme bedre ledelse internt i institusjonene, uten
-at dette er fulgt opp av myndighetene. Kommisjo­
-nens vurdering er at UH-institusjonene har behov
-for økt autonomi spesielt når det gjelder rekrutte­
-ring, fordi attraktive karriereveier og konkurranse­
-dyktige betingelser er helt nødvendig for å tiltrekke
-seg de største talentene nasjonalt og internasjonalt.
-Kommisjonen støtter myndighetenes etablering av
-en innstegsstilling (tenure track), men er kritisk til
-at det har tatt mer enn 10 år å få denne på plass, og
-at det bare er en begrenset prøveordning. Kommisjo­
-nen støtter myndighetenes innstramming av opp­
-rykksordningen gjennom å gi institusjonene større
-autonomi når det gjelder å stille krav til ansattes
-kompetanse.
-Når det gjelder finansieringssystemet etterlyser
-kommisjonen grep som i langt større grad flytter res­
-surser fra lav til høy kvalitet i UH-sektoren, altså
-mer konkurranse og sterkere seleksjon enn det
-dagens system legger opp til. Det betyr at en større
-andel av statstilskuddet bør konkurranseutsettes, og
-at denne konkurransen må premiere kvalitet. Slik
-publiseringsindikatoren er utformet i dag, premie­
-res et altfor stort spekter av publikasjoner, herunder
-publikasjoner med lav kvalitet. Etter kommisjonens
-syn vil et stadig større raffinement i det formelba­
-serte finansieringssystemet likevel ikke løse grunn­
-leggende problemer med målforskyvning og at for
-lite av midlene fordeles etter kvalitet. Kommisjonen
-vil foreslå sterkere bruk av fagfellevurdering av
-institusjonenes resultater, et system som er tatt i
-bruk i bl.a. Storbritannia. Fagfellevurdering bør
-legges til grunn for omfordeling mellom institusjo­
-nene. Kommisjonen viser til at slik fagfellevurdering
-allerede gjennomføres i Norge i regi av Forsknings­
-rådet, men registrerer at disse evalueringene – i lik­
-het med evalueringer på en rekke andre områder –
-ikke får konsekvenser. Kommisjonen viser også til et
-forslag fra NHO om å løfte ut deler av statstilskud­
-det til UH-sektoren til en konkurransearena for
-forskning forbeholdt universiteter og høyskoler.
-
-5.3
-5.3.1
-
-Samarbeid mellom akademia og
-næringsliv
-
-Om betydningen av kunnskapsflyt
-mellom universiteter og næringsliv
-De høyere utdanningsinstitusjonene (UH-sekto­
-ren) har en viktig rolle i innovasjonssystemet,
-gjennom å tiltrekke seg talent, utvikle ny kunn­
-skap og utdanne kandidater innenfor mange felt.
-Koblingene mellom de ulike aktørene er viktige
-for et velfungerende innovasjonssystem, og svak
-kobling mellom universiteter og næringsliv kan
-
-97
-
-Kapittel 5
-
-være en flaskehals som forhindrer økonomien i å
-dra nytte av den globale teknologiutviklingen.
-Som nevnt ovenfor, er det de ferdigutdannede
-kandidatene fra UH-sektoren som står for hoved­
-strømmen av kunnskap fra UH-sektoren til
-næringslivet. Forskningsbasert utdanning av høy
-kvalitet gjør studentene i stand til å hente inn
-kunnskap fra den globale teknologifronten. Dette
-hever absorpsjonskapasiteten i næringslivet når
-kandidatene senere går ut i jobb. Utdanning av lav
-kvalitet gir derimot studentene innføring i utda­
-tert og lavproduktiv teknologi, og bidrar til å
-senke produktiviteten i næringslivet.14
-Også forskningssamarbeid mellom næringsliv
-og universiteter hever produktiviteten i bedriftene
-(Andrews m.fl. 2015), trolig fordi universitetsfor­
-skerne er nærmere knyttet til den internasjonale
-kunnskapsfronten. Dermed øker tempoet på tek­
-nologispredningen til bedriftene, samtidig som
-finansiering fra bedriftene bedrer universitetsfor­
-skernes muligheter til internasjonalt samarbeid
-med dertil hørende kunnskapsoverføring fra
-utlandet. Samarbeid mellom universiteter og
-næringsliv hjelper de mest produktive bedriftene
-med å holde tritt med den internasjonale fronten,
-og de mindre produktive med å ta innpå fronten.
-Det er særlig bedrifter som innoverer på fron­
-ten, målt ved at de patenterer, som har mye FoU­
-samarbeid med universiteter. Dette skjer i form av
-teknologibedrifters samarbeid med universite­
-tene, kjøp av FoU-tjenester fra universitetene,
-eller annen form for kommersialisering av
-forskningsresultater fra universitetene (lisensie­
-ring av patenter mv. og etablering av spin-off­
-bedrifter). Patentering har særlig utbredelse i et
-lite sett fag og næringer, bl.a. farmasi og elektro­
-nikk, som preges av avansert teknologianven­
-delse. For det store flertall av bedrifter er imidler­
-tid andre sentrale mekanismer for overføring av
-den globale kunnskapen til bedriftene langt vikti­
-gere, som læring fra konkurrenter, leverandører
-og andre bedrifter i samme foretak Crespi m.fl.
-(2008). Slike læringseffekter forklarer en stor del
-av produktivitetsforskjellene mellom bedrifter.
-I Norge er universiteter og høyskoler lovpå­
-lagt å bidra til innovasjon og verdiskaping basert
-på resultater fra forskning.15 Det er likevel ikke et
-mål at UH-sektoren skal samarbeide mest mulig
-med næringslivet, eller kommersialisere mest
-mulig. En samfunnsøkonomisk lønnsom arbeids­
-deling mellom UH og næringsliv tilsier at UH-sek­
-14
-15
-
-Det samme gjelder åpenbart for offentlig sektor, som ikke
-er tema i dette kapitlet.
-Universitets- og høyskoleloven.
-
-[Side 98]
-
-98
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-toren konsentrerer seg om langsiktig grunnleg­
-gende forskning med store eksterne effekter,
-fordi næringslivet selv har insentiver til å besørge
-forskning som gir raske og kommersialiserbare
-resultater. For å maksimere samfunnsmessig
-verdi bør UH-forskningens resultater i størst
-mulig grad være offentlig tilgjengelige, slik at
-andre forskere kan bygge videre på dem og slik at
-næringsliv og offentlig sektor kan ta resultatene i
-bruk.
-Det kan være en konflikt mellom langsiktig
-grunnforskning og vitenskapelig kvalitet omtalt i
-5.2.1 på den ene siden, og samarbeid mellom UH­
-sektor og næringsliv på den annen, dersom uni­
-versitetene i for stor grad vektlegger konsulen­
-toppdrag. Samarbeid på universitetenes egne pre­
-misser kan derimot fremme grunnforskning. I
-praksis ser det ut til at det er de UH-ansatte som
-publiserer mest og siteres mest som også samar­
-beider mest med næringslivet (Salter 2014). Det
-ser også ut til å være en positiv sammenheng mel­
-lom vitenskapelig kvalitet og kommersialisering
-(Guldbrandsen 2009). Evalueringen av teknolo­
-gisk forskning i Norge peker på nettopp grunn­
-forskningen som avgjørende for innovasjon. Eva­
-lueringen identifiserer kun to forskningsmiljøer i
-verdenstoppen: SIMlab og Marine Structures som
-begge ligger på NTNU. Begge miljøene skårer
-også maksimalt på relevans og samarbeid med
-næringslivet.
-Et problematisk område er patentering av
-forskningsresultater, fordi dette kan ha negative
-konsekvenser for den langsiktige produksjonen
-av ny kunnskap (Guldbrandsen 2009). Patente­
-ring kan bidra til kunnskapsflyten i enkelte tilfel­
-ler, men kan også være en hindring.
-
-5.3.2
-
-Omfanget av kunnskapsflyt mellom
-UH-sektor og norsk næringsliv
-Den direkte kunnskapsflyten mellom UH og
-næringslivet skjer gjennom personmobilitet, oppdrags- og samarbeidsprosjekter og næringslivets
-bruk av publiserte eller patenterte forskningsre­
-sultater,16 se oversikten nedenfor. Fremstillingen
-er basert på Spilling m.fl. (2015), Salter (2015),
-16
-
-Bedrifter kan nyttiggjøre seg publiserte forskningsresulta­
-ter, data og metoder. Dette finnes det ikke tall for, men å
-utelate slike effekter fra analysen undervurderer forsknin­
-gens betydning for produktivitetsveksten (Haskel og Wallis
-2013). Indirekte kunnskapsflyt gjennom adopsjon av ny
-teknologi ved innkjøp av kapital, software osv er viktigere
-for produktivitet, men ikke tema her. Det meste av kunn­
-skapen bak disse innovasjonene er generert av utenlandsk
-FoU.
-
-Thune m.fl (2014), OECD (2013) og Forsknings­
-barometeret fra 2015 der ikke annet er oppgitt.
-Mobilitet av ferdige kandidater fra høyere
-utdanning til næringslivet, er den mest omfat­
-tende form for kunnskapsflyt. Den er noe større
-til offentlig enn til privat sektor: litt under halvpar­
-ten av de høyt utdannede jobber i privat sektor,
-selv om sektoren utgjør 70 pst. av sysselsettingen.
-Formelt samarbeid mellom arbeidsliv og
-utdanningsinstitusjonene, gjennom praksisplass,
-skriving av oppgave i en virksomhet, gjestefore­
-lesninger og samarbeid om innhold, er omfat­
-tende i profesjonsutdanningene (lærer, sykepleier,
-lege, mv.), men er ellers lite utbredt.
-En studie fra Storbritannia (PACEC 2015)
-viser at kandidater etablerer langt flere bedrifter
-enn universitetene selv, men at bedriftene er min­
-dre. Kandidater fra ingeniør- og kunst/designut­
-danninger er mest aktive. I Norge er ikke omfan­
-get av student- og kandidatbedrifter systematisk
-kartlagt.
-Det er liten mobilitet av ansatte mellom høy­
-ere utdanningsinstitusjoner og næringsliv.
-Figur 5.11 viser at utenlandske FoU-miljøer –
-ofte utenlandske bedrifter innen samme konsern –
-er en like stor leverandør av FoU-tjenester til norsk
-næringsliv som norsk institutt- og UH-sektor til
-sammen. Instituttsektoren er også en mye større
-
-Næringsfinansiert FoU
-12
-
-10
-
-3
-75
-
-Næringslivet selv
-
-Universiteter og høyskoler
-
-Instituttsektoren
-
-Utlandet
-
-Figur 5.11 Næringslivsfinansiert FoU etter
-utførende sektor (prosent av næringslivets FoU­
-utgifter 2013)
-Kilde: Indikatorrapporten 2015.
-
-[Side 99]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-FoU-leverandør til næringslivet enn UH-sektoren.
-Blant de innovasjonsaktive bedriftene er UH-sekto­
-ren viktigere. Om lag 30–40 pst. av disse samarbei­
-der med universiteter eller høyskoler om FoU og
-innovasjon.
-FoU-samarbeid mellom UH og næringslivet er
-mindre omfattende i Norge enn i de fleste andre
-land vi sammenligner oss med. Ikke nødvendigvis
-i form av UH-sektorens FoU-inntekter fra nærings­
-livet; her ligger Norge i en stor gruppe land
-sammen med bl.a. Danmark og Sverige med ca. 4
-pst. finansiering fra næringsliv. OECDs gjennom­
-snitt ligger på snaue 6 pst. Det er kun i et fåtall land
-– bl.a. Sveits og Tyskland – at næringslivet står for
-10 pst. eller mer av UH-sektorens FoU-inntekter.
-Det er spesielt når det gjelder sampublisering
-med næringslivet, at norsk UH-sektor kommer
-dårlig ut også sammenlignet med våre naboland.
-Ifølge Leiden-rankeringen for 2014 har både Sve­
-rige, Danmark og Finland universiteter helt i toppen av listen over de universitetene i verden som
-sampubliserer mest med næringslivet, mens
-Norge ligger langt nede på denne rankeringen.17
-Nær halvparten (45 pst.) av de vitenskapelig
-ansatte i UH-sektoren har hatt samarbeid med pri­
-vate bedrifter i løpet av en treårsperiode, mens 79
-pst. har samarbeidet med offentlig sektor. Bare 14
-pst. har deltatt i forskningssamarbeid med
-næringslivet og 18 pst. med offentlig sektor. FoU­
-samarbeid med næringslivet er vanligst i teknolo­
-gifagene (om lag 40 pst. av ansatte) og naturviten­
-skap, minst vanlig i medisin, samfunnsvitenskap
-og særlig humaniora (5 pst. av de ansatte).
-Kommersialisering av forskningsresultater i
-regi av UH skjer gjennom lisensiering av patenter
-og annen immateriell kapital eller i form av
-bedriftsetablering/spin-off. Denne kanalen for
-kunnskapsflyt fra UH til næringsliv er antakelig
-den minst omfattende, og den er heller ingen vik­
-tig inntektskilde for UH-sektoren (90 mill. kr. i
-2014 fra aksjesalg og lisensinntekter). Bedriftseta­
-bleringer og patentering ligger på et stabilt lavt
-nivå. Lisensinntektene er økende.
-Også når det gjelder kommersialisering skårer
-norsk UH-sektor relativt lavt på de fleste indikato­
-rene, sammenlignet med landene vi sammenlig­
-ner oss med. Ansatte ved norske (og svenske)
-UH-institusjoner rapporterer inn mange oppfin­
-nelser/forretningsideer sammenlignet med land
-som Danmark og Nederland, men Norge skårer
-langt lavere enn disse to landene på antall patent­
-søknader og innvilgede patenter. NTNU står for
-17
-
-Chalmers nr. 2, DTU nr. 6, KTH nr. 8, Aalto nr. 16, NTNU
-som beste norske på 193. plass.
-
-99
-
-Kapittel 5
-
-flest patenter i norsk UH-sektor. Norge skårer
-ikke så verst på lisensinntekter, og disse har økt
-de siste årene. Medisin og helsefag er størst på
-denne type kommersialisering. Universitetet i
-Oslo skårer her høyest i Norge, gjennom satsin­
-gen på biomedisin. Norsk og dansk UH-sektor
-skårer relativt lavt på bedriftsetableringer, mens
-Sverige og Nederland her ligger høyt. NTNU står
-for flest bedriftsetableringer i Norge.
-
-5.3.3
-
-Barrierer mot FoU-samarbeid mellom
-UH-sektor og næringsliv
-
-Dette avsnittet gir en gjennomgang av mulige bar­
-rierer mot forskningssamarbeid med næringslivet
-og kommersialisering i UH-sektoren, med unntak
-av tilgang på risikokapital som er omtalt særskilt i
-kapittel 5.4.
-Tilbudssiden: UH-sektorens relevans for næringslivet
-FoU-samarbeid og kommersialisering forekom­
-mer hyppigst blant vitenskapelig ansatte i teknolo­
-gifag,18 og det er også innenfor teknologifag at
-samarbeidet er økende. En barriere mot samar­
-beid med næringslivet er at dette fagområdet har
-en relativt liten plass i norsk høyere utdannings­
-sektor (figur 5.12 venstre). UH-sektoren er såle­
-des relativt lite relevant som innovasjonspartner
-for næringslivet, sammenlignet med UH-sektoren
-i mange andre land.
-Årsaken til lav andel teknologifag i norsk UH­
-sektor er for det første svak rekruttering av stu­
-denter til realfagene, jfr. realfagsproblemet i
-utdanningssektoren som er omtalt i kommisjo­
-nens første rapport. For det andre har finansier­
-ingssystemet for UH-institusjonene heller forster­
-ket enn kompensert for dette realfagproblemet,
-ved å gjøre det relativt ulønnsomt å etablere studi­
-eplasser i slike fag. Hægelandgruppen foreslo å
-øke finansieringssatsen for utstyrskrevende fag i
-sitt forslag til endringer av finansieringssystemet
-for UH-sektor. Dette forslaget er ikke fulgt opp av
-myndighetene.
-En tredje årsak til lav andel teknologifag i
-norsk UH-sektor er en stor teknisk-industriell
-instituttsektor. Denne utfører dobbelt så mye FoU
-i teknologifag som UH-sektoren (figur 5.12
-høyre). Forskning som i våre naboland er lagt til
-UH-sektoren, foregår i stor grad i instituttsekto­
-ren i Norge.
-18
-
-Vitenskapelig ansatte innenfor andre fag samarbeider
-hovedsakelig med offentlig sektor.
-
-[Side 100]
-
-100
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Teknologiforskning i Nordisk UH-sektor
-(Prosent av total UH-forskning)
-
-Teknologiforskning i Norge
-
-20
-
-20
-
-18
-
-18
-
-16
-
-16
-
-14
-
-14
-
-12
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-0
-
-0
-Norge
-
-Danmark
-
-Sverige
-
-Finland
-
-Instituttsektor
-
-UH-sektor
-
-Figur 5.12 Teknologifagenes plass i forskningen i UH-sektoren i nordiske land (venstre figur) og fordelin­
-gen av teknologisk forskning i Norge mellom UH-sektor og instituttsektor (høyre figur)
-Kilde: Indikatorrapporten 2015.
-
-Arbeidsdelingen mellom UH og instituttsek­
-tor, er illustrert i figur 5.13. UH-institusjonene
-konsentrerer aktiviteten rundt vitenskapelig
-publisering, mens instituttsektoren publiserer lite
-og konsentrerer aktiviteten om oppdrag for andre.
-I den første evalueringen av Forskningsrådet fra
-2001 ble instituttsektorens størrelse problemati­
-sert, bl.a. ved at det ble stilt spørsmål om hvorvidt
-den store instituttsektoren bidrar til å opprett­
-holde en relativt isolert UH-sektor i Norge. Slik
-isolasjon kan være uheldig for økonomiens inno­
-vasjonsevne, ikke minst sett på bakgrunn av kunn­
-skapsoverføringen til næringslivet som skjer gjen­
-nom utdanning av kandidater i UH-sektor. Insti­
-tuttsektoren bidrar i liten grad til utdanning av
-arbeidskraften. Det foreligger imidlertid ikke
-dokumentasjon som er egnet til å besvare spørs­
-målet om instituttsektorens størrelse kan ha slike
-negative konsekvenser. Instituttsektoren selv hev­
-der at den snarere har en brobyggerrolle, og får
-støtte for det i en del evalueringer. Andre evalue­
-ringer påpeker at arbeidsdelingen er uheldig og
-medfører for sterk konkurranse mellom institutt­
-og UH-sektor på bekostning av samarbeid. Insti­
-tuttsektoren er nærmere omtalt i kapittel 5.3.4.
-Den norske modellen med universiteter og
-høyskoler som statlige forvaltningsorganer har
-vært en av drivkreftene bak opprettelsen av den
-store instituttsektoren. De statlige reguleringene
-har gjort det mer attraktivt for UH-institusjonene å
-organisere eksternt finansiert forskning i rand­
-soneinstitutter enn som en del av UH-institusjo­
-
-nens ordinære drift. Det er vanskelig å se for seg
-en sterk økning i FoU-samarbeid mellom UH og
-næringsliv uten at de teknisk-industrielle
-forskningsinstituttene knyttes nærmere UH-insti­
-tusjonene, men fusjoner er lite attraktivt for insti­
-tuttene så lenge UH-institusjonene er statlige for­
-valtningsorganer.19 Olsen og Holden (2015) fore­
-slår kraftigere insentiver for samarbeid i form av
-klynger, fellesprosjekter og sentra. I Danmark er
-de fleste instituttene fusjonert med UH-institusjo­
-nene, men det gjenstår å se om det blir en suk­
-sess.
-Tilbudssiden: Insentiver og kapasitet i universitets- og
-høyskolesektoren
-Evalueringene av forskning i ingeniørfag og
-mikrobiologi – to forskningsfelt med stort kom­
-mersielt potensial – problematiserer den svake
-vektleggingen av kommersialisering i mange av
-forskningsmiljøene i universitets- og høyskolesek­
-toren. Blant faktorene som nevnes er mangel på
-veiledning og støtte for spin-off-bedrifter, man­
-glende lokale retningslinjer for eierskap til imma­
-terielle verdier for vitenskapelige ansatte og even­
-tuelt mangelfull kunnskap om disse blant de
-ansatte, manglende økonomiske insentiver for
-19
-
-Med unntak av institutter som søker seg til UH-sektor fordi
-de ikke er konkurransedyktige i et stadig hardere marked,
-jf. fusjoner mellom samfunnsvitenskapelige institutter og
-HiOA den siste tiden.
-
-[Side 101]
-
-101
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Arbeidsfordeling i FoU
-
-Publiseringspoeng per FoU-årsverk
-
-2,5
-
-2,0
-
-2,5
-
-Universiteter og høyskoler
-
-2,0
-
-1,5
-
-1,5
-
-Samf.vit. institutter
-Miljøinstitutter
-
-1,0
-
-1,0
-
-Instituttsektor
-
-Primærnæringsinstitutter
-
-Tekn.industrielle institutter
-
-0,5
-
-500
-
-1000
-
-1500
-
-2000
-
-0,5
-
-2500
-
-Oppdrags- og bidragsinntekter per FoU-årsverk (1000 kr)
-
-Figur 5.13 Arbeidsdelingen mellom UH-sektor og instituttsektor. Vitenskapelig publisering (vertikal
-akse) og oppdrag for andre (horisontal akse). Sirkelens størrelse representerer sektorens størrelse målt
-i antall FoU-årsverk
-Kilde: Produktivitetskommisjonen basert på statistikk fra Forskningsrådet og Tilstandsrapporten.
-
-investorer og mangel på risikokapital. I teknologi­
-fagene knyttes manglende kommersialisering
-også til problemer med å finansiere nysgjerrig­
-hetsdrevet forskning, som ifølge evalueringen er
-det vanlige startpunktet for teknologiinnovasjon.
-Tidligere var negative holdninger i forskermil­
-jøene rapportert som en av de største barrierene
-mot kommersialisering og næringslivssamarbeid.
-Ifølge Spilling m.fl. (2015) har dette endret seg
-betydelig. Likevel er omfanget av kommersialise­
-ring og samarbeid med næringslivet ganske sta­
-bilt. Dette skyldes at rammebetingelsene de viten­
-skapelige ansatte jobber under ikke er endret til­
-svarende. Rammebetingelsene – og da særlig
-finansieringssystemet – har stor betydning for i
-hvilken grad slikt arbeid blir vektlagt av UH-insti­
-tusjonene.
-Finansieringssystemet i høyere utdanning i
-Norge premierer produksjon av studiepoeng og
-forskningspublikasjoner. Dette innebærer en
-risiko for målforskyvning vekk fra de høyere
-utdanningsinstitusjonenes øvrige oppgaver. En
-gjennomgang av de resultatbaserte finansierings­
-systemene for UH-sektoren i en rekke land viser
-
-at Norge er et av få land som ikke premierer
-næringssamarbeid og kommersialisering i finansi­
-eringssystemet (MoE New Zealand). I en del land
-premieres eksterne inntekter som indikator for
-kunnskapsoverføring, og norske myndigheter har
-nylig vedtatt å gjøre det samme. I Storbritannia
-har myndighetene nylig etablert et system der
-universitetene selv må dokumentere nyttevirknin­
-ger for samfunnet. Dokumentasjonen blir gjen­
-stand for fagfellevurdering og legges til grunn ved
-fordeling av basisbevilgning (Rosenberg 2015).
-Sverige vurderer å opprette et tilsvarende system.
-Å premiere patenter og lisensinntekter frarå­
-des bl.a. av Salter (2015) og den danske produkti­
-vitetskommisjonen (2014) da dette i noen tilfeller
-bidrar til å bremse kunnskapsproduksjonen.
-Patenter er ikke nødvendigvis et godt mål på
-kunnskapsoverføring fra UH-sektor til næringsliv.
-Insentiver knyttet til patenter kan også øke barrie­
-rene mot samarbeid mellom universiteter og
-næringsliv, fordi det vil være uaktuelt for mange
-bedrifter å finansiere et forskningssamarbeid uten
-å få rettigheter til oppfinnelsene. En gjennomgang
-av forskningsevalueringssystemene i 16 land fra
-
-[Side 102]
-
-102
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Mangel på relevante samarbeidspartnere i nærings­
-livet er en hemmende faktor for forskningssamar­
-beid, og dette kan henge sammen med svak
-
-absorpsjons- og innovasjonskapasitet i deler av
-næringslivet. Norsk næringsliv er lite FoU-inten­
-sivt. Ifølge Solberg (2014) er det spesielt de store
-bedriftene i Norge som er lite FoU-intensive, sam­
-menlignet med store bedrifter i andre land.
-Mange næringer har et lavt utdanningsnivå med
-under 20 pst. høyt utdannede. Ansatte med høy­
-ere grads utdanning (masternivå) finner vi hoved­
-sakelig i de oljerelaterte næringene og i deler av
-tjenesteproduksjonen i privat sektor. Under 10
-pst. av FoU-personalet i næringslivet har doktor­
-grad, men andelen er økende. Langvarig under­
-skudd på teknologifaglig arbeidskraft i Norge kan
-ha bidratt til å holde FoU-kapasiteten i næringsli­
-vet nede, se omtale i kommisjonens første rap­
-port.
-Lav FoU-kompetanse i næringslivet kan med­
-føre at FoU-samarbeidet som er initiert av
-forskningssektoren er dominert av forskningsin­
-stitusjonene og deres FoU-behov, mens bedriftene
-deltar passivt og hovedsakelig for å utvikle nett­
-verk (Gulbrandsen m.fl. 2015 om SFI). Samarbeid
-som lykkes kjennetegnes av bedrifter med FoU­
-erfaring og ressursmessig evne til å realisere pro­
-sjektet, og langvarige og tette relasjoner mellom
-forskningsmiljøer og bedrift (Menon 2011). Samti­
-dig tyder innspill Produktivitetskommisjonen har
-fått fra næringslivet på at relasjons- og nettverks­
-basert samarbeid kan by på utfordringer når
-bedriftene ønsker å etablere seg innenfor nye tek­
-nologier der de ikke har kontakter i forskningsin­
-stitusjonene.
-Figur 5.14 viser hvordan bedriftenes innova­
-sjonsevne (målt ved patentering) øker med ansat­
-tes utdanningsnivå. Mens under 0,6 pst. av alle
-bedrifter søker patent i løpet av et år, gjelder dette
-nesten tre ganger så mange av bedriftene der over
-10 pst. av de ansatte har utdanning på minst mas­
-tergradsnivå.21
-Innovasjonslitteraturen ser bl.a. på betydnin­
-gen av lokale økosystemer for innovasjon og
-entreprenørskap. Slike systemer består av hoved­
-sakelig høyere utdanningsinstitusjoner, myndig­
-heter og næringsliv. Geografisk nærhet fremmer
-kunnskapsflyt fra UH-sektor til næringslivet (se
-Bikard og Marx (2015) for en oversikt over littera­
-turen). I tillegg til relativt lite kommersialisering i
-norsk UH-sektor, se omtalen ovenfor, hemmes
-lokale økosystemer av utilstrekkelig kapasitet i
-det lokale næringslivet til å nyttiggjøre seg kunn­
-
-20
-
-21
-
-2008 fant at bare to land inkluderte patenter i
-insentivsystemet (Coryn 2008).
-I tillegg til finansieringssystemet, er lovregule­
-ring av eiendomsrett eller bruksrett til oppfinnel­
-ser en rammefaktor for kommersialisering. Før
-2003 hadde ansatte i UH-sektoren selv rettighe­
-tene til å utnytte sine oppfinnelser, dvs. økono­
-miske insentiver på individnivå. Etter opphevelsen
-av det såkalte lærerunntaket i 2003 er disse insen­
-tivene svekket. Ifølge Spilling m.fl. (2015) har ikke
-lovendringen medført noen markant endring i
-omfanget av patentering med forskermed­
-virkning, men patentene eies i økende grad av
-institusjonene og spin-off-bedrifter i stedet for av
-forskerne selv.
-UH-institusjonene ble samtidig pålagt å ta et
-større ansvar for kommersialiseringen, bl.a. gjen­
-nom å etablere teknologioverføringskontorer
-(TTO) for å bistå forskerne med kommersialise­
-ringen. På drøye 10 år har de fem største universi­
-tetene etablert TTOer som samarbeider med
-andre lokale aktører. Særlig de siste to årene har
-det vært en sterk vekst i antall bedrifter etablert
-av UH-sektoren ved hjelp av disse TTOene. Det er
-imidlertid store variasjoner mellom de ulike fag­
-miljøene og hvordan de forholder seg til kommer­
-sialisering, og det er i mange tilfeller vanskelig for
-TTOene å komme i inngrep med forskerne. Ifølge
-(Spilling m.fl. 2015) har alle TTOene potensial for
-å gjøre mer, til dels betydelig mer, men dette hin­
-dres av forhold som bl.a. henger sammen med at
-insentivstrukturen ved institusjonene ikke frem­
-mer entreprenørskap.20
-Vitenskapelig ansatte som har arbeidserfa­
-ring fra næringslivet deltar langt oftere i eksternt
-samarbeid enn andre vitenskapelig ansatte. UH­
-ansatte med nettverk i næringslivet har også let­
-tere for å skaffe privat risikokapital til kommersia­
-lisering av forskningsresultatene. Mobiliteten fra
-næringslivet til UH-institusjoner er lav. Det er
-ingen juridiske hindringer mot at universiteter og
-høyskoler ansetter personer fra næringslivet i
-såkalte toerstillinger (midlertidig, inntil 20 pst.
-stilling).
-Etterspørselssiden: Bedriftenes absorpsjonskapasitet
-
-Det er etablert en rekke virkemidler for å fremme entre­
-prenørskap i høyere utdanning. Spilling m.fl. 2015 har en
-gjennomgang. Entreprenørskapsaktiviteten er i liten grad
-integrert med lærestedenes kjernevirksomhet.
-
-Modellberegningene av effekten dette grove utdannings­
-målet som ikke tar hensyn til fagfelt eller forskerutdanning
-gir ulike resultater (høy signifikant effekt i random-effekt­
-modell og ikke-signifikant effekt i fast-effektmodell).
-
-[Side 103]
-
-103
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Søkt patent, prosent av bedrifter
-
-Innovative bedrifter
-1,8 %
-
-1,8 %
-
-1,6 %
-
-1,6 %
-
-1,4 %
-
-1,4 %
-
-1,2 %
-
-1,2 %
-
-1,0 %
-
-1,0 %
-0,8 %
-
-0,8 %
-Gjennomsnitt, alle bedrifter
-
-0,6 %
-
-0,6 %
-
-0,4 %
-
-0,4 %
-
-0,2 %
-
-0,2 %
-0,0 %
-
-0,0 %
-0%
-
-0-5%
-
-5-10%
-
-10-20%
-
->20%
-
-Utdanning på master- eller doktorgradsnivå, prosent av ansatte
-
-Figur 5.14 Innovative bedrifter etter ansattes utdanningsnivå
-Kilde: Klemetsen 2015.
-
-skapen fra UH-sektoren. Et eksempel er at Trøn­
-delag huser Norges største FoU-miljø innenfor
-teknologi (NTNU/SINTEF), samtidig som syssel­
-settingen i høyteknologisk produksjon og
-tjenesteyting i Trøndelag ligger under landsgjen­
-nomsnittet. Virkemidler som kan bøte på slik geo­
-grafisk mistilpasning, er bl.a. å kanalisere offent­
-lige FoU-midler til FoU-institusjoner i geografisk
-nærhet til teknologibedrifter, eller at geografisk
-isolerte FoU-institusjoner etablerer satellitt-cam­
-puser nær bedriftene.
-Forskningsbasert innovasjon er kostbart, og
-drives fram av aktive sluttbrukere som ser mulig­
-het til høy inntjening eller store kostnadsbesparel­
-ser. Mye av FoU-samarbeidet mellom næringsliv
-og universiteter har derfor foregått i oljerelatert
-virksomhet. Offentlig sektor har svakere insenti­
-ver til å etterspørre kostnadsbesparende tekno­
-logi fra næringslivet. En stor offentlig sektor i
-Norge kan dermed også ha bidratt til lite FoU­
-samarbeid mellom næringsliv og UH-sektor.
-
-ringer, mens næringspolitikken har som mål å
-være nøytral. Videre styres forskningspolitikken
-og innovasjonspolitikken delvis av ulike priorite­
-ringer.22 Det største skillet ligger i at innovasjons­
-politikken i større grad enn forskningspolitikken
-tar hensyn til distriktspolitiske målsettinger.
-Mangel på sammenheng i virkemiddelappara­
-tet medfører en risiko for at kommersialiserbare
-forskningsresultater ikke omsettes til innovasjo­
-ner, fordi de ikke kommer inn under innovasjons­
-politikkens prioriterte næringer eller geografiske
-områder. Omvendt kan det bli vanskelig å stimu­
-lere til nye prosesser, produkter og tjenester med
-stor innovasjonshøyde innenfor tematiske og geo­
-grafiske områder der det ikke eksisterer gode
-forskningsmiljøer.
-Ulike departementer har ansvar for å koordi­
-nere hhv. regjeringens forskningspolitikk (Kunn­
-skapsdepartementet) og innovasjonspolitikk og
-næringspolitikk (Nærings- og fiskeridepartemen­
-tet). Koordineringen av de store politikkområ­
-dene er svak, på grunn av den sterke sektorstyrin­
-
-Sammenheng i forsknings-, innovasjons- og
-næringspolitikk
-
-22
-
-Forskningspolitikken, innovasjonspolitikken og
-den øvrige næringspolitikken er ulikt innrettet: I
-forskningspolitikken og i innovasjonspolitikken
-styres mye av ressursene inn mot spesifikke tema­
-tiske, teknologiske og næringsmessige priorite-
-
-Langstidsplanen for forskning vektlegger følgende tema­
-tiske prioriteringer: Hav (marin, maritim); klima, miljø,
-energi; muliggjørende teknologier, dvs. biotek, IKT og
-avanserte produksjonsprosesser. I tillegg kommer nøytrale
-prioriteringer som innovasjon i offentlig sektor og nærings­
-liv, og utvikling av verdensledende fagmiljøer. Innovasjon
-Norge prioriterer følgende «fokusområder»: Reiseliv, sjø­
-mat, landbruk, maritim, olje og gass, helsesatsing (biotek),
-grønn vekst, IKT.
-
-[Side 104]
-
-104
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-gen i Norge. Noen områder blir neglisjert fordi de
-faller mellom de ulike departementenes ansvars­
-område. Kommersialisering av forskning er et
-slikt felt.
-Spilling m.fl. (2015) viser til at mangelen på
-samordning i det norske forsknings- og innova­
-sjonssystemet har blitt påpekt i eksterne evalue­
-ringer av OECD i 2008, av Riksrevisjonen i 2012,
-og i Technopolis’ siste evaluering av Norges
-forskningsråd fra 2012.
-Flere land har gjort endringer i departements­
-strukturen for nettopp å få mer verdiskaping ut av
-offentlige forskningsmidler. I større grad legges
-ansvar for næring, innovasjon, forskning, og
-utdanning til større verdiskapingsdepartementer
-(Danmark, England og Sveits er eksempler på
-ulike opplegg). Benner og Öquist nevner spesielt
-Nederland som eksempel på et land som fører en
-konsistent politikk gjennom å prioritere forskning
-og innovasjon i de teknologiene og næringene
-som står sterkt i Nederland (Top Sectors).
-
-5.3.4
-
-Om instituttsektorens betydning for
-innovasjon og adopsjon
-i næringslivet
-Begrepet «instituttsektor» brukes om en hetero­
-gen samling av forskningsinstitutter som får
-direkte støtte i ulike former fra myndighetene, se
-også omtale tidligere i kapitlet. Instituttenes for­
-mål er å tilby anvendt forskning av høy kvalitet
-med relevans for næringsliv, forvaltning og sam­
-
-funnet for øvrig i et oppdragsmarked. Sektoren
-har også ansvar for å utvikle kunnskap på nasjo­
-nalt prioriterte områder.
-I norsk statistikk og annen sammenheng pre­
-senteres sektoren som en egen forskningsutfø­
-rende sektor, og altså ikke som en del av universi­
-tets- og høyskolesektoren eller av næringslivet.
-Instituttene er en gruppe ulike foretak, selvsten­
-dige eller tilhørende et konsern.
-Figur 5.15 viser forholdet mellom og utviklin­
-gen i de tre forskningsutførende sektorene over
-lengre tid. Siden starten av 1990-tallet har insti­
-tuttsektoren vokst klart mindre enn de to andre
-sektorene. I 1991 stod instituttsektoren for 35 pst.
-av samlet FoU, mens denne andelen i 2014 er nede
-på 23 pst. Fra 2013 til 2014 hadde instituttsektoren
-en realnedgang på om lag 2 pst. Forskingsinstitut­
-tene har dermed fått en gradvis mindre rolle.
-Forskningsinstituttene leverer tjenester til
-offentlig forvaltning, næringslivet og til ulike
-internasjonale kunder. Samlede inntekter fordeles
-på oppdragsinntekt, bidragsinntekt, inntekt fra
-forvaltningsoppgaver og basisfinansiering.23
-Hoveddelen av virksomheten i forskningsinsti­
-tutter foregår i institutter som er underlagt ret­
-23
-
-Oppdragsinntekter er typisk fra næringslivet eller i form av
-anbudsoppdrag, inkludert prosjektutlysninger fra Norges
-forskningsråd. Bidragsinntekter er gjerne tilknyttet kunn­
-skapsutvikling og kapasitetsutvidelser basert på prosjek­
-ter/aktiviteter (uten eksplisitt leveranse) som i stor grad er
-definert av instituttet. Forvaltningsoppgavene er gjerne
-finansiert av direkte tilskudd over statsbudsjettet.
-
-FoU-utgifter
-25 000
-
-25 000
-
-20 000
-
-20 000
-
-15 000
-
-15 000
-
-10 000
-
-10 000
-
-5 000
-
-5 000
-
-0
-
-0
-1991 1993 1995 1997 1999 2001 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014*
-Næringslivet
-
-Universitets- og høgskolesektoren
-
-Instituttsektoren
-
-Figur 5.15 FoU-utgifter etter sektor for utførelse 1991–2014. Mill. kroner, faste priser.1
-1
-
-Tall for 2014 er foreløpige. Årlige tall fra 2003.
-Kilder: NIFU og Statistisk sentralbyrå.
-
-[Side 105]
-
-105
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Tabell 5.3 Forskningsinstitutter. Mill. kroner, 2014
-Driftsinntekt
-
-Bidragsinntekt
-
-Oppdragsinntekt
-
-1 096
-
-49 %
-
-51 %
-
-170
-
-30
-
-1 296
-
-990
-
-42 %
-
-58 %
-
-170
-
-43
-
-1 203
-
-Primærnæringsinstitutter
-
-1 141
-
-51 %
-
-49 %
-
-265
-
-356
-
-1 761
-
-Teknisk-industrielle institutter
-
-4 200
-
-22 %
-
-78 %
-
-320
-
-44
-
-4 564
-
-Sum
-
-7 427
-
-33 %
-
-64 %
-
-925
-
-473
-
-8 824
-
-Samfunnsvitenskapelige institutter
-Miljøinstitutter
-
-Basis- Forvaltnings­
-bevilgning
-oppgaver
-
-Totalt
-
-Kilde: Nifu.
-
-ningslinjer for statlig basisfinansiering av forsk­
-ningsinstitutter. Dette er institutter som mottar
-basisbevilgning fra Norges forskningsråd. Ved
-inngangen til 2015 var det 51 slike institutter.
-Dette inkluderer bl.a. seks enkeltforetak under
-SINTEF-konsernet i Trondheim og to under IRIS i
-Stavanger.
-Instituttene som faller inn under retningslin­
-jene for basisfinansiering hadde i 2014 en samlet
-omsetning nær 9 mrd. kroner. Tabell 5.3 viser inn­
-tektene etter instituttarena fordelt på de omtalte
-inntektsformene. Det fremgår av tabellen at de
-teknisk-industrielle instituttene er størst, og de
-har både høyest driftsinntekt og høyest samlet
-inntekt. De skiller seg også ut med å ha den klart
-største andelen av sine driftsinntekter fra
-oppdragsforskning.
-Resten av FoU-aktiviteten i instituttsektoren
-fant sted ved forskningsinstitutter som mottar
-basisfinansiering direkte fra departement, i
-
-hovedsak Havforskningsinstituttet og Forsvarets
-forskningsinstitutt, og ved andre FoU-utførende
-institusjoner.
-Tabell 5.4 inneholder en oversikt over disse og
-oppsplitting av deres inntekter i 2014. Andre insti­
-tusjoner med FoU inkluderer statlige etater, helse­
-foretak uten universitetssykehusfunksjoner og
-museer. Ved disse institusjonene vil FoU som
-regel ikke være hovedformålet ved virksomheten.
-Hvorfor støtter det offentlige instituttsektoren?
-At det offentlige har en rolle å spille innenfor
-forskning, er generelt akseptert, se omtalen foran i
-kapitlet. Hovedbegrunnelsen er at når en investe­
-ring i forskning er nedlagt, kan funn og resultater
-anvendes eller videreutvikles av andre uten at de
-samme grunnlagsinvesteringene må legges ned en
-gang til. Dette skiller forskning fra andre investerin­
-ger, der for eksempel bare foretaket som kjøper en
-
-Tabell 5.4 Andre forskningsinstitutter. Mill. kroner, 2014
-
-Totalt
-
-Basisbevilgning
-
-Forvaltningsoppgaver
-
-Bidrags­
-inntekter
-
-Øvrig
-oppdragsinntekt
-og annet
-
-SIFO
-
-39,9
-
-20,2
-
-6,4
-
-10,8
-
-2,6
-
-SIRUS
-
-49,9
-
-48,7
-
--
-
-0,3
-
-0,9
-
-STAMI
-
-132,2
-
-111,6
-
--
-
-14,1
-
-6,5
-
-Uni Research Helse
-
-93,1
-
--
-
-58
-
-14,3
-
-20,8
-
-Uni Research Miljø og Klima
-
-109,8
-
--
-
--
-
-58,8
-
-51,0
-
-1 110,9
-
--
-
-593,9
-
-223,1
-
-294,0
-
-NIFES
-
-156,5
-
--
-
-89,6
-
-65,5
-
-1,4
-
-FFI
-
-858,9
-
-198,1
-
--
-
-20,3
-
-640,5
-
-Uni Research
-
-86,5
-
--
-
--
-
-30,2
-
-56,3
-
-Samlet
-
-2 637,8
-
-378,5
-
-747,9
-
-437,3
-
-1 074,1
-
-Memo ordinære institutter
-
-8 824,2
-
-924,5
-
-472,7
-
-2 441,2
-
-4 985,7
-
-Havforsknings-instituttet
-
-Kilde: Nifu.
-
-[Side 106]
-
-106
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-maskin vil ha adgang til den. Forskning som skjer i
-et institutt vil ha et større potensial for gjenbruk og
-videreutvikling, forutsatt at instituttet har mange
-kunder og kan utføre faglig sterkt arbeid. Forsk­
-ningsinstituttene kan dermed ha en spesiell formid­
-lingsrolle mot sine kunder i forskningssystemet.
-Et særlig forhold knyttet til forskningsinstitut­
-ter er eksistensen av stordriftsfordeler. Den
-typiske enhetsinvesteringen kan være stor og
-større enn behovet i de fleste foretak, og vil ofte
-ikke ha annen anvendelse. Et laboratorium, en
-skipstank eller et kjernefysisk testanlegg vil være
-eksempler på dette. Når tilbudet først eksisterer,
-kan flere brukere hver kjøpe en andel som står i
-henhold til de behov de har. Samtidig vil grense­
-kostnaden ved bruk når den først er anskaffet
-være lav, slik at det er vanskelig å dekke samlede
-kostnader. Det samme vil gjelde der investeringen
-er i kunnskap istedenfor fysisk kapitalutstyr. Dette
-er særlig relevant i forskning, der spesifikk kunn­
-skap kan ta lang tid å bygge opp.
-At resultater og metoder fra forskning finner
-anvendelse eller videreutvikles på nye områder,
-omtales gjerne som opsjonsverdien av forsknings­
-kapasitet («lokal kapasitet»). I gjennomgangen av
-de nukleære forskningsreaktorene i Norge, la
-ekspertutvalget bl.a. vekt på at slike anlegg genere­
-rer kunnskap om mulige framtidige energikilder.24
-Myndighetene har videre en rekke spesifikke
-forskningsbehov, som gjerne betegnes forval­
-tingsforskning. Dette inkluderer behovet for at
-det er et miljø som kan gjennomføre den nødven­
-dige forskningen, f.eks. er det bare myndighetene
-som har interesse av å overvåke fiskestammer i
-Atlanterhavet eller sende forskningsskip til
-Antarktis. Organiseringen av dette i form av insti­
-tutter med tilskudd til forvaltningsforskning har få
-alternativer.
-24
-
-Rapport fra et ekspertutvalg (Norges forskningsråd 2008).
-
-Virkemidler overfor instituttsektoren
-Basisbevilgningen er i dag et resultat av Retnings­
-linjer for statlig basisfinansiering av forskningsinsti­
-tutter, fastsatt av Kunnskapsdepartementet i juli
-2014. Dette regelsettet var basert på en resultat­
-basert modell som ble innført fra 2009, men
-strammet opp og utviklet bl.a. som oppfølging av
-ulike evalueringer av forskningsinstituttene og av
-Norges forskningsråd.
-For å kvalifisere for inkludering under ret­
-ningslinjene er det krav om at et institutt skal ha
-minst 20 FoU-årsverk og en gitt andel oppdrags­
-forskning, en andel bidragsforskning og et
-omfang av publisering.25 Inkludering i systemet
-er altså ikke en rettighet, men skjer på grunnlag
-av en vurdering av resultater på disse områdene.
-Grunnlaget for beregning etter retningslinjene er
-basert på fire komponenter:
-– Publikasjonspoeng teller 30 pst. i finansierings­
-modellen
-– Avlagte doktorgrader teller 5 pst. i finansier­
-ingsmodellen
-– Nasjonale oppdragsinntekter teller 45 pst. i
-finansieringsmodellen
-– Internasjonale inntekter teller 20 pst. i finansi­
-eringsmodellen
-Fra og med innføringen av retningslinjene for
-basisfinansiering i 2014 har det vært en årlig gjen­
-nomgang av institutter som er innenfor ordnin­
-gen, for å vurdere om de fortsatt tilfredsstiller kra­
-vene for statlig basisfinansiering slik de er nedfelt
-i retningslinjene. Hvis et institutt over tid ikke til­
-fredsstiller kravene, skal Forskningsrådet og insti­
-tuttet starte en prosess som inkluderer drøftelser
-25
-
-Komponenter som har vært inkludert i tidligere regelsett,
-som inntekter fra Norges forskningsråd eller bistillinger i
-samarbeid med UoH-sektoren, er ikke lenger er inkludert.
-
-Tabell 5.5 Noen større endringer i instituttsektor de siste årene
-2013
-
-Telemarkforskning Notodden avviklet.
-
-2014
-
-Arbeidsforskningsinstituttet (AFI) og NOVA gikk inn i Høgskolen i Oslo og Akershus (HiOA).
-
-2015
-
-Uni Research innlemmet i basisfinansieringsordningen, Bjerknessenteret ut og over til UiB.
-
-2015
-
-Norut Alta og Norut Tromsø fusjonerte i juni 2015.
-
-2015
-
-Bioforsk, Skog og landskap og Norsk institutt for landbruksøkonomisk forskning slått
-sammen til et nytt statlig institutt, Norsk institutt for bioøkonomi (NIBIO).
-
-2015
-
-Polytec inngår som datterselskap til Uni research.
-
-2015
-
-Tel-tek vurderer sammenslåing med UiA.
-
-2016
-
-NIBR og SIFO går inn i HiOA.
-Instituttene CMR, Nansensenteret og Ui vurderer sammenslåing.
+Den foreløpige vurderingen fra gruppen som står for gjennomgangen av de teknisk-industrielle instituttene er at sektoren som sådan betjener sine kunder på en god måte, og at forskningsresultater og metoder gis spredning til andre foretak og forskere. Når evalueringen er ferdigstilt, bør den gi grunnlag for å peke på forskjeller mellom de enkelte instituttene. Det planlegges også en evaluering av de samfunnsvitenskapelige instituttene i 2016 og deretter av primærnæringsinstituttene. Evalueringen bør utformes slik at de kan gi godt grunnlag til å sammenligne på tvers av disse tre sektorene.
+
+*Instituttene i internasjonal konkurranse*
+
+Det største internasjonale forsknings- og innovasjonsprogrammer er i dag EUs Horisont 2020, der Norge er medlem. En gjennomgang av den norske EU-porteføljen viser at de største instituttene alle har vunnet fram i konkurransen om prosjekter fra EUs programmer. Det finnes eksempler på små institutter som har relativt mange EU-prosjekter, men det er de minste instituttene som dominerer blant de som har svært få, eller ingen, EU-prosjekter (Norges forskningsråd 2014).
+
+Av sektorene i Norge, se figur 5.15, har instituttsektoren den største deltakelsen i Horisont 2020 totalt og i underdelene for industrielt lederskap og samfunnsutfordringer. Sintef-konsernet er den største norske aktøren i Horisont 2020. Blant universitetene samsvarer ikke EU-deltakelsen med størrelsen, og Universitetet i Bergen har fått mer i EU-støtte enn både Universitetet i Oslo og NTNU.
+
+Internasjonalt går utviklingen i retning av færre og større enheter i instituttsektoren, se for eksempel omtale av de nordiske landene i Forskningsrådets instituttstrategi (Norges forskningsråd 2014). Det betyr sterkere konkurranse i det internasjonale forskningsmarkedet når norske forskningsinstitutter møter stadig større og mer effektive nordiske og europeiske konkurrenter.
+
+1.  **5.3.5 Kommisjonens vurderinger og anbefalinger**
+
+*Kunnskapsflyten mellom utdannings- og forskningssystemet og næringslivet er avgjørende for produktiviteten i økonomien. Den viktigste kanalen for kunnskapsflyt er kandidatene som bringer den globale kunnskapsfronten fra universitetene ut i virksomhetene. Forskningssamarbeid og kommersialisering av forskningsresultater ser også ut til å ha betydning spesielt for store bedrifter og høyteknologibedrifter. Det relativt lave nivået på kommersialisering av forskningsresultater fra UH-sektor og lite FoU-samarbeid mellom UH og næringsliv målt ved sampublisering, kan gi grunn til bekymring.*
+
+*Kommisjonen har merket seg at den store instituttsektoren i Norge tradisjonelt har vært sett på som en viktig kanal for kunnskapsoverføring mellom akademia og næringsliv. Kommisjonen ønsker å problematisere dette synet, både fordi den vitenskapelige produksjonen i instituttsektoren er betydelig lavere enn i UH-sektor og fordi instituttsektor i liten grad bidrar til kunnskapsoverføring gjennom utdanningskanalen. Spesielt mener kommisjonen det er uheldig i de tilfellene institutter har lite samarbeid med universitetene og mener forholdet mellom universitetene og instituttene bør vurderes. Kommisjonen støtter konsolideringen som pågår i instituttsektoren.*
+
+*Instituttsektoren har blitt mindre over de siste 15–20 årene, og utgjør nå bare drøyt 20 pst. av norsk forskning. Endringene i forvalting av basistilskuddene de siste årene, og særlig etter 2014, har bidratt til flere sammenslåinger og ny dynamikk blant instituttene.*
+
+*Konkurranseaspektene på området er vanskelige, for det vil oppstå konkurranseflater der støttemottakere og ikke-støttemottakere byr på samme prosjekt, eller ved at mottakere med ulik støtteandel er tilbydere i samme sammenheng. Det innebærer at konkurransevirkinger av støtten må følges og vurderes. Dette bør skje som et element i de årlige gjennomgangene av instituttene som faller inn under regelverket for basistilskudd. Det er ikke et mål å videreføre eller bygge opp offentlig finansierte tilbud der næringslivet vil kunne utvikle et godt tilbud.*
+
+*Indikatoren for publisering og betalingsviljen for instituttforskning spriker. For forskningsinstitutter som først og fremst skal gjøre seg nyttige for sine kunder og bidra til at funn og resultater tas i bruk, bør publisering ha som formål å speile kvaliteten, mens formidling uttrykkes gjennom faktisk bruk og kundenes betalingsvilje.*
+
+*Det er forskningstjenester fra de større instituttene som har høy betalingsvilje blant kundene. I den fortsatte utviklingen av instituttsektor, må det vektlegges at særlig større institutter ser ut til å levere det produktet kundene ønsker. Det betyr både at vekst, organisk eller gjennom sammenslåinger vil være viktig, og at områder der det ikke synes å være muligheter for vekst bør reduseres. De eksisterende større forskningsinstituttene har gjennomgående hevet seg godt i den internasjonale konkurransen om EU-midler, og flere institutter som er så store og faglig sterke bør utvikles for framtiden. Basisfinansieringen bør bidra til dette.*
+
+*Kommisjonen vil bemerke at de pågående evalueringene bør vektlegge å få fram kriterier slik at forskningsinvesteringene kan vurderes på tvers av de fire tema-arenaene for institutter, og ikke bare innen gruppene. Evalueringene må også anvendes aktivt til å forbedre strukturen i innen arenaene og på tvers av arenaer, med særlig vekt på effektene på brukerne av forskningsinstitutter. I oppfølgingen bør det også arbeides med å besvare indirekte spørsmål fra evalueringen, særlig om de positive virkningene den finner kan forsterkes.*
+
+*Fri etableringsrett og åpen adgang til utenlandske forskningsinstitutter bidrar til at norske foretak får dekket sin etterspørsel etter slike tjenester. Begge deler bidrar til konkurranse i instituttsektoren, og følgelig til mer produktive institutter. Kommisjonen vil understreke at nye instituttene, som også kan få tilgang til offentlig støtte i konkurranse med de eksisterende instituttene, og en åpen tilgang til utenlandske tilbud vil bidra til å styrke norsk næringsliv.*
+
+*Teknologifagenes svake plass i UH-sektoren i Norge sammenlignet med andre land skyldes ikke bare instituttsektorens dominans innenfor teknologiforskningen, men også en svakhet i finansieringssystemet for universiteter og høyskoler. Kommisjonen er kritisk til at regjeringen har valgt ikke å følge opp anbefalingen fra Hægelandgruppen om nye finansieringskategorier for de ulike fagene innenfor høyere utdanning. Dette ville bedret finansieringen av teknologifagene, og gitt UH-sektoren økte insentiver til å tilby slik utdanning.*
+
+*Mangel på økonomiske insentiver i UH-sektoren er etter kommisjonens vurdering også en barriere mot at UH-sektorens forskningsresultater omsettes til høyproduktivt næringsliv. At satsingen på kommersialisering de siste 10 årene ikke har gitt nevneverdige resultater, må ses i lys av at dette arbeidet har foregått motstrøms i en periode der UH-sektoren har fått økonomiske insentiver til å produsere studiepoeng og vitenskapelige publikasjoner. Kommisjonen støtter regjeringens forslag om å innføre slike insentiver i finansieringssystemet, men ikke nødvendigvis måten det gjøres på gjennom formelbasert premiering av oppdrags- og bidragsinntekter. Slike inntekter er ikke nødvendigvis et godt mål på kunnskapsflyten fra UH til næringslivet, og premiering av disse inntektene kan få uintenderte konsekvenser som bidrar til å viske ut en samfunnsøkonomisk lønnsom arbeidsdeling mellom UH og næringsliv. Kommisjonen viser til systemet i Storbritannia med direkte målinger av forskningens betydning for bl.a. næringsliv. Dette gjøres gjennom fagfellevurdering av forskningens dokumenterte effekter i såkalte «impact cases».*
+
+1.  **Innovasjon og næringsdynamikk**
+
+    1.  **Bakgrunn**
+
+Entreprenørskap og innovasjon i næringslivet er viktig for å oppnå omstilling, vekst og produktivitet. Som beskrevet i kommisjonens første rapport innebærer innovasjon å etablere noe nytt og å bringe det til markedet. FoU er en viktig kilde til innovasjon i næringslivet, men bare en begrenset andel av næringslivets innovasjoner er basert på forskning. Innovasjon avhenger av tilgang til ideer og et miljø av kvalifiserte medarbeidere som kan relatere en ide til nye eller forbedrede produkter og prosesser. Det handler også om tilgang til produksjonsressurser, finansiering, markeder og rammebetingelser som skattesystem, offentlige institusjoner mv.
+
+Ved overgangen fra en oljeøkonomi til en kunnskapsøkonomi må økonomien omstilles gjennom innovasjon og næringsdynamikk. Næringsdynamikk er prosessen der ressurser flyttes mellom bedrifter og næringer, slik at lite produktive virksomheter legges ned og produktive virksomheter kan vokse. For å få til dette, må det være gode rammebetingelser for innovasjonsspredning og omstilling, tilstrekkelig oppstart av nye selskaper, videreutvikling av eksisterende selskaper og nedleggelse av lite produktive selskaper.
+
+Som følge av globalisering, raske teknologiskift og økt konkurranse har eierskapet internasjonalt blitt mer differensiert, mens eirskapsmangfoldet i Norge fortsatt er vesentlig mer begrenset. Dette skyldes bl.a. det store statlige eierskapet (se kapittel 14 i første rapport), men også at pensjonssystemet i større grad er basert på offentlige løpende skattefinansierte ordninger, enn på fondsbaserte ordninger, slik de har i mange andre land. Begrenset eierskapsmangfold kan påvirke næringslivets evne til innovasjon, globalisering og omstilling over tid.
+
+I første rapport skriver kommisjon at det offentlige har en viktig rolle for innovasjon og entreprenørskap gjennom å sikre effektive rammebetingelser og gjennom spesifikke ordninger for støtte til FoU, innovasjon og entreprenørskap. I dette avsnittet går kommisjonen nærmere inn på rammebetingelser, nyetablering og nedleggelse, samt risikokapital og skattesystemets rolle for innovasjon og nyetablering.
+
+1.  **5.4.2 Rammebetingelser for innovasjonsspredning og omstilling**
+
+Innovasjonsinnsatsen og omfanget av nyetableringer har vært relativt lavt i Norge de senere årene. Den gode økonomiske situasjonen kan være én av forklaringene på dette. Med mindre drahjelp fra utbyggingen av petroleumssektoren og petroleumsinntektene framover blir en høyere innovasjonstakt viktig. Ifølge en modellbasert analyse av Lentz og Mortensen (2008), basert på danske data, forklarer seleksjon av bedrifter i markedet og forflytningen av arbeidskraft fra mindre til mer produktive bedrifter over halvparten av produktivitetsveksten. Lignende funn for Norge er presentert i utvalgets første rapport (NOU 2015: 1).
+
+Rask innovasjonsspredning er viktig for produktivitetsutviklingen, og dette skjer ved at teknologi og løsninger i de mest innovative bedriftene gjøres tilgjengelig for andre bedrifter. Ifølge OECD (2015a) er en sentral del av fallet i produktivitetsveksten i Europa det siste tiåret forårsaket av en tregere spredning av innovasjoner. Tiltak for å øke hastigheten i innovasjonsspredningen fremheves derfor som et viktig grep for økt produktivitet. Sentrale forhold OECD peker på er særlig makroøkonomisk stabilitet og sterk konkurranse. Behov for reformer for mer konkurranse i tjenestesektoren, konkurslovgivning som gir mulighet til å feile og en høyere arbeidskraftmobilitet trekkes også fram.
+
+Figur 5.19 viser hvordan arbeidskraftproduktiviteten har utviklet seg i globalt «ledende» og «ikke-ledende» selskaper, der de ledende er de hundre mest produktive selskapene i henholdsvis industrien og tjenestesektoren. De mest produktive har hatt en langt sterkere produktivitetsutvikling enn de ikke-ledende, særlig i tjenestesektoren. Mer internasjonal konkurranse i tjenestesektoren, som gjennomgående er mer skjermet enn industrien, må antas å kunne bidra til å øke produktivitetsveksten. Den svake produktivitetsutviklingen i tjenestesektoren må også ses i sammenheng med at deler av denne er sterkt regulert i mange land.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Utviklingen i arbeidskraftproduktivitet i ledende og ikke-ledende selskaper. 2001–2009. Indeks 2001=100
+
+<sup>1</sup> Alle selskaper er ikke summen av ledende/ikke-ledende.
+
+OECD (2015a).
+
+Global tilknytning og eksperimentering med nye ideer pekes på av OECD som viktige faktorer for en effektiv spredning av innovasjoner. Gjennom adopsjon av ledende teknologi kan bedrifter bli mer produktive uten selv å være de som utvikler den nye teknologien. Som et lite land kan Norge kun være innovasjonsledende i noen få næringer eller nisjer, og for å sikre produktivitetsutviklingen må bedriftene ha insentiv og være i stand til å adoptere nye løsninger. Som omtalt i 5.3 er høyt kunnskapsnivå i bedriftene en forutsetning for adopsjon, og kunnskapsflyten mellom utdannings- og forskningssystemet og næringslivet er dermed avgjørende for produktiviteten.
+
+Direkteinvesteringer i form av utenlandsk eierskap er dokumentert å ha positive virkninger på produktivitet. Skatteutvalget (NOU 2014: 13) anbefalte en lavere selskapsskatt for bl.a. å tiltrekke utenlandskeide selskaper til Norge. Sjokk i økonomien kan medføre store endringer og krevende omstillinger, men samtidig også økt innovasjon og innovasjonsspredning. Ekholm m.fl. (2012) har analysert virkninger av en kraftig styrking av valutakursen, og funnet at det særlig er de store selskapene i eksportrettede næringer, som har økt produktiviteten. Ettersom sjokk kan ha positive effekter bør det ikke nødvendigvis rettes avhjelpende tiltak mot næringer der sjokk forekommer.
+
+Det foregår en svært rask teknologisk utvikling, bl.a. innenfor digital økonomi. Flere av de nye teknologiene vil kunne få stor betydning for norsk næringsliv og organiseringen av produksjon og arbeid. Næringslivet er i stadig større grad nødt til å være oppdatert og ta i bruk slik teknologi for å kunne være konkurransedyktig i globale markeder. Et høyteknologisk og digitalt ledende næringsliv skapes ved å ha god tilgang på høykvalifisert arbeidskraft, sterk konkurranse og åpenhet mot internasjonal påvirkning. Det er godt tilrettelagt for digitale løsninger i Norge. I en undersøkelse som måler hvor digitalisert et land er, kommer Norge helt på topp (El-Darwiche m.fl. 2012). Sintef (2015) har i en rapport beskrevet noen teknologiske trender de tror blir viktige for Norge fremover og effekter dette vil ha på norsk næringsliv. De fremhever de norske mulighetene ved de teknologiske endringene, bl.a. som følge av en relativt god digital infrastruktur, høy grad av fleksibilitet og et kompetansebasert næringsliv. Samtidig kan det være grunn til å være bekymret for hvor godt forberedt norsk næringsliv er på de teknologiske endringene. I Teknas teknologibarometer kommer Norge dårligst ut på teknologisk nivå og teknisk kompetanse i en sammenligning med seks av våre naboland (Tekna 2015).
+
+En rask teknologisk utvikling krever en godt utdannet arbeidsstyrke for å være i stand til å ta i bruk den nye teknologien og utvikle nye produkter og tjenester. Samtidig kan en godt utdannet arbeidsstyrke føre til en raskere teknologisk utvikling, slik Acemoglu (1998) argumenter. Ny teknologi vil skape økt etterspørsel etter arbeidskraft med høy kompetanse. Tilgang på denne typen arbeidskraft forsterker effektene av investeringer i ny teknologi og skaper en synergieffekt, der høykompetent arbeidskraft og teknologisk utvikling samvirker for økt produktivitetsvekst. Kompetanse vil derfor bli særlig viktig for å dra nytte av den teknologiske utviklingen, se kapittel 6.
+
+Det kan likevel være store forskjeller mellom næringer og mellom bedrifter innenfor hver næring i hvor forberedt de er på å ta i bruk nye teknologier og løsninger. I en rapport fra McKinsey er dette illustrert med eksempler fra USA (McKinsey Global Institute 2015). Rapporten finner at kun 18 pst. av det amerikanske digitaliseringspotensialet er tatt ut. Selv om dette kan se noe annerledes ut for Norge, må det forventes at potensialet er stort også her. McKinsey anbefaler aktører i næringslivet å ta mer hensyn til forbrukerengasjement, bruke nye innovasjonsmodeller, f.eks. partnerskap på tvers av sektorer, og å skaffe flere forskjellige inntektsstrømmer, for å redusere risikoen for disrupsjon av nye konkurrenter.
+
+Ny teknologi kan medføre disruptiv konkurranse. Det vil si at markeder raskt endres og nye aktører med ny teknologi oppstår. En slik rask omlegging kan f.eks. komme som følge av sensorteknologi, roboter eller nye digitale løsninger. Eksempler er kamerabransjen, der utbredelsen av smarttelefoner med gode kameraer gjorde det vanskelig for tradisjonelle aktører å overleve, bokmarkedet, der både internetthandel og e-bøker gjør konkurransen blant bokhandlere hardere, og transportsektoren, der utviklingen av førerløse biler og droner vil kunne få store konsekvenser for tradisjonelle transport- og fraktselskaper. Slik distruptiv konkurranse vil kunne bidra til økt produktivitet, både direkte gjennom at den nye teknologien er mer effektiv og ved at den styrkede konkurransen øker produktiviteten hos de gjenværende aktørene. Samtidig er det en fare for at noen teknologier kan føre til at «vinneren tar alt», slik at det oppstår store monopoler nasjonalt eller globalt. Dette vil særlig kunne være tilfellet dersom det er «nettverkseffekter» ved produktet, som vil si at kvaliteten på produktet øker når flere tar det i bruk. Eksempler på dette er selskaper som Facebook, Google og Finn.no.
+
+«Delingsøkonomi» er også en del av den potensielt disruptive teknologiske utviklingen, og nye forretningsmodeller skapes som følge av fenomenet. Delingsøkonomi kjennetegnes gjerne ved at mobilbaserte applikasjoner gjør det enklere, billigere og raskere for tilbydere og kunder å finne hverandre. Dette blir også omtalt som formidlingsøkonomi eller plattformsøkonomi, ettersom det er formidlingen eller plattformen, og ikke delingen, som særlig skiller disse tjenestene fra andre tjenester.
+
+De applikasjonsbaserte tjenestene kan bidra til økt innovasjon i tjenestenæringene. Utviklingen regnes som en del av delingsøkonomien, selv om mange av tjenestene er priset. Eksempler på dette er Uber og AirBnb, der førstnevnte er en tjeneste for bestilling av transport i privatbiler, mens sistnevnte er en tjeneste for å formidle overnatting i leiligheter. Det eksisterer også norske selskaper, for eksempel Nabobil, som er en tjeneste for bilutleie. Flere av disse tjenestene gir en bedre ressursutnyttelse ved å lage markeder for bruk av private eiendeler, som privatbiler, leiligheter og mindre apparater.
+
+De applikasjonsbaserte tjenestene har ofte virkninger for andre aktører i næringen, f.eks. ved at priser på hotellovernattinger reduseres (Zervas m.fl. 2015) gjennom den økte konkurransen. Dermed gir disse tjenestene gevinster også for forbrukere som ikke selv benytter de applikasjonsbaserte tjenestene. For å unngå konkurransevridninger, bør de nye tjenestene møte samme vilkår som andre tjenester, men det kan være nødvendig å tilpasse vilkårene for å favne flere typer tjenester. Lovverket er i liten grad tilpasset de applikasjonsbaserte tjenestene, og medfører at flere av dem er i strid med gjeldende lover (Konkurransetilsynet 2015). Noe av aktiviteten kan være direkte ulovlig, f.eks. kan Uber-sjåfører i noen tilfeller bryte yrkestransportloven.[^33] I tillegg, dersom inntekten fra denne typen virksomhet blir stor nok, vil den være skattepliktig, og det vil dermed være et lovbrudd om den ikke rapporteres til skattemyndighetene.
+
+Med den raske teknologiske utviklingen og det økende omfanget av applikasjonsbaserte tjenester, er det vanskelig å ha et tilpasset lovverk på ethvert tidspunkt. Det kan imidlertid innrettes mer formålstjenlig enn i dag. Når tjenestenæringer blir en stadig større andel av økonomien, er det viktig å sikre produktivitetsvekst i disse næringene. Å hindre innovative aktører adgang til markeder begrenser muligheten for produktivitetsvekst. Den videre utviklingen er vanskelig å spå, og det kan derfor være fordeler forbundet med å ha et lovverk som kan omfavne et vidt spekter av applikasjonsbaserte tjenester, fremfor spesielle regler for hver enkelt næring.
+
+Skattereglene bør være de samme for leverandører av de nye applikasjonsbaserte tjenestene som for andre aktører, selv om skatteinnkrevingen kan være krevende for flere av disse tjenestene. Det er risiko for at en del aktivitet vil foregå i den skjulte økonomien. Virksomheten i disse tjenestene foregår ofte ved at enkeltpersoner knyttes til hverandre gjennom en applikasjon på mobiltelefonen, og dette gjør det vanskelig å føre kontroll over aktiviteten. Å lage avtaler med selskapene som har applikasjonen, der det settes krav om utlevering av informasjon for kontroll- og skatteformål for å kunne operere i Norge, kan være en mulighet. Dersom disse aktørene ikke skattlegges på linje med andre vil det gi tapte inntekter for stat og kommune og urimelige konkurranseulemper for andre aktører.
+
+Virksom konkurranse bidrar til at de minst lønnsomme bedriftene blir lagt ned og de mer lønnsomme forblir. Svak konkurranse kan føre til at ressurser blir «låst inne» i en bedrift eller næring, selv om de kunne vært mer produktive andre steder. Dette reduserer produktivitetsveksten. Hovedelementene i norsk konkurranselovgivning er beskrevet i kapittel 10 i kommisjonens første rapport. Et viktig prinsipp er at konkurranselovgivningen skal være generell og ikke inneholde for mange sektorspesifikke unntak eller tilpasninger i lovverket. Dette bidrar til likebehandling og effektiv konkurranse.
+
+Ordninger der spesielle rettigheter deles ut, for eksempel løyver eller kvoter, medfører ofte at etablering og tilbud begrenses. Bedrifter som er etablert i næringen beskyttes, mens potensielle nye bedrifter hindres tilgang. Det kan føre til høyere priser for forbrukere og bidra til at næringen blir mindre enn den ville vært ved fri etablering, samt at det blir færre arbeidsplasser i næringen enn hva produktivitetsnivået skulle tilsi. Dette kan også bety at organiseringen av næringen ikke blir hensiktsmessig, slik at innovasjon og forflytning av arbeidskraft både til og fra næringen hindres.
+
+Som beskrevet i første rapport fører unntak fra konkurranseloven, bl.a. unntak for samarbeid mv. innen landbruk og fiske, til svekkelse av konkurransen i disse næringene. Mer konkurranse vil styrke insentivene til produktivitetsforbedringer. Landbrukssektoren mottar betydelig statsstøtte og er beskyttet gjennom importvern. Reguleringen av disse næringene er utformet etter mange hensyn, men det er like fullt viktig å sørge for at tiltakene er effektive i å nå målene. Ved overgangen til et mer kunnskapsintensivt næringsliv er det nødvendig at ressurser flyttes fra næringer med lav produktivitet til nye næringer, og unntak fra konkurranseregler, næringsrettede subsidier og importvern kan hindre dette. Konkurransetilsynet har trukket fram importvernet som hovedårsaken til den utilstrekkelige konkurransen i dagligvaremarkedet. Skjermingen mot utenlandske aktører kan også være en viktig årsak til den svake produktivitetsutviklingen i næringsmiddelindustrien, som målt ved antall sysselsatte utgjør om lag 20 pst. av norsk industri.
+
+Det offentlige driver virksomhet i konkurranse med det private. Der dette er tilfellet, kan det offentlige ha konkurransefordeler, bl.a. gjennom kryssubsidier og ingen skatteplikt. Dette gjør at konkurransen ikke foregår på like vilkår, og kan skape etableringshindringer og hindre vekstmuligheter for mer produktive aktører. Dermed kan også ressurser låses inne i virksomheter med lav produktivitet. Utskillingsplikt for offentlig økonomisk aktivitet kan forhindre dette, og gjøre konkurransen mer reell, se omtale i kapittel 7.6.5.
+
+1.  **5.4.3 Nyetablering og vekstbedrifter**
+
+Hvis eksisterende virksomheter i et marked ikke står ovenfor reell konkurranse, også fra nyetableringer, vil insentivene til effektiv drift være svake. Nye bedrifter kan bidra til å styrke konkurransen og utvikle nye innovative konsepter, og dermed øke produktiviteten. Nye bedrifter bidrar også til sysselsettingen, men det må tas høyde for at mange av de nye bedriftene legges ned igjen etter få år.
+
+En god økonomisk utvikling de siste to tiårene kan ha bidratt til å redusere antallet konkurser og nedleggelser og dermed også etablering av nye bedrifter. Mangel på ledig arbeidskraft kan videre ha begrenset nyetableringene i norsk næringsliv. I en situasjon der økonomien må omstille seg fra en oljeøkonomi til en kunnskapsøkonomi må oppstartsandelen forventes å øke. Tiltak som hindrer en slik omstilling kan svekke produktivitetsveksten. Som omtalt i kapittel 10 i første rapport kan offentlige reguleringer gjøre det kostbart og vanskelig å etablere nye virksomheter.
+
+Figur 5.20 viser antall ansatte i selskap med begrenset ansvar som ble opprettet i henholdsvis 2006 og 2012, som andel av antall ansatte samlet i denne gruppen selskaper. Norge hadde i 2006 en noe lavere andel nyoppstartede målt på denne måten enn land det er naturlig å sammenligne seg med. Andelen var i 2012 om lag på linje med gjennomsnittet, bl.a. som følge av et betydelig fall i antall nye selskaper i mange land.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Nye aksjeselskaper med ansatte som andel av aksjeselskaper med ansatte. Prosent. 2006 og 2012
+
+OECD (2015d).
+
+Nyetablerte bedrifter forsvinner ofte få år etter oppstart. Et annet mål på hvordan næringsdynamikken fungerer er å se på betydningen av vekstbedrifter, her definert som bedrifter med over 10 pst. vekst i antall ansatte over en treårsperiode. Figur 5.21 viser at Norge har lav gjennomsnittlig sysselsetting i vekstbedriftene. Dette kan i noen grad forklares av Norges spesielle næringssammensetning, som kan gjøre at kapitalandelen er særlig høy i enkelte vekstbedrifter. Samtidig kan en lav andel av arbeidskraften i bedrifter som vokser i antall ansatte tyde på at arbeidskraften er lite mobil. Det har blitt trukket fram at Norge har få oppstartselskaper som blir store. Sverige har per i dag flere såkalte «enhjørninger», dvs. oppstartsselskaper med en verdi over 1 mrd. USD.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Gjennomsnittlig sysselsetting i vekstbedrifter. Antall ansatte. 2013
+
+OECD (2015d).
+
+En stor del av nyetablerte virksomheter er selvstendig næringsdrivende. Figur 5.22 viser selvstendig næringsdrivende som andel av sysselsettingen. Norge ligger langt lavere enn de fleste andre land. Årsakene til dette kan bl.a. være forskjeller i konkursregler for forskjellige organisasjonsformer, se omtale i 5.4.4.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Selvstendig næringsdrivende som andel av sysselsettingen. Prosent. 2005 og 2013
+
+OECD (2015d).
+
+I rapporten «The Nordic Growth Entrepreneurship Review» (NGER, 2012) er rammevilkårene for entreprenørskap i de nordiske landene gjennomgått. Norge kommer bak de andre nordiske landene, og når det sammenlignes med resten av OECD kommer Norge på trettendeplass. Norge skårer lavt på FoU-aktivitet i bedriftene og antall patenter. I rapporten pekes det på at offentlige tiltak for innovasjon og oppstart i stor grad er rettet mot utkantområder, mens entreprenøraktivitet er konsentrert i bynære områder. Rapporten gir råd om å forbedre rammebetingelsene for entreprenørskap, spesielt for å styrke små bedrifters evne til vekst.
+
+En del offentlige tiltak rettes mot små bedrifter. Dette kan styrke insentivene til å starte bedrift, og i så måte bidra til næringsdynamikken. Et problem er likevel at bedriftene kan få insentiver til å forbli små. Dersom tiltakene i stor grad er rettet kun mot små bedrifter, vil bedriften miste tiltakene når den vokser. Flere av Innovasjon Norges tiltak er primært rettet mot oppstartsfasen og små eller mellomstore bedrifter. For eksempel fordrer ordningen for forsknings- og utviklingskontrakter at søkerbedriften har under 250 ansatte. Dette kan hemme insentivene for de produktive bedriftene til å vokse.
+
+Ifølge OECD (2014c) ligger forholdene relativt godt til rette for nyskaping og entreprenørskap i Norge. Regulatoriske etableringshindre er lavere enn i de fleste land. Samtidig er situasjonen i jobbmarkedet viktig for entreprenørskap, ifølge OECD. Lav arbeidsledighet og et omfattende sosialt sikkerhetsnett reduserer risikoen ved å starte egen bedrift. Røed og Skogstrøm (2014) finner at oppsigelse som følge av konkurs, øker tilbøyeligheten til entreprenørskap betraktelig, både for menn og kvinner, og mer enn tidligere forskningsresultater tyder på. Andre studier finner også at arbeidsledighet som rammer den enkelte øker sannsynligheten for å starte selv, mens en generell høy ledighet i arbeidsmarkeder reduserer entreprenørskap (Berglann m.fl. 2010). I sistnevnte artikkel pekes det også på at de viktigste faktorene for beslutningen om å bli en entreprenør er yrkeskvalifikasjoner, familieressurser, kjønn og arbeidsmiljø.
+
+I en spørreundersøkelse om entreprenørskap i en rekke land (Bosma m.fl. 2011) kommer Norge ut på topp når det gjelder respondentenes oppfatninger av mulighetene til å starte opp som entreprenør, men svært langt nede når det gjelder oppfatningen om egne evner til å starte som entreprenør. En av hovedanbefalingene i OECD landrapport om norsk økonomi i 2014 var å legge til rette for økt entreprenørskap ved å satse mer på realfagsutdanninger og gi studenter entreprenørnyttige ferdigheter, som risikovurdering, personalledelse, prosjektplanlegging og finans (OECD 2014c).
+
+Interessen for å starte selskaper har økt de siste årene, og antallet som har søkt oppstartstilskudd fra Innovasjon Norge har økt. Skogstrøm (2012) finner at andelen entreprenører i befolkningen er høyest blant personer med høy produktivitet, men lav utdanning. En forklaring kan være at mange med gode evner velger å avbryte utdanningen fordi de mener at skolesystemet ikke verdsetter ferdighetene deres, og i stedet velger de å starte egne bedrifter. Dersom de som faller fra i utdanningssystemet kan skape sine egne arbeidsplasser, vil dette bedre utnyttelsen av arbeidskraften, og ferdigheter til å starte bedrifter bør derfor være en del av et utdanningsløp.
+
+1.  **5.4.4 Konkurs og nedleggelse**
+
+Norsk økonomi står overfor store omstillinger framover. Samtidig som nye bedrifter vil komme til, vil bedrifter bli lagt ned. Det vil ofte være slik at nye virksomheter enten bør vokse raskt eller legges ned slik at de ikke binder opp ressurser. Virksom konkurranse vil sørge for at lavproduktive bedrifter selekteres ut og høyproduktive bedrifter kan vokse.
+
+Lave renter de siste årene kan ha bidratt til å redusere næringsdynamikken i mange land, ved økt omfang av såkalte «zombie»-selskaper (OECD 2015d). Dette er selskaper som til tross for lav lønnsomhet og produktivitet ikke blir tvunget til å legge ned. For bankene kan det være bedre å skjule de potensielle tapene på balansen ved ikke å presse låntakerne til å betale renter og avdrag, mens andre kreditorer kan være redde for ikke å få noe igjen dersom man presser en kunde til å legge ned i et svakt marked. Det er vanskelig å vurdere hvor viktige slike effekter er for produktivitetsutviklingen, men for Storbritannina har den britiske sentralbanken anslått slike faktorer til å forklare 20–30 pst. av fallet i produktivitetsveksten etter finanskrisen (Bank of England 2014). Dette baseres delvis på en forskningsartikkel av Barnett m.fl. (2014), som ser på hvordan utviklingen i produktiviteten ville vært om utviklingen i selskapsnedleggelse etter finanskrisen hadde vært som på 1990-tallet.
+
+Figur 6.20 viser andelen av aksjeselskaper som ble lagt ned i 2011 og 2012 for en del land. Norge har relativt høy andel nedleggelser målt på denne måten. Nedleggelser påvirkes sterkt av konjunktursituasjonen, men et høyt antall nedleggelser kan sammen med høyt antall etableringer være en indikasjon på at næringsdynamikken er god. Det norske regelverket, bl.a. konkurslovgivningen, kan være en av årsakene til det relativt høye antallet nedleggelser.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Nedleggelser av aksjeselskaper med ansatte per år som andel av aksjeselskaper med ansatte. Prosent. 2011 og 2012
+
+OECD (2015d).
+
+Det var i alt 4 564 konkurser i Norge i 2013 (Statistisk sentralbyrå 2015a), mens det var 48 094 nedleggelser (Statistisk sentralbyrå 2015b). Det betyr at under 10 pst. av alle avviklinger av selskaper i Norge som følge av en konkurs. Norsk konkurslovverk kommer relativt godt ut i internasjonale sammenligninger, og Norge kommer også godt ut når det gjelder den tiden det tar å legge ned en bedrift (NGER 2012). For at nedleggelse skal foregå effektivt, er det viktig at offentlige støttetiltak ikke rettes direkte mot en enkelt næring eller bedrift. Den pågående omstillingen fra deler av petroleumssektoren er et eksempel der særtiltak kan hindre næringsdynamikk og samfunnsøkonomisk god bruk av ressursene. Samtidig kan staten lette overgangen for arbeidstakerne gjennom arbeidsmarkedstiltak og gode vilkår for vekst i øvrig næringsliv. Norsk næringspolitikk er de siste 30–40 årene endret fra relativt stor grad av støtte til enkeltnæringer gjennom særtiltak til mer generelle virkemidler og større nøytralitet, som har gitt en mer effektiv bruk av ressursene. Norges forpliktelser i henhold til EØS-avtalen har vært et viktig ledd i denne utviklingen.
+
+Ved avvikling av selskaper gjennom konkurs er det en avveining mellom debitors (låntager) og kreditors (utlåner) interesser. Sterke rettigheter for debitor ved avvikling av aksjeselskaper gjør at risikoen ved å starte slike selskaper er lav og gjør det dermed lettere å starte opp. At ansvaret er begrenset betyr at kreditor ikke har krav på annet enn de verdiene som er i selskapet. Ved en ev. konkurs blir da ikke eiernes personlige formue trukket inn i oppgjøret. Kreditor vil ha interesse av å sikre sine investeringer best mulig, og dersom vernet av kreditor blir for svakt, vil de kunne være mindre villige til å låne ut midler. Dette vil hindre nyetableringer og vekst i etablerte bedrifter som trenger kapital. Derfor må de to hensynene veies opp mot hverandre. Når debitorhensynet er sterkt, kan dette føre til et større rentepåslag i markedet enn hva som ville vært tilfellet når kreditorhensynet er tillagt mer vekt (Hart 2006). Ofte vil vurderingen av risiko være vanskelig for kreditor, bl.a. pga. asymmetrisk informasjon om debitors tilbakebetalingsevne/-vilje. En mulig løsning på dette er å la debitor selv velge en mer kreditorvennlig konkursavtale mot lavere renter (Hart 2006). Dermed kan bedriftene velge hvilken løsning som passer best for deres risikostruktur. Behovet for dette vil avhenge av tilgangen på kapital, og denne ser ut til å være god i Norge, se omtale under 5.4.5.
+
+I den nyeste «Doing Business»-rapporten til Verdensbanken (World Bank Group 2015) blir Norge rangert på en åttendeplass blant verdens land for løsning av insolvens (økonomisk underbalanse og problemer med å betale). Norge har en særlig høy skår på tidsbruk og kostnad sammenlignet med andre land, mens skåren er lavest for behandlingen av omorganisering ved insolvens, som kan tilskrives måten uenighet blant kreditorer behandles på i norsk konkurslovgivning. Mulige forbedringer Verdensbanken peker på kan være å behandle kreditorene mer likt og sikre at kreditorer ved uenighet får minst like mye som de ville fått ved avvikling av selskapet.
+
+I tillegg til konkursreglene for selskaper er det egne regler for selskaper med personlig ansvar (enkeltmannsforetak, ansvarlige selskap og delt ansvar). For disse selskapsformene er eier(ne) personlig ansvarlige og vil kunne gå personlig konkurs. Regelverket for personlig konkurs i Norge vurderes som strengt i internasjonal sammenheng. Det ser også ut til å være en sammenheng mellom konkursregelverket for personer og for selskaper, der land med strengt regelverk for personer oftere har et mildere regelverk for selskapskonkurs (Norge og Sverige), mens det motsatte gjelder andre land (USA og Canada). Dette kan påvirke hvilken selskapsform som velges, og er en mulig forklaring på den lave andelen selvstendig næringsdrivende i Norge.
+
+Forhold for nedleggelse av selskaper og nivået på oppstarter henger sammen. Det ser ut til å være mer entreprenørskap i land med entreprenørvennlig konkurslovgivning enn i andre land (Lee m.fl. 2010). Et lovverk som gjør det lite risikofullt å gå konkurs gjør det også mindre risikofullt å starte selskap. Det ser også ut til at reduserte barrierer for feiling tiltrekker bedre, og ikke bare flere entreprenører (Ebhart m.fl. 2014).
+
+Når kunnskap forsvinner ved konkurs, kan den samfunnsøkonomiske kostnaden ved nedleggelse være betydelig. Dersom kunnskapen i stedet går til andre selskaper og spres ved at kunnskapen blir tilgjengelig, kan nedleggelse være en viktig faktor for en bedre innovasjonsspredning og produktivitetsvekst. Hoetker og Agarwal (2007) finner ved et studium av teknologisektoren i USA at det er forskjeller i hvordan innovasjon spres etter et selskap legges ned. De bruker patentsiteringer som et mål på innovasjonsspredning. I hovedsak svekker avviklingen av et selskap innovasjonsspredningen i næringen, men patentene til selskapet siteres også etter nedleggelsen, selv om det skjer i mindre grad enn tidligere. De peker på at offentlige støtteordninger til selskaper i særlig innovative næringer bør tas hensyn til kunnskapen som er blitt til i selskapet også etter at selskapet har blitt avviklet, og at det offentlige kan sette krav om at denne kunnskapen skal være åpent tilgjengelig dersom et selskap som har fått støtte går konkurs.
+
+1.  **5.4.5 Tilgang på risikokapital og betydningen av norsk eierskap**
+
+Etablering av nye virksomheter og vekst i eksisterende virksomheter krever tilgang på kapital. For virksomheter i etableringsfasen er gjerne tilgang på egenkapital mer relevant enn gjeld, ettersom unge virksomheter ofte ikke har noe å pantsette og heller ikke historikk (tidligere regnskaper) å vise til. Risikokapital, også kalt venturekapital, blir gjerne brukt som betegnelse på egenkapital som brukes for å finansiere virksomheter i etableringsfasen. Risikokapital kan komme fra gründeren selv, familie og venner, private investorer og offentlige støtteordninger. Mangel på risikokapital kan virke som en barriere for etablering og utvikling av unge virksomheter. Om det er mangel på (ev. for mye) risikokapital er et vanskelig spørsmål å besvare empirisk.
+
+Gründervirksomheter er i større grad avhengig av norsk kapital enn etablerte, større virksomheter. Når usikkerheten er stor, blir tillit og kjennskap til lokale forhold viktigere. Dette gjør at lokal tilhørighet og personlige relasjoner kan avgjøre om en investor vil gå inn i et prosjekt. Større virksomheter kan ha tilgang til et internasjonalt kapitalmarked, men gründere er mer avhengig av risikovillig kapital fra personer bosatt i Norge.
+
+Grimsby (2015) har sett på betydningen av «kompetent kapital». Begrepet kompetent kapital brukes ofte for å beskrive en risikokapitalmodell der investorer ikke bare tilbyr kapital, men også forretningsnettverk og strategisk rådgivning i bytte for en egenkapitalandel i en virksomhet i etableringsfasen (Hellmann og Puri 2002). Investorer med kompetent kapital kan lede profitable investeringer i prosjekter der andre investorer ikke lykkes. Det skyldes at kompetente investorer kan redusere risikoen og skape høyere avkastning.
+
+Gjennom å sammenligne utlån fra lokalbanker med utlån fra landsdekkende banker til bl.a. oppstartsvirksomheter viser Grimsby at lokalbankene har en særlig kompetanse på det lokale næringslivet og et informasjonsfortrinn ved utlån til disse virksomhetene. I kommuner der lokalbanken har en høy markedsandel er det både lettere for små bedrifter å få lån, og lettere å få mer lån, uten at sannsynligheten for mislighold øker. Grimsby har studert lokale banker som gir lån, men også lokale investorer som skyter inn egenkapital, kan ha informasjonsfortrinn og dermed kostnadsfordeler sammenlignet med utenlandske investorer.
+
+Det trekkes ofte fram at mangel på kapital for virksomheter i etableringsfasen kan skyldes asymmetrisk informasjon mellom investor og gründer. Gründeren kan ha bedre informasjon og kunnskap om investeringens forventede avkastning enn investoren. Det kan også være motsatt, slik at investor har mer informasjon om markedet og bedre kan vurdere hvordan markedet for det nye produktet ser ut. I begge tilfeller vil gründeren oppleve at det er vanskelig å skaffe (nok) kapital. At en bedrift opplever mangel på kapital trenger imidlertid ikke bety at det er en markedssvikt. Det kan være en ønsket funksjon av kapitalmarkedet, nemlig at ulønnsomme prosjekter ikke får finansiering. Kun dersom prosjekter som er forventet å bli lønnsomme ikke får finansiering, foreligger det markedssvikt. Slik markedssvikt kan være en begrunnelse for at det offentlige skal gripe inn. Det kan likevel stilles spørsmål ved om offentlig inngripen kan avhjelpe slike informasjonssymmetrier på en kostnadseffektiv måte. Offentlige aktører kan ventes å være dårligere informert enn både gründere og privat investorer.
+
+Begrepet «virtous cycle» (Romer 1990 og Lerner 2009) er en annen mulig eksternalitet. Ideen er at tilgang til kapital fører til lavere finansieringskostnader for gründere. Dette gir økt tilgang av gründere, som igjen bidrar til økt tilgang av kapital mv. Virtous cycle-hypotensen er vanskelig å teste empirisk. Hypotesen er imidlertid konsistent med at mange områder med stort innslag av ideer og gründere, som Silicon Valley, også har mye risikokapital. Virtous cycle-mekanismer er konsistent med to likevekter, en likevekt som i Silicon Valley med høy aktivitet på begge sider av markedet, men også en likevekt med få ideer, få gründere og lite risikokapital.
+
+De fleste land har ordninger som er ment å motvirke markedssvikt. I Norge har staten et betydelig engasjement i risikokapitalmarkedet gjennom bl.a. flere såkornfond, investeringsselskap (som Investinor og Argentum) og lånekapital (særlig gjennom Innovasjon Norge). Noen tilskuddsordninger, som etablerertilskudd og de nye pre-såkornmidlene, gir også kapitaltilførsel selv om de ikke gir eier- eller gjeldsrettigheter. Hvorvidt eksisterende virkemidler for å skaffe kapital til virksomheter i etableringsfasen kompenserer for eventuelle markedssvikter på dette området er vanskelig å besvare empirisk. Boks 5.1 oppsummerer noen utredninger om markedssvikt og behovet for statlig kapital i Norge.
+
+Det er bevilget offentlige midler til flere generasjoner av såkornfond i perioden 1997–2015. Fondene blir nå utformet som aksjeselskaper hvor ulike private investorer er eiere, og staten bidrar med deler av fondskapitalen. Fondene forvaltes av de private eierne (forvaltermiljøer), ved at det er de som velger foretak for investering, alene eller sammen med andre investorer. Forvalterne vil være aktive i utviklingen av foretakene, bl.a. gjennom styredeltakelse og på annen måte bistå virksomhetenes ledelse.
+
+Fondene investerer gradvis. Først gjennomføres det en førstegangsinvestering. Gjennom investeringsperioden tilføres det så oppfølgingsinvesteringer som samlet som regel overstiger den første investeringen. Disse oppfølgingsinvesteringer strekker seg typisk over tre til sju år. Det innebærer at nyinvesteringene skjer i bølger. Målet for et såkornfond, som for andre investeringsfond, er at virksomheten etter investeringsperioden kan selges til nye eiere med gevinst. Erfaringene så langt tyder imidlertid på at staten må forvente betydelige tap på såkornfond opprettet i tidligere perioder. Staten tapte stort på fondene som ble opprettet på slutten av 1990-tallet. Også blant fondene opprettet på midten av 2000-tallet er det fond som ennå ikke solgt foretak med gevinst. Det å utvikle nye løsninger, oppskalere og industrialisere disse, har imidlertid en lang tidshorisont, ofte 10–20 år. De faktiske resultatene av de nyere fondene gjenstår dermed å se.
+
+I Norge har vi også en rekke andre offentlige ordninger som bidrar med kapitaltilskudd til foretak. De spenner fra å være tilskudd til FoU eller andre utviklingsaktiviteter på ett eller flerårsbasis, til gjelds- eller eierskapskapital som krever oppfølging over mange år som långiver eller som eier. Det pågår et omfattende arbeid for å kartlegge effektene av slike ordninger. Regjeringen varslet i sin tiltredelseserklæring at den vil gjennomgå virkemiddelapparatet for innovasjon og videreutvikle virkemidlene med høyest innovasjonseffekt, se omtale i kommisjonens første rapport. Denne gjennomgangen legges fram våren 2016.
+
+Det er lite aktivitet i det norske såkornmarkedet. Medlemmene i den norske foreningen for eierkapitalinvestorer NVCA, som inkluderer venture- og private equity-fond (også de offentlige aktørene), rapporterer om en sterk nedgang i antall såkorninvesteringer fra 2007 til 2014. Det betyr at det heller ikke er utvikling av et såkorn- og eiermiljø i Norge. Forhold som eierkompetanse, samt tilgang på kompetanse om entreprenørskap og markeder, er viktige for utviklingen av dette markedet. OECD (2015h) anbefaler å øke bredden i finansieringstilbudet til unge innovative virksomheter. Det må ikke bare må arbeides med tilbudssiden, men kompetansen på etterspørselssiden (hos gründere) må også utvikles. Gründerne må få økt kunnskap om nye finansieringstilbud, hvordan de kan benytte seg av disse, og lære seg hvordan de blir «investorklare».
+
+1.  **Utredninger om markedssvikt og behov for statlig kapital i Norge**
+
+- I 2004 ble en ekspertgruppe ledet av Agnar Sandmo fra Norges Handelshøyskole bedt av Finansdepartementet om å gjennomgå kapitalsituasjonen i Norge. Gruppen fant at det ikke er tilstrekkelig belegg for å hevde at det samlet sett er knapphet på kapital i norsk næringsliv, men at det likevel kan være knapphet på enkelte områder. Gruppen viste til at det allerede er etablert en rekke ordninger der staten plasserer betydelige midler i finansiering av næringslivet, bl.a. begrunnet i knapphet på kapital i tidlige faser. Dermed ivaretas allerede en rekke ulike prioriteringer og eventuelt også mulige mangler i kapitalmarkedet.
+
+- Stamland, Rud og Mjøs (2008) konkluderer med at det nok er «… som Sandmo-utvalget konkluderte, slik at det ikke er en generell kapitalmangel i Norge for tiden. Men vi observerer at kapitalmarkedet i enkelte kommuner er meget konsentrert. \[…\] Utfordringen vil være å bidra (med) en alternativ finansieringskilde uten å redusere den eksisterende bankens overlevelsesmuligheter. Det betyr at det offentlige engasjementet må fokuseres på høyrisikoprosjekter som ikke egner seg for den lokale banken.»
+
+- Sørheim og Isaksen (2008) konkluderer: «… no national or regional equity gap for entrepreneurs in Norway»
+
+- Reitan og Sørheim (2009) konkluderer: «… there is a lack of competent capital in the SME market» (altså behov for investorer med erfaring og kompetanse).
+
+- Menon (2009) skriver bl.a.: «… although it is hard to provide clear proofs of a need for government intervention in the market for early stage risk capital, the absence of professional and organized capital supply to this segment is pronounced».
+
+- Rasmussen (2013) har samlet data for 1000 gaselleselskaper og 500 tilfeldig utvalgte selskap. Han finner ikke store utslag på at mangel på risikokapital hemmer veksten i norske selskaper. Tvert imot mener Rasmussen at det virker som at de som har en god idé får den kapitalen de trenger til gjennomføring.
+
+**\[Boks slutt\]**
+
+1.  **5.4.6 Skattesystemets virkning på kapitaltilgang**
+
+I noen sammenhenger blir det trukket fram at skattesystemet er en barriere for etablering av nye virksomheter. Kapitalbeskatning kan ha ulike virkninger på sparing og investering avhengig av hvordan beskatningen utformes. Skattesystemet er imidlertid lite egnet til å utformes ut fra et mål om å øke kapitaltilgangen til virksomheter. Skattesystemets hovedoppgaver er å finansiere offentlig virksomhet og overføringer, påvirke fordelingen av inntekt og formue mellom personer og fremme effektiv ressursbruk (korrigering av markedssvikt). Utformingen av skattesystemet bør bidra til at hovedmålene oppnås mest mulig effektivt.
+
+Brede skattegrunnlag og lave satser har bidratt til likebehandling mellom ulike investeringer, finansieringsformer og virksomhetsformer. Bolig og annen eiendom er imidlertid lavt skattlagt både i inntekts- og formuesbeskatningen. Finansdepartementet anslår at netto skatteutgifter knyttet til bolig og fritidseiendom utgjør i underkant av 29 mrd. kroner i 2015, se Prop. 1 LS (2015–2016).[^34] I tillegg kommer den lave verdsettingen av næringseiendom i formueskatten. Samlet er bolig og annen fast eiendom lavere beskattet enn i mange andre OECD-land. Enkelte land, som USA og Storbritannia, anslås av OECD å trekke inn over 10 pst. av de samlede skatte- og avgiftsinntektene gjennom beskatning av eiendom i 2013. Skatt på eiendom utgjør i gjennomsnitt (ikke vektet) rundt 5,5 pst. av de samlede skatte- og avgiftsinntektene i OECD-landene i 2012. Norge skiller seg ut i motsatt retning og anslås av OECD å få kun 3 pst. av skatteinntektene fra eiendom. Dette anslaget inkluderer imidlertid de samlede inntektene fra formuesskatten og omfatter dermed også skatt på andre formuesobjekter som aksjer mv. Finansdepartementet antar i Nasjonalbudsjettet 2016 at den faktiske skatten på fast eiendom ligger nærmere 2 pst. av de samlede skatteinntektene. I tillegg skiller Norge seg ut internasjonalt ved at vi har ubegrenset fradrag for gjeldsrenter.

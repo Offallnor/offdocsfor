@@ -1,1180 +1,248 @@
-# NOU 2015: 1, del 11 av 37 (side 128–138)
+# NOU 2015: 1, del 11 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 128]
+*Norge har fram til nå lykkes godt med å omstille økonomien til skiftende omstendigheter. En godt utdannet og omstillingsvillig arbeidsstyrke og rammevilkår for næringslivet som støtter opp under omstilling, har vært viktig. Samtidig er det bekymringsfullt at mange står utenfor arbeidsmarkedet. Noe av dette kan skyldes at omstillingene har gjort det vanskeligere for de med en løsere tilknytning til arbeidsmarkedet å få innpass. Med omstillingene norsk økonomi står overfor i årene framover, blir det viktig å sikre at omstillingskostnader ved at mange forblir utenfor arbeidsmarkedet reduseres.*
 
-128
+1.  **Næringssammensetningen er i stadig endring**
 
-NOU 2015: 1
+Som i andre industrialiserte land har både sysselsetting og verdiskaping innen tjenesteytende næringer økt de siste tiårene i Norge, mens primærnæringene og industrien har avtatt i betydning, jf. figur 8.1. I dag er de tjenesteytende næringene klart størst, målt ved både verdiskaping og sysselsetting. Nesten all sysselsettingsvekst siden 1970 har skjedd i offentlig sektor eller privat tjenesteyting. Teknologisk utvikling og stadig tettere økonomiske forbindelser med andre land har vært viktige drivkrefter bak denne utviklingen. I tillegg har økt inntekt og levestandard bidratt til økt etterspørsel etter tjenester. Økt kvinnelig yrkesdeltakelse har også gjort at mye tjenesteproduksjon er flyttet fra hjemmene til markedet. Sysselsettingsveksten har vært særlig sterk i kunnskapsbaserte næringer.
 
-Kapittel 7
+**\[:figur:figX-X.jpg\]**
 
-Produktivitet – grunnlag for vekst og velferd
+1.  Endring i sysselsetting i periodene 1970 – 2013 og 2000 – 2013. 1 000 personer
 
-Utvikling i urbanisering
-B. Befolkningen 1966-2014
+Statistisk sentralbyrå.
 
-A. Andel av befolkningen i tettsted
-100
+Målt som andel av sysselsettingen utgjorde industrien om lag 20 pst. i 1970 mot rundt 10 pst. i 2013. Mer effektive produksjonsmetoder, automatisering og bruk av ny teknologi har ført til at færre ansatte er direkte knyttet til industriproduksjonen. Samme utvikling har gjort seg gjeldende hvis man ser på industriens andel av samlet bruttonasjonalprodukt, jf. figur 8.2. Enkelte tjenester som tidligere ble utført av egne ansatte, som rengjøring og kantinedrift, har i økende grad blitt kjøpt fra selskaper i tjenesteytende sektor. I tillegg er arbeidsintensiv produksjon i Norge blitt flyttet til lavkostland.
 
-100
-90
+Det har også vært endringer i sammensetningen av industrien. Det har blitt bygget opp en leverandørindustri til petroleumsnæringen de siste tiårene som har vokst, mens den tradisjonelle eksportindustrien har avtatt i betydning. Om lag halvparten av de ansatte i industrien arbeider i dag i verfts- og verkstedsnæringene, der mange er leverandører til petroleumssektoren, og i underkant av 10 pst. jobber i den tradisjonelle eksportindustrien. Den tilsvarende sysselsettingsandelen for den norske næringsmiddelindustrien, som i stor grad er en skjermet næring, er om lag 20 pst., som er om lag dobbelt så høyt som i Sverige der denne næringen i større grad er utsatt for internasjonal konkurranse.
 
-90
+Petroleumsnæringens betydning for norsk økonomi har vokst kraftig siden begynnelsen av 1970-tallet. Næringen er både svært lønnsom og kapitalintensiv. I 2013 sto næringen for rundt en firedel av den samlede verdiskapingen i Norge, mens andelen av sysselsettingen var på vel 1 pst. Ringvirkningene av næringen er imidlertid store, og ifølge beregninger gjort i Statistisk sentralbyrå av Eika m.fl. (2010) var rundt 8 pst. av alle sysselsatte i Norge i 2009 enten direkte eller indirekte knyttet til leveranser til petroleumsvirksomheten og i selve petroleumsvirksomheten. Utsikter til lavere aktivitet i petroleumsnæringen, bl.a. som følge av en lavere oljepris, vil påvirke andre deler av norsk næringsliv og kreve omstillinger i økonomien, jf. nærmere omtale i kapittel 3.
 
-80
+Som påpekt i kapittel 4 er det vanskelig å beregne produktiviteten i petroleumssektoren ettersom tømmingen av olje og gass, som er ikke-fornybare naturressurser, ikke regnes med i faktorinnsatsen, og en stor del av produksjonsverdien i næringen er såkalt grunnrente.
 
-80
+Rystad Energy (2014) har analysert produksjons- og sysselsettingsutviklingen i olje- og oljeserviceselskaper i Norge fra oppstarten i 1970 og til i dag. Totalproduksjon per sysselsatt har utviklet seg gjennomgående svakt siden 1970-tallet, med unntak av tiåret fra 1990 til 2000, som var preget av et hardt kostnadspress i oljeindustrien og stor oppmerksomhet om effektivitet blant operatørene. En del av fallet i produksjonen per sysselsatt på 2000-tallet kan ifølge Rystad Energy skyldes økte krav til dokumentasjon, rotasjonsordninger som krever flere ansatte og økte krav til helse, miljø og sikkerhet. Utover på 2010-tallet skyldes fallet i produksjon per sysselsatt i tillegg at feltene som bygges ut er mindre og mer kostnadskrevende per utvunnet enhet, og at utnyttelsen av produksjonskapasiteten på flere av de store feltene går ned etter hvert som produksjonen reduseres.
 
-70
+Den senere tiden har petroleumsselskapene hatt økt oppmerksomhet på kostnadskontroll og økt effektivitet i produksjonen. Dette har bl.a. sammenheng med utsiktene til lavere aktivitet framover og i den senere tid lavere oljepriser, jf. nærmere omtale i kapittel 3. Når selskapene ser ut til å kunne kutte kostnadene betydelig, kan det tyde på at noe av den sterke kostnadsveksten og den svake produktivitetsutviklingen de siste årene har vært knyttet til svak kostnadskontroll og svært god lønnsomhet i lang tid. Blant annet kan riggrater reagere raskt på endringer i oljeprisen, slik vi bl.a. så i 2014. Det kan være vanskeligere å redusere andre kostnadskomponenter, som lønn og kostnader knyttet til arbeidstidsordninger, like raskt og like mye.
 
-70
+Ifølge Rystad Energy (2014) må man forvente en fortsatt negativ utvikling i produksjon per sysselsatt i petroleumssektoren de neste tiårene. Samtidig finnes det mulige tiltak for å bremse denne nedgangen. Ett slikt tiltak er å innføre nye kontraktsmodeller som gir insentiver til hurtighet og effektivitet. I mange prosesser tar dokumentasjonsarbeidet svært mye tid. Det er få standardiseringer, og leverandører må ofte tilpasse seg fordyrende krav som egentlig ikke er vesentlig for anvendelsen. Videre pekes det på at borehastigheten kan økes gjennom økt bruk av parallellitet i arbeidsprosessene, teknologisk innovasjon som sikrer kontinuerlig framdrift og belønningstiltak som stimulere ansatte til hurtighet og presisjon. Både Rystad Energy (2014) og Riggutvalget (2012) trekker fram at mer fleksible arbeidstidsordninger kan gi økt produktivitet og lønnsomhet, jf. omtale i kapittel 12.
 
-60
+Tjenesteytende næringer har stått for den største veksten i eksporten fra fastlandsøkonomien de senere årene, særlig siden 2000. Samtidig er norsk eksport blitt stadig mer knyttet opp mot petroleumsvirksomhet, og den er derfor i økende grad blitt sårbar for svingninger i oljeprisen. Leverandørbedriftene eksporterte ifølge Mellbye m.fl. (2012) for 107 mrd. kroner i 2011, tilsvarende 18,5 pst. av den samlede eksporten utenom råolje og naturgass. En del av eksporten fra disse bedriftene går trolig som innsats i produksjon på verft i andre land som eksporteres til norsk sokkel. Dette forsterker leverandørbedriftenes avhengighet av aktiviteten på norsk sokkel og utviklingen i oljeprisen.
 
-60
+I The Atlas of Economic Complexity (2013) pekes det på at nivået på økonomisk kompleksitet i dag kan bidra til å predikere framtidig økonomisk vekst. Som omtalt i kapittel 5, kommer Norge et godt stykke ned på rangeringen for økonomisk kompleksitet. Resultatene indikerer at Norge er særlig sårbar for reduksjon i aktivitet i oljesektoren, ettersom Norge har færre ulike eksportprodukter enn landene med høyest kompleksitet i undersøkelsen. På lengre sikt, med fall i oljerelatert eksport, indikerer studien at økonomisk vekst i Norge kan avhenge av en omstilling mot produksjon og eksport av mer komplekse produkter enn i dag.
 
-2 500
+**\[:figur:figX-X.jpg\]**
 
-2 500
-Storbyregioner (4)
-Mellomstore byregioner (16)
+1.  Næringssammensetning i Norge og i privat tjenesteytende næringer 2013
 
-2 000
+<sup>1</sup> Prosent av BNP.
 
-2 000
+<sup>2</sup> Prosent av samlet bruttoprodukt i private tjenesteytende fastlandsnæringer (ekskl. boligtjenester).
 
-Småbyregioner
-Periferi
+Statistisk sentralbyrå.
 
-1 500
+Den markerte veksten i både verdiskaping og sysselsetting i tjenesteytende næringer de siste tiårene gjør produktivitetsutviklingen i disse næringene særlig viktig for den samlede produktivitetsveksten i økonomien.
 
-1 500
+Som beskrevet i kapittel 4, er det særlig de private tjenesteytende næringene som har bidratt til nedgangen i produktivitetsveksten i fastlandsnæringene etter 2005. Det var også i disse næringene produktivitetsveksten var særlig sterk på 1990-tallet. Nedgangen i produktivitetsveksten rundt 2005 kan ha både strukturelle og konjunkturelle årsaker. De underliggende årsakene til nedgangen er viktige for produktivitetsveksten framover.
 
-1 000
+Gjennom å skille ut noen tjenesteytende sektorer som har hatt særlig sterk produktivitetsvekst, kan man få et bedre bilde av om utviklingen i produktiviteten i tjenesteyting domineres av noen få sektorer, eller om utviklingen er nokså lik i de ulike tjenesteytende sektorene.
 
-1 000
+Som figur 8.3 illustrerer har veksten i produktiviteten siden 1970 i tjenesteytende næringer blitt holdt oppe av sektorene varehandel, bank og forsikring og IKT. For hele sektoren privat tjenesteyting var den gjennomsnittlige, årlige produktivitetsveksten fra 1971 til 2013 2,3 pst. og utenom disse tre sektorene bare 0,9 pst. De tre sektorene utgjør om lag halvparten av verdiskapingen i private tjenesteytende fastlandsnæringer, jf. figur 8.2. Den sterke veksten i produktiviteten i varehandelen på 1990-tallet kan knyttes til hardere konkurranse, kjededannelse, avvikling av småbutikker til fordel for store kjøpesentre og økt bruk av IKT i næringen, som omtalt i kapittel 4. Dette er en utvikling Norge deler med mange andre land, men fordi den trolig startet fra et lavere produktivitetsnivå i Norge, var mulighetene til å ta ut slike gevinster større i Norge enn i mange andre land, og produktivitetsnivået i varehandelen har nærmet seg nivåene i de landene som har ligget lengre framme, jf. Brasch (2014). Også for bank og forsikring er det tatt ut store produktivitetsgevinster gjennom 1990-tallet og første halvdel av 2000-tallet. Dette skyldes trolig i noen grad engangsgevinster ved innføring av elektronisk betalingsformidling og nettbank.
 
-500
+**\[:figur:figX-X.jpg\]**
 
-500
+1.  Utvikling i arbeidsproduktivitet i private tjenesteytende fastlandsnæringer. Indeks 1970 = 100
 
-50
+Statistisk sentralbyrå.
 
-50
-Danmark
-40
+Et annet viktig forhold som trolig har trukket opp produktivitetsveksten i privat tjenesteyting er en økende spesialisering i produksjon av en rekke tjenester som rengjøring, kantinedrift og regnskap. Dette var tjenester som før i større grad ble produsert innenfor foretakene, men som gjennom de siste tiårene er blitt flyttet ut til store tjenesteleverandører. Denne formen for «outsourcing» har gjort det mulig å hente ut stordriftsfordeler og organisere tjenesteproduksjonen på en mer effektiv måte enn tidligere.
 
-Finland
+Ettersom etterspørselen etter tjenester gjerne øker raskere enn inntektene, kan en forvente at andelen sysselsatte i tjenesteytende næringer vil øke også i framtiden. Som Baumol og Bowen (1966) pekte på kan tjenesteytende næringer ha et lavere potensiale for produktivitetsvekst enn vareproduksjon og privat sektor for øvrig fordi arbeidsinnsats utgjør en stor del av sluttproduktet. Tjenesteytende næringer som er særlig arbeidsintensive og som i liten grad kan nyttiggjøre seg den teknologiske utviklingen, vil dermed ha lavere potensial for å øke produktiviteten enn andre næringer. Et eksempel på dette er overnatting og servering, som har hatt nedgang i produktiviteten siden 1970. Potensialet for vekst i produktiviteten i Norge framover vil bl.a. avhenge av hvordan produktivitetsutviklingen i de tjenesteytende næringene utvikler seg og om teknologiinnholdet i tjenestene fortsetter å øke slik det har gjort de siste årene. I tillegg vil den samlede produktivitetsveksten påvirkes av hvilke næringer som vil vokse og hvilke som vil oppleve nedgang.
 
-30
+Veksten i produktiviteten i privat tjenesteyting i Norge de siste tiårene har vært om lag på linje med utviklingen i Sverige, men klart høyere enn i Danmark og Tyskland, jf. figur 8.4.
 
-Sverige
+**\[:figur:figX-X.jpg\]**
 
-40
-30
+1.  Utvikling i arbeidsproduktivitet i private tjenesteytende næringer utenom boligtjenester i utvalgte land. Indeks 1993 = 100
 
-20
+OECD.
 
-Island
+1.  **Bidrag til produktivitetsutvikling i norske foretak**
 
-20
+Økonomen Joseph Schumpeter beskrev i 1912 det han kalte kreativ destruksjon, der nye teknologier og prosesser som tar i bruk teknologiske og økonomiske nyvinninger erstatter eksisterende løsninger. Etablerte og mindre produktive foretak legges ned eller omstilles, og nye foretak kommer til. Slik kreativ destruksjon kan være en viktig drivkraft for produktivitetsvekst.
 
-10
+Analyser av mikrodata utført av Statistisk sentralbyrå[^62] på oppdrag fra kommisjonen bekrefter at det er store forskjeller i produktivitetsvekst mellom foretak[^63] og næringer. Under er produktivitetsveksten dekomponert i produktivitetsvekst som skjer internt i foretak og vekst som følge av reallokering av arbeidskraft gjennom bedriftsetablering og -avvikling. Det siste har vi kalt virksomhetsdynamikk.
 
-Norge
+Figur 8.5 illustrerer at virksomhetsdynamikk bidrar positivt til produktivitetsutvikling, men at det er forskjeller i størrelsen på dette bidraget mellom næringer. Bidraget fra virksomhetsdynamikk oppstår ved at nyetablerte foretak i gjennomsnitt er mer produktive enn foretakene som avvikles. Den interne veksten i foretakene bidrar imidlertid til over to tredeler av den samlede produktivitetsveksten i fastlandsnæringene. Dette tyder på at det skjer vesentlige endringer internt som øker foretakenes produktivitet.
 
-10
+**\[:figur:figX-X.jpg\]**
 
-0
-1900
+1.  Bidrag til gjennomsnittlig årlig produktivitetsvekst i utvalgte næringer. 1995 – 2012. Prosent. Faste priser
 
-0
-1920
+Statistisk sentralbyrå.
 
-1940
+Kauhann og Maliranta (2014) sammenligner konkurranseevne og arbeidsproduktivitet i industrien for de nordiske landene fra 1995 til 2010, jf. figur 8.6. De finner at produktivitetsveksten oppstår både som følge av forbedringer innen virksomhetene og fra reallokering fra mindre til mer produktive virksomheter. Norge skiller seg fra de andre nordiske landene med en betydelig høyere produktivitetsvekst ved slik reallokering. Dette stemmer godt med figur 8.5.
 
-1960
+**\[:figur:figX-X.jpg\]**
 
-1980
+1.  Dekomponering av vekst i arbeidsproduktivitet i Norden i industribedrifter.<sup>1</sup> 1995 – 2010
 
-0
-1966
+<sup>1</sup> Basert på separate analyser for ti industri- og åtte tjenesteytende bransjer. Aggregert med felles bruttoproduktandeler beregnet for elleve OECD-land i perioden 1995 til 2010.
 
-2000 2014
-
-0
-1976
-
-1986
-
-1996
-
-2006 2014
-
-Figur 7.1 Utvikling i urbanisering i Norge og andre nordiske land1
-1
-
-Det eksisterer ikke data for alle år i perioden, og figuren inneholder derfor interpolerte tall mellom datapunkter.
-Kilder: Statistisk sentralbyrå, Statistics Iceland, Statistiska centralbyrån, Statistikcentralen, FN og Panda.
-
-der andel av befolkningen som bor i tettsteder.
-Samtidig har Norge den høyeste andelen av
-befolkningen bosatt i ikke-urbane områder i Norden. Norge skiller seg også ut ved å ha en mindre
-andel av befolkningen i store og mellomstore
-byregioner utenom hovedstadsregionen enn våre
-naboland.4
-Med unntak av hovedstadsområdet og de tre
-største byene er norske byområder små i internasjonal sammenheng. De er i tillegg stort sett plassert langt fra hverandre og har lav tetthet både
-når det gjelder antallet innbyggere og antallet
-arbeidsplasser. Analyser av arealbruk i knutepunkt i norske byområder viser at befolkningstettheten i sentrumsområdene i utgangspunktet er
-lav, med rundt fem bosatte pr. dekar. Videre er
-boligtettheten i områder regulert for boligformål
-forholdsvis lav, og det samme er tettheten nær
-kollektivknutepunktene (Asplan Viak 2013). Etterkrigstiden har således vært preget av sterk
-byvekst gjennom byspredning, og av at en økende
-andel av befolkningen bor i tettsteder. Byenes tetthet har dermed vært holdt på et lavt nivå. Det har
-likevel vært en tydelig tendens de siste 10 årene
-til fortetting i de største byområdene. I Oslo har
-andelen bosatte nær sentrum økt betydelig i
-4
-
-Se for eksempel tall fra Nordregio i figur 3.4 i Regionale
-utviklingstrekk 2014 fra Kommunal- og moderniseringsdepartementet.
-
-denne perioden og bidratt til høyere befolkningstetthet. Dette står i motsetning til utviklingen på 1980-tallet, da den største andelen boliger
-ble bygget 10 – 12 km utenfor sentrum (Engebretsen 2013 og Haagensen 2011).
-
-7.2.2
-
-Agglomerasjon gir kobling, deling og
-læring
-Agglomerasjonsfordeler er grunnleggende for å
-forstå hvorfor byer i det hele tatt eksisterer
-(Duranton og Puga 2013). En generell forklaring
-på byenes vekst er at tetthet og mangfold tilrettelegger for at folk samhandler og lærer av hverandre (Glaeser m.fl. 1992). Det stimulerer til innovasjon, spredning av kunnskap og tilegnelse av
-ferdigheter.5 Dessuten gir storbyen stordriftsfordeler i form av større markeder, flere leverandører og større tjeneste- og infrastrukturtilbud. Tilgang til goder øker når flere deler kostnadene.
-Det er enklere å finne gode samarbeidspartnere
-når det er flere å velge mellom. Og det er i samar5
-
-Agglomerasjonsfordeler er ikke den eneste årsaken til at
-gjennomsnittlig produktivitet er høyere i større byer. Et
-større antall foretak i byene gjør konkurransen sterkere,
-noe som tvinger mindre produktive foretak ut av konkurransen. Høyere gjennomsnittlig produktivitet i større byer
-kan derfor skyldes at foretaksseleksjon eliminerer de minst
-produktive foretakene, heller enn at agglomerasjonsfordelene styrker produktiviteten til alle foretak i byen (Duranton og Puga 2013).
-
-[Side 129]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-beid med andre at det skjer utvikling og læring,
-som kan gi grunnlag for nye ideer, kompetanse og
-innovasjon. De mange forklaringene kan tyde på
-at byenes fordeler er sammensatte, og at det er en
-rekke prosesser og mekanismer som kan forklare
-ulike sider ved og former for byvekst. Under trekkes fram ulike mekanismer for byvekst som framheves i litteraturen.
-Agglomerasjon i form av et større arbeidsmarked gir enklere og bedre kobling mellom arbeidsgivere og arbeidstakere, kunder og leverandører,
-partnere i felles prosjekter, eller entreprenører og
-finansiører. Et stort arbeidsmarked styrker muligheten for å finne en egnet jobb eller en ansatt med
-de rette kvalifikasjoner. Par der begge ektefeller
-har universitetsgrad, har større sjanse for at
-begge finner egnede jobber dersom de bor i en by
-(Puga 2010). Tilstedeværelse av et stort antall
-arbeidsgivere gir lavere risiko for ikke å finne ny
-jobb, og et stort arbeidsmarked reduserer risikoen for at foretak ikke finner kvalifisert arbeidskraft (Moretti 2010). Dermed øker sannsynligheten for at jobbene blir besatt av personer som best
-kan fylle dem, og at den enkelte får en jobb å trives i. Muligheten til å skifte jobb er større i et
-stort arbeidsmarked enn i et lite, noe som reduserer sannsynligheten for å bli innelåst i en jobb
-man ikke egner seg for. Begge deler fører til høyere produktivitet. Økte valgmuligheter i et større
-arbeidsmarked gjør det også mer attraktivt både
-for bedrifter og personer å søke seg til dette markedet, som gir en selvforsterkende produktivitetsvekst (Heum m.fl. 2012).
-Et større marked åpner også for mer effektiv
-deling av lokal infrastruktur og fasiliteter og et
-større mangfold av leverandører (Puga 2010,
-Combes m.fl. 2010). Slike urbaniseringsfordeler er
-et resultat av byens stordriftsfordeler, uavhengig
-av bransjestruktur. Det er i de større byene at det
-finnes universiteter og andre kunnskapsorganisasjoner, en velfungerende transport- og kommunikasjonsinfrastruktur, nærhet til markeder og
-bedre tilgang til spesialiserte tjenester. Geografisk
-nærhet tilrettelegger for samhandling. Det er
-altså størrelsen på det samlede markedet, dvs.
-bystørrelse og tetthet, som gir agglomerasjonsfordeler (Beaudry og Schiffauerova 2008). Et mangfold av produkter og sektorer krever tilstrekkelig
-lokal etterspørsel, både for innsatsfaktorer og ferdigprodukter. Derfor vil urbanisering generelt ha
-en positiv virkning på økonomisk vekst (Frenken
-m.fl. 2007).
-Lokaliseringsfordeler henger sammen med geografisk konsentrasjon og spesialisering på bransjenivå, og er knyttet til tilgang til et stort arbeids-
-
-129
-
-Kapittel 7
-
-marked, utvikling av spesialiserte leverandører og
-lokal kunnskapsoverføring (Frenken m.fl. 2007,
-Boschma og Frenken 2011).
-Et større marked kan tilrettelegge for læring,
-gjennom utvikling og spredning av ny teknologi
-og forretningspraksis. Det er ulike meninger om
-det er geografisk spesialisering eller mangfold
-som gir størst potensial for læring og innovasjon.
-Spesialisering stimulerer til utveksling av kunnskap, ideer og informasjon, og legger til rette for
-innovasjon (Beaudry og Schiffauerova 2008).6
-Allerede i 1890 fant Alfred Marshall at konsentrasjon av en bransje i en region legger til rette for
-overføring av kunnskap, reduserte transportkostnader og et mer effektivt arbeidsmarked (Marshall 1890). Jacobs (1969) mente derimot at det er
-mangfoldet i byen som er den viktigste drivkraften
-for vekst. Det er ikke regional spesialisering som
-gir kunnskapsspredning og innovasjon, men det
-store mangfoldet av sektorer som finnes i byen.7
-En mangfoldig by gir mange muligheter for å
-prøve ut nye forretningsideer eller jobbmuligheter uten å måtte flytte, og dette fremmer innovasjon og gir dynamiske fortrinn (Puga 2010, Duranton og Puga 2013). Feldman og Audretsch (1999)
-finner en positiv sammenheng mellom innovasjon
-og sektormangfold, gitt at mangfoldet er relevant
-for sektoren, og en negativ kobling mellom innovasjon og spesialisering.
-Fordi byene har størst mangfold av bransjer,
-er det i byene at de fleste innovasjoner utvikles.
-En sammensatt og mangfoldig bransjestruktur
-styrker muligheten for interaksjon, samarbeid,
-innovasjon, arbeidsmåter og teknologier på tvers
-av bransjer.8 Av den grunn omtaler Duranton og
-Puga (2013) diversifiserte byer som «nursery
-cities», der læring finner sted og bransjer og foretak oppstår.
-Alle de nevnte former for agglomerasjonsfordeler kan i prinsippet være til stede i en by, men
-deres relative betydning avhenger av forhold som
-bystørrelse og bransjesammensetning. Foretak
-kan lære av andre foretak i sektoren, av foretak i
-andre sektorer, eller av en konsentrasjon av andre
-aktører enn foretak, som forbrukere, universiteter
-6
-
-7
-8
-
-Glaeser mfl (1992) mener at fordelene ved spesialisering
-ikke er kunnskapsoverføring, men statiske lokaliseringsfordeler som et felles marked for leverandører og tilgang
-på et spesialisert arbeidsmarked (jf. deling).
-Også kalt Jacobs externalities.
-Fordelene av spesialisering og mangfold er ikke gjensidig
-ekskluderende. Spesialisering kjennetegner en bestemt
-sektor innen et lokalt system, mens mangfold er en egenskap som kjennetegner hele området (Beaudry og
-Schiffauerova 2008).
-
-[Side 130]
-
-130
-
-Kapittel 7
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-og myndigheter (Frenken m.fl. 2007). Alle former
-for agglomerasjonsfordeler kan dessuten bidra til
-regional økonomisk utvikling, men på ulike måter,
-avhengig av bransjesammensetning. Lokaliseringsfordeler antas å stimulere til trinnvis innovasjon
-og prosessinnovasjon, noe som gir økt produktivitet. Mangfold, derimot, forventes å gi radikale innovasjoner og produktinnovasjon, fordi det legger
-til rette for nye kombinasjoner av kunnskap og
-teknologi fra ulike sektorer. Dette bidrar til utvikling av nye markeder og sysselsetting, heller enn
-økt produktivitet. Det betyr at mangfold vil gi sysselsettingsvekst og innovasjon, mens spesialisering gir økt produktivitet (Duranton og Puga 2001,
-i Beaudry og Schiffauerova 2008, Frenken m.fl.
-2007).
-Duranton og Puga (2013) påpeker likevel at vi
-har utilstrekkelig kunnskap om byers innovasjonsprosesser, spredning av kunnskap og læring
-mellom ansatte, og koblingen mellom utdanning
-og entreprenørskap jf. diskusjonen i kapittel 17.
-Mer empirisk forskning er nødvendig for en
-bedre forståelse, ikke bare av årsaker til byvekst,
-men av betingelser for økonomisk vekst og teknologisk utvikling generelt, jf. kapittel 6 og kapittel 9.
-
-7.2.3
-
-Hovedkontor og forretningstjenester
-lokaliseres i større byer
-
-Teknologisk utvikling og forbedringer i transport
-og kommunikasjon har tilrettelagt for økende spesialisering innen tradisjonell industri. Et resultat
-av dette er at ledelsesfunksjoner og forretningstjenester i økende grad blir konsentrert til større
-byer, mens produksjon konsentreres til små og
-mellomstore byer. Dette innebærer en økende
-spesialisering av funksjoner heller enn langs tradisjonelle sektorskiller (Duranton og Puga 2005).
-Den samlede effekten er at også byer går fra å
-være spesialisert etter sektorer til å bli spesialisert etter funksjoner. Denne utviklingen er særlig
-tydelig ved at hovedkontor og forretningstjenester klynger seg sammen i større byer. Duranton og Puga (2005) har studert utviklingen i USA,
-og finner at det i 1950 ikke var stor forskjell mellom byer når det gjaldt forholdet mellom sysselsetting i ledelse og produksjon. Det var heller
-ingen klar rangering av byer etter størrelse. I 1980
-hadde forskjellene økt betraktelig, ved at store
-byer var spesialisert i ledelsesfunksjoner, mens
-mindre byer var spesialisert i produksjon. I 1990
-hadde de ni største metropolene i USA 39 pst.
-flere ledere per produksjonsansatt enn det nasjonale gjennomsnittet (Duranton og Puga 2005).
-
-Det er også en økende tendens til at hovedkontor relokaliserer deler av hovedkontorfunksjonene, som virksomhetsledelse og finans. Dette
-kan gi strategiske fordeler, for eksempel gjennom
-mer effektiv kunnskapsutveksling med eksterne
-og interne interessenter, og forbedret tilgang til
-internasjonale kapitalmarkeder, «talent pools» og
-klynger av forretningstjenester (Baaij m.fl. 2014).
-Stor variasjon i lokalt tjenestetilbud gjør det mulig
-for hovedkontoret å dekke sine behov bedre gjennom spesifikke tjenestetilbud. Dette gir læring,
-som bidrar til økt produktivitet. Hovedkontorer
-tjener også på samlokalisering med andre hovedkontor (Davis og Henderson 2008). Nærhet mellom hovedkontor kan gi agglomerasjonsfordeler i
-form av informasjonsoverføring, ved at selskapene lærer av hverandre om innsatsfaktorer, markedsutvikling, produksjon og teknologivalg
-(Voget 2011).
-Hovedkontor har behov for spesialiserte forretningstjenester knyttet til regnskap, juridisk rådgivning, markedsføring og andre konsulenttjenester. Tilgang på representative kontorlokaler og
-eiendom for nybygg er også viktig (Baaij m.fl.
-2004). Lokalisering av hovedkontor skjer gjerne i
-storbyområder med høy sysselsetting og variasjon
-i tilbudet av forretningstjenester (Davis og Henderson 2008, Henderson og Ono 2008). Omstillingen fra sektor- til funksjonsspesialisering innebærer en utvikling mot få og store forretningssentra, og flere og mindre produksjonssentra (Duranton og Puga 2005).
-
-7.2.4
-
-Store, tette byer gir økt mangfold og
-økonomisk robusthet
-I tillegg til å være kilde til regional kunnskapsoverføring kan mangfold beskytte regioner mot
-eksterne sjokk i etterspørsel.9 Større byer kan ha
-en større grad av differensiering som gjør disse
-byene mindre sårbare for konjunktursvingninger
-og endrede konkurranseforhold i enkelte sektorer. En slik differensiering vil særlig beskytte
-arbeidsmarkedet og forhindre vedvarende,
-økende arbeidsledighet (Frenken m.fl. 2007). I
-den forbindelse er det viktig å skille mellom relatert og urelatert mangfold. Mens relatert mangfold
-(komplementær kunnskap) er viktig for å stimulere til kunnskapsoverføring og innovasjon, er
-urelatert mangfold (risikospredning) viktig for å
-beskytte en region mot eksterne sjokk og økende
-9
-
-Også kalt asymmetriske sjokk som treffer kun én eller
-noen få sektorer, som oljeprissjokk, handelskrig, en radikal
-innovasjon.
-
-[Side 131]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-arbeidsledighet. Et mangfold av bransjer på regionalt nivå kan redusere regional arbeidsledighet og
-stimulere regional økonomisk vekst, mens spesialisering kan øke risikoen for arbeidsledighet og
-føre til redusert vekst. Relatert mangfold forventes å øke sysselsettingsveksten, mens urelatert
-mangfold demper veksten i arbeidsledighet.10
-Mangfold har en langsiktig virkning på det
-økonomiske systemet. En økonomi uten økende
-sektormangfold over tid risikerer å få økende
-strukturell arbeidsledighet og til slutt stagnere.
-Utvikling av nye sektorer er derfor nødvendig for
-å absorbere arbeidskraft som blir overflødig i
-andre sektorer. Slike prosesser har geografiske
-konsekvenser: Nye sektorer oppstår typisk i
-urbane områder, mens gamle sektorer dominerer
-utenfor byene. Dette bidrar til at arbeidskraft først
-og fremst blir overflødig i rurale områder, mens
-ny sysselsetting først og fremst skapes i urbane
-områder (Frenken m.fl. 2007).
-Resultatene fra forskning på byers størrelse og
-produktivitet er ikke entydig, men peker på at det
-er en sammenheng. Studier kan tyde på at tettheten i store byer er det sentrale. Ut fra amerikanske
-data fant Ciccone og Hall (1996) at en fordobling
-av sysselsettingen i en region økte produktiviteten
-med 6 pst. Forfatterne trekker den slutningen at
-en økt befolkningstetthet fører til høyere produktivitet og økonomisk vekst. De mener tetthet er et
-mer nøyaktig mål enn byenes absolutte størrelse,
-og at tetthet måles bedre på regionalt nivå, delvis
-fordi byene kan inngå i agglomerasjoner av ulike
-byer som skaper et felles arbeidsmarked. Abel
-m.fl. (2012) mener at tetthet i seg selv gir økt produktivitet i store byer, et funn som er i samsvar
-med teorier om læring og kunnskapsoverføring i
-byer. De viser at byer med høy befolkningstetthet
-har sterkere økonomisk vekst og at en dobling av
-befolkningstettheten kan gi så mye som 2–4 pst.
-økt produktivitet.
-Ciccone og Halls (1996) definisjon av tetthet
-samsvarer med Glaeser og Gottliebs (2008) definisjon av nærhet. Glaeser og Gottlieb legger også til
-grunn at byer innebærer nærhet, særlig knyttet til
-transportavstand og nærhet til arbeidsmarkeder.
-For Ciccone og Hall handler tetthet om forholdet
-mellom arbeidskraft, kunnskapskapital og det are10
-
-Hvorvidt det er mangfold eller spesialisering som best stimulerer til teknologisk endring/en byregions økonomiske
-utvikling, er diskutert. Det kommer an på hvordan det
-måles, hvor det måles, hvilke bransjer det dreier seg om, og
-på hvilket aggregeringsnivå det måles (både geografisk
-enhet og om det er foretak-/bransjenivå). Ulike studier ser
-også på ulike performance measures: økonomisk vekst, produktivitet eller innovasjon (Beaudry og Schiffauerova
-2008).
-
-131
-
-Kapittel 7
-
-alet som er tilgjengelig i byene, der en tett stor by
-er mer produktiv enn en spredt stor by. I Abel
-m.fl. (2012) varierer forventet effekt av tetthet
-med utdannelse. Tilsvarende er effekten av tetthet
-på produktivitet ingen eller svært lav i byer preget
-av lav utdannelse.
-Dermed blir spørsmålet om produktivitetsvekst i byer også et spørsmål om hva slags type by
-man har å gjøre med, hvorvidt det er en tett eller
-spredt bosetting i byen, hva slags areal- og transportplanlegging som preger utbyggingen, og
-hvordan næringslivet er satt sammen, ikke minst
-knyttet til kunnskapsintensiv virksomhet.
-
-7.2.5 Utdanning og urbanisering
-En viktig grunn til at byene i større grad framheves som drivkrefter i den økonomiske utviklingen,
-er at globaliseringen har ført til et nytt produksjonsmønster i de vestlige land, med økende grad
-av spesialisering. Dette har ført til vekst i mer
-kunnskapsintensiv virksomhet med behov for
-høyt utdannet arbeidskraft. Internasjonale studier
-viser sterk sammenheng mellom utdanningsnivå,
-inntektsnivå og befolkningsvekst på regionalt
-nivå. Personer med høyere utdanning har høyere
-lønnsnivå, som igjen er en indikator på produktivitet, i hvert fall i privat sektor, jf. diskusjonen i
-kapittel 17. Med en sterk konsentrasjon av personer med høy utdannelse blir produktivitet og
-lønnsnivå høyere i store byer (Rattsø 2014). Det
-er også i byene at det er størst innovasjonsaktivitet (Combes m.fl. 2010, Puga 2010).
-Forklaringen som gis for konsentrasjonen av
-høyt utdannet arbeidskraft i byene, er todelt. På
-den ene siden søker de med høy utdannelse seg til
-storbyens tilbud, og kompetansekrevende bedrifter må følge etter. Samtidig finner slike bedrifter
-gjerne fordeler ved byenes spesialisering og
-brede arbeidsmarked, og de med høy utdannelse
-søker seg til byene for å gjøre yrkeskarriere
-(Rattsø 2014).
-Dette reiser spørsmålet om den urbane lønnsgevinsten kun avspeiler evnene til de med høy
-utdannelse, og ikke en iboende fordel ved urban
-lokalisering (Puga 2010). Med utgangspunkt i
-norske data undersøker Bütikofer m.fl. (2014) om
-denne lønnsforskjellen skyldes at byregionen
-samler personer som i utgangspunktet er mer produktive (seleksjon), eller om byen også gjør en
-person mer produktiv. De finner en viss seleksjonseffekt knyttet til utdanning og alder, men
-også at arbeid i byregioner gir en egen produktivitetsgevinst. Lønnsgevinsten skjer ikke umiddelbart, men er tydelig etter noen år i byen.
-
-[Side 132]
-
-132
-
-Kapittel 7
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Bacolod m.fl. (2009) hevder at den urbane
-lønnsgevinsten avhenger av ferdigheter. Det er
-arbeidstakere med høye kognitive og sosiale
-ferdigheter som tjener mest på å bo i byene, fordi
-disse egenskapene tilrettelegger mer for læring.
-På samme måte hevder Andersson m.fl. (2013) at
-agglomerasjon gir produktivitetsgevinster i sammenhenger der problemløsning og interaksjon er
-viktig. Roca og Puga (2014) mener derfor at mer
-kunnskapsrike arbeidstakere tjener mer på å
-jobbe i større byer.11
-Også Carlsen m.fl. (2014) finner at læringseffekten av å bo i by (økonomiske regioner over
-150 000 innbyggere) er større for de som har høyest utdanning. Denne læringseffekten vedvarer
-også ved flytting fra by til spredtbygde strøk. Personer med høyere utdanning tjener også mer på å
-skifte arbeidsgivere, mens personer med lavere
-utdanning tjener på ansiennitet i en virksomhet.
-Lønns- og produktivitetsnivået er dermed høyere i
-byene fordi læringseffekten ved å jobbe i by er
-høyere, pga. økt potensial for samhandling og
-interaksjon. Byer kan tilrettelegge for eksperimentering og læring og kan tilby sysselsatte
-muligheter for å tilegne seg mer verdifull erfaring.
-
-7.2.6 Urbane kvaliteter
-Sammenhengen mellom utdanning og urbanisering har fått mange til å mene at det viktigste for å
-skape byvekst, er å tiltrekke seg høyt utdannede
-innbyggere. De tjener gjennomgående mer enn
-de med lav utdannelse, og stimulerer derfor til
-høyere etterspørsel etter forbruksvarer og -tjenester (Glaeser m.fl. 2000, Shapiro 2006, Lee 2009).
-Forskningen knyttet til såkalte «skilled cities»
-eller «smarte byer» henter mye av sitt empiriske
-materiale fra land med flere byer som er i reell
-konkurranse med hverandre om innbyggere og
-bedriftsetableringer, og det kan diskuteres i hvilken grad dette har relevans for Norge, som i realiteten kun har én stor by.
-Ifølge Glaeser og Saiz (2003) er det tre visjoner om den moderne byen: Den ene er at byer i
-økende grad er organisert rundt forbruksgoder
-(The Consumer City), den andre er at byer legger
-til rette for flyt av ideer (The Information City), og
-den tredje er at byer overlever ved å tilpasse sin
-økonomi til nye teknologier (The Reinvention
-City). Forfatterne mener at etter hvert som foretak blir mer mobile, vil byers suksess i økende
-11
-
-Roca og Puga (2014) har sett på sysselsatte i spanske byer
-som varierer i størrelse fra i underkant av 50.000 innbyggere til i underkant av to millioner.
-
-grad være avhengig av deres rolle som forbrukssenter.
-Tanken om forbrukerbyen er knyttet til det
-Rattsø (2014) kaller «den krevende borger», som i
-større grad flytter til områder med bedre tilbud.
-Storbyer tilbyr stor variasjon i mulighetene for
-konsum (Lee 2009). Ifølge Glaeser m.fl. (2000) finnes det fire hovedtyper av urbane goder. Det første er den store variasjonen i tjenester, bl.a. i
-restauranter og teatre, forbruksvarer og sosial
-kontakt. Det andre godet er estetisk vakre bygninger og fysiske omgivelser, inkludert lokalklimatiske forhold.12 Det tredje er offentlige tjenester
-av god kvalitet, mens det fjerde er tempo, i betydningen framkommelighet i byen. Høy tetthet gir
-lave transportkostnader og tilrettelegger for sosial
-kontakt og konsum av tjenester.
-Forskning viser at befolkningen øker raskest i
-områder som har mange goder (Duranton og
-Puga 2013). Glaeser m.fl. (2000) finner at byvekst
-stimuleres av geografiske faktorer som mange
-soldager og nærhet til kyst, og av et variert tilbud
-av tjenester og goder i form av underholdning og
-restauranter, gode skoler og lav kriminalitet. På
-tilsvarende vis hevder Shapiro (2006) at konsentrasjon av høyutdannede innbyggere kan stimulere til vekst i forbrukstjenester, som igjen gjør
-området mer tiltrekkende for potensielle innflyttere. Begge finner at høyt utdannet (og høyt lønnet) arbeidskraft stimulerer til vekst i tilbudet av
-forbruksgoder og tjenestetilbud.
-Gode kommunale tjenestetilbud, som skoler,
-barnehager og kulturtilbud, har positiv effekt på
-innflytting. Men også offentlige transportinvesteringer, tilrettelegging for boligutvikling og kvalitet
-i det offentlige rom er av betydning (Isdahl 2012).
-Korte avstander fra boligen til barnehage, skole
-og arbeidsplass gir barn og voksne en enklere
-hverdag med minimal tid brukt til transport og tilsvarende mer tid til familie og fritid. En strategi
-for økt byvekst blir derfor å tiltrekke seg høyt
-utdannede forbrukere, gjennom å utvikle trygge
-bomiljøer og gode skoler, i tillegg til å legge til
-rette for en attraktiv by som det er enkelt å bevege
-seg rundt i (Glaeser m.fl. 2000, Glaeser og Saiz
-2003).
-
-12
-
-Glaesers bruk av begrepet «climate» henviser her primært
-til lokalklimatiske forhold som vær og temperatur. Duranton og Puga (2013) stiller spørsmål ved om lokalklimatiske
-forhold (som varme og soldager) er en reell driver for
-byvekst, slik mye av forskningen fra USA hevder. Byer i
-sørstatene i USA som har opplevd vekst er også kjennetegnet av lavere boligpriser og lønnsnivå, noe som kan være
-en vel så viktig forklaring på vekst.
-
-[Side 133]
-
-133
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Tilgang på urbane goder er også viktig i internasjonale selskapers lokaliseringsbeslutninger.
-Tilgang på høyt utdannet arbeidskraft er viktig for
-hovedkontor, og levestandarden i en by er viktig
-for å tiltrekke seg høyt utdannet arbeidskraft.
-Baaij m.fl. (2004) trekker fram følgende goder
-som viktige i denne sammenheng: tilgang på
-hoteller, restauranter og boliger av høy kvalitet,
-internasjonale skoler og et rikt rekreasjons- og
-kulturtilbud. Sikkerhet, skattenivå og levekostnader er andre faktorer som påvirker lokaliseringsbeslutningen. God infrastruktur og trafikkflyt er
-særdeles viktig, ettersom hovedkontor har behov
-for god reiseinfrastruktur (fly, tog, vei) og kommunikasjon (IT og telekommunikasjon). Nærhet
-til en internasjonal lufthavn er av overveiende stor
-betydning for hovedkontorlokalisering (Baaij m.fl.
-2004). Også Strauss-Kahn og Vives (2009) framhever betydningen av gode flyplassfasiliteter for å
-tiltrekke seg hovedkontor, i tillegg til faktorer som
-lavt skattenivå, lavt gjennomsnittlig lønnsnivå,
-høyt nivå på forretningstjenester, relevant bransjespesialisering og konsentrasjon av hovedkontor i
-samme sektor.
-
-7.2.7
-
-Verdiskaping og produktivitet i norske
-byregioner
-
-Det finnes i utgangspunktet lite statistikk knyttet
-til verdiskaping og produktivitet for byregioner i
-Norge. Statistisk sentralbyrå produserer statistikk
-over regionalt bruttoprodukt på fylkesnivå. OECD
-(2007b) brukte disse tallene for å se på regionale
-forskjeller i bruttoproduktet per innbygger. Også
-etter å ha kontrollert for pendling, finner de at
-Oslo har det klart høyeste nivået på bruttoproduktet per innbygger. Det er særlig høy arbeidsproduktivitet og høy deltakelse i arbeidslivet som forklarer Oslos dominerende posisjon. OECD finner
-at størstedelen av forskjellene i produktivitet mellom fylkene blir forklart av de ulike fylkenes urbaniseringsgrad. OECD mener at dette viser effekten av agglomerasjon, men vektlegger også at
-investeringer i FoU, utdanningsnivå og infrastruktur gjerne er konsentrert i byområder. OECDs
-undersøkelse viser at bransjesammensetningen
-bidrar positivt til bruttoproduktet i mange fylker
-utenfor storbyregionene, gjennom en overvekt av
-industri og gruvevirksomhet i disse fylkene. En
-stor grad av personlig tjenesteyting trekker ned
-bruttoproduktet i Oslo og Akershus.
-Menon (2014) har undersøkt storbyenes verdiskapingsevne ved å basere seg på registerdata for
-økonomisk aktivitet/verdiskaping i både næringsliv, offentlig sektor og husholdningene på kommu-
-
-Kapittel 7
-
-Verdiskaping per innbygger
-0,6
-0,5
-
-0,6
-2000
-
-2012
-
-0,5
-
-0,4
-
-0,4
-
-0,3
-
-0,3
-
-0,2
-
-0,2
-
-0,1
-
-0,1
-
-0,0
-
-0,0
-
-Figur 7.2 Verdiskaping (bruttoprodukt) per innbygger 2000 og 2012 i mill. kroner i byregioner.
-Løpende priser
-Kilde: Menon (2014)
-
-nenivå. Basert på dette har de beregnet verdiskaping (bruttoproduktet) per innbygger i seks byregioner og landet som helhet.13 Undersøkelsen
-viser som forventet, at storbyregionene har klart
-høyere verdiskaping per innbygger enn resten av
-landet, og at Osloregionen er på topp, jf. figur 7.2.
-Men på tross av Osloregionens dominerende posisjon, har regionen hatt en betydelig svakere vekst
-i bruttoproduktet per innbygger enn resten av
-storbyregionene i perioden fra år 2000 til 2011.
-Mye av dette skyldes en klart svakere vekst i sysselsetting enn i befolkningen. Men også produktivitetsveksten har vært svakere enn i andre storbyregioner i Norge, jf. tabell 7.1.
-Menons undersøkelse viser også betydelige
-forskjeller mellom de ulike storbyregionene i
-hvilke sektorer som har hatt vekst og hvilke sektorer som har hatt en svakere utvikling. Stavanger
-og Kristiansand har hatt sterk vekst i privat sektor, både den lokale og den eksportrettede.
-13
-
-Menon har følgende inndeling av regionene: Osloregionen
-(Oslo, alle kommunene i Akershus, Lunner, Gran, Spydeberg, Hobøl, Hurum, Hole, Lier og Drammen), Kristiansandregionen (Kristiansand, Lillesand, Birkenes, Vennesla, Iveland, Songdalen, Søgne og Marnardal), Stavangerregionen (Stavanger, Sandnes, Sola, Randaberg, Klepp,
-Time, Gjesdal, Rennesøy, Strand, Kvitsøy, Hå, Forsand,
-Finnøy, Hjelmeland og Bjerkreim). Bergensregionen (Bergen, Askøy, Fjell, Sund, Øygarden, Meland, Lindås, Radøy,
-Os, Samnanger, Osterøy, Vaksdal, Masfjorden og Fusa)
-Trondheimsregionen (Trondheim, Skaun, Klæbu, Melhus,
-Malvik, Midtre Gauldal, Stjørdal, Rissa, Orkdal, Leksvik).
-Tromsøregionen (Tromsø og Karlsøy).
-
-[Side 134]
-
-134
-
-NOU 2015: 1
-
-Kapittel 7
-
-Produktivitet – grunnlag for vekst og velferd
-
-Tabell 7.1 Årlig bidrag til vekst i verdiskaping per innbygger. 2000 til 2011.1 Prosent
-Bidrag fra
-Bidrag fra
-produktivitetsvekst sysselsettingsvekst
-
-Bidrag fra
-befolkningsvekst
-
-Vekst i verdiskaping
-per innbygger
-
-Osloregionen
-
-3,1
-
-1,3
-
--2,4
-
-2,0
-
-Kristiansandregionen
-
-2,5
-
-4,3
-
--2,1
-
-4,7
-
-Stavangerregionen
-
-4,3
-
-2,8
-
--2,8
-
-4,3
-
-Bergensregionen
-
-4,4
-
-1,3
-
--1,8
-
-3,9
-
-Trondheimsregionen
-
-4,0
-
-1,7
-
--1,9
-
-3,8
-
-Tromsøregionen
-
-3,0
-
-3,1
-
--2,2
-
-3,9
-
-Resten av landet
-
-3,7
-
-0,7
-
--0,7
-
-3,7
-
-1
-
-Regnskapet beskriver hvor mye faktorene bidrar til vekst i verdiskaping per innbygger, ikke hvor mye de vokser i seg selv. Sagt
-med andre ord, dersom totalveksten er lav, vil også bidraget fra eksempelvis sysselsetting bli lavt. Effekten av befolkningsveksten på verdiskaping per innbygger blir eksempelvis stor i Oslo, fordi befolkningen vokser fort i forhold til verdiskapingsveksten. Tallene er høye sammenlignet med BNP per innbygger i nasjonalregnskapet. Det knytter seg til at Menon har brukt
-konsumprisindeks og ikke BNP-deflator.
-Kilde: MENON, basert på Menon (2014).
-
-Trondheim og Oslo har særlige utfordringer i den
-lokalmarkedsbaserte og kommunale sektoren,
-men Trondheim har betydelig bedre vekst i
-eksportrettet sektor. Det er nærliggende å tro at
-veksten i eksportrettet sektor i Kristiansand,
-Stavanger og Trondheim henger sammen med
-
-den petroleumsrettede virksomheten. Bergen har
-også noe vekst i eksportrettet sektor, men skiller
-seg mest ut med svak vekst i statlig sektor og
-sterk vekst i kommunal sektor (Menon 2014).
-Kompetansearbeidsplassutvalget (NOU 2011: 3)
-framhevet i sin analyse betydningen av kunnskap-
-
-Utdanningsnivå
-
-Endringer i utdanningsnivå (prosentenheter) 1980-2013
-
-23
-
-21
-
-Sogndal
-
-Utsira
-
-Trondheim Tromsø
-
-Oslo
-
-Karasjok
-Bergen
-
-Kautokeino
-
-19
-
-Kongsberg
-
-Stavanger/
-Sandnes
-17
-
-15
-Nesna
-13
-
-11
-
-Storbyregioner
-
-Sauda
-
-Små og mellomstore
-byregioner
-9
-
-Småsenterregioner og
-spredtbygde områder
-
-Værøy
-7
-2
-
-4
-
-6
-
-8
-
-10
-
-12
-
-14
-
-16
-
-18
-
-Utdanningsnivå (prosent) 1980
-
-Figur 7.3 Utdanningsnivå, målt ved prosentandel av befolkningen 16 år og over med høyere utdanning
-i BA-regioner i 1980, og vekst i prosentenheter i utdanningsnivå. 1980–2013
-Kilde: Kommunal- og moderniseringsdepartementet (2014).
-
-[Side 135]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-sintensive virksomheter for nasjonal og regional
-vekst, som de mente ville øke i årene framover.
-Denne omstillingen vises tydelig i veksten av personer med høyere utdanning de siste tiårene.
-Samtidig har veksten i stor grad vært konsentrert
-til regioner som hadde et høyt utdanningsnivå i
-utgangspunktet. Figur 7.3 viser at jo høyere utdanningsnivå regionen hadde i 1980, desto høyere
-vekst i andelen personer med høyere utdanning
-har regionen hatt siden.
-Tendensen til konsentrasjon av utdanningskompetanse, ser man enda tydeligere hos de med
-lang høyere utdanning (over fire år). Figur 7.4
-viser en klar konsentrasjon i de større byområdene.
-Det har i første rekke vært en vekst i antallet
-sysselsatte personer i kompetanseintensive næringer i privat sektor og særlig i Osloregionen (NOU
-2011: 3). Osloregionen trer således fram som landets sentrum for kunnskapsintensiv virksomhet.
-Oslo-regionen har tatt 40 pst. av veksten i antall
-
-135
-
-Kapittel 7
-
-personer med lang høyere utdanning de siste ti
-årene. Likevel er det ikke slik at all vekst skjer i
-Oslo. Den sterkeste prosentvise veksten har kommet i de tre andre storbyregionene som nesten
-har fordoblet antallet høyt utdannede på ti år, og
-én mindre byregion som Kongsberg, som hele
-tiden har hatt en stor andel sysselsatte med høyere utdanning. Det er likevel verd å merke seg at
-Osloregionen i mindre grad enn de andre storbyregionene har klart å omsette veksten i personer
-med høyere utdanning de siste 10–15 årene til
-produktivitetsvekst.
-Kompetansearbeidsplassutvalget var opptatt
-av at en utvikling som bidrar til økt sentralisering
-av kompetansearbeidsplasser, kan innebære store
-samfunnsøkonomiske kostnader ved at andre tilgjengelige ressurser, som ikke er like mobile,
-ikke utnyttes fullt ut. Geografisk spredning av verdiskapende aktivitet vil være en forutsetning for
-full utnyttelse av ikke minst menneskelige ressurser og høyest mulig nasjonalinntekt. Bedriftenes,
-
-Bo- og arbeidsmarkedsregioner
-
-Andel av befolkningen over
-16 år med lang høyere utdanning
-10,0 - 13,2% (3)
-6,8 -10,0% (6)
-3,6 - 6,8% (59)
-0,4 - 3,6% (92)
-
-Figur 7.4 Andel med lang høyere utdanning. Bo- og arbeidsmarkedsregioner. 2014
-Kilder: Statistisk sentralbyrå og Kommunal- og moderniseringsdepartementet.
-
-[Side 136]
-
-136
-
-Kapittel 7
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-institusjonenes og menneskenes lokaliseringsvalg
-gjør at kompetansearbeidsplasser i stor grad vokser fram i større arbeidsmarkeder. Større fagmiljøer og et større mangfold av arbeidsgivere er
-attraktivt både for bedrifter som ønsker å ekspandere eller etablere ny virksomhet og for høyt
-utdannede arbeidstakere med behov for karrieremuligheter for seg selv og andre familiemedlemmer. Velfungerende regionale sentra kan være en
-avgjørende faktor for at et regionalt arbeidsmarked skal oppnå en kritisk masse, og med det gi
-grobunn for vekst i kompetansearbeidsplasser
-(NOU 2011: 3).
-
-7.2.8
-
-Minkende regionale forskjeller
-i produktivitet
-Agglomerasjonseffekten (økt produktivitet ved
-agglomerasjon), som er vektlagt i dette kapitlet,
-trekker i retning av økende forskjeller mellom
-regioner (divergens), ved at større byer har produktivitetsfordel. Samtidig kan det forventes minkende inntekts- og produktivitetsforskjeller (konvergens) mellom regioner, fordi kunnskap og innovasjon raskt blir spredt utover landet (diffusjon),
-noe som bidrar til at alle kan trekke på samme
-kunnskap og teknologi (OECD 2012), jf. også
-kapittel 6 om kunnskapsabsorpsjon som viktig
-drivkraft for produktivitet.
-Uavhengig av om man ser på lønnsforskjeller
-(Bütikofer m.fl. 2014), inntektsforskjeller på kommunenivå (Rattsø 2008 og Rattsø og Stokke 2014)
-eller produktivitetsforskjeller på fylkesnivå (Østby
-og Westerlund 2011), er utviklingen i Norge preget av avtakende forskjeller mellom regioner
-generelt, og by og land spesielt, siden 1960-tallet.14
-Midt på 1960-tallet var for eksempel lønnsforskjellen mellom by og land 26 pst., mens den i
-2010 var redusert til 10 pst. (Bütikofer m.fl. 2014).
-Denne tendensen gjelder ikke spesielt for
-Norge, men er noe man finner generelt i OECDområdet. OECD (2012b) har sett på utviklingen i
-en rekke OECD-land i perioden 1995–2007 og
-viser at de aller fleste urbane områdene i 1995
-hadde et nivå på bruttoproduktet per innbygger
-som var over landsgjennomsnittet.15 Samtidig
-hadde et flertall av disse regionene en vekst som
-var lavere enn gjennomsnittet. De områdene som
-klarte å kombinere høyt bruttoproduktnivå med
-14
-
-De ulike studiene bruker litt ulike definisjoner av byområder og landområder i Norge.
-15
-OECD skiller mellom regioner som er enten urbane, i en
-mellomkategori, eller rurale.
-
-høy vekst var bare i urbane regioner, noe som
-skulle indikere klare agglomerasjonseffekter og
-at disse bare finner sted i urbane områder.
-Men den dominerende tendensen er at veksten i urbane områder har en tendens til å bremse
-når de når et visst nivå av bruttoprodukt per innbygger. Forklaringer på denne oppbremsingen
-kan være at de ledende regionene opplever høyere faktorkostnader og/eller ulemper ved agglomerasjonen, slik som høyere transportkostnader,
-mindre produktivitet knyttet til lang pendlingstid
-og arbeidskraftoverskudd (OECD 2012).
-Rattsø og Stokke (2014) antyder også at konsentrasjon av innvandrere med lav utdanning kan
-være en mulig forklaring på svakere inntektsutvikling i byregionene. Men samtidig har andelen
-med lang utdanning økt klart i de største byregionene, med Oslo i spissen, jf. avsnitt 7.2.7 ovenfor.
-Den samlede effekten av dette viser seg antakelig
-i økende inntektsforskjeller innad i storbyregionene, og særlig Oslo, de siste 20 årene (Meld. St.
-9 (2008–2009)).
-Parallelt med mindre økonomiske forskjeller
-mellom regioner i Norge har det vært en økende
-sentralisering av folk og arbeidskraft. Byregionene med høyt inntektsnivå har høy befolkningsvekst. Bütikofer m.fl. (2014) er opptatt av hvilken
-betydning flyttingen fra by til land i perioden fra
-1960 til i dag har hatt for utviklingen. De finner at
-den kraftigste tilnærmingen i lønninger mellom
-by og land skjedde i 1960- og 70-årene. Deretter
-var forskjellen i lønnsnivå ganske stabil, før den
-igjen ble redusert på 2000-tallet. Noe av utviklingen kan skyldes en endring i sammensetningen
-av innflyttere til byene over tid. I de første to tiårene tjente de som flyttet fra mindre sentrale
-områder til byområder noe mer i årene før flyttingen enn de som ble igjen. Etter flyttingen økte lønnen markant og var nesten på nivå med lønnsnivået til arbeiderne i byene. I de siste to tiårene
-tjente flytterne klart mindre enn de som ble igjen
-før flyttingen, og selv om de hadde en bedre
-lønnsutvikling etter flyttingen, tok de ikke igjen
-lønnsnivået til bybefolkningen. Personer som tar
-høyere utdanning, har særlig tendens til å bosette
-seg i byer. I begynnelsen av perioden var det en
-stor forskjell i utdanningsnivå mellom de som flyttet og de som ble igjen. Flytterne hadde også klart
-høyere utdanningsnivå enn byens egen befolkning. Etter hvert som utdanningsnivået har økt,
-har også forskjellen mellom flytterne og de
-bofaste blitt stadig mindre, noe som indikerer at
-selv-seleksjonen blant flytterne har blitt mindre
-over tid.
-
-[Side 137]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-To prosesser har vært sentrale for å forklare
-flytting av de økonomiske tyngdepunktene i
-Norge de siste tiårene. Det ene er framveksten av
-petroleumssektoren, der særlig Vestlandet med
-Stavangerregionen har sterk konsentrasjon av
-oljerelatert virksomhet. Det andre er den store
-strukturendringen der Oslo er gått fra å være et
-sentrum for industri til et sentrum for kunnskapsintensiv tjenesteyting (NOU 2011: 3). Samtidig
-har Osloregionen en stor andel sysselsatte i tjenesteytende næringer med lavere produktivitetsnivå. En betydelig del av sysselsettingsveksten i
-byene er de seneste årene kommet innenfor sektorer med lavere produktivitetsnivå.
-Rattsø (2008) antyder at periferiens vekst også
-kan forklares ved at denne i større grad har vært
-beskyttet mot konjunktursvingninger, gjennom en
-stor kommunal sektor og hjemmemarkedsbasert
-virksomhet. Utviklingen i Norge kan således
-henge sammen med sysselsettings- og lønnsutviklingen i privat og offentlig sektor mellom by og
-land. Fevang m.fl. (2008) undersøker hvilke deler
-av arbeidslivet som er lønnsledende, bl.a. etter
-sentralitet. De finner at kommunal sektor generelt
-har en mer sammenpresset lønnsstruktur i alle
-sentralitetstyper og generelt ikke er lønnsledende. Mens private foretak gjerne bidrar til å
-heve lønnstaket, særlig i de mest sentrale kommunene, hever offentlig, og særlig statlig sektor
-lønnsgulvet i alle kommunetyper.16 Mens gjennomsnittslønnen er forholdsvis lik i kommunal
-sektor mellom sentralitetsnivåene, øker lønnen
-med sentralitet (særlig for de mest sentrale kommunene) for statlig og privat sektor.
-
-7.2.9
-
-Et regionalt paradoks – storbyenes
-manglende innovasjon?
-En parallell til de minkende forskjellene i produktivitet er også påpekt når det gjelder regionale forskjeller i innovasjon. Storbyene har gode
-betingelser for den kunnskapstunge delen av
-næringslivet, som skal gi gode forutsetninger for
-innovasjon og dermed for produktivitetsvekst.
-Gundersen og Onsager (2011) påpeker likevel at
-betydelige forskjeller i ulike regiontypers innovasjonsressurser ikke motsvares av tilsvarende store
-forskjeller i regionale innovasjonsrater.17 Dette
-har blitt omtalt som et regionalt paradoks (Leknes
-16
-
-Fevang m.fl. (2008) finner at helseforetakene er lønnsledende i de minst sentrale kommunetypene.
-17
-FoU-investeringer, andel med høyere utdanning, næringsdiversitet, andel kunnskapsintensive og kreative næringer.
-
-137
-
-Kapittel 7
-
-og Thesen 2013). Likevel har større regioner et
-annet innovasjonsmønster, med mer radikal innovasjon, mer markeds- og produktinnovasjon,
-nyetableringer og internasjonalt innovasjonssamarbeid. Forklaringene som gis på dette regionale
-paradokset, er at næringsgeografien bidrar til å
-utjevne forskjellene mellom by og land. Sterke
-nasjonale klynger (maritim, olje/gass, matsektor)
-med betydelig forskningsinnsats er tungt til stede
-i storbyregioner utenom hovedstaden, og mange
-små og mellomstore byregioner er spesialisert
-innen FoU-intensiv industri og kunnskapsintensiv
-tjenesteyting. Reve og Sasson (2013) problematiserer i hvilken grad Norge er blitt en kunnskapsbasert nasjon, med utgangspunkt i at såkalte
-kunnskapsnav er viktigere enn geografisk nærhet. De viktige kunnskapsbaserte næringene,
-som finans, IT og kunnskapsbaserte tjenester, har
-tyngdepunkt i Osloregionen, men er tett knyttet til
-nettopp energisektoren, maritime næringer og
-sjømatproduksjon. Dette har gitt en geografisk
-arbeidsdeling der storbyene fungerer som nasjonalt administrasjonssentrum og sted for utvikling
-og distribusjon av kunnskapsbaserte tjenester.
-Vatne (2005) mener at dette kan hemme veksten i
-de næringene som baserer seg på utvikling og
-kommersialisering av ny kunnskap. Særlig for
-Oslo-, Bergens-, og Trondheimsregionen mangler
-det i noen grad en kobling mellom forskningsbasert og mer praktisk, produksjonsorientert kunnskap. De kunnskapsbaserte tjenestene er helt
-avhengige av å være komplementære til de sterke
-klyngene hvis de skal lykkes internasjonalt (Reve
-og Sasson (2013).
-Det pekes på at utfordringene er særlig store i
-Osloregionen. Ifølge Onsager og Sørlie (2010)
-lider regionen under mangelen på et effektivt regionalt beslutningssystem og en tydelig innovasjons- og utviklingsledelse med gjennomføringskraft for hele Osloregionen. Men også for de
-andre storbyregionene er det klare styringsutfordringer (Onsager m.fl. 2010).
-En del av utfordringen er knyttet til at
-næringslivet i storbyregionene opererer på tvers
-av kommuner og fylkeskommuner. For å løse
-utfordringen i disse flerkommunale byområdene
-har det vokst fram et system av nettverksstyring.
-Selv om nettverkene har klart å skape et strategisk samarbeid i en større region, er ressurstilgangen til disse nettverkene relativt beskjeden, og
-handlekraften ligger først og fremst hos de
-enkelte partnerne og aktørene i nettverket (Farsund og Leknes 2010).
-
-[Side 138]
-
-138
-
-NOU 2015: 1
-
-Kapittel 7
-
-Produktivitet – grunnlag for vekst og velferd
-
-7.3
-
-Politikkrelevante analyser
-
-7.3.1
-
-Infrastrukturinvesteringer kan gi
-agglomerasjonseffekter
-
-Mens det er mye litteratur om grenser for
-byvekst, er det ikke skrevet mye om minstestørrelser for byer. Norges bystruktur, med mange
-småsteder, gjør at enkelte arbeidsmarkeder er for
-små og har for lav tetthet til å gi særlig potensial
-for agglomerasjonsfordeler. Transportinvesteringer kan bidra til økt produktivitet gjennom kobling av arbeidsmarkeder. Potensialet for interaksjon påvirkes både av kvaliteten ved transportsystemet og av arealanvendelsen i det konkrete
-området (Straatemeier 2008).
-Engebretsen og Gjerdåker (2012) viser at det
-er en sammenheng mellom befolkningsutvikling
-og tilgang på arbeidsplasser innenfor 45 minutters
-reisetid (akseptabel daglig pendlingsavstand). I
-områder i Norge som i dag har under 4 000
-arbeidsplasser, har det vært betydelig nedgang i
-bosettingen, jf. figur 7.5. Områder med 4 000–
-10 000 arbeidsplasser har vært preget av stagnasjon, mens større områder enn dette har hatt
-vekst. Befolkningsveksten har vært særlig stor i
-områder der det er mer enn 100 000 arbeidsplasser innenfor 45 minutters reisetid.18
-Arbeidsmarkedets størrelse kan påvirkes
-direkte av kommunikasjonsmulighetene. Kompe-
-
-tansearbeidsplassutvalget framhevet betydningen
-av å knytte mindre arbeidsmarkeder sammen
-gjennom infrastrukturinvesteringer, som et avgjørende ledd i å stimulere til utvikling av robuste
-arbeidsmarkeder også utenfor storbyområdene.
-Dynamiske arbeidsmarkeder forutsetter et godt
-transportnett i form av infrastruktur og transportsystemer (NOU 2011: 3). Investeringer som utvider eller knytter sammen regionale arbeidsmarkeder, kan derfor skape mer robuste regioner og
-legge grunnlaget for agglomerasjonsfordeler og
-økt produktivitet. Et virkemiddel for å skape
-større arbeidsmarkeder er transportinvesteringer som bidrar til å redusere reisetider og således
-til å skape bedre kobling mellom arbeidsplasser
-og arbeidstakere. Økt mulighet for pendling kan
-gi bedre samsvar i arbeidsmarkedet mellom
-etterspurte og tilbudte kvalifikasjoner, ved å
-styrke arbeidsgivers tilgang til ulike kategorier
-arbeidskraft og arbeidstakers tilgang til ulike
-typer arbeid. Forskning om befolkningens
-arbeidsreiser indikerer at arbeidstakerne i byområdene nå aksepterer lengre avstander mellom
-bolig og arbeidssted enn tidligere: I gjennomsnitt
-har arbeidsreisen økt fra omtrent 11 km til 16 km
-18
-
-Figuren er basert på målinger på grunnkretsnivå og omfatter arbeidsplasser som er stedfestet. Grunnkretsene er
-gruppert i 20 like store grupper etter tilgangen på arbeidsplasser.
-
-Befolkningsutvikling og antall arbeidsplasser innenfor 45 min.
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-
-0
-
--5
-
--5
-
--10
-
--10
-
--15
-
--15
-
-Antall arbeidsplasser
-
-Figur 7.5 Befolkningsutvikling 2001–2010 etter antall arbeidsplasser innenfor 45 minutter med bil (inkl.
-ferge) høsten 2010. Reisetidene beregnet etter skiltet hastighet. Prosent
-Kilde: Engebretsen og Gjerdåker (2012).
+Kauhann og Maliranta (2004).
+
+Figur 8.7 viser spredning i produktivitetsutviklingen mellom foretak i samme næring i perioden 1995 til 2012. Som figuren viser har den gjennomsnittlige årlige produktivitetsveksten vært konsentrert rundt null for de fleste næringene, men det har vært varierende grad av spredning i de ulike næringene. Halene til venstre viser gruppen foretak som har hatt en gjennomsnittlig negativ produktivitetsutvikling, mens halene til høyre viser foretakene som har hatt en gjennomsnittlig positiv produktivitetsutvikling. Jo lenger halen mot høyre er, desto flere foretak har hatt en positiv produktivitetsutvikling. Noen, men relativt få, foretak, har hatt en svært høy produktivitetsvekst og på den måten bidratt til å trekke opp den samlede veksten. Den delen av produktivitetsutviklingen som skyldes at eksisterende foretak legges ned og nye etableres er ikke fanget opp i figur 8.7.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Spredning i gjennomsnittlig årlig vekst i produktivitet.<sup>2 </sup>1995 – 2012. Faste priser
+
+<sup>1</sup> Annen vareproduksjon defineres som primærnæringer, kraftforsyning og bygg og anlegg.
+
+<sup>2</sup> Den horisontale aksen angir produktivitetsvekst, mens den vertikale aksen angir tetthet av foretak på hvert nivå. Observasjonene med produktivitetsvekst i laveste og høyeste fem persentiler er fjernet. Kun foretak som er med hele perioden er med i utvalget.
+
+Statistisk sentralbyrå.
+
+Stor spredning mellom virksomheter i samme næringer kan tyde på at ressursene ikke flyttes raskt dit de kaster mest av seg. Samtidig kan det være mye å hente på å flytte ressurser fra bedrifter med svak produktivitetsutvikling til virksomheter der produktiviteten utvikler seg bedre. Ifølge Syverson (2011) er store og vedvarende produktivitetsforskjeller mellom virksomheter, et trekk man finner igjen i mange land. Forskjell i ledelse, kvalitet på arbeidskraft og kapital samt bruk av IKT er blant de mange forklaringene som trekkes fram. Det konkluderes imidlertid med at man vet lite om hva som ligger bak slike produktivitetsforskjeller.
+
+1.  **Hvor omstillingsdyktig er norsk næringsliv?**
+
+En omstillingsdyktig økonomi karakteriseres ved at ressurser lett kanaliseres dit de kaster mest av seg og ved at ledige ressurser raskt fanges opp i alternative anvendelser. God omstillingsevne gir lavere kostnader ved konjunktursvingninger og endringer i de økonomiske rammebetingelsene. Omstillingsevne har dermed stor betydning for inntektsnivået på lang sikt.
+
+Norge har i stor grad lykkes med omstillinger. De siste fire tiårene har dette i noen grad skjedd ved at en del av næringslivet er blitt store leverandører til petroleumssektoren. Denne omstillingen har bidratt til innovasjon og ny teknologi. Drahjelpen fra petroleumsvirksomheten har samtidig langt på vei skjermet norsk økonomi fra lav aktivitet og høy arbeidsledighet under og i kjølvannet av finanskrisen fra 2008, slik mange andre land i Europa erfarer.
+
+Norsk økonomi står imidlertid overfor omstillinger framover, etter hvert som oljevirksomheten bygges ned. Om denne nedbyggingen skjer gradvis over lang tid, vil disse omstillingene trolig være overkommelige. Utfordringene vil bli større hvis aktiviteten reduseres raskt, for eksempel som følge av en varig lav oljepris. Norsk økonomi vil da være meget sårbar, jf. omtalen i kapittel 3.
+
+En godt utdannet og omstillingsdyktig arbeidsstyrke, virksom konkurranse og velfungerende finansmarkeder som bidrar til at kapitalen blir kanalisert dit den kaster mest av seg vil bidra til å lette omstillingskostnadene i økonomien. Et fleksibelt og inkluderende arbeidsmarked som reduserer risikoen for at utsatte grupper faller ut av arbeidsmarkedet, er viktig.
+
+1.  **Mobilitet i arbeidsmarkedet og kostnader ved omstilling**
+
+En mobil arbeidsstyrke er en forutsetning for arbeidsmarkedet skal fungere godt. God utnyttelse av arbeidskraften fordrer et godt samsvar mellom tilbud og etterspørsel i regionale arbeidsmarkeder. Mobilitet er ikke bare viktig når bedrifter legges ned og nye oppstår, men også når det skjer endringer innad i bedriftene.
+
+Størrelsen på arbeidsledigheten og yrkesdeltakelsen gir en indikasjon på en økonomis omstillingsevne. Norge har siden årtusenskiftet hatt lavere arbeidsledighet og høyere yrkesdeltakelse enn nesten alle andre OECD-land, jf. figur 3.10 i kapittel 3.
+
+I OECDs mobilitetsindeks fra 2009 er Norge blant de landene som har høyest mobilitet i arbeidsmarkedet, målt bl.a. ved arbeidsledighet, flytting av arbeidskraft og forskjeller i arbeidsledighet mellom næringer. Disse resultatene samsvarer godt med andre funn. I Holden I-utvalgets rapport fra 2000 (jf. NOU 2000: 21 *En strategi for sysselsetting og verdiskaping*) pekes det bl.a. på at den geografiske mobiliteten blant arbeidsledige i Norge også under nedgangsperioden på slutten av 1980-tallet og under oppgangsperioden midt på 1990-tallet var relativt høy.
+
+Flere internasjonale studier viser at flyttetilbøyeligheten øker med utdanningsnivået. Machin m.fl. (2011) finner bl.a. at lengden på den obligatoriske utdannelsen øker mobiliteten mellom regioner. Regionene med størst arbeidskraftmobilitet ser også ut til å ha høyest sysselsettingsvekst, jf. Stambøl (2005). Denne sammenhengen er sterkest for høyt utdannet arbeidskraft. En viktig årsak til dette er trolig at høyt utdannede har god tilgang til det nasjonale arbeidsmarkedet. Siden mye av omstillingene framover trolig vil være knyttet til vekst i kunnskapsintensive tjenestenæringer, er det viktig at utdanningsinstitusjonene produserer gode kandidater med relevant utdanning.
+
+Globalisering har bidratt til at arbeidskraft har blitt mer mobil på tvers av landegrenser. Særlig siden EU-utvidelsen i 2004 har det vært en kraftig arbeidsinnvandring til Norge, jf. omtale i kapittel 3. Norske studenter har samtidig fått økte muligheter til å utdanne seg i utlandet, samtidig som antallet utenlandske studenter i Norge har økt. Som det pekes på i kapittel 10 er mobilitet i arbeidsmarkedet en viktig kilde til kunnskapsspredning.
+
+Salvanes m.fl. (2009) analyserer kostnader på kort og lang sikt for de som mister jobben ved store nedbemanninger og bedriftsnedleggelser i Norge. De finner at det skjer en betydelig overgang fra jobb til varige trygdeytelser i slike situasjoner, men at omstillingene i liten grad påvirker lønnsnivået for de som jobber. Resultatene stemmer godt overens med tidligere studier for Norge og Europa for øvrig.
+
+Den største kostnaden ved omstilling er at noen langvarig faller ut av arbeidsstyrken etter en bedriftsnedleggelse. Salvanes m.fl. (2009) finner at om lag 12 pst. av de som mistet jobben ved en bedriftsnedleggelse i perioden 1991 – 2000, var ute av arbeidsstyrken fem år etter. Dette er om lag 3,5 prosentenheter høyere enn for en kontrollgruppe som ikke ble omfattet av bedriftsnedleggelser i samme periode. Huttunen m.fl. (2011) finner at om lag 18 pst. ikke var i arbeid syv år etter en bedriftsnedleggelse i industrien og at majoriteten av disse, nærmere 13 pst. av de opprinnelig oppsagte, står utenfor arbeidsstyrken. Også Rege m.fl. (2009) viser at det er en markant økning i uføretrygding i etterkant av bedriftsnedleggelser og nedbemanninger. Fulltidsansatte som i 1995 arbeidet i en bedrift som ble lagt ned mellom 1995 og 2000 hadde 24 pst. høyere sannsynlighet for å være ufør i 2001 enn andre arbeidstakere.
+
+En viktig årsak til at bedrifter legges ned er økt konkurranse fra utlandet. Balsvik m.fl. (2014) finner at økt importkonkurranse fra Kina har medført lavere industrisysselsetting i lokale arbeidsmarkeder. Nesten 10 pst. av reduksjonen i sysselsettingen i industrien fra 1996 til 2007 kan ifølge denne studien forklares av økt importkonkurranse fra Kina. Virkningen har vært særlig stor for ufaglært arbeidskraft, som i større grad har blitt arbeidsledige eller falt permanent ut av arbeidsstyrken og blitt varige stønadsmottakere. Ifølge analysene påvirkes ikke lønnsnivået av nedbemanning eller bedriftsnedleggelse.
+
+Endringer i valutakursen kan også være en viktig drivkraft for omstilling. Ekholm m.fl. (2011) ser på effekten av et valutakurssjokk på sysselsetting, produksjon, investering og produktivitet i industrien. Hypotesen er at en styrking av kronen (realappresiering) kan øke konkurransepresset og tvinge fram restrukturering i industrien, som igjen vil gi produktivitetsgevinster. I hvilken grad konkurransepresset i en næring påvirkes av et sjokk i valutakursen, avhenger av hvor konkurranseutsatt næringen er. Forfatterne studerer perioden 2002 til 2004 da kronen styrket seg kraftig og sysselsettingen i industrien falt med 11 pst. Nesten halvparten av fallet skjedde i bedrifter som fortsatte virksomheten. Omstillingen førte til at arbeidsproduktiviteten i norsk industri økte med hele 24 pst. i perioden. En dekomponering av produktivitetsveksten viste at veksten i hovedsak var knyttet til bedret produktivitet innad i bedrifter, og en stor del av dette kunne tilskrives styrkingen av kronen. Produktivitetsøkningen var større jo større andel av bedriftens salg som var eksport og desto mindre andel av innsatsfaktorene som var importert. Studien bekrefter at økt konkurransepress fra utlandet bidrar til å stimulere effektivitet og produktivitet.
+
+Ifølge Norman og Ulltveit-Moe (2008) omstiller norsk økonomi seg i stor grad fra industri til kunnskapsintensive tjenester. Bedriftsintern vekst og nedbemanninger gir en nettoøkning i jobber for personer med høyere utdanning og en nettoreduksjon i jobber for personer med lavere utdanning. Omstillinger kan dermed føre til at jobber utført av lavt utdannede faller bort. Samtidig skjer det meste av veksten i kunnskapsintensive næringer i store byer og hovedstadsområdet. Det er derfor grunn til å forvente at omstillinger framover vil bidra til ytterligere urbanisering. Hvordan urbanisering kan fremme produktivitet er omtalt nærmere i kapittel 7.
+
+Måten det norske arbeidsmarkedet fungerer på, med universelle og sjenerøse velferdsordninger, begrenser usikkerheten for arbeidstakere som blir berørt av omstillinger. Dette bidrar til større risikovillighet og høyere evne til omstilling og innovasjon. Et system med lokale forhandlinger i industrien der produktivitetsvekst er ett av kriteriene for lønnsvekst, bidrar også til å redusere motstanden mot omstillinger. Det kan imidlertid være store kostnader ved omstilling for den enkelte arbeidstaker, for bedrifter og for samfunnet som helhet. I noen grad kan kostnadene ved omstilling reduseres gjennom tiltak for å sikre fleksibilitet i arbeidsmarkedet og gjennom å ha gode institusjoner og systemer for å følge opp de som faller utenfor.
+
+I 2013 mottok i overkant av 300 000 personer uførepensjon. Om lag 80 pst. av disse var helt uføre, mens de resterende mottok en gradert ytelse. Det høye uførenivået er bl.a. en konsekvens av at det er vanskelig å omstille seg til andre yrker for mange av de som faller ut av arbeidslivet. Dette kan skyldes lavt utdanningsnivå og at de er spesialisert innenfor yrker som forsvinner. Et generelt høyt lønnsnivå gjør også at kravene til produktivitet for den enkelte blir høyt. Det kan også være trekk ved utformingen av de norske velferdsordningene som bidrar til at enkelte faller varig ut av arbeidsstyrken. For samfunnet er det særlig kostbart.
+
+Tiltak for å få flere inn i arbeidslivet kan i en del tilfeller bidra til å redusere produktiviteten slik den måles, jf. omtale i kapittel 4. Dette betyr imidlertid ikke at det ikke er samfunnsøkonomisk lønnsomt å få flere i utsatte grupper inn i jobb. Det vil også redusere kostnadene ved omstillinger, noe som kan gi store positive produktivitetsgevinster. For at få med uføreytelser skal komme tilbake i arbeid, er det avgjørende at stønadssystemet er innrettet slik at nødvendige omstillinger ikke får varige effekter på yrkesdeltakelsen.
+
+1.  **Nyetablering og omstilling i etablerte foretak**
+
+Tradisjonelt blir nyetablering av foretak sett på som en viktig kanal for utvikling av varer, tjenester og konkurranse. Ofte forekommer det store teknologiomlegginger ved nyetableringer eller ved endringer i markedsandeler som kan påvirke produktivitetsutviklingen. Det foregår en betydelig omstrukturering av næringslivet ved at eksisterende bedrifter legges ned og nye oppstår. Internasjonale studier viser at det er store og varige produktivitetsforskjeller mellom bedrifter innen samme næring, og at det er bedrifter med lav produktivitet som har størst sannsynlighet for å bli nedlagt. Dette er en viktig forklaring på den historiske produktivitets- og velstandsveksten i høyinntektsland.
+
+Bare 30 pst. av foretakene som ble etablert i Norge i 2007, var fortsatt aktive i 2012. Til gjengjeld hadde foretakene som overlevde, samlet sett nesten fire ganger så mange sysselsatte i 2012 som de hadde i 2007.
+
+I 2013 ble det etablert i overkant av 50 000 nye foretak i Norge, som utgjør om lag 13 pst. av alle foretak, jf. figur 8.8. Figuren viser at det var en topp av nyetableringer i 2006, da nyetableringer sto for 17 pst. av alle foretak, og en bunn i 2009 da nyetableringer sto for 12 pst. av alle foretak. Antall nyetableringer lå høyere enn antall nedleggelser i årene fra 2001 til 2007, med unntak av 2003. I årene etter finanskrisen var det imidlertid flere foretak som ble nedlagt enn etablert. Etter hvert ser denne trenden igjen ut til å ha snudd.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Nyetablerte og nedlagte foretak i privat sektor. Prosent av alle foretak
+
+Statistisk sentralbyrå.
+
+Figur 8.9 viser at etableringsandelen i Norge er lav sammenlignet med andre OECD-land. I Norge blir i tillegg en mindre andel av de unge foretakene til hurtigvoksende bedrifter. Både EUs Innovation Union Scoreboard og OECDs rapport The Dynamics of Employment Growth (2014) viser at andelen små foretak som kan karakteriseres som hurtigvoksende, ligger langt lavere i Norge enn i de fleste andre land.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Etableringsandel i et utvalg OECD-land. Prosent av alle foretak
+
+OECD.
+
+Bedriftsstørrelse har en betydning for produktivitet. Registerdata fra Statistisk sentralbyrå viser at bedrifter med flest ansatte bidro relativt mest til den samlede produktivitetsveksten i Norge i perioden 1995 – 2012. Deretter kom de mellomstore bedriftene, mens de med færrest ansatte bidro minst til den samlede produktivitetsveksten.
+
+Familieeide bedrifter anslås å utgjøre om lag to tredeler av alle bedrifter i Norge. Disse bedriftene har gjerne få ansatte og har ofte i mindre grad et mål om ekspansjon enn andre privateide bedrifter. Ifølge Kindersley (2006) er den gjennomsnittlige andelen familieeide bedrifter over 75 pst. i industrialiserte land. Ifølge Barth m.fl. (2002) er norske familiebedrifter mindre produktive enn bedrifter med en annen eierform. Denne forskjellen er anslått til om lag 10 pst. Produktivitetsforskjellen skyldes imidlertid ikke eierskapet i seg selv, men organiseringen av den daglige ledelsen. I familiebedrifter hvor en person fra eierfamilien samtidig er daglig leder, er produktiviteten klart lavere enn i ikke-familiebedrifter. Familiebedrifter med en ekstern daglig leder er like produktive som ikke-familiebedrifter.
+
+Også Bloom m.fl. (2014) peker på at bedriftsledelse er viktig for produktivitet. For å måle bedriftsledelse har forfatterne utarbeidet *The World Management Survey*, som er gjennomført blant ledere i nærmere 40 land. Studien er bl.a. basert på en spørreundersøkelse blant bedriftsledere i en rekke land, der en høy skår indikerer god ledelse. Faktorer som bidrar til at bedrifter oppnår en lav ledelsesskår er mangel på effektive mål, mangel på kartlegging av bedriftens utvikling og at bedriften mangler et system for å håndtere vedvarende dårlige prestasjoner hos ansatte. Sverige, som er det eneste nordiske landet i studien, kommer svært godt ut på bedriftsledelse. Forfatterne mener at produktivitetsforskjellene de finner mellom bedrifter og land et stykke på vei kan forklares med ulik ledelsespraksis. Det antydes at så mye som mellom en firedel og en tredel av produktivitetsforskjellen mellom land og innad i et land kan henge sammen med ledelse. Forfatterne trekker fram at konkurranse i produktmarkedene og reduksjoner i etableringshindringer er viktige faktorer for å stimulere til god ledelse. Reguleringer som hindrer effektiv reallokering av ressurser samt barrierer mot utdanning og opplæring, kan ifølge forfatterne hindre en positiv ledelsesutvikling.
+
+Nordisk Ministerråd publiserte i 2014 en rapport som tar for seg sammenhengen mellom arbeidsmiljø og produktivitet. Prosjektet bygger på nasjonale registerdata og undersøkelser i nordiske land i perioden 2000 til 2010. Analysene viser en positiv sammenheng mellom et godt arbeidsmiljø og trivsel blant medarbeiderne på den ene siden og virksomhetens produktivitet på den andre siden. Denne sammenhengen ser ut til å gjelde for alle de nordiske landene. For Norge finner rapporten at et lavt sykefravær gjennomgående går sammen med en høy produktivitet, men rapporten gir ikke i seg selv et grunnlag for å fastslå at det her er en årsakssammenheng.
+
+Om lag tre firedeler av alle bedriftsavviklinger i Norge er, ifølge Renestad og Christophersen (2013), frivillige og snaut en firedel er knyttet til konkurser, mens andelen som skyldes sammenslåing og oppkjøp er liten. Det er imidlertid store variasjoner mellom år. Eksempelvis var det i 2007 en sammenslåings- og oppkjøpsaktivitet som utgjorde i underkant av 20 pst. av alle bedriftsavviklinger, mens slik aktivitet nesten ikke fant sted i 2011. Det er likevel en rekke forhold slike tall ikke belyser. Hvorvidt opphørs- og konkursmekanismene fungerer godt nok til å velge ut hvilke bedrifter som forsvinner, hvor raskt det går og til hvilke kostnader det skjer, avhenger av en rekke faktorer. Blant annet er kostnadene knyttet til oppstart av nye virksomheter eller bedriftsavgang viktig. Ifølge IMFs rapport om finansiell stabilitet fra 2014 har Norge et godt system for konkurshåndtering. Det er lave kostnader forbundet med konkurser, og behandlingen av konkurser er lite tidkrevende i Norge sammenlignet med andre land. Det samme gjelder for å starte virksomheter i Norge, sammenlignet med gjennomsnittet i OECD, jf. kapittel 5.
+
+OECDs Skills Outlook fra 2013 viser at norske bedrifter og arbeidstakere omstiller seg raskt. Figur 8.10 viser andelen ansatte som i 2011 rapporterte at deres arbeidsplass hadde vært gjennom en substansiell restrukturering eller omorganisering de siste tre årene. Målt på denne måten er de fire nordiske landene bland landene med høyest omstillingstakt. I Norge har hele 41 pst. av de ansatte opplevd organisatoriske endringer de siste tre årene, og innføring av ny teknologi skjer raskt. Ifølge OECD-undersøkelsen rapporterte 48 pst. av norske arbeidstakere at de hadde opplevd innføring av en ny produksjonsprosess eller teknologi de siste tre årene.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Prosentandel av arbeidstakere som har rapportert om substansiell restrukturering eller omorganisering av sin arbeidsplass de tre siste årene. 2011
+
+OECD.
+
+Det finnes flere eksempler på hvordan næringer og bedrifter har klart å omstille produksjonen til nye markeder, bl.a. gjennom å ta i bruk egenutviklede eller eksisterende teknologier. Borregaards omstilling fra en cellulosefabrikk til et demonstrasjonsanlegg for ny teknologi i treverksindustrien er ett slikt eksempel. Andre eksempler finnes blant leverandører til petroleumsvirksomheten, som i mange tilfeller er bedrifter som tidligere produserte for skipsindustrien. Kompetansen i leverandørnæringene til å utvikle avanserte, høyteknologiske produkter kan dessuten benyttes også i andre deler av samfunnet, bl.a. i helse- og omsorgssektoren. Dette viser betydningen av læring («spill-over-effekter») som kan fremme omstillingsevnen. Ved en nedtrapping av petroleumssektoren er det viktig at eksisterende kompetanse og teknologi kan finne nye markeder å videreutvikles i.
+
+Over flere tiår har man sett tiltakende spesialisering i næringslivet. De fleste varer og tjenester som handles internasjonalt er i dag resultat av en lang internasjonal verdikjede med innsatsvarer fra og produksjon i flere land. Med lengre verdikjeder vil internasjonale nettverk, koblinger og kunnskapsoverføringer bli stadig viktigere. Det er ikke lenger slik at et sluttprodukt blir produsert bare på ett produksjonsanlegg. Selvstendige tjenesteleverandører har fått en viktigere rolle, inkludert salg av støtte- og andre tjenester i sluttmarkedet. Samlet utgjør innsatsvarer og -tjenester over 66 pst. av verdien av varene og 70 pst. av verdien av tjenestene som handles (OECD 2013).
+
+Norge skiller seg ut ved at andelen samlet eksport som er produsert med innsats av varer og tjenester fra andre land er lav, mens andelen norsk eksport som brukes som innsats i produksjon i andre land er høy. Det innebærer at norsk næringsliv i stor grad er orientert framover i verdikjeden, mot sine nære kunder. Det betyr at norsk næringsliv i relativ liten grad er involvert i de internasjonale verdikjedene. I innovasjonsundersøkelsen, gjennomført av Statistisk sentralbyrå, trekker foretakene fram samarbeid og kunnskapsutveksling med leverandører og kunder som viktige innovasjonsdrivkrefter. Konsekvensene av at norsk næringsliv i relativt liten grad tar del internasjonale verdikjeder kan være at teknologiutvikling, markedssignaler og ny kunnskap kommer sent eller krever større innsats enn i andre land.
+
+1.  **Innovasjon og entreprenørskap**
+
+*Et viktig grunnlag for omstilling i form av nye arbeidsplasser og nye markeder, er at foretakene utvikler nye eller forbedrede produkter og prosesser. En ny idé eller oppfinnelse blir ikke til en innovasjon som gir verdiskaping og produktivitetsvekst før den er kommet til praktisk anvendelse og skaper verdier. Bare en begrenset andel av næringslivets innovasjoner er basert på forskning, i Norge og i andre land.*
+
+*Det er i næringslivet selv, i foretakenes styre og ledelse, at beslutningene om å investere i FoU og innovasjon blir tatt. Disse beslutningene påvirkes av «den store innovasjonspolitikken», som omfatter rammevilkår som konkurranseforhold, skattesystemet, utdanning, finansiering, egenkapitalmarkeder mv. De påvirkes også av de direkte virkemidlene («den lille innovasjonspolitikken») som tilskuddsordninger, skattefordeler, offentlig finansiering av forskningsinstitutter mv. For at de direkte virkemidlene skal virke fullt ut og bidra til at det gjennomføres mer innovasjonsaktivitet enn ellers, må den store innovasjonspolitikken være på plass.*
+
+*Den overveiende delen av verdens forskning og innovasjon skjer utenfor Norges grenser. Imitasjon eller adopsjon av den teknologien som allerede er utviklet kan være en effektiv måte for et land å nærme seg den teknologiske fronten på, og dette er også på de fleste områder enklere enn å utvikle egen teknologi. For å forstå og assimilere den relevante kunnskapen som må importeres, trenges både et høyt nasjonalt kompetansenivå og innsikt i den internasjonale forskningsfronten. I praksis består næringsutvikling av kombinasjoner av egenutvikling og kopiering eller adopsjon av løsninger og innsikt utviklet i utlandet. Innsikt i og overføringskanaler for løsninger og metoder utviklet andre steder, er viktige bidrag til lansering og forbedring av egne produkter og prosesser.*
+
+*Tilgang på ressurser som gode forskere, god infrastruktur og gode kunnskapsmiljøer styrker norsk næringslivs konkurranseevne. Om utdanningssystemet og andre institusjoner som er kilder til kunnskap både nasjonalt og internasjonalt leverer gode kandidater, er det opp til næringslivet å dimensjonere sin innsats for sine formål. På den annen side er det en risiko for at næringslivet på egenhånd vil investere mindre i kunnskapsoppbygging og FoU enn det samfunnsøkonomisk ønskelige, fordi resultater, metoder og funn fra foretakenes forskning også har effekter utover bedret lønnsomhet for den enkelte bedrift. Gevinster for andre norske bedrifter inngår ikke i den enkelte bedriftens investeringskalkyler. Det er derfor i samfunnets interesse å stimulere næringslivet til å bygge opp og utnytte kunnskap gjennom forskning og utvikling.*
+
+*Til tross for en forholdsvis god samlet produktivitetsutvikling plasserer norsk næringsliv seg gjennomgående nær eller under gjennomsnittet i internasjonal sammenheng når det gjelder innovasjons- og FoU-aktivitet, tilgangen til venture-kapital og investeringer i ulike former for bedriftsspesifikk kunnskapskapital.*
+
+*Investeringer i ulike former for bedriftsspesifikk kunnskapskapital (immaterielle verdier) er lavere i Norge enn i de fleste andre OECD-land. I flere andre land er slike investeringer nå viktigere for verdiskapingen enn tradisjonelle investeringer i fysisk kapital.*
+
+*FoU-aktivitet er vanligvis høyest i store foretak. Lav FoU-innsats i Norge skyldes bl.a. at vi har relativt sett færre store foretak enn mange andre land. En spesiell utfordring for Norge er derfor mangelen på typiske FoU-aktører.*
+
+*Næringslivet trekker selv fram for høye kostnader og mangel på finansiering som forklaringer på lav innovasjonsaktivitet. Det forholdet som ifølge de siste innovasjonsundersøkelsene særlig og i økende grad har bidratt til å begrense innovasjonsaktiviteten, er problemer med å holde på eller rekruttere kvalifisert personell. I 2012 trakk også usikkerhet om etterspørselen ned aktiviteten. Utdanningssystemet sitter med en viktig nøkkel til forskningsaktiviteten i næringslivet. Tiltak som bedrer produktiviteten i undervisningssektoren vil kunne bidra til å trekke opp produktiviteten også i næringslivet.*
+
+*Norge skiller seg fra andre land ved at både privatpersoner, venturefond og en del institusjonelle investorer ser ut til å velge bort investeringer i nye, voksende bedrifter. Noe av dette skyldes skattefavoriseringen av eiendom, men kommisjonen mener at langsiktige investorer bør kunne spille en større rolle for egenkapital til unge og voksende foretak.*
+
+*Det ser ut til å være misforhold mellom hvor mye midler som bevilges over statsbudsjettet til forskning og hvor lite som bevilges til å ta resultater og funn i bruk og bringe dem til markedet. Tilskudd fra offentlige såkornfond for næringslivet er et eksempel på virkemidler for kommersialisering og markedslansering. Lovendringer som pålegger universitetene å legge til rette for kunnskapsbasert næringsutvikling gjennom kommersiell utnyttelse av forskningsresultater, og gir universitetene eierrettigheter til arbeidstakeroppfinnelser, er et annet eksempel. Målet er i begge tilfeller å øke verdiskapingen, og alle parter skal tjene på samarbeid – både forskere, bedrifter og investorer. Derfor har universitetene opprettet såkalte Technology Transfer Offices (TTO). Det er viktig at utformingen av virkemidlene evalueres og forbedres løpende. Kommisjonen mener at økt vekt på kommersialisering kan bidra til å få mer næringsaktivitet og verdiskaping ut av forskningen i privat og offentlig sektor. Støtte til store forskningsbedrifter ser ut til å kaste mest av seg, ifølge nyere forskning. Disse resultatene tilsier at de offentlige virkemidlene fremover i større grad bør rettes inn mot de store og profesjonelle FoU-foretakene. Fornyelse til nytt, kompetansebasert næringsliv krever imidlertid også nye bedrifter på nye områder. Offentlig politikk må legge til rette både for vekst i etablerte foretak og fornying ved vekst i nyetablerte foretak.*
+
+1.  **Utfordringer for innovasjon og kunnskapsbruk i næringslivet**
+
+Et viktig grunnlag for omstilling i form av nye arbeidsplasser og nye markeder, er at foretakene utvikler nye eller forbedrede produkter og prosesser. Innovasjon innebærer å etablere noe nytt og å bringe det til markedet. En ny idé eller oppfinnelse blir ikke til en innovasjon før den kommer til praktisk anvendelse og skaper verdier. Foretakets beslutning om å gjennomføre en innovasjonsprosess avhenger av tilgang til ideer og et miljø av kvalifiserte medarbeidere som kan relatere en idé til nye eller forbedrede produkter. Det handler også om tilgangen til produksjonsressurser, finansiering, markeder og rammebetingelser som skattesystem, offentlige institusjoner mv.
+
+Ideer og innovasjon kan ha utspring i formell forskning eller i mindre formaliserte kunnskapsprosesser. Næringslivet vil i utgangspunktet investere mindre i kunnskap enn det som er samfunnsøkonomisk lønnsomt, fordi eiendomsretten til og mulighetene for å utnytte kunnskap er større enn det enkelte foretaket alene kan ta del i. Andre foretak kan utnytte etablert kunnskap i andre sammenhenger, eller videreutvikle den til nye produkter og prosesser uten å måtte legge ned de samme grunnlagsinvesteringene. Denne markedssvikten innebærer at det offentlige har flere roller knyttet til forskning og innovasjon, både gjennom å gjøre innsatsfaktoren «kunnskap» så god som mulig for næringslivet, og ved å stille den til rådighet for så mange som mulig. Dette må bl.a. ivaretas gjennom utdanningssystemet, finansieringsordninger for forskning og innovasjon, et system for immaterielle eiendomsrettigheter og ved å tilby ordninger som senker den marginale prisen på forskning og innovasjon.
+
+Det er vanlig å skille mellom gradvise innovasjoner og mer radikale innovasjoner. Radikale innovasjoner innebærer å skape kvalitativt nye produkter, prosesser eller tenkesett, enten teknologisk eller på andre områder. Slike innovasjoner kan gjerne ha sitt utspring i banebrytende forskning og kan utdatere eksisterende produkter eller prosesser. Gradvise innovasjoner, gjerne gjennom videreutvikling av eksisterende produkter, forekommer langt hyppigere, og den samlede økonomiske effekten av gradvise innovasjoner kan bli betydelig. I praksis er overgangen flytende mellom de ulike typene innovasjoner. Nytten av å kategorisere innovasjoner er også tvilsom – det er først i ettertid man vil vite hvor stort gjennomslag, hvor stor utbredelse og verdi en innovasjon hadde, og da er beslutningene tatt og nye innovasjoner allerede lansert. Boks 9.1 gir en oversikt over definisjoner av innovasjon som er i bruk.
+
+Det meste av verdens forskning og innovasjon skjer utenfor Norges grenser. Acemoglu et al. (2006) argumenterer for at imitasjon eller adopsjon av den teknologien som alt er utviklet, kan være en effektiv måte for et land å nærme seg den teknologiske fronten på, og at dette er enklere enn å utvikle egen teknologi videre. Spørsmålet blir i hvilken grad det legges til rette for videreutvikling, og om det ev. reiser problemstillinger om dominerende næringslivsaktører. For å forstå og assimilere all den relevante kunnskapen vi trenger å importere, er vi avhengig av et høyt nasjonalt kompetansenivå og innsikt i den internasjonale forskningsfronten. I praksis består næringsutvikling av kombinasjoner av egenutvikling og kopiering eller adopsjon av løsninger og innsikt utviklet i utlandet. Innsikt i og operative overføringskanaler for løsninger og metoder utviklet andre steder, vil som oftest være viktige bidrag til lansering og forbedring av egne produkter og prosesser.
+
+Cappelen (2014) understreker at for å omsette en idé eller oppfinnelse til en innovasjon må man vanligvis kombinere flere typer kunnskap og ressurser. Det betyr at foretaket må ha kjennskap til markedet, konkurrenter og underleverandører. Det må ha tilgang til kapital og arbeidsstyrke til å kunne produsere varen eller tjenesten. Dersom foretaket legger ned ressurser i forskning eller annen kunnskapsinnsats, bør det også kunne sikre eiendomsrett til de immaterielle verdiene gjennom patentering, varemerker eller mønsterbeskyttelse. Mangel på ressurser eller kunnskap kan føre til at innovasjon uteblir. Økonomiske forhold kan også tilsi at en oppfinnelse ikke omsettes til et salgbart produkt eller prosess. Fravær av en mulig økonomisk verdi kan forårsake at ideen aldri kommer lenger enn til oppfinnerstadiet eller prototypen, og aldri når markedet. Det samme kan føre til at et produkt ikke blir videreutviklet eller kombinert med andre produkter til bruk i andre sammenhenger eller i nye markeder.
+
+Det betyr at en rekke forhold som i hovedsak er omtalt andre steder i kommisjonens utreding, som konkurranse, markedsregulering, utdannelse og internasjonalisering, er viktige og nødvendige rammebetingelser for innovasjon. Slike rammebetingelser formuleres gjerne som «den store innovasjonspolitikken», i motsetning til «den lille innovasjonspolitikken» som består av spesifikke ordninger for støtte til FoU, innovasjon, entreprenørskap og finansiering. Den store politikken når ut til alle foretak, mens den lille politikken bare kan rettes mot en andel av foretakene. En god utforming av de spesifikke ordningene hjelper bare når rammevilkårene gir gode vilkår for innovasjon og omstilling.
+
+1.  **Noen definisjoner av innovasjon**
+
+Innovasjon kan defineres på en rekke ulike måter og det foreligger et utall av definisjoner fra enkeltland, akademiske miljøer, EU og andre organisasjoner. Uttrykket innovasjon kommer fra det latinske ordet «innovare» som betyr å fornye eller å lage noe nytt. Stortinget behandlet våren 2009 St.meld. nr. 7 (2008 – 2009) Et nyskapende og bærekraftig Norge (Innovasjonsmeldingen). I meldingens kapittel 2 ble følgende brede definisjon lagt til grunn for innovasjon:
+
+«en ny vare, en ny tjeneste, en ny produksjonsprosess, anvendelse eller organisasjonsform som er lansert i markedet eller tatt i bruk i produksjonen for å skape økonomiske verdier.»
+
+En ny idé eller oppfinnelse blir ikke til en innovasjon før den er kommet til praktisk anvendelse. Innovasjon defineres gjennom markedsintroduksjon og verdiskaping. Ofte er det andre enn idéskaperen selv som står for selve innovasjonen, som kan finne sted på helt andre steder og lenge etter at ideen ble unnfanget. Aktiviteter som forskning og utvikling er derfor ikke innovasjon i seg selv, men dette er helt nødvendig som grunnlag for senere innovasjoner.
+
+En innovasjon går gjerne gjennom flere faser og store forandringer underveis i sin utvikling. Slike endringer kan bidra til vesentlige økninger i den økonomiske betydningen. Det er derfor sjelden nyttig å avgrense innovasjon mot annen produktutvikling mv. Insentivene til å innovere påvirkes av foretakets vurderinger av framtidige kostnader og inntekter, men også av direkte offentlige virkemidler og tilgangen til de nødvendige ressursene for slik aktivitet.
+
+I Innovasjonsmeldingen la regjeringen til grunn en bred forståelse av begrepet *innovasjonssystem*, som inkluderer alle rammebetingelser, strukturer og institusjoner som har vesentlig betydning for om private og offentlige virksomheter lykkes i sitt arbeid med å få fram lønnsomme innovasjoner. Det innebærer at det norske innovasjonssystemet inkluderer de fleste politikkområder, regelverk, offentlige næringsstøttesystemer, sosiale strukturer og støtteapparat, forsknings- og undervisningsinstitusjoner, medarbeidere og ledere, kunder, leverandører mm.
+
+Begrepet innovasjonssystem benyttes på ulike nivåer, for eksempel nasjonalt, regionalt, lokalt og sektorielt. Det sentrale innholdet er at aktørene har den nødvendige tilgang til kunnskap, ideer og kvalifikasjoner. Som med begrepet innovasjon finnes det flere ulike definisjoner av begrepet innovasjonssystem og begrepet er fremdeles under utvikling.
+
+1.  **Måling av innovasjon i næringslivet**

@@ -1,1474 +1,274 @@
-# NOU 2016: 3, del 14 av 20 (side 164–174)
+# NOU 2016: 3, del 14 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 164]
+Tidstyvregisteringen har, i tillegg til å identifisere eget potensial for effektivisering, gitt virksomhetene et forum for å ta opp oppgaver som er pålagt av andre, og som oppleves å kreve uforholdsmessig mye ressurser i virksomheten. Av 1 795 rapporterte eksterne tidstyver er bare 66 registrert som fjernet, og 312 som i ferd med å bli fjernet. Det påpekes at tidstyver som er registrert med uendret status, også kan være fjernet, men at dette ikke har blitt registrert i databasen. Mange virksomheter har også benyttet kravet om rapportering av tidstyver som en inspirasjon til en intern gjennomgang av ressursbruk. Fjerning av tidstyver krever ressurser til vurdering og gjennomføring. Når den som bærer kostnadene ved en tidstyv er en annen enn den som skal ta arbeidet med å fjerne den, vil dette arbeidet lett bli nedprioritert til fordel for virksomhetens egne prosesser, med svak fremdrift som resultat.
 
-164
+I budsjettforslaget for 2015 introduserte Regjeringen et effektivitetskutt kalt avbyråkratiserings- og effektivitetsreformen. Forslaget var opprinnelig et kutt på 0,5 pst. som ble forhøyet til 0,6 pst. ved stortingsbehandlingen av budsjettet. I budsjettet for 2016 ble kuttet etter stortingsbehandling økt til 0,7 pst. Reformen bygger på lignende ordninger i Danmark, Finland og Sverige og anbefalinger fra OECD. Den tar sikte på å sikre at gevinster av normale produktivitetsforbedringer kommer hele det statlige fellesskapet til gode og ikke bare fører til utilsiktet merforbruk i de enkelte etatene. Reformen gir virksomhetene et klart insentiv til å gå gjennom egne oppgaver og prosesser, på jakt etter oppgaver som kan utføres enklere eller som virksomheten til og med kan slutte å utføre. Effektivitetskuttet kan imidlertid også utfordre kapasiteten til å gjøre endringer. Stor grad av statlig detaljstyring kan gjøre det krevende å realisere effektivitetsgevinster.
 
-NOU 2016: 3
+Det er grunn til å tro at det også i kommunesektoren er muligheter til løpende effektivisering av virksomheten. I Danmark er det innført en ordning for uttrekk av slike gevinster, som inngår i den årlige forhandlingen om inntektsutviklingen mellom kommunesektoren og regjeringen. Det gjøres et uttrekk eller omprioriteringsbidrag på 1 pst. av størstedelen av de kommunale utgiftene, hvorav en del blir tilbakeført til kommunesektoren til bruk på prioriterte områder. Det kan være grunn til å vurdere liknende tiltak i Norge.
 
-Kapittel 7
+1.  **7.4.5 Utdeling av rettigheter og privilegier**
 
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+På mange områder har offentlig forvaltning ansvar for reguleringer av en rekke rettigheter og for tildeling av privilegier med potensielt stor økonomisk verdi. Måten disse rettighetene blir fordelt på kan både ha stor betydning for hvor effektivt ressursene blir brukt, og for hvilke grupper som nyter godt av slike rettigheter og privilegier, f. eks. i form av konsesjoner eller skattefordeler. Under beskrives noen slike rettigheter og privilegier.
 
-Kapittel 7
+*Kraftintensiv industri*
 
-Økt effektivitet i offentlig sektor
-7.1
+Det finnes en rekke eksempler på at kraftkrevende industri gis betydelige fordeler gjennom bl.a. gratis utslippskvoter, lave kraftpriser og frafall av hjemfallskrav:
 
-tivt velfungerende i internasjonal målestokk.
-Organiseringen er på mange måter fornuftig, det
-synes å være små problemer med korrupsjon, og
-kvaliteten på det offentlige tjenestetilbudet er
-gjennomgående god. Befolkningen har stor tillit
-til forvaltningen. Tilfredsheten med det offentlige
-tjenestetilbudet er til dels meget høy, og har vært
-stigende ifølge Innbyggerundersøkelsen 2015
-(Difi 2015e). Men med en meget stor offentlig
-sektor og et høyt lønnsnivå bør det stilles høyere
-krav til effektivitet i offentlig sektor i Norge enn i
-andre land.
-Dette kapitlet om effektivitet i offentlig sektor
-bygger på analysene fra første rapport, og går
-nærmere inn på styrings- og strukturproblemer
-og tiltak for effektivisering. Sysselsettingen i
-offentlig sektor har de siste par tiårene vokst
-sterkt, selv om den om lag har fulgt veksten i sam­
-let sysselsetting, se figur 7.1. Den sterke inntekts­
-veksten har gitt økt etterspørsel etter offentlige
-tjenester. Dette er et velkjent fenomen og omtales
-ofte som «Wagners lov». Det ser også ut til å ha
+Vederlagsfrie kvoter:
 
-Innledning
+- Innenfor EUs kvotesystem skjer det en omfattende tildeling av vederlagsfrie kvoter. Tildelingen er som hovedregel basert på historisk produksjon multiplisert med utslippsfaktorer. Omfanget av sektorer som omfattes, er meget stort. Norske bedrifter, inkludert petroleumsvirksomheten, forventes å kunne motta i størrelsesorden 130 mill. vederlagsfrie kvoter for perioden 2013–2020. Antallet vil kunne påvirkes av bl.a. kapasitetsendringer. Det er stor usikkerhet knyttet til kvoteprisen på lang sikt. Med en kvotepris på mellom 70 og 80 kroner per tonn CO<sub>2</sub> har forventet tildeling av vederlagsfrie kvoter til norske bedrifter en verdi på mellom 9 og 10 mrd. kroner.
 
-Med flere eldre og lavere oljeinntekter blir effek­
-tiv bruk av ressursene i offentlig sektor enda vikti­
-gere framover. Norge har den høyeste andelen
-offentlig sysselsatte blant OECD-landene, mens
-resultatene av ressursinnsatsen på flere områder
-ikke er over middels. Potensialet for økt effektivi­
-tet bør således være stort. Kommisjonens første
-rapport viste at potensialet for økt effektivitet i
-offentlig sektor er betydelig, både på tvers av
-enheter innenfor samme sektor og på tvers av sek­
-torer i Norge. Benchmarking, eller sammenlig­
-ning med beste praksis, må i større grad brukes
-til å identifisere hvor effektiviteten kan forbedres.
-Slike sammenligninger kan både gjøres mellom
-norske virksomheter og med lignende virksomhe­
-ter i andre land, og på tvers av sektorer for forhold
-som gjelder servicegrad, ventetid, digitalisering
-og annet.
-Selv om mulighetene for økt produktivitet
-antagelig er store, er offentlig sektor i Norge rela­
+- Ordningen er en del av EUs kvotesystem. Alle land som er del av kvotesystemet har utdelt vederlagsfrie kvoter til sine bedrifter, og reglene for tildeling av kvoter er harmonisert. Eventuelle endringer må derfor skje på europeisk nivå.
 
-Privat og offentlig sysselsetting
-170
+Fritak for elsertifikatplikt:
 
-170
-Offentlig forvaltning
+- Kraftleverandører og forbrukere med egen kraftanskaffelse har en lovpålagt plikt til å kjøpe sertifikater for en bestemt andel av sitt forbruk. Kraftkrevende industri er imidlertid ikke pålagt sertifikatplikt. Fritaket for elsertifikatplikten utgjør en støtte på i størrelsesorden 270 mill. kroner i 2014.
 
-160
+- Elsertifikatordningen avsluttes i 2020 og bør, etter Produktivitetskommisjonens vurdering, ikke fornyes, se også tilråding i Produktivitetskommisjonens første rapport.
 
-160
+CO<sub>2</sub>-kompensasjon for industrien:
 
-Privat sektor
+- Det er opprettet en kompensasjonsordning for CO<sub>2</sub>-innslaget i kraftprisen. Ordningen innebærer at norsk industri delvis kompenseres for økte kraftpriser som følge av EUs kvotesystem for CO<sub>2</sub>-utslipp. Kompensasjonsordningen medfører at de deler av industrien som er omfattet av EUs kvotedirektiv ikke står overfor den reelle kvoteprisen. Ordningen kan føre til at det gjennomføres større og dyrere utslippsreduksjoner innenfor kvotesystemet uten at de samlede utslippene reduseres. For 2014 ble det utbetalt 223 mill. kroner, mens det i 2016 er budsjettert med 524 mill. kroner til ordningen.
 
-150
+- Kommisjonen mener ordningen bør avskaffes. Den bidrar til å svekke både insentivstrukturen og legitimiteten til kvotesystemet.
 
-150
+Hjemfallsgaven:
 
-Departementene
+- Ved innføringen av konsolideringsmodellen i Ot.prp. nr. 61 (2007–2008) ble det åpnet for at private eiere av konsederte kraftverk kunne selge 2/3 eller mer til offentlige eiere før hjemfall inntrer. Nåverdien av at staten på denne måten frafalt sitt framtidige krav på hjemfall ble anslått til i størrelsesorden 10–15 mrd. kroner i 2008.
 
-140
+*Oppdrettskonsesjoner*
 
-140
+Oppdrettskonsesjoner i sjø er et knapt gode med betydelig verdi. Oppdrettskonsesjonene som ble tildelt gjennom auksjon i 2013 ble verdsatt til mellom 55 og 66 mill. kroner. Utdeling av slike konsesjoner til en pris lavere enn markedspris, slik det bl.a. ble gjort i konsesjonsrundene i 2009 og 2013, innebærer et betydelig subsidieelement til enkeltaktører. Konsesjonene er omsettelige, og gevinsten kan dermed realiseres med én gang. Utdeling ved auksjon gir en objektiv og effektiv måte å dele ut tillatelser på, i motsetning til skjønnsbaserte kriterier. Staten har blitt dømt til å betale erstatning til enkelte selskaper som ikke fikk konsesjon i 2009, da de var uenige i tolkningen av de skjønnsbaserte kriteriene.
 
-Direktoratenes sentralenheter
+Auksjon innebærer at oppdrettstillatelsene går til de aktørene som verdsetter dem høyest. Høy betalingsvillighet vil bl.a. reflektere at de evner å produsere mer effektivt enn andre. Oppdrettskonsesjoner i sjø bør som prinsipp deles ut til høystbydende gjennom auksjon.
 
-130
+I noen tildelingsrunder har det blitt delt ut rett til å øke eksisterende kapasitet framfor nye konsesjoner. I 2015 kunne alle eksisterende oppdrettere for eksempel søke om 5 pst. økt kapasitet. Det innebærer et privilegium for allerede etablerte aktører framfor nye, og for store aktører framfor små. Dette er en inngangsbarriere som må antas å være konkurransehemmende. Alle utlysninger av oppdrettskonsesjoner bør som prinsipp være tilgjengelige for alle.
 
-130
+I 2015 er det innført en ny type konsesjon, utviklingskonsesjoner. Det innebærer at kommersielle foretak kan få vederlagsfrie utviklingstillatelser i opptil 15 år mens de driver med utvikling som skal innebære betydelig innovasjon. Prosjektene kan være store og dermed få tildelt mange tillatelser. Underveis kan selskapene produsere og selge oppdrettsfisk på vanlig måte. Det er også bestemt at tillatelsene kan konverteres til kommersielle, tidsubegrensede tillatelser etter utviklingsperiodens utløp, mot et vederlag fastsatt til 10 mill. kroner. Dagens markedspris for kommersielle tillatelser kan, på bakgrunn av forrige auksjonsrunde, anslås å være om lag 60 mill. kroner. Utviklingskonsesjonene innebærer altså betydelige privilegier, både fordi verdien av å produsere fisk i perioden kan være høy og fordi konvertering til kommersielle tillatelser vil skje til sterkt rabatterte priser.
 
-120
+*Landbruk*
 
-120
+Landbruksnæringen er en av de mest privilegerte næringene i Norge, som er grundig behandlet i kommisjonens første rapport. Det ble pekt på at landbrukspolitikken består av et komplekst system av økonomiske og juridiske virkemidler som trolig innebærer betydelige velferdstap. Kommisjonen anbefalte bl.a. at støtte og reguleringer som hemmer effektive tilpasninger i næringen reduseres eller avvikles.
 
-110
+*Fiskeri*
 
-110
+Fiskekvoter tildeles i dag uten vederlag. Dette kan ses på som tildeling av et privilegium – retten til å fiske. Fiskeriressursene utgjør betydelige verdier for det norske samfunnet og gir opphav til ressursrente som til nå ikke har vært beskattet. Begrunnelsen for dette har vært at ressursrenten skal tilfalle næringen og kystsamfunnene. Det er antakelig også en stor potensiell ressursrente som ikke realiseres, bl.a. på grunn av kvotesystemets utforming.
 
-100
+For å realisere ressursrenten er det nødvendig å gjøre kvotesystemet mer fleksibelt, slik at kapasiteten blir bedre utnyttet og lønnsomheten blir høyere. Et viktig argument for en ressursrentebeskatning er også at det nå bare er forholdsvis få aktører som har adgang til å utnytte det knapphetsgodet som fiskeressursene er. Verdiøkningen som skapes ved utnytting av det knappe godet bør derfor tilføres fellesskapet. Dette er et argument som styrkes jo færre aktører som har en slik adgang til å drive fiske.
 
-100
+*Særbehandling av sjøfolk*
 
-90
-
-90
-
-80
-
-80
-1994
-
-1996
-
-1998
-
-2000
-
-2002
-
-2004
+Maritim næring mottar betydelige privilegier, som for eksempel tilskuddsordningene for sysselsetting av sjøfolk. Dette er en ordning som vrir ressursbruk mellom næringer og utgjør en betydelig utgift på statsbudsjettet. Kommisjonen anbefalte i sin første rapport at en bør unngå å subsidiere anvendelse av arbeidskraftressurser i en spesiell næring.
 
-2006
+1.  **7.4.6 Kommisjonens vurderinger**
 
-2008
+*Det overordnede målet for offentlig virksomhet må være gode resultater for innbyggerne, med en effektiv bruk av ressursene. Den viktigste mekanisme for å ivareta dette er budsjettprosessen, hvor alle interesser og ønsker blir avveid til en endelig prioritering. Budsjettprosessen skal sette søkelys på kostnader og nytte av ulike tiltak og de beste prosjektene skal velges ut. Budsjettprosessen skal også revurdere gamle prosjekter og virksomheter. Arbeidet med statsbudsjettet og årlige budsjettvedtak i kommuner og fylkeskommuner gir politisk handlefrihet og ansvar for pengebruken. Som vist i dette kapitlet er det mange føringer for pengebruken som reduserer handlefriheten og ansvaret.*
 
-Figur 7.1 Utviklingen i privat og offentlig sysselsetting. Indeks. 1994=100
-Kilde: Statistisk sentralbyrå.
+*Når mål om en viss ressursinnsats eller bemanning på eller over visse minstenormer blir styrende, svekkes motivasjonen for effektiv ressursbruk. Kommisjonen mener generelt en må være varsom med slike ressursmål og detaljerte føringer for ressursinnsatsen i offentlig sektor.*
 
-2010
+*Kommisjonen går inn for at statsbudsjettet gjennomgås systematisk med sikte på å begrense antall ordninger som binder budsjettet til bestemte normer for ressurs- eller bemanningsbruk. Refusjons- og tilskuddsordninger som svekker effektiviteten i kommunal tjenesteyting bør også gjennomgås og strammes inn. De offentlige organer som har ansvar for en oppgave, bør i størst mulig grad ha et helhetlig økonomisk ansvar for løsningen av oppgaven, slik at ressursene brukes mest mulig effektivt.*
 
-2012
+*Kommisjonen støtter Børmer-utvalgets anbefaling om at det innføres et opplegg for kostnadsstyrt prosjektplanlegging i staten. Det vil kunne bidra til å redusere de betydelige kostnadsøkninger i offentlige investeringsprosjekters tidligfaser. I tillegg bør det innføres konkrete tiltak, som kan gi både brukeren og byggherren i statlige byggeprosjekter insentiver til å bygge mest mulig kostnadseffektivt.*
 
-2014
+*Antall eldre vil etter hvert øke sterkt. Dersom institusjonsbasert omsorg skal stå for hovedtyngden av det økte omsorgsbehovet, vil utgiftene øke kraftig. Det må satses på ny teknologi og andre tiltak som gir større grupper av eldre muligheten for å fungere i egen bolig, se også drøftingen i kapittel 7.9.*
 
-[Side 165]
+*Kommisjonen mener at både prosessene knyttet til fjerning av tidstyver og til oppfølging av effektivitetskuttene er riktige og nødvendige tiltak for å bidra til økt effektivitet i offentlige sektor. Slike generelle tiltak kan imidlertid ikke erstatte mer strukturelle endringer for å få bedre organisering av offentlig forvaltning og tjenesteyting.*
 
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+1.  **Offentlige institusjoner. Ledelse og handlingsrom**
 
-vært en sterk vekst i det offentlige byråkratiet det
-siste tiåret, særlig i sentralenhetene i direktora­
-tene, det vil si direktoratene uten deres ytre, regi­
-onale apparat. Dette drøftes nærmere i 7.2.
-I kapitlet ser kommisjonen bl.a. nærmere på
-følgende problemstillinger:
-– Sterk vekst i offentlig sysselsetting.
-– Mange mål og krav, behov for mer søkelys på
-resultater?
-– Vekst i nye kontrollordninger, tilsyn og evalue­
-ringer.
-– Økende statlig sektorstyring av kommunene
-gjennom regelverk, rundskriv, handlingspla­
-ner, tilsyn og vegledning.
-– Behov for større handlefrihet i ledelse, utvik­
-ling og nedbygging av institusjoner.
-– Hva driver den økende offentlige ressursbru­
-ken?
-– Uklart regionnivå, krevende samspill mellom
-stat og kommune, mange myndigheter kan gi
-innsigelser i plansaker.
-– Kan bedre og mer effektive offentlige innkjøp
-gi reduserte kostnader og bedre offentlige tje­
-nester?
-– Hvilke muligheter gir bedre bruk av IKT i
-offentlig sektor til økt effektiviteten og kvalite­
-ten?
+    1.  **Ledelse av offentlige institusjoner**
 
-7.2
+Ledelse av statlige organer er krevende. I tillegg til mål og krav fra overordnede organer gjelder en lang rekke lover, regler og bestemmelser (Nesheim 2015).
 
-165
+En effektiv bruk av arbeidskraftressursene er avgjørende for produktivitet, både i offentlig og privat sektor. Det er flere rigiditeter i offentlige arbeidsmarkeder som vanskeliggjør effektiv ressursbruk. Rigiditetene gjelder bl.a. ledelsens styringsmuligheter når det gjelder lønn, disponering av arbeidskraften og organisering av arbeidet. I privat sektor vil ledelsen og organisasjonene jobbe sammen om høyest mulig produktivitet slik at jobbene forblir trygge og bedriftens lønnsevne bedres. I offentlig sektor er det andre insentiver som påvirker hvordan ansatte og ledelse jobber med effektivisering. Målbildet er ofte langt mer komplisert enn i privat sektor, og belønning for høy effektivitet blir vanskeligere.
 
-Kapittel 7
+Lederne skal legge til rette for prosesser som tar i bruk medarbeidernes ressurser og utvikler og forsterker disse, men som også styrer bruken av ressursene. Tidligere Forvaltings- og administrasjonsdepartementet, nå Kommunal- og moderniseringsdepartementet, søker å rettlede og utvikle ledere i staten gjennom prinsipper fastsatt i en lederplattform fra 2008. Plattformen er supplert med en ny lederplakat fastsatt i 2014. Lederplattformen legger, ifølge Colbjørnsen (2015), hovedvekt på ledelse gjennom tilrettelegging, mens den nye lederplakaten legger noe større vekt på «top-down» styring, med en tydeligere forankring i politiske vedtak, mål og strategier.
 
-Veksten i offentlig sysselsetting
-
-7.2.1
-
-Sterk og langvarig vekst i offentlig
-sysselsetting
-Arbeidskraft er den klart viktigste innsatsfaktoren
-i produksjonen av offentlige tjenester. Hvordan
-arbeidskraften brukes og hvor mye som brukes,
-er derfor avgjørende for effektiviteten i offentlig
-sektor. Dette avsnittet går nærmere inn på utvik­
-lingen i antall ansatte, med særlig vekt på syssel­
-settingen i sentral-administrasjonen i staten og i
-direktoratenes sentralenheter. Denne gruppen
-utgjør ikke mer enn 20 000 årsverk, eller 3 pst. av
-samlet sysselsetting i offentlig sektor, men den
-sterke veksten, særlig direktoratenes sentralenhe­
-ter, kan være utrykk for en dreining fra mål- og
-resultatstyring til et byråkrati som i større grad er
-basert på kontroll. Dette kan svekke effektiviteten
-i viktige deler av offentlig sektor.
-Hver tredje sysselsatte i Norge jobber i offent­
-lig sektor. Dette er en høyere andel enn i noe
-annet OECD-land, se figur 7.2. Det store antallet
-ansatte i offentlig sektor i Norge er et resultat av
-et politisk valg om at offentlig sektor skal produ­
-sere tjenester som i mange andre land produseres
-i privat sektor. Dette betyr ikke nødvendigvis at
-tjenestene produseres mindre effektivt i Norge.
-Sysselsettingen i offentlig sektor i Norge har
-fortsatt å vokse også i årene etter at den interna­
-sjonale finanskrisen brøt ut i 2008, se figur 7.1. I
-andre land ble bremsene satt på.
-Den sterke veksten i sysselsettingen i offentlig
-sektor i Norge må ses i sammenheng med øknin-
-
-Offentlig sysselsetting
-40
-
-35
-
-35
-
-30
-
-30
-
-25
-
-25
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-
-0
-
-D
-
-N
-or
-an ge
-m
-ar
-Lu Sve k
-xe rig
-m e
-bo
-u
-U rg
-ng
-a
-Es r n
-tla
-Sl nd
-ov
-ak
-St P ia
-or o
-br len
-ita
-n
-Sl nia
-ov
-en
-i
-Be a
-lg
-O ia
-EC
-C D
-an
-Fr a d
-an a
-kr
-ik
-H e
-el
-la
-s
-Irl
-an
-Sv d
-ei
-ts
-Ita
-Au lia
-st
-r
-Po alia
-rtu
-g
-Sp al
-an
-ia
-Ty
-rk
-ia
-N
-e
-M w
-ex
-ic
-o
-C
-hi
-le
-J
-Sø apa
-r-K n
-or
-ea
-
-40
-
-Figur 7.2 Offentlig sysselsetting 2013. Prosent av arbeidsstyrken
-Kilde: OECD.
-
-[Side 166]
-
-166
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-gen i offentlige inntekter de siste par tiårene, også
-etter 2008. Nye prioriteringer ser ut til å ha blitt
-finansiert med «friske» penger, framfor å følge av
-kutt på andre områder. Pengerikelighet har vært
-en drivkraft for vekst og en buffer mot innstram­
-minger.
-Thøgersen-utvalget (NOU 2015: 9) konstate­
-rer at det i perioden etter at handlingsregelen ble
-vedtatt «ikke (har) blitt lagt fram aktive innstram­
-mingstiltak av vesentlig omfang i noe budsjettår».
-Tilførselen av midler til Statens pensjonsfond
-utland (oljefondet) har etter hvert blitt klart større
-enn det som var forventet da fondet ble etablert,
-se figur 7.3. Også den reelle bruken av oljeinntek­
-ter har fra 2009 vært høyere enn forventet da olje­
-fondet ble etablert.
-Thøgersen-utvalget påpeker at skatteinntek­
-tene fra fastlandsøkonomien gjennomgående har
-blitt større enn forventet. Dersom økonomien går
-inn i en lengre periode med svakere vekst, må en
-forvente at også skatteinntektene fra fastlands­
-økonomien vil bli lavere. I 2015 anslås oljepenge­
-bruken til om lag 171 mrd. kroner, som er om lag
-40 pst. høyere enn lagt til grunn i 2001, og for
-2016 er oljepengebruken ventet å øke med ytterli­
-gere 24 mrd. kroner, til 195,2 mrd. kroner.
-Basert på nasjonalregnskapstall har antall
-årsverk i offentlig sektor økt fra 515 000 i 1994 til
-703 000 i 2014. Det er en økning på vel 36 pst. over
-en tyveårsperiode. En så sterk øking ville normalt
-gitt en vesentlig økning også i andelen offentlig
-
-Bruk av oljepenger og 4-prosentbanen
-300
-
-300
-
-250
-
-Strukturelt, oljekorrigert underskudd
-4 pst. realavkastning
-
-250
-
-St. meld 29 (2000–2001)
-200
-
-200
-
-150
-
-150
-
-100
-
-100
-
-50
-
-50
-
-0
-2001 2003 2005 2007 2009 2011 2013
-
-0
-2016
-
-Figur 7.3 Strukturelt, oljekorrigert underskudd
-og forventet realavkastning av Statens pensjons­
-fond utland. Mrd. 2016-kroner
-Kilde: Finansdepartementet.
-
-sysselsatte. Økningen har imidlertid funnet sted i
-en periode med usedvanlig sterk vekst også i pri­
-vat sysselsetting, og samlet sysselsetting har i
-samme periode økt fra 1 785 000 årsverk til
-2 429 000 årsverk, dvs. også med 36 pst. Andelen
-offentlig sysselsetting målt i årsverk har således
-ifølge nasjonalregnskapet vært stabil på i under­
-kant av 29 pst. Det store innslaget av deltidsarbeid
-i offentlig sektor bidrar til at andelen av sysselset­
-tingen er lavere når en måler i andelen årsverk
-enn i andelen sysselsatte. En fortsatt like sterk
-vekst i offentlig sysselsetting framover kan lett
-komme i konflikt med kravene til en balansert og
-bærekraftig økonomisk utvikling (se kapittel 4).
-Det er derfor viktig å analysere drivkreftene for
-utviklingen vi har bak oss når vi skal vurdere
-mulige tiltak for å bremse veksten i antall syssel­
-satte i offentlig sektor.
-Den offentlige sysselsettingen var i 2014 for­
-delt med 282 000 årsverk i statlig forvaltning og
-421 000 i kommunal forvaltning, mot henholdsvis
-149 000 og 366 000 årsverk i 1994. Den statlige
-overtakelsen av spesialisthelsetjenesten (syke­
-husreformen) med virkning fra 1. januar 2002 er
-hovedårsaken til økningen i statlig sektor. Spesia­
-listhelsetjenesten hadde 90 900 årsverk i 2013. I
-den første rapporten fra kommisjonen var det i
-kapittel 16 en grundig drøfting av ressursbruken i
-kommunesektoren, herunder de store forskjel­
-lene en finner for ressursbruken på ulike områder
-mellom kommunene. Effektiviteten kan økes
-vesentlig dersom de mindre effektive lærer av de
-mest effektive kommunene. Kommunesektoren
-hadde en sterk vekst i sysselsettingen fram til
-rundt 1995. Etter overflyttingen av spesialisthelse­
-tjenesten til staten fra og med 2002 var det 335 000
-årsverk i kommunesektoren, og etterpå har det
-vært en økning på 25,5 pst. fram til 2014. Kommi­
-sjonen mener en kommunereform er et viktig vir­
-kemiddel for å øke effektiviteten i kommunesek­
-toren.
-Den samlede sysselsettingen i statlig forvalt­
-ning økte fra 244 000 årsverk i 2006 til 282 000
-årsverk i 2014, se figur 7.4. Av denne veksten står
-administrasjon for 17 000 og helsetjenestene for
-13 000. I kommunesektoren er det særlig omsorg­
-sektoren som har vokst, se figur 7.4.
-Også i kommuneforvaltningen er det en bety­
-delig byråkratiutfordring. Sysselsettingen i admi­
-nistrasjon vokste med 7 000 eller 15 pst. fra 2006
-til 2014, selv om befolkningen ikke vokste med
-mer enn 10 pst. Utgiftene til administrasjon varie­
-rer mye mellom kommuner. Administrasjon
-utgjør en større andel av utgiftene i mindre kom­
-muner. En rapport fra Ny Analyse (2015a) viser at
-
-[Side 167]
-
-167
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 7
-
-Årsverk i offentlig forvaltning
-500
-
-500
-
-400
-
-400
-
-300
-
-300
-
-200
-
-200
-
-100
-
-100
-
-0
-
-0
-2006
-
-2014
-
-2006
-
-Vannforsyning, avløp og renovasjon
-
-Omsorgstjenester
-
-Helsetjenester
-
-Undervisning
-
-Offentlig administrasjon
-
-Forsvar
-
-2014
-
-Figur 7.4 Sysselsetting i kommunal og statlig forvaltning etter tjenesteområde. 1 000 årsverk
-Kilde: Statistisk sentralbyrå.
-
-de fem kommunene med lavest administrative
-lønnsutgifter ligger i gjennomsnitt på om lag 1 700
-kroner per innbygger, mens de fem kommunene
-som har høyest administrative lønnsutgifter ligger
-på om lag 12 000 kroner per innbygger. Den første
-gruppen kommuner har i gjennomsnitt omlag
-40 000 innbyggere, mens den siste har mindre
-enn tusen innbyggere. Flere av disse har betyde­
-lige kraftinntekter. Det er noe usikkerhet knyttet
-til hva som er administrative utgifter, men den
-store spredningen indikerer at det bør være et
-betydelig potensial for innsparing i disse utgiftene
-gjennom en kommunereform med større kommu­
-ner. Teknisk Beregningsutvalg for kommunal
-økonomi har igangsatt et prosjekt som ser nær­
-mere på sammenhengen mellom utgifter og
-befolkning i kommunene.
-
-7.2.2
-
-Departementer, fylkesmenn og
-direktorater
-Den øverste ledelsen av statlige forvaltning (det
-statlige byråkrati) utgjøres av departementene og
-de statlige direktoratene, særlig deres sentralen­
-heter.
-Departementene hadde i 2014 til sammen
-4 512 årsverk mot 3 696 årsverk i 1994, ifølge tall
-fra Norsk samfunnsvitenskapelig datatjeneste.
-
-Sammenliknet med samlet offentlig virksomhet,
-regnet i årsverk, har andelen av antall årsverk i
-departementene gått litt ned fra 0,7 pst. i 1994 til
-0,6 pst. i 2014.
-Departementenes sikkerhets- og serviceorga­
-nisasjon, DSS (tidl. Forvaltningstjenesten) har
-vokst fra 320 ansatte i 1994 til 769 i 2014. Over
-halvparten av denne økningen er knyttet til sik­
-kerhetstjenesten, som nå står for 314 ansatte. Cap­
-gemini Norge leverte i desember 2014 en utred­
-ning om effektivisering av de administrative funk­
-sjonene i departementsfellesskapet, som viste
-betydelige muligheter til kostnadseffektivisering
-ved ytterligere samordning av oppgaver i departe­
-mentene og i DSS og bedre bruk av teknologi.
-For én gruppe ansatte i departementene, stats­
-sekretærer og politiske rådgivere, har det over tid
-vært en betydelig vekst, fra om lag 20 i 1973 til 35 i
-1986, 56 i 1996 og om lag 65 i 2009 og årene etter.
-Etter en viss nedgang ved dannelsen av Regjerin­
-gen Solberg, har antallet senere steget til 66 ved
-utgangen av 2015. I tillegg har det blitt bygget opp
-kommunikasjonsstaber i alle departementene,
-med et økt ansvar for å bistå politisk ledelse i møte
-med media. Det er et toveis samspill mellom vek­
-sten i antall mål, se kapittel 7.3, og antall politiske
-medarbeidere og kommunikasjonsmedarbeidere:
-Flere politikere kan bidra til at det settes flere
-
-[Side 168]
-
-168
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-detaljerte mål, og flere mål kan føre til at antallet
-politikere og kommunikasjonsmedarbeidere øker.
-Noen av utfordringene knyttet til detaljstyring i
-offentlig sektor kan føres tilbake til dette.
-Askim, Karlsen og Kolltveit (2014) drøfter
-statssekretærenes rolle nærmere. Det pekes på at
-antall statssekretærer typisk har vokst i forbin­
-delse med dannelse av koalisjonsregjeringer der
-det er økende behov for koordinering av politikk
-på tvers av partier og departementer. Også behov
-for å avlaste statsråden når det gjelder mediehånd­
-tering, synes å være en viktig drivkraft for flere
-statssekretærer. Antall statssekretærer har likevel
-ikke vokst mer enn antall embets- og tjenes­
-temenn, slik at forholdstallet er lite endret. Forfat­
-terne finner at statssekretærene nå gjennomgå­
-ende har både politisk og faglig erfaring, mens de
-tidligere oftere var typiske fagpersoner.
-Einar Lie (2015) hevder at «Dagens politikk er
-mindre nedenfradrevet enn tidligere.» Politikkens
-honnørord er gått fra 70-tallets «plan», til «reform»,
-«satsinger» og «pakker». Veksten i antall politi­
-kere og kommunikasjonsmedarbeidere gjør noe
-med departementenes måte å tenke på, ifølge Lie.
-Faglighet og vekt på effektivitet kan bli utfordret
-av politikernes ønske om å selge en bestemt poli­
-tikk.
-Antallet departementer kan også ha betydning
-for effektiviteten i en sektorstyrt administrasjon
-(se også kapittel 7.3 og 7.4). Ved regjeringsdannel­
-sen i 2013 ble antallet departementer redusert
-med to, slik at det nå er 16 ulike departementer
-(inklusive Statsministerens kontor). Den siste
-Stoltenbergregjeringen hadde 20 statsråder. Dette
-ble redusert til 18 statsråder ved dannelsen av Sol­
-bergregjeringen. Fra 16. desember 2015 ble antal­
-let økt til 19. Arbeidsfordelingen mellom departe­
-mentene ble justert i 2013 med flere oppgaver
-særlig til Kommunal- og moderniseringsdeparte­
-mentet og Nærings- og fiskeridepartementet, uten
-at det for øvrig ble tatt ut vesentlige effektivitets­
-gevinster. Endringene i ansvarsoppgaver for stats­
-rådene fra 16. desember 2015 kan bidra til bedre
-koordinering på enkelte områder, men reduserer
-ikke det samlede koordineringsbehovet. I 1973
-var det 15 departementer og like mange stats­
-råder.
-I fylkesmannsembetene har antall ansatte
-vokst fra 2 148 i 1994, til 2 384 i 2004 og 2 617 i
-2014, om lag 1 pst. per år, eller omtrent på linje
-med departementene.
-Det samlede antallet direktorater økte fra 44 i
-1947 til 83 i 1990. Deretter har det vært en prosess
-med konsolidering og sammenslåinger, slik at det
-var 72 direktorater i 1994, 63 i 2004 og 62 i 2014.
-
-Heller ikke her ser konsolideringene ut til å ha
-ført til noen effektiviseringsgevinster. Det har
-tvert imot vært en markert vekst i antall ansatte i
-direktoratene de siste årene.
-Flere av direktoratene har egne ytre, regionale
-nett som driver tjenesteyting og forvaltning.
-Antall ansatte i direktoratene samlet sett var
-78 100 i 2014. For å kunne vurdere tendenser til
-byråkratisering er det naturlig særlig å se på de
-sentrale forvaltningsenhetene. Antall ansatte i
-sentralenhetene i direktoratene har vokst sterkt,
-fra 9 489 ansatte i 1994 til 15 895 ansatte i 2014,
-eller med 68 pst. (NSD, tjenestemannsregisteret).
-I flere rapporter fra Direktoratet for forvalt­
-ning og IKT (Difi) drøftes direktoratenes rolle,
-med særlig vekt på sentralenhetene. Rapporten
-«Merverdi eller unødig omvei? – Om direktorate­
-nes rolle i gjennomføring av nasjonal politikk»
-(Difi 2013c) var initiert av Difi selv. Rapporten
-«Direktoratenes rolle i statens styring av kommu­
-nene» (Difi 2013d) ble utarbeidet på oppdrag fra
-daværende Forbruker- og administrasjonsdepar­
-tementet og Kommunal- og regionaldepartemen­
-tet. Direktoratenes rolle er også omtalt i «Mot alle
-odds – Veier til samordning i norsk forvaltning»
-(Difi 2014b). Drøftingen av direktoratene under er
-i stor grad basert på disse rapportene.
-Den sterke veksten i sysselsettingen i direkto­
-ratene er langt på vei en konsekvens av at politi­
-kerne har lagt til nye oppgaver. Oppfølging av
-handlingsplaner, tiltak og lovvedtak krever økt
-bemanning, både i direktoratene og i departemen­
-tene. Dobbeltfunksjoner og kontrollbyråkrati blir
-lett en følge av mange nye oppgaver og prioriterin­
-ger. En romslig budsjettsituasjon, der det er
-enklere å øke aktiviteten enn å omprioritere
-innenfor rammene, har forsterket byråkratiserin­
-gen. At veksten har vært særlig sterk i direktora­
-tene, og noe mindre i departementene, kan også
-skyldes at de fysiske begrensningene for ekspan­
-sjon har vært mindre enn for departementene.
-Utflytting av oppgaver fra departementene til
-direktoratene har ikke gitt reduksjon i antall
-ansatte i departementene. Dette kan forklares
-med ønsker om politisk kontroll når oppgavene
-flyttes ut, men bidrar også til dobbeltarbeid når
-departementene skal følge opp direktoratenes
-oppgaver.
-Det har vært uttrykt bekymring for at direkto­
-ratene mangler demokratisk forankring, ved at
-veien fra statsråden med sitt ansvar overfor Stor­
-tinget og til embets- og tjenestemenn som utøver
-oppgavene til daglig, blir for lang. Skiftende regje­
-ringer har likevel i begrenset grad fremmet kon­
-krete forslag om å tilbakeføre oppgaver til depar­
-
-[Side 169]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-tementene. I tillegg til ønsker om å løse viktige
-oppgaver, har en viktig drivkraft i utviklingen av
-direktoratene nettopp vært ønsker om å avlaste
-departementene, slik at de kan konsentrere seg
-om overordnede politiske oppgaver. Det antas at
-utøvelse av faglig avgrensede forvaltningsoppga­
-ver best kan utføres av selvstendige direktorater.
-Difi viser her bl.a. til Tore Grønlie og Yngve Flo
-(2009).
-På en del områder har det skjedd store
-endringer i organiseringen. I 1994 hadde det
-daværende Sosial- og helsedepartement 13 ulike
-direktorater, hvorav 6 hadde færre enn 30 ansatte.
-I 2014 var antall direktorater begrenset til 6, under
-dagens Helse- og omsorgsdepartement. Summen
-av ansatte i sentralenhetene i direktoratene har
-vokst fra 1 370 i 1994 til 2 535 i 2014. I denne perio­
-den er trygdesakene forsvunnet ut, siden de nå
-sorterer under Arbeids- og sosialdepartementet.
-Fra 1. januar 2015 ble ytterligere virksomheter
-slått sammen.
-Justisdepartementet var i 1994 fortsatt preget
-av ansvar for mange enkeltsaker og hadde 380
-ansatte. Som følge av at det ble opprettet flere
-direktorater, ikke minst Politidirektoratet, gikk
-antall ansatte i departementet ned til 274 i 2004.
-Selv om det er opprettet flere direktorater etter
-dette, med Kriminalomsorgsdirektoratet som det
-største (med 499 ansatte i sin sentralenhet) har
-Justisdepartementet vokst til 408 ansatte i 2014.
-Det henger bl.a. sammen med et tydeligere
-ansvar for beredskap. Samlet antall ansatte i direk­
-torater under Justisdepartementet (inklusive
-politi og fengselsvesen) er nå 22 790, hvorav 2 153
-i sentralenhetene.
-Som et eksempel på utfordringer i forholdet
-mellom departement og underliggende virksom­
-heter nevnes Kunnskapsdepartementet. Fager­
-næs og Gjedrem (2016)har på oppdrag fra Kunn­
-skapsdepartementet foretatt en gjennomgang av
-utdannings- og forskningsadministrasjonen. De
-finner at Kunnskapsdepartementet har for mange
-og for små underliggende virksomheter. Det fin­
-nes både direktorater og en rekke spesielle insti­
-tusjoner og aksjeselskaper. Det er en uklar
-ansvarsfordeling mellom enkelte underliggende
-virksomheter. På noen områder har departemen­
-tet selv for mange forvaltningsoppgaver. Det gjel­
-der særlig universitets- og høyskoleområdet.
-Flere virksomheter har en organisasjonsform som
-ikke er tilpasset oppgavene. Det er for lite samar­
-beid og oppgaveløsning på tvers av virksomheter
-og sektor. I sitt forslag til ny organisering av for­
-valtningen under Kunnskapsdepartementet fore­
-
-169
-
-Kapittel 7
-
-slår Fagernæs og Gjedrem en organisering med
-25 færre enheter enn i dag.
-Antall ansatte i sentralenheter i direktorater
-under daværende Utdannings- og forskingsdepar­
-tementet var 418 i 2004. Antall ansatte økte til 705 i
-2014 i Kunnskapsdepartementet. Veksten var bl.a.
-knyttet sammen med opprettelsen av Utdannings­
-direktoratet
-
-7.2.3
-Kommisjonens vurderinger
-Som omtalt i kapittel 4, vil handlefriheten i offent­
-lige finanser bli vesentlig mindre framover enn den
-har vært de siste 10–15 årene. Det vil gjøre det nød­
-vendig å bremse den generelle veksten i offentlig sys­
-selsetting og ressursbruk, dersom en skal unngå en
-vesentlig øking av skattene.
-Den sterke veksten i antallet ansatte i sentralen­
-hetene i direktoratene de siste tyve årene er det kla­
-reste uttrykket for at det over tid har skjedd en byrå­
-kratisering av den statlige forvaltning. Som eksem­
-pler vises til gjennomgangen Fagernæs og Gjedrem
-har gjort av forvaltningen under Kunnskapsdepar­
-tementet. De finner at med en bedre organisering
-kan antall enheter reduseres med 25. Det adminis­
-trative apparatet i universitets- og høyskolesektoren
-har økt (se kommisjonens første rapport). Legefore­
-ningen skriver i sin høringsuttalelse til kommisjo­
-nens første rapport at helsebyråkratiet ser ut til å
-være økende, men at dette er vanskelig å tallfeste,
-bl.a. fordi stadig flere oppgaver settes ut til eksterne
-virksomheter.
-De mange organisatoriske endringene i de stat­
-lige sentralenhetene viser at denne veksten ikke er
-resultat av en passiv holdning til et bestående orga­
-nisasjonsmønster, men snarere et resultat av ambi­
-siøse mål og nye oppgaveløsninger i de ulike sekto­
-rene. Det må forstås på bakgrunn av pengerikelig­
-heten i en periode der høy oljepris og stor oljeproduk­
-sjon ga rikelig tilgang på offentlige midler. Departe­
-mentene har i liten grad vært tvunget til å vurdere
-om det finnes andre og enklere måter å løse opp­
-gavene på. Det har også vært enklere å legge til nye
-oppgaver uten å legge ned områder eller tiltak som
-ikke fungerer godt.
-Antall ansatte i departementene utgjør en liten
-andel av samlet offentlig sysselsetting. Det er likevel
-påfallende at antall ansatte fortsetter å vokse, selv
-om mange forvaltningsoppgaver er flyttet til direkto­
-rater og andre underliggende institusjoner. Økt pro­
-duktivitet, bl.a. gjennom bedre bruk av IKT, burde
-gjøre det mulig å redusere sysselsettingen i departe­
-mentene. Det økende antallet politikere reflekterer
-sterkere styringsambisjoner og økt politisk behov for
-
-[Side 170]
-
-170
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Tabell 7.1 Antall mål, styringsparametere, aktivitetskrav og styringskrav overfor underliggende etater
-i 2015
-Gjennomsnitt
-
-Standardavvik
-
-Min
-
-Nedre
-(25 %)
-
-Median
-
-Øvre
-(75 %)
-
-Maks
-
-Mål
-
-6,4
-
-6,0
-
-1
-
-3
-
-4
-
-8
-
-36
-
-Aktivitetskrav
-
-20,2
-
-27,4
-
-0
-
-4
-
-12,5
-
-25
-
-168
-
-Styringsparametere
-
-8,9
-
-11,1
-
-0
-
-0
-
-4,5
-
-16
-
-50
-
-Styringskrav
-
-35,5
-
-36,2
-
-1
-
-12
-
-24
-
-48
-
-198
-
-Kilde: Kjærvik og Askim (2015).
-
-kontroll med dagsorden i forvaltningen og bidrar
-samtidig til byråkratiseringen.
-Selv om antall ansatte i departementene er
-begrenset, ligger det en stor utfordring i beslutnin­
-gene de departementsansatte forbereder og iverkset­
-ter for offentlig forvaltning, og som har medført
-sterk vekst i samlet offentlig sysselsetting over mange
-år.
-Kommisjonen vil peke på at det er behov for å
-utforme en klarere samlet politikk for den rollen
-direktoratene bør spille i forvaltningen. Det bør
-være en tydelig arbeidsdeling mellom departemen­
-ter og direktorater og en klarere prioritering av opp­
-gaver. Siktemålet må være å begrense behovet for
-detaljert kontroll av hvordan oppgaver utføres og å
-unngå dobbeltarbeid.
-
-7.3
-
-Hvordan virker styringssystemet?
-
-7.3.1
-Flere mål og krav
-I første rapport pekte kommisjonen på at systemet
-med mål- og resultatstyring i statsforvaltningen
-etter hvert har utviklet seg til et regime med et
-stort antall mål og andre styringssignaler, og at
-dette kan svekke effektiviteten både i den statlige
-forvaltningen og i andre deler av offentlig sektor
-gjennom for mye detaljstyring av kommuner og
-fylkeskommuner.
-Hermansen-utvalgets utredning om en bedre
-organisert stat (NOU 1989: 5) fant at statlig virk­
-somhet ofte var preget av upresise, ustabile og
-ofte motstridende mål og vanskeligheter med å få
-tilgang til god resultatinformasjon. Mål- og resul­
-tatstyring ble introdusert som styringsprinsipp på
-1980-tallet, men fikk først etter hvert alminnelig
-gjennomslag. Siktemålet var at overordnede orga­
-ner skulle bidra til god ledelse og gjennomføring
-ved å utforme klare mål og gi ledere i underord­
-nede organer handlingsrom til å velge de beste til­
-tak og metoder for å nå målene.
-
-Utvalgets arbeid og ikke minst diskusjonen
-etterpå bidro til prosesser for fristilling (ut av
-statsforvaltningen) av en rekke statlige institusjo­
-ner, økt delegasjon og flere frihetsgrader i styrin­
-gen av statlige etater, herunder større fullmakter
-for bl.a. universiteter og høyskoler, og til en syke­
-husreform basert på en foretaksmodell.
-For ledelsen av mange virksomheter var mål­
-og resultatstyring generelt et stort framskritt. Den
-faglige og institusjonelle autonomien ble styrket,
-og hensynet til den kortsiktige politiske dagsor­
-den ble redusert. Dette ga samtidig politisk
-ledelse og embetsverket i departementene nye
-utfordringer. For å ta tilbake noe av kontrollen ble
-styringsressursene rettet mot direktoratene styr­
-ket, og tildelingsbrevene brukt til å styre direkto­
-ratene mot politiske satsingsområder. Også
-rekrutteringen av ledere i direktoratene ble brukt
-for å styrke den politiske kontrollen.
-Askim m.fl. (2014) fant at antall mål i departe­
-mentenes tildelingsbrev til underliggende virk­
-somheter (ikke selvstendige foretak og aksjesel­
-skaper) i gjennomsnitt ble mer enn fordoblet fra
-2004 til 2012. I gjennomsnitt økte antall mål, inklu­
-dert styringsparametere, fra 9 til 21.
-På oppdrag fra Kommunal- og modernise­
-ringsdepartementet har Kjærvik og Askim (2015)
-gjennomført en ny undersøkelse basert på depar­
-tementenes tildelingsbrev for 2015. Den nye
-undersøkelsen omfatter 70 underliggende virk­
-somheter og viser at gjennomsnittlig antall rene
-mål har gått ned fra om lag 13 i 2012 til i overkant
-av 6 for 2015. Gjennomsnittlig antall aktivitetskrav
-har imidlertid økt, og ligger i 2015 på omtrent 20
-per virksomhet, se tabell 7.1. Summen av mål,
-aktivitetskrav og styringsparametere er nå i gjen­
-nomsnitt på 35, lavere enn i 2012 (41), men klart
-høyere enn i 2004 (23).
-Det er som oftest et større antall mål og krav
-knyttet til store enn til mindre virksomheter. Den
-største andelen av målene er resultat- og effektori­
-enterte. En må anta at antall mål og andre sty­
-
-[Side 171]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ringsparameter gjenspeiler omfang og kompleksi­
-tet i virksomhetene, og at en god vurdering av sty­
-ringsdialogen for de enkelte virksomheter må
-bygge på en nokså detaljert gjennomgang.
-I oppsummeringen legger forskerne vekt på at
-ordinære forvaltningsorgan – spesielt direktorater
-– styres med langt flere krav enn forvaltningsor­
-gan med særskilte fullmakter (nettobudsjetterte).
-Organisasjonsmessig fristilling betyr, kanskje
-naturlig nok, at det utformes færre mål og krav fra
-overordnet departement.
-Det er betydelig spredning mellom departe­
-mentene når det gjelder etatsstyring, både gene­
-relt og spesielt form og innhold i tildelingsbre­
-vene og antall mål og aktivitetskrav.
-Det er kjent at det foreligger noen fellesførin­
-ger. For 2015 gjelder dette arbeidet med å identifi­
-sere og redusere tidstyver som berører sluttbru­
-kerne (se kapittel 7.4.4), tiltak for økt bruk av lær­
-linger og tiltak for sikkerhet og beredskap. Dette
-er eksempler på krav og mål som ikke nødvendig­
-vis henger sammen med virksomhetens hoved­
-mål. På grunnlag av annet arbeid har kommisjo­
-nen sett at Forskingsrådet, som skal forholde seg
-til sammen om lag 500 mål, krav og budsjettførin­
-ger fra departementene (se kapittel 5), står i en
-spesiell stilling.
-Difi gir i sin gjennomgang av direktoratene et
-bilde av at Kunnskapsdepartementet har omfat­
-tende styringskrav. Om departementets tildelings­
-brev til Utdanningsdirektoratet skriver Difi:
-«I sum må dette nødvendigvis kreve betydelig
-oppmerksomhet og ressurser fra direktoratet.
-Difi ser det slik at en slik aktivitetsstyring styk­
-ker opp direktoratets handlingsrom til å priori­
-tere, og dette kan også fungere tilsvarende
-begrensende for skoleeiernes prioriterings­
-situasjon lokalt. Det er departementet som er
-ansvarlig for at direktoratet er så sterkt aktivi­
-tetsstyrt, men direktoratet kan også selv ha en
-interesse i dette fordi det gir trygghet for opp­
-dragsforståelsen.»
-De skriver også at:
-«Det er stor enighet blant skoleeierne om at
-direktoratet skaper et rapporteringspress. …
-Det er delte meninger om direktoratet har en
-god forståelse for hverdagen i skolen og om
-direktoratet går for langt i å gripe inn i kommu­
-nenes og skolenes ansvarsområde.»
-Blant evalueringer av enkeltetater i senere år har
-Politianalysen (NOU 2013: 9) fått særlig oppmerk­
-
-171
-Kapittel 7
-
-somhet. Analysen finner at fraværet av langsiktige
-strategiske mål og planer for norsk politi har
-bidratt til en kortsiktig og hendelsesstyrt styring
-av politiet. Uklar rolledeling mellom Justis- og
-beredskapsdepartementet og Politidirektoratet
-forsterker problemet og gjør at begge organer ret­
-ter mye oppmerksomhet mot kortsiktige og
-enkeltstående utfordringer. Det er også mangel på
-krav og systematikk i oppfølgingen av ledere.
-Det er grunn til å tro at de fleste statlige etater
-har klarere styringsforhold og mindre komplekse
-oppgaver enn det som preget politiet. Det er like­
-vel grunn til å tro at mange etater har utfordringer
-som ligner på dem som ble avdekket i Politianaly­
-sen.
-Manglende oppmerksomhet knyttet til effektiv
-ressursbruk både fra etatstyrer og etatene selv
-kan skyldes at styringen i stor grad er knyttet opp
-mot aktivitetene i sektoren. I en rapport fra Riks­
-revisjonen om Justis- og beredskapsdepartemen­
-tets arbeid med samfunnssikkerhet (Riksrevisjo­
-nen 2015a), fikk departementet kritikk for hvor­
-dan styringen av Direktoratet for sikkerhet og
-beredskap (DSB) var fulgt opp. Riksrevisjonen
-skriver at:
-«DSBs virksomhetsstyring er aktivitetsbasert,
-og det stilles i liten grad interne krav til effektiv
-ressursbruk. DSB utnytter i liten grad tilgjen­
-gelig informasjon til å videreutvikle virksom­
-hetsstyringen. Dette medfører at DSB har
-begrenset kunnskap om egen ressursbruk, om
-denne er effektiv, og om DSBs arbeid bidrar til
-ønskede samfunnsmessige effekter.»
-Som påpekt i kommisjonens første rapport har
-styringen av universitets- og høyskolesektoren
-ikke i tilstrekkelig grad fremmet utvikling mot
-høyere kvalitet og har i tillegg gitt økt byråkratise­
-ring. På den ene siden stimulerer myndighetene
-til konkurranse om studenter og forskningsmid­
-ler. Men samtidig er det ingen mekanismer på
-plass som sikrer at studietilbud med få søkere
-eller svake forskningsmiljøer legges ned. Heller
-ikke lærestedenes egne styrende organer ser ut til
-å ta i bruk handlingsrommet de har fått. Kommi­
-sjonen pekte også på at det har vært sterkere
-vekst i administrative stillinger enn i forsknings­
-og undervisningsstillinger de senere år. Kommi­
-sjonen mente derfor at det bør undersøkes i hvil­
-ken grad administrasjonsveksten drives av nasjo­
-nale reguleringer og/eller av interne styringsut­
-fordringer.
-Det er grunn til å understrekke at mål og
-resultatkrav som formuleres gjennom tildelings­
-
-[Side 172]
-
-172
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-brevene i stor grad kommer i tillegg til generelle
-krav i lov- og regelverk som gjelder alle statsinsti­
-tusjoner til en hver tid. Generelle krav er for
-eksempel HMS-krav, økende krav til energibruk-,
-miljø- og klimakrav og regionalpolitiske mål og
-retningslinjer.
-
-peker på tre forutsetninger som ser ut til å være
-særlig viktige for at målstyring skal fungere etter
-hensikten:
-
-7.3.2
-
-Forutsigbarhet er nødvendig for å fordele opp­
-gaver og å høste spesialiseringsgevinster. Endrete
-prioriteringer midt i en planperiode kan føre til
-endrete bemanningsplaner og stadige skifter mel­
-lom ulike oppgaver. Dette skaper omstillingskost­
-nader, og fører til at tillærte ferdigheter går tapt.
-
-Organisering og målstyring i offentlig
-sektor
-I «En bedre styrt stat» legger Tormod Hermansen
-(2015) fram fire hovedprinsipper for en godt orga­
-nisert stat:
-a. Den er politisk styrbar.
-b. Saksområdene er hensiktsmessig fordelt mel­
-lom departementene.
-c. Hvert enkelt saksområde er organisert med
-ledelsesorganer og operative enheter som
-samlet sett presterer med legitimitet og effekti­
-vitet på sine områder ut fra de formål og mål
-som er trukket opp på ansvarlig politisk nivå.
-d. Virksomheter og tiltak innenfor og på tvers av
-departementsområdene er koordinert på en
-slik måte at den samlede virksomhet framstår
-med sammenheng, helhet og effektivitet, hvor
-politikk og tiltak på ulike områder er under­
-ordnet regjeringens overordnede prioriterin­
-ger og felles interesser.
-Han legger i tillegg til et generelt krav som bør
-være oppfylt for at en stat skal betegnes som godt
-organisert og styrt:
-e. De enkelte virksomheter og staten som helhet
-må ha innbygget tilstrekkelig med «mekanis­
-mer», som gjør at den, uten at det er nødven­
-dig med detaljerte instrukser ovenfra, har en
-kapasitet til selv å fornye, tilpasse og omstille seg
-til nye forutsetninger, så vel teknologiske som
-til samfunnsoppdragets behovsmessige og
-politiske forutsetninger.
-På mange områder finner Hermansen at det har
-skjedd forbedringer i organiseringen av statlig
-virksomhet gjennom de siste tjue til tretti årene.
-Det er en fordel for den overordnede politiske sty­
-ringen at mange enkeltsaker er delegert fra depar­
-tementer til direktorater. Denne prosessen har
-gitt departementene bedre mulighet til å ha over­
-sikt og utøve strategisk lederskap når det gjelder
-viktige utviklingstrekk på sine fagområder.
-Colbjørnsen (2015) beskriver i sitt notat til
-Produktivitetskommisjonen hvilke krav som bør
-stilles til god målstyring i forvaltningen. Han
-
-1. Målene skal ligge fast i planperioden, slik at
-lokale enheter har anledning til å planlegge og
-utvikle driften.
-
-2. Sentrale prioriteringer skal begrense styrings­
-målenes antall og bredde.
-Et stort antall mål beslaglegger mye beslutnings­
-kapasitet. Tid og ressurser som kunne vært brukt
-til mer produktive formål bindes opp til detaljert
-avvikskontroll og rapportering. Ledelsen vil ofte
-mangle relevant kompetanse på alle ansvarsområ­
-dene. Organisasjonens faglige ressurser spres
-over et bredt spekter av aktiviteter, i stedet for å
-konsentreres om prioriterte områder.
-Et stort antall fagområder preges av stordrifts­
-fordeler. Mange mål reduserer derimot mulighe­
-tene til å spesialisere seg. Det blir færre repetisjo­
-ner, og vanskeligere å komme høyt på læringskur­
-ven. Det kan også oppstå målforskyvninger ved at
-ansatte prioriterer de målene som er lettest å måle
-og minst tidkrevende å rapportere. Mange mål
-gjør sentrale og lokale enheters roller uklare, og
-hindrer at avgjørelser tas der informasjonstilgan­
-gen er størst.
-3. Styringsmål skal formuleres som resultatmål,
-og ikke som aktivitetsmål.
-Et aktivitetsmål er en forventning fra overordnet
-til underordnet instans om å utføre bestemte akti­
-viteter innen en viss tidsperiode. For eksempel
-kan et sykehus bli gitt et mål om å opprette minst
-ett prostatasenter i løpet av kommende år.
-Et resultatmål er en forventning om å produ­
-sere bestemte konsekvenser, for eksempel ved at
-et sykehus får et mål om å gjøre en bestemt andel
-av prostatapasientene friske.
-Aktivitetsmål binder ressurser til forhåndsbe­
-stemte aktiviteter, mens resultatmål gir ledelsen
-handlingsrom til å bruke ressursene på en måte
-som de selv mener er best egnet til å skape
-ønskede konsekvenser. Aktivitetsmål griper inn i
-daglige beslutninger, og underminerer målstyrin­
-
-[Side 173]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-gens prinsipp om at lokale enheter har best forut­
-setninger for å velge virkemidler. Ansvarsdelin­
-gen mellom overordnet og underordnet instans
-pulveriseres, og det blir uklart om det er lederen
-eller dennes overordnete som er reelt ansvarlig.
-Spesielt for målstyring i offentlig sektor er den
-nære tilknytningen til politiske prosesser, der en
-skal kombinere en demokratisk og byråkratisk
-styringslogikk. Overordnete mål fastlegges gjen­
-nom politiske prosesser i Stortinget, og iverkset­
-tes gjennom byråkratiske mekanismer i forvalt­
-ningen.
-Byråkratiet bygger på kompetanse og god saks­
-behandlingsskikk. Faglige vurderinger, skriftlig
-dokumentasjon, habile saksbehandlere og klagead­
-gang skal gi likeverdig behandling på rettsstatens
-grunn. Byråkratiets dagsorden krever forutsigbar­
-het. Politiske vedtak tar tid å forberede og iverk­
-sette. Nye folk må ansettes og nye prosjekter etable­
-res. Resultatene viser seg ofte først etter en stund.
-Dersom politiske prioriteringer stadig endres, kan
-handlingsrommet bli for lite til å gjennomføre ved­
-tak.
-Politiske og demokratiske hensyn fører til at
-forvaltningen må være innstilt på å håndtere flere
-mål enn det som ville vært ideelt ut fra hensynet
-til styringseffektivitet alene. Antallet mål kan imid­
-lertid komme ut av kontroll. Colbjørnsen nevner
-at spesialisthelsetjenesten i 2013 måtte forholde
-seg til 141 mål og rapporteringskrav, samtidig
-som det i departementets oppdragsbrev stod at
-«for øvrig gjelder alle andre mål og protokoller».
-Det ble enighet om at en sanering var nødvendig
-og etter to år, i 2015, var antallet styringskrav
-redusert til 16, og antall tilleggsmål til 33.
-Andelen aktivitetsmål kan øke som resultat av
-en selvforsterkende prosess. Prosessen kan f.eks.
-starte med at Riksrevisjonen kritiserer forvaltnin­
-gen for avvik fra aktivitetsmål. Slik kritikk er godt
-mediestoff. Stortinget vil gjerne følge opp med
-spørsmål, interpellasjoner og høringer. Statsråder
-kan håndtere kritikken ved å utforme flere og mer
-detaljerte aktivitetsmål, og eksponere underlig­
-gende enheter for tettere oppfølging. Detaljert
-aktivitetsstyring, Riksrevisjonens kritikk, Stortin­
-gets oppfølging og mediedrevet press forsterker
-hverandre og skaper mer byråkrati.
-Generelt har både Colbjørnsen og andre for­
-skere funnet at det er stor risiko for at et stort
-antall mål og aktivitetskrav reduserer handlings­
-rommet for ledere, og gir en mindre effektiv drift
-av offentlige virksomheter.
-Difi har sett nærmere på forholdene mellom
-departementene og direktoratene i rapporten
-«Direktoratenes rolle i statens styring av kommu­
-
-173
-Kapittel 7
-
-nene» (Difi 2013d) og finner at departementene
-gjennomgående har tett oppfølging av at direkto­
-ratene følger opp de nasjonale mål som er utfor­
-met, f.eks. ved å følge med i det skriftlige materi­
-ale som går ut fra direktoratene. Difi observerer
-at flere departementer finner at deres direktorater
-er blitt store og har styringsutfordringer. Også i
-Riksrevisjonens rapport om Helsedirektoratet
-(Riksrevisjonen 2014) er dette et tema.
-Rapportene fra Difi om direktoratenes arbeid,
-gir inntrykk av at Stortinget, regjeringen og
-departementene neppe ser de fulle konsekvenser
-av å fastsette mange nasjonale mål og standarder.
-Ikke minst når det gjelder forholdet til kommu­
-nene. I en eller annen form vil det gi økt offentlig
-byråkrati når fagdepartementene skal påse at mål
-og standarder faktisk følges opp. Både politikere
-og embetsmenn vil være engstelige for kritikk om
-manglende oppfølging, og om ulikheter mellom
-ulike deler av landet.
-
-7.3.3
-
-Sektorstyringen er sterkere enn
-forsøkene på samordning
-Utviklingen i direktoratene må sees i sammen­
-heng med at norsk statsforvaltning i hovedsak
-bygger på et sektoransvar, forankret i ministrenes
-ansvar for sitt departementsområde overfor Stor­
-tinget. Etater og virksomheter får sine mandater,
-mål og budsjettmidler fra sitt departement (sin
-minister) og rapporterer tilbake om den virksom­
-het som utøves. Retningslinjer som gis og kontroll
-som utøves fra Stortinget følger også sektorinnde­
-lingen gjennom fagkomiteenes arbeid. Minis­
-teransvaret har utviklet seg innenfor Grunnlovens
-rammer og som konstitusjonell sedvanerett.
-Sektorinndelingen i statsforvaltningen preger
-alle forvaltningsnivåer. Fagdepartementenes valg
-av ulike regioninndelinger for underliggende eta­
-ter og virksomheter, se kapittel 7.7, vanskeliggjør
-samordningen regionalt og lokalt. Selv om en har
-begrenset omfanget av øremerkede sektoroverfø­
-ringer, blir bruken av kommunenes midler sterkt
-påvirket av forskrifter, retningslinjer og tilsynstil­
-tak som er satt i verk av sektororganene. Kapittel
-16 i kommisjonens første rapport redegjør for den
-omfattende bruken av lover, forskrifter og rund­
-skriv fra statens side i styringen av kommunene.
-Bare på helse- og omsorgsområdet økte antall
-virksomme forskrifter fra 16 i 1999 til 56 i 2009.
-Også kommunal forvaltning blir derfor nokså sek­
-torisert.
-Sektoransvaret, med klare linjer fra statsråd
-via departementets embetsverk til underliggende
-etater, bidrar i og for seg også til effektiv styring,
-
-[Side 174]
-
-174
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-fordi ansvarsforholdene er rimelig klare. Uklare
-ansvarsforhold vil lett kunne gi mindre effektiv
-virksomhet og øke risikoen for at ingen har
-ansvar for en del oppgaver. Men manglende sam­
-ordning mellom sektorer gjør det vanskeligere for
-publikum, bedrifter og kommuner å finne fram og
-forholde seg til forvaltningen.
-Sett opp mot tyngden av sektororganenes
-arbeid, er det begrenset hvilket mandat og hvilke
-ressurser som er stilt til rådighet for samordnings­
-oppgaver i statsforvaltningen. Det synes også som
-det noen ganger svikter i kompetanse og ledelse
-av samordningsoppgaver. I slike tilfeller kan sam­
-ordningen snarere føre til økt byråkratisering.
-Dette er nylig dokumentert i Riksrevisjonens
-(2015a) undersøkelse av Justis- og beredskapsde­
-partementets arbeid med samfunnssikkerhet og
-beredskap. Evalueringsrapporten av Difi (Agenda
-Kaupang 2014) påpeker at direktoratet ikke har
-oppfylt rollen som samordningsorgan når det gjel­
-der digitaliseringen av offentlig sektor, se kapittel
-7.9.
-Utfordringer knyttet til sektoroppdelingen har
-lenge vært erkjent, f.eks. i analysen av «den seg­
-menterte stat» i den første Maktutredningen 1972 –
-1982, se St.meld. nr. 44 (1982–1983). Flere
-utviklingstrekk kan ha forsterket sektortenkningen
-i forvaltningen. Reformer i budsjettarbeidet i for­
-valtningen og i Stortinget har gitt det enkelte fagde­
-partement større «eierskap» og praktisk rådighet
-over sine tildelte rammer. Finansdepartementets
-bidrag til samordning vil måtte skje på annen måte
-enn ved behandling av de ulike budsjettpostene.
-Behov for bedre samordning i forvaltningen
-melder seg både i initiativ- og utredningsfasen for
-politiske beslutninger, og ved gjennomføring og
-iverksetting av tiltak. Ledende jurister (Difi
-2014b) har fastslått at selv om ministeransvar og
-sektorforankring står sterkt, så er ikke tiltak for
-samordning i strid med konstitusjonelle prinsip­
-per. Det er ingenting formelt i veien for at to eller
-flere ministre kan dele ansvaret for en oppgave,
-eller at statsministerens kontor tar en koordine­
-rende rolle, men det vil mange ganger ikke være
-hensiktsmessig. Det er i siste omgang regjeringen
-selv som velger hvordan den innretter den utø­
-vende makt etter sektorprinsippet. Det gjelder
-også antall departementer og hvordan sektoran­
-svaret defineres for den enkelte statsråd. Sek­
-torprinsippet kan også modifiseres ved å la flere
-departementer ha ansvar for enkelte oppgaver,
-eller ved å gi enkelte departementer og etater
-ansvar for å lede og koordinere konkete samord­
-ningsoppgaver. Det vil imidlertid være praktiske
-utfordringer slik en f.eks. har sett når flere depar-
-
-Boks 7.1 Tverrstatlig
-benchmarking i Danmark
-Den danske Produktivitetskommissionen
-anbefalte i 2014 en sterkere prioritering av
-arbeidet med å samle inn og offentliggjøre
-data for produktivitet og effektivitet i offentlig
-sektor, med systematiske benchmarkanalyser.
-Den danske Moderniseringsstyrelsen laget en
-modell for sammenlikning av administrative
-kostnader på tvers av statlige virksomheter –
-Statens Benchmarkdatabase. Denne viser res­
-sursbruk på foreløpig 17 indikatorer som er
-felles for ulike deler av staten, bl.a. sykefra­
-vær, husleie per årsverk, overtid og gjennom­
-snittslønn for hhv. medarbeidere og ledere.
-Når denne kunnskapen deles, legger det
-grunnlag for å lære av de mest effektive virk­
-somhetene. Det blir lettere for både departe­
-menter og virksomheter å se hvor ressursene
-brukes effektivt, og hvor de brukes mindre
-effektivt.
-Databasen hadde ved inngangen til 2016
-om lag fire hundre brukere. Indikatorene skal
-brukes i Finansministeriets løpende arbeid
-med effektiviseringsanalyser og vil gi verdi­
-fulle bidrag til arbeidet med statsbudsjettet.
-Statens Benchmarkdatabase henter infor­
-masjon direkte fra en rekke fellesadministra­
-tive systemer, uten manuell rapportering.
-Dataene er virksomhetenes egne, som de
-kjenner godt og selv har produsert. Det gir
-datakvalitet og legitimitet.
-Fra 1. januar 2016 registreres alle adminis­
-trative kostnader i en felles økonomimodell for
-statlige virksomheter i Danmark. Dette gir
-økte muligheter for analyse på tvers med
-utgangspunkt i regnskapet. Fra 2017 vil det
-dermed foreligge tverrstatlige nøkkeltall for
-fellesomkostninger i benchmarkdatabasen,
-som vil gi økt innsikt i fellesomkostninger og
-kjerneoppgaver på tvers av staten. Det vil også
-styrke departementenes informasjonsgrunn­
-lag for styringsdialogen med virksomhetene.
-
-tementer gir instrukser til fylkesmennene eller til
-Forskningsrådet.
-OECD (2013) pekte på at reduksjon i antall
-departementer kan være et virkemiddel for bedre
-samordning. Tidligere departementsråd Tormod
-Hermansen (2015) har tatt til orde for en vesentlig
-reduksjon i antall departementer som et bidrag til
-bedre styring. Utgangspunktet for dette er at
+Colbjørnsen mener Hovedavtalen i staten og tilsvarende avtaler for sektorselskap og helseforetak i stor grad innsnevrer handlingsrommet for hvordan lederskap kan utøves. 84 pst. av arbeidstakerne i statlig sektor er fagorganisert. Med unntak av de 300 lederne som er omfattet av lederlønnssystemet, se boks 7.2, får alle medarbeidere i statsforvaltningen fastlagt sin lønn gjennom tariffavtale. Avtalene bygger på at partene er likeverdige, og de ansatte har forhandlingsrett i alle spørsmål som medfører varige endringer i organisasjonskartet. Dersom man ikke blir enige, går tvisten først til megling og ved fortsatt uenighet til en partssammensatt nemnd. Ledelsens muligheter til å ha det avgjørende ordet er dermed sterkt beskåret.
+
+1.  **Nytt lederlønnssystem i staten**
+
+Statens lederlønnssystem ble etablert i 1991. Systemet var bl.a. ment å kople statlige lederes resultater og lønn tettere sammen. Praksis til nå har vært at lønn til ledere har økt jevnt og trutt, uavhengig av resultater. I de nye retningslinjene er det fremhevet at resultater og lønn skal ses bedre i sammenheng. Dette er ikke nytt, men en tydeliggjøring, slik at praksis forhåpentlig kan endres.
+
+Ifølge lederlønnssystemet/retningslinjene skal gjennomføring og resultater fra foregående år vurderes før lønnen for kommende år vurderes. Vurderingen skal være faktabasert, etterprøvbar og dokumenteres skriftlig.
+
+Det skal årlig stilles krav til stillingen og resultater. Kravene omhandler lederens bidrag til virksomhetens måloppnåelse (både på kort og lang sikt). Grunnlaget finnes bl.a. i tildelingsbrevets mål, virksomhetsplan, kravene i lederplakaten mv. Det er med andre ord også krav til utvikling av ledelse, organisasjon og av lederen selv. Disse kravene nedfelles i et vedlegg til kontrakten.
+
+Vedlegget til kontrakten benyttes i en forberedt samtale om oppnådde resultater. Samtalen er et ledelsesverktøy og gir mulighet til å diskutere utfordringer, handlingsrom, suksesser og utviklingspotensial. Resultatet av samtalen dokumenteres og danner grunnlaget for lønnsjusteringen. Lønnen kan justeres opp hvis oppnådde resultater står i henhold til nedfelte krav, men må holdes innenfor intervallets øvre grense.
+
+**\[Boks slutt\]**
+
+Colbjørnsen oppsummerer virkningene slik:
+
+«Statens konsensusmodell er inspirert av avtaleverket i privat sektor. Private virksomheter skiller seg imidlertid fra staten ved at de som oftest er eksponert for konkurranse. Trusselen om svekket konkurransekraft og tapte arbeidsplasser disiplinerer partene fra å presse sine særinteresser for langt.[^48] Statsforvaltningen er skjermet fra denne mekanismen, og er mer sårbar for at konsensusnormen kan gjøre det legitimt å blokkere omstillinger som man ikke ser viktigheten av for egen del.»
+
+Og videre:
+
+«Partssamarbeidet i staten definerer ledelse som et samarbeidsprosjekt der ledere og tillitsvalgte skal møtes som likeverdige parter. Arbeidsgivers styringsrett er lite tematisert. Hovedavtalen legger i stedet til grunn at konflikter skal forebygges og løses innen rammen av en støttende og involverende lederstil, med vekt på å legge til rette for kreative læringsmiljøer og reell medbestemmelse. En slik lederstil kan stimulere til fortløpende forbedringer i det daglige arbeidet. Den er neppe like velegnet til å gi ledere den styringsautoriteten som de trenger til å gjennomføre omstillinger og innovasjoner som møter sterk motstand fra tillitsvalgte og andre særinteresser.»
+
+I industrien og deler av privat næringsliv for øvrig, henger ofte samarbeidsklima og omstillingsvilje sammen med at arbeidstakerne er organisert i få og brede organisasjoner. I store deler av offentlig virksomhet er det mer oppsplittede relasjoner, fordi medarbeiderne er organisert i mange smale og spesialiserte organisasjoner med sterke profesjonsinteresser. Dette gjelder særlig i spesialisthelsetjenesten, men også innenfor både justis- og universitets og høyskolesektorene er det flere og sterke organisasjoner. For organisasjonene (og dels også ledelsen) vil det lett kunne bli et spill om å få flere ressurser, framfor å gjennomføre tiltak for å øke effektiviteten. Ledelsen er ofte pålagt en rekke mål utover å sørge for effektiv drift, og handlingsrommet for effektivitetsforbedringer er i mange tilfeller begrenset av politiske hensyn. Svake institusjoner kan da hindre en flytting av ressurser fra dårlige til gode miljøer.
+
+Mens økt produktivitet i privat sektor blir sett på som positivt, vil organisasjonene i offentlig sektor kunne se på økt produktivitet som en trussel, dels mot kvaliteten på tjenestene og dels mot antall arbeidsplasser. Å oppnå gode samarbeidsrelasjoner og beslutninger som øker effektiviteten vil derfor ofte være mer krevende i mange offentlige virksomheter.
+
+Gode pensjonsordninger i offentlig sektor kan veie opp for lavere lønn ved rekruttering av arbeidskraft, inkludert ledere. Barrierer for mobilitet mellom privat og offentlig sektor kan svekke rekrutteringsgrunnlaget for gode ledere i offentlig sektor og låse ledere inne i sektorer eller virksomheter.
+
+1.  **Tjenestemannslovutvalget**
+
+Tjenestemannslovutvalget, ledet av advokat Ingeborg Moen Borgerud, la fram sin enstemmige innstilling for Kommunal- og moderniseringsdepartementet 18. desember 2015. I løpet av våren 2016 vil utredningen være på bred høring.
+
+Utvalget har vurdert hvilke endringer som bør gjøres i tjenestemannsloven for å støtte opp under de statsansattes rolle i en moderne forvaltning. Tjenestemannsloven omfatter ikke embetsmenn, og de ansatte ved universiteter og høyskoler er også underlagt en egen lov.
+
+Utvalget foreslår å stramme inn adgangen til midlertidige ansettelser, forenkling av ansettelsesprosessen og i reglene omkring oppsigelser. De ansatte i staten skal likevel fortsatt ha et noe sterkere stillingsvern enn arbeidstakere som er omfattet av arbeidsmiljøloven.
+
+**\[Boks slutt\]**
+
+1.  **7.5.2 Rekruttering av ledere**
+
+I rapporten «Mot alle odds, Veier til samordning i norsk forvaltning» (Difi 2014b) opplyses at av til sammen 871 ledere i departementene i 2013, var det bare 21 som hadde byttet departement det siste året. Difi observerer at det også mellom departementer og direktorater er lav ledermobilitet.
+
+Bragelien og Mjøs (2009) har på oppdrag fra daværende Fornyings- og administrasjons-departementet (FAD) kartlagt lederlønnssystemet i staten herunder bakgrunnen til de ledere som var i systemet. Basert på besvarelser fra 175 ledere viste kartleggingen at 75 ledere bare hadde erfaring fra staten, mens ytterligere 23 hadde erfaring fra annen offentlig virksomhet. Til sammen 98 (56 pst.) hadde altså bare erfaring fra offentlig virksomhet. Ytterligere 48 (27 pst.) hadde erfaring fra både offentlig og privat sektor før de ble ansatt i den aktuelle lederstilling. 29 hadde bare erfaring fra privat virksomhet (16 pst.). Når også lengden på erfaringen ble tatt hensyn til, fant forskerne at 73 pst. av samlet erfaring til lederne i lederlønnsordningen var fra statlig virksomhet, 17 pst. fra annen offentlig virksomhet og 10 pst. fra privat virksomhet.
+
+Tall fra lederlønnssystemet for årene 2010 til 2014 viser at av 189 helt nyansatte i systemet i disse fem årene, hadde 171 (90 pst.) jobbet i staten en eller annen gang tidligere. Når en også inkluderer personer som har vært vurdert i systemet flere ganger (totalt 232) er det 150 (65 pst.) som er ansatt fra samme departementsområde, mens 31 (13 pst.) kom til stillingen fra annen statlig virksomhet. 51 personer (22 pst.) kom til stillingen fra en ekstern, ikke statlig stilling (som kan være kommunal eller privat). Mange av disse kan også tidligere ha hatt en statlig stilling.
+
+Hovedinntrykket er at ledere i staten har tyngden av sin erfaring fra statlig virksomhet og som oftest innen samme sektor der de skal ha nye lederoppgaver. Dette kan ha både positive og negative sider. At de kjenner sektoren og hvordan det politiske systemet virker, er åpenbart en fordel, men det kan også virke konserverende at så få rekrutteres fra privat sektor eller fra andre etater (Colbjørnsen 2015).
+
+Det er velkjent at enkelte andre land, f.eks. Storbritannia, legger stor vekt på felles utdanning og karriere for embets- og tjenestemenn for å lage en felles offentlig forvaltningskultur. Tiltak for å utvikle uformelle nettverk i forvaltningen kan bidra til en større grad av felles forvaltningskultur. I regi av Difi, tidligere Fornyings- og administrasjonsdepartementet og nå Kommunal- og moderniseringsdepartementet, har det vært gjennomført en del samlinger og kurs for å bidra til felles kultur, kunnskap og holdninger. Dette er i senere tid forsterket gjennom kommunal- og moderniseringsministerens «Program for styring og ledelse i staten». Programmet innebærer bl.a. tilbud om etterutdanning i samarbeid med Universitetet i Oslo, kompetansetilbud om strategisk ledelse og om bruk av IKT.
+
+Rekrutteringen til offentlig sektor kan også bli påvirket av at lønningene i liten grad er differensiert mellom ulike deler av landet. I storbyene med høye boligpriser er lønnsnivået for lærere og sykepleiere lavere (målt ved hva man har igjen etter å ha betalt boligutgifter) enn i distriktene. Dette kan gjøre det lettere å rekruttere gode lærere og sykepleiere i distriktene, mens skoler og sykehus i storbyene i større grad konkurrerer med privat sektor om de beste kandidatene. Dermed kan effektiviteten i offentlig sektor i storbyene bli svekket (Delfgaauw og Dur 2008).
+
+1.  **7.5.3 Fristilling av statlige virksomheter**
+
+I årene fra 1992 til 2003 ble en rekke statlige virksomheter fristilt fra den vanlige statsforvaltningen og organisert som egne selskap eller foretak. Blant disse er Statnett, Statskraft, Posten, Telenor, virksomhetene i jernbanesektoren, Avinor, Mesta og Entra eiendom.
+
+Arnesen og Hagen (2008) har gjennomgått utviklingen i disse virksomhetene ut fra bedriftsøkonomiske og samfunnsmessige vurderinger. Hovedfunnene er at virksomhetene etter fristillingen produserer flere tjenester til lavere kostnader. Omlegging til en markedsorientert energisektor økte statens avkastning fra eierskapet til nett og vannkraftressurser, samtidig som ressursene ble brukt mer effektivt og prisene til kundene etter hvert gikk ned. I alle selskapene medførte fristillingene en reduksjon av årsverksinnsatsen samtidig som produksjonen økte. Dette har bidratt til å fristille arbeidskraften til andre deler av økonomien, i en periode med generelt sterk etterspørsel etter arbeidskraft.
+
+Overgangen fra et system der det politiske systemet var oppdragsgiver til et markedsbasert system ga ifølge Arnesen og Hagen (2008) samfunnsøkonomiske gevinster gjennom tre mekanismer:
+
+- Tradisjonelle goder og tjenester ble produsert rimeligere som følge av virksomhetsinterne, kostnadsreduserende tiltak.
+
+- Foretakene benyttet sin frie stilling til å ekspandere virksomheten, både ved ny aktivitet og ved oppkjøp.
+
+- Friheten til å finansiere større investeringer og satsinger ut fra kommersielle betraktninger har gitt tilpasninger til betalingsvilje på etterspørselssiden, og flere kunder har fått det de ønsket.
+
+Markedseksponeringen har bidratt til økt oppmerksomhet om brukerne, samtidig som bedre økonomisk drift har gitt betydelige overskudd. Forskerne finner ikke belegg for påstander om at demokratiske prosesser er svekket. Det har vokst fram en klarere arbeidsdeling mellom produksjonsoppgaver og tilsynsfunksjoner. Dette medvirker til at den parlamentariske kontrollen har blitt ivaretatt. I motsetning til i en del andre land har fristillingsprosessen blitt drevet som en pragmatisk, tverrpolitisk søking etter gode praktiske løsninger for viktige samfunnssektorer, med tilsynelatende få ideologiske konflikter. Et pragmatisk samarbeid med fagbevegelsen, der de fristilte virksomheter ble organisert i en egen arbeidsgiverorganisasjon, NAVO, senere Spekter, var en del av denne prosessen ifølge forskerne.
+
+Når fristillingene fra perioden 1992 til 2003 stort sett var vellykkede, er det naturlig å spørre om hvorfor det senere har vært få fristillinger. På oppdrag fra Spekter gikk Pöyry Management Consulting (2011) gjennom tjenesteproduksjonen i 36 virksomheter i statlig forvaltning med til sammen 80 000 ansatte. Pöyry fant at vel halvparten drev med tjenesteproduksjon og de øvrige i hovedsak med myndighetsutøvelse.
+
+Fire tilfeldig valgte virksomheter ble gjennomgått grundig: Jernbaneverket, NAV, Forsvarets Logistikkorganisasjon (FLO) og Statens kartverk. Oppsummert finner rapporten at Jernbaneverket og FLO har volum og oppgaver (bl.a. produksjonsvirksomhet) som kan gi muligheter for effektivisering ved utskilling av hele eller deler av virksomheten. Også Statens kartverk har oversiktlige oppgaver som kan gjøre utskilling mulig. NAV ble vurdert å ha en størrelse og kompleksitet som gjør utskilling mindre aktuelt.
+
+Rapporten påpeker at de deler av forvaltningen der stort innslag av myndighetsoppgaver gjør at det ikke er åpenbart fornuftig å skille ut virksomhet, kan det alternativt være fornuftig å rydde opp internt i forvaltningen gjennom tydeliggjøring av roller og bedre organisering.
+
+Pöyry-rapporten gir ikke svar på hvorfor det ikke har skjedd fristillinger av betydning etter 2003. Den viktigste forklaringen synes å være at de fleste statlige virksomheter som ble fristilt i perioden fra 1992 til og med 2003, arbeidet på områder der det skjedde store ytre endringer ved åpning av markeder for konkurranse som f.eks. tele- og posttjenester. Dette hang bl.a. sammen med endringer i europeiske reguleringer og EØS-avtalen. Det ble tatt nasjonale beslutninger om konkurranse for kraftmarkedet, ny organisering av tjenester og infrastruktur for luftfarten og utskillelse av tjenesteproduksjon innen eiendom.
+
+Det er nylig satt i gang en jernbanereform som medfører fristilling av jernbanens infrastruktur og økt konkurranse for NSB. Det er etablert et veiselskap som gir en ny statlig, fristilt aktør i vegutbyggingen og som kan gi erfaringer fra denne måten å organisere virksomhet på, selv om det ikke innebærer økt innslag av konkurranse i sektoren. Fristilling i deler av Forsvarets produksjonsvirksomhet kan vurderes. Også for flere utdannings- og forskningsinstitusjoner kan det være muligheter for utvikling av hele eller deler av virksomheten gjennom mer selvstendige organisasjoner.
+
+Etter århundreskiftet er en lang rekke statlige institusjoner gitt økte fullmakter til å styre egen virksomhet gjennom såkalt nettobudsjettering. De fleste av disse virksomhetene er innenfor universitets- og høyskolesektoren, som gjennom ny lovgivning fikk sikret en betydelig faglig selvstendighet.
+
+Nettobudsjetteringen gir økt handlefrihet til å utsette bruk av midler og til å oppnå gevinster som følge av investeringer. Institusjonene har imidlertid ikke samme frihet til å ta opp lån som helt fristilte institusjoner og selvstendige aksjeselskap vil ha. Erfaringsmessig kan slik fristilling gi grunnlag for utilsiktet ekspansjon gjennom låneopptak, dersom det ikke foreligger tilstrekkelig rammestyring eller virksomheten drives i et marked med disiplinerende konkurranse.
+
+To offentlige utvalg har anbefalt fristilling av universitets- og høyskoleinstitusjonene bl.a. for å fremme bedre ledelse internt i institusjonene, uten at dette er fulgt opp av myndighetene. Kommisjonens vurdering er at disse institusjonene har behov for økt autonomi spesielt når det gjelder rekruttering, se kapittel 5.
+
+1.  **7.5.4 Likere konkurransevilkår mellom offentlige og private aktører**
+
+Produktivitetskommisjonen er opptatt av å sikre like vilkår mellom offentlige og private tjenestetilbydere. I første rapport viser Kommisjonen til at virkemidlene i konkurranseloven ikke er tilstrekkelige for å sikre konkurranse på like vilkår mellom offentlige og private tjenestetilbydere. Kommisjonen mener bl.a. at Norge bør få et sterkere håndhevingsregime for å redusere risikoen for at det offentlige subsidierer konkurranseutsatt økonomisk aktivitet med midler fra annen virksomhet (såkalt kryss-subsidiering).
+
+Nettoføring av merverdiavgift i statlige forvaltningsorgan fra 1. januar 2015 betyr at virksomhetenes beslutning om intern produksjon eller å sette produksjonen ut til eksterne skjer på grunnlag av en riktigere sammenligning av kostnader. Tidligere førte merverdiavgiften til at intern produksjon kunne fremstå som mer gunstig sammenlignet med kjøp fra private aktører. Med nettoføring av merverdiavgift er en konkurranseulempe for private aktører fjernet, og det er lagt til rette for en mer effektiv ressursbruk i statlige virksomheter. Ordningen innebærer en del administrative kostnader.
+
+I Prop. 37 L (2015–2016) har Regjeringen fulgt opp forslaget om en politisk uavhengig håndheving av konkurranseloven ved at ankesaker behandles i en egen uavhengig nemnd og ikke i departement/statsråd.
+
+EFTAs overvåkingsorgan (ESA) har påpekt forskjeller mellom konkurransevilkår for private og offentlige aktører. EØS-avtalen har forbud mot tildeling av offentlig støtte til foretak dersom støtten kan vri eller true med å vri konkurransen og påvirke samhandelen innen EØS-området. Også offentlige virksomheter kan være gjenstand for forbudet mot offentlig støtte. ESA har foreløpig konkludert med at det generelle skattefritaket for stat, helseforetak og kommunal virksomhet innebærer ulovlig statsstøtte. I flere konkrete saker har offentlige aktører drevet økonomisk aktivitet i konkurranse med private aktører, og skattefritaket har vært en ulovlig fordel for offentlige aktører. Skattefritaket gjelder all aktivitet som offentlige aktører utøver innenfor sitt rettssubjekt og omfatter i utgangspunktet alle inntekter, herunder inntekter fra kommersiell virksomhet, utbytte, gevinster og renteinntekter. ESA har anmodet norske myndigheter om å vurdere tiltak for å hindre at offentlige aktører kryss-subsidierer økonomisk aktivitet. I tillegg har ESA startet en vurdering av om offentlige aktører mottar ulovlige fordeler i form av ubegrensede garantier.
+
+Konkurranse på like vilkår er sentralt for å sikre at samfunnets ressurser utnyttes mest mulig effektivt. Det generelle skattefritaket for de offentlige aktørene, kryss-subsidiering og eventuelle fordeler av ubegrensede garantier bryter med dette. Konkurransefordeler for offentlige aktører kan bl.a. føre til at de kan levere tjenester til lavere priser enn private tilbydere, og private tilbydere kan dermed drives ut av markedet. Særfordelene kan også lede til ineffektiv drift, siden virksomheten kan opprettholdes med svakere driftsresultater, men likevel være konkurransedyktig i markedet. Dette svekker insentivene til omstilling og innovasjon. På denne måten gir disse fordelene heller ikke best mulig bruk av arbeidskraften.
+
+Problemet med det generelle skattefritaket for offentlige aktører kan i prinsippet løses på to måter. Det kan innføres skatteplikt for offentlige aktørers økonomiske aktivitet i skatteloven, eller det kan stilles krav om at det offentliges økonomiske aktivitet må skilles ut i egne skattepliktige selskaper (utskillingsplikt). Både skatteplikt og utskillingsplikt sikrer at den økonomiske aktiviteten blir beskattet. Utskillingsplikt er imidlertid et mer effektivt virkemiddel for å motvirke kryss-subsidiering fordi transaksjonene mellom ulike enheter blir transparente. Det kan gjøre politikere og administrasjon mer bevisst på skillet mellom forvaltning (myndighetsutøvelse) og økonomisk aktivitet, og dermed forhindre kryss-subsidiering. En utskillingsløsning vil føre til at de økonomiske forholdene må synliggjøres i offentlige årsregnskap og årsrapporter og styrke økonomi- og eierstyringen av aktiviteten.
+
+I tillegg fjerner utskillingsplikt eventuelle fordeler offentlige aktører har av ubegrensede garantier. I kommuneloven framgår det at kommuner og fylkeskommuner ikke kan gå konkurs. Dette gir en ubegrenset garanti for alle forpliktelser. Økonomisk virksomhet i kommunene kan dermed få gunstigere finansieringsvilkår, kassakreditter og leverandørkreditter enn private konkurrenter. Dersom den økonomiske aktiviteten skilles ut i et eget selskap med begrenset ansvar, vil disse fordelene begrenses. Skatteplikt løser ikke eventuelle problemer med garantier og er heller ikke et like effektivt virkemiddel mot kryss-subsidiering.
+
+1.  **7.5.5 Kommisjonens vurderinger**
+
+*Som diskutert foran forutsetter en vellykket fristilling av offentlige institusjoner at de har handlefrihet til omstilling, ombemanning og omlokalisering. Tilstrekkelig handlingsrom for lederne er av stor betydning for effektiv drift av offentlige institusjoner. Lønn er et viktig virkemiddel for å få gode ledere, og lønnssystemet bør vektlegge at resultater nås. Staten bør i større grad enn hittil søke å rekruttere ledere som har ledererfaring fra annen virksomhet enn de statlige institusjoner de skal lede. Det er behov for økt fleksibilitet i praktisering av lov- og avtaleverk for å øke effektiviteten i en del virksomheter. Lønnssystemet i offentlig sektor må i større grad støtte opp under effektiv drift.*
+
+*Fristillingene som ble gjennomført i perioden 1992 til 2003 virker i stor grad å ha bidratt til bedre ressursbruk og økt produktivitet. Mulighetene for organisatorisk fristilling for å ta ut effektivitetsgevinster bør vurderes også på andre områder, f.eks. slik det nå gjøres innenfor jernbanesektoren. For de fleste statlige virksomheter vil hovedoppgaven likevel være å arbeide for økt effektivitet innenfor nåværende tilknytning til statsforvaltningen, men slik at det siktes mot økt handlerom for utvikling og effektivisering gjennom klare mål, ansvarsforhold og bedre organisering.*
+
+*Kommisjonen mener problemene med skattefritak for offentlige virksomheter, kryss-subsidiering og ubegrensede garantier bør løses med sikte på å skape mer effektiv konkurranse. Utskillingsplikt framstår som den mest hensiktsmessige løsningen. Målet med utskillingsplikt bør være å sikre at det offentliges aktiviteter som skjer i konkurranse med andre, må* *operere under samme vilkår som private aktører.*
+
+1.  **Offentlig arbeidskraftsbehov**
+
+Framskrivningene til 2060 som er diskutert i kapittel 4, viser at videreføring av historiske trender, bl.a. mht. standardveksten i offentlige tjenester, vil gi sterk vekst i behovet for arbeidskraft i offentlig tjenesteproduksjon, særlig etter 2025. I referansebanen er det beregnet at sysselsettingsandelen i offentlig sektor vil øke fra 27 pst. i 2014 til 45 pst. i 2060. Det økte arbeidskraftbehovet gjelder spesielt produksjon av helse- og omsorgstjenester.
+
+Modellframskrivningene i kapittel 4 skal ikke tolkes som prognoser for hva som faktisk vil skje. I stedet viser de at konsekvensene av forutsetninger som hver for seg kan virke realistiske, fører til urealistiske og/eller uønskede tilstander. Beregningene viser hvor raskt Norge beveger seg i slike retninger, og dermed at det haster å korrigere utviklingen. Spesielt viser framskrivningene konsekvenser av en varig svak produktivitetsvekst.
+
+Også andre analyser peker på at arbeidskraftbehovet i offentlig sektor kan øke markant framover (Holmøy m.fl. 2014, Perspektivmeldingen 2013). Økt produktivitet i offentlig sektor vil bidra til å redusere arbeidskraftbehovet, se kapittel 4.4. Jo lenger frem man ser, desto større utslag får man av forskjeller i produktivitetsvekst og andre forhold, bl.a. vekstrater for standardheving. Betydningen for offentlig sysselsetting forsterkes dessuten over tid av at antall brukere av helse- og omsorgstjenester vil øke betydelig som følge av veksten i antall eldre.
+
+1.  **7.6.1 Rekruttering av riktig kompetanse**
+
+Hvor lett det vil bli for offentlig sektor å rekruttere tilstrekkelig og riktig arbeidskraft vil avhenge av en rekke forhold, men stigende lønnsforskjeller mellom privat og offentlig sektor har gjort det vanskeligere å få tak i visse typer kompetanse.
+
+Kvaløy (2015) beskriver hvordan insentivene til å tiltrekke seg kompetanse og til å gjøre en god jobb er knyttet opp til hva slags belønning som gis for de valg man tar. Belønningen behøver ikke bestå av bare lønn, også annerkjennelse eller indre motivasjon man kan få av å gjøre en viktig jobb kan være viktig for rekruttering og produktivitet både i offentlig og privat sektor. Det kan skilles mellom implisitte og eksplisitte insentiver. Eksplisitte insentiver brukes mye i privat sektor og kan være f.eks. provisjonslønn, bonuser eller resultatlønn (Barth 2015). I offentlig sektor er det vanligere med implisitte insentiver i form av f.eks. økt fastlønn eller forfremmelser. Lønnsspredningen innenfor virksomhetene kan gi et bilde av styrken på de implisitte insentivene. Figur 7.5 viser den nominelle lønnsveksten for avtalt månedslønn i privat og offentlig sektor i kroner og prosent for perioden 2000–2014. Figuren viser at lønnsspredningen har økt både i offentlig og privat sektor. Slik sett har altså de implisitte insentivene økt. Samtidig har forskjellene mellom topplønningene i privat og offentlig sektor økt (i kroner), noe som kan gjøre det vanskeligere å tiltrekke seg visse typer kompetanse som kan bli viktige i de omstillingene offentlig sektor står overfor. For de med lavest lønn er det omvendt, her har veksten både i prosent og i kroner vært størst for ansatte i offentlig sektor. Det gjennomsnittlige lønnsnivået i privat og offentlig sektor er i 2014 om lag det samme (ikke vist i figuren). For de med lave lønninger ligger lønnsnivået i offentlig sektor om lag 30 pst. over lønnsnivået i privat sektor, mens den øverste desilen ligger 26 pst. under nivået i privat sektor.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Nominell lønnsvekst i privat og offentlig sektor. 2000–2014
+
+Statistisk sentralbyrå.
+
+Svakere implisitte og lite bruk av eksplisitte insentivordninger i offentlig sektor kan ifølge Kvaløy både redusere produktiviteten til de som jobber i sektoren, og påvirke hvem som velger å jobbe i offentlige virksomheter. Seleksjonseffekten kan deles inn i fire:
+
+- Høyere lønn for de med lavest kompetanse kan trekke i retning av å tiltrekke seg de med lavest produktivitet.
+
+- Siden variabel lønn gir mer usikkerhet, kan det trekke i retning at de som er opptatt av sikkerhet (mest risikoaverse) søker seg til offentlig sektor.
+
+- De som har størst tro på egne ferdigheter, kan ha insentiver til å søke seg til privat sektor der høy innsats og høy kompetanse belønnes i større grad.
+
+- Offentlig sektor kan tiltrekke seg folk som er mindre opptatt av egen materiell vinning og mer opptatt av andre forhold ved jobben, som å jobbe for et samfunnsnyttig formål.
+
+Empirisk forskning støtter opp under disse forklaringene (Domen og Falk 2011). Kvinner er bl.a. mer tilbøyelige til å velge fastlønnsregimer. De som velger denne typen arbeid er også ofte mennesker med sterkere preferanser for andres velferd (altruisme). I en spørreundersøkelse utført i 50 land viser Dur og Zoutenbier (2014) at offentlig ansatte i større grad ser på det å hjelpe andre som en viktig del av begrunnelsen for å velge sektor.
+
+Noen av de virkemidlene som benyttes i privat sektor for å sikre høy effektivitet og god samlet måloppnåelse er vanskelig å overføre til offentlig sektor. Dette betyr ikke at slike virkemidler ikke finnes eller utprøves. Lederlønnssystemet i staten er et eksempel på at man også i offentlig sektor benytter eksplisitte insentivordninger. Kvaløy m.fl. (2015) viser at verbal motivasjon kan fungere godt sammen med prestasjonsbasert avlønning. Kube m.fl. (2012) viser at symbolske gaver kan ha sterkere effekt på innsats enn økt lønn. En kakefeiring for å markere at noen har gjort en god prestasjon kan derfor virke motiverende gjennom at det synliggjøres at arbeidsgiver setter pris på innsatsen som er nedlagt.
+
+1.  **7.6.2 Økt mobilitet mellom offentlig og privat sektor**
+
+For at arbeidskraften skal kunne bevege seg friest mulig mellom offentlig og privat sektor, er det viktig at det ikke finnes unødvendige barrierer for mobilitet. En mulig innlåsingsmekanisme som kan ha betydning for arbeidskraftmobiliteten, er pensjonssystemet. Dagens tjenestepensjonssystem og dagens AFP-ordninger innebærer at verdien av opptjente pensjonsrettigheter kan påvirkes av at man bytter jobb. Dersom jobbytte fra privat til offentlig sektor, eller omvendt, reduserer verdien av den samlede pensjonen, vil det i mange tilfeller hindre at man bytter jobb så fremt tapet ikke kompenseres gjennom høyere lønn eller bedre pensjonsrettigheter. Boks 7.4 beskriver barrierene i dagens pensjonssystem nærmere.
+
+1.  **Barrierer i dagens pensjonssystem**
+
+*AFP i privat sektor*
+
+Fra 2011 er AFP i privat sektor lagt om til en livsvarig pensjon som fritt kan kombineres med arbeid. Det er flere vilkår som må være oppfylt for å få AFP i privat sektor. Til og med 2013 var kravet at man måtte ha arbeidet i en AFP-virksomhet minst tre av de siste fem årene før fylte 62 år. Framover vil dette kravet gradvis øke til minst sju av de siste ni årene. I tillegg må man ha jobbet minst tre år sammenhengende i en AFP-virksomhet på uttakstidspunktet. Ansiennitetsvilkåret fører til at det er svært ugunstig å bytte jobb fra privat AFP-virksomhet til privat virksomhet uten AFP-ordning eller til offentlig sektor når en nærmer seg 62 år. Den livsvarige utbetalingen en da mister vil ofte være verdt mer enn én million kroner. Å bytte jobb til offentlig sektor vil imidlertid ha mindre konsekvenser dersom en bytter tidlig nok til å kunne tjene opp rett til offentlig AFP.
+
+*Offentlig AFP*
+
+I offentlig sektor er AFP fortsatt en tidligpensjonsordning som omfatter alle ansatte. AFP kan tas ut mellom 62 og 67 år. Retten til AFP forutsetter at en er i jobb fram til uttakstidspunktet. Ansiennitetskravet varierer noe mellom kommunal og statlig sektor. Uttak av offentlig AFP forutsetter at man slutter helt eller delvis i arbeid før 67 år. Personer som planlegger å jobbe fulltid minst til 67 år, vil dermed ikke få noen nytte av AFP-ordningen. De som planlegger å trappe ned før 67 år, vil derimot tape på å bytte jobb fra offentlig til privat sektor med mindre de rekker å tjene opp rett til AFP i det nye arbeidsforholdet. I så fall må man bytte jobb til privat AFP-virksomhet, og jobbskiftet må i 2016 skje før fylte 55 år.
+
+*Private tjenestepensjoner*
+
+I privat sektor har ansatte i dag opptjening i enten innskuddsbaserte eller ytelsesbaserte ordninger. Fra og med 2014 er det innført et nytt produkt for privat tjenestepensjon (tjenestepensjonsloven). Innskuddsbaserte tjenestepensjoner er basert på at arbeidsgiver betaler inn en premie som utgjør en prosentandel av lønnen. Tjenestepensjonen vil avhenge av de innbetalte premiene og avkastningen på disse. For personer med innskuddsbasert tjenestepensjon, vil bytte av jobb ikke gi konsekvenser for tjenestepensjonen som allerede er tjent opp. Ytelsesbasert tjenestepensjon er basert på at beregnet alderspensjon fra folketrygden og tjenestepensjonen til sammen skal utgjøre en viss prosent av sluttlønnen. Ved denne typen tjenestepensjon vil opptjeningen bli omgjort til en såkalt fripolise ved bytte av jobb. Erfaringen de siste årene har vært at fripoliser normalt gir klart svakere avkastning på pensjonsopptjeningen enn om man hadde fortsatt i samme jobb (for de fleste er reallønnsveksten sterkere enn realavkastningen på fripolisen). Den enkelte vil derfor ofte tape pensjon i de ytelsesbaserte ordningene ved å bytte jobb.
+
+*Offentlig tjenestepensjon*
+
+For å få full offentlig tjenestepensjon kreves det minst 30 års tjenestetid i full stilling. Dersom man ikke er i jobb i offentlig sektor på uttakstidspunktet, kreves det 40 års tjenestetid for å få full tjenestepensjon. Personer med mindre enn 40 års tjenestetid kan dermed få en reduksjon i den offentlige tjenestepensjonen ved å bytte jobb fra offentlig til privat sektor. Dersom man fortsetter i jobb i offentlig sektor ved siden av pensjonen, er hovedregelen at tjenestepensjonen blir redusert ut fra inntektsnivået i jobben relativt til inntekten før uttak. Dette gjelder ikke jobb i privat sektor. For de fleste som ønsker å jobbe noe ved siden av offentlig tjenestepensjon, vil det derfor lønne seg å bytte til privat sektor. Vanligvis gjelder dette først fra 67 år, men for personer med særaldersgrense er dette aktuelt også tidligere.
+
+**\[Boks slutt\]**
+
+Slike innlåsingsmekanismer kan særlig påvirke eldre arbeidstakeres valg, ettersom de har mer opptjente pensjonsmidler og derfor også mest å tape på å bytte jobb. I Norge er yrkesdeltakelsen i aldersgruppen 50–69 år høyere enn OECD-gjennomsnittet. Men samtidig faller andelen som bytter jobb betydelig med alder, se figur 7.6. Lien (2014) finner at andelen som bytter jobb etter 50 år bare er om lag 5 pst. og at andelen har vært stabil siden årtusenskiftet. Lav mobilitet blant eldre arbeidstakere kan skyldes naturlige forhold, som at eldre trives godt i den jobben de har. Økt risiko for å bli arbeidsledig ved jobbskifte kan også føre til lave mobilitet blant eldre.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Personer som byttet jobb mellom 30.09.2012–30.09.2013. Prosent
+
+NAV.
+
+Statistisk sentralbyrå har i sine siste to årlige rapporter om yrkesaktivitet blant eldre før og etter pensjonsreformen kartlagt mobiliteten til eldre arbeidstakere og forsøkt å relatere denne til pensjonsordninger (Claus m.fl. 2014, 2015). I disse rapportene studeres mobiliteten i og mellom kommunal, statlig og privat sektor. Det eneste det går an å konkludere med fra disse undersøkelsene er at en ikke kan avvise at pensjonsordninger bidrar til å låse ansatte fast til virksomheter med samme pensjonsordning og på den måten til å redusere mobiliteten.
+
+Det er gjort få andre norske studier av tjenestepensjoners og AFPs betydning for arbeidskraftmobiliteten. Analyser av Hærnes m.fl. (2011) på grunnlag av data fra 2003 og tidligere, tyder på at tjenestepensjonsordninger da hadde liten eller ingen betydning for mobiliteten. Betydningen av den avtalefestede pensjonsordningen (AFP) kan imidlertid gjøre at bildet ser annerledes ut nå. Med data fra perioden 2001–2013 finner Lien (2014) at blant arbeidstakere som bytter jobb etter fylte 50 år, er det et flertall som bytter til en jobb innenfor samme sektor, og at få bytter jobb til en annen sektor med risiko for å miste retten til AFP. I private virksomheter som omfattes av AFP-ordningen, finner studien ingen klar forskjell mellom andelen som bytter jobb før 62 år og aldersgruppen 62–66 år, til tross for at risikoen for å miste retten til AFP øker ved et slikt skifte. Verken for private AFP-virksomheter eller i offentlig sektor finner studien signifikant lavere mobilitet de siste tre årene før 62 år og heller ikke signifikant høyere mobilitet mellom 62 og 67 år.
+
+Mer samordnede pensjonsordninger mellom offentlig og privat sektor ville redusere slike innlåsingsmekanismer. I Sundvolden-erklæringen har Solbergregjeringen uttrykt at den ønsker mer like pensjonsordninger i offentlig og privat sektor, og oppfordret partene i arbeidslivet til å starte et arbeid med sikte på finne pensjonsløsninger som er bedre tilpasset pensjonsreformen også for offentlig ansatte.
+
+1.  **7.6.3 Helse- og omsorgssektoren**

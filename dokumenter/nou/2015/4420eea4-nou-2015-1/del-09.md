@@ -1,1068 +1,212 @@
-# NOU 2015: 1, del 9 av 37 (side 106–116)
+# NOU 2015: 1, del 9 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 106]
+Det kan imidlertid oppstå konflikt mellom målet om effektivitet og mål om lønnsomme innovasjoner. Noe av motivasjonen for å innovere kan være å skape seg et midlertidig monopol eller markedsmakt som kan gi mulighet for renprofitt, dvs. overskudd ut over det som følger av en normal avkastning på kapital og normal avlønning av arbeidskraften. Patenter, varemerker og andre immaterielle rettigheter gir grunnlag for slik markedsmakt.
 
-106
+Dersom slike muligheter begrenses ut fra hensynet til effektivitet i dag, kan insentivene til å innovere svekkes. I litteraturen beskrives derfor forholdet mellom konkurranse og innovasjon som «den omvendte u» (Aghion m.fl. 2005). I markeder med lite konkurranse er det lite innovasjon, mens innovasjonstakten øker når konkurransen øker. Det ser imidlertid ut til å være et toppunkt, slik at når konkurransen blir for hard, synker innovasjonen. Hard konkurranse tvinger foretakene til å sette prisene så lavt at de ikke skal bli utkonkurrert. Da reduseres renprofitten, og insentivene til innovasjon for å kapre markedsandeler minsker.
 
-NOU 2015: 1
+Innovasjonsinsentivene i et marked er effektive hvis innovatøren mottar en andel av den samlede avkastningen av innovasjonen som gjenspeiler den andelen innovatørene har båret av innovasjonskostnadene («full appropriabilitet»). Hvis dette er oppfylt, vil innovatøren balansere kostnader mot gevinster på en måte som samsvarer med samfunnets interesser (Riis 2014). I hvilken grad innovatøren får beholde gevinsten ved innovasjonen, avhenger dels av hvor sterk konkurransen er i markedet og dels av graden av beskyttelse for nyvinninger i form av bl.a. patenter og varemerker. Riis (2014) peker på at sammenhengen mellom graden av konkurranse i et marked og innovasjon bør vektlegges i konkurransepolitikken.
 
-Kapittel 5
+Aghion og Howitt (2009) oppsummerer litteraturen om konkurranse og vekst og presenterer en modell med to hovedprediksjoner. For det første vil konkurransefremmende tiltak som å legge bedre til rette for nyetableringer – for eksempel lettere tilgang for utenlandske aktører – øke innovasjonstakten i næringer som ligger nær teknologifronten. Det motsatte skjer i næringer som ligger langt fra teknologifronten. Årsaken er at bedrifter som ligger nær teknologifronten, har en rimelig sjanse for å lykkes i konkurranse med utenlandske aktører. Ved å innovere kan de klare å holde på sitt hjemmemarked. For det andre vil reformer som flytter inntekt fra arbeidstakere til eiere, som for eksempel svekkelse av arbeidstakerrettigheter, gjøre at innovasjonen øker i alle sektorer. I tillegg vil en svekkelse av arbeidstakerrettighetene ytterligere øke den positive effekten økt konkurranse har på innovasjon. Konklusjonen om at en svekkelse av arbeidstakernes rettigheter virker produktivitetsfremmende er imidlertid kontroversiell, jf. omtalen nedenfor.
 
-Produktivitet – grunnlag for vekst og velferd
+Aghion m.fl. (2009) studerer britiske data for perioden 1987 – 1993 og bruker tre politikkreformer i denne perioden til å analysere hvordan økt konkurranse påvirket innovasjoner: privatiseringsprogrammer, utviklingen av EUs indre marked og tiltak satt i verk av britiske konkurransemyndigheter.[^31] De finner støtte for at disse tre reformene økte etableringen av utenlandske bedrifter i Storbritannia. De finner videre støtte for at økt etablering av utenlandske bedrifter øker produktivitetsveksten for bedrifter nær teknologifronten, mens produktivitetsveksten kan avta for næringer langt fra teknologifronten. Dette gjelder både arbeidsproduktiviteten og den totale faktorproduktiviteten. Siden produktivitetsvekst kan reflektere innovasjon og imitasjon, samt sammensetningseffekter internt i næringene ved at de minst produktive bedriftene legges ned, studerer forfatterne også utviklingen i patenter i den samme perioden.[^32] De konkluderer med at innovasjon, målt ved patenter, er en betydelig drivkraft for den økte produktivitetsveksten.
 
-Tabell 5.4 Norges rangering i Atlas of Economic Complexity
-Økonomisk
-kompleksitet
-2010
+Andre studier tyder også på at reguleringer som har hindret konkurranse, har holdt tilbake produktiviteten. Nicoletti og Scarpetta (2005) finner støtte for at dereguleringer i OECD-land som har gitt økte konkurranse i produktmarkedene, har bidratt til å øke investeringer og produktivitet. Bouis og Duval (2011) finner at produktmarkedsreguleringer i tråd med beste praksis har økt arbeidsproduktiviteten med flere prosentenheter over en periode på ti år i mange OECD land.
 
-Økonomisk
-kompleksitet
-2008
+Andre mekanismer som diskuteres i konkurranselitteraturen, er at liberalisering av service-sektoren har positive effekter for produktiviteten i industrisektorer (Barone og Cingano 2011, Arnold m.fl. 2008)og at det oppstår læringseffekter gjennom arbeidskraftmobilitet (Syverson 2011).
 
-Utsikter for
-økonomisk
-kompleksitet
+1.  **Den samlede kunnskapskapitalen**
 
-Forventet årlig
-vekst i BNP
-per innbygger
-2010–2020
+Innenfor en modell med teknologifront og land som befinner seg i varierende avstand til denne fronten, illustrerer Aghion og Howitt (2009) at vekstraten for en økonomi ikke bare avhenger av nivået på landets samlede kunnskapskapital, definert som arbeidskraftens kunnskaps- og ferdighetsnivå. Også økonomiens avstand til teknologifronten og sammensetningen av samlet kunnskapskapital er viktig. Land som ligger nær teknologifronten, vokser mer hvis arbeidsstyrken har et høyt kunnskaps- og ferdighetsnivå.
 
-Endring
-i økonomisk
-kompleksitet
-1964–2010
+Empiriske studier av sammenhengen mellom gjennomsnittlig utdanningsnivå og økonomisk vekst på landnivå finner relativt små effekter av antall år med utdanning. Dette har sammenheng med at antall år med formell utdanning er et dårlig mål på kunnskaper og ferdigheter og dermed et lands samlede kunnskapskapital, bl.a. fordi kvaliteten på utdanningssystemene varierer mellom land[^33]. Slike sammenhenger er dessuten vanskelige å studere fordi det tar lang tid fra elevene går inn i grunnskolen og til de er veletablert i arbeidsmarkedet. Hanushek og Woessmann (2008, 2012) utnytter i stedet internasjonale, sammenlignbare kunnskaps- og ferdighetstester som er gjennomført fra 1960-tallet og framover. På basis av dette konstruerer de et mål på kunnskapsnivået i hvert land og viser at dette er sterkt relatert til økonomisk vekst over en lengre periode. Sammenhengen mellom kunnskapsnivå og vekst er så kraftig at den over tid har avgjørende effekt på økonomisk velstand. En framstilling av dette er bl.a. presentert i OECD (2010b).
 
-Danmark
+I tillegg til utdanning vil også forskning og utvikling (FoU) øke kunnskapsnivået i økonomien. Acharya og Kellers (2009) studie av 22 næringer i 17 OECD land finner at 10 pst. økning i egen FoU i gjennomsnitt øker total faktorproduktivitet (TFP) med 1,4 pst. Effekten av andre lands FoU er større enn effekten av egen FoU, fordi det meste av ny kunnskap genereres i utlandet. Den samlede effekten av FoU utført i G6-landene er beregnet til minst tre ganger så stor som effekten av egen FoU. Tilsvarende finner en studie av 16 OECD-land, inkludert Norge, en langsiktig TFP-elastisitet av FoU i perioden 1980 – 1998 på 0,13 for FoU utført av næringslivet, 0,45 for FoU utført i utlandet, og 0,17 for FoU utført av høyere utdanningsinstitusjoner og offentlige forskningsinstitutter (Guellec og Van Pottelsberghe 2004).
 
-18
+Den store betydningen av utenlandsk FoU understreker hvor viktig flyt av teknologi, kompetanse og ideer over landegrenser er for produktivitetsveksten. Teknologi kan imidlertid ikke overføres kostnadsfritt fra et land til et annet. Teknologiadopsjon fra utlandet forutsetter som nevnt absorpsjonskapasitet i mottakerlandet. Et generelt funn er at betydningen av utenlandsk FoU avhenger av landets utdanningsnivå og egen FoU-innsats fordi disse faktorene øker landet absorpsjonskapasitet.
 
-17
+Griffith m.fl. (2004) viser hvordan FoU og utdanning har positiv effekt på produktivitetsveksten både gjennom innovasjon og teknologiadopsjon. Betydningen av de to effektene varierer med landets avstand til teknologifronten. I USA er nesten hele samfunnets avkastning av egen FoU forårsaket av innovasjon. I land et stykke bak fronten, som Norge og Finland, bidrar FoU nesten like mye til verdiskaping gjennom å lette teknologiadopsjon som det bidrar direkte via innovasjon. Tilsvarende er nesten all effekt av utdanning på produktivitet i landene nær fronten knyttet til innovasjon, mens opp mot halve effekten i land som Norge er knyttet til at utdanning letter teknologiadopsjon. Kneller og Stevens (2006) undersøkelse av ineffektivitet i ni industrinæringer i 12 OECD-land konkluderer også med at utdanningsnivå er viktig for absorpsjonskapasitet og dermed produktivitetsforskjeller mellom land. Når det gjelder FoU, finner de at sammenhengen er mindre robust.
 
-26
+Bye og Fæhn (2012) har estimert en endogen vekstmodell for Norge som illustrerer hvordan utdanning samspiller med egen forskning og teknologiabsorpsjon fra utlandet og genererer positive produktivitetseffekter.
 
-74
+Center for International Development (CID) ved Harvard University har lansert begrepet «produktiv kunnskap». Her er det ikke individenes utdanning som står i sentrum, men hvordan individenes eksplisitte og tause kunnskap er knyttet sammen i bedrifter, organisasjoner og markeder. Et høyt nivå på den produktive kunnskapen gjør det mulig å utvikle en kompleks økonomi, som igjen er en forutsetning for økonomisk vekst i land som ikke har spesielt mye naturressurser. CID har utviklet et mål på et lands økonomiske kompleksitet (se omtale i kapittel 5). Dette er sterkt korrelert med befolkningens utdanningsnivå (Hausman m.fl. 2013).
 
-52
+Et viktig aspekt ved teknologiutviklingen de siste tiårene ser ut til å være at den har bidratt til å heve produktiviteten til høyt utdannet arbeidskraft, såkalt «skilled biased technical change» (OECD 2014). Videre har teknologien ført til at lavt utdannet arbeidskraft kan erstattes av kapital (maskiner). Acemoglu (2002) gir en oversikt over betydningen av dette for bl.a. økt ulikhet mellom avlønningen av høyt utdannet versus lavt utdannet arbeidskraft. Økt ulikhet i favør av høyere utdannede har skjedd til tross for at det relative tilbudet av høyt utdannede har økt, fordi produktiviteten til høyt utdannede har økt raskere enn produktiviteten til lavt utdannede[^34]. Acemoglu og Zillibotti (2001) drøfter hvordan utviklingsland kan ha permanent lavere produktivitetsnivå enn rike land, selv om teknologien flyter fritt mellom land. Årsaken er at teknologien er tilpasset arbeidsstyrken i de rike landene som har utviklet teknologien, mens utviklingsland med lavt utdanningsnivå i liten grad evner å ta i bruk teknologien og dermed får mindre ut av den i form av økt produktivitet. Forfatterne finner at denne effekten kan forklare mellom en tredjedel og halvparten av produktivitetsgapet mellom USA og utviklingsland.
 
-Finland
+Akerman et al. (2013) undersøker hvordan norske bedrifter tilpasset seg innføringen av bredbånd-internett i perioden 2001 – 2007. De finner at bredbånd gjorde middels og høyt utdannede mer produktive. Spesielt gjaldt dette arbeidstakere med utdanning innen realfag og økonomi. Arbeidstakere med kun grunnskoleutdanning ble mindre produktive og ble til en viss grad erstattet med internett. Det samme finner de når de ser på lønn, der arbeidstakere med middels og høyere utdanning fikk økning i sin lønn på grunn av internett, mens det motsatte var tilfelle for dem uten videregående skole. Dette illustrerer igjen hvordan utdanningsnivået til arbeidstakerne samspiller med ny teknologi og at IKT favoriserer utdannede arbeidstakere også i Norge.
 
-7
+OECDs analyser av ulikhet og vekst konkluderer med at «skilled biased technical change» er den viktigste årsaken til økning i veksthemmende[^35] ulikhet i OECD. Teknologi erstatter i økende grad jobbene i den midterste delen av inntektsfordelingen, og fører til økt polarisering. En stor del av befolkningen (kanskje hele 40 pst.) henger etter inntektsutviklingen i samfunnet. Lav inntekt og sosial reproduksjon fører til for lav akkumulasjon av samlet kunnskapskapital i denne gruppen, noe som på sikt skader økonomisk vekst. Tiltak som øker utdanningsnivået i hele befolkningen vil derfor bidra til både redusert ulikhet og vekst (OECD 2014, Cingano 2014).
 
-6
+1.  **Åpenhet: Handel, utenlandsk eierskap og mobilitet**
 
-22
+Internasjonalisering gjennom handel og outsourcing, utenlandsinvesteringer og migrasjon er viktige kilder til både konkurranse, større markeder og teknologiadopsjon som igjen er avgjørende for produktivitetsveksten. Det er en klar sammenheng mellom et lands størrelse og åpenhet overfor omverden (Alesina m.fl. 2005). Yang og Driffelds (2012) oppsummering av forskningen konkluderer med at internasjonalisering også er positivt for bedriftenes lønnsomhet.
 
-40
+Handel
 
-28
+En sentral innsikt fra de siste 20 årenes økonomiske forskning innenfor handel er at de minst produktive bedriftene typisk kun leverer til hjemmemarkedet[^36]. De mer produktive eksporterer, mens de aller mest produktive foretar direkte utenlandske investeringer. En forklaring er at det er betydelige faste kostnader knyttet til å eksportere og operere internasjonalt. Kun de gode klarer å ta disse kostnadene. Implikasjonen er at en prosess der en lar de svake bedriftene bli nedlagt og lar ressurser flyttes til de mer livskraftige, er bra for samlet produktivitet. Meltiz (2003) viser teoretisk at en handelsliberalisering skaper en produktivitetsgevinst på grunn av slike sammensetningseffekter.
 
-Norge
+I tillegg til at handel øker markedsstørrelsen slik at bedriftene kan dra nytte av stordriftsfordeler, bidrar handel til økt produktivitet gjennom teknologiadopsjon mellom land, samt ved å øke konkurransen i produktmarkedene. Fri tilgang til importerte varer er positivt for produktivitet, noe som er reflektert i norsk handelspolitikk. Tilgang til utenlandskproduserte innsatsvarer gir høyere produktivitetsnivå og bedrer evnen til innovasjon, og bidrar dermed til produktivitetsveksten (Goldberg m.fl. 2009).
 
-41
+Internasjonal handel stimulerer også konkurransen i produktmarkedene og bidrar på den måten til at innenlandske bedrifter innoverer for å holde på sine hjemmemarkeder. Trefler (2004) studerer effekter for Canada av handelsliberaliseringen mellom Canada og USA i 1989. Arbeidsproduktiviteten i industrien som helhet økte med hele 6 pst. på grunn av liberaliseringen. Produktiviteten økte både i eksport- og importsektorer. I sistnevnte var en viktig mekanisme at de mindre produktive bedriftene mistet markedsandeler eller ble nedlagt.
 
-33
+Balsvik m.fl. (2013) studerer økt importkonkurranse fra Kina i Norge. De finner at omtrent en tredjedel av nedgangen i norsk industrisysselsetting kan forklares med økt konkurranse fra Kina. De finner videre at mange arbeidstakere med lav utdanning enten blir arbeidsledige eller faller ut av arbeidsstyrken, men at lønnsnivået er upåvirket. Uten at de studerer produktivitet direkte, er det sannsynlig at det er de minst produktive bedriftene og arbeiderne som blir tvunget til å omstille seg. I såfall er dette positivt for produktiviteten på lenger sikt[^37].
 
-61
+Direkteinvesteringer – utenlandsk direkte eierskap
 
-118
+Direkteinvesteringer (FDI) i form av utenlandsk direkte eierskap, typisk definert som eierskapsposisjon på 10 pst. eller mer, er dokumentert å ha positive effekter på produktivitet, spesielt i utviklingsland.
 
-94
+Det kan skyldes flere mekanismer.[^38] For Norge er FDI trolig særlig viktig for å stimulere til teknologiadopsjon. Multinasjonale selskaper er blant de mest produktive selskapene, de er gjerne involverte i kunnskapsintensive sektorer, og de investerer tungt i forskning og utvikling (Helpman m.fl. 2004, Markusen 1995). I 2002 stod 700 multinasjonale selskaper for 46 pst. av verdens totale FoU-utgifter og 69 pst. av verdens næringslivs FoU-utgifter (UNCTAD 2005). FoU-budsjettene til de største selskapene er høyere enn de totale FoU-utgiftene til mange land, herunder Norge (se figur 6.1). En stor andel av patent-royalties betales av datterselskaper av multinasjonale selskaper. Ikke bare står de store multinasjonale selskapene for mye teknologiutvikling, men de overfører også teknologien til sine filialer.
 
-Sverige
+**\[:figur:figX-X.jpg\]**
 
-5
+1.  FoU-utgiftene til de syv multinasjonale selskapene med høyest FoU-utgifter i verden, sammenlignet med de totale FoU-utgiftene i Norge, Danmark og Finland. Mill. euro. 2012
 
-4
+<sup>1</sup> Bedrifter: http://iri.jrc.ec.europa.eu/scoreboard.html
 
-45
+Land: http://epp.eurostat.ec.europa.eu/portal/page/portal/science_technology_innovation/data/database
 
-58
+EU-kommisjonen<sup>1</sup>
 
-65
+Det foreligger en stor empirisk litteratur på effektene av FDI på andre bedrifter i vertslandet. En fokuserer gjerne på fire typer relasjoner; bedriften det investeres i, bedrifter i den samme sektoren (konkurranseeffekt og demonstrasjonseffekt), bedrifter i sektorer den utenlandskeide bedriften kjøper innsatsvarer fra («backward linkages» som virker ved at utenlandskeide bedrifter kan være mer krevende kunder enn innenlandskeide kunder) og bedrifter i sektorer den utenlandske bedriften selger varer til («forward linkages» som virker ved at utenlandskeide bedrifter kan tilby høyere kvalitet, lavere pris eller andre produkter enn sine nasjonaleide konkurrenter).
 
-USA
+Mye av litteraturen har fokusert på utviklingsland, og en har typisk funnet produktivitetsgevinster for bedriftene som kjøpes opp, tap for de som konkurrerer i samme sektor, gevinster for leverandørsektorene og ganske beskjedne virkninger for kundene.
 
-12
+Som omtalt i avsnittet om konkurranse ovenfor, kan økt konkurranse ha positive produktivitetseffekter for bedrifter som er nær teknologifronten. Der er i dette lyset interessant at denne effekten for bedrifter i samme sektor som den utenlandskeide, typisk er funnet å være negativ i utviklingsland. I Storbritannia derimot fant Haskel m.fl. (2007) ved å studere bedriftsdata over perioden 1973 – 1992 at nærvær av direkte utenlandske investorer hadde en positiv effekt på produktiviteten i bedrifter i samme sektor. I denne studien ble det anslått at 10 prosentenheter økning i tilstedeværelse av direkte utenlandsk eierskap ville øke produktiviteten til bedrifter i samme sektor med 0,5 pst. i gjennomsnitt. Forfatterne antyder at de positive virkningene i Storbritannia kan skyldes at Storbritannia har investert mye i FoU og dermed har kapasitet til å absorbere ny teknologi som utenlandske eiere bringer inn. Konklusjonen om de positive effektene synes også å samsvare med arbeidene til Aghion m.fl., jf. avsnittet om konkurranse ovenfor, hvor økt konkurranse øker produktiviteten til bedrifter som er nær teknologifronten.
 
-13
+Balsvik (2011) viser at bedrifter med en relativt stor andel arbeidstakere med erfaring fra bedrifter med direkte utenlandsk eierskap er mer produktive enn andre bedrifter. Arbeidstakere med erfaring fra utenlandske bedrifter bidrar også mer til produktiviteten der de jobber enn arbeidstakere uten slik erfaring. Arbeidstakerne får imidlertid ikke dette bidraget fullt ut i form av høyere lønn, noe som gir støtte for at utenlandsk direkte eierskap skaper en felles fordel som andre bedrifter kan dra nytte av via arbeidsmarkedet.
 
-83
+At tilstedeværelse av utenlandske eiere fører til produktivitetsgevinster, er ikke overraskende. For å bli og å være en internasjonalt vellykket bedrift må en være like god som eller bedre enn de andre i de landene en opererer i. Et forhold som særlig kan bidra til at utenlandsk eide bedrifter er særlig produktive, kan være at de innehar immaterielle kvaliteter, som teknologi, som kan overføres mellom land (Markusen 1995).
 
-93
+Arbeidskraftmobilitet
 
-72
+Hvis varer og kapital kan bringe med seg teknologi og kunnskap over landegrenser, er det enda mer åpenbart at arbeidstakere kan gjøre dette. Innvandring bidrar også til økt konkurranse blant arbeidstakere, noe som også kan øke produktiviteten.
 
-Kilde: Center for International Development.
+Dustman m.fl. (2012) viser at innvandrere til Storbritannia i perioden 1997 – 2005 typisk hadde høyere utdanning enn ikke-innvandrere, men at de tok jobber de gjerne var overkvalifiserte for, særlig i lavlønnsyrker. Dette bidro til at innvandringen reduserte lønnen for de 20 pst. lavest lønnede, og økte lønnen til de 60 pst. høyest lønnede. Effekten på samlet gjennomsnittslønn var ifølge Dustman m.fl. svakt positiv. En mulig grunn kan ha vært at innvandrerne bidro mer til verdiskapingen enn de selv faktisk ble betalt for, og at noe av denne merverdien kom andre lønnstakere til gode.
 
-per innbygger for de 128 landene som er med i
-rapporten. Figuren viser at Norge har et klart
-høyere nivå på BNP per innbygger enn den økonomiske kompleksiteten alene skulle tilsi. Ifølge
-rapporten vil land med store naturressurser ofte
-være rike, men ha lav økonomisk kompleksitet.
-Land uten stor tilgang på naturressurser har derimot en tydeligere sammenheng mellom inntekt
-per innbygger og økonomisk kompleksitet. For
-denne gruppen land forklarer økonomisk kompleksitet 75 pst. av variasjonen i inntekt per innbygger.
-Norge kommer et godt stykke ned på rangeringen for økonomisk kompleksitet, med en 33.
-plass av totalt 128 land. Sverige og Finland kommer på henholdsvis fjerde- og sjetteplass. Disse
-landene eksporterer i stor grad komplekse produkter, og har i tillegg et større mangfold i sine
-eksportprodukter enn hva tilfellet er for Norge.
-Ettersom petroleumsnæringen er den viktigste
-eksportnæringen i Norge, vil den lave verdien i
-kompleksitet for råoljeutvinning påvirke den samlede norske indeksverdien. Mye av det som leveres til petroleumsindustrien i form av avansert
-utstyr, vil derimot være komplekse produkter og
-bidra til å trekke den samlede indeksen noe opp.
-Rapportens anslag for BNP-vekst, særlig i
-inneværende tiår, er trolig kraftig utdatert for
-mange land. Blant annet er den økonomiske utviklingen i industrilandene blitt langt svakere fra
-2010 enn det er lagt til grunn i CID-rapporten. En
-bør derfor ikke legge stor vekt på denne delen av
-rapporten.
-NHOs Konkurranseevnebarometer 2012
-I Norge har Næringslivets Hovedorganisasjon
-(NHO) en rekke år laget et konkurranseevnebarometer, og rapporten fra 2012 er siste utgave i
-serien. Formålet med rapporten er å gi et mål på
-
-hvor godt Norge som nasjon legger til rette for å
-beholde de konkurranseutsatte bedriftene vi har i
-dag og legger grunnlaget for etablering av nye
-bedrifter.
-I barometeret benyttes statistisk informasjon
-til å sammenligne Norge med de elleve viktigste
-konkurrentlandene11 på ni områder som anses å
-henge sammen med konkurranseevnen. Disse ni
-områdene er internasjonal tilpasning, arbeidsmarked og lønnskostnader, kompetanse og utdanning,
-forskning og innovasjon, transport, IKT-infrastruktur, økonomisk stabilitet, skatter og avgifter og
-offentlig byråkrati.
-Om lag to tredeler av indikatorene er basert på
-kvantitative data, hvorav de fleste er hentet fra
-OECD og Eurostat. De resterende indikatorene
-stammer fra spørreundersøkelser blant næringslivsledere våren 2012. Hoveddelen av spørreundersøkelsen er utført i forbindelse med World
-Competitiveness Yearbook, jf. omtale over. Ettersom NHOs rapport ble utgitt i 2012, kan noen av
-resultatene være utdaterte.
-På hovedindikatorene i NHOs konkurranseevnebarometer kommer Norge stort sett i midtsjiktet blant landene som er omfattet. Norge skiller seg særlig positivt ut på økonomisk stabilitet
-og særlig negativt på transport. Svak infrastruktur
-trekkes også fram som begrensende for vekst og
-konkurranseevne i flere av studiene omtalt over
-Indikatorene for transport er kilometer motorvei per tusen mill. tonn kilometer, varefrakt og
-særavgift på autodiesel. Fra spørreundersøkelser
-inngår kvalitet på veier og jernbane, infrastruktur,
-vedlikehold og framtidig utvikling, kvalitet på lufttransport og infrastruktur langs kysten. Norges
-rangering blant de tolv landene på disse indikato11
-
-Sverige, Danmark, Finland, Tyskland, Storbritannia, Irland,
-Nederland, Frankrike, USA, Tsjekkia og Polen.
-
-[Side 107]
-
-107
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 5
-
-Norges rangering på området transport
-Kvalitet på lufttransport
-Havner og infrastruktur langs kysten
-Særavgift på autodiesel
-Motorveier
-Vedlikehold og utvikling av infrastruktur
-Kvalitet på jernbane
-Kvalitet på veier
-Gjennomsnitt
-0
-
-2
-
-4
-
-6
-
-8
-
-10
-
-12
-
-Figur 5.8 Norges rangering på transportområdet i NHOs konkurranseevnebarometer for 2012
-Kilde: NHO.
-
-rene er illustrert i figur 5.8. I gjennomsnitt kommer Norge på en niendeplass.
-Blant øvrige enkeltindikatorer hvor Norge
-skårer lavt er produktivitetsvekst, høy lønnsvekst,
-lav eksportvekst, forskning og utvikling utført av
-næringslivet, investering i telekommunikasjon, et
-høyt rentenivå, en sterk og volatil kronekurs og
-det totale skattetrykket.
-NHO peker på utfordringer i tilgang på relevant arbeidskraft som ingeniører og personer med
-vitenskapelig utdanning. Norge skårer også gjennomgående dårlig på resultater i grunnskolen og
-fullføring i videregående skole, særlig på yrkesfagene.
-Norge skårer høyest blant de tolv landene i
-Konkurranseevnebarometeret for en rekke indikatorer for utvikling i bytteforholdet, tilgang til
-kapitalmarkeder, produktivitet per sysselsatt,
-arbeidsledighet, sysselsatte som andel av befolkning, ungdomsledighet, offentlige utdanningsutgifter, andel av befolkningen med høyere utdanning, landets kredittrating og offentlig sparing.
-
-5.2
-
-OECDs anbefalinger om strukturpolitikk
-
-OECDs arbeid med politikkanbefalinger for å øke
-vekstevnen i økonomien går helt tilbake til etableringen av organisasjonen i 1961. Anbefalingene tillegges stor vekt både i landgjennomgangene som
-OECD foretar av medlemslandene, og i mer sek-
-
-torspesifikke analyser. EU-landene får tilsvarende
-råd også fra EU-kommisjonen. Ettersom Norge
-ikke er dekket av dette arbeidet omtales ikke EUs
-arbeid med strukturpolitiske anbefalinger i dette
-kapitlet.
-I 2005 ble den første rapporten i serien «Going
-for Growth» publisert. I disse rapportene blir
-reformer som påvirker produktivitetsveksten eller
-utnyttelsen av arbeidskraften, eller begge, analysert og vurdert opp mot råd som tidligere har
-vært gitt for å styrke veksten i økonomien. Hvert
-land får råd på fem områder der det blir ansett å
-være særlig behov for reformer. Spennet av forslag til reformer som tas opp er stort, fra skattereformer, utdanningsreformer, reformer av pensjons- og helsesystemer, deregulering av produktog tjenestemarkeder til reformer av innovasjonssystemer og handelspolitikk. I stor grad er de
-rådene som gis basert på internasjonalt sammenlignbare indikatorer som har vist seg (bl.a. basert
-på økonometriske analyser) å være viktige for
-utviklingen i produktiviteten og/eller sysselsettingen. I tillegg til den rene indikatortilnærmingen
-foretar OECD på en rekke områder grundigere
-analyser der f.eks. utdanningssystemet, skattesystemet eller innovasjonssystemet i et medlemsland blir vurdert opp mot beste praksis. Det blir
-også gitt relativt detaljerte råd om mulige reformer, basert på disse analysene.
-OECDs «Going for Growth» kommer ut hvert
-år, og hvert annet år er det en detaljert landgjennomgang med nye vurderinger av mulige refor-
-
-[Side 108]
-
-108
-
-Kapittel 5
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-mer for økt vekst. I de andre årene går rapportene
-gjennom hvordan landene har fulgt opp rådene
-som er blitt gitt.
-OECD har også i flere studier sett på hvilke
-faktorer som driver fram strukturreformer i ulike
-land. En gjennomgang av disse er gitt i kapittel 18.
-
-5.2.1
-
-OECDs vurdering av trender som har
-påvirket produktivitetsveksten
-
-I «Going for Growth»-rapporten fra 2013 trekkes
-det fram flere faktorer som kan bidra til å forklare
-at trendveksten i arbeidskraftproduktiviteten i
-OECD-landene ser ut til å ha avtatt etter finanskrisen. Det pekes på at flere av disse faktorene kan
-være langvarige, og rapporten advarer mot «the
-low growth trap» og at vi som følge av avdempingen i produktivitetsveksten nå kan være inne i en
-lengre periode med lav økonomisk vekst. Samtidig blir det påpekt at det er vanskelig å vurdere
-hvor mye av fallet i produktivitetsveksten som er
-konjunkturelt betinget og hvor mye som skyldes
-strukturelle forhold.
-OECD peker på at veksten i verdenshandelen
-har falt sammenlignet med veksten i produksjonen. Veksten i verdenshandelen har vært en viktig
-drivkraft for teknologi- og kunnskapsoverføring,
-og økt internasjonal handel er også svært viktig
-for å skjerpe konkurransen for innenlandske leverandører av varer og tjenester. En svakere vekst i
-verdenshandelen kan derfor bidra til å bremse
-produktivitetsveksten både i framvoksende og i
-utviklede økonomier.
-OECD påpeker også at den vedvarende høye
-arbeidsledigheten i mange land kan ha varige effekter på produktivitetsveksten ved at den menneskelige kapitalen (den samlede kunnskapskapitalen)
-svekkes, såkalte hysterese-effekter. Viktige tiltak
-for å unngå dette er utdanning gjennom hele livet
-(livslang læring) og arbeidsmarkedstiltak med
-større vekt på kompetansebygging.
-I tillegg viser OECD til at forskjellene mellom
-den kompetansen næringsliv og offentlig sektor trenger og den kompetansen de arbeidsledige besitter,
-ser ut til å ha økt i mange land, noe som gjør det
-vanskeligere å utnytte arbeidsressursene på en
-god måte. Tiltak for å skape bedre samsvar mellom ledige jobber og ledig arbeidskraft er derfor
-viktig for å holde veksten oppe.
-Et lavt investeringsnivå holder også veksten
-nede, ifølge OECD. Rapporten peker på betydningen av å styrke finanssektoren for å få i gang investeringer og skape nye jobber, særlig i Europa. En
-styrket finanssektor vil også kunne gjøre at effektene av andre typer reformer som OECD anbefa-
-
-ler, får sterkere effekt, både på vekst og sysselsetting. Det vil f.eks. være lettere for bedriftene å
-utnytte en større fleksibilitet i arbeidskraften dersom de kan finansiere investeringer i nye maskiner.
-Kombinasjonen av produktmarkedsreformer
-og reformer av arbeidsmarkedet er ifølge OECD
-særlig gunstig for å skape økt vekst.
-
-5.2.2
-
-OECDs indikatorer for produktmarkedsregulering
-
-Land med lavt omfang av konkurransehemmende
-reguleringer har generelt hatt høyest BNP per
-innbygger og høyest produktivitetsvekst. Dette
-kan skyldes at reguleringer kan svekke konkurransen, øke etableringshindringene og gi økte
-kostnader for næringslivet. Selv om reguleringer i
-enkelte tilfeller kan være nødvendige og riktige,
-kan de likevel ha uheldige konsekvenser. For å
-vurdere den samlede effekten av en regulering
-må alle kostnader, både direkte og indirekte, veies
-opp mot fordelene.
-I forbindelse med arbeidet med Going for
-Growth utarbeider OECD indikatorer for produktmarkedsreguleringer (PMR). PMR-indikatorene
-oppdateres hvert femte år, og den siste oppdateringen er fra 2013. Indikatorene sammenstilles på
-bakgrunn av et omfattende spørreskjema som
-sendes ut til alle medlemslandene og BRIICS-landene.12 Indikatorene skal illustrere hvordan
-offentlige reguleringer begrenser konkurransen i
-ulike sektorer, som nettverksindustrier (energi,
-telekommunikasjon og transport), forretningsmessig tjenesteyting (advokater, arkitekter, revisorer mv.) og detaljhandel. Reguleringer av industrien er ikke omfattet. Indikatorene tar ikke sikte
-på å måle kostnadene av ulike reguleringer, men
-snarere å peke på reguleringer som kan virke
-begrensende for etableringer og/eller konkurransen i disse markedene. Norge kommer ut nær
-OECD-gjennomsnittet for indikatorene sett under
-ett.
-Også på de mange delområdene som dekkes
-av PMR-indikatorene, kommer Norge et stykke
-bak land som Nederland, Storbritannia, Østerrike
-og Tyskland. Det er særlig på områdene telekommunikasjon og energi at Norge kommer dårlig ut.
-For reguleringer av forretningsmessige tjenester,
-samt reguleringer av transportsektoren, kommer
-Norge relativt godt ut. I telesektoren vurderes de
-norske reguleringene strengere enn i mange
-12
-
-BRIICS er samlebetegnelsen på Brasil, Russland, Indonesia, India, Kina og Sør Afrika.
-
-[Side 109]
-
-109
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-andre land. En rekke land har gjennomført dereguleringer av disse sektorene siden forrige gjennomgang (2008), mens den norske indeksverdien
-ikke har endret seg.
-Figur 5.9 viser verdien av PMR-indikatoren for
-Norge fordelt på undergrupper og sammenlignet
-både med gjennomsnittet for OECD og med det
-landet som har lavest PMR-indikator (skårer best)
-på de ulike områdene. Figuren viser at selv om
-Norge ligger nær gjennomsnittet for flere av disse
-indikatorene, er det fortsatt et godt stykke igjen til
-beste praksis på mange områder.
-Reguleringene av energisektoren i Norge er
-også strengere enn for mange andre OECD-land
-målt ved PMR-indikatorene. Dette skyldes ifølge
-OECD særlig reguleringen av gassmarkedet, og
-kan skyldes at norske husholdninger ikke bruker
-gass til oppvarming og matlaging. Det norske
-gassmarkedet avviker dermed fra markedene i en
-del andre OECD-land ved at Norge er på tilbudssiden, mens andre land er på etterspørselssiden.
-For elektrisitetsmarkedet er imidlertid de norske
-reguleringene noe lempeligere enn for snittet av
-andre OECD-land.
-Figur 5.9 viser at Norge har et svært høyt statlig eierskap. Dette bidrar til å trekke den samlede
-PMR-indikatoren for Norge opp. Det er ikke lagt
-vekt på hvordan det statlige eierskapet utøves.
-I rapporten presenteres en oversikt over
-strukturendringer eller reformer som er gjennom-
-
-Kapittel 5
-
-ført i landene de siste årene. I Norge har det de
-siste ti årene skjedd lite som har påvirket OECDs
-PMR-indikatorer, og på de fleste områder er
-endringene klart mindre enn gjennomsnittet for
-OECD-landene. På enkelte områder, som prisreguleringer og direkte kontroll over private bedrifter, har utviklingen i Norge gått i retning av strengere reguleringer. På noen områder har det likevel skjedd lettelser også i Norge. Det gjelder først
-og fremst administrative byrder for næringslivet
-og forenklinger i kommunikasjon mellom det
-offentlige og næringslivet.
-
-5.2.3
-
-OECDs råd om vekstfremmende tiltak
-i Norge
-
-Den siste «Going for Growth»-rapporten, med
-konkrete råd til medlemslandene og BRIICS-landene om vekstfremmende reformer, ble publisert
-i februar 2013. I mars 2014 la OECD fram en landgjennomgang («Economic Survey») av Norge,
-der strukturreformer er ett av temaene. OECDs
-råd til Norge i de to rapportene er gjengitt nedenfor.
-1. Reformere uføretrygd- og sykepengeordningene
-og bringe offentlig tjenestepensjon i samsvar med
-prinsippene i pensjonsreformen
-OECD anbefaler at man styrker arbeidet
-med å få sykemeldte raskt tilbake i arbeid ytterligere, og at man følger opp legenes sykemel-
-
-OECDs indikatorer for produktmarkedsregulering
-3,5
-
-3,5
-Norge
-
-3,0
-
-3,0
-
-Gjennomnsitt OECD
-2,5
-
-2,5
-Beste praksis
-
-2,0
-
-2,0
-
-1,5
-
-1,5
-
-1,0
-
-1,0
-
-0,5
-
-0,5
-
-0,0
-
-0,0
-Statlig eierskap Involvering i
-Regulatorisk Adminstrative Kompleksitet i
-forretningsdrift beskyttelse av byrder ved
-regulatoriske
-eksisterende
-oppstart av
-prosedyrer
-bedrifter
-virksomheter
-Statlig kontroll
-
-Barrierer mot entreprenørvirksomhet
-
-Eksplisitte
-barrierer
-
-Andre barrierer
-
-Barrierer mot handel og
-investeringer
-
-Figur 5.9 Norske resultater i OECDs indikatorer for produktmarkedsreguleringer. 2013
-Kilde: OECD.
-
-[Side 110]
-
-110
-
-NOU 2015: 1
-
-Kapittel 5
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-Produktivitet – grunnlag for vekst og velferd
-
-dingspraksis. Dersom dette ikke hjelper, foreslår OECD at man strammer inn på ordningene
-og lar arbeidsgivere betale en større del av
-kostnadene ved sykemeldingene. OECD tilrår
-videre å vurdere lavere kompensasjonsnivå for
-lang tids sykefravær og i uføreordningen dersom andre tiltak ikke har ønsket effekt. OECD
-peker på at alderspensjonen i de offentlige tjenestepensjonsordningene ikke stimulerer
-arbeidstakere til å stå lenger i arbeid, slik ordningene i privat sektor gjør, og tilrår at offentlige ordninger må gjøres mer lik ordningene i
-privat sektor.
-Øke konkurransen i produktmarkedene
-OECD mener stort offentlig eierskap og
-hindringer mot nyetablering i enkelte næringer, eksempelvis i varehandel, kan gi lavere
-produktivitet og vekst.
-Redusere støtten til landbruket
-Den sterke beskyttelsen av norsk landbruk
-hindrer effektiv ressursutnyttelse, og OECD
-mener derfor at landsbruksstøtten og importvernet gradvis bør reduseres.
-Bedre resultatene i utdanningssystemet
-OECD peker på følgende tiltak for å bedre
-skoleprestasjonene i grunnskolen og videregående skole: redusere antall skoler, gi bedre
-informasjon om skoleresultatene både for den
-enkelte skole og for den enkelte lærer, samt i
-større grad å vurdere rektor ut fra resultatene
-for skolen. OECD anbefaler også å bedre etterutdanningen og karrieremulighetene for
-lærerne. OECD anbefaler bl.a. å vurdere studieavgift for høyere utdanning, for å stimulere
-til høyere kvalitet i utdanningen og raskere studiegjennomføring.
-Rette opp skjevheter i skattesystemet
-En hovedanbefaling fra OECD i den siste
-landrapporten for Norge er gradvis å redusere
-skattenivået innenfor de rammer handlingsregelen setter. OECD peker her på forskjellene i
-beskatning av ulike typer kapital, og særlig på
-skattefavoriseringen av egen bolig. OECD
-anbefaler videre at Norge vurderer ytterligere
-reduksjoner i formuesskatten for å øke insentivene til entreprenørvirksomhet.
-Entreprenørskap
-OECD anbefaler å basere støtte til innovasjon på konkurranse mellom næringsaktører
-framfor øremerking og faste støtteordninger
-for enkeltnæringer. OECD mener at politikk
-overfor klynger bør baseres på å forbedre rammebetingelser generelt, framfor å støtte
-bestemte klynger.
-
-Kommisjonen har gått nærmere inn på noen av de
-temaene som OECD tar opp. Konkurransen i produktmarkedene behandles i kapittel 10, landbruksstøtten i kapittel 13, utdanningssystemet i
-kapittel 17 og entreprenørskap i kapittel 9.
-For å måle intensiteten i reformarbeidet har
-OECD konstruert en indikator som skal illustrere
-i hvilken grad landene har fulgt opp de anbefalingene de har fått. Norge er i rapporten ikke ført
-opp med en eneste «action taken». Dette innebærer at OECD ikke har vurdert noen av tiltakene
-som har vært gjennomført i Norge det siste året
-som omfattende nok til å møte de utfordringene
-som ligger til grunn for OECDs anbefalinger. Det
-framgår av rapporten at kriserammede land generelt har gjennomført vesentlig mer omfattende
-strukturelle reformer de siste årene enn land som
-har sluppet lettere fra finanskrisen og ettervirkningene av den. En må kunne regne med at de
-landene som slapp lettest fra den økonomiske krisen fra 2008, gjennom reformarbeid tidligere og
-på annen måte, gjennomgående var mer robuste
-overfor en økonomisk krise enn de landene som
-ble rammet hardest av krisen.
-Norske erfaringer med strukturreformer og
-vilkår for vellykkede reformer er drøftet i kapittel
-19.
-
-5.3
-
-IMFs råd til Norge i artikkel IVkonsultasjon
-
-Det internasjonale valutafondet (IMF) gjennomfører jevnlig vurderinger av medlemslandenes økonomiske utvikling og økonomiske politikk, i
-såkalte artikkel IV-konsultasjoner, som siste gang
-ble gjennomført for Norge i september 2014. I rapporten vurderes en rekke forhold, herunder innretningen på strukturpolitikken. IMF peker på at
-det finnes åpenbare gevinster ved å gjennomføre
-konkurranse- og produktivitetsfremmende strukturreformer.
-IMF viser til at den sterke veksten i petroleumsinntekter og bytteforholdsgevinster generelt
-over tid, har kunnet tåle stigende lønnskostnader
-og et høyt kostnadsnivå for eksporterende bedrifter. Under oppsummeres noen av IMFs forslag til
-strukturreformer:
-– Kommunestruktur: Små kommuner har vanskelig for å oppnå stordriftsfordeler, og IMF
-peker på muligheten for å forbedre tjenester og
-redusere ressursbruken ved å slå sammen
-kommuner.
-– Offentlige investeringer: Mange offentlige
-investeringer, særlig i samferdselssektoren,
-
-[Side 111]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-–
-
-–
-
-–
-
-har negativ netto nytte.13 Det er ifølge IMF
-potensial for økt effektivitet ved å legge større
-vekt på nytte-kostnadsanalyser ved utvelgelsen
-av prosjekter.
-Lønnsdifferensiering: IMF påpeker at den norske modellen med sentral lønnsdannelse krever en nøktern lønnsutvikling i hele økonomien for å opprettholde Norges konkurranseevne. IMF mener at lønnsdannelsen i større
-grad bør ta hensyn til ulikt produktivitetsnivå i
-forskjellige sektorer.
-Nøytralitet i skattesystemet: IMF påpeker at
-skattefavoriseringen av bolig reduserer produktive investeringer i sektorer som etter
-hvert må erstatte petroleumssektoren. Fjerning av unntak fra den generelle, høye satsen
-for merverdiavgift trekkes fram som et
-område, bla. for å gi rom for generelle skattelettelser, inkludert selskapsskatten.
-Ytterligere reformer av pensjon og uføretrygden: Som OECD peker IMF på at alderspensjonen i de offentlige tjenestepensjonsordningene
-ikke stimulerer til å stå lengre i arbeid. Videre
-mener IMF at en reform i sykepenge- og uføreordningene kan gjøre norsk økonomi mer
-effektiv og styrke konkurranseevnen, og på
-den måten bidra til økonomisk vekst og økt
-sysselsetting.
-
-5.4
-
-Produktivitetskommisjoner i andre
-land
-
-5.4.1 Danmark
-Den danske Produktivitetskommisjon ble oppnevnt i mars 2012 og avga sin sluttrapport i mars
-2014. Peter Birch Sørensen, som også er medlem
-i den norske kommisjonen, ledet arbeidet. Underveis publiserte den seks til dels omfattende analyserapporter og holdt flere seminarer og debattmøter. Alt materiale er tilgjengelig på kommisjonens
-nettside. Utgangspunktet for oppnevningen var at
-Danmark ikke lenger er blant de fem rikeste landene i OECD målt per innbygger, slik situasjonen
-var i 1998, bl.a. fordi produktiviteten har vokst
-mindre enn Sverige, USA og mange andre land.
-Oppgaven for kommisjonen var å kartlegge årsakene til den relativt svake produktivitetsveksten i
-Danmark, og å komme med konkrete anbefalinger om tiltak som kan styrke produktiviteten både
-i privat og offentlig sektor.
-
-I den første analyserapporten stilles spørsmålet: Danmarks produktivitet – hvor er problemene?
-Det fastslås at måleproblemene er betydelige,
-men overkommelige i privat sektor, og meget
-store i offentlig sektor. Kommisjonen fester seg
-ved produksjon per timeverk som det sentrale mål
-på produktiviteten i privat sektor.
-Arbeidsproduktiviteten kan økes med økt
-kapitalinnsats, men kapitalinnsatsen i forhold til
-arbeidsinnsats i Danmark avviker ikke vesentlig
-fra andre land. Det er ifølge kommisjonen den
-svake utviklingen i total faktorproduktivitet som
-forklarer den svake utviklingen i arbeidsproduktiviteten.
-Ved siden av et relativt lite hjemmemarked finner den danske kommisjonen mange holdningsmessige forhold som medvirker til lav konkurranseintensitet, bl.a. motvilje blant forbrukere mot
-å skifte bank, og at samhold og laugsmentalitet for
-mange aktører er viktigere enn å konkurrere for å
-bli større. Hovedutfordringen for privat sektor er,
-ifølge kommisjonen, at mange private tjenesteytende næringer er lite utsatt for internasjonal konkurranse. Dette bidrar til å redusere konkurransepresset og dermed også produktivitetsveksten.
-Manglende virksomhetsdynamikk, dvs. at det
-startes og nedlegges relativt få bedrifter sammenlignet med f.eks. USA, er også en viktig forklaring
-på lav produktivitetsvekst i privat sektor. I Danmark er det 115 næringsområder som er gjenstand for offentlig regulering som kan bidra til
-svak konkurranse. Byggenæringen hemmes
-f.eks. av streng planlovgivning og varehandelen av
-etableringshindringer for kjøpesentre. For offentlig sektor er måleproblemene ifølge kommisjonen
-betydelige, og det danske nasjonalregnskapet har
-ikke data som egner seg for å beregne produktivitetsveksten i denne sektoren. Kommisjonen
-mener derfor det er viktig å legge hovedvekt på
-«Resultater for borgerne» som mål for det en skal
-oppnå.
-En egen analyserapport går grundig og kritisk
-gjennom det danske utdanningssystemet. Selv om
-Danmark er det landet i OECD som bruker mest
-penger på utdanning (Norge følger like bak14),
-mener kommisjonen at resultatene ikke står i forhold til innsatsen. Danmark skårer middels i internasjonale kunnskapstester, og det er et betydelig
-frafall i yrkesrettet utdanning. I gjennomsnitt er
-danskene 28 år når de fullfører yrkesutdanningen
-14
-
-13
-
-Netto nytte er den samlede økonomiske nytten av et prosjekt fratrukket totale kostnader.
-
-111
-
-Kapittel 5
-
-Målt i pst. av BNP (for Norge BNP for Fastlands-Norge).
-Norge bruker et høyere beløp enn Danmark per elev/student når man tar hensyn til forskjeller i kostnadsnivå
-(PPP).
-
-[Side 112]
-
-112
-
-Kapittel 5
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-(som er på videregående nivå, tilsvarende norsk
-fagopplæring).
-Kommisjonen mener at bedre utdanning av
-arbeidstakerne kan være en viktig kilde til økt
-produktivitet, men at utdanningssystemet ikke i
-tilstrekkelig grad leverer den kompetanse
-arbeidslivet har bruk for. I tillegg bruker studentene lang tid på å sluttføre utdanningen. Kommisjonen mener dette henger sammen med meget
-generøs studiefinansiering, som har medvirket til
-at undervisningen ofte er lite effektiv, med få
-undervisningstimer og lav egeninnsats. En stor
-andel av de danske studentene velger humaniora
-eller andre fag som gir relativ lav inntekt og betydelig sannsynlighet for arbeidsløshet. Gymnasundervisningen gir ofte ikke kunnskaper for opptak
-til attraktive studier, og mange må ta suppleringskurs for å bli tatt opp. Det er fortsatt et potensial for Danmark i å heve det generelle utdanningsnivået, men kvaliteten i utdanningen og koblingen til næringslivet er viktigere for produktiviteten. Lærerutdanningen er også svak, med 13
-timers ukentlig undervisning og i gjennomsnitt ti
-timer arbeid på egen hånd. De som tas opp til
-lærerutdanningen, har lavere karakterer enn gjennomsnittet for de som får studenteksamen (tilsvarende allmennfag ved norsk videregående skole).
-Kommisjonen mener at andre land (herunder
-Norge) er flinkere til å offentliggjøre resultater av
-utdanning og arbeid som kan hjelpe elever og studenter til å velge riktig utdanning.
-I en egen rapport om infrastruktur understrekes det at en velfungerende infrastruktur er et viktig grunnlag for produktivitetsutvikling. Hovedanbefalingene er at investeringene må prioriteres ut
-fra samfunnsøkonomisk avkastning og at prosjekter som ikke er samfunnsøkonomisk lønnsomme
-ikke bør igangsettes. Brukerbetaling (køprising)
-bør dessuten tas i bruk i større grad for å redusere trengsel og overbelastning der det finnes.
-En egen analyserapport om offentlig-privat
-samarbeid omfatter alle aktiviteter der private
-virksomheter leverer varer og tjenester til innbyggerne som blir betalt av det offentlige. Rapporten
-legger hovedvekten på betydningen av å teste ut
-alle muligheter for konkurranse om leveranser og
-å legge til rette for dette gjennom oversiktlige
-krav til innhold. Det norske innkjøpet av politibiler
-i 2013, med 150 krav og til slutt bare én tilbyder,
-trekkes fram som et eksempel på hvordan det ikke
-bør gjøres. Kommisjonen viser til materiale fra
-13000 anbud i EU, som viste besparelser på mellom 10 og 20 pst. og et stigende antall tilbud.
-Sluttrapporten fra mars 2014 inneholder 25
-hovedanbefalinger og 123 forslag som kommisjo-
-
-nen mener kan styrke produktiviteten i dansk
-økonomi. Anbefalingene er oppsummert i tre
-hovedpunkter:
-– Sterkere konkurranse, dynamikk og internasjonalisering
-– Utdanning av høyere kvalitet og med større
-verdi i arbeidsmarkedet
-– Gode rammer for nye løsninger og effektivitet
-i offentlig sektor
-Av de 25 hovedanbefalingene nevnes her følgende:
-– Fjerne reguleringer som skjermer hjemmemarkedet og begrenser konkurransen.
-– Bruk av skattepolitikken til å styrke produktiviteten, bl.a. ved omlegging fra skatt på inntekt til
-skatt på eiendom.
-– Investere bare i infrastruktur som er samfunnsøkonomisk lønnsom.
-– Bruke betaling («køprising») for å redusere
-trengselen i trafikken.
-– Gi institusjoner for høyere utdanning sterkere
-føringer om å levere utdanning med høy studieintensitet og etterfølgende høy sysselsetting
-og lønn.
-– Gi de utdanningssøkende vesentlig sterkere
-insentiver, herunder mindre generøs støtte, til
-å velge utdanning som gir gode sysselsettingsog inntjeningsmuligheter.
-– Gi utdanningssøkende god tilgang til sammenlignbare nøkkeltall for utdanningens kvalitet
-og relevans for arbeidsmarkedet.
-– Arbeide systematisk med avbyråkratisering og
-regelforenkling.
-– Sette mål for offentlig virksomhet og styre ut
-fra resultater for innbyggerne.
-– Inngå brede og fleksible offentlige avtaler, på
-tvers av faggrupper og med lokal fleksibilitet.
-– Øke oppmerksomhet om tydelig ledelse og
-motivasjon i offentlig sektor.
-– Skape konkurranse om alle offentlige oppgaver som egner seg til det.
-
-5.4.2 Australia
-Den australske produktivitetskommisjonen er et
-permanent, uavhengig utredningsinstitutt opprettet ved egen lov i 1998. Den avløste da to andre
-kommisjoner, som siden henholdsvis 1989 og
-1974 særlig hadde arbeidet med næringsspørsmål. Historisk sto problemstillinger som proteksjonisme og detaljert næringsregulering sentralt i
-arbeidet. Kommisjonen skal gi råd til myndighetene om sosiale, økonomiske og miljømessige forhold av betydning for velferden i Australia. Pro-
-
-[Side 113]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-113
-
-Kapittel 5
-
-Boks 5.1 Oppfølging av den danske produktivitetskommisjonen
-sjoner», eller kostnadsreduksjoner for næringsDanmark har ikke samme tradisjon som Norge
-livet, på om lag 2 mrd. kroner innen 2020.
-for at regjeringen presenterer sin vurdering av
-Det foreslås at kommunene skal få sin andel
-offentlige utredninger etter høring, i en melding
-av selskapsskatten økt fra 13,41 til 15, 24 pst., for
-eller en proposisjon til nasjonalforsamlingen,
-å stimulere kommunenes næringsrettede virkeventuelt som del av et budsjettforslag. Det har
-somhet. Næringsvirksomheter skal videre kunne
-således ikke vært gjennomført formell høring
-forholde seg til ett enkelt inngangs- eller koneller en presentasjon av regjeringens vurdering
-taktpunkt i kommunen.
-av forslagene til den danske produktivitetskomEn del tiltak i vekstpakken gjelder finansiermisjonen.
-ing gjennom spesielle låne- og kapitalordninger,
-Kommisjonens arbeid og rapport har imidmed romslige rammer for vekstlån og eksportlertid spilt en vesentlig rolle ved utformingen av
-lån. Utbyttebeskatningen foreslås redusert ved
-«Vækstpakke 2014», som regjeringen la fram
-at bare 70 pst. av utbytte skal regnes med ved
-forslag til i mai 2014. Vekstpakken er senere
-selskapsbeskatningen, som skal settes til 22 pst.
-basert på en avtale mellom regjeringen og fem
-for selskaper fra og med 2016 – dvs. en reell
-av partiene i Folketinget. Mange av tiltakene vil
-utbytteskattesats på 15,4 pst. Et nytt utvalg skal
-lette byrdene for virksomhetene ved enklere forse nærmere på næringsbeskatningen. På flere
-valtning og regelverk, bl.a. redusert saksbeområder tas det sikte på økt konkurranse og
-handlingstid i stat og kommune med en tredel i
-økende anvendelse av internasjonale standarsaker som gjelder næringsvirksomhet innen
-der. Det skal videre gjennomføres en rekke til2016, forenklet regnskapsførsel og rapportering
-tak innen utdanning, herunder praksisplasser,
-for enkeltmannsforetak, analyse av mulig redugjennomstrømning og større transparens i høysert revisjonsplikt og gjennomgang og redukere utdanning. Regjeringen har også inngått en
-sjon av autorisasjonskrav. Spesielt skal danske
-avtale med danske arbeidsgivere og dansk LO
-særregler på matvareområdet vurderes, bl.a. for
-om bedre voksenopplæring, som de fleste parmerking og hygiene, og krav til næringsbrev i
-tene i vekstpakken slutter seg til. Ytterligere
-matvarevirksomhet skal oppheves. Videre skal
-informasjon kan finnes på det danske Finansmiklausuler som gjør jobbskifte vanskelig begrennisteriets hjemmeside.
-ses. Som et resultat av reformer over en seksårsperiode siktes det mot samlede «byrderedukduktivitet som nøkkel til høyere levestandard danner utgangspunkt for arbeidet i kommisjonen. Det
-har vært lagt vekt på at kommisjonen skal være
-uavhengig, arbeide med høy grad av åpenhet og
-ha et bredt og helthetlig samfunnsperspektiv.
-Kommisjonen, med om lag 200 ansatte, er
-organisert som en etat under regjeringen, og rapporterer til Finansdepartementet. Hovedvirksomheten er å utføre undersøkelser på oppdrag fra
-regjeringen, med et særlig mandat fra Finansdepartementet for hver undersøkelse. Kommisjonen
-foretar i tillegg selvstendige utredninger som ledd
-i utvikling av egen kompetanse om produktivitet
-og andre spørsmål, og bidrar til å overvåke offentlige tjenester for en interdepartemental styringsgruppe. Den driver en aktiv debatt- og dialogvirksomhet, med seminarer og foredrag.
-De senere års undersøkelser spenner meget
-vidt, fra en rapport om avfallshåndtering i 2006 til
-en rapport om omsorg for og støtte til funksjonshemmede i 2011. I 2014 har kommisjonen bl.a.
-
-lagt fram en omfattende og kritisk rapport om
-infrastrukturinvesteringene i Australia, med påpeking av dårlig forberedelse og lønnsomhet i
-mange prosjekter.
-Hvert år foretar kommisjonen oppdaterte vurderinger av produktivitetsutviklingen. Utgangspunktet var at en kombinasjon av makrostabilitet
-og vellykkede mikroreformer førte til at den
-årlige veksten i arbeidsproduktiviteten i Australia
-økte til mellom 2 og 3 pst. i 1990-årene. Produktivitetsveksten har senere gått vesentlig ned og har
-de siste årene vært lavere enn i mange andre
-OECD-land. Arbeidsproduktiviteten tok seg imidlertid opp i 2012–2013. Dette hadde sammenheng
-med økte investeringer, mens den samlede faktorproduktiviteten var negativ. Det er dermed fortsatt en utfordring å skape et grunnlag for sterkere
-produktivitetsvekst i Australia.
-Australia har, som Norge, nytt godt av høye
-priser på råvarer og lave priser på importvarer de
-siste årene. Den australske kommisjonen legger
-
-[Side 114]
-
-114
-
-Kapittel 5
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-vekt på at en ikke kan regne med en like gunstig
-utvikling i årene framover. Velstandsutviklingen
-framover vil derfor være avhengig av at en oppnår
-en bedre produktivitetsutvikling. Kommisjonen
-peker på behovet for mikroreformer som kan stimulere innovasjon og føre til kostnadsreduksjoner, og viser til skjevheter i prisstrukturen som gir
-feil ressursanvendelse.
-
-5.4.3 New Zealand
-Produktivitetskommisjonen i New Zealand ble
-opprettet ved egen lov og begynte sitt arbeid i
-2011. Kommisjonen har om lag 15 fast ansatte.
-Den er utformet etter mønster fra Australia som
-en permanent «Crown Entity», men i mindre
-målestokk.
-Etter loven er hovedformålet med kommisjonen å gi råd til regjeringen om tiltak for å bedre
-produktiviteten, slik at velferden kan økes samtidig som det tas hensyn til de ulike regionene og
-folkegruppene i New Zealand.
-Flere observatører har bemerket at New Zealand har et «produktivitetsparadoks»: den gode
-politikken som er ført skulle ha gitt en produktivitet klart over OECD-snittet, mens den faktiske
-produktiviteten ligger vesentlig under dette snittet. New Zealand ble på 1980- og 1990-tallet ofte
-framhevet av OECD som et positivt eksempel for
-reformer i forvaltning og politikk. Den gjennomsnittlige årlige veksten i arbeidsproduktiviteten
-avtok fra 2,6 pst. på 1990-tallet til 1,3 pst. fra 2000
-til 2008 og videre til 0,6 pst. fra 2008 til 2012. Det
-har vært en økende innsats av kapital og arbeid,
-slik at de svake resultatene reflekterer synkende
-total faktorproduktivitet. Kommisjonen har lagt
-fram omfattende og detaljerte analyser for ulike
-næringsgrener, for å forstå årsakene til den svake
-produktivitetsutviklingen.
-Kommisjonen la i 2013 fram en studie som
-sammenligner produktivitetsnivået i New Zealand
-
-med Australia innenfor 24 ulike industrigrener.
-Arbeidsproduktiviteten er nærmere en tredjedel
-lavere i New Zealand enn i Australia, og gapet har
-vært økende. Hovedtyngden (22 pst.) forklares
-med forskjeller i total faktorproduktivitet, og ikke
-med forskjeller i kapitalinnsats, selv om denne er
-vesentlig lavere enn i Australia. Generelt forklares
-den lave produktiviteten med at landet er isolert
-og lite, med svak innenlands konkurranse på
-mange områder. Dette bildet bekreftes i en fersk
-rapport som kommisjonen la fram i april 2014 der
-tre OECD-økonomer påpeker at New Zealand i
-liten grad deltar i internasjonale verdikjeder, at
-internasjonal handel er relativ lav og at landet i for
-liten grad har investert i kunnskapsbasert kapital.
-Sommeren 2014 la kommisjonen fram en rapport om produktiviteten i tjenesteytende næringer, som står for 70 pst. av BNP. Bedrifter i andre
-næringer benytter vesentlig mer til innkjøp av tjenester enn til lønninger. Svak utvikling i tjenesteytende næringer er derfor en vesentlig årsak til
-det generelle produktivitetsproblemet i New Zealand. Mer omfattende konkurranse er det viktigste svaret på utfordringene, både ved mer konkurranse utenfra og bedre forutsetninger for innenlandsk konkurranse. Reformer i konkurranselovgivningen og lettere adgang til bytte av bank er
-eksempler på forslag. Kommisjonen har også pekt
-på betydningen av å utvikle IKT-kompetanse,
-både gjennom økt utdanning og ved å lette beskatningen ved bruk av utenlandske IKT-eksperter.
-Kommisjonen la i 2014 fram en kritisk rapport
-om systemet for forberedelser av lover og reguleringer og påpekte betydelige svakheter. Selv om
-Parlamentet i New Zealand bare møtes 90 dager i
-året, produserer det fire ganger så mange lover
-(«Public Acts) som det britiske parlamentet. Kommisjonen fant at mange av lovene er preget av
-mangelfull forberedelse, og kom med en rekke
-forslag til å forbedre systemet.
-
-[Side 115]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-115
-
-Kapittel 6
-
-Kapittel 6
-
-Hva driver produktivitetsveksten?
-Produktivitetsvekst er en global prosess hvor ulike
-land på ulike måter er koblet til utviklingen av den
-globale teknologifronten. Landenes bidrag til og
-læring fra teknologifronten varierer med økonomiske og institusjonelle forutsetninger, spesielt tilgang til kunnskapskapital, konkurranse og regulering av innenlandske markeder, og grad av internasjonalisering av økonomien.
-På lengre sikt vil et lands produktivitetsvekst
-avhenge av landets evne til å flytte teknologifronten
-gjennom innovasjon, og ikke minst evnen til å ta i
-bruk frontteknologi som utvikles i utlandet (teknologiadopsjon). I tillegg til slike læringseffekter bestemmes produktiviteten av omstillinger, ved overflytting
-av produksjon fra lavproduktive til høyproduktive
-virksomheter og geografiske områder.
-For et lite land som Norge er teknologiadopsjon
-fra utlandet avgjørende for produktivitetsvekst, fordi
-nesten all ny teknologi utvikles i utlandet. Åpenhet
-overfor omverdenen i form av handel, utenlandsk
-eierskap og mobilitet av mennesker bidrar ifølge
-forskningen, til å lette teknologiadopsjon. Et lands
-evne til å utnytte teknologi som er utviklet i utlandet, landets absorpsjonskapasitet, bestemmes i stor
-grad av den samlede kunnskapskapitalen, som igjen
-påvirkes av utdannings- og forskningssystemet.
-Konkurranse gir eksisterende virksomheter
-insentiver til både innovasjon og teknologiadopsjon,
-men konkurranse kan også begrense innovasjon.1
-Konkurranse bidrar til å realisere overflyttingsgevinster ved at lite produktive virksomheter legges
-ned og mer produktive virksomheter vokser eller
-oppstår. Institusjonelle forhold påvirker både forutsetningene for innovasjon og teknologioverføring, og
-markedets evne til å frambringe nye, høyt produktive virksomheter og legge ned lavproduktive virksomheter.
-
-1
-
-I litteraturen beskrives forholdet mellom konkurranse og
-innovasjon som «den omvendte u». I markeder med lite
-konkurranse er det lite innovasjon, mens innovasjonstakten øker når konkurransen øker. Det ser imidlertid ut til å
-være et toppunkt, slik at innovasjonen synker når konkurransen blir for hard.
-
-Internasjonal handel øker markedsstørrelsen
-slik at bedriftene kan dra nytte av stordriftsfordeler,
-og bidrar til økt produktivitet gjennom teknologiadopsjon mellom land, og øker konkurransen i
-produktmarkedene. Fri tilgang til importerte varer
-er positivt for produktiviteten, noe som i stor grad er
-reflektert i norsk handelspolitikk.
-En sentral, underliggende mekanisme for produktivitetsvekst er urbanisering. Byvekst gir positive
-agglomerasjonseffekter, eller fordeler ved geografisk
-nærhet, – noe som bidrar til produktivitet. Disse
-effektene ser særlig ut til å være knyttet til at byer
-fremmer rask spredning av ideer og kunnskap.
-Det pågår betydelig forskning om produktivitetsutvikling, og dette kapitlet gir en oversikt over forståelsen av de viktigste drivkreftene. Forskningen i
-den senere tid har rettet seg mot betydningen av
-institusjonelle forhold, faktorer som forklarer innovasjon på bedriftsnivå, og analyser av de underliggende årsakene til at urbanisering er positivt for
-produktivitetsvekst.
-
-6.1
-
-Innledning
-
-6.1.1
-
-Produktivitetsforskjeller mellom land,
-regioner og bedrifter
-
-Formålet med dette kapitlet er å gi en oversikt
-over internasjonal teoretisk og empirisk forskning
-om produktivitet. Et siktemål er å identifisere forhold som har relevans for politikkutforming.
-Dette følges opp i øvrige kapitler i denne rapporten, hvor internasjonale lærdommer gjøres relevante for norske forhold.
-Utgangspunktet for analysen er at et lands
-totale produksjon, og dermed inntekt, bestemmes
-av tilgangen på innsatsfaktorer og hvor effektivt
-disse brukes. De grunnleggende innsatsfaktorene
-arbeidskraft og realkapital kombineres for å produsere varer og tjenester. Hvor effektivt den samlede kunnskapskapitalen og realkapitalen kombineres, målt ved hvor mye som produseres ut fra
-en gitt mengde arbeid og realkapital, omtales som
-produktivitet. Mange internasjonale studier har
-
-[Side 116]
-
-116
-
-Kapittel 6
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-vist at produktivitetsforskjeller er den viktigste kilden til inntektsforskjeller mellom land (Hall og
-Jones 1999, Caselli 2005). At produktivitetsveksten har større betydning for inntektsveksten
-enn økt tilgang på arbeid og kapital, viser også
-studier av Norge og andre land over tid.
-Det er påvist at institusjonelle forhold, teknologi og kunnskap og feilallokering av ressurser
-forklarer en del av forskjellene mellom land (Hall
-og Jones 1999, Hsieh og Klenow 2009, Klenow og
-Rodríguez-Clare 2005). For å forstå de underliggende drivkreftene for produktivitetsutvikling, er
-det imidlertid også interessant å avdekke hva som
-ligger bak de store og vedvarende forskjellene i
-produktivitet som observeres mellom regioner i
-samme land, og mellom bedrifter innenfor samme
-næring.
-Moretti (2011) beskriver store geografiske
-ulikheter i produktivitet i USA på grunnlag av data
-for 2 126 distrikter i 1992. Han finner at bedrifter i
-det mest produktive distriktet i gjennomsnitt var
-2,9 ganger så produktive som i det minst produktive distriktet. Ved å sammenligne med tilsvarende fordeling i 1977, finner han at disse forskjellene hadde holdt seg nokså stabile over tid. Slike
-forskjeller på tvers av geografiske områder er ikke
-særegne for USA. Noen steder ser ut til å ha noe
-ved seg som gjør dem mer produktive enn andre.
-Implikasjonen av dette er at det er mulig å hente
-ut produktivitetsgevinster ved at innsatsfaktorer
-flyttes fra lavproduktive til høyproduktive regioner, jf. diskusjonen i kapitlet om urbanisering.
-Det er godt dokumentert at det er svært store
-produktivitetsforskjeller også mellom bedrifter
-innenfor samme næring, selv når næringene defineres relativt snevert. Syverson (2011) refererer
-forskning fra USA som finner at innenfor den
-samme næringen produserer bedriftene på den
-nittiende persentilen nesten dobbelt så mye med
-den samme bruken av kapital og arbeidskraft som
-bedriftene på den tiende persentilen. Videre er det
-et mønster at de store produktivitetsforskjellene
-synes å være relativt permanente, også i den forstand at den enkelte bedrifts rangering ikke
-endres mye over tid. Disse mønstrene gjelder i de
-fleste næringer og land som har vært studert, og
-de gjelder også for norske næringer. Mønstrene
-er bemerkelsesverdige i lys av at konkurransen
-mellom bedriftene tilsier både at bedriftene vil
-kopiere teknologi og organisering i den mest
-lønnsomme bedriften, og at de minst produktive
-bedriftene utkonkurreres.
-
-6.1.2 Innovasjon og teknologiadopsjon
-Teknologiske framskritt i vid forstand er den viktigste drivkraften bak produktivitetsvekst. En
-etter hvert standard økonomisk vekstmodell (se
-Acemoglu m.fl. 2006) er basert på at den teknologiske fronten på lang sikt bestemmer vekstraten
-til alle land i verden. For land som ligger bak teknologifronten er det billigere å ta innpå teknologifronten gjennom å ta i bruk teknologi som er
-utviklet i andre land (gjennom teknologiadopsjon),
-enn å utvikle ny teknologi selv (gjennom innovasjon)2. Ifølge teorien vil landene bak fronten derfor etter hvert nærme seg teknologifronten (Gerschenkron 1962, Nelson og Phelps 1966). Denne
-konvergensen var viktig for produktivitetsutviklingen i USA fra slutten av 1800-tallet, for Europa i
-etterkrigstiden fram til midten av 1970-tallet og for
-Kina og andre framvoksende økonomier de siste
-tiårene (Bergeaud m.fl. 2014, Johansson m.fl.
-2013).
-En slik konvergens avhenger imidlertid av at
-landene bak fronten har kapasitet til å ta i bruk ny
-teknologi som er utviklet i andre land (teknologiadopsjon). Evnen til å ta i bruk ny teknologi kalles gjerne absorpsjonskapasitet (Arrow 1969).
-Manglende absorpsjonskapasitet og økonomiske
-sjokk som følge av bl.a. krig og kriser, kan stanse
-2
-
-Det er ingen enhetlig begrepsbruk i forskningslitteraturen
-når det gjelder dette temaet. Framstillingen her er basert
-på Acemoglu m.fl. (2006), som skiller mellom innovation
-(utvikle ny teknologi) og adoption (ta i bruk eksisterende
-teknologi). I dette kapitlet er begrepet «adoption» oversatt
-med «teknologiadopsjon». Andre begreper som brukes på
-norsk om mer eller mindre det samme, er teknologioverføring, kunnskapsoverføring og teknologiabsorpsjon.
-OECDs definisjon av innovasjon inkluderer en ny vare, en
-ny tjeneste, en ny produksjonsprosess, anvendelse eller
-organisasjonsform (som også kan inkludere ledelse) som
-er lansert i markedet eller tatt i bruk i produksjonen i privat
-eller offentlig sektor for å skape verdier. Denne definisjonen er forenlig med utvikling av ny teknologi i vid forstand
-slik Acemoglu m.fl. beskriver.
-I mange sammenhenger, herunder EUs innovasjonsundersøkelse, defineres innovasjon videre og omfatter det som er
-nytt for bedriften, selv om det ikke nødvendigvis er genuint
-nytt (Fagerberg 2013). I Acemoglus begrepsbruk vil dette
-ofte være teknologiadopsjon og ikke innovasjon.
-I motsetning til en «oppfinnelse» er en innovasjon per definisjon tatt i bruk. Innovasjon, slik vi bruker begrepet her,
-er også snevrere enn «forbedring», fordi innovasjon forutsetter noe nytt.
-Det skilles gjerne mellom radikale og gradvise innovasjoner. Radikale innovasjoner krever investeringer i forskning
-og utvikling (FoU) og sterk seleksjon av arbeidskraft. Radikale innovasjoner kan gi opphav til en rekke gradvise innovasjoner. På lang sikt er FoU derfor nødvendig for innovasjon, selv om altså gradvis innovasjon i mange tilfeller ikke
-krever FoU. Innovasjon er nærmere drøftet i kapittel 9.
+Resultatene til Peri (2012), basert på data for 50 amerikanske delstater i perioden 1960 – 2000, tyder på at økt innvandring, som trolig særlig omfattet lavt utdannede, har bidratt til å øke produktiviteten i amerikansk økonomi. Det synes særlig å ha skyldes at økt innvandring gjorde det mulig å spesialisere produksjonen og øke innføringen av teknologier som ikke krevde en høyt utdannet arbeidskraft. Peri fant for øvrig ikke støtte for at sysselsettingen ble påvirket negativt i disse statene.
+
+Bratsberg og Raaum (2012) studerer bygg- og anleggssektoren i Norge i perioden 1998 – 2005. De anslår at en økt innvandring på 10 pst. kan føre til reduserte lønninger med 0,6 pst. i sektoren. De finner videre at reduksjonene i lønningene, og dermed kostnadene for bedriftene, kom kundene til gode i form av lavere priser. Det er imidlertid usikkert hva som skjedde med produktiviteten. I perioden 1998 til 2005 har det vært et absolutt fall i produktiviteten i bygg og anlegg. Det kan tenkes at arbeidsinnvandringen har bidratt til dette. Den utenlandske arbeidskraften kan være mindre produktiv enn den norske, bl.a. pga. språkproblemer og lavere kompetanse, samtidig som de er mye billigere. Dermed blir det lønnsomt for arbeidsgiverne å ansette innvandrere selv om produktiviteten svekkes og prisene settes ned.
+
+Samlet virkning på produktiviteten i et land av arbeidsinnvandring vil avhenge av kompetansen til de som kommer, og hvordan arbeidsinnvandrernes kompetanse utnyttes i arbeidsmarkedet. Friberg m.fl. (2013) viser at høyt kvalifiserte personer som reiser ut fra Polen og andre østeuropeiske land, foretrekker å reise til land der de behersker språket, som for eksempel Storbritannia. Det er først og fremst tjenesteytende næringer med lav produktivitet som har vokst etter at tilgangen på arbeidskraft fra nye EU-land startet å øke, jf. omtalen i kapittel 3.
+
+1.  **Ledelse**
+
+Bloom m.fl. (2013) undersøker hvorvidt store og vedvarende produktivitetsforskjeller mellom bedrifter og land også kan skyldes variasjon i ledelsespraksis. Ledelse kan ses på som en form for teknologi, som er med på å bestemme hvor effektivt innsatsfaktorer omsettes til produkter og tjenester. Betydningen av ledelse for produktivitet undersøkes ved hjelp av intervjudata for ledelsespraksis i over 8000 virksomheter i 20 land.
+
+USA kommer best ut mht. ledelseskvalitet, men også Japan og Sverige skårer høyt (det er ikke samlet inn data for Norge). Land som Hellas, Kina og Frankrike kommer dårlig ut. Høy skår på ledelse har positiv effekt på virksomhetens produktivitet, lønnsomhet, vekst og overlevelse. Bedre ledelse kan forklare opp mot halvparten av produktivitetsforskjellene mellom USA og andre land.
+
+Mye av USAs høye ledelses-skår skyldes at økonomisk aktivitet flyttes fra virksomheter med dårlig ledelse til virksomheter med bedre ledelse. Slik omstilling fremmes av lave handelshindringer, et fleksibelt arbeidsmarked og av negative økonomiske sjokk (finanskrisen). Høy konkurranse i produktmarkedene fremmer også god ledelse gjennom tilbakemelding fra markedet. God ledelse kan altså se ut til å være en sentral virkningsmekanisme for hvordan konkurranse, åpenhet mv. påvirker produktiviteten i økonomien.
+
+1.  **Institusjonelle forutsetninger for produktivitetsvekst**
+
+    1.  **Institusjoner og godt styresett**
+
+De økonomiske forskjellene mellom rike og fattige land skyldes ifølge Acemoglu og Robinson (2012) først og fremst kvaliteten på samfunnets institusjoner. De mener at det avgjørende for produktivitetsveksten i et land er at landet har institusjoner som fremmer innovasjon. Mer konkret sikter de til institusjoner som sikrer innovatørene eiendomsrett til avkastningen av innovasjonene. Omvendt vil institusjoner som beskytter interessene til en fåtallig elite, ofte de som styrer landet, eller institusjoner som ikke gjør det lønnsomt å innovere, bidra til å hindre økonomisk vekst. Myndighetenes sentrale rolle i denne sammenhengen er å sikre et velfungerende rettssystem, inkludert håndhevelse av kontrakter, og et godt utdanningssystem.
+
+Acemoglu m.fl. (2014) hevder at USA er verdens teknologileder nettopp på grunn av de sterke insentivene for innovasjon. På en motsatt ende av denne skalaen står de skandinaviske (eller nordiske, som er et videre begrep, jf. også neste avsnitt) landene, som har svake insentiver til innovasjon på grunn av små lønnsforskjeller og et generøst trygdesystem. Slike land kan ikke lede utviklingen, men kan likevel ha det bekvemt et stykke bak teknologifronten. Selv om de kan tape på det målt ved samlet inntektsskaping, kan velferden for befolkningen være høyere enn i land på fronten fordi godene er jevnere fordelt.
+
+Stiglitz (2014) er uenig i den sterke vektleggingen av insentiver som drivkraft for innovasjon, og sår tvil om hvorvidt USA er teknologisk overlegen skandinaviske land. Stiglitz argumenterer med at den nordiske modellen inneholder nettopp slike mekanismer som man kan forvente å se i et land som ligger i front teknologisk, bl. a. et sosialt sikkerhetsnett som gjør det enklere å ta stor risiko. Høye skatter gjør offentlig sektor til en partner som deler både inntekter og tap og bidrar til at individer og bedrifter kan ta større risiko. Stiglitz nevner også billig høyere utdanning som innovasjonsfremmende.
+
+Barth og Moene (2014) peker også på at det er flere trekk ved den nordiske samfunns- og arbeidslivsmodellen som bidrar til høy omstillings- og innovasjonsevne og god produktivitetsutvikling, og samtidig små inntektsforskjeller. Et høyt utdanningsnivå, bl.a. som følge av at det er forbundet med lave kostnader å ta utdanning, letter omstilling og styrker evnen til å håndtere de utfordringer omstillinger kan medføre for inntektsfordelingen. Universelle og ganske sjenerøse velferdsordninger, som ikke er knyttet til den enkelte bedrift slik tilfellet er for helseforsikringer i USA, reduserer dessuten usikkerheten for arbeidstakere som blir berørt av omstilling.
+
+Stiglitz (2014) hevder videre at både land i front og de som ligger bak og lærer, kan ha nytte av aktiv statlig innovasjonspolitikk. Her henviser han bl.a. til Mazzucato (2014), som dokumenterer at USAs posisjon som teknologileder i stor grad skyldes en sterk statlig satsing på utvikling av utvalgte teknologier (IT, nano- og bioteknologi).
+
+Serritzlew m.fl. (2014) gir en gjennomgang av forskning om betydningen av henholdsvis tillit og korrupsjon for produktiviteten i økonomien. De konkluderer med at høy grad av tillit og fravær av korrupsjon bidrar til økonomisk vekst. Videre ser det ut til å være en årsakssammenheng mellom korrupsjon og tillit, slik at et styresett som bekjemper korrupsjon, fører til økt produktivitet direkte og indirekte gjennom økt tillit i samfunnet.
+
+1.  **Faktormarkeder og lønnsdannelse**
+
+Som diskutert ovenfor, bestemmes produktiviteten delvis av hvordan ressurser allokeres mellom mer og mindre produktive regioner, sektorer og bedrifter. Hvis for eksempel økt konkurranse gjør at etterspørselen skifter mot mer produktive produsenter, er det viktig at disse kan skalere opp produksjonen for å møte den økte etterspørselen. Hvis faktormarkeder som arbeidsmarked og kapitalmarked ikke er tilsvarende fleksible, er det fare for at produktivitetsforbedrende omstillinger skjer tregere, evt. helt eller delvis forhindres.
+
+Petrin and Sivadasan (2013) finner at en endring som gjorde det dyrere å si opp arbeidstakere i Chile, reduserte produktiviteten ved at arbeidskraften ikke lenger kunne «matches» like godt med de rette bedriftene. Hsieh and Klenow (2009) finner at om Kina og India hadde en like effektiv allokering av arbeidskraft og kapital som USA, kunne deres produktivitet økt med henholdsvis 30 – 50 og 40 – 60 pst. Bartelsman m.fl. (2013) bruker data fra USA og sju europeiske land og viser i en modell at en reduksjon av tilpasningsfriksjoner knyttet til arbeidskraft og kapital samsvarer med at mer produktive bedrifter har en større markedsandel.
+
+Den nordiske modellen, med stor grad av koordinert lønnsdannelse, kan bidra til økt produktivitet. Koordinert lønnsdannelse som vektlegger relativt høye lønninger for lavproduktiv arbeidskraft, vil begrense omfanget av lavproduktive virksomheter og gi rom for ekspansjon av høyproduktive virksomheter. Denne ekspansjonen forsterkes dersom den koordinerte lønnsdannelsen bidrar til å holde lønningene for høyproduktiv arbeidskraft nede.
+
+Barth og Moene (2014) nevner også at lokale forhandlinger fungerer som en slags overskuddsdeling, noe som gjør at de ansatte også kan ha interesse av produktivitetsfremmende tiltak. Lokale forhandlinger kan øke tillit mellom ansatte og ledelse, fordi de lokale fagforeningene kan være med på å måle og overvåke arbeidsinnsatsen (produktivitetsavtaler mv.).
+
+Barth og Moene (2013) kobler lønnsdannelsen til landets åpenhet. Det er spesielt viktig for eksportørene i små åpne økonomier å holde lønnsveksten i skjermet sektor nede, og dette kan ha ført til framveksten av koordinerte lønnsforhandlinger. Holden III-utvalget (NOU 2013: 13) poengterer også hvordan en koordinert lønnsdannelse i samsvar med hovedkursteorien vil kunne gi høy produktivitetsvekst, og samtidig lavere arbeidsledighet og høyere sysselsetting enn man ellers ville fått.
+
+1.  **Infrastruktur**
+
+Infrastruktur inkluderer transportsystemer som veier, jernbane og havner, samt telekommunikasjon, kraftforsyning, vannforsyning, avløp og avfallshåndtering. God kommunikasjon kan bidra til at agglomerasjonseffekter får virkning for større geografiske områder, ved at områder blir sentrumsnære. God kommunikasjon bidrar dessuten til at mindre tid går med til transport, som legger til rette for økt produktivitet.
+
+Enkelte tidlige studier av sammenhengen mellom infrastruktur og produktivitet fant svært høye effekter, men en systematisk gjennomgang av forskningen på feltet tyder på at effekten er mer moderat (Bom og Ligthart 2008). Dette bekreftes i en nyere studie fra Verdensbanken som bl.a. inkluderer data fra Norge. Norge er et av landene der det ser ut til å være en negativ sammenheng mellom infrastruktur og produktivitet over tid (Calderón m.fl. 2011). Dette kan skyldes at det i liten grad legges økonomiske avveininger til grunn for utbygging av infrastruktur i Norge, jf. kapittel 18 om effektivitet i samferdselssektoren. En analyse på bedriftsnivå i Norge finner positive produktivitetseffekter av veiinvesteringer (Skogstrøm m.fl. 2013).
+
+1.  **Urbanisering**
+
+På bakgrunn av de store observerte forskjellene i inntekt og produktivitet mellom regioner og områder innen land, er det et viktig spørsmål hva som driver disse forskjellene. Noe av variasjonen er knyttet til befolkningstetthet, og store byer har ofte høy produktivitet. Dette kan skyldes ulike forhold, som i noen grad kan være historisk og kulturelt betinget eller naturgitt.
+
+Glaeser og Gottlieb (2009) ser på tre standard teorier for agglomerasjonseffekter. Disse tar alle utgangspunkt i at byer innebærer nærhet; de har lave transportkostnader for varer, de har et felles arbeidsmarked, og det er lett å spre kunnskap og ideer mellom folk og bedrifter. De framhever at erfaringsmateriale særlig understøtter den siste av disse mekanismene, at spredningen av ideer er høy i byer, noe som stimulerer innovasjon. En studie viser for eksempel at arbeidstakere som flytter til byer, mottar de høyere «bylønningene» først etter en viss tid. I begynnelsen opplever de høyere lønnsvekst enn andre, i takt med at deres kompetanse bygges opp på grunn av eksponering til byen. Med bakgrunn i forskningen på byer peker Glaeser og Gottlieb på at akkumulasjon av samlet kunnskapskapital ser ut til spille en spesielt viktig rolle for produktivitetsutvikling. Urbanisering og produktivitet er nærmere drøftet i kapittel 7.
+
+1.  **Urbanisering og produktivitet**
+
+*Ny litteratur om byens betydning viser at det er sterk sammenheng mellom produktivitet og urbanisering. Urbanisering er dels et resultat av økt produktivitet og dels en viktig faktor som kan fremme produktivitetsvekst. En økende andel av Norges befolkning bor i store og mellomstore byregioner. Hvordan byene og byregionene utvikler seg, har derfor stor betydning for nasjonens utvikling. Urbaniseringen i Norge henger, som i andre land, sammen med omstillingen fra primærnæringer til sekundærnæringer og videre til tjenesteytende næringer, og produktivitetseffekten henger sammen med byenes rolle i den globale økonomien. Byene har særlig bedre forutsetninger for kobling, deling og læring, dvs. å utnytte såkalte agglomerasjonseffekter eller bygevinster. Også i Norge er det høyere produktivitet i større byområder enn i mindre byregioner og spredtbygde strøk. Produktivitetsforskjellene mellom by og land har imidlertid blitt mindre over tid. Som forventet vil innovasjoner i byene gradvis tas i bruk ut over hele landet.*
+
+*Det er klare styringsutfordringer i norske byområder knyttet til helhetlige areal- og transportløsninger. Byområdene består ofte av flere kommuner. Det gir fragmentert ansvar for arealplanlegging i regioner som naturlig danner felles arbeidsmarkeder. Ansvaret for transportløsninger er delt mellom ulike sektormyndigheter og forvaltningsnivåer. Kommunesammenslåinger kan gi bedre styringsmuligheter på dette området. I de største arbeidsmarkedsregionene må dette suppleres med sterkere regional samordning.*
+
+*Trengsel og kø i byområder kan gi agglomerasjonsulemper og effektivitetstap. Særlig i Osloregionen ser man tendenser til dette gjennom økende køkostnader. En areal- og transportpolitikk som legger til rette for høy kollektivdekning i byområder, er sentral for et kostnadseffektivt transportsystem. Det må fortettes rundt trafikknutepunkt og satses på kollektivtransport i byområder. Transportinvesteringer som kobler sammen arbeidsmarkeder kan bidra til å øke produktiviteten, ved å skape agglomerasjonseffekter som krymper avstandene og gjør arbeidsmarkedene større.*
+
+*Storbyregionen gir i utgangspunktet gode betingelser for kunnskapstunge næringer, noe som er illustrert av bl.a. høye FoU-investeringer og høy andel sysselsatte med høyere utdanning. I Norge er produktivitet i næringslivet høyest i urbaniserte områder. Byene har likevel ikke betydelig høyere innovasjonsrater eller vekst i produktiviteten enn resten av landet. Det kan skyldes den økte betydningen av tjenesteytende sektorer i byene og et stort arbeidsmarked for ufaglært arbeidskraft. Mangel på et effektivt beslutningssystem som dekker byregionene kan hemme utnyttelsen av bygevinstene.*
+
+*Sammenhengene mellom urbanisering og produktivitet og økonomisk utvikling har vært undervurdert i politiske beslutningsprosesser. Det er viktig at kunnskapen på dette feltet bedres og at utfordringer knyttet til produktivitetsutvikling i byområder får større plass i politikkutformingen.*
+
+1.  **Byenes økte betydning for samfunnsutviklingen**
+
+Det tyvende århundret har blitt kalt urbaniseringens hundreår. I 2010 hadde minst 450 byer mer enn én million innbyggere, mens det hundre år tidligere kun fantes 13 millionbyer. Majoriteten av verdens befolkning bor i dag i byer og urbane områder. Globalt spiller metropoler en økende rolle i samfunnsutviklingen. Byer er motorer i nasjonal og global vekst, og står for om lag 80 pst. av verdens vare- og tjenesteproduksjon (The Global Commission on the Economy and Climate 2013). De fleste suksessrike høyinntektslandene har økonomisk dynamiske byer i sentrum av sine regioner og nasjonale økonomier.[^39] Det er forventet at byenes betydning som vekstsentra i den globale tjenesteøkonomien vil fortsette å øke (McCormick m.fl. 2013). I Norge er byene små, men også her er byveksten en viktig faktor for samfunnsutviklingen. For 150 år siden bodde bare 20 pst. av Norges befolkning i byer og tettsteder. I dag er denne andelen 80 pst.[^40] Hvordan byene utvikler seg, har dermed stor betydning for nasjonens utvikling.
+
+Forskning viser at det er en positiv sammenheng mellom urbanisering og produktivitet, og i forlengelsen av dette, en sammenheng mellom urbanisering og økonomisk vekst (Johansson 2006). Det finnes også en veletablert sammenheng mellom kunnskapskapital (arbeidskraftens kunnskaps- og ferdighetsnivå) og vekst. Fordi storbyer har en høy andel høyt utdannet arbeidskraft, er det også naturlig å se sammenheng mellom byer, kunnskapskapital og vekst. Det er likevel en diskusjon om årsakssammenhengene her; er byen i seg selv en drivkraft for vekst, eller er byveksten mer et resultat av strukturendringene?
+
+Dette kapitlet ser på forholdet mellom urbanisering og produktivitet generelt og i Norge spesielt. Kapitlet er todelt. Første del (kapittel 7.2) går gjennom ulike teorier og internasjonal litteratur om sammenhengene mellom urbanisering og produktivitet. Her er forståelsen av agglomerasjonseffekter sentral. Den første delen ser også på utviklingstrekk i Norge knyttet til byvekst, produktivitetsutvikling og kunnskapskapital. Et sentralt funn er at produktivitetsforskjellene mellom by og land i Norge har blitt mindre over tid.
+
+Andre del (kapittel 7.3) tar opp ulike politikkrelaterte tema som kan belyse grunnlaget for byenes produktivitetsutvikling. Innovasjon, areal- og transportløsninger og styringsutfordringer i byområder diskuteres.
+
+1.  **Urbaniseringens betydning for produktivitet**
+
+    1.  **Urbanisering i Norge**
+
+Urbanisering har nær sammenheng med endringer i næringsvirksomhet og næringssammensetning. Urbaniseringen i Norge henger, som i andre land, sammen med omstillingen fra primærnæringer til sekundærnæringer og videre til tjenesteytende sektorer. I Norge startet urbaniseringen på 1840-tallet gjennom begynnende industrialisering. Industriell produksjonsvirksomhet var en viktig basis for byenes økonomi helt fram til 1970-tallet. På 1970-tallet fulgte en omstrukturering av økonomien som bl.a. innebar nedlegging eller utflytting av industriell aktivitet fra bykjernen, først til ytre deler av byen eller til mindre byer og distrikter, og etter hvert til lavkostland (Vatne 2005).
+
+Figur 7.1a viser at Norge har hatt en avvikende urbaniseringsprosess i løpet av 1900-tallet sammenlignet med særlig Sverige, Danmark og Island. Urbaniseringen gikk spesielt sakte i Norge i mellomkrigstiden. Dette utsatte urbaniseringen i Norge sammenlignet med våre naboland med flere tiår. Sverige og Danmark nådde en tettstedsandel på godt over 80 pst. allerede på 1960-tallet. Norges urbanisering har dessuten vært mer avdempet i etterkrigstiden, og vi har nå den laveste urbaniseringsgraden i Norden. Mye av denne forskjellen kan også tilskrives ulik politikk, der Norge har forsøkt å bremse sentraliseringen gjennom en sterkere regional utviklingspolitikk (Bütikofer m.fl. 2014).
+
+Tettstedsdefinisjonen i figur 7.1a inkluderer alle tettsteder med mer enn 200 innbyggere. Et markert trekk ved utviklingen i etterkrigstiden er ikke bare at en økende andel av befolkningen bor i tettsteder, men også at veksten er sterkest i større byregioner. Nesten 90 pst. av befolkningen bor nå i byregioner.[^41] Siden 1966 har nesten hele befolkningsveksten i Norge, på over 1,3 millioner, kommet i de store og mellomstore byregionene, jf. figur 7.1B. De fire storbyregionene har stått for brorparten av veksten, særlig i perioden etter 1990, der vekstandelen har vært nærmere 70 pst. Denne vekstandelen er faktisk høyere enn storbyregionenes andel av sysselsettingsveksten i samme periode (om lag 60 pst.). I etterkant av finanskrisen har storbyregionene hatt en overveiende del av sysselsettingsveksten, med over 80 pst.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Utvikling i urbanisering i Norge og andre nordiske land<sup>1</sup>
+
+<sup>1</sup> Det eksisterer ikke data for alle år i perioden, og figuren inneholder derfor interpolerte tall mellom datapunkter.
+
+Statistisk sentralbyrå, Statistics Iceland, Statistiska centralbyrån, Statistikcentralen, FN og Panda.
+
+For byer som ligger utenfor de større byregionene, er den regionale «motoren» gjerne oljesektoren og offentlig sektor (Karlsen 2004). Karlsen finner at byene som har hatt tilbakegang, alle er utenfor storbyenes influensområde, de er perifert beliggende, har ensidig næringsstruktur og har ikke lyktes med omstillingsprosessene. Rattsø (2014) konstaterer det samme. Norge nærmer seg altså nivået til resten av Norden når det gjelder andel av befolkningen som bor i tettsteder. Samtidig har Norge den høyeste andelen av befolkningen bosatt i ikke-urbane områder i Norden. Norge skiller seg også ut ved å ha en mindre andel av befolkningen i store og mellomstore byregioner utenom hovedstadsregionen enn våre naboland.[^42]
+
+Med unntak av hovedstadsområdet og de tre største byene er norske byområder små i internasjonal sammenheng. De er i tillegg stort sett plassert langt fra hverandre og har lav tetthet både når det gjelder antallet innbyggere og antallet arbeidsplasser. Analyser av arealbruk i knutepunkt i norske byområder viser at befolkningstettheten i sentrumsområdene i utgangspunktet er lav, med rundt fem bosatte pr. dekar. Videre er boligtettheten i områder regulert for boligformål forholdsvis lav, og det samme er tettheten nær kollektivknutepunktene (Asplan Viak 2013). Etterkrigstiden har således vært preget av sterk byvekst gjennom byspredning, og av at en økende andel av befolkningen bor i tettsteder. Byenes tetthet har dermed vært holdt på et lavt nivå. Det har likevel vært en tydelig tendens de siste 10 årene til fortetting i de største byområdene. I Oslo har andelen bosatte nær sentrum økt betydelig i denne perioden og bidratt til høyere befolkningstetthet. Dette står i motsetning til utviklingen på 1980-tallet, da den største andelen boliger ble bygget 10 – 12 km utenfor sentrum (Engebretsen 2013 og Haagensen 2011).
+
+1.  **Agglomerasjon gir kobling, deling og læring**
+
+Agglomerasjonsfordeler er grunnleggende for å forstå hvorfor byer i det hele tatt eksisterer (Duranton og Puga 2013). En generell forklaring på byenes vekst er at tetthet og mangfold tilrettelegger for at folk samhandler og lærer av hverandre (Glaeser m.fl. 1992). Det stimulerer til innovasjon, spredning av kunnskap og tilegnelse av ferdigheter.[^43] Dessuten gir storbyen stordriftsfordeler i form av større markeder, flere leverandører og større tjeneste- og infrastrukturtilbud. Tilgang til goder øker når flere deler kostnadene. Det er enklere å finne gode samarbeidspartnere når det er flere å velge mellom. Og det er i samarbeid med andre at det skjer utvikling og læring, som kan gi grunnlag for nye ideer, kompetanse og innovasjon. De mange forklaringene kan tyde på at byenes fordeler er sammensatte, og at det er en rekke prosesser og mekanismer som kan forklare ulike sider ved og former for byvekst. Under trekkes fram ulike mekanismer for byvekst som framheves i litteraturen.
+
+Agglomerasjon i form av et større arbeidsmarked gir enklere og bedre *kobling* mellom arbeidsgivere og arbeidstakere, kunder og leverandører, partnere i felles prosjekter, eller entreprenører og finansiører. Et stort arbeidsmarked styrker muligheten for å finne en egnet jobb eller en ansatt med de rette kvalifikasjoner. Par der begge ektefeller har universitetsgrad, har større sjanse for at begge finner egnede jobber dersom de bor i en by (Puga 2010). Tilstedeværelse av et stort antall arbeidsgivere gir lavere risiko for ikke å finne ny jobb, og et stort arbeidsmarked reduserer risikoen for at foretak ikke finner kvalifisert arbeidskraft (Moretti 2010). Dermed øker sannsynligheten for at jobbene blir besatt av personer som best kan fylle dem, og at den enkelte får en jobb å trives i. Muligheten til å skifte jobb er større i et stort arbeidsmarked enn i et lite, noe som reduserer sannsynligheten for å bli innelåst i en jobb man ikke egner seg for. Begge deler fører til høyere produktivitet. Økte valgmuligheter i et større arbeidsmarked gjør det også mer attraktivt både for bedrifter og personer å søke seg til dette markedet, som gir en selvforsterkende produktivitetsvekst (Heum m.fl. 2012).
+
+Et større marked åpner også for mer effektiv *deling* av lokal infrastruktur og fasiliteter og et større mangfold av leverandører (Puga 2010, Combes m.fl. 2010).* *Slike *urbaniseringsfordeler* er et resultat av byens stordriftsfordeler, uavhengig av bransjestruktur. Det er i de større byene at det finnes universiteter og andre kunnskapsorganisasjoner, en velfungerende transport- og kommunikasjonsinfrastruktur, nærhet til markeder og bedre tilgang til spesialiserte tjenester. Geografisk nærhet tilrettelegger for samhandling. Det er altså størrelsen på det samlede markedet, dvs. bystørrelse og tetthet, som gir agglomerasjonsfordeler (Beaudry og Schiffauerova 2008). Et mangfold av produkter og sektorer krever tilstrekkelig lokal etterspørsel, både for innsatsfaktorer og ferdigprodukter. Derfor vil urbanisering generelt ha en positiv virkning på økonomisk vekst (Frenken m.fl. 2007).
+
+*Lokaliseringsfordeler* henger sammen med geografisk konsentrasjon og spesialisering på bransjenivå, og er knyttet til tilgang til et stort arbeidsmarked, utvikling av spesialiserte leverandører og lokal kunnskapsoverføring (Frenken m.fl. 2007, Boschma og Frenken 2011).
+
+Et større marked kan tilrettelegge for *læring*, gjennom utvikling og spredning av ny teknologi og forretningspraksis. Det er ulike meninger om det er geografisk spesialisering eller mangfold som gir størst potensial for læring og innovasjon. Spesialisering stimulerer til utveksling av kunnskap, ideer og informasjon, og legger til rette for innovasjon (Beaudry og Schiffauerova 2008).[^44] Allerede i 1890 fant Alfred Marshall at konsentrasjon av en bransje i en region legger til rette for overføring av kunnskap, reduserte transportkostnader og et mer effektivt arbeidsmarked (Marshall 1890). Jacobs (1969) mente derimot at det er *mangfoldet* i byen som er den viktigste drivkraften for vekst. Det er ikke regional spesialisering som gir kunnskapsspredning og innovasjon, men det store mangfoldet av sektorer som finnes i byen.[^45] En mangfoldig by gir mange muligheter for å prøve ut nye forretningsideer eller jobbmuligheter uten å måtte flytte, og dette fremmer innovasjon og gir dynamiske fortrinn (Puga 2010, Duranton og Puga 2013). Feldman og Audretsch (1999) finner en positiv sammenheng mellom innovasjon og sektormangfold, gitt at mangfoldet er relevant for sektoren, og en negativ kobling mellom innovasjon og spesialisering.
+
+Fordi byene har størst mangfold av bransjer, er det i byene at de fleste innovasjoner utvikles. En sammensatt og mangfoldig bransjestruktur styrker muligheten for interaksjon, samarbeid, innovasjon, arbeidsmåter og teknologier på tvers av bransjer.[^46] Av den grunn omtaler Duranton og Puga (2013) diversifiserte byer som «nursery cities», der læring finner sted og bransjer og foretak oppstår.
+
+Alle de nevnte former for agglomerasjonsfordeler kan i prinsippet være til stede i en by, men deres relative betydning avhenger av forhold som bystørrelse og bransjesammensetning. Foretak kan lære av andre foretak i sektoren, av foretak i andre sektorer, eller av en konsentrasjon av andre aktører enn foretak, som forbrukere, universiteter og myndigheter (Frenken m.fl. 2007). Alle former for agglomerasjonsfordeler kan dessuten bidra til regional økonomisk utvikling, men på ulike måter, avhengig av *bransjesammensetning*. Lokaliseringsfordeler antas å stimulere til trinnvis innovasjon og prosessinnovasjon, noe som gir økt produktivitet. Mangfold, derimot, forventes å gi radikale innovasjoner og produktinnovasjon, fordi det legger til rette for nye kombinasjoner av kunnskap og teknologi fra ulike sektorer. Dette bidrar til utvikling av nye markeder og sysselsetting, heller enn økt produktivitet. Det betyr at mangfold vil gi sysselsettingsvekst og innovasjon, mens spesialisering gir økt produktivitet (Duranton og Puga 2001, i Beaudry og Schiffauerova 2008, Frenken m.fl. 2007).
+
+Duranton og Puga (2013) påpeker likevel at vi har utilstrekkelig kunnskap om byers innovasjonsprosesser, spredning av kunnskap og læring mellom ansatte, og koblingen mellom utdanning og entreprenørskap jf. diskusjonen i kapittel 17. Mer empirisk forskning er nødvendig for en bedre forståelse, ikke bare av årsaker til *by*vekst, men av betingelser for økonomisk vekst og teknologisk utvikling generelt, jf. kapittel 6 og kapit-tel 9.
+
+1.  **Hovedkontor og forretningstjenester lokaliseres i større byer**
+
+Teknologisk utvikling og forbedringer i transport og kommunikasjon har tilrettelagt for økende spesialisering innen tradisjonell industri. Et resultat av dette er at ledelsesfunksjoner og forretningstjenester i økende grad blir konsentrert til større byer, mens produksjon konsentreres til små og mellomstore byer. Dette innebærer en økende spesialisering av *funksjoner* heller enn langs tradisjonelle sektorskiller (Duranton og Puga 2005).
+
+Den samlede effekten er at også *byer* går fra å være spesialisert etter sektorer til å bli spesialisert etter funksjoner. Denne utviklingen er særlig tydelig ved at hovedkontor og forretningstjenester klynger seg sammen i større byer. Duranton og Puga (2005) har studert utviklingen i USA, og finner at det i 1950 ikke var stor forskjell mellom byer når det gjaldt forholdet mellom sysselsetting i ledelse og produksjon. Det var heller ingen klar rangering av byer etter størrelse. I 1980 hadde forskjellene økt betraktelig, ved at store byer var spesialisert i ledelsesfunksjoner, mens mindre byer var spesialisert i produksjon. I 1990 hadde de ni største metropolene i USA 39 pst. flere ledere per produksjonsansatt enn det nasjonale gjennomsnittet (Duranton og Puga 2005).

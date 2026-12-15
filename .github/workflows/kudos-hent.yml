@@ -54,8 +54,8 @@ jobs:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
 
-      - name: Installer pdftotext
-        run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Installer pdftotext og pandoc
+        run: sudo apt-get install -y -qq poppler-utils pandoc >/dev/null
 
       - name: Hent dokumentene
         env:
@@ -73,6 +73,20 @@ jobs:
           elif [ -n "$LISTE" ]; then python3 -I verktoy/kudos_hent.py --liste "$LISTE" --fra "$FRA" --sok "$SOK"
           else python3 -I verktoy/kudos_hent.py --maks "$MAKS" $DIAGNOSE $NY_TEKST; fi
 
+      # NOU-er, meldinger og proposisjoner med tekst fra PDF får teksten fra Word-filen på regjeringen.no.
+      # Filene lastes ned til innboks/ i jobben og legges aldri i repoet; bare teksten lagres.
+      - name: Hent Word-filer fra regjeringen.no
+        if: ${{ !inputs.diagnose && !inputs.liste && !inputs.test && !inputs.titler }}
+        run: |
+          python3 -I verktoy/word_hent.py --maks 20
+          [ -s word-hentet.txt ] || exit 0
+          python3 -I verktoy/innboks.py
+          if [ -f kudos-rapport.txt ]; then { echo; echo "Word-filer fra regjeringen.no:"; cat innboks/rapport.md | grep '^- '; } >> kudos-rapport.txt; fi
+          # Rydd: filer som ikke ble lest inn, og innboksens egne rapportfiler, skal ikke lagres herfra.
+          while read -r f; do rm -f "innboks/$f"; done < word-hentet.txt
+          rm -f word-hentet.txt innboks-melding.txt innboks-nye.txt
+          git checkout -- innboks dokumenter.json 2>/dev/null || true
+
       - name: Lagre
         if: success() || failure()
         run: |
@@ -87,7 +101,7 @@ jobs:
           git commit -q -F "$melding"
           # main kan ha fått nye commits mens jobben kjørte; legg lagringen oppå før push.
           for i in 1 2 3 4 5; do
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            git pull -q --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
             sleep $((i * 10))
           done
           exit 1

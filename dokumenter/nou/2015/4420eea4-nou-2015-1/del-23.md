@@ -1,870 +1,226 @@
-# NOU 2015: 1, del 23 av 37 (side 267–277)
+# NOU 2015: 1, del 23 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 267]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Men en vesentlig del av de ekstraordinære inntektene blir liggende igjen i selskapene og sikrer
-kraftselskapene en høy avkastning.
-Utbyttepolitikk og eierstyring
-Med mindre det systematisk tas høye utbytter vil
-det bygge seg opp en betydelig kapitalbeholdning
-i kraftselskapene, som kan investeres i ny aktivitet. Mulighetene for nye investeringer innen kjernevirksomheten er begrensede, siden de større
-vassdragene som ikke allerede er utbygget nå er
-vernet. Flere selskaper har hatt sterke ønsker om
-å investere utenfor kjernevirksomheten eller
-gjøre investeringer i utlandet. Å skulle vurdere
-slike investeringer stiller nye krav til kompetansen i selskapene og hos eierne, og investeringene
-kan vise seg å være langt mer risikofylt enn eksisterende aktivitet. I en slik fase vil det være svært
-viktig med en eier som stiller klare krav til selskapet og har en klar oppfatning om virksomhetsområdet til selskapet. Eier må også ta stilling til hvorvidt en slik investeringsstrategi vil være ønskelig
-framfor å motta større løpende utbytter på kort
-sikt. Høye utbytter vil sørge for kapitaldisiplin,
-men kan samtidig svekke selskapenes motivasjon
-for å levere gode resultater. Det kan også være
-fristende for politiske eiere å søke å styre investeringene mot politiske mål som lokal næringsutvikling. Det kan f.eks. observeres at kraft- og nettselskaper, som i utgangspunktet skulle ha lite
-behov for merkevarebygging, benytter betydelige
-beløp til markedsføring bl.a. igjennom sponsormidler til lokale idrettslag. Denne typen politisk
-motiverte føringer/pengebruk vil vanskeliggjøre
-sameierskap med private interessenter, og kan
-gjøre det vanskelig å opprettholde ansvarsfordelingen mellom eier, styre og ledelse.
-På oppdrag fra EnergiNorge gjorde Thema
-(2013) en kartlegging av eierstyring i norske
-kraftselskaper. Rapporten baserte seg på informasjon fra styreledere og konsernsjefer i selskapene.
-Klare eierstrategier, profesjonaliserte styrer og
-riktig ansvarsfordeling er blant hovedanbefalingene. Det er særlig de små selskapene som mangler skriftlige føringer. Mens utvelgelsen av styremedlemmer tidligere var en verden med politisk
-hestehandel, har selskapene i bransjen ifølge rapporten begynt å profesjonalisere styrene. Økonomisk og finansiell kompetanse er ifølge Thema nå
-nesten like godt representert i styrene som partipolitisk kompetanse. Rapporten viser for øvrig at
-løpende utbyttenivå er det viktigste styringssignalet for selskapene, og at det tas høye utbytter. De
-fleste av selskapene har delt ut mellom 51 og 100
-
-267
-
-Kapittel 14
-
-prosent av resultatet som utbytte i snitt de siste
-tre år. Ifølge Reiten-utvalget (Reiten, Sørgård og
-Bjella 2014) gikk den bokførte egenkapitalandelen i kraftselskapene i perioden 2000–2012 noe
-ned. Både Reiten-utvalget og Thema (2013) gjengir en bekymring for at utbyttepolitikken oppleves
-som rigid, og at det i kraftsektoren generelt, og
-nettet spesielt, vil være behov for økende investeringer i årene framover. Reiten-utvalget viser til at
-høye utbytteandeler ikke nødvendigvis er et samfunnsøkonomisk problem, men kan gi samfunnsøkonomisk gevinst dersom eierne på den måten
-kan få finansiert investeringer med høyere avkastning enn ved å beholde pengene i selskapet. Fram
-til 2011 var overskuddene store, særlig i kraftproduksjon som følge av høye kraftpriser. Høye utbytter, både absolutt og relativt til overskuddet, er i
-det perspektivet ikke uventet. Dersom opprettholdelse av et stabilt utbytte er avgjørende for å
-unngå nedskjæringer i kommunale tjenester, kan
-det imidlertid bli vanskelig å finansiere nødvendige langsiktige investeringer.
-Avveiing mellom politiske og finansielle motiver, og mellom utbytte og investeringer har vært
-tilbakevendende problemstilling i mange kraftselskaper de siste årene. Troms kraft har særlig
-vært i medienes søkelys etter flere omstridte
-investeringer. Selskapet er eid av Tromsø kommune (60 pst.) og Troms fylke (40 pst.). Investeringene i det svenske datterselskapet Kraft og kultur tappet morselskapet for 2 mrd. kroner, nesten
-det dobbelte av hva selskapet betalte i utbytter i
-perioden 2000 til 2010 (Dagens Næringsliv, 2014).
-Andre investeringer som har blitt omtalt som
-omstridte, er en redningsaksjon i Hurtigruten, og
-investeringer i TIL Holding AS (Tromsø Idrettslag). Troms Kraft har også blitt kritisert for sammenblanding av politiske og økonomiske interesser. Lokalpolitiker Tor Zachariassen måtte i 2010
-trekke seg som leder av bedriftsforsamlingen i
-selskapet etter at det ble kjent at han hadde betalt
-kommunikasjonsbyrået First House for å drive
-lobbyvirksomhet for å oppnå videre fullmakter til
-vekst i selskapet. Flere sentrale politikere fra
-samme parti ble også trukket inn i saken (Dagbladet, 2010). Selskapet ble også etterforsket for korrupsjon etter å ha gitt partistøtte til Senterpartiet i
-2008, men Økokrim henla saken etter bevisets
-stilling (Økokrim, 2014).
-Også i Trønderenergi, som eies av 24 kommuner i Sør-Trøndelag og Nordmøre Energiverk, har
-det vært diskusjon rundt styrekompetanse og
-kontroversielle investeringer. Til tross for anbefalinger om et mer profesjonelt styre, er fem av sju
-aksjonærvalgte styremedlemmer i konsernet
-
-[Side 268]
-
-268
-
-NOU 2015: 1
-
-Kapittel 14
-
-Produktivitet – grunnlag for vekst og velferd
-
-nåværende, eller tidligere ordførere eller varaordførere. Revisjon Midt-Norge IKS og Trondheim
-kommunerevisjon (2014) påpeker i en selskapskontroll at dette medfører habilitetsproblemer.
-For eksempel kan en kommune få store inntekter
-fra eiendomsskatt ved etablering av kraftproduksjon. Da er det risiko for at styremedlemmer kan
-la hensynet til «sin kommune» påvirke en beslutning som bør tas utelukkende med hensyn til selskapets beste. Problemet forsterkes av at de
-mange eierne i noen grad har ulike mål for sitt
-eierskap og ulikt syn på utbytte. Også Trønderenergi har, ifølge selskapskontrollen, gjort ulønnsomme investeringer utenfor kjernevirksomheten
-og påtatt seg økt risiko gjennom en større investering i Uganda.
-Det har også vært debatt rundt investeringer
-og utbyttenivå i Statkraft. Statkraft er den største
-kraftprodusenten i Norge, og disponerer Europas
-største magasinkapasitet. Statkraft SF ble etablert
-i 1992, med forvaltning og salg av norsk kraft som
-formål. Produksjonskapasiteten var da i stor grad
-bygget opp gjennom statlige investeringer siden
-1895. Selskapet vokste først videre i Norge, men
-fikk rundt 2002 en så dominerende posisjon at
-Konkurransetilsynet stoppet videre oppkjøp. Selskapet gikk i 2002 inn i vindkraft, i 2005 i gasskraftproduksjon i Tyskland og i 2002 ble SN
-Power etablert med investeringer i bl.a. Peru,
-Chile, Filippinene, Nepal, India og Sri Lanka.
-
-Videre investerte selskapet i nye teknologier som
-saltkraft, solkraft og offshore vindkraft. Selskapet
-har i dag drift i over 20 land.
-Statkrafts ekspansjon har skjedd med basis i
-inntekten fra den norske vannkraften og kapitaltilførsler fra staten, noe som også har gitt rom for
-større låneopptak. Statkrafts gjennomsnittlige
-overskudd fra de norske kraftverkene (fratrukket
-driftskostnader og skatt), kan grovt anslås til i
-størrelsesorden 4–6 mrd. kroner årlig. En stor del
-av denne kontantstrømmen har blitt hentet ut i
-høye utbytter, som føres som en inntekt på statsbudsjettet. Statens utbyttepolitikk sier at det skal
-tas utbytter i størrelsesorden 75–100 pst. av overskuddet i selskapet. Samtidig har selskapet mottatt om lag 36 mrd. kroner i kapitaltilførsler siden
-1996. Det har vært mye politisk diskusjon rundt
-selskapets vekststrategi og kapitalsøknader. Skiftende politiske flertall og konstellasjoner har hatt
-ulike ønsker for selskapets vekst, men har samtidig holdt fast ved utbyttepolitikken. Utbytte fra
-selskapet har blitt økt i budsjettforhandlinger på
-Stortinget, og kapitaltilførselen på 4 mrd. kroner i
-2003 ble stemt igjennom av opposisjonspartiene
-på Stortinget (Innst. S. nr. 71 (2003–2004)). Flere
-av styrelederne i selskapet har kommet med sterk
-kritikk av statens utbyttepolitikk og uttrykt frustrasjon over at staten ikke i enda større grad har
-støttet selskapets vekststrategi. Kritikken av staten som eier var særlig sterk rundt de to kapitaltil-
-
-Statkraft SF – utbytte og kapitaltilførsel
-15
-
-15
-Kapitaltilførsel
-10
-
-Utbytte
-
-10
-
-5
-
-5
-
-0
-
-0
-
--5
-
--5
-
--10
-
--10
-
--15
-
--15
-
-Figur 14.3 Utbytte fra og kapitaltilførsel til Statkraft. Mrd. kroner
-Kilde: Finansdepartementet.
-
-[Side 269]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-førselene i 2003 og 2010, hvorpå styrelederne i
-begge tilfeller ble byttet ut. Stoltenberg-regjeringen ble av opposisjonen beskyldt for «hvitvasking
-av oljepenger», siden kapitaltilførsel til selskapet
-ikke inngår i det oljekorrigerte underskuddet
-(Solvik-Olsen 2010).
-Det ser ut til å være vanskelig å komme unna
-den tilbakevendende diskusjonen om vekst,
-utbytte og kapitalinnskudd for denne typen selskaper. Dette gir lite forutsigbarhet for selskapet
-og en mindre forutsigbar kontantstrøm fra selskapet til statsbudsjettet. Siste kapitaltilførsel til Statkraft kom i nysalderingen av statsbudsjettet for
-2014, der det ble bevilget 5 mrd. kroner til kapitaltilførsel til selskapet. Av Prop. 40 S (2014–2015)
-framgår det at staten bør bidra til finansielle rammer for selskapet som gjør at det kan videreutvikles i tråd med hovedlinjene som styret har lagt i
-sin strategi. Samtidig vises det til at Statkraft ble
-etablert som selskap gjennom utskilling av betydelige felles norske vannkraftressurser fra staten,
-og at det er et viktig hensyn at avkastningen fra
-disse ressursene tilfaller fellesskapet. For å oppnå
-større forutsigbarhet mener Nærings- og fiskeridepartementet at selskapets investeringer utenom
-nordisk vannkraft bør modnes, slik at de over tid
-kan bidra til inntjening, positive kontantstrømmer
-og finansieringsevne til konsernet. Videre mener
-Nærings- og fiskeridepartementet at kontantstrømmen som Statkraft genererer fra de norske
-vannkraftressursene bør synliggjøres tydeligere,
-og at det skal vurderes et eget regnskap. Kommisjonen mener dette vil være et skritt i riktig retning. Man bør også vurdere en egen langsiktig
-utbyttepolitikk/utbytteforventning som tydeliggjør hvordan eier ønsker at overskuddet fra den
-norske vannkraften skal forvaltes. Alternativt kan
-man vurdere en løsning der eierskapet til de norske vannkraftverkene skilles fra det øvrige eierskapet, for eksempel etter modell av Statens
-direkte økonomiske engasjement (SDØE) i petroleum.
-Nettinvesteringer gir stabile inntekter over
-lang tid gjennom myndighetsbestemte tariffer.
-Samtidig kreves det betydelig egenkapital eller
-lån for dekke investeringskostnadene. Dersom
-det tas ut for mye utbytte, uten tilførsel av ny kapital, kan et nettselskap miste evnen til å gjøre
-bedrifts- og samfunnsøkonomisk lønnsomme nettinvesteringer. Reiten-utvalget (Reiten, Sørgård og
-Bjella 2014) mener at et selskapsmessig og funksjonelt skille mellom nett og annen virksomhet,
-som omtalt nedenfor, vil kunne øke eiernes oppmerksomhet om nettvirksomheten og øke bevisstheten rundt investeringsbehov og utbyttepolitikk.
-
-269
-
-Kapittel 14
-
-Utvalget mener også at et tydeligere skille mellom
-nett og produksjon kan legge forholdene bedre til
-rette for nødvendige omstruktureringer.
-Skille av nett og annen konkurranseutsatt virksomhet
-I 2012 var det til sammen 149 selskaper, inkludert
-Statnett, som eide nettanlegg og tarifferte
-nettkunder på ett eller flere nettnivåer (sentral-,
-regional- og distribusjonsnett). Det er svært
-mange nettselskaper i distribusjonsnettet, og de
-fleste selskapene er små. 103 selskap har færre
-enn 10 000 tilknyttede kunder, som innebærer at
-om lag 75 prosent av selskapene leverer strøm til
-bare 10 prosent av nettkundene. De åtte største
-selskapene leverer strøm til nesten 60 prosent av
-kundemassen (Reiten, Sørgård og Bjella 2014).
-Framover skal det gjennomføres omfattende
-investeringer i nettet. I perioden 2014–2023 er det
-planlagt nettinvesteringer på 120–140 mrd. kroner, hvorav om lag halvparten i regional- og distribusjonsnett. Disse investeringene vil øke den
-årlige nettleien med mellom 30 og 50 prosent. For
-en gjennomsnittlig husholdning betyr det at årlig
-nettleie går opp med 2 000 kroner (med stor geografisk variasjon). De omfattende investeringene i
-kommende år understreker behovet for å legge til
-rette for en mer kostnadseffektiv nettstruktur
-(Reiten, Sørgård og Bjella 2014).
-Ikke alle små nettselskap er ineffektive, men
-alle ineffektive nettselskap er små. I 2012 ga halvparten av de små selskapene, og en tredel av de
-mellomstore, negativ avkastning. Nettanleggenes
-gjennomsnittsalder er omtrent den samme hos
-små og store selskaper, men variasjonen er langt
-større blant de små. Alle selskapene med
-aldrende nettanlegg er små. Mindre selskaper har
-høyere drifts- og vedlikeholdskostnader (DV-kostnader), både per abonnent og per km nett, og forskjellene har økt de siste årene.2 Det finnes effektive små selskaper, og det er ikke grunnlag for å si
-at større selskaper alltid er mer effektive. Spørsmålet er imidlertid hvorvidt det finnes strukturer
-som hindrer sammenslåing og oppkjøp i tilfeller
-der dette kunne gitt mer effektive løsninger.
-Nettvirksomhet er et naturlig monopol, og
-nettselskapene er derfor ikke utsatt for skjerpende konkurranse. For å unngå at aktørene
-utnytter sin markedsmakt er nettvirksomhet regulert, og inntektsrammen fastsettes av NVE. Det
-fastsettes en tillatt inntekt basert på selskapets
-2
-
-Lite selskap: Færre enn 6 000 abonnenter. Mellomstort selskap: Mellom 6 000 og 60 000 abonnenter. Stort selskap:
-Flere enn 60 000 abonnenter.
-
-[Side 270]
-
-270
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-historiske kostnader (40 prosent) og en kostnadsnorm for bransjen (60 prosent). Gjennom
-denne ordningen får selskapene insentiver til mer
-kostnadseffektiv drift, fordi de beholder 60 prosent av sparte kostnader. Disse insentivene er
-imidlertid langt svakere enn de en bedrift stilles
-overfor i et marked med fri konkurranse. Normalt
-vil en bedrift få hele gevinsten av kostnadskutt, og
-disiplineres ytterligere gjennom mulighetene for å
-miste markedsandeler.
-Med energiloven av 1990 ble kraftselskapene
-pålagt regnskapsmessig skille mellom produksjons- og nettvirksomheten. Kravet om regnskapsmessig skille innebærer separate budsjetter og
-regnskap for ulike virksomhetsområder. Ved gjennomføringen av andre elmarkedsdirektiv i norsk
-rett, ble nettselskaper med over 100 000 nettkunder pålagt både selskapsmessig og funksjonelt
-skille. Selskapsmessig skille innebærer at nettvirksomhet og produksjons-/omsetningsvirksomhet skilles ut i egne selskaper (selvstendige rettssubjekter). Kravet om funksjonelt skille innebærer at personer i ledelsen i nettvirksomhetene
-ikke kan delta i ledelsen i den konkurranseutsatte
-virksomheten, samt at det er begrensninger på
-hvilke instrukser morselskap eller kontrollerende eier kan gi nettvirksomheten. Ifølge Reitenutvalget (Reiten, Sørgård og Bjella 2014) oppfyller
-konsernorganisering med nett og konkurranseutsatt virksomhet i egne datterselskaper disse kravene.
-Det framgår av Reiten-utvalgets rapport at til
-tross for at det er lagt stor vekt på nettselskapenes
-nøytralitet i sluttbrukermarkedet, avdekker NVE
-fortsatt mange avvik. I energiselskap organisert
-etter konsernmodellen, består store deler av
-nettselskapets kostnader av kjøp av varer og tjenester fra selskaper innenfor samme konsern.
-Dette øker ifølge NVE faren for kryssubsidiering
-og ikke-nøytral adferd. For å avhjelpe dette problemet foreslår både NVE og ekspertgruppen at
-kjøp av varer og tjenester i hovedsak bør skje etter
-konkurranse, og at det er behov for å sikre at kjøp
-innen samme konsern skjer til markedsvilkår.
-Det er kun 8 av 148 nettselskaper som har mer
-enn 100 000 kunder og dermed krav om selskapsmessig og funksjonelt skille. Reiten-utvalget ser
-ingen grunn til at selskaper med under 100 000
-kunder skal underlegges andre krav enn selskaper med over 100 000 kunder. Ekspertgruppen
-anbefaler derfor at det bør innføres et selskapsmessig- og funksjonelt skille mellom nett- og
-annen virksomhet for alle nettselskap, med en
-
-mulighet for unntak i særlige tilfeller. En slik regelendring vil etter utvalgets syn gi en mulighet for å
-begrense de uheldige virkningene av tett integrasjon, herunder kryssubsidiering og ikke-nøytral
-adferd, samtidig som flere av gevinstene ved koordinering fortsatt vil kunne realiseres.
-Reiten-utvalget har vurdert, men kommet til at
-det ikke er ønskelig, å innføre krav om eiermessig
-skille eller et fullt selskapsmessig skille, det vil si
-forbud mot konsernmodellen. Utvalget vektlegger
-bl.a. kostnadsfordeler ved å være integrert i konsern, samt at det er praktiske og juridiske utfordringer knyttet til innføringen av et eiermessig
-skille.
-Konkurransetilsynet legger til grunn i sin
-høringsuttalelse at det bør være et enda klarere
-skille mellom monopolbasert og konkurranseutsatt virksomhet enn det ekspertgruppen anbefaler. Konkurransetilsynet påpeker at ekspertgruppen har lagt stor vekt på de juridiske og praktiske
-implikasjonene ved krav om fullt selskapsmessig
-eller eiermessig skille. Konkurransetilsynet savner imidlertid en grundigere redegjørelse i rapporten av om ekspertgruppens anbefaling gir den
-organiseringen som vil gi størst mulig samfunnsøkonomisk gevinst. Videre stiller tilsynet spørsmål ved om gevinstene med vertikal integrasjon
-kan være av en slik størrelse at de oppveier fordelene ved eiermessig skille.
-Konkurransehensyn taler for at det naturlige
-monopolet bør rendyrkes og at konkurranse bør
-innføres for alle aktiviteter som ikke er en del av
-det naturlige monopolet. Et krav om eiermessig
-skille vil ifølge Konkurransetilsynet være en
-garanti for å sikre nettselskapenes nøytralitet og
-for å hindre kryssfinansiering mellom nettvirksomhet og konkurranseutsatt virksomhet i vertikalt integrerte selskaper. En regulering som legger til rette for en effektiv konkurranse på like vilkår vil etter tilsynets oppfatning kunne gi store
-samfunnsøkonomiske gevinster. Et krav om eiermessig skille vil også forenkle reguleringen av
-markedet. Det er vanskelig og ressurskrevende
-både å utforme og håndheve en detaljregulering
-som skal sikre nøytralitet og forhindre kryssfinansiering. Produktivitetskommisjonen deler Konkurransetilsynets syn og mener at krav om eiermessig skille bør utredes nærmere. Offentlige
-eiere som eventuelt vil ønske å følge opp en slik
-regulering gjennom å selge kraftproduksjon heller enn nett, vil imidlertid på grunn av konsolideringsmodellen stå overfor få mulige kjøpere, jf.
-omtalen under.
-
-[Side 271]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Konsolideringsmodellen og barrierer mot
-omstrukturering og konkurranse
-Rikelig tilgang på vannkraft har vært viktig både
-for utvikling av sikker kraftforsyning til samfunnet
-og for den industrielle utviklingen i Norge. Stortinget sørget tidlig for at vannkraftressursene
-skulle forbli på norske hender gjennom ervervsloven i 1909 og industrikonsesjonsloven med hjemfallsrett. Hjemfallet innebærer at når tidsbegrensede konsesjoner utløper vil vannfall og kraftverk
-overføres vederlagsfritt til staten. Private utbyggere fikk tidsbegrensede konsesjoner, mens fylker og kommuner hadde tidsubegrensede konsesjoner. ESA gikk i 2006 til sak, og EFTA-domstolen konkluderte i 2007 med at forskjellsbehandlingene mellom private og offentlige eiere var ulovlig. I domspremissene åpnet imidlertid domstolen
-opp for at offentlig eierskap til vannkraften kunne
-være et legitimt hensyn for restriksjon av fri bevegelse av kapital og etableringsfrihet.
-Konsolideringsmodellen (styrking av det
-offentlige eierskapet) ble innført fra 2008, og innebærer at bare offentlige aktører (staten, fylkeskommuner eller kommuner) kan være eiere av
-vannfall og kraftverk når konsesjonsperiodene
-utløper. Private eiere av kraftverk med tidsbegrenset konsesjon fikk samtidig mulighet til å realisere
-markedsverdien ved salg av kraftverket til et
-offentlig eid selskap før hjemfall, der den offentlige eieren vil få konsesjonen omgjort til tidsubegrenset. Utløpsdatoen for kraftverk med hjemfall
-varierer fra 2009 til 2057. Etter dette vil konsesjonspliktige kraftverk bli kontrollert av norske
-offentlige eiere, og private aktører kan bare eie
-inntil 1/3 av aksjene i offentlige kraftselskap. I tillegg kommer det private eierskapet i vannfall
-ervervet før 1909 der det ikke er hjemfallsvilkår.
-Konsolideringsmodellen er en vesentlig begrensning på salgsmulighetene for de norske kraftselskapene. Troms kraft måtte skaffe ny kapital
-etter tapet i Kraft og kultur i 2012 og solgte 1/3 av
-Troms Kraft Produksjon AS til svenske Jämtkraft.
-I ettertid har det vært strid om Jämtkrafts vetorett
-i den inngåtte aksjonæravtalen med Troms kraft
-bryter med konsolideringsmodellens krav om
-reell offentlig kontroll i kraftproduksjonen.
-Vannkraften er fortsatt en viktig ressurs som
-kan gi grunnlag for ekstraordinær avkastning i et
-langt tidsperspektiv. Rammene for offentlig eierskap har imidlertid endret seg over tid. Både
-vannfall og kraftverk er stedbundne og kan ikke
-flyttes selv om eierskapet endres. Utbygging og
-drift av vannkraftverk er videre nøye regulert
-gjennom konsesjoner og forskrifter. Videre er
-
-271
-
-Kapittel 14
-
-kraftmarkedet deregulert, og kraftprisen settes i
-markedet uavhengig av om kraftverkene eies av
-offentlige eller private. Nasjonal råderett over
-vannkraftressursene er derfor godt sikret og er
-ikke avhengig av offentlig eller nasjonalt eierskap.
-Ønsket om at det norske folk skal sikres en betydelig del av den ekstraordinære avkastningen kan
-ivaretas gjennom skatte- og avgiftssystemet.
-I dag er det om lag 180 selskaper med kraftproduksjon og om lag 250 selskaper som driver
-kraftomsetning enten ved salg av egen produksjon eller med kraft kjøpt for videresalg. Blant
-kraftprodusentene (grossistmarkedet) er konkurransen, etter Konkurransetilsynets vurdering,
-preget av høy eierkonsentrasjon og utbredt
-direkte og indirekte eierskapsrelasjoner. Etter
-liberaliseringen av kraftmarkedet økte Statkraft
-sin posisjon gjennom kjøp av kraftverk og aksjer i
-andre kraftverksselskaper. Inklusive indirekte eierandeler hadde Statkraft en markedsandel på over
-40 pst. av den norske årsproduksjonen. Selv om
-det er et felles nordisk kraftmarked, fører kapasitetsbegrensninger i overføringsnettet til at kraftmarkedet er segmentert i ulike prisområder som
-kan gi en regionalt dominerende produsent med
-stor magasinkapasitet mulighet til å utøve markedsmakt. Konkurransemyndigheten gjorde i
-2002 vedtak som begrenset Statkrafts muligheter
-for oppkjøp i norsk kraftproduksjon. Statkraft er,
-sammen med de deleide selskapene BKK, Agder
-energi og Skagerak energi, fortsatt pålagt opplysningsplikt ved erverv av kraftverk eller kraftselskaper. Konkurransetilsynet har videre anbefalt
-å styrke konkurransen ved å dele opp Statkraft og
-begrense krysseierskapet i bransjen.
-Det er vanskelig å se hvordan offentlig eierskap skal sikre økt nasjonal kontroll eller bedre
-utnyttelse av vannkraftressursene. Som omtalt i
-kapittel 6 er konkurranse en viktig drivkraft for
-produktivitetsutviklingen. Dagens eiersituasjon i
-kraftproduksjon er fastlåst og eksisterende aktører bør utfordres av nye aktører. Den største aktøren har konkurransemessige begrensninger for
-videre oppkjøp. Øvrige offentlige selskaper har
-begrensede finansieringsevne til oppkjøp. Private
-eller internasjonale aktører har ikke mulighet til å
-kjøpe seg inn med kontrollerende eierandeler i
-større vannkraftverk. En viktig drivkraft for produktivitetsforbedringer og økt konkurranse i
-norsk vannkraftproduksjon går dermed tapt.
-Kommisjonen tilrår derfor en ny og helhetlig vurdering av det offentlige eierskapet i kraftsektoren,
-samt likestilling av private og offentlige eiere gjennom en oppløsning av konsolideringsmodellen.
-
-[Side 272]
-
-272
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-14.3.3 Samferdsel
-Staten eier flere selskaper som opererer i samferdselssektoren. Samferdselsdepartementet forvalter eierskapet av Baneservice (kategori 1),
-NSB, Posten (begge i kategori 3) og Avinor (kategori 4). Nærings- og fiskeridepartementet forvalter eierskapet i Flytoget, SAS og Mesta (alle i
-kategori 1). Målet med eierskapet i Baneservice,
-Flytoget, SAS og Mesta er rent forretningsmessige, mens NSB, Posten og Avinor har sektorpolitiske oppgaver eller mål (Meld. St. 27 (2013–
-2014)).
-Flere av selskapene i sektoren har oppgaver
-knyttet til sentral infrastruktur for samfunnet, spesielt innenfor luftfart og jernbane. Det er viktig at
-disse oppgavene gjennomføres på en effektiv
-måte. Innenfor samferdselssektoren finnes det
-likevel eksempler på flere av de produktivitetsproblemene som er omtalt i kapittel 14.2.
-NSB er et eksempel på et selskap som det er
-spesielt krevende for staten å fastsette avkastningskrav for. Målet med eierskapet i NSB er å
-«bidra til effektiv, tilgjengelig, sikker og miljøvennlig transport av personer og gods på jernbane
-i Norge». I tillegg til dette samfunnsoppdraget
-skal selskapet «drives på forretningsmessig
-grunnlag og med sikte på å levere konkurransemessig avkastning» (Meld. St. 27 (2013–2014)).
-Staten kjøper hoveddelen av persontogtjenestene
-fra NSB. Selskapet driver også kommersiell virksomhet med persontog, godstog, buss, eiendom
-og vedlikehold. I Meld. St. 31 (2012–2013) framgår det at Samferdselsdepartementet setter mål
-for avkastning på egenkapitalen i selskapet basert
-på en vekting av målene for de enkelte virksomhetsområdene. Det er krevende å gjøre en slik
-vekting, og det er dermed ikke gitt at statens kapital vil prises riktig. Dette kompliseres ytterligere
-av at avkastningen vil avhenge av trafikkavtalen,
-som er gjenstand for forhandling mellom staten
-og selskapet. Vanskeligheter med å sette forventninger til avkastning på egenkapitalen vil også
-gjelde Posten og Avinor, som både har sektorspesifikke mål og kommersiell virksomhet.
-Videre vil det være vanskelig for staten å
-skape troverdighet om at staten kun vil svare for
-innskutt kapital i selskaper som NSB, Posten og
-Avinor, og la kreditorer få hånd om infrastrukturen i selskapene ved en eventuell konkurs. Dette
-kan medføre en oppfatning i markedet av statsgaranti for lånene, og selskapene kan dermed oppnå
-en lavere pris på ekstern finansiering enn konkurrerende virksomheter. En slik konkurransefordel
-vil, som redegjort for tidligere i kapitlet, påvirke
-
-konkurransen. For NSB er det i tillegg en eksplisitt garanti for togsett som skal brukes til trafikk
-som inngår i trafikkavtalen mellom staten og selskapet. Staten gir en såkalt «restverdigaranti»
-som forplikter til gjenkjøp av materiell som ikke
-kommer til anvendelse, gitt visse betingelser.
-Garantien vedtas av Stortinget.
-Tilstedeværelsen av en stor, statlig aktør i et
-marked kan gjøre det mindre attraktivt for private
-aktører å etablere seg, og dermed svekke konkurransen. NSB driver i direkte konkurranse med
-private aktører innenfor persontransport med
-buss og eiendom. Avinor driver kommersiell
-hotellvirksomhet nær lufthavnene i konkurranse
-med private aktører. Posten har over mange år
-ekspandert, slik at store deler av virksomheten er
-i markeder med konkurranse.
-Også kryssfinansiering av konkurranseutsatt
-virksomhet fra regulert eller monopollignende
-virksomhet, vil påvirke konkurransesituasjonen.
-Posten har historisk hatt monopol på store deler
-av postmarkedet. Samtidig har selskapet ekspandert i markeder med konkurranse både nasjonalt
-og internasjonalt og bl.a. innen logistikk og IT.
-Bl.a. i Ukeavisen Ledelse (2006) stilles det spørsmål ved om Posten har hatt fordel av monopolsituasjonen i ekspansjonen inn i konkurranseutsatte
-markeder.
-Særskilt om luftfart
-I Avinor er det omfattende kryssfinansiering.
-Denne kryssfinansieringen er imidlertid et resultat av at staten har valgt å organisere driften av et
-nettverk med lufthavner av ulik størrelse, gjennom et selskap med store kommersielle inntekter.
-Målet med eierskapet i Avinor er å «drive og
-utvikle et landsomfattende nett av lufthavner for
-sivil sektor og en samlet flysikringstjeneste for
-sivil og militær sektor». I tillegg skal selskapet
-sikre en god forvaltning av statens verdier og ha
-en effektiv drift (Meld. St. 27 (2013–2014)). Avinor er pålagt å drive dagens lufthavnnett med 46
-lufthavner. Det følger av Avinors vedtekter at eier
-avgjør hvilke lufthavner selskapet skal drive.
-Avgiftene som avkreves fra flyselskapene fastsettes av Samferdselsdepartementet. Store deler av
-lufthavnnettet er bedriftsøkonomisk ulønnsomt å
-drive med de regulerte avgiftsinntektene. Driften
-finansieres i stor grad av inntekter fra kommersiell virksomhet, som er mest omfattende ved de
-største lufthavnene. Den kommersielle virksomheten består særlig av taxfree-salg, men også
-restauranter, butikker, parkering og hoteller i tilknytning til lufthavnene. I 2013 utgjorde inntek-
-
-[Side 273]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-273
-
-Kapittel 14
-
-Figur 14.4 Avinors lufthavner
-Kilde: Avinor.
-
-tene fra den kommersielle virksomheten om lag
-halvparten av de samlede inntektene på om lag 9
-mrd. kroner. Av dette var over 2,3 mrd. kroner
-inntekter fra tax-free salget (Avinor 2014b).
-Kryssfinansieringen gir Avinor insentiver til å
-drive omfattende kommersiell virksomhet for å
-øke inntektene. Dette kan føre til at det investeres
-mer i den kommersielle virksomheten enn det
-som er samfunnsøkonomisk lønnsomt. Dette kan
-gjelde for kommersielle arealer på lufthavner eller
-
-hotellvirksomheten. Man kan for eksempel stille
-spørsmål ved om det ville være umiddelbart
-behov for utbygging ved Gardermoen eller Flesland dersom man i større grad utnyttet arealene
-til lufthavndrift ved å nedskalere den kommersielle virksomheten.
-Dagens lufthavnstruktur framstår i stor grad
-som distriktspolitisk motivert. 29 av de 46 lufthavnene som Avinor driver, klassifiseres som lokale
-lufthavner. De fleste lokale lufthavnene er kortba-
-
-[Side 274]
-
-274
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-nelufthavner som ble etablert på slutten av 1960og begynnelsen av 1970-tallet. Siden den tid har
-veginfrastrukturen i distriktene blitt vesentlig forbedret, og reisetiden med bil eller buss mellom
-flere av lufthavnene er redusert betydelig.
-Det er flere eksempler på lufthavner med få
-reisende og korte avstander til andre lufthavner.
-Det kan illustreres med tall for antall reisende i
-2013, avstand i kilometer og beregnet kjøretid
-med bil:3
-– Fagernes lufthavn, Leirin: Antall reisende i
-2013 var 4 000. Avstanden til Oslo lufthavn,
-Gardermoen, er 190 km, og anslått reisetid er 2
-t 40 min.
-– Sandane lufthavn, Anda: Antall reisende i 2013
-var 40 000. Avstanden til Førde lufthavn, Bringeland, er 105 km, og anslått reisetid er 1 t 35
-min. Avstanden til Ørsta/Volda lufthavn, Hovden, er 85 km, og anslått reisetid 1 t 50 min med
-én fergeforbindelse.
-– Mosjøen lufthavn, Kjærstad: Antall reisende i
-2013 var 63 000. Avstanden til Sandnessjøen
-lufthavn, Stokka, er 80 km, og anslått reisetid
-er 1 t 15 min. Avstanden til Mo i Rana lufthavn,
-Røssvoll, er 110 km, og anslått reisetid er 1 t 40
-min.
-– Narvik lufthavn, Framnes: Antall reisende i
-2013 var 29 000. Avstanden til Harstad/Narvik
-lufthavn, Evenes, er 80 km, og anslått reisetid
-er 1 t 10 min.
-– Vardø lufthavn, Svartnes: Antall reisende i 2013
-var 14 000. Avstanden til Vadsø lufthavn er 70
-km, og anslått reisetid 55 min.
-Avinor har oppgitt at de regionale og lokale lufthavnene i 2013 hadde et samlet driftsresultat på
--1 265 mill. kroner. De store lufthavnene (inkludert Oslo lufthavn) hadde et driftsresultat på
-3 061 mill. kroner (Avinor 2014a). Dette illustrerer
-noe av den bedriftsøkonomiske ulønnsomheten i
-driften av de minste lufthavnene. I tillegg kommer
-statens kjøp av ulønnsomme flyruter som trafikerer strekninger til og fra de minste lufthavnene.
-Den interne kryssfinansiering medfører at
-utgiftene til drift av ulønnsomme lufthavner ikke
-framkommer på statsbudsjettets utgiftsside, slik
-at formålet kan vurderes opp mot andre utgiftsformål. Et slikt unntak fra den samlede prioriteringen medfører svakere insentiver til å gjennomføre
-effektiviserende endringer av lufthavnstrukturen.
-3
-
-Google maps er kilde for avstander og reisetider (avrundet) og Avinors nettsider for antall reisende. Til sammenligning av tall for antall reisende hadde Gardermoen nesten
-23 millioner passasjerer i 2013.
-
-Avinors særegne konstruksjon og sektorpolitiske
-rolle kan også øke sannsynligheten for politisk
-styring av selskapet.
-Kommisjonen mener at nedleggelse av samfunnsøkonomisk ulønnsomme lufthavner i områder der det finnes gode, alternative transportmuligheter, er viktig for å øke effektiviteten i norsk
-luftfart. Det er derfor et positivt skritt at Samferdselsdepartementet i forberedelser til neste nasjonale transportplan har bedt Avinor og etatene vurdere lufthavnstrukturen i lys av det totale transporttilbudet i regionene. Det bør også vurderes et
-skille mellom den kommersielle virksomheten og
-de sektorpolitiske oppgavene som pålegges selskapet. I det minste bør rapporteringen i regnskapet videreføres og forbedres for å ivareta hensynet til åpenhet overfor myndigheter og allmennhet.
-Særskilt om jernbane
-Det pågår en reform av jernbanen, der målet er en
-mer hensiktsmessig styringsstruktur, en forretningsmessig organisasjonsform og tydelige mål.
-Jernbanereformen er en del av en større reform
-av transportsektoren, som har som formål å
-oppnå økt effektivitet og større samfunnsøkonomisk lønnsomhet samlet sett i transportsektoren,
-med en finansiering innenfor de rammer som
-handlingsregelen for bruken av oljeinntekter setter.
-Konkurranse om persontogtransport kan
-være et virkemiddel for å fremme produktivitet
-hos NSB, som i dag er vanskelig å vurdere. I et
-marked der staten kjøper mesteparten av tjenestene kan det imidlertid være utfordrende å innføre
-konkurranse. Eksempler er persontogtrafikken til
-og fra Gardermoen, der Flytoget i dag konkurrerer med NSB. Det er statlig kjøp av NSBs persontrafikk på strekningen, i tillegg til at fylkeskommunen subsidierer reisen ytterligere for kunder
-med periodebillett hos Ruter (kollektivtrafikken i
-Oslo og Akershus). Flytoget har en implisitt støtte
-fra staten gjennom sin fortrinnsrett på tilbringertransport på strekningen Asker – Oslo Lufthavn
-og en trafikkeringsrett på strekningen Asker –
-Drammen. Flytoget står imidlertid friere enn
-NSB, bl.a. til å fastsette billettprisen. Gode prinsipper ved konkurranse om sporet vil være konkurranse på like vilkår, lave inngangsbarrierer og
-konkurranse på mange nok parametere.
-For å oppnå konkurranse på like vilkår må det
-være synlig hvordan aktørene eksplisitt og implisitt mottar offentlig støtte. Videre bør det ikke
-være mulig for aktørene å kryssfinansiere konkur-
-
-[Side 275]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-ranseutsatt virksomhet fra regulert eller monopollignende virksomhet. I reformen er det derfor viktig at dagens organisering og finansiering av NSB
-og Flytoget gjennomgås, med sikte på å unngå
-muligheter for slik kryssfinansiering og for å
-sikre konkurranse på like vilkår. NSB AS består i
-dag av mange virksomhetsområder utover persontransporten. Dette gjelder CargoNet (godstransport), Nettbuss AS, Mantena (vedlikehold
-av skinnegående materiell) og ROM Eiendom AS.
-Man bør vurdere oppsplitting av dagens NSB AS,
-slik at virksomheten som inngår i et konkurranseutsatt marked rendyrkes mest mulig.
-Fordi persontransport med tog er en kapitalintensiv virksomhet, kan tilgang til materiell være
-en inngangsbarriere. Det bør tilstrebes at statlig
-eide selskaper ikke gis fordeler i konkurransen
-gjennom kontroll over strategiske innsatsfaktorer.
-Dette kan ivaretas gjennom en modell der NSBs
-persontogmateriell og datterselskapet Mantena
-AS overføres til et nytt materiell- og verkstedselskap. Selskapet bør da eies av Samferdselsdepartementet og leie ut materiell til togselskapene.
-Også Flytogets materiell bør vurderes flyttet til et
-slikt selskap, dersom Flytoget skal delta i konkurranse om trafikkpakker på lik linje med øvrige tilbydere. Det kan her vises til Oslo kommune, som
-leier ut det rullende materiellet til selskapet som
-driver t-bane og trikk.
-Det synes å være potensial for å effektivisere
-forvaltningen av jernbaneinfrastrukturen.4 Driftsog vedlikeholdsoppgaver som i dag utføres av
-Jernbaneverket, bør konkurranseutsettes så snart
-rammebetingelsene ligger til rette for dette. I
-denne sammenheng er det er viktig at særfordeler forbundet med statlig organisering ikke videreføres i konkurranseutsatt virksomhet, som pensjonsrettigheter i Statens pensjonskasse. Selskapsorganisering er samtidig først og fremst egnet
-for aktiviteter som kan innrettes slik at de kjøpes i
-et marked med konkurranse. Selskapsorganisering er ikke effektiviserende i seg selv – det er
-konkurranse og trusselen om konkurs som er
-effektiviserende. Der dette er, eller kan bli, en realitet, bør konkurranseutsetting vurderes. Der
-dette ikke er tilfellet, bør virksomheten forbli et
-statlig forvaltningsorgan.
-
-275
-
-Kapittel 14
-
-Særskilt om postmarkedet
-Også for Posten er det varslet endringer i rammebetingelsene. Regjeringen har sendt på høring ny
-postlov, som vil innebære opphevelse av Postens
-enerett til å formidle brevpost under 50 gram og
-konkurranseutsette de leveringspliktige oppgavene Posten i dag forvalter. Kommisjonen ser
-positivt på reformen av postsektoren som vil innebære full konkurranseutsetting av de sektorpolitiske oppgaver som i dag tillegges Posten. Offentlige krav til bedriftsøkonomiske ulønnsomme tjenester kan og bør ivaretas gjennom kjøp av tjenester i et åpent marked, og forutsetter ikke at tjenesteleverandøren er statlig eid. I likhet med
-konkurranseutsetting av persontransport med
-tog, står man overfor etableringen av et nytt marked. Tilsvarende prinsipper som for konkurranse
-om sporet, vil være viktige i forbindelse med ny
-postlov. Ny postlov vil innebære at Posten ikke
-lenger vil ha et samfunnsoppdrag, og at selskapet
-dermed kan vurderes solgt når sunn konkurranse
-i markedet er etablert.
-
-14.4 Kommisjonens vurderinger av
-statlig eierskap
-Kommisjonens vurderinger oppsummeres nedenfor med bakgrunn i foregående avsnitt.
-
-14.4.1
-
-Omfanget av statlig eierskap
-
-Rammeverket for forvaltningen av det statlige
-eierskapet i Norge vurderes som faglig godt og i
-tråd med generelt aksepterte prinsipper for eierstyring. Eierskapet kan likevel ha utilsiktede virkninger på produktiviteten, som følge av politisk
-styring av selskapene og begrensninger på mangfoldet av eierskapsmiljøer, og ved at det kan
-påvirke samfunnets kapitalallokering og konkurransen i markedene der selskapene opererer. Problemene statlig eierskap kan medføre, taler for
-grundige vurderinger av hvilke mål som oppnås
-med det statlige eierskapet og den faglige begrunnelsen for statlig eierskap i hvert enkelt selskap.
-Begrunnelser for statlig eierskap
-
-4
-
-Oppfatningen baseres på kommunikasjon fra Samferdselsdepartementet om utfordringer i jernbanesektoren (Samferdselsdepartementet 2014).
-
-Problemer med markedssvikt i produksjon av fellesgoder og forvaltning av naturlige monopoler er
-den vanligste faglige begrunnelsen for statlig eierskap. Markedssvikt kan forekomme i markeder
-med
-etableringshindre,
-stordriftsfordeler,
-eksterne virkninger eller asymmetrisk informa-
-
-[Side 276]
-
-276
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-sjon. Selskapsorganisering er i utgangspunktet
-ikke egnet når det ikke kan etableres et marked
-med konkurranse. Selskaper som likevel opererer
-i markeder der det ikke er etablert eller kan etableres konkurranse, bør eies av staten. Dette gjelder for mange av de sektorpolitiske selskapene.
-Historisk har staten skilt ut monopolvirksomheter som ledd i å etablere markedsplasser, for
-eksempel for produksjon av infrastruktur. Konkurranseforholdene i slike markeder kan endre
-seg ettersom nye konkurrenter etablerer seg,
-med nye reguleringer eller som følge av ny teknologi. Også begrunnelsen for det sektorpolitiske
-eierskapet bør derfor vurderes fra tid til annen.
-En hel- eller delprivatisering av selskaper forutsetter imidlertid at rammevilkårene i markedet ligger til rette for konkurranse. En overgang fra statlige til private monopoler bør unngås. Dette gjelder både for selskaper med sektorspesifikke mål
-og for selskaper der staten utelukkende har
-avkastning som mål, men der selskapene opererer
-i markeder som ikke er fullt ut deregulert eller
-der konkurransen er mangelfull. Et eksempel på
-dette er Flytoget.
-En annen begrunnelse for statlig eierskap som
-ofte trekkes fram, er at staten normalt har et mer
-langsiktig perspektiv enn mange private eiere.
-Staten antas også i større grad enn andre eiere å
-kunne investere motsyklisk, dvs. investere i dårlige tider hvor privat kapital ikke er like tilgjengelig. Disse egenskapene ved staten som eier kan
-for eksempel begrunne statlig eierskap i selskaper som forvalter fornybare ressurser hvor det
-kreves spesielt langsiktige investeringer.
-Statlig eierskap er i flere tilfeller også begrunnet med ønsket om å sikre fellesskapet en stor
-andel av verdiskapingen knyttet til utvinning av
-felles naturressurser (grunnrente). Dette kan
-også ivaretas, helt eller delvis, gjennom skattesystemet. Statens holdning har så langt vært at
-skattlegging som inndrar hele ressursrenten ikke
-er mulig/ønskelig i alle tilfeller, og staten har derfor beholdt eierskapet i enkelte selskaper.
-Eierskap begrunnet med å beholde hovedkontor i
-Norge
-Statlig deleierskap i flere store norske selskaper
-er begrunnet med ønsket om å bevare hovedkontor i Norge (selskaper i kategori 2). Gruppen
-omfatter meget ulike selskaper med ulik begrunnelse for statlig eierskap. Eierskapet forklares
-imidlertid i hovedsak med at virksomheten forventes å ha eksterne positive virkninger på resten
-av økonomien. For noen selskaper gjelder dette
-
-hensynet til å sikre kontroll med produksjon med
-betydning for nasjonal sikkerhet, leveringssikkerhet eller ivaretakelse av nasjonal suverenitet
-(Meld. St. 27 (2013–2014)).
-De fleste av disse selskapene er børsnoterte,
-og de utgjør den absolutt største delen av det statlige eierskapet.5 For flere av selskapene er det
-uklart hva de positive eksterne virkningene ved
-norsk hovedkontor består av, og det er ikke dokumentert at de forventede positive virkningene på
-økonomien faktisk oppstår. Mange av selskapene
-driver virksomhet som er internasjonal av natur,
-og det er ikke gitt at et formelt hovedkontor i
-Norge bidrar til at en større del av virksomheten
-legges hit.
-Argumentet om nasjonal forankring bør vurderes opp mot studier som viser hvordan direkteinvesteringer på tvers av landegrenser (FDI) bidrar
-til teknologispredning, og at selskaper med utenlandske eiere ofte er mer produktive enn andre
-selskaper, jf. nærmere beskrivelse i kapittel 6. Et
-statlig mål om å sitte med negativ kontroll over et
-selskap, og et eksplisitt mål om å holde hovedkontoret i Norge, kan gjøre selskapet mindre attraktivt for utenlandske investorer. Selv om flere av
-selskapene ligger langt framme på sine områder,
-er det grunn til å tro at det er rom for ytterligere
-produktivitetsvekst gjennom teknologioverføring
-og annen organisering av virksomheten. Dersom
-et delvis statlig eierskap står i veien for en eierkonstellasjon som kunne styrket tilgangen til ny
-teknologi og videreutvikle organiseringen av selskapet, vil det være produktivitetshemmende.
-En statlig eierandel som innebærer negativ
-kontroll, kan også gjøre at selskapene ikke oppfattes som aktuelle kandidater i en eventuell bransjekonsolidering. Dette kan gjøre at selskapet går
-glipp av produktivitetsvekst gjennom skalafordeler og andre synergier som en eventuell sammenslåing kunne bidratt til. Spørsmålet om nasjonal
-forankring av hovedkontor ble aktualisert høsten
-2014, da det ble offentlig kjent at Yara var i
-fusjonssamtaler med det amerikanske selskapet
-CF Industries. En fusjon ville medført om lag en
-halvering av statens eierandel fra dagens 36 pst.
-Dette skapte betydelig debatt og flere, herunder
-stortingspolitikere, mente at det ikke burde være
-aktuelt for staten å gi slipp på negativ kontroll.
-Samtalene mellom selskapene ble avsluttet før
-dette ble satt på spissen. Også andre selskaper
-hvor staten har negativ kontroll, opererer i bran5
-
-Gruppen er størst målt i markedsverdi. Statens fem største
-eierposter på Oslo Børs er alle i denne kategorien og utgjør
-til sammen vel 500 mrd. kroner.
-
-[Side 277]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-sjer hvor det er skalafordeler, og hvor det skjer
-internasjonal konsolidering. Dette gjelder blant
-andre Statoil, Norsk Hydro og DNB.
-Det synes å være bred politisk oppslutning om
-at effekten av å beholde hovedkontor i Norge er
-viktig for norsk økonomi, men den faglige forståelsen av slike effekter er mangelfull. De eventuelle positive effektene av norsk hovedkontor må
-ses opp mot eventuelle produktivitetstap.
-Konklusjon
-De potensielle, negative virkningene av statlig
-eierskap som er beskrevet i dette kapittelet tilsier
-grundige vurderinger av hvilke mål som oppnås
-med det statlige eierskapet og hvor stort det bør
-være. Kommisjonen mener at det kan utløses produktivitetsgevinster om statlig eierskap konsentreres til områder med stor markedssvikt og
-naturlige monopoler der privat eierskap er uegnet, eller der staten ikke kan oppnå sine mål med
-eierskapet på andre måter. Det er vanskelig å se
-noen god begrunnelse for at staten skal være en
-langsiktig eier av selskaper der staten kun har forretningsmessige mål og der selskapene opererer i
-velfungerende markeder. Gruppen av selskaper
-der eierskapet er begrunnet med hensynet til å ha
-hovedkontoret i Norge spenner over meget ulike
-selskap der begrunnelsen for dagens eierskap vil
-variere. Omfanget av eierskapet i disse selskapene bør regelmessig vurderes redusert. Særlig
-kan det være aktuelt å redusere eierskap dersom
-en samtidig kan bringe inn aktører som bidrar til
-videre utvikling av virksomheten. I de tilfeller man
-finner at samfunnet er tjent med et statlig eierskap
-for å beholde hovedkontor i Norge, bør eierskapet
-i de fleste tilfeller kunne reduseres til 34 pst.
-Nedsalg mot dette nivået vil kunne øke mangfold
-og dynamikk i eierkompetansen uten at statlig
-innflytelse på vesentlige eierspørsmål, som f.eks.
-plassering av hovedkontor, reduseres.
-I Meld. St. 27 (2013–2014) Et mangfoldig og
-verdiskapende eierskap gir Solberg-regjeringen
-uttrykk for at det statlige eierskapet bør reduseres eller avvikles dersom det ikke er gode faglige
-begrunnelser for statlig eierskap. I samme melding er eierskapet i en rekke selskaper (kategori
-2) begrunnet med mål om hovedkontor i Norge.
-Regjeringen-Solberg har for disse selskapene
-åpnet for å redusere eierskapet i enkelte selskaper
-til 34 pst. Kommisjonen ser positivt på signaler om
-at staten vil redusere omfanget av eierskapet.
-
-277
-
-Kapittel 14
-
-14.4.2 Forvaltning av eierskapet
-Statlig eide selskaper bør konkurrere på grunnlag
-av markedsmessige vilkår, noe som forutsetter at
-staten opptrer som en hvilken som helst annen
-eier ville gjort. Dette er spesielt viktig for selskaper som opererer i konkurranse med privateide
-selskaper. For eksempel bør staten ved fastsettelse av avkastningskrav stille krav til kapitalavkastning som er i tråd med resten av markedet.
-Videre bør staten som eier legge til rette for at selskapene utsettes for en reell trussel om nedleggelse eller restrukturering gjennom oppkjøp eller
-konkurs. Både dette og reell konkurranse vil
-kunne påvirke effektiviteten i økonomien ettersom det er nettopp disse mekanismene som
-bidrar mest til innovasjon, effektivitet og dynamikk.
-Det kan framstå som lite troverdig at staten
-kun vil svare for innskutt kapital i et eventuelt konkursscenario, særlig for selskaper med sektorpolitiske mål. En oppfatning om statsgaranti vil gi selskapene tilgang til billigere kreditt som kan gi
-dem konkurransefordeler, og til at finanskapital
-allokeres til prosjekter med dårlig lønnsomhet.
-Det bør vurderes begrensning av låneadgangen i
-statlige selskaper for å hindre lite lønnsom
-ekspansjon. Selskaper som har begrensede egne
-inntekter og som i stor grad er avhengig av tilskudd eller statlig kjøp, bør som hovedregel heller
-ikke ha låneadgang.
-Ved forvaltning av grunnrente, for eksempel
-innen petroleum eller vannkraft, oppnår selskapene særlig god lønnsomhet. Selskapenes muligheter for nye investeringer innen kjernevirksomheten er samtidig begrenset, som illustrert i kapittel 14.3.2 om kraftsektoren. Det kan dermed oppstå ønske om å investere utenfor kjernevirksomheten, herunder i utlandet. Å vurdere slike
-investeringer stiller nye krav til kompetansen i selskapene og hos eierne, og investeringene kan vise
-seg å være langt mer risikofylt enn eksisterende
-aktivitet. I en slik fase vil det være viktig med en
-eier som stiller klare krav til selskapet og har en
-klar oppfatning om virksomhetsområdet til selskapet. Staten bør generelt søke å hindre at grunnrenteinntektene anvendes til ekspansjon utover
-kjernevirksomheten.
-For å unngå usikkerhet for potensielle konkurrenter i markeder som er sterkt regulert av staten,
-bør eier- og regulatorrollen skilles i størst mulig
-grad. Dette kan gjøres ved å skille regulatoransvaret og eierskapsforvaltningen i to ulike departementer. For selskaper med sektorpolitiske mål er
+Ifølge SNF (2009) hadde lederlønnssystemet i hovedsak fungerte godt og etter sin hensikt. Studien pekte samtidig på at målene burde være klarere, og at det burde gis tydeligere tilbakemeldinger i den grad målene ikke ble nådd. Rapporten peker på at lederlønnssystemet «ikke har gitt en differensiering av lønnsnivå lederne imellom som reflekterer jobbinnhold, resultater, kompetanse og alternative jobbmuligheter. Flere departementer synes å ha brukt sin lokale frihet i systemet til å jevne ut lønnsforskjeller.» Evalueringen anbefaler på denne bakgrunn at det burde gjøres noe med lederlønnssystemet og bedre oppfølgingen av ledernes prestasjoner gjennom å tydeliggjøre krav og forventninger.
+
+Sørensen (2015) pekte på at slik avlønning er mindre egnet i offentlig enn i privat sektor, bl.a. fordi medarbeidernes indre motivasjon er det som ser ut til å være viktigst i en del yrker, og kanskje særlig i offentlig sektor. I en undersøkelse gjennomført av Dansk Arbejdsgiverforening (2011) om hva som motiverte arbeidstakerne, svarte bare 20 pst. at de ble motivert av høyere lønn. Derimot svarte 60 pst. av de spurte at spennende arbeidsoppgaver virket motiverende, og 70 pst. at de ble motivert av å ha innflytelse på jobbinnhold. Tilsvarende sier medarbeiderundersøkelsen i staten (Difi (2013)) at det er jobbinnholdet som er den viktigste motivasjonsfaktoren (skårer 79 av 100 mulige).
+
+Ledelsens handlingsrom og gjennomføringskraft
+
+Insentiver er en nødvendig, men ikke tilstrekkelig betingelse for produktivitetsforbedringer og effektivitet. Virksomhetens ledelse må også ha handlingsrom og gjennomføringskraft. Lederne må dessuten utøve ledelse på en slik måte at potensialet for produktivitets- og effektivitetsforbedringer blir realisert, og de må evne å utnytte det handlingsrommet som eksisterer. Virksomhetens handlingsrom og gjennomføringskraft er avhengig av rammebetingelser fra overordnet myndighet og kompetansen og kapasiteten til både ledere og medarbeidere.
+
+Offentlig sektor rekrutterer i stor grad ledere internt, basert på sektorbasert fagkompetanse. En slik ensidig rekruttering kan hindre at viktig kunnskap som utvikles i andre deler av offentlig sektor og i privat sektor blir utnyttet. Kunnskap om endringskompetanse og strategisk ledelse er vel så viktig i en offentlig virksomhet som i privat sektor.
+
+Administrativ og faglig ledelse i det offentlige skjer innenfor de rammene som er trukket opp på politisk nivå. 22. juli-kommisjonen (NOU 2012: 14) pekte på at gjennomføringskraften (holdninger, kultur og lederskap) i forvaltningen må bli bedre, og at dette er vel så viktig som økte bevilgninger. . Programmet for bedre styring og ledelse i staten, herunder arbeidet med tydeligere krav til ledere i staten, bør bidra til dette.
+
+Politianalysen peker på at det er manglende systemer for prestasjonsledelse i politiet. Med prestasjonsledelse menes prosesser for å følge opp, evaluere og utvikle den enkelte medarbeiders, leders og enhets prestasjoner. Det er etablert et system for måling på styringsparametere, men bruken av dette systemet varierer fra politidistrikt til politidistrikt, og det er ikke dekkende for helheten av virksomheten. Det anbefales derfor i politianalysen at politiet styrker sin prestasjonsledelse gjennom tydelighet om hvilke resultater det forventes av ledere og medarbeidere.
+
+22\. juli-kommisjonen peker også på at man i en del sammenhenger synes å være mer opptatt av prosess enn av resultater. Dette kan reflektere en generell ledelsesutfordring i staten. Årsaken til dette kan bl.a. være en manglende avklaring av forventninger til lederne. Problemet kan også knyttes til for mye detaljstyring og for lite styring mot de vesentlige resultatmålene, samt mulig utydelighet i kommunikasjonen med overordnet myndighet.
+
+Organiseringen av store deler av forvaltningen ble etablert i en tid med andre rammebetingelser. IKT endrer mulighetsrommet for arbeidsprosesser og organiseringsmåter. Det er ofte en utfordring at en i forvaltningen ikke ser sammenhengen mellom utvikling av regelverk, endring i organisering/arbeidsprosesser og utvikling av IKT-løsninger. I 2014 pekte Riksrevisjonen på at det er mangelfull planlegging, styring og oppfølging av flere store prosjekter i statsforvaltningen. Et eksempel er arbeids- og velferdsetatens (NAV) arbeid med å fornye sine IKT-systemer. I Kontroll- og konstitusjonskomiteens høring i november 2014 av NAVs moderniseringsprogram ble nettopp svak prosjektledelse og manglende samhandling mellom fag og IKT trukket fram av NAV-direktøren som en forklaring på hvorfor prosjektet måtte stoppes etter at det var brukt 723 mill. kroner.
+
+For å lykkes bedre med IKT-prosjekter må toppledere i departementene og underliggende virksomheter ha kompetanse om hvordan IKT kan understøtte virksomhetens mål, hvordan digitaliseringsprosjekter styres og gjennomføres, og hvordan gevinster fra slike prosjekter hentes ut. Manglende kompetanse er en begrensning på muligheten til profesjonalisering av IKT-prosjekter. Ifølge Dataforeningen er det ikke mulig for offentlig sektor å gjennomføre digitaliseringsprosjekter med den kompetansen sektoren besitter i dag.
+
+Virkemidler overfor medarbeidere
+
+Ledelsens handlingsrom når det gjelder disponeringen av arbeidskraften og bruk av lønn som virkemiddel er begrenset av lov og avtaleverk. Reguleringen av arbeidstid er ofte sterkere og mer sentralisert i offentlig enn i privat sektor, og kan være et hinder for å ta ut potensielle effektiviseringsgevinster. Dette er nærmere omtalt i kapittel 12.
+
+Lønn kan benyttes som virkemiddel for å rekruttere og holde på kritisk kompetanse. Lønnsfastsettelsen i offentlig sektor er mer sentralisert enn i privat sektor. Det begrenser ledelsens muligheter til å koble lønn, kompetanse og prestasjoner. Holden III-utvalget (NOU 2013: 13) pekte på at det i hovedavtalen i offentlig sektor ikke er noen eksplisitte formålserklæringer som understreker betydningen av samarbeid mellom partene om produktivitetsfremmende arbeid, slik som i hovedavtalene der NHO-, Virke- og Spekter er part på arbeidsgiversiden. Produktivitet er imidlertid omtalt i hovedtariffavtalene i offentlig sektor. Utvalget mente at det er viktig at lønnsoppgjørene i større grad bidrar til høy kvalitet og produktivitet også i offentlig sektor, og at partene sentralt og lokalt viderefører og styrker arbeidet for bedre produktivitet og kvalitet i det offentlige tjenestetilbudet.
+
+Ifølge medarbeiderundersøkelsen i staten i 2013 (Difi (2013b)) er det oppgitt at medarbeidernes engasjement først og fremst påvirkes av jobbinnhold, kultur, kompetanseutvikling, samspill og medvirkning. Forskning basert på nyere økonomisk teori underbygger dette. Karine Nyborg og Kjell Arne Brekke (2008) viser for eksempel at moralsk ansvarlige virksomheter tiltrekker seg ansvarlige personer. Disse aksepterer lavere lønn fordi bedriftens strategi harmonerer med deres eget verdisyn, som veier tyngre for dem enn høyere lønn. Slike personer sluntrer mindre unna, og de jobber hardere hvis innsatsen oppleves som samfunnsnyttig. Denne gruppen arbeidstakere er dermed også mer produktive. Jo viktigere uobserverbar innsats er for verdien av virksomhetens produksjon, jo viktigere er det å rekruttere pålitelig arbeidskraft. Jo mer behov det er for tillit i arbeidsforholdet, jo større grunn er det til å ha en ansvarlig profil. Dette er typisk ved kunnskapsintensiv produksjon, og vil dermed være relevant for svært mye av offentlig virksomhet.
+
+Effektiv ressursbruk må tilpasses den enkelte virksomhets oppdrag på vegne av samfunnet. Lederes kompetanse på endring og arbeidsformer spiller inn. Mange suksesser framholdes som svært personavhengige. Et viktig spørsmål er derfor hvordan man i større grad kan legge til rette for kulturer som fremmer effektivitetsskapende arbeid overalt i offentlig sektor. 22. juli-kommisjonen trakk fram som sin viktigste anbefaling at ledere på alle nivåer i forvaltningen systematisk må arbeide med å styrke sine egne og organisasjonens grunnleggende holdninger og kultur knyttet til risikoerkjennelse, gjennomføringsevne, samhandling, IKT-utnyttelse og resultatorientert lederskap.
+
+1.  **Tidsbruk, rapportering og kontroll**
+
+Lov- og avtaleverk brukes i stor grad som virkemiddel for å oppnå ulike mål i offentlig sektor. Dette fører med seg krav om dokumentasjon av etterlevelse og økt kontroll.
+
+Rapportering og dokumentasjon bidrar til å dele kunnskap og gir et bedre grunnlag for politikkutforming og forbedringsarbeid i virksomhetene. Systematisk rapportering om tilstanden i for eksempel skolene, er viktig for å vurdere eventuelle tiltak for å bedre undervisningen. I sektorer med resultatbasert finansiering, som universitets- og høyskolesektoren og spesialisthelsetjenesten, er rapporteringen også grunnlag for finansiering.
+
+Rapportering og dokumentasjon går på bekostning av tid brukt til andre oppgaver. Kravene til rapportering og dokumentasjon må derfor baseres på en vurdering av nytte i forhold til kostnad. Utdanningssektoren er eksempel på et område med mye rapporterings- og dokumentasjonskrav. Ideas2evidence (2014) anbefaler å fjerne en del av kravene for å gi lærere og skoleledere mer tid til god skoleledelse og undervisning. Rapporten peker også på at lærere og skoleledere bruker ekstra tid på dokumentasjon og rapportering fordi det i stor grad benyttes datasystemer «som ikke snakker sammen».
+
+Arbeidet for å redusere unødig tidsbruk – tidstyver – er viktig, både for å forenkle innbyggernes og næringslivets kontakt og samhandling med det offentlige, og for å la offentlig ansatte bruke mer tid på kjerneoppgavene. I forbindelse med Regjeringens innsatsområde «En enklere hverdag for folk flest», er statlige virksomheter bedt om å melde inn tidstyver de opplever er forårsaket av andre, samt iverksette lokale prosesser for å effektivisere egen virksomhet. Difi har utviklet en dataløsning for rapporteringen, og fram til og med januar 2015 er det i overkant 1 200 innspill i denne. Mange av disse innspillene er sammenfallende, fordi de skyldes systemer og regelverk som mange av virksomhetene må forholde seg til. Databasen gjør det mulig å avdekke også regelverk som først og fremst har konsekvenser for eksterne brukere. Å rette opp i unødig tungvinte regler og systemer kan gi effektivitetsgevinster.
+
+Tidsbruksundersøkelser kan være et nyttig verktøy for å kartlegge hva medarbeiderne bruker tiden sin på og hvor mye tid som går med til de ulike oppgavene. Slik kunnskap bidrar til økt bevissthet om eventuelle tidstyver og til å bruke tiden mer effektivt. Avhengig av hvor omfattende problemet er, kan likevel det største potensialet til å bruke tiden mer effektivt være å løse oppgavene på en helt ny og bedre måte. Det er flere gode eksempler på at man ved en radikal endring av organiseringen av en verdikjede kan oppnå store gevinster i form av både redusert ressursbruk og bedre kvalitet på tjenesten for brukeren. De endringene som ble gjort ved Universitetssykehuset i Nordland er ett slikt eksempel, jf. nærmere omtale i boks 15.3. Metodikken, som omtales som LEAN (av engelsk: slank) eller «tjenestedesign» er benyttet med gode resultater også i flere andre virksomheter, bl.a. Utlendingsdirektoratet (UDI). Digitaliseringsprosessen i Lånekassen, med bl.a. selvbetjening og digital dialog, har halvert behandlingstiden på søknader, økt kundetilfredsheten og redusert driftskostnadene med om lag 20 pst.
+
+1.  **Ventetid for pasienter med lungekreft – LEAN organisering av offentlige tjenester**
+
+Ventetiden for lungekreftpasienter ved Universitetssykehuset Nord-Norge (UNN) er dramatisk redusert etter at pasientforløpet ble strømlinjeformet i den såkalte «lungepakken», ved hjelp av LEAN.
+
+- I 2009 ventet lungekreftpasienter i UNN i gjennomsnitt 64 dager, noen så lenge som 107 dager.
+
+- I 2012 ventet samme typer pasienter i gjennomsnitt 44 dager.
+
+Pasientforløpet for lungekreft er komplekst, med mange faktorer som skal spille sammen og krav til god kommunikasjon og koordinering ved sykehuset. Det er mange disipliner involvert i utredning og behandling av lungekreftpasienter (allmennlege, lungelege, onkolog, thoraxkirurg, radiolog og patolog).
+
+Den viktigste endringen som ble gjort for å redusere ventetiden, var å kutte fastlegene som mellomledd. Tidligere ble pasienter med mistanke om lungesykdom/svulst sendt fra fastlege til røntgen. Ved mistanke om sykdom ble resultatet sendt tilbake til fastlegen som så skulle henvise pasienten til CT. Etter omleggingen ringer røntgenlegen direkte til vakthavende lungelege i sykehuset, som bestiller CT. Andre elementer i lungepakken er bl.a. forbedret henvisningsskjema for fastlegene og standardiserte prosedyrer.
+
+I 2013 hadde 46 pst. av pasientene startet behandling innen 20 dager, mens nasjonalt krav er 80 pst. innen 20 dager. 71 pst. hadde startet behandling innen 30 dager, og for 29 pst. tok det mer enn 30 dager. Målet om behandling for flere innen 20 virkedager kan være mulig, men mangel på PET (positronemisjonstomografi – tredimensjonal bildediagnostikk) er nå en av de viktigste flaskehalsene.
+
+Sykehuset framhever at fagpersonalets eierskap til forbedringsarbeidet er nødvendig for å holde oppmerksomhet på å forkorte ventetidene får prioritet i en travel sykehushverdag. I arbeidet med å forkorte ventetidene er følgende grunnregler sentrale:
+
+1.  Vektlegge verdiskaping – *hva har verdi for pasientene?*
+
+<!-- -->
+
+1.  Identifiser verdikjeden – *verdistrømskartlegging*
+
+2.  Skap flyt i prosessene – *fjern de ikke-verdiskapende aktivitetene*
+
+3.  Innfør nye styringsprinsipper – *gjør de riktige tingene, på riktig tidspunkt og i riktig mengde*
+
+4.  Kontinuerlig forbedring – *se etter mulige små forbedringer, hele tiden*
+
+Utviklingen med mer rapportering og kontroll de senere årene, med flere rendyrkede statlige tilsynsorganer, har vært tilsiktet for å bedre kvaliteten av kontrollen.
+
+Ifølge Difi (2012b) er Riksrevisjonen det kontrollorganet som i størst grad har bidratt til dette. Ifølge Forvaltningsdatabasen økte antallet årsverk i Riksrevisjonen i løpet av tiårsperioden fram til 2010 med 107 årsverk, til 518.[^125] Forvaltningsrevisjonen er styrket, regnskapsrevisjonen har fått utvidet sitt oppgavetilfang og Riksrevisjonen har fått en mer aktiv mediestrategi. Riksrevisjonens rapporter behandles i Stortingets Kontroll- og konstitusjonskomité. Komitéen forholder seg i tillegg til henvendelser fra enkeltpersoner og ikke minst medieoppslag.
+
+Mediene har en viktig rolle som «vaktbikkje» for forvaltningen. Mediene bidrar til åpenhet om politiske beslutninger og forvaltningens arbeidsmåter, og er ombud for allmennheten. Medienes store interesse for offentlig sektors tjenesteyting, for eksempel når det gjelder innholdet i omsorgstjenestene og den enkeltes rettigheter, er også en pådriver for mer rapportering og dokumentasjon. Dette berører særlig kommunene som tjenesteyter. Sammen med lav aksept for feil og forskjellsbehandling kan resultatet av denne utviklingen bli at man vegrer seg for å handle. Ressursene brukes i stedet på å sikre at man ikke kan anklages for å ha begått feil.
+
+Hvis man vil redusere den administrative byrden vesentlig, må både politikere, embetsverk og allmennheten erkjenne at det har en kostnad når man krever å få informasjon, eller stiller detaljerte krav til hvordan virksomhetene skal nå sine mål. Man må vurdere kostnadene (timeverk brukt for å oppfylle rapporteringsplikten) opp mot nytten av informasjonen. Det må også regelmessig gjennomgås om behovet for informasjonen fortsatt er tilstede, og det må unngås rapportering av informasjon som allerede er innhentet i en annen sammenheng.
+
+Et enkelt og helt ukontroversielt tiltak er klart språk, dvs. at offentlige skjema, brev og regelverk skal være enkle å forstå. Ved å forenkle budskapet og erstatte byråkratiske formuleringer og fagterminologi med et klart og enkelt språk reduseres behovet for tolkning og veiledning fra offentlige etater. American Veteran Benefit Administration reduserte antallet telefonhenvendelser med ca. 80 pst. som følge av ny og klarere formulering i et brev. Arbeidet med dette har allerede pågått en tid i den norske forvaltningen. For eksempel er antallet telefonhenvendelser til Lånekassen de siste ti årene redusert fra 1,5 millioner i året til rundt 500 000, bl.a. som følge av systematisk arbeid med klart språk. Etter at Vegdirektoratet forenklet budskapet i et brev om periodisk kjøretøykontroll som ble sendt ut til 800 000 personer årlig, ble antallet telefonhenvendelser om dette redusert med 40 pst. For tiden søker man særlig å rette oppmerksomheten mot å forenkle språket i lover og regler. Det er fortsatt et betydelig potensial for forenkling og effektivisering gjennom større bevissthet om å få fram budskapet i tekstene slik at mottakerne lettere forstår dette.
+
+1.  **Konkurranse som virkemiddel**
+
+Ny teknologi, mer kvalifisert arbeidskraft, bedre ledelse og bedre organisering av arbeidet er drivkrefter for produktivitetsutviklingen både i offentlig og privat sektor. Men offentlig sektor har ikke samme konkurransepress til omstillinger som private bedrifter.
+
+En offentlig virksomhet står normalt ikke overfor trussel om konkurrerende nyetableringer, og den blir ikke lagt ned selv om det er andre enheter som er mer effektive. Et sykehjem med dårligere kvalitet blir sjelden lagt ned så lenge det samlede behovet for plasser er stort nok.
+
+Manglende konkurransepress kan medføre at brukernes behov i liten grad blir bestemmende for utformingen av offentlig tjenester. I stedet kan andre mål som i større grad fremmer profesjonsinteresser bli tillagt vekt. Fremfor å effektivisere kan insentivene i slike virksomheter gå i retning av å lede en stor organisasjon med mange ansatte.
+
+På noen områder er det særlig vanskelig å bruke konkurranse som virkemiddel for økt effektivitet. Rene kollektive goder som forsvar og politi lar seg vanskelig omsette i et marked. Infrastruktur som strømnett, toglinjer og nettverk for elektronisk kommunikasjon kjennetegnes ved fallende enhetskostnader, som innebærer at kostnadene blir større ved å ha flere tilbydere. Privatisering av slik produksjon med begrenset konkurranse vil lett føre til at det oppstår private monopoler.
+
+Likevel er det elementer av konkurranse eller konkurranselignede mekanismer også i den offentlige tjenesteproduksjonen. Blant annet konkurrerer høyskoler og universiteter om studentene, og pasienter kan benytte seg av fritt sykehusvalg. På flere områder brukes også private tilbydere i samspill med offentlig tjenesteproduksjon, f.eks. innenfor barnehager, skole, helse- og omsorgstjenester. I det følgende drøftes muligheten for å bruke konkurranse som virkemiddel for offentlige tjenester.
+
+1.  **Fritt brukervalg**
+
+Fritt brukervalg innebærer at bruker (eller pårørende) innenfor gitte rammer kan velge hvem som skal være tjenesteyter. Det offentliges ansvar er å sette krav til tilbyderne og rettigheter for innbyggerne. Tjenestetilbyderne kan være (fristilte) offentlige virksomheter, private virksomheter og brukerorganisasjoner. Den enkelte tjenesten har en beregnet kostnad, og de økonomiske ressursene følger brukeren.
+
+Friere brukervalg har hittil i all hovedsak gått ut på at brukere får en valgmulighet om en bestemt tjeneste skal utføres av kommunale eller et begrenset antall private leverandører. Friere brukervalg kan imidlertid prinsipielt også innebære at brukere får større innflytelse når det gjelder hvilken person som skal yte tjenestene, hvilke tjenester som hjelpen skal inneholde eller hvordan og når hjelpen skal ytes.
+
+Fritt brukervalg innebærer at makt flyttes fra produsent til bruker. Virksomhetene vil ha motivasjon til å unngå å bli den som brukeren velger bort. Samtidig er det ikke nødvendigvis slik at fordelene ved økt konkurranse bare tilfaller de som selv aktivt velger et alternativ. Det er heller ikke alltid nødvendig at svært mange må velge alternativer for at effektiviseringsgevinstene kan bli betydelige. For eksempel vil muligheten for at noen pasienter velger bort et sykehus hvis det ikke leverer gode nok tjenester, i seg selv være nok til å sette i gang effektiviseringsarbeid som kommer alle til gode. På denne måten kan fritt brukervalg føre til en utvikling mot større mangfold og nytenkning i offentlig sektor.
+
+En viktig forutsetning for å få de ønskede effektene av fritt brukervalg er at den enkelte brukerens preferanser sammenfaller med samfunnets ønsker. Det er ikke nødvendigvis tilfellet. For eksempel kan elever ha en oppfatning om at det er enklere å få gode karakterer på enkelte videregående skoler enn på andre. Tilsvarende kan enkelte pasienter foretrekke leger som stiller lave krav til å skrive ut medisin. Det kan også være eksterne effekter mellom brukere som den enkelte ikke tar hensyn til, f.eks. knyttet til at det er en fordel å gå på skole sammen med flinke elever.
+
+Hvis fritt brukervalg fører til at private tilbydere overtar de enkleste brukergruppene, de som det koster minst å betjene, vil gjennomsnittskostnaden for offentlige tilbydere øke. Dette kalles ofte også «fløteskumming». Dette bør det tas hensyn til når det offentlige kjøper tjenester fra private tilbydere. Sammenligninger av kostnader mellom private og offentlige tjenestetilbydere blir vanskelig når det er kostnadsforskjeller som har sammenheng med slike forhold.
+
+Andre viktige forutsetninger for at fritt brukervalg skal gi de ønskede gevinstene, er for det første at det må det være et visst mangfold av kvalifiserte leverandører. For kommunale tjenester kan dette være vanskelig å oppfylle i små kommuner. Å øke kommunestørrelsen, eller å innføre fritt brukervalg på tvers av kommunegrensene, kan være en måte å gjøre markedene større på. En side ved dette kan være at tilhørigheten til egen kommune svekkes. For at brukervalget skal være reelt, kan det også være nødvendig med en viss overkapasitet eller stor grad av fleksibilitet hos tilbyderne. Det kan være kostbart.
+
+For det andre må brukerne være informerte og aktivt søke informasjon. Ikke alle har samme kapasitet til å søke informasjon og ta stilling til hva som passer dem best. Det offentlige kan bidra ved å gjøre det enklere å finne relevant informasjon. Innenfor spesialisthelsetjenesten blir for eksempel informasjon om ventetider for ulike behandlinger ved forskjellige sykehus publisert på nett, og det samme gjelder en del kvalitetsindikatorer. Basert på denne informasjonen og egne preferanser kan pasientene velge hvilket sykehus de ønsker å bli behandlet ved.
+
+Helsedirektoratet har etablert nettsiden Helsenorge.no som tilbyr kvalitetssikret og lett tilgjengelig informasjon om helse, sykdom, behandling og rettigheter. Her offentliggjøres også informasjon om de enkelte behandlingsstedenes resultater når det gjelder bl.a. ventetid for behandling og overlevelse ved ulike sykdommer og behandlinger. Dette er nyttig informasjon for den som skal benytte seg av fritt sykehusvalg. Det er også under etablering et nasjonalt helseatlas for å belyse og analysere forbruk og variasjon av helsetjenester. Tjenesten, som foreløpig er lansert som en pilotversjon, er nærmere beskrevet i avsnitt 15.3.3.
+
+Evaluering av fritt brukervalg
+
+På en rekke områder er det innført stykkprisfinansiering av tjenester, gjerne kombinert med klarere individuelle rettigheter til de offentlige ytelsene. Rettighetene gjelder ikke bare tilgang til tjenesten men også rett til å velge mellom ulike tjenesteprodusenter – fritt brukervalg. Brukernes rett til å velge tjenesteprodusent innebærer at det etableres et kvasimarked («nesten-marked») som en erstatning for en produsentstyrt desentralisering. Et argument for en slik innretning er at virksomhetene blir nødt til å konkurrere om brukere, noe som kan gi bedre kapasitetsutnyttelse, økt kostnadseffektivitet og bedre kvalitet på tjenestene.
+
+Le Grand og Bartlett (1993) setter opp en del forutsetninger for at et kvasimarked skal kunne fungere godt. De peker på behovet av en markedsstruktur som (i) er basert på konkurranse og priser, (ii) har korrekt og komplett informasjon, (iii) med begrensede transaksjonskostnader, (iv) en balansert motivasjonskultur, men (v) uten negative effekter i form av at bare de mest lønnsomme kundene prioriteres. Hartman (2011) mener at disse kriteriene tilnærmet aldri vil kunne oppfylles fullt ut, slik at det relevante er i hvor stor grad de kan oppfylles og hva som evt. kan gjøres for å øke oppfyllelsen.
+
+Bjorvatn og Ma (2011) dokumenterer at pasientmobiliteten har økt etter innføringen av fritt sykehusvalg. De skriver at det er klare sosiale forskjeller i bruken av fritt sykehusvalg, og understreker myndighetenes ansvar for å sikre at alle grupper er klar over sine rettigheter.
+
+Fritt brukervalg begrunnes ofte med å ta hensyn til brukernes individuelle preferanser. Ifølge Fürst og Høverstad (2013) tyder både forskningslitteratur og deres intervjuer på at brukerne legger mer vekt på kontinuitet og fleksibilitet i tjenesteytingen enn på muligheten til å velge tjenesteleverandør.
+
+Sørensen og Ludvigsen (2003) viser til at Stortinget har lovbestemt rettigheter til en rekke tjenester, og at det er besluttet sentralt at mange av disse tjenestene skal være stykkprisfinansiert. Nesten alle de aktuelle tjenestene er imidlertid kommunenes ansvar. Forfatterne diskuterer hvilke styringsutfordringer dette reiser. Et sentralt spørsmål er om det er staten som bør sørge for at «pengene følger brukeren» over hele landet, eller om dette bør være opp til den enkelte kommune. De viser til at begrunnelsen for å gi kommunene ansvar for offentlig tjenesteyting er at det gir effektivitets- og demokratigevinster. Basert på dette bør kommunene selv bestemme hvilke brukervalgsordninger innbyggerne skal ha, og hvilket finansieringssystem som skal benyttes overfor tjenesteprodusenter og/eller brukere. Gevinstene ved stykkprisfinansiering og fritt brukervalg er størst i de befolkningstette områdene. Forfatterne mener imidlertid at dette ikke er hovedforklaringen på at ikke flere kommuner har innført stykkprisfinansiering og fritt brukervalg. De mener dette kan forklares med dagens finansiering av kommunene, kommunestruktur og at offentlig ansatte (som ofte er motstandere av brukervalg) har en sterk posisjon i mange kommunestyrer.
+
+Staten har økonomi til å møte uventede kostnadsøkninger, og den kan sikre fritt brukervalg på tvers av kommunegrensene. Et statlig ansvar reiser imidlertid også to alvorlige styringsproblemer. For det første må det på plass et system som ivaretar de som har ekstra behov i barnehager, skoler og omsorgsinstitusjoner. For det andre innebærer stordriftsfordeler i tjenesteproduksjonen at det i mindre tett befolkede områder kan være nødvendig å kompensere for smådriftsulemper. Forfatternes konklusjon er derfor at hvis pengene skal følge brukeren, og brukerne gis valgfrihet, kan det også argumenteres for at staten tar hele ansvaret for tjenesteytingen.
+
+1.  **Konkurranseutsetting av tjenester**
+
+Konkurranseutsetting innebærer at virksomheter konkurrerer om å levere tjenester til befolkningen på vegne av det offentlige. Virksomhetene kan være både private og offentlige. Det offentlige bestemmer vilkårene for konkurransen og finansierer tjenestene. Både private og offentlige tilbydere kan vinne disse anbudsrundene. Konkurranseutsetting innebærer således ikke privatisering av finansieringen av tjenesten, av ansvaret for hvordan tjenesten skal defineres eller av hvem som skal få glede av den. Det vil fortsatt være eieren (f.eks. kommunen) som er ansvarlig for at virksomheten følger gjeldende lovverk.
+
+Potensielle fordeler med konkurranseutsetting er kostnadsreduksjoner og økt oppmerksomhet om kjerneoppgaver, økt fleksibilitet, bedre tjenestekvalitet og tilgang til spisskompetanse. Negative konsekvenser kan oppstå hvis virksomheten konkurranseutsetter kjerneoppgaver, inngår dårlige kontrakter, overser personalspørsmål eller mister kontroll over leverandøren. Sistnevnte kan være særlig problematisk hvis virksomheten i løpet av prosessen har mistet kompetanse og blir for avhengig av ekstern leverandør.
+
+Konkurranseutsetting er ofte kombinert med begrensinger på muligheten til ekstraordinær avkastning når det offentlige finansierer. Det har sammenheng med ønsket om at offentlige tilskudd og brukerbetaling skal gå til gode tjenester fremfor ekstraordinær avkastning til eierne. Ekstraordinær avkastning kan oppstå som følge av «fløteskumming», press på kvaliteten, høy brukerbetaling eller markedsbetingelsene. Eksempler på regulering av avkastning er maksimalpriser i barnehager og utbytteforbud for utdanningstjenester som mottar offentlige tilskudd. En ulempe ved å dempe avkastningsmulighetene for eierne er at det kan redusere motivasjonen til utvikling og innovasjon.
+
+Det har vært bekymring for at konkurranseutsetting fører til lavere kvalitet, spesielt på «mykere tjenester» som omsorgstjenester. Dette problemet knytter seg til at kvaliteten kan være vanskelig å måle, og at oppdragsgiver ikke kjenner atferden til tilbyder. Dette gjør at kvalitet ikke kan kontraktfestes, eller i alle fall vanskelig kan observeres og verifiseres, noe som gir tjenesteyter insentiv til å senke kvalitet, siden kvalitet koster. Det kan ikke fastslås generelt om denne negative effekten er sterkere enn den positive som følge av økt konkurranse om å betjene markedet.
+
+Avhengig av organisering, kan konkurranseutsetting svekke det politiske ansvaret for tjenestene. Konkurranseutsetting vil også i en del tilfeller innebære en oppdeling av tjenestene, som kan gjøre samarbeid mellom ulike offentlige sektorer vanskelig og gjøre det krevende å se tjenester i sammenheng.
+
+Anbudskonkurranser innebærer at kommunen må bruke ressurser til gjennomføring av anbudskonkurranser og oppfølging av avtaler med private leverandører. Hensiktsmessige rutiner for samhandling med og oppfølging av leverandørene kan begrense disse kostnadene. Samtidig kan arbeidet med slike anbudskonkurranser gi kommunene bedre kunnskap om kostnader og kostnadsdrivere i egen tjenesteproduksjon.
+
+Evaluering av konkurranseutsetting av tjenester
+
+Konkurranseutsetting kan gi store gevinster, men det er stor variasjon i resultatene. Domberger og Jensen (1997) observerer en bedret kostnadseffektivitet på 10 – 30 pst. som følge av konkurranseutsetting. Virkningene for kvaliteten er vanskeligere å anslå. Domberger og Jensen påpeker at mange offentlige virksomheter ikke har utformet formelle kravspesifikasjoner for tjenestene før det blir aktuelt å konkurranseutsette tjeneste. Gjennom å utarbeide kravspesifikasjoner kan det derfor skje en bevisstgjøring i virksomheten av hva tjenesten kvalitetsmessig bør inneholde og om den kan frembringes mer effektivt. Dette kan innebære at det skjer produktivitetsforbedringer også uten at tjenesten faktisk konkurranseutsettes. Det at man ikke tidligere hadde denne kunnskapen innebærer også at det blir vanskeligere å identifisere hva den faktiske virkningen av konkurranseutsettingen er mht. kvaliteten på tjenesten eller kostnadene ved å frembringe den.
+
+Domberger og Jensen drøfter også andre virkninger av konkurranseutsetting. Dersom det er slik at kostnadsbesparelsen ved konkurranseutsetting følger av at privat ansatte mottar lavere lønn enn offentlig ansatte, er dette ikke en effektivitetsgevinst, men en fordelingsvirkning. Domberger og Jensen viser til at det i litteraturen ikke er fastslått noen entydig virkning av konkurranseutsetting på lønn og arbeidsbetingelser. Konkurranseutsetting kan føre til overtallighet og oppsigelser, men det er ifølge Domberger og Jensen ikke noen systematiske indikasjoner på at konkurranseutsetting har ført til økt langtidsledighet. Det er heller ikke noe som tyder på at konkurranseutsetting fører til ansvarspulverisering, dvs. at det politiske ansvaret blir svekket dersom tjenestene konkurranseutsettes. Tvert imot mener forfatterne at klarere definerte standarder og oppfølgingssystemer kan ha bidratt til å styrke det politiske ansvaret for utformingen av tjenestene.
+
+Konkurranseutsetting i velferdstjenestene (skole, eldreomsorg, barnehage osv.) brukes i nordiske land som supplement til offentlige monopoltjenester. Hartman (2011) har vurdert effektene av konkurranseutsetting innen seks sentrale velferdsområder i Sverige. Konkurranseutsetting av velferdstjenester er klart vanligere i Sverige enn i Norge. Likevel er hovedkonklusjonen at kunnskapsgrunnlaget er begrenset. Forskerne mener derfor det er for tidlig å si noe generelt om gevinster ved økt konkurranse. Også Gautun m.fl. (2013) mener gjennomgang av forskningslitteraturen viser at det verken i Norge, Sverige eller Danmark kan trekkes noen entydige konklusjoner om kvaliteten er best i kommunale, private kommersielle eller ideelle organisasjoner. De viser også til vesentlige metodiske problemer. Forfatterne peker på at noen studier viser bedre kvalitet i de private kommersielle virksomhetene, mens andre viser dårligere kvalitet. Gjennomgående er det små forskjeller. Til tross for dette kan man ikke utelukke at tilstedeværelsen av flere typer aktører kan virke positivt for innovasjon og nytenking både som en virkning av konkurransen, men også som resultat av at det legger til rette for kunnskapsoverføring mellom sektorer og virksomheter. Hagenutvalget (jf. 15.5.4) peker bl.a. på slik læring som viktig for å fremme innovasjon i omsorgssektoren. Effektivisering av tjenesteproduksjonen ved bruk av metoder som LEAN eller tjenestedesign (se boks 15.2) er eksempler på at metodikk hentet fra en annen sektor har gitt produktivitetsgevinster i offentlige virksomheter.
+
+Hefetz og Warner (2011) har sett nærmere på hvilke betingelser som må være tilstede for at konkurranseutsetting skal gi de ønskede gevinstene. I utgangspunktet er valget mellom intern produksjon eller å kjøpe tjenesten i et marked en grunnleggende problemstilling i alle virksomheter. Coase (1937) begrunnet eksistensen av bedrifter med transaksjonskostnader; utarbeidelse og oppfølging av kontrakter krever ressurser, og valget mellom intern produksjon eller konkurranseutsetting blir en avveining mellom hvor mye billigere markedet kan frembringe tjenesten og transaksjonskostnadene forbundet med konkurranseutsettingen (kontrahering og oppfølging av kontrakten). Jo sterkere konkurransen i markedet er, jo bedre pris kan man oppnå. Svak konkurranse i en del lokale markeder kan begrense relevansen av konkurranseutsetting som produktivitetsfremmende virkemiddel. Ved slike situasjoner kan interkommunalt samarbeid være et alternativ til konkurranseutsetting. Et annet viktig poeng som trekkes fram av Hefetz og Warner er å sikre at konkurransen må være reell. Det kan være vanskelig å sikre produktivitetsgevinster dersom en erstatter et offentlig monopol med et privat monopol. Dette er særlig relevant for tjenester som forutsetter et stort innslag av spesialisert kapital.
+
+Sørensen m.fl. (2007) viser til at ikke alle kommuner legger tilstrekkelig arbeid i kravspesifikasjonen før konkurranseutsetting. Som belegg for denne påstanden referer de til en undersøkelse fra NHO der bare en tredel av kommunene oppgir at de har fastsatt kvalitetskrav til tjenestene som er konkurranseutsatt.
+
+Tjenester som er kjennetegnet ved høyt innslag av spesialisert kapital, der det er vanskelig å spesifisere tjenestens innhold og kvalitet i kontrakten og der det er liten konkurranse, egner seg i mindre grad for konkurranseutsetting. Hefetz og Warner peker imidlertid på at dette kan stille seg annerledes for veldedige organisasjoner. Veldedige aktører har riktignok svakere insentiver til innovasjon enn kommersielle aktører, men insentivene til kvalitet er sterkere. Dermed kan problemene med å overvåke at leverandørene overholder kvalitetskravene bli mindre fremtredende.
+
+1.  **Læring gjennom sammenligning av ressursbruk**
+
+Man kan også stimulere til økt effektivitet mellom offentlige aktører ved å sammenligne ressursbruk ved produksjon av tjenester. Sammenligning kan gjøres både av samme typer tjenester eller tjenesteegenskaper (f.eks. sammenligne saksbehandlingstid og kundetilfredshet i Lånekassen og Husbanken). Gjennom bruk av sammenlignbare data (benchmarking) og offentlighet om resultatene kan det skapes en bevissthet om hvem som oppnår best resultater og hvor mye ressurser som anvendes. Slike data kan også brukes til såkalte dataomhyllingsanalyser (DEA), jf. omtale i avsnitt 15.6.1. Dette krever at det er et visst antall enheter som kan sammenlignes. En parallell er sammenligning mellom kommuner.
+
+Her er KOSTRA-databasen et nyttig hjelpemiddel. I tillegg kan sammenlignbare data kombineres med fritt brukervalg og innsatsstyrt finansiering for å skape et ytterligere press i retning av en dynamikk mellom offentlige virksomheter.
+
+Figur 15.5 viser store ulikheter mellom de ulike sykehusene i antall liggedøgn for hoftebruddspasienter. Det er svært dyrt å ha pasienter liggende på sykehus. Dersom antall liggedøgn på sykehus kan reduseres uten at det går ut over kvaliteten, vil dette være interessant informasjon for beslutningstakerne og brukerne.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Gjennomsnittlig liggetid for hoftebruddspasienter. 2010 – 2011. Antall dager
+
+Riksrevisjonen.
+
+Sannsynligheten for at en pasient overlever en operasjon kan være ett kvalitetsmål for sykehus, og også en mulig indikator for sammenligning av effektivitet og kvalitet i sykehus mellom land. Figur 15.6 viser dødelighet ved ulike sykehus i Norden. De sorte punktene/linjene indikerer sannsynligheten ved det enkelte sykehuset for at en pasient dør innen 30 dager etter siste innleggelse (uavhengig av årsak til innleggelse), og de loddrette strekene viser konfidensintervallene. Norge har lav dødelighet målt på denne måten sammenlignet med de andre nordiske landene, men det er store variasjoner mellom de ulike sykehusene.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Risikojusterte kvalitetsmål, sykehussnitt med 99 prosent konfidensintervall: Dødelighet innen 30 dager etter siste innleggelse
+
+Kittelsen (2014).
+
+Ved å fremme læring på tvers av sykehusene slik at sykehusene lærer av de beste, kan mange flere pasienter få raskere og bedre behandling. For å synliggjøre ubegrunnet variasjon trengs gode data, og Helse Nord og Helse Vest har derfor fått i oppdrag i samarbeid med Helsedirektoratet å utvikle en nasjonal atlastjeneste som viser hvordan forbruk av helsetjenester er fordelt. Helseatlaset er et verktøy for å avdekke ubegrunnet variasjon i helsetjenester og til å sikre likeverdige helsetjenester i hele landet. Kunnskap om faktisk fordeling av helsetjenester i befolkningen er viktig av hensyn til både likeverdig tilbud til hele befolkningen, kvalitetsforbedringer, og for prioritering og planlegging med henblikk på effektiv ressursutnyttelse. En pilotversjon av Helseatlaset er nylig lansert. Offentlighet om slik informasjon vil forsterke presset for forbedring utover det man ville hatt hvis informasjonen kun var kjent internt i sektoren.
+
+Flere analyser tyder på at konkurransemekanismen som introduseres gjennom benchmarking eller målestokk-konkurranse kan fungere. Spesielt kombinert med at informasjonen tilflyter brukerne, og at de har anledning til å velge basert på denne informasjonen (DFØ (2011)). Annonsekampanjene skolene betaler for tyder på at skolene legger en god del vekt på å konkurrere om elevene. I grunnskolen er det i en del kommuner lagt stor vekt på åpenhet om resultater, f.eks. i Oslo. Her er imidlertid mulighetene til å søke andre offentlige skoler små, ettersom alle har rett til å gå på nærskolen, og det er lite ledig kapasitet. Åpenhet om resultater kan likevel stimulere skolene til å lære av de beste, og det er grunn til å tro at skolene anstrenger seg betydelig for å få en god rangering. En avgjørende forutsetning for at dette faktisk bidrar til å øke kvaliteten i undervisningen er at resultatmålingene lykkes i å måle det man ønsker å måle (jf. også omtalen av effektivitet i utdanningssystemet i kapittel 17), og at det ikke skaper målforskyving og uheldige adferdsvirkninger i tjenesteproduksjonen.
+
+I politianalysen (NOU 2013: 9) ble det dokumentert et betydelig potensial for bedre ressursbruk i politiet. I analysen pekes det på at det er stor variasjon i resultatene som oppnås internt i politiet, både mellom politidistriktene og innad i hvert politidistrikt. Noen av forskjellene kan forklares gjennom ulike forutsetninger, men mange har ingen ytre årsaksfaktorer og kan kun forklares med varierende evne til å levere gode resultater. De minste tjenestestedene har i gjennomsnitt lavere oppklaringsprosent og lengre saksbehandlingstid enn de største. Det er 10 til 20 pst. høyere oppklaringsprosent for tjenestesteder med mer enn ti årsverk, sammenlignet med de minste tjenestestedene. For de største stedene er oppklaringsprosenten lavere, primært på grunn av store mengder vinningskriminalitet på offentlig sted, som generelt har lav grad av oppklaring. Det er et viktig, men krevende mål å legge til rette for at hver enhet ikke bare strekker seg mot den som er best i dag, men i tillegg søker stadige forbedringer utover det som gjøres nå. Denne søken etter «neste praksis», ikke bare «beste praksis», er en helt sentral del av produktivitetsutviklingen i privat sektor.
+
+Direktoratet for økonomistyring (DFØ) gjennomførte i 2011 en undersøkelse av bruk av informasjon om produktivitet i styringen av statlige virksomheter (DFØ (2011)). Et flertall av de statlige virksomhetene som ble undersøkt, brukte informasjon om produktivitet i sin styring. Det er imidlertid også en god del som ikke bruker slik informasjon eller finner at den er lite viktig for styringen. Mange departementer etterspør slik informasjon fra underliggende virksomheter og etater, men ikke alle. Informasjonen om produktivitet ble særlig brukt til styring av ressursbruk, fastsetting av mål, sammenligning over tid, justering av kursen ved avvik og langsiktig planlegging. DFØ peker på at selv om mange virksomheter gjorde seg nytte av slike data, er det betydelig rom for videreutvikling og systematisering. Ifølge rapporten etterlyste intervjuobjektene tiltak som tilrettelegger for utveksling av erfaringer mellom statlige virksomheter.
+
+Det ser ikke ut til at StatRes benyttes som styringsinformasjon av virksomhetene selv eller sektormyndighetene. Dette betyr ikke nødvendigvis at de ikke er opptatt av å sammenligne seg med andre for å lære og forbedre seg, men at de heller baserer seg på mer detaljert og oppdatert informasjon som frambringes innenfor sektoren. En del av dette publiseres også offentlig, bl.a. innen helsesektoren.
+
+Tjenester utført i kommunene er ofte enklere å sammenligne, jf. omtale i kapittel 16. Også i denne sektoren er imidlertid arbeidet med å finne gode kvalitetsindikatorer krevende.
+
+Arbeidet med utvikling av statistikk og analyser av effektivitet i offentlig sektor har kommet lenger i noen sektorer enn i andre. Det skyldes i stor grad egenskapene til tjenestene. Det er for eksempel lettere med målinger i tekniske tjenester enn i omsorg.
+
+I rapporten Value for Money Norway (2013) anbefaler OECD å gjennomføre systematiske områdegjennomganger, bl.a. for å stimulere offentlige virksomheter til å analysere egen virksomhet, lære av hverandre, forbedre kvaliteten og effektivisere virksomheten. Det bør ifølge rapporten foretas årlige sammenlignende undersøkelser av utvalgte sektorer.
+
+1.  **Innsatsstyrt finansiering**
+
+Innsatsstyrt finansiering, eller «pengene følger brukeren» innebærer at en virksomhets finansiering helt eller delvis er basert på hvor mye den produserer. Innsatsstyrt finansiering gir insentiver til å øke kapasiteten, men kan også gi insentiver til svekket kvalitet dersom det er vanskelig å måle og sette krav til kvaliteten. I staten er det først og fremst helsetjenester og utdanning og forskning som har innsatsstyrt finansiering. Hvis brukergruppen er klart avgrenset, slik den er i grunnskolen og i ganske stor grad i videregående skole, vil økt produksjon hos noen i stor grad innebære redusert produksjon hos andre. Det gir kontroll på samlet ressursinnsats, men det kan likevel være vanskelig å tilpasse ressursbruken til endringer i produksjonen. Eksempelvis kan kostnader per bruker bli svært høye i de tilbudene få velger. Kunnskapsdepartementet stiller derfor nå krav om at universitet og høyskoler avvikler studieprogrammer med færre enn 20 påmeldte.
+
+Et eksempel på innsatsstyrt finansiering er systemet som ble innført for somatiske sykehus i 1997. Finansieringsordningen innebærer at sykehusene får refundert deler av utgiftene til behandling av pasienter basert på et system med diagnoserelaterte grupper (DRG). Innsatsstyrt finansiering betyr at sykehusenes tilgang til finansiering henger sammen med hvor mange pasienter som behandles. Ordningen medfører at det for de fleste sykehus vil være en sammenheng mellom aktiviteter/resultater og inntekter, og gir dermed insentiv til å gi god pasientbehandling og til å øke produktiviteten. På 2000-tallet var det flere endringer i satsen for innsatsstyrt finansiering (det vil si den variable, eller aktivitetsavhengige, delen av finansieringen). I en periode ble denne økt til 60 pst., noe som førte til en kraftig vekst i antallet behandlinger. Samtidig medførte dette økte samlede kostnader. Satsen for innsatsstyrt finansiering er senere justert ned til dagens 40 pst.
+
+1.  **Offentlige anskaffelser og utnytting av synergier og stordriftsfordeler**
+
+    1.  **Offentlige innkjøp**
+
+Offentlig forvaltning foretar årlig innkjøp for over 300 mrd. kroner – et beløp som tilsvarer om lag 15 pst. av BNP for Fastlands-Norge. Statsforvaltningen og kommuneforvaltningen står for hhv. 55 og 45 pst. av dette. De statlige helseforetakene, universiteter og høgskoler, Forsvaret, Statens vegvesen og Jernbaneverket er blant virksomhetene med de største innkjøpene. I tillegg kommer innkjøp fra statlig, kommunal og fylkeskommunal forretningsdrift på nesten 90 mrd. kroner. Anskaffelsesprosessene legger beslag på betydelige ressurser i virksomhetene. Det er derfor et potensial for produktivitetsforbedring ved å effektivisere anskaffelsesprosessen. Gjort på riktig måte kan anskaffelsene være en kilde til å utnytte kunnskap og kompetanse i privat sektor til innovasjon og effektivisering i offentlig sektor.
+
+Effektivisering av anskaffelsesregelverket
+
+Regelverket om offentlige anskaffelser har som formål å fremme økt verdiskaping i samfunnet ved å sikre at offentlige anskaffelser er basert på forretningsmessighet og likebehandling. Regelverket skal også bidra til at det offentlige opptrer med stor integritet, slik at allmennheten har tillit til offentlige anskaffelser skjer på en samfunnstjenlig måte. På EU/EØS-nivå er formålet med anskaffelsesreglene å bidra til realiseringen av et felles indre marked.
+
+Dagens anskaffelsesregelverk er en kombinasjon av EU/EØS-rett og nasjonal rett. I tillegg til bestemmelsene som følger av EU/EØS-retten, har man i Norge valgt å innføre nasjonale regler som går lenger enn det Norge er forpliktet til. Det er et grunnleggende krav at offentlige anskaffelser skal være gjenstand for konkurranse. For anskaffelser over 100 000 kroner skal det innhentes tilbud fra minst tre leverandører. Kravet til konkurranse skjerpes ved større anskaffelser. Anskaffelser over 500 000 kroner skal kunngjøres i Doffin, som er den nasjonale databasen for anskaffelser. Oppdragsgiver skal sikre forutberegnelighet, gjennomsiktighet og etterprøvbarhet gjennom anskaffelsesprosessen. Det er altså opp til oppdragsgiver å kunne dokumentere at en prosess gjennomføres i samsvar med regelverket.
+
+Regelverket stiller strenge krav til forberedelse, gjennomføring og avslutning av anskaffelsene, bl.a. med omfattende dokumentasjon, spesiell kunngjøring, frister, inngåelse av kontrakt ved avtaledokument og adgang til å klage til den som anskaffer og til Klagenemnda for offentlige anskaffelser (forkortet til KOFA), samt å angripe beslutninger ved å gå til domstolene. For eksempel skal ytelsene være spesifisert på bestemte måter, det er kvalifikasjonskrav til leverandørene og det skal settes opp tildelingskriterier for valg av anbud eller tilbud.
+
+Effektivisering av offentlige innkjøp
+
+Det offentlige er en stor innkjøper samlet sett, men innkjøpene foregår i stor grad desentralisert i den enkelte virksomhet. Det innebærer fare for et effektivitetstap i form av for høye faste kostnader og for lav kompetanse på innkjøp. Det kan derfor være stordriftsfordeler ved å samordne innkjøpene.
+
+I statlig sektor finnes i dag innkjøpssamarbeid innen flere bransjer/sektorer, men ingen felles statlig samordning av innkjøp på tvers av sektorer. I Sverige, Danmark og Finland finnes det statlige rammeavtalesentre, og erfaringene med disse er gode. Oslo Economics (2013) finner at det er stordriftsfordeler ved samordning av visse typer varer og tjenester. De statsfinansielle gevinstene knytter seg til bedre betingelser hos leverandører gjennom storkunderabatt, og til lavere transaksjonskostnader. Den samfunnsøkonomiske gevinsten er beregnet til mellom 2 og 7 mrd. kroner over 15 år.
+
+Det kan også være samfunnsøkonomiske kostnader forbundet med økt samordning. Det er særlig grunn til å være oppmerksom på muligheten for langsiktige negative virkninger for konkurransen i markedet som følge av økt offentlig kjøpermakt. Andre potensielle kostnader skyldes mindre fleksibilitet ved innkjøp av varer og tjenester, og utgifter ved opprettelse av et felles innkjøpssenter. Regjeringen sendte høsten 2013 på høring et forslag om å samordne statlige innkjøp. Konkret gikk forslaget ut på å opprette en samordningsenhet med ansvar for å inngå og forvalte rammeavtaler på vegne av statlige virksomheter. Høringsnotatet trakk opp tre alternative modeller: opprette et nytt forvaltningsorgan, opprette et nytt statlig heleid selskap eller legge oppgaven til et eksisterende forvaltningsorgan. Det er ikke fattet beslutning i saken.

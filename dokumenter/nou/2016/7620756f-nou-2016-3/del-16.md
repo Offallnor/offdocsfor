@@ -1,1410 +1,202 @@
-# NOU 2016: 3, del 16 av 20 (side 185–195)
+# NOU 2016: 3, del 16 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 185]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-det innføres konkrete tiltak, som kan gi både bruke­
-ren og byggherren i statlige byggeprosjekter insenti­
-ver til å bygge mest mulig kostnadseffektivt.
-Antall eldre vil etter hvert øke sterkt. Dersom
-institusjonsbasert omsorg skal stå for hovedtyngden
-av det økte omsorgsbehovet, vil utgiftene øke kraftig.
-Det må satses på ny teknologi og andre tiltak som
-gir større grupper av eldre muligheten for å fungere
-i egen bolig, se også drøftingen i kapittel 7.9.
-Kommisjonen mener at både prosessene knyttet
-til fjerning av tidstyver og til oppfølging av effektivi­
-tetskuttene er riktige og nødvendige tiltak for å
-bidra til økt effektivitet i offentlige sektor. Slike gene­
-relle tiltak kan imidlertid ikke erstatte mer struktu­
-relle endringer for å få bedre organisering av offent­
-lig forvaltning og tjenesteyting.
-
-7.5
-
-Offentlige institusjoner. Ledelse og
-handlingsrom
-
-7.5.1
-
-Ledelse av offentlige institusjoner
-
-Ledelse av statlige organer er krevende. I tillegg
-til mål og krav fra overordnede organer gjelder en
-lang rekke lover, regler og bestemmelser (Nes­
-heim 2015).
-En effektiv bruk av arbeidskraftressursene er
-avgjørende for produktivitet, både i offentlig og
-privat sektor. Det er flere rigiditeter i offentlige
-arbeidsmarkeder som vanskeliggjør effektiv res­
-sursbruk. Rigiditetene gjelder bl.a. ledelsens sty­
-ringsmuligheter når det gjelder lønn, disponering
-av arbeidskraften og organisering av arbeidet. I
-privat sektor vil ledelsen og organisasjonene
-jobbe sammen om høyest mulig produktivitet slik
-at jobbene forblir trygge og bedriftens lønnsevne
-bedres. I offentlig sektor er det andre insentiver
-som påvirker hvordan ansatte og ledelse jobber
-med effektivisering. Målbildet er ofte langt mer
-komplisert enn i privat sektor, og belønning for
-høy effektivitet blir vanskeligere.
-Lederne skal legge til rette for prosesser som
-tar i bruk medarbeidernes ressurser og utvikler
-og forsterker disse, men som også styrer bruken
-av ressursene. Tidligere Forvaltings- og adminis­
-trasjonsdepartementet, nå Kommunal- og moder­
-niseringsdepartementet, søker å rettlede og
-utvikle ledere i staten gjennom prinsipper fastsatt
-i en lederplattform fra 2008. Plattformen er sup­
-plert med en ny lederplakat fastsatt i 2014. Leder­
-plattformen legger, ifølge Colbjørnsen (2015),
-hovedvekt på ledelse gjennom tilrettelegging,
-mens den nye lederplakaten legger noe større
-vekt på «top-down» styring, med en tydeligere for­
-ankring i politiske vedtak, mål og strategier.
-
-185
-
-Kapittel 7
-
-Boks 7.2 Nytt lederlønnssystem
-i staten
-Statens lederlønnssystem ble etablert i 1991.
-Systemet var bl.a. ment å kople statlige lede­
-res resultater og lønn tettere sammen. Praksis
-til nå har vært at lønn til ledere har økt jevnt
-og trutt, uavhengig av resultater. I de nye ret­
-ningslinjene er det fremhevet at resultater og
-lønn skal ses bedre i sammenheng. Dette er
-ikke nytt, men en tydeliggjøring, slik at prak­
-sis forhåpentlig kan endres.
-Ifølge lederlønnssystemet/retningslinjene
-skal gjennomføring og resultater fra foregå­
-ende år vurderes før lønnen for kommende år
-vurderes. Vurderingen skal være faktabasert,
-etterprøvbar og dokumenteres skriftlig.
-Det skal årlig stilles krav til stillingen og
-resultater. Kravene omhandler lederens
-bidrag til virksomhetens måloppnåelse (både
-på kort og lang sikt). Grunnlaget finnes bl.a. i
-tildelingsbrevets mål, virksomhetsplan, kra­
-vene i lederplakaten mv. Det er med andre ord
-også krav til utvikling av ledelse, organisasjon
-og av lederen selv. Disse kravene nedfelles i et
-vedlegg til kontrakten.
-Vedlegget til kontrakten benyttes i en for­
-beredt samtale om oppnådde resultater. Sam­
-talen er et ledelsesverktøy og gir mulighet til å
-diskutere utfordringer, handlingsrom, sukses­
-ser og utviklingspotensial. Resultatet av samta­
-len dokumenteres og danner grunnlaget for
-lønnsjusteringen. Lønnen kan justeres opp
-hvis oppnådde resultater står i henhold til ned­
-felte krav, men må holdes innenfor intervallets
-øvre grense.
-Colbjørnsen mener Hovedavtalen i staten og
-tilsvarende avtaler for sektorselskap og helsefore­
-tak i stor grad innsnevrer handlingsrommet for
-hvordan lederskap kan utøves. 84 pst. av arbeids­
-takerne i statlig sektor er fagorganisert. Med unn­
-tak av de 300 lederne som er omfattet av leder­
-lønnssystemet, se boks 7.2, får alle medarbeidere i
-statsforvaltningen fastlagt sin lønn gjennom tariff­
-avtale. Avtalene bygger på at partene er likever­
-dige, og de ansatte har forhandlingsrett i alle
-spørsmål som medfører varige endringer i organi­
-sasjonskartet. Dersom man ikke blir enige, går
-tvisten først til megling og ved fortsatt uenighet til
-en partssammensatt nemnd. Ledelsens mulighe­
-ter til å ha det avgjørende ordet er dermed sterkt
-beskåret.
-
-[Side 186]
-
-186
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Colbjørnsen oppsummerer virkningene slik:
-«Statens konsensusmodell er inspirert av avta­
-leverket i privat sektor. Private virksomheter
-skiller seg imidlertid fra staten ved at de som
-oftest er eksponert for konkurranse. Trusselen
-om svekket konkurransekraft og tapte arbeids­
-plasser disiplinerer partene fra å presse sine
-særinteresser for langt.2 Statsforvaltningen er
-skjermet fra denne mekanismen, og er mer sår­
-bar for at konsensusnormen kan gjøre det legi­
-timt å blokkere omstillinger som man ikke ser
-viktigheten av for egen del.»
-Og videre:
-«Partssamarbeidet i staten definerer ledelse
-som et samarbeidsprosjekt der ledere og tillits­
-valgte skal møtes som likeverdige parter.
-Arbeidsgivers styringsrett er lite tematisert.
-Hovedavtalen legger i stedet til grunn at kon­
-flikter skal forebygges og løses innen rammen
-av en støttende og involverende lederstil, med
-vekt på å legge til rette for kreative læringsmil­
-jøer og reell medbestemmelse. En slik lederstil
-kan stimulere til fortløpende forbedringer i det
-daglige arbeidet. Den er neppe like velegnet til
-å gi ledere den styringsautoriteten som de tren­
-ger til å gjennomføre omstillinger og innovasjo­
-ner som møter sterk motstand fra tillitsvalgte
-og andre særinteresser.»
-I industrien og deler av privat næringsliv for øvrig,
-henger ofte samarbeidsklima og omstillingsvilje
-sammen med at arbeidstakerne er organisert i få
-og brede organisasjoner. I store deler av offentlig
-virksomhet er det mer oppsplittede relasjoner,
-fordi medarbeiderne er organisert i mange smale
-og spesialiserte organisasjoner med sterke profe­
-sjonsinteresser. Dette gjelder særlig i spesialist­
-helsetjenesten, men også innenfor både justis- og
-universitets og høyskolesektorene er det flere og
-sterke organisasjoner. For organisasjonene (og
-dels også ledelsen) vil det lett kunne bli et spill om
-å få flere ressurser, framfor å gjennomføre tiltak
-for å øke effektiviteten. Ledelsen er ofte pålagt en
-rekke mål utover å sørge for effektiv drift, og
-handlingsrommet for effektivitetsforbedringer er i
-mange tilfeller begrenset av politiske hensyn.
-Svake institusjoner kan da hindre en flytting av
-ressurser fra dårlige til gode miljøer.
-2
-
-Tidligere leder av Fellesforbundet i LO, Kjell Bjørndalen,
-sa det en gang slik: «Vi forhandler ikke medlemmene våre
-ut på gata».
-
-Boks 7.3 Tjenestemannslovutvalget
-Tjenestemannslovutvalget, ledet av advokat
-Ingeborg Moen Borgerud, la fram sin enstem­
-mige innstilling for Kommunal- og modernise­
-ringsdepartementet 18. desember 2015. I
-løpet av våren 2016 vil utredningen være på
-bred høring.
-Utvalget har vurdert hvilke endringer som
-bør gjøres i tjenestemannsloven for å støtte
-opp under de statsansattes rolle i en moderne
-forvaltning. Tjenestemannsloven omfatter
-ikke embetsmenn, og de ansatte ved universi­
-teter og høyskoler er også underlagt en egen
-lov.
-Utvalget foreslår å stramme inn adgangen
-til midlertidige ansettelser, forenkling av
-ansettelsesprosessen og i reglene omkring
-oppsigelser. De ansatte i staten skal likevel
-fortsatt ha et noe sterkere stillingsvern enn
-arbeidstakere som er omfattet av arbeidsmil­
-jøloven.
-Mens økt produktivitet i privat sektor blir sett
-på som positivt, vil organisasjonene i offentlig sek­
-tor kunne se på økt produktivitet som en trussel,
-dels mot kvaliteten på tjenestene og dels mot
-antall arbeidsplasser. Å oppnå gode samarbeidsre­
-lasjoner og beslutninger som øker effektiviteten
-vil derfor ofte være mer krevende i mange offent­
-lige virksomheter.
-Gode pensjonsordninger i offentlig sektor kan
-veie opp for lavere lønn ved rekruttering av arbeids­
-kraft, inkludert ledere. Barrierer for mobilitet mel­
-lom privat og offentlig sektor kan svekke rekrutte­
-ringsgrunnlaget for gode ledere i offentlig sektor
-og låse ledere inne i sektorer eller virksomheter.
-
-7.5.2
-
-Rekruttering av ledere
-
-I rapporten «Mot alle odds, Veier til samordning i
-norsk forvaltning» (Difi 2014b) opplyses at av til
-sammen 871 ledere i departementene i 2013, var
-det bare 21 som hadde byttet departement det
-siste året. Difi observerer at det også mellom
-departementer og direktorater er lav ledermobili­
-tet.
-Bragelien og Mjøs (2009) har på oppdrag fra
-daværende Fornyings- og administrasjons-depar­
-tementet (FAD) kartlagt lederlønnssystemet i sta­
-ten herunder bakgrunnen til de ledere som var i
-systemet. Basert på besvarelser fra 175 ledere
-viste kartleggingen at 75 ledere bare hadde erfa­
-
-[Side 187]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ring fra staten, mens ytterligere 23 hadde erfaring
-fra annen offentlig virksomhet. Til sammen 98 (56
-pst.) hadde altså bare erfaring fra offentlig virk­
-somhet. Ytterligere 48 (27 pst.) hadde erfaring fra
-både offentlig og privat sektor før de ble ansatt i
-den aktuelle lederstilling. 29 hadde bare erfaring
-fra privat virksomhet (16 pst.). Når også lengden
-på erfaringen ble tatt hensyn til, fant forskerne at
-73 pst. av samlet erfaring til lederne i lederlønns­
-ordningen var fra statlig virksomhet, 17 pst. fra
-annen offentlig virksomhet og 10 pst. fra privat
-virksomhet.
-Tall fra lederlønnssystemet for årene 2010 til
-2014 viser at av 189 helt nyansatte i systemet i
-disse fem årene, hadde 171 (90 pst.) jobbet i sta­
-ten en eller annen gang tidligere. Når en også
-inkluderer personer som har vært vurdert i
-systemet flere ganger (totalt 232) er det 150 (65
-pst.) som er ansatt fra samme departementsom­
-råde, mens 31 (13 pst.) kom til stillingen fra annen
-statlig virksomhet. 51 personer (22 pst.) kom til
-stillingen fra en ekstern, ikke statlig stilling (som
-kan være kommunal eller privat). Mange av disse
-kan også tidligere ha hatt en statlig stilling.
-Hovedinntrykket er at ledere i staten har tyng­
-den av sin erfaring fra statlig virksomhet og som
-oftest innen samme sektor der de skal ha nye
-lederoppgaver. Dette kan ha både positive og
-negative sider. At de kjenner sektoren og hvordan
-det politiske systemet virker, er åpenbart en for­
-del, men det kan også virke konserverende at så
-få rekrutteres fra privat sektor eller fra andre eta­
-ter (Colbjørnsen 2015).
-Det er velkjent at enkelte andre land, f.eks.
-Storbritannia, legger stor vekt på felles utdanning
-og karriere for embets- og tjenestemenn for å lage
-en felles offentlig forvaltningskultur. Tiltak for å
-utvikle uformelle nettverk i forvaltningen kan
-bidra til en større grad av felles forvaltningskultur.
-I regi av Difi, tidligere Fornyings- og administra­
-sjonsdepartementet og nå Kommunal- og moder­
-niseringsdepartementet, har det vært gjennom­
-ført en del samlinger og kurs for å bidra til felles
-kultur, kunnskap og holdninger. Dette er i senere
-tid forsterket gjennom kommunal- og modernise­
-ringsministerens «Program for styring og ledelse
-i staten». Programmet innebærer bl.a. tilbud om
-etterutdanning i samarbeid med Universitetet i
-Oslo, kompetansetilbud om strategisk ledelse og
-om bruk av IKT.
-Rekrutteringen til offentlig sektor kan også bli
-påvirket av at lønningene i liten grad er differensi­
-ert mellom ulike deler av landet. I storbyene med
-høye boligpriser er lønnsnivået for lærere og
-sykepleiere lavere (målt ved hva man har igjen
-
-187
-Kapittel 7
-
-etter å ha betalt boligutgifter) enn i distriktene.
-Dette kan gjøre det lettere å rekruttere gode
-lærere og sykepleiere i distriktene, mens skoler
-og sykehus i storbyene i større grad konkurrerer
-med privat sektor om de beste kandidatene. Dermed kan effektiviteten i offentlig sektor i storby­
-ene bli svekket (Delfgaauw og Dur 2008).
-
-7.5.3
-Fristilling av statlige virksomheter
-I årene fra 1992 til 2003 ble en rekke statlige virk­
-somheter fristilt fra den vanlige statsforvaltningen
-og organisert som egne selskap eller foretak.
-Blant disse er Statnett, Statskraft, Posten, Telenor,
-virksomhetene i jernbanesektoren, Avinor, Mesta
-og Entra eiendom.
-Arnesen og Hagen (2008) har gjennomgått
-utviklingen i disse virksomhetene ut fra bedrifts­
-økonomiske og samfunnsmessige vurderinger.
-Hovedfunnene er at virksomhetene etter fristillin­
-gen produserer flere tjenester til lavere kostnader.
-Omlegging til en markedsorientert energisektor
-økte statens avkastning fra eierskapet til nett og
-vannkraftressurser, samtidig som ressursene ble
-brukt mer effektivt og prisene til kundene etter
-hvert gikk ned. I alle selskapene medførte fristil­
-lingene en reduksjon av årsverksinnsatsen samti­
-dig som produksjonen økte. Dette har bidratt til å
-fristille arbeidskraften til andre deler av økono­
-mien, i en periode med generelt sterk etterspørsel
-etter arbeidskraft.
-Overgangen fra et system der det politiske
-systemet var oppdragsgiver til et markedsbasert
-system ga ifølge Arnesen og Hagen (2008) sam­
-funnsøkonomiske gevinster gjennom tre mekanis­
-mer:
-– Tradisjonelle goder og tjenester ble produsert
-rimeligere som følge av virksomhetsinterne,
-kostnadsreduserende tiltak.
-– Foretakene benyttet sin frie stilling til å ekspan­
-dere virksomheten, både ved ny aktivitet og
-ved oppkjøp.
-– Friheten til å finansiere større investeringer og
-satsinger ut fra kommersielle betraktninger
-har gitt tilpasninger til betalingsvilje på etter­
-spørselssiden, og flere kunder har fått det de
-ønsket.
-Markedseksponeringen har bidratt til økt opp­
-merksomhet om brukerne, samtidig som bedre
-økonomisk drift har gitt betydelige overskudd.
-Forskerne finner ikke belegg for påstander om at
-demokratiske prosesser er svekket. Det har vokst
-fram en klarere arbeidsdeling mellom produk­
-sjonsoppgaver og tilsynsfunksjoner. Dette medvir­
-
-[Side 188]
-
-188
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ker til at den parlamentariske kontrollen har blitt
-ivaretatt. I motsetning til i en del andre land har
-fristillingsprosessen blitt drevet som en pragma­
-tisk, tverrpolitisk søking etter gode praktiske løs­
-ninger for viktige samfunnssektorer, med tilsyne­
-latende få ideologiske konflikter. Et pragmatisk
-samarbeid med fagbevegelsen, der de fristilte
-virksomheter ble organisert i en egen arbeids­
-giverorganisasjon, NAVO, senere Spekter, var en
-del av denne prosessen ifølge forskerne.
-Når fristillingene fra perioden 1992 til 2003
-stort sett var vellykkede, er det naturlig å spørre
-om hvorfor det senere har vært få fristillinger. På
-oppdrag fra Spekter gikk Pöyry Management
-Consulting (2011) gjennom tjenesteproduksjonen
-i 36 virksomheter i statlig forvaltning med til
-sammen 80 000 ansatte. Pöyry fant at vel halvpar­
-ten drev med tjenesteproduksjon og de øvrige i
-hovedsak med myndighetsutøvelse.
-Fire tilfeldig valgte virksomheter ble gjennom­
-gått grundig: Jernbaneverket, NAV, Forsvarets
-Logistikkorganisasjon (FLO) og Statens kartverk.
-Oppsummert finner rapporten at Jernbaneverket
-og FLO har volum og oppgaver (bl.a. produksjons­
-virksomhet) som kan gi muligheter for effektivise­
-ring ved utskilling av hele eller deler av virksom­
-heten. Også Statens kartverk har oversiktlige opp­
-gaver som kan gjøre utskilling mulig. NAV ble
-vurdert å ha en størrelse og kompleksitet som
-gjør utskilling mindre aktuelt.
-Rapporten påpeker at de deler av forvaltnin­
-gen der stort innslag av myndighetsoppgaver gjør
-at det ikke er åpenbart fornuftig å skille ut virk­
-somhet, kan det alternativt være fornuftig å rydde
-opp internt i forvaltningen gjennom tydeliggjøring
-av roller og bedre organisering.
-Pöyry-rapporten gir ikke svar på hvorfor det
-ikke har skjedd fristillinger av betydning etter
-2003. Den viktigste forklaringen synes å være at
-de fleste statlige virksomheter som ble fristilt i
-perioden fra 1992 til og med 2003, arbeidet på
-områder der det skjedde store ytre endringer ved
-åpning av markeder for konkurranse som f.eks.
-tele- og posttjenester. Dette hang bl.a. sammen
-med endringer i europeiske reguleringer og EØS­
-avtalen. Det ble tatt nasjonale beslutninger om
-konkurranse for kraftmarkedet, ny organisering
-av tjenester og infrastruktur for luftfarten og
-utskillelse av tjenesteproduksjon innen eiendom.
-Det er nylig satt i gang en jernbanereform som
-medfører fristilling av jernbanens infrastruktur og
-økt konkurranse for NSB. Det er etablert et vei­
-selskap som gir en ny statlig, fristilt aktør i vegut­
-byggingen og som kan gi erfaringer fra denne
-måten å organisere virksomhet på, selv om det
-
-ikke innebærer økt innslag av konkurranse i sek­
-toren. Fristilling i deler av Forsvarets produk­
-sjonsvirksomhet kan vurderes. Også for flere
-utdannings- og forskningsinstitusjoner kan det
-være muligheter for utvikling av hele eller deler
-av virksomheten gjennom mer selvstendige orga­
-nisasjoner.
-Etter århundreskiftet er en lang rekke statlige
-institusjoner gitt økte fullmakter til å styre egen
-virksomhet gjennom såkalt nettobudsjettering. De
-fleste av disse virksomhetene er innenfor universi­
-tets- og høyskolesektoren, som gjennom ny lov­
-givning fikk sikret en betydelig faglig selvstendig­
-het.
-Nettobudsjetteringen gir økt handlefrihet til å
-utsette bruk av midler og til å oppnå gevinster
-som følge av investeringer. Institusjonene har
-imidlertid ikke samme frihet til å ta opp lån som
-helt fristilte institusjoner og selvstendige aksjesel­
-skap vil ha. Erfaringsmessig kan slik fristilling gi
-grunnlag for utilsiktet ekspansjon gjennom låne­
-opptak, dersom det ikke foreligger tilstrekkelig
-rammestyring eller virksomheten drives i et mar­
-ked med disiplinerende konkurranse.
-To offentlige utvalg har anbefalt fristilling av
-universitets- og høyskoleinstitusjonene bl.a. for å
-fremme bedre ledelse internt i institusjonene,
-uten at dette er fulgt opp av myndighetene. Kom­
-misjonens vurdering er at disse institusjonene har
-behov for økt autonomi spesielt når det gjelder
-rekruttering, se kapittel 5.
-
-7.5.4
-
-Likere konkurransevilkår mellom
-offentlige og private aktører
-Produktivitetskommisjonen er opptatt av å sikre
-like vilkår mellom offentlige og private tjenestetil­
-bydere. I første rapport viser Kommisjonen til at
-virkemidlene i konkurranseloven ikke er tilstrek­
-kelige for å sikre konkurranse på like vilkår mel­
-lom offentlige og private tjenestetilbydere. Kom­
-misjonen mener bl.a. at Norge bør få et sterkere
-håndhevingsregime for å redusere risikoen for at
-det offentlige subsidierer konkurranseutsatt øko­
-nomisk aktivitet med midler fra annen virksomhet
-(såkalt kryss-subsidiering).
-Nettoføring av merverdiavgift i statlige forvalt­
-ningsorgan fra 1. januar 2015 betyr at virksomhe­
-tenes beslutning om intern produksjon eller å
-sette produksjonen ut til eksterne skjer på grunn­
-lag av en riktigere sammenligning av kostnader.
-Tidligere førte merverdiavgiften til at intern pro­
-duksjon kunne fremstå som mer gunstig sammen­
-lignet med kjøp fra private aktører. Med nettofø­
-ring av merverdiavgift er en konkurranseulempe
-
-[Side 189]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-for private aktører fjernet, og det er lagt til rette
-for en mer effektiv ressursbruk i statlige virksom­
-heter. Ordningen innebærer en del administrative
-kostnader.
-I Prop. 37 L (2015–2016) har Regjeringen fulgt
-opp forslaget om en politisk uavhengig håndhe­
-ving av konkurranseloven ved at ankesaker
-behandles i en egen uavhengig nemnd og ikke i
-departement/statsråd.
-EFTAs overvåkingsorgan (ESA) har påpekt
-forskjeller mellom konkurransevilkår for private
-og offentlige aktører. EØS-avtalen har forbud mot
-tildeling av offentlig støtte til foretak dersom støt­
-ten kan vri eller true med å vri konkurransen og
-påvirke samhandelen innen EØS-området. Også
-offentlige virksomheter kan være gjenstand for
-forbudet mot offentlig støtte. ESA har foreløpig
-konkludert med at det generelle skattefritaket for
-stat, helseforetak og kommunal virksomhet inne­
-bærer ulovlig statsstøtte. I flere konkrete saker
-har offentlige aktører drevet økonomisk aktivitet i
-konkurranse med private aktører, og skattefrita­
-ket har vært en ulovlig fordel for offentlige aktø­
-rer. Skattefritaket gjelder all aktivitet som offent­
-lige aktører utøver innenfor sitt rettssubjekt og
-omfatter i utgangspunktet alle inntekter, herunder
-inntekter fra kommersiell virksomhet, utbytte,
-gevinster og renteinntekter. ESA har anmodet
-norske myndigheter om å vurdere tiltak for å hin­
-dre at offentlige aktører kryss-subsidierer økono­
-misk aktivitet. I tillegg har ESA startet en vurde­
-ring av om offentlige aktører mottar ulovlige for­
-deler i form av ubegrensede garantier.
-Konkurranse på like vilkår er sentralt for å
-sikre at samfunnets ressurser utnyttes mest mulig
-effektivt. Det generelle skattefritaket for de offent­
-lige aktørene, kryss-subsidiering og eventuelle
-fordeler av ubegrensede garantier bryter med
-dette. Konkurransefordeler for offentlige aktører
-kan bl.a. føre til at de kan levere tjenester til lavere
-priser enn private tilbydere, og private tilbydere
-kan dermed drives ut av markedet. Særfordelene
-kan også lede til ineffektiv drift, siden virksomhe­
-ten kan opprettholdes med svakere driftsresulta­
-ter, men likevel være konkurransedyktig i marke­
-det. Dette svekker insentivene til omstilling og
-innovasjon. På denne måten gir disse fordelene
-heller ikke best mulig bruk av arbeidskraften.
-Problemet med det generelle skattefritaket for
-offentlige aktører kan i prinsippet løses på to
-måter. Det kan innføres skatteplikt for offentlige
-aktørers økonomiske aktivitet i skatteloven, eller
-det kan stilles krav om at det offentliges økono­
-miske aktivitet må skilles ut i egne skattepliktige
-selskaper (utskillingsplikt). Både skatteplikt og
-
-189
-Kapittel 7
-
-utskillingsplikt sikrer at den økonomiske aktivite­
-ten blir beskattet. Utskillingsplikt er imidlertid et
-mer effektivt virkemiddel for å motvirke kryss­
-subsidiering fordi transaksjonene mellom ulike
-enheter blir transparente. Det kan gjøre politikere
-og administrasjon mer bevisst på skillet mellom
-forvaltning (myndighetsutøvelse) og økonomisk
-aktivitet, og dermed forhindre kryss-subsidiering.
-En utskillingsløsning vil føre til at de økonomiske
-forholdene må synliggjøres i offentlige årsregn­
-skap og årsrapporter og styrke økonomi- og eier­
-styringen av aktiviteten.
-I tillegg fjerner utskillingsplikt eventuelle for­
-deler offentlige aktører har av ubegrensede
-garantier. I kommuneloven framgår det at kom­
-muner og fylkeskommuner ikke kan gå konkurs.
-Dette gir en ubegrenset garanti for alle forpliktel­
-ser. Økonomisk virksomhet i kommunene kan
-dermed få gunstigere finansieringsvilkår, kassa­
-kreditter og leverandørkreditter enn private kon­
-kurrenter. Dersom den økonomiske aktiviteten
-skilles ut i et eget selskap med begrenset ansvar,
-vil disse fordelene begrenses. Skatteplikt løser
-ikke eventuelle problemer med garantier og er
-heller ikke et like effektivt virkemiddel mot kryss­
-subsidiering.
-
-7.5.5
-Kommisjonens vurderinger
-Som diskutert foran forutsetter en vellykket fristil­
-ling av offentlige institusjoner at de har handlefrihet
-til omstilling, ombemanning og omlokalisering. Til­
-strekkelig handlingsrom for lederne er av stor betyd­
-ning for effektiv drift av offentlige institusjoner.
-Lønn er et viktig virkemiddel for å få gode ledere, og
-lønnssystemet bør vektlegge at resultater nås. Staten
-bør i større grad enn hittil søke å rekruttere ledere
-som har ledererfaring fra annen virksomhet enn de
-statlige institusjoner de skal lede. Det er behov for
-økt fleksibilitet i praktisering av lov- og avtaleverk
-for å øke effektiviteten i en del virksomheter. Lønns­
-systemet i offentlig sektor må i større grad støtte opp
-under effektiv drift.
-Fristillingene som ble gjennomført i perioden
-1992 til 2003 virker i stor grad å ha bidratt til
-bedre ressursbruk og økt produktivitet. Mulighetene
-for organisatorisk fristilling for å ta ut effektivitets­
-gevinster bør vurderes også på andre områder, f.eks.
-slik det nå gjøres innenfor jernbanesektoren. For de
-fleste statlige virksomheter vil hovedoppgaven like­
-vel være å arbeide for økt effektivitet innenfor nåvæ­
-rende tilknytning til statsforvaltningen, men slik at
-det siktes mot økt handlerom for utvikling og effekti­
-visering gjennom klare mål, ansvarsforhold og
-bedre organisering.
-
-[Side 190]
-
-190
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kommisjonen mener problemene med skattefri­
-tak for offentlige virksomheter, kryss-subsidiering og
-ubegrensede garantier bør løses med sikte på å
-skape mer effektiv konkurranse. Utskillingsplikt
-framstår som den mest hensiktsmessige løsningen.
-Målet med utskillingsplikt bør være å sikre at det
-offentliges aktiviteter som skjer i konkurranse med
-andre, må operere under samme vilkår som private
-aktører.
-
-7.6
-
-Offentlig arbeidskraftsbehov
-
-Framskrivningene til 2060 som er diskutert i
-kapittel 4, viser at videreføring av historiske tren­
-der, bl.a. mht. standardveksten i offentlige tjenes­
-ter, vil gi sterk vekst i behovet for arbeidskraft i
-offentlig tjenesteproduksjon, særlig etter 2025. I
-referansebanen er det beregnet at sysselsettings­
-andelen i offentlig sektor vil øke fra 27 pst. i 2014
-til 45 pst. i 2060. Det økte arbeidskraftbehovet
-gjelder spesielt produksjon av helse- og omsorgs­
-tjenester.
-Modellframskrivningene i kapittel 4 skal ikke
-tolkes som prognoser for hva som faktisk vil skje.
-I stedet viser de at konsekvensene av forutsetnin­
-ger som hver for seg kan virke realistiske, fører til
-urealistiske og/eller uønskede tilstander. Bereg­
-ningene viser hvor raskt Norge beveger seg i slike
-retninger, og dermed at det haster å korrigere
-utviklingen. Spesielt viser framskrivningene kon­
-sekvenser av en varig svak produktivitetsvekst.
-Også andre analyser peker på at arbeidskraft­
-behovet i offentlig sektor kan øke markant fram­
-over (Holmøy m.fl. 2014, Perspektivmeldingen
-2013). Økt produktivitet i offentlig sektor vil bidra
-til å redusere arbeidskraftbehovet, se kapittel 4.4.
-Jo lenger frem man ser, desto større utslag får
-man av forskjeller i produktivitetsvekst og andre
-forhold, bl.a. vekstrater for standardheving.
-Betydningen for offentlig sysselsetting forsterkes
-dessuten over tid av at antall brukere av helse- og
-omsorgstjenester vil øke betydelig som følge av
-veksten i antall eldre.
-
-7.6.1
-Rekruttering av riktig kompetanse
-Hvor lett det vil bli for offentlig sektor å rekrut­
-tere tilstrekkelig og riktig arbeidskraft vil avhenge
-av en rekke forhold, men stigende lønnsforskjel­
-ler mellom privat og offentlig sektor har gjort det
-vanskeligere å få tak i visse typer kompetanse.
-Kvaløy (2015) beskriver hvordan insentivene
-til å tiltrekke seg kompetanse og til å gjøre en god
-jobb er knyttet opp til hva slags belønning som gis
-
-for de valg man tar. Belønningen behøver ikke
-bestå av bare lønn, også annerkjennelse eller
-indre motivasjon man kan få av å gjøre en viktig
-jobb kan være viktig for rekruttering og produkti­
-vitet både i offentlig og privat sektor. Det kan skil­
-les mellom implisitte og eksplisitte insentiver.
-Eksplisitte insentiver brukes mye i privat sektor
-og kan være f.eks. provisjonslønn, bonuser eller
-resultatlønn (Barth 2015). I offentlig sektor er det
-vanligere med implisitte insentiver i form av f.eks.
-økt fastlønn eller forfremmelser. Lønnsspredningen
-innenfor virksomhetene kan gi et bilde av styrken
-på de implisitte insentivene. Figur 7.5 viser den
-nominelle lønnsveksten for avtalt månedslønn i
-privat og offentlig sektor i kroner og prosent for
-perioden 2000–2014. Figuren viser at lønnsspred­
-ningen har økt både i offentlig og privat sektor.
-Slik sett har altså de implisitte insentivene økt.
-Samtidig har forskjellene mellom topplønningene
-i privat og offentlig sektor økt (i kroner), noe som
-kan gjøre det vanskeligere å tiltrekke seg visse
-typer kompetanse som kan bli viktige i de omstil­
-lingene offentlig sektor står overfor. For de med
-lavest lønn er det omvendt, her har veksten både i
-prosent og i kroner vært størst for ansatte i offent­
-lig sektor. Det gjennomsnittlige lønnsnivået i pri­
-vat og offentlig sektor er i 2014 om lag det samme
-(ikke vist i figuren). For de med lave lønninger lig­
-ger lønnsnivået i offentlig sektor om lag 30 pst.
-over lønnsnivået i privat sektor, mens den øverste
-desilen ligger 26 pst. under nivået i privat sektor.
-Svakere implisitte og lite bruk av eksplisitte
-insentivordninger i offentlig sektor kan ifølge
-Kvaløy både redusere produktiviteten til de som
-jobber i sektoren, og påvirke hvem som velger å
-jobbe i offentlige virksomheter. Seleksjonseffek­
-ten kan deles inn i fire:
-– Høyere lønn for de med lavest kompetanse kan
-trekke i retning av å tiltrekke seg de med lavest
-produktivitet.
-– Siden variabel lønn gir mer usikkerhet, kan det
-trekke i retning at de som er opptatt av sikker­
-het (mest risikoaverse) søker seg til offentlig
-sektor.
-– De som har størst tro på egne ferdigheter, kan
-ha insentiver til å søke seg til privat sektor der
-høy innsats og høy kompetanse belønnes i
-større grad.
-– Offentlig sektor kan tiltrekke seg folk som er
-mindre opptatt av egen materiell vinning og
-mer opptatt av andre forhold ved jobben, som å
-jobbe for et samfunnsnyttig formål.
-Empirisk forskning støtter opp under disse forkla­
-ringene (Domen og Falk 2011). Kvinner er bl.a.
-
-[Side 191]
-
-191
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 7
-
-Gjennomsnittlig økning i månedsfortjeneste
-
-Prosent
-
-Kroner
-
-100
-
-50 000
-Prosent
-
-90
-
-Kroner per måned
-
-45 000
-
-80
-
-40 000
-
-70
-
-35 000
-
-60
-
-30 000
-
-50
-
-25 000
-
-40
-
-20 000
-
-30
-
-15 000
-
-20
-
-10 000
-
-10
-
-5 000
-0
-
-0
-Begge
-sektorer
-
-Offentlig
-sektor
-
-Privat
-sektor
-
-Begge
-sektorer
-
-Alle ansatte
-
-Offentlig
-sektor
-
-Privat
-sektor
-
-Begge
-sektorer
-
-Desil 1
-
-Offentlig
-sektor
-
-Privat
-sektor
-
-Desil 10
-
-Figur 7.5 Nominell lønnsvekst i privat og offentlig sektor. 2000–2014
-Kilde: Statistisk sentralbyrå.
-
-mer tilbøyelige til å velge fastlønnsregimer. De
-som velger denne typen arbeid er også ofte men­
-nesker med sterkere preferanser for andres vel­
-ferd (altruisme). I en spørreundersøkelse utført i
-50 land viser Dur og Zoutenbier (2014) at offentlig
-ansatte i større grad ser på det å hjelpe andre som
-en viktig del av begrunnelsen for å velge sektor.
-Noen av de virkemidlene som benyttes i privat
-sektor for å sikre høy effektivitet og god samlet
-måloppnåelse er vanskelig å overføre til offentlig
-sektor. Dette betyr ikke at slike virkemidler ikke
-finnes eller utprøves. Lederlønnssystemet i staten
-er et eksempel på at man også i offentlig sektor
-benytter eksplisitte insentivordninger. Kvaløy
-m.fl. (2015) viser at verbal motivasjon kan fungere
-godt sammen med prestasjonsbasert avlønning.
-Kube m.fl. (2012) viser at symbolske gaver kan ha
-sterkere effekt på innsats enn økt lønn. En kake­
-feiring for å markere at noen har gjort en god pre­
-stasjon kan derfor virke motiverende gjennom at
-det synliggjøres at arbeidsgiver setter pris på inn­
-satsen som er nedlagt.
-
-7.6.2
-
-Økt mobilitet mellom offentlig og
-privat sektor
-
-For at arbeidskraften skal kunne bevege seg friest
-mulig mellom offentlig og privat sektor, er det vik­
-tig at det ikke finnes unødvendige barrierer for
-mobilitet. En mulig innlåsingsmekanisme som
-kan ha betydning for arbeidskraftmobiliteten, er
-
-pensjonssystemet. Dagens tjenestepensjonssys­
-tem og dagens AFP-ordninger innebærer at ver­
-dien av opptjente pensjonsrettigheter kan påvir­
-kes av at man bytter jobb. Dersom jobbytte fra pri­
-vat til offentlig sektor, eller omvendt, reduserer
-verdien av den samlede pensjonen, vil det i mange
-tilfeller hindre at man bytter jobb så fremt tapet
-ikke kompenseres gjennom høyere lønn eller
-bedre pensjonsrettigheter. Boks 7.4 beskriver bar­
-rierene i dagens pensjonssystem nærmere.
-Slike innlåsingsmekanismer kan særlig
-påvirke eldre arbeidstakeres valg, ettersom de har
-mer opptjente pensjonsmidler og derfor også
-mest å tape på å bytte jobb. I Norge er yrkesdelta­
-kelsen i aldersgruppen 50–69 år høyere enn
-OECD-gjennomsnittet. Men samtidig faller ande­
-len som bytter jobb betydelig med alder, se figur
-7.6. Lien (2014) finner at andelen som bytter jobb
-etter 50 år bare er om lag 5 pst. og at andelen har
-vært stabil siden årtusenskiftet. Lav mobilitet
-blant eldre arbeidstakere kan skyldes naturlige
-forhold, som at eldre trives godt i den jobben de
-har. Økt risiko for å bli arbeidsledig ved jobbskifte
-kan også føre til lave mobilitet blant eldre.
-Statistisk sentralbyrå har i sine siste to årlige
-rapporter om yrkesaktivitet blant eldre før og
-etter pensjonsreformen kartlagt mobiliteten til
-eldre arbeidstakere og forsøkt å relatere denne til
-pensjonsordninger (Claus m.fl. 2014, 2015). I
-disse rapportene studeres mobiliteten i og mellom
-kommunal, statlig og privat sektor. Det eneste det
-
-[Side 192]
-
-192
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Boks 7.4 Barrierer i dagens pensjonssystem
-ordninger. Fra og med 2014 er det innført et nytt
-AFP i privat sektor
-produkt for privat tjenestepensjon (tjenestepen­
-sjonsloven). Innskuddsbaserte tjenestepensjo­
-Fra 2011 er AFP i privat sektor lagt om til en livs­
-ner er basert på at arbeidsgiver betaler inn en
-varig pensjon som fritt kan kombineres med
-premie som utgjør en prosentandel av lønnen.
-arbeid. Det er flere vilkår som må være oppfylt
-Tjenestepensjonen vil avhenge av de innbetalte
-for å få AFP i privat sektor. Til og med 2013 var
-premiene og avkastningen på disse. For perso­
-kravet at man måtte ha arbeidet i en AFP-virk­
-ner med innskuddsbasert tjenestepensjon, vil
-somhet minst tre av de siste fem årene før fylte
-bytte av jobb ikke gi konsekvenser for tjeneste­
-62 år. Framover vil dette kravet gradvis øke til
-pensjonen som allerede er tjent opp. Ytelsesba­
-minst sju av de siste ni årene. I tillegg må man
-sert tjenestepensjon er basert på at beregnet
-ha jobbet minst tre år sammenhengende i en
-alderspensjon fra folketrygden og tjenestepen­
-AFP-virksomhet på uttakstidspunktet. Ansienni­
-sjonen til sammen skal utgjøre en viss prosent
-tetsvilkåret fører til at det er svært ugunstig å
-av sluttlønnen. Ved denne typen tjenestepensjon
-bytte jobb fra privat AFP-virksomhet til privat
-vil opptjeningen bli omgjort til en såkalt fripolise
-virksomhet uten AFP-ordning eller til offentlig
-ved bytte av jobb. Erfaringen de siste årene har
-sektor når en nærmer seg 62 år. Den livsvarige
-vært at fripoliser normalt gir klart svakere
-utbetalingen en da mister vil ofte være verdt
-avkastning på pensjonsopptjeningen enn om
-mer enn én million kroner. Å bytte jobb til
-man hadde fortsatt i samme jobb (for de fleste
-offentlig sektor vil imidlertid ha mindre konse­
-er reallønnsveksten sterkere enn realavkastnin­
-kvenser dersom en bytter tidlig nok til å kunne
-gen på fripolisen). Den enkelte vil derfor ofte
-tjene opp rett til offentlig AFP.
-tape pensjon i de ytelsesbaserte ordningene ved
-Offentlig AFP
-å bytte jobb.
-I offentlig sektor er AFP fortsatt en tidligpen­
-Offentlig tjenestepensjon
-sjonsordning som omfatter alle ansatte. AFP kan
-For å få full offentlig tjenestepensjon kreves det
-tas ut mellom 62 og 67 år. Retten til AFP forut­
-minst 30 års tjenestetid i full stilling. Dersom
-setter at en er i jobb fram til uttakstidspunktet.
-man ikke er i jobb i offentlig sektor på uttaks­
-Ansiennitetskravet varierer noe mellom kommu­
-tidspunktet, kreves det 40 års tjenestetid for å få
-nal og statlig sektor. Uttak av offentlig AFP for­
-full tjenestepensjon. Personer med mindre enn
-utsetter at man slutter helt eller delvis i arbeid
-40 års tjenestetid kan dermed få en reduksjon i
-før 67 år. Personer som planlegger å jobbe fulltid
-den offentlige tjenestepensjonen ved å bytte
-minst til 67 år, vil dermed ikke få noen nytte av
-jobb fra offentlig til privat sektor. Dersom man
-AFP-ordningen. De som planlegger å trappe ned
-fortsetter i jobb i offentlig sektor ved siden av
-før 67 år, vil derimot tape på å bytte jobb fra
-pensjonen, er hovedregelen at tjenestepensjo­
-offentlig til privat sektor med mindre de rekker
-nen blir redusert ut fra inntektsnivået i jobben
-å tjene opp rett til AFP i det nye arbeidsforhol­
-relativt til inntekten før uttak. Dette gjelder ikke
-det. I så fall må man bytte jobb til privat AFP­
-jobb i privat sektor. For de fleste som ønsker å
-virksomhet, og jobbskiftet må i 2016 skje før
-jobbe noe ved siden av offentlig tjenestepensjon,
-fylte 55 år.
-vil det derfor lønne seg å bytte til privat sektor.
-Private tjenestepensjoner
-Vanligvis gjelder dette først fra 67 år, men for
-personer med særaldersgrense er dette aktuelt
-I privat sektor har ansatte i dag opptjening i
-også tidligere.
-enten innskuddsbaserte eller ytelsesbaserte
-
-går an å konkludere med fra disse undersøkel­
-sene er at en ikke kan avvise at pensjonsordninger
-bidrar til å låse ansatte fast til virksomheter med
-samme pensjonsordning og på den måten til å
-redusere mobiliteten.
-
-Det er gjort få andre norske studier av tjenes­
-tepensjoners og AFPs betydning for arbeidskraft­
-mobiliteten. Analyser av Hærnes m.fl. (2011) på
-grunnlag av data fra 2003 og tidligere, tyder på at
-tjenestepensjonsordninger da hadde liten eller
-ingen betydning for mobiliteten. Betydningen av
-
-[Side 193]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Jobbytte
-30
-
-30
-Private AFP-virksomheter
-Private virksomheter uten AFP
-
-25
-
-25
-
-Virksomheter i offentlig sektor
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-25
-
-0
-35
-
-45
-
-55
-
-65
-
-Figur 7.6 Personer som byttet jobb mellom
-30.09.2012–30.09.2013. Prosent
-Kilde: NAV.
-
-den avtalefestede pensjonsordningen (AFP) kan
-imidlertid gjøre at bildet ser annerledes ut nå.
-Med data fra perioden 2001–2013 finner Lien
-(2014) at blant arbeidstakere som bytter jobb etter
-fylte 50 år, er det et flertall som bytter til en jobb
-innenfor samme sektor, og at få bytter jobb til en
-annen sektor med risiko for å miste retten til AFP.
-I private virksomheter som omfattes av AFP-ord­
-ningen, finner studien ingen klar forskjell mellom
-andelen som bytter jobb før 62 år og aldersgrup­
-pen 62–66 år, til tross for at risikoen for å miste
-retten til AFP øker ved et slikt skifte. Verken for
-private AFP-virksomheter eller i offentlig sektor
-finner studien signifikant lavere mobilitet de siste
-tre årene før 62 år og heller ikke signifikant høy­
-ere mobilitet mellom 62 og 67 år.
-Mer samordnede pensjonsordninger mellom
-offentlig og privat sektor ville redusere slike inn­
-låsingsmekanismer. I Sundvolden-erklæringen
-har Solbergregjeringen uttrykt at den ønsker mer
-like pensjonsordninger i offentlig og privat sektor,
-og oppfordret partene i arbeidslivet til å starte et
-arbeid med sikte på finne pensjonsløsninger som
-er bedre tilpasset pensjonsreformen også for
-offentlig ansatte.
-
-7.6.3
-Helse- og omsorgssektoren
-En konsekvens av at det blir mange flere eldre i
-befolkningen er at etterspørselen etter arbeids­
-kraft vil endres. Særlig vil etterspørselen etter
-
-193
-
-Kapittel 7
-
-helse- og omsorgstjenester øke kraftig. Økt pro­
-duktivitet i helse- og omsorgssektoren vil være et
-viktig bidrag til å løse det framtidige arbeidskrafts­
-behovet. Denne sektoren er betydelig mer
-arbeidsintensiv enn den norske gjennomsnittsnæ­
-ringen, og det innebærer at produktivitetsøknin­
-ger kan være særlig viktige her, samtidig som
-potensialet kan være stort. Økt bruk av velferds­
-teknologi kan f.eks. frigjøre arbeidskraft til andre
-oppgaver og redusere veksten i sysselsettingen i
-sektoren (Teknologirådet 2015). Historisk har
-sysselsettingen og utgiftene til helsesektoren
-imidlertid vokst klart sterkere enn det som kan
-forklares av demografiske forhold alene (Holmøy
-m.fl. 2014). Det tyder på at produktivitetsveksten i
-helsesektoren ikke har blitt tatt ut i form av lavere
-vekst i ressursbruken, men i økt standard og
-bedre tjenester. Høyere produktivitet i helse- og
-omsorgssektoren, inkl. bruk av ny teknologi og
-ny løsninger, vil imidlertid ikke være tilstrekkelig
-til å løse det økte arbeidskraftsbehovet alene.
-Også antallet ansatte i sektoren vil øke.
-I dag leveres store deler av omsorgstjenestene
-av offentlig sektor, og det offentlige betaler 75–80
-pst. av de samlede helseutgiftene (NOU 2010: 13,
-Damvad 2014). Ansvaret er delt mellom kommu­
-nene og staten, der kommunene har ansvaret for
-primærhelsetjenesten og pleie- og omsorgstje­
-nesten og staten har ansvaret for spesialisthelse­
-tjenesten. I tillegg har fylkeskommunene ansvar
-for den offentlige tannhelsetjenesten. De langsik­
-tige beregningene som ble presentert i kapittel 4,
-tegner en utvikling innen helsesektoren som ikke
-synes bærekraftig for offentlig sektor slik den er
-organisert i dag.
-Framover vil det trolig tvinge seg fram flere
-private tilbydere av helsetjenester. Større konkur­
-ranse i helsesektoren kan være positivt ved at det
-kan skape mer bevissthet om kostnadene og mer
-effektiv bruk av arbeidskraften i offentlig sektor.
-Samtidig kan det bidra til at helsevesenet i større
-grad blir todelt, der de med høyest inntekt i størst
-grad vil kunne benytte seg av det private helsetil­
-budet. Den totale effekten av en privatisering av
-helsesektoren vil være avhengig av hvordan for­
-delingen av tjenestene blir mellom offentlig og pri­
-vat sektor og hvordan disse finansieres.
-Ifølge Hagen (2013) vil en større framvekst av
-private aktører trolig gi et bedre tilbud for enkle
-inngrep. Private sykehus kan tjene mest på å spe­
-sialisere seg på relativt enkle inngrep, mens
-større og dyrere oppgaver, som akuttberedskap
-og døgnbemanning, samt utdanning og forskning,
-kan bli overlatt til det offentlige. Det kan også tvin­
-ges fram et større skille mellom basistjenester og
-
-[Side 194]
-
-194
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-tilleggstjenester i helse- og omsorgssektoren. Økt
-etterspørsel etter helsetjenester og standardøk­
-ninger vil føre til store merutgifter på offentlige og
-kommunale budsjetter. For å holde igjen
-utgiftsveksten, kan staten og kommunene tilby
-visse minimumstjenester til en gitt standard,
-mens tjenester utover basistilbudet er noe den
-enkelte må betale for selv.
-Økt tilstrømning og bedre bruk av arbeidskraften
-Det økte behovet for arbeidskraft innen helse- og
-omsorgssektoren vil ifølge Statistisk sentralbyrås
-framskrivinger særlig gjelde helsefagarbeidere og
-sykepleiere (Roksvaag og Texmon 2012). Det
-anslås en underdekning på mellom 45 000 og
-73 000 helsefagarbeidere og mellom 16 000 og
-45 000 sykepleiere i 2035, avhengig av hvilke for­
-utsetninger som legges til grunn.
-Automatisering av arbeidsoppgaver i nærings­
-livet og andre deler av offentlig sektor kan poten­
-sielt frigjøre betydelige arbeidskraftressurser. I til­
-legg kan det økte ressursbehovet dekkes med
-arbeidskraft utenfra. Åpning av arbeidsmarkedet
-mot Øst- og Sentral-Europa har ført til en betyde­
-lig økning i arbeidsinnvandring, og økningen i
-antall årsverk i pleie- og omsorgssektoren de
-senere årene skyldes først og fremst det økte
-antallet med utenlandsk bakgrunn (Aamodt m.fl.
-2011, Høst m.fl. 2015).
-En utfordring med å ansette utenlandsk
-arbeidskraft er imidlertid at innvandrere med de
-nødvendige kvalifikasjonene ofte kun blir i helse­
-og omsorgssektoren midlertidig, mens ufaglærte
-innvandrere har få egnede utdanningstilbud
-(Homme og Høst 2008, Høst m.fl. 2010). For inn­
-vandrere som kommer til Norge av andre årsaker
-enn arbeid, som flyktninger eller som følge av
-familiegjenforening, kommer det i tillegg andre
-integreringsutfordringer, se kapittel 6.4.3.
-En annen utfordring for de som ønsker å jobbe
-i helsesektoren, er å få godkjent sine utdanninger.
-Mellom 2008 og 2015 har over 3 200 sykepleiere
-som ønsker å jobbe i Norge, fått avslag. Det er i
-hovedsak sykepleiere med utdanning utenfor
-EØS-området, herunder nordmenn som har stu­
-dert i utlandet. Den norske autorisasjonsordnin­
-gen for helsepersonell har blitt kritisert for å være
-streng, at saksbehandlingen tar unødvendig lang
-tid og at kravene til å få autorisasjon er uover­
-siktlige. I Sverige, som i likhet med Norge er
-underlagt et EU-direktiv som avgjør om man er
-kvalifisert som sykepleier, er det derimot lettere å
-få autorisasjon. Dersom vi skal få brukt ressur­
-
-sene og kompetansen til de som kommer til
-Norge på en god måte, er det viktig at regelverket
-ikke er unødvendig strengt og rigid. For å gjøre
-autorisasjonssystemet mer oversiktlig og forståe­
-lig har myndighetene endret lovverket gjeldende
-fra og med 2016.
-Framover blir det også viktig å bruke kompe­
-tansen som allerede befinner seg i sektoren. Sær­
-lig kan dette skje ved å øke arbeidstiden for en del
-av dem som nå jobber deltid, se figur 7.7. For
-enkelte grupper er deltidsstilling en ønsket til­
-knytning til arbeidsmarkedet, f.eks. personer med
-nedsatt arbeidsevne og småbarnsforeldre, mens
-andre ønsker en høyere stillingsbrøk. Ifølge Sta­
-tistisk sentralbyrås arbeidskraftundersøkelse er
-ufrivillig deltid særlig utbredt i helse- og omsorgs­
-sektoren, hvor hele 4 av 10 ønsket en høyere stil­
-lingsbrøk i 2014. Med andre ord er det et stort
-arbeidspotensiale som ikke blir realisert.
-Den utstrakte bruken av deltid i helse- og
-omsorgssektoren må ses i sammenheng med at
-sektoren er avhengig av arbeidstidsordninger
-som dekker behovet for tjenester hele døgnet. De
-ansatte inngår i arbeidsplaner som dekker alle
-timer i døgnet alle dager i uken. Utfordringen
-med å redusere deltidsbruken i helse- og
-omsorgssektoren henger derfor tett sammen med
-utfordringene med skift- og turnusordningene,
-hvor det er vanskelig for arbeidsgiver å kombi­
-nere bemanningsbehovene med heltidsstillinger.
-Arbeidstidsordninger i forbindelse med skift­
-og turnusarbeid har vært drøftet i flere offentlige
-utvalg. Skift/turnusutvalget (NOU 2008: 17) viste
-til at bemanningsproblemer i helgene var sentralt
-innen helse- og omsorgssektoren, og at tiltak som
-ikke adresser problematikken rundt dette bare i
-begrenset grad kan bidra til mindre uønsket del­
-tid. Utvalget konkluderte med at en ikke kan
-komme utenom en viss økning i helgefrekvensen i
-mange turnusplaner for å redusere omfanget av
-ufrivillig deltid, og at det i mange tilfeller også vil
-være behov for at enkelte arbeider hyppigere enn
-hver tredje helg. Et flertall i Arbeidstidsutvalget
-(NOU 2016: 1) mener at det er behov for
-endringer i loven for skift- og turnusarbeid for å få
-bedre arbeidstidsordninger i helse- og omsorgs­
-sektoren. Flertallet viser til at bemanningsproble­
-mene i helgene, og konsekvensene det har for
-ufrivillig deltid, har eksistert i flere år, og at par­
-tene i arbeidslivet ikke har klart å finne noen løs­
-ning på dette. Endringene som foreslås av flertal­
-let i arbeidstidsutvalget, går på å utvide arbeidsgi­
-vers styringsrett til å organisere arbeidstiden, dvs.
-gjøre unntak fra hovedreglene om gjennomsnitts­
-
-[Side 195]
-
-195
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Arbeidstid
-80
-
-80
-
-70
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-20
-
-20
-Alle sysselsatte kvinner
-
-10
-
-10
-
-Hjelpepleiere/Helsefagarbeidere
-0
-
-0
-1975
-
-1985
-
-2003
-
-2012
-
-Figur 7.7 Utviklingen i andelen med heltids­
-arbeid. Prosent
-Kilde: Høst m.fl. (2015).
-
-beregning og daglig arbeidsfri for skift- og turnus­
-ordninger.
-Relevant kompetanse
-For å dekke det framtidige arbeidskraftbehovet i
-helse- og omsorgssektoren blir det, foruten å øke
-tilstrømningen og bruke den eksisterende
-arbeidskraften bedre, viktig at det er tilstrekkelig
-utdanningskapasitet for faglært arbeidskraft i sek­
-toren og at flere velger slik utdanning.
-
-Kapittel 7
-
-Fagopplæringen innen helse og pleie står overfor flere av de samme utfordringene som andre
-fag- og yrkesopplæringer, som sviktende rekrutte­
-ring og lav gjennomføringsgrad (Høst m.fl. 2015,
-Nyen og Tønder 2014). Antall ferdigutdannede
-helsefagarbeidere, hjelpepleiere og omsorgsarbei­
-dere har økt svakt etter 2010, men antallet er fort­
-satt om lag halvparten av hva det var før Kunn­
-skapsløftet ble innført i 2006, se figur 7.8. Rekrut­
-teringen til helsefag er særlig lav blant unge. Gjen­
-nomsnittsalderen for nyutdannede faglærte har
-ligget på mellom 30 og 35 år de siste tiårene.
-Utfordringen med lav ungdomsrekruttering fin­
-ner man også i de andre nordiske landene (Høst
-2006).
-Den lave gjennomføringsgraden i helsearbei­
-derfaget har sitt motstykke i at en økende andel
-studenter velger å ta påbygning til generell studie­
-kompetanse framfor å bli lærlinger. I tillegg øker
-antallet som tar påbygning etter fullført fagopplæ­
-ring. Denne utviklingen må bl.a. ses i sammen­
-heng med endringer i utdanningssystemet. Sam­
-menslåingen av hjelpepleier- og omsorgsutdannin­
-gene til det nye helsearbeiderfaget etter 2+2
-modellen i Kunnskapsløftet i 2006 førte til en halv­
-ering av antallet med yrkeskompetanse, mens
-antallet med studiekompetanse ble nesten doblet
-(Vibe m.fl. 2012). For å øke gjennomføringsgra­
-den i faget ble det i stortingsmeldingen «Utdan­
-ning for velferd» foreslått en utprøving av veks­
-lingsmodellen, se kapittel 6.3.1, som både kan til­
-passes voksnes behov i utdanningsforløpet, og
-samtidig bidra til at unge får praksis gjennom hele
-
-Nyutdannede
-6 000
-
-6 000
-Omsorgsarbeidere
-
-Hjelpepleiere
-
-Helsefagarbeidere
-
-5 000
-
-5 000
-
-4 000
-
-4 000
-
-3 000
-
-3 000
-
-2 000
-
-2 000
-
-1 000
-
-1 000
-0
-
-0
-1991
-
-1993
-
-1995
-
-1997
-
-1999
-
-2001
-
-2003
-
-2005
-
-2007
-
-2009
-
-Figur 7.8 Antall nyutdannede helsefagarbeidere, hjelpepleiere og omsorgsarbeidere
-Kilder: Høst (2010) og Statistisk sentralbyrå.
-
-2011
+Regjeringen la fram forslag til ny lov om offentlige anskaffelser for Stortinget 22. januar 2016. Her foreslås følgende formålsbestemmelse: «Loven skal fremme effektiv bruk av samfunnets ressurser og bidra til at det offentlige opptrer med integritet ved offentlige anskaffelser.» Dagens paragraf om universell utforming og miljømessige konsekvenser er foreslått erstattet med en ny paragraf for hvordan anskaffelser skal ta hensyn til miljø, klima, menneskerettigheter og andre samfunnshensyn. I tillegg foreslås det hjemmel for å innføre krav om bruk av lærlinger i offentlige anskaffelser og begrensninger på antall kontraktsledd i leverandørkjeden der det er særlig behov. Gjennom budsjettavtalen på Stortinget har Regjeringen foreslått at det skal være 30 pst. miljøvekting i offentlige anskaffelser. Et anmodningsvedtak i Stortinget presiserer at miljøvektingen skal gjelde «der det er relevant». Dette åpner for et visst skjønn, eksempelvis ved at miljøeffekter ved innkjøp av konsulenttjenester neppe vil være «relevant». Samtidig vil det være krevende å sette et klart skille mellom når det er relevant å operere med miljøvekting og når det ikke er relevant. Innkjøp av politibiler, redningshelikoptre, marinefartøy mv. vil innebære utslipp av CO<sub>2</sub>. Med en vekting av miljøegenskaper på 30 pst. må man fire på kravene til enten kvalitet eller pris. I den store sammenhengen vil utslipp fra slike kilder ha liten betydning, mens redusert ytelse etter de primære behovene for anskaffelsen kan ha stor betydning. Om man kun skulle legge mindre vekt på pris, vil formålet om effektiv ressursbruk gi liten mening. Ikke-anskaffelsesfaglige mål kan nås mer effektivt gjennom virkemidler som er rettet mer direkte mot målet, eller gjennom muligheten til å ha slike krav i konkurransegrunnlaget. Et rigid regelverk fører til økte transaksjonskostnader ved offentlige anskaffelser, og kostnadene ved offentlige anskaffelser er allerede svært høye i Norge. Myndighetene har allerede gjennomført noen forenklinger i den norske delen av regelverket med virkning fra 1. juli 2015. De viktigste endringene er at anskaffelser under 100 000 kroner blir unntatt fra anskaffelsesregelverket. Reglene om lukking og merking av tilbud er opphevet. Det samme er plikten til å kreve HMS-erklæring, og grensen for å kreve skatteattest øker fra 100 000 kroner til 500 000 kroner.
+
+I forslaget til nytt anskaffelsesregelverk legger regjeringen opp til at innovasjonspartnerskap innføres som en ny prosedyre for anskaffelser over EU/EØS-terskelverdiene. For anskaffelser under EU/EØS-terskelverdiene vurderer myndighetene det slik at reglene for innovasjonspartnerskap er så omfattende at det ikke vil være en aktuell prosedyre. De nye prosedyrene knyttet til åpen og begrenset tilbudskonkurranse er fleksible nok, og det anses derfor ikke å være behov for en egen prosedyre for innovasjonspartnerskap i den særnorske delen av regelverket.
+
+*Hindrer regelverket effektive offentlige anskaffelser?*
+
+Blant Norges ledende kompetansemiljøer på offentlige innkjøp, Difi og Leverandørutviklingsprogrammet, hevdes det likevel at anskaffelsesregelverket i seg selv ikke bør være til hinder for innovative innkjøp, men at det snarere er fortolkningen av regelverket og kompetanse som er hemmende (Menon 2013). Mangelfull kunnskap om hvilke muligheter regelverket gir for fleksibilitet i innkjøpsprosessen, sammen med frykt for å gjøre noe feil, bidrar trolig til at mange oppdragsgivere legger større vekt på å unngå ressurskrevende klageprosesser enn å foreta «det gode innkjøp».
+
+1.  **Harde bud**
+
+Avisen Dagens næringsliv tok opp det norske anskaffelsesregelverket i en artikkel 29. august 2014 under overskriften «Harde bud». I artikkelen beskrives det norske regelverket som altfor detaljert og praktiseringen av det som veldig formalistisk.
+
+Da Havforskningsinstituttet skulle anskaffe et nytt forskningsfartøy, og kontraktsverdien var 1,4 mrd. kroner, ble samtlige tilbydere i første runde diskvalifisert. Styreleder Kjersti Kleven i Kleven verft forteller at de leverte inn anbud, men ble diskvalifisert fra konkurransen fordi de hadde glemt prosjektnummeret utenpå konvolutten. Et annet verft, Vard, ble diskvalifisert fordi de hadde lagt ved deler av dokumentasjonen for sin løsning utenfor den forseglede konvolutten. Anbudet ble lyst ut på nytt, men da leverte ingen av verftene fra første utlysning inn tilbud.
+
+I artikkelen beskrives det hvordan man har gått fra en situasjon der kontrakter ble inngått på svært enkelt grunnlag til det skjedde en endring på 1990-tallet i forbindelse med inngåelsen av EØS-avtalen. Stortinget valgte da å innføre nasjonale terskelverdier langt under de EU hadde fastlagt. Beløpsgrensen ble satt uten nærmere begrunnelse. Etter at Klagenemnda for offentlige anskaffelser, Kofa, ble etablert i 2003, økte antallet klager på regelbrudd i anskaffelser kraftig.
+
+**\[Boks slutt\]**
+
+Bedre offentlige anskaffelser handler derfor også om å styrke kompetansen og profesjonalisere innkjøpsarbeidet, slik at man klarer å utnytte mulighetene og handlingsrommet som finnes bedre. Dels handler det også om ledelse. Det er ikke mulig å gjøre anskaffelser til et strategisk virkemiddel for innovasjon og omstilling i virksomheten uten at de som har ansvaret for virksomhetens strategi er involvert og peker ut retningen.
+
+Anskaffelsesreglene skal sikre god konkurranse om offentlige anskaffelser og skape like og gjennomsiktige konkurransevilkår om offentlige oppdrag. Risikoen er at reglene ender med å gjøre det motsatte – at de hemmer konkurransen. Åpenhet om de faktiske tilbudene kan gjøre det lettere å etablere karteller der tilbyderne gjør innbyrdes avtaler om å sette høye priser. Korrupsjon er et potensielt problem i forbindelse med offentlige anskaffelser. For å forhindre dette er det tatt inn relativt detaljerte atferdsregler i det norske regelverket. Det er en fare for at slike regler blir så detaljerte og rigide at det undergraver snarere enn fremmer konkurransen om offentlige oppdrag. Det er også en fare for at reglene for offentlige anskaffelser ender med å bli en del av byråkratiet og detaljstyringen som hemmer produktiviteten i offentlig sektor se boks 7.5 som viser et eksempel på dette.
+
+Uklare og lite fleksible anbudsregler gjør det tidkrevende og risikofylt å gjennomføre en anskaffelse. Det kan resultere i at det offentlige legger færre oppgaver ut på anbud og at man dermed går glipp av betydelige effektiviseringsgevinster. Flere oppslag i media, bl.a. fra anskaffelser ved Oslo universitetssykehus, illustrerer noen av disse problemene.[^49] Her ser det ut til at en rekke kontrakter har vært inngått med kontraktsummer rett under 500 000 kroner for å unngå å komme inn under anskaffelsesregelverkets bestemmelser om innkjøp over denne grensen.
+
+Det synes å være gode grunner for å forenkle reguleringen av de administrative prosedyrene knyttet til offentlige anskaffelser, ikke minst når det gjelder anskaffelser under EUs terskelverdier. Selv om eksperter viser til at dagens regelverk gir større rom for fleksibilitet enn det virksomhetene utnytter, synes det godt dokumentert at dagens komplekse og detaljerte regelverk både fører til unødvendig ressurskrevende anskaffelsesprosesser og dårligere anskaffelser. Økonomiregelverkets krav til effektiv ressursutnytting, sammen med annen lovgivning, ivaretar nødvendige krav til etterrettelighet og god økonomiforvaltning. De særnorske reglene for anskaffelser under EØS-terskelverdien bidrar bare til mer byråkratiske prosesser og bør derfor oppheves, eller i det minste forenkles kraftig. Ikke-anskaffelsesfaglige krav bør ikke være en del av anskaffelsesregelverket, men det bød være adgang til å legge inn slike krav i konkurransegrunnlaget i det enkelte tilfelle.
+
+1.  **7.8.3 Effektiviseringspotensialet**
+
+Riksrevisjonen (2011) har anslått mulige besparelser ved mer effektive offentlige innkjøp til over 20 mrd. kroner i året. Besparelsen knytter seg både til lavere transaksjonskostnader og til anskaffelser som treffer behovet bedre. Lavere transaksjonskostnader kan oppnås særlig ved bedre organisering av innkjøpskompetansen i virksomhetene. Bare i forsvarssektoren er det anslått at man kan kutte 750 årsverk ved å effektivisere organiseringen av innkjøpene (McKinsey 2015).
+
+Ifølge en rapport fra konsulentselskapet PwC (2011) er transaksjonskostnadene ved offentlige anskaffelser om lag fire ganger så høye i Norge som i EU, se figur 7.11. Ved å komme ned på gjennomsnittet i EU vil man kunne spare rundt 13 mrd. kroner bare i transaksjonskostnader. Mye av innsparingspotensialet er knyttet til kostnader som følger av krav som er selvpålagt, spesielt anskaffelsesreglene som gjelder for oppdrag under EU/EØS-terskelen. Den lave grensen for anbudsutlysning i anskaffelsesregelverket bidrar bl.a. til at svært mange kontrakter inngås til beløp lavere enn terskelbeløpet. Dette fordyrer innkjøpsprosessene, både ved at transaksjonskostnadene blir høyere og ved at prisene man oppnår trolig blir dårligere. Fire av ti utlyste kontrakter ligger under det selvpåførte terskelbeløpet på 500 000 kroner.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Administrative kostnader ved innkjøp for land i EØS-området. Totalkostnad i prosent av samlet innkjøpt beløp
+
+PwC (2011).
+
+Også for kontrakter som konkurranseutsettes, er transaksjonskostnadene høye. Ifølge en rapport fra KS sparer kommunene 3 mrd. kroner i året på å konkurranseutsette innkjøp, men av dette forsvinner 1,3 mrd. i transaksjonskostnader.
+
+Forsvarssektoren gjennomfører driftsanskaffelser for rundt 15 mrd. kroner årlig, og investeringer for nesten 11 mrd. kroner. Basert på erfaringer fra tilsvarende eksempler i sammenlignbare virksomheter har McKinsey (2015) estimert et potensial for årlige besparelser i forsvarssektoren på 1,1 mrd. kroner.
+
+For en del standardiserte innkjøp (PCer, kontormøbler mv.) kan sentrale innkjøpsenheter både gi reduserte transaksjonskostnader og økt konkurranse om kontraktene. Norge har vært det eneste landet i Europa uten en sentral innkjøpsenhet for statsforvaltningen. Myndighetene har imidlertid vedtatt at det fra 1. januar 2016 etableres en innkjøpsenhet i Difi – Statens innkjøpssenter – som skal inngå rammeavtaler på vegne av statlige aktører for varer og tjenester der det ikke er særlig behov for individuell tilpasning. Regjeringen har også besluttet å etablere et nytt, felles eid helseforetak for innkjøp. Dette foretaket er også ment å bistå kommunene ved innkjøp av bl.a. materiell til primærhelsetjenesten.
+
+Håndtert på en uheldig måte kan samordning av statlige innkjøp gi færre konkurrenter, høyere priser for både statlige og ikke-statlige innkjøpere og gjøre det mindre attraktivt å etablere seg i bransjen. Fra et konkurransemessig synspunkt kan slik sentralisering av innkjøpsfunksjonen derfor være problematisk. Dette gjelder spesielt dersom staten står for en betydelig del av markedets omsetning. I Norge er det offentlige eneste innkjøper i markeder som barnevern, hjemmesykepleie og tjenester til utviklingshemmede. Det er ikke ønskelig å ende med kun én tilbyder som følge av at alle de andre faller fra når de ikke får oppdrag. Fra et brukerperspektiv er det heller ikke nødvendigvis positivt med én stor innkjøper. En slik modell inviterer til stor grad av standardisering av produkter, mens når det gjelder hjelpemidler er det nettopp et stort behov for individuell tilpasning. Håndtert på en gal måte kan samordning av innkjøpene gi lite fleksible og smidige løsninger, samtidig som rigide anbudsordninger kan gi høye transaksjonskostnader. Håndtert riktig er imidlertid potensialet for å høste gevinster stort, både i staten og kommunesektoren. Gode markedsanalyser og dialog med markedet kan avhjelpe disse konkurransemessige utfordringene.
+
+I Danmark har kommunene valgt å gå sammen om en innkjøpsorganisasjon, KOMBIT, som forhandler og inngår kontrakter med IT-leverandører på vegne av kommunene. Dette gjelder innkjøp der alle de 98 kommunene er enige om behovet og forplikter seg til å delta. Hensikten med KOMBIT har vært å komme ut av en situasjon med monopol på leverandørsiden, men modellen innebærer også større kjøpermakt til kommunene. KOMBIT ble etablert i 2009 og har i dag mer enn 30 prosjekter. De første avgjørende skrittene mot konkurranseutsetting av kommunenes kritiske IKT-løsninger er tatt.
+
+Selv med kommunereform må vi anta at vi vil ha et høyt antall kommuner i Norge. Det kan stilles spørsmål ved om det er fornuftig at hver kommune kjøper inn til dels like systemer, uten at behov og krav standardiseres og koordineres. Med tanke på hvilken kompetanse som kreves til anskaffelsen og leverandøroppfølgingen, er dette oppgaver som de fleste kommunene er dårlig rustet til å håndtere på egenhånd. Selv uten en egen innkjøpsenhet vil samarbeid mellom flere kommuner kunne gi lavere priser og bedre leveranser enn den enkelte kommune kan få til alene.
+
+Flere land, bl.a. Storbritannia og New Zealand, har gjennomført reformer for å begrense offentlige utgifter. Mer effektive anskaffelser er et sentralt element i reformprogrammene. I Storbritannia har The Crown Commercial Services (CCS) ansvaret for offentlige anskaffelser. De rapporterte en besparelse på £5,9 mrd. for 2014 (CCS 2015). Av dette var £1,8 mrd. prisrelaterte besparelser fra sentraliserte innkjøp av varer og tjenester, £1,6 mrd. ble spart ved å redusere forbruket på konsulent- og vikartjenester og £2,4 mrd. ble spart ved å samarbeide tettere med leverandørene og kontrollere leveranser og priser. I 2015 har CCS som mål å levere mellom £800 mill. og £1 mrd. i besparelse, eller mellom 4,5 pst. og 5,6 pst. av totalt innkjøpsbeløp. CCS oppgir at besparelser opp mot 30 pst. er mulig gjennom bedre innkjøp. Å legge til rette for innovasjon hos leverandørene og sikre bedre styring er de to områdene med størst forbedringspotensial.
+
+I New Zealand legger de til grunn at det er mulig å kutte opptil 5 pst. på 20 pst. av totale årlige utgifter (New Zealand Cabinet 2012). De siste årene har New Zealand oppnådd store besparelser, spesielt på å samle innkjøpene gjennom inngåelse av såkalte all-of-Government kontrakter. Et tilsvarende estimat med utgangspunkt i den norske statsforvaltningens innkjøp på 167 mrd. kroner i 2013, ville innebære en mulig besparelse på opp til 1,7 mrd. kroner.
+
+*Effektiviseringspotensialet gjennom bedre anskaffelser*
+
+Innledningsvis ble det antydet at det er store potensielle besparelser på en bedre innkjøpspraksis. Overordnet består anskaffelsesprosessen av behovsavklaring, konkurransegjennomføring og kontraktsoppfølging. Tradisjonelt har mange offentlige virksomheter lagt mest vekt på konkurransegjennomføringsfasen i anskaffelsesprosessen, dvs. den fasen der man henvender seg til markedet, fortrinnsvis gjennom en kunngjøring på Doffin. Formålet er å inngå én eller flere kontrakter som skal bidra til å nå mål og resultater nedfelt i konkurransegrunnlaget. I en undersøkelse KS fikk utarbeidet i 2014 (Rambøll og Inventura 2014) framgår det at kommunesektoren i hovedsak prioriterer og bruker klart mest tid på gjennomføringsfasen. Flertallet av informantene i denne undersøkelsen oppgir at kommunen mangler en overordnet innkjøpsstrategi, noe som medfører manglende politisk og administrativ forankring av innkjøpsarbeidet. Heller ikke markedsundersøkelser eller dialog med markedet er prioritert i anskaffelsesprosessen. Dette forklares med at det er begrensede ressurser i arbeidet med anskaffelsesprosesser, i tillegg til at mange kommuner er usikre på hvorvidt anskaffelsesregelverket tillater dialog med aktuelle tilbydere. Kommunesektoren vurderer også at de mangler gode rutiner og verktøy for å følge opp kontrakter, bestillinger innenfor rammeavtaler, fakturaer og leverandører. Informantene er enige om at økt oppmerksomhet om oppfølgingsfasen vil medføre raskere avviksoppfølging, bedre leveranser i henhold til inngåtte avtaler og bedre kontrakter med leverandører ved nye konkurranser. For å ta ut potensialet for bedre behovsdekning og effektivisering er det derfor helt nødvendig å legge mer arbeid i planleggings- og oppfølgingsfasen.
+
+I planleggingsfasen står man fritt til å trekke inn relevante ressurser både blant brukere og leverandører for å forstå hva som er virksomhetens reelle behov og for å få gode innspill til aktuelle løsninger. Dialog med brukere er avgjørende for å få et godt bilde av det egentlige behovet, og dialog med markedet vil gi kunnskap om hvordan markedet best kan dekke de behov virksomheten har, enten direkte eller i samspill med virksomhetens egne ressurser.
+
+EU-kommisjonen anslår at mer enn halvparten av offentlige anskaffelser ikke når målene som er satt for selve anskaffelsen (Menon 2015). Difi (2015d) beskriver også hvordan feil behovsspesifisering gir store følgekostnader i form av leveranser som ikke dekker behovet, med tilleggsanskaffelser som resultat, eller at det stilles høyere krav enn behovet tilsier, slik at anskaffelsen blir unødvendig kostbar. Evalueringen av forsvarssektoren viser til at overspesifisering er en utfordring og at forsvarssektoren kan få mer igjen for investeringsmidlene uten at dette går på bekostning av nytteverdi.<sup> </sup>Overspesifisering kan også begrense antallet aktuelle leverandører, med lavere konkurranse og høyere pris som resultat. Et hyppig brukt eksempel er norsk politis innkjøp av politibiler, der en spesifikasjon med 150 detaljkrav førte til at det knapt fantes aktuelle leverandører. Difi trekker fram økt bruk av åpne spesifikasjoner og dialog med brukere og leverandører som tiltak for å øke måloppnåelsen ved offentlige virksomheters anskaffelser, se eksempel i boks 7.6. I Difis brukerundersøkelse, som ble gjennomført vinteren 2015, var det bare 21,2 pst. av respondentene som oppga at de kjente til prinsippene for leverandørdialog og brukte disse ofte. Dialog med leverandører i markedet gir informasjon om hva som finnes i markedet og hva slags mulige løsninger som kan utvikles. Det er flere måter å gjennomføre dialog med markedet på; leverandørkonferanse, markedsundersøkelse, dialogmøte/-konferanse, en-til-en-møter eller skriftlig henvendelse til leverandørene, hvor en ber om å få tilsendt relevant skriftlig informasjon knyttet til en anskaffelse (RFI – Request for Information).
+
+1.  **Eksempel på bruk av åpen spesifikasjon: NAV – sette brukeren og brukerens behov i fokus**
+
+Anskaffelsesseksjonen i NAV, som gjennomfører sentrale anskaffelser hovedsakelig innenfor hjelpemidler, har siden 2010 arbeidet med å sette brukeren og brukerens behov i fokus. Det etableres anskaffelsesteam, hvor innkjøper er med i referansegruppen. Hvert anbud de gjennomfører består av flere poster. Hver post inneholder behovsbeskrivelser og er en selvstendig konkurranse. Ved evaluering av tilbudene vil produkter som oppnår en lav skår på ett eller flere underkriterier bli forkastet/ avvist fra konkurransen, fordi de ikke anses som egnet til å tilfredsstille brukerens behov. Figur 7.12 viser et eksempel på anbud med behovsspesifikasjoner.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Eksempel på anbud med behovsspesifikasjoner
+
+NAV (2014).
+
+I tillegg går alle kvalifiserte produkter gjennom produktevaluering. Anskaffelsesteamet har også tett dialog med leverandørene. Før kunngjøring av anbud publiserer anskaffelsesteamet tidlig en veiledende kunngjøring for å få kontakt med alle relevante leverandører. De inviterer til en felles dialogkonferanse med interesserte leverandører og gjennomfører en-til-en møter. Ved behov sender de også utdrag av kravspesifikasjon på høring hos leverandørene. Etter kunngjøring av anbud arrangerer til tilbyderkonferanse med alle leverandørene. Ved kontraktsignering arrangeres egne oppstartsmøter.
+
+**\[Boks slutt\]**
+
+*Drivkrefter for effektive innkjøp*
+
+En forutsetning for effektivisering av offentlige anskaffelser er at ledelsen i virksomhetene prioriterer og følger opp arbeidet med anskaffelser. I Difis brukerundersøkelse fra 2015 oppgir bare om lag halvparten av respondentene at de har en anskaffelsesstrategi, og det er enda færre som har etablert styringsparametere, eller såkalte KPIer (key performance indicator), for å følge opp arbeidet. I McKinsey rapporten (2015) som evaluerer ressursbruken i forsvarssektoren blir det også påpekt at svak kvalitet på innkjøpsdata gjør det krevende å analysere kostnader og følge opp bruk av avtaler. I dag har man heller ikke en systematisk overordnet oversikt over sammensetningen av, eller utviklingen i offentlige anskaffelser. Standard kontoplan, som alle statlige virksomheter er pålagt å følge fra 2015, kan gi grunnlag for å framskaffe slik informasjon. Bedre statistikkgrunnlag legger til rette for økt datatilgang og åpenhet om offentlige anskaffelser, bedre analyse og sammenligning av ressursbruken i offentlig sektor, og det kan støtte den overordnede styringen og politikkutformingen for offentlige anskaffelser. Det kan være grunn til å styrke statistikkgrunnlaget for offentlige virksomheters anskaffelser.
+
+1.  **7.8.4 Innovative anskaffelser**
+
+Hovedformålet med en offentlig anskaffelse er å dekke et konkret behov. Gjennom å satse på innovative innkjøp kan man «importere» produktivitet fra privat sektor, men dette skjer ikke automatisk. Offentlig sektor kan også øke innovasjonstakten i privat sektor ved å være «en krevende kunde» som gjennom sine innkjøp sikrer at leverandørene utvikler nye og mer tilpassede løsninger. Trolig vil teknologi og løsninger tilpasset offentlige kunder også ha anvendelse utenfor offentlig sektor i Norge, herunder i privat sektor og i andre land.
+
+Konkurranse er det grunnleggende hensynet i anskaffelsesregelverket. Den klassiske anskaffelsen er innrettet slik at man oppnår en standardisert grenseflate mellom leverandør og virksomhet. Da kan leverandøren byttes ut uten store byttekostnader, og man unngår å komme i et avhengighetsforhold til leverandøren. Ved å inngå et tettere samarbeid med leverandøren kan imidlertid virksomheten få løsninger som er betydelig mer innovative, effektive og velutviklede. Professor ved BI, Håkan Håkansson, diskuterer dilemmaet mellom ønsket om å utnytte kompetansen hos leverandøren gjennom et tettere samarbeid, og faren for at det oppstår en for sterk leverandøravhengighet (Håkansson 2015). Fordelene ved et tettere samarbeid med leverandør er flere; for eksempel bedre teknisk funksjonalitet, bedre logistikk og bedre administrative løsninger (inkludert IKT). En slik modell med tett samarbeid mellom leverandør og virksomhet innebærer at den standardiserte grenseflaten i den klassiske anskaffelsen byttes ut med en mer interaktiv eller funksjonell grenseflate. Her er selve grenseflaten en investering, og dette innebærer at det blir vanskeligere å bytte ut leverandører på kort sikt. Dette bryter med den klassiske innkjøpsmodellen, der det gjelder alltid å ha alternativer og alltid være forberedt på å bytte. Mange offentlige virksomheter opplever en slik nærhet til leverandørene problematisk ut fra anskaffelsesregelverket.
+
+Ifølge Håkansson er de viktigste forutsetningene for vellykkede offentlige anskaffelser gjennom tett samarbeid med leverandøren kompetanse, organisasjon og regelverk. Man er avhengig av den klassiske innkjøpskompetansen, men det er helt nødvendig å komplettere denne med betydelig områdespesifikk kunnskap. Den tradisjonelle måten anskaffelser organiseres på, med standardiserte prosesser, skaper hindre både internt og i forholdet til leverandørene. For å dra nytte av kompetansen hos leverandørene må ikke bare innkjøpsfunksjonen endres, men hele organisasjonen endres i retning av en mer teamorientert samarbeidsform (også omtalt som kategoristyring). Presise kravspesifikasjoner erstattes av en kontinuerlig prosess, der kravene endres hele tiden. Dette er krevende for dem som skal håndtere innkjøpene, og det kan derfor være enklere å beholde den gamle måten å jobbe på, med en mer lineær prosess med veldefinerte og avgrensede oppgaver.
+
+Mens man normalt vil søke ikke å bli avhengig av leverandøren, vil den interaktive praksisen som er beskrevet foran kunne føre til det motsatte. Her forsøker man nettopp å skape avhengigheter ettersom det kan gi betydelige besparelser og kvalitetsgevinster (ressurser kan utnyttes bedre, aktiviteter kan kobles sammen og effektiviseres). Utviklingen skjer ved at alle deltakerne i nettverket driver hverandre fremover både når det gjelder kvalitetsforbedringer i løsningene og en kontinuerlig kostnadsreduksjon. Håkansson viser til at vi kan observere en slik utvikling bl.a. innenfor IKT-området.
+
+I slike nettverk vil det alltid oppstå mer eller mindre skjeve maktforhold – store innkjøpere som kjøper fra små leverandører eller store bedrifter som selger til små innkjøpere. Men det vil ofte finnes forhold som balanserer dette. For eksempel kan investeringer, spesialisering og kunnskap balansere styrker som volum og størrelse. Samtidig understreker Håkansson at slike nettverk ikke alltid utvikler seg i en positiv retning. Hvis for eksempel kjøperen ikke inntar en aktiv rolle, mens leverandøren er i en sterk posisjon, f.eks. gjennom tidligere leveranser, vil vi stå igjen med bare den negative virkningen gjennom økt leverandøravhengighet, mens de positive virkningene kanskje ikke oppstår i det hele tatt. Da kan vi havne i en negativ spiral med svak konkurranse og lite innovasjon.
+
+Det er en risiko for at krav om innovasjon i offentlige anskaffelser kan være et lite kostnadseffektivt virkemiddel for å oppnå mer innovasjon, på samme måte som krav om miljøhensyn i offentlige anskaffelser. Slike krav kan fordyre offentlige innkjøp. Samfunnsøkonomisk lønnsomme innovasjoner kan oppnås mer effektivt gjennom f.eks. interaktiv praksis mellom leverandør og innkjøper.
+
+Ett av målene med å revidere anskaffelsesregelverket har vært å åpne opp for større grad av fleksibilitet, men også dagens regelverk gir et betydelig rom for leverandørdialog. Dersom fleksibiliteten skal kunne utnyttes med godt resultat, må imidlertid virksomhetene sørge for å ha anskaffelsesfaglig spisskompetanse som både kjenner regelverkets handlingsrom og har erfaring med komplekse anskaffelser. Difi og Nasjonalt program for leverandørutvikling har i oppdrag å heve kompetansen i hvordan innovasjonsfremmende anskaffelser skal skje. Formålet er å formidle offentlige virksomheters utviklingsbehov til markedet på et tidlig stadium og på en så effektiv måte at bedriftene kan komme fram til bedre løsninger.
+
+1.  **7.8.5 Kommisjonens vurderinger**
+
+*Offentlige anskaffelser kan og bør være en kilde til innovasjon og produktivitetsforbedringer i offentlig sektor. Men kommisjonen pekte i første rapport på at anskaffelsesregelverket og praktiseringen av dette, sammen med organiseringen av innkjøpene, gir ineffektive anskaffelsesprosesser med høye administrative kostnader.*
+
+*Kommisjonen mener det er behov for forenklinger av loven om offentlige anskaffelser. Formålet med lov om anskaffelser bør være effektiv ressursbruk. Andre mål og hensyn, for eksempel miljø og andre samfunnshensyn, vil kunne svekke konkurransen på leverandørsiden og gjøre offentlige anskaffelser dyrere. Det vil også gjøre regelverket komplisert og vanskelig å praktisere i tråd med hovedformålet.*
+
+*Kommisjonen mener det bør være færrest mulig andre mål enn effektiv ressursbruk. Ethvert nytt mål vil kunne svekke konkurransen, fordyre offentlige innkjøp og komplisere regelverket. Andre mål kan nås mer effektivt gjennom andre og mer direkte virkemidler. Uklare regler der det må gjøres mange skjønnsmessige vurderinger kan forhindre effektiv ressursbruk og øker risikoen for korrupsjon. Kommisjonen støtter derfor forenklingsutvalgets vurdering om at ikke-anskaffelsesfaglige krav ikke bør være en del av anskaffelsesregelverket.*
+
+*Kommisjonen mener økonomiregelverkets krav til effektiv ressursutnytting, sammen med annen lovgivning, ivaretar nødvendige krav til etterrettelighet og god økonomiforvaltning. De særnorske reglene for anskaffelser under EØS-terskelverdien bidrar til mer byråkratiske prosesser og bør derfor oppheves.*
+
+*Kommisjonen understreker betydningen av ledelsesforankring og innkjøpsfaglig kompetanse i virksomhetene for gjennomføringen av effektive anskaffelsesprosesser. Gode og framtidsrettede løsninger forutsetter at man klarer å utnytte kunnskap hos leverandøren. Innkjøpsprosedyrer som innebærer tettere samhandling med leverandører (for eksempel innovasjonspartnerskap) kan bidra til større innovasjonsgrad i offentlige anskaffelser, men stiller krav til innkjøpsfaglig kompetanse.*
+
+1.  **Bruk av IKT i offentlig sektor**
+
+    1.  **Innledning**
+
+Digitalisering kan gi store produktivitetsgevinster. En rapport fra NyAnalyse AS (2015) viser at digitaliseringen stod for nesten 30 pst. av produktivitetsutviklingen i Norge i perioden 1995–2005, og dette økte til 50 pst. i perioden 2006–2013. Finansnæringen har siden 2000 hatt en gjennomsnittlig årlig produktivitetsvekst på 4,5 pst., og regner selv med at digitalisering er viktigste drivkraft. DnB har antydet at uten digitalisering ville de trengt minst 6 000 flere årsverk for å levere dagens tjenester. A-ordningen, som ble innført 1. januar 2015, er en samordnet, digital rapportering fra arbeidsgivere om inntekt, arbeidsforhold og skattetrekk til Skatteetaten, NAV og Statistisk sentralbyrå. Beregninger viser at ordningen vil gi arbeidsgiverne årlige besparelser på 600 mill. kroner. I tillegg kommer mindre ressursbruk i offentlig forvaltning.
+
+1.  **Etablering av direktoratet for e-helse**
+
+Helsesektoren er et område der man både har statlige, kommunale og private aktører og der utfordringene med samordningen har blitt beskrevet i flere NOUer og stortingsmeldinger. Fra 1. januar 2016 er Direktoratet for e-helse opprettet. Direktoratet vil ha som en av sine viktigste oppgaver å samordne IT-utviklingen i helsesektoren, med ansvar for styring, utvikling og gjennomføring av nasjonale IT-prosjekt. I tillegg får det ansvar for forvaltning og utvikling av lover og forskrifter og IT-standarder i helsesektoren. Direktoratet skal ha tett samarbeid med Helsedirektoratet som faglig normerende etat.
+
+Helsesektoren består av over 17 000 aktører, fordelt på fire regionale helseforetak og 428 kommuner. Et eget e-helsedirektorat vil gi sterkere nasjonal styring av e-helsefeltet. Til nå har situasjonen vært preget av svak nasjonal styring og lite tilpassede virkemidler. Med forventninger til digitale tjenester endres også kravene til kompetanse, og det oppstår et behov for større fagmiljø innenfor e-helse.
+
+Et eget e-helsedirektorat gjør det mulig med en sterkere styring av den nasjonale IT-porteføljen, bl.a. ved å etablere en mer helhetlig organisering av ansvaret for IT. Dermed øker også gjennomføringsevnen.
+
+Mange aktører bestiller mye av det samme hver for seg, med bare små ulikheter. Dermed må leverandørene bruke ressurser på å tilpasse løsninger, i stedet for å jobbe med det som kan gjøre systemene bedre. Med den nye styringsmodellen vil det ideelt sett bli gjort felles bestillinger basert på felles kravspesifikasjon. Det skal gi bedre forutsigbarhet for IT-leverandørene, slik at de får mulighet til å bruke tid og ressurser på å utvikle bedre løsninger. Når det for eksempel er laget spesifikasjoner for en løsning for fastlegene, vil det også bli satt av en total pott med penger til anskaffelse av løsningen.
+
+**\[Boks slutt\]**
+
+Et viktig grep for å modernisere offentlig sektor er å ta igjen et etterslep i modernisering av eksisterende IKT-plattformer, noe som krever store investeringer (SINTEF 2014). Samtidig må større deler av offentlig sektor videreutvikle digitale tjenester for brukerne, og digitalisere og endre interne arbeidsprosesser. Mer selvbetjening kan både være positivt for brukerne og øke effektiviteten, slik en f.eks. har sett det for finansielle tjenester de siste årene. Fra offentlig sektor finnes tilsvarende eksempler, bl.a. innenfor Skatteetaten, Lånekassen og registrene i Brønnøysund.
+
+Det er stort sprik mellom offentlige virksomheter i hvor langt de har kommet i digitalisering av tjenester og arbeidsprosesser. Når noen har kommet kort i digitaliseringsarbeidet, kan det begrense mulighetene andre virksomheter har til å videreutvikle sine tjenester. På enkelte områder er det bl.a. begrenset samhandling mellom kommunale og statlige IKT-løsninger, noe som påvirker effektiviteten i saksbehandlingsprosessen. Etableringen av Direktorat for e-helse er et tiltak for å løse dette problemet i helsesektoren, se omtale i boks 7.7.
+
+Flere rapporter (Difi 2011 og Rambøll 2015) dokumenterer utfordringer offentlige virksomheter står overfor for å lykkes med digitalisering. Det pekes på manglende forståelse av digitalisering som strategisk virkemiddel for fornying og effektivisering, manglende forankring på ledernivå, dårlig gjennomføring av IT-prosjekter, mangelfull organisatorisk implementering og svakheter i realisering av gevinster. For å lykkes er det avgjørende at lederne har god strategisk forståelse av at digitalisering er en av de viktigste drivkreftene for forvaltningsutvikling og effektivisering. Det er et topplederansvar å sette digitalisering og virksomhetsutvikling i en strategisk sammenheng (Difi 2013a). Ansvaret for å forstå hvordan teknologi kan bidra til utvikling av virksomheten er ikke lenger noe ledere kan delegere til spesialister. Mangel på teknologiforståelse og strategisk IKT-kompetanse blant ledere i offentlige virksomheter kan begrense evnen til å opptre som kompetent bestiller av IKT fordi en ikke evner å se for seg hvordan teknologi kan være med på å utvikle organisasjonen (Difi 2014a).
+
+Styringen og organiseringen av digitaliseringstiltak på tvers av sektorer og forvaltningsnivåer fungerer ikke tilfredsstillende i dag. Mest slående er mangelen på samarbeid mellom kommunene. For å realisere mer av digitaliseringspotensialet i offentlig sektor, bør samordningen styrkes. God samordning på tvers av sektorer og forvaltningsnivåer forutsetter at det gis tilstrekkelige fullmakter til de som skal samordne. Erfaringene med store IKT-prosjekter i offentlig sektor har ofte vært dårlige, med altfor høye ambisjoner og store kostnadsoverskridelser. Slike erfaringer bør brukes til å få større realisme i planleggingen, bedre gjennomføring av prosjektene, unngå kostnadssprekk og oppnå etterfølgende gevinstrealisering. I IKT-prosjekter bør det vurderes om valg av løsning kan baseres på «standard hyllevare». På den måten kan kostnader knyttet til utvikling og vedlikehold holdes nede, og det blir enklere å videreutvikle systemene. Et stort innslag av «skreddersøm» kan medføre at man over tid blir sittende med utdaterte og lite velfungerende systemer. Samtidig vil det i en del tilfeller være slik at markedet ikke tilbyr «hyllevare» som er egnet til å løse de konkrete behovene som en virksomhet har. Særlig gjelder dette for en del saksbehandlingssystemer hvor saksbehandlingsprosessen og rutinene må følge et regelverk som er spesifikt for den enkelte virksomhet. Da kan «skreddersøm» være mest egnet.
+
+Kommisjonen har merket seg at stortingsflertallet i forbindelse med avtalen som ble inngått om statsbudsjettet for 2016 (Stortinget 2015c) ber regjeringen om å sette ned et utvalg som skal vurdere en omorganisering av det statlige digitaliseringsansvaret slik at en sikrer en sterkere samordning mellom sektorer og med kommunene. Spesielt skal det vurderes om den danske måten å organisere dette på er riktig for Norge.
+
+1.  **7.9.2 Norge er langt framme, men utviklingen er svak**
+
+I den første rapporten pekte kommisjonen på at mens norsk forvaltning var tidlig ute i internasjonal sammenheng med å ta i bruk digital teknologi, har vi sakket etter de siste årene. Den samme tendensen ser vi i andre undersøkelser. EUs *Digital Economy and Society Index *(EU-kommisjonen 2015) måler hvor avanserte de europeiske landene er når det gjelder bredbånd, befolkningens digitale kompetanse, bruk av internett, digitalisering av offentlige tjenester og digitalisering i næringslivet. Landene plasseres i tre nivågrupper: høy, middels og lav. Norge er, sammen med Danmark, Sverige, Nederland, Finland og Island, i gruppen som scorer høyest i 2015, men vi er rangert nederst av landene i «vår» gruppe. I *United Nations e-Government survey *(United Nations 2015), som sammenligninger e-forvaltning i 193 land, rangeres Norge som nummer 13 i 2014, ned fra nummer 8 i 2012. I kategorien digitale tjenester har scoren falt jevnt fra nummer 1 i 2008 til nummer 18 i 2014, hvor norsk forvaltning særlig skårer lavt for mer avanserte tjenester.[^50]
+
+En sterk drivkraft for mange av landene som har hatt framgang, er at finanskrisen i 2008 har gjort det nødvendig med tiltak for å begrense offentlige utgifter. Det har vært satset på digitalisering for å bidra til effektivisering av offentlige tjenester og utgiftsreduksjoner i offentlig sektor. Den samme drivkraften har ikke norsk offentlig sektor hatt.
+
+1.  **7.9.3 Andre lands strategier for digitalisering av offentlig sektor**
+
+Selv om det brukes store ressurser på digitalisering av offentlig sektor i Norge, kan det stilles spørsmål ved effektiviteten i digitaliseringsarbeidet. Andre europeiske land har «kniven mer på strupen» når det gjelder å finne finanspolitisk handlingsrom. Mange av disse landene har en mer aktiv strategi for å utnytte potensialet i den digitale teknologien, samtidig som flere land også har bedre systemer for å sikre gevinstene fra digitaliseringen. Selv om ulike land har organisert forvaltningen ulikt er det grunnleggende likheter, og det er interessant for Norge å lære av andre land.
+
+*Danmark*
+
+I Danmark har Digitaliseringsstyrelsen ansvaret for å implementere regjeringens ambisjoner om økt digitalisering og utbredelse av velferdsteknologi i offentlig sektor. Digitaliseringsstyrelsen ligger under Finansministeriet, og har en samordningsrolle for digitalisering og ansvar for enkelte fellesløsninger. Under Finansministeriet har Moderniseringsstyrelsen ansvar for modernisering av offentlig sektor.
+
+Den danske regjeringen, kommuner og regioner samarbeider om en felles strategi for digitalisering av offentlig sektor. Den er et forpliktende samarbeid mellom partene for gjennomføring og gevinstrealisering, og strategien er finansiert av staten, kommunene og regionen i fellesskap. Strategien handler om å utnytte potensialet i den digitale teknologien for å tilby innbyggerne bedre tjenester med reduserte kostnader. Ifølge Digitaliseringsstyrelsen<sup> </sup>(2015a) har strategien så langt gitt årlige innsparinger på opptil DKK 2,5 mrd. Den fellesoffentlige digitaliseringsstrategien for 2016–2020 skal sikre et tilgjengelig, raskt og sammenhengende offentlig tjenestetilbud som er kostnadseffektivt, og som understøtter vekst og produktivitet i virksomhetene. Samtidig er det et mål at den nye strategien skal bidra til å frigjøre et ytterligere betydelig økonomisk potensial i offentlig sektor fram mot 2020 (Digitaliseringsstyrelsen 2015a).
+
+Digitaliseringsstrategien for 2011–2015 kjennetegnes ved tydelige prioriteringer og tett oppfølging av status og framdrift. Digitaliseringen skal skje etter de tre hovedsporene digital kommunikasjon, digital velferd og tettere offentlig, digitalt samarbeid. Disse er igjen delt opp i 12 områder som til sammen inneholder 60 tiltak som gjennomføres i flere «bølger». Med «bølger» menes at det skjer flere trinnvise utvidelser når det gjelder hvilke områder som er omfattet av kravet om digital selvbetjening. Målet er at 80 pst. av innbyggernes kommunikasjon skal skje digitalt i 2015. Folketinget har vedtatt en lov om obligatorisk digital selvbetjening som understøtter dette.
+
+Danske statlige myndigheter har fastsatt en rekke krav for gjennomføring av IKT-prosjekter for å fremme god prosjektgjennomføring og sikre at de planlagte gevinstene realiseres. Formålet er å sikre mer ensartet planlegging og styring, og dermed øke sannsynligheten for vellykkede IKT-initiativer. Alle statlige IKT-prosjekter, uavhengig av størrelse, skal bruke den fellesstatlige IT-prosjektmodell (Digitaliseringsstyrelsen 2015b).
+
+For å bidra til profesjonaliseringen av IT-prosjekter har Finansministeriet oppnevnt et IT-prosjektråd bestående av ti private og offentlige toppledere med erfaring fra store IT- eller endringsprosjekter. Digitaliseringsstyrelsen er sekretariat for rådet. En av rådets viktigste oppgaver er å risikovurdere alle IT-prosjekter med budsjett over DKK 10 mill., og gi konkrete anbefalinger om håndtering av risiki i prosjektene. Prosjektene må to ganger i året sende statusrapport om prosjektet til IT-rådet, sende prosjektavslutningsrapport ved prosjektets avslutning og gevinstrealiseringsrapport et år etter prosjektets avslutning. Dersom prosjektet overstiger DKK 60 mill., skal prosjektet også legges fram for regjeringens Finansutvalg. I tillegg skal Finansutvalget orienteres løpende om prosjektet i henhold til en fast tidsplan og Finansutvalget skal også orienteres ved en rekke nærmere definerte vesentlige endringer i prosjektet.
+
+Statusrapportene fra prosjektene er grunnlag for en samlet statusrapport for de store statlige IT-prosjektene som publiseres av IT-prosjektrådet to ganger i året. Rådet tildeler alle prosjekter et trafikklys (grønt/gult/rødt) for avvik fra planlagt tidsplan, budsjett og gevinstrealisering.
+
+*Storbritannia*
+
+I 2010 hadde Storbritannia et budsjettunderskudd på 10 pst. av BNP. Finanspolitikken ble strammet inn, men uten at man klarte å redusere underskuddet vesentlig. I 2012 lanserte britene derfor en større reform for effektivisering av statsforvaltningen, Civil Service Reform Plan. Reformplanen er en handlingsplan som identifiserer flere konkrete tiltak for endringer i statsforvaltningen i retning av en mer kostnadseffektiv forvaltning som yter bedre tjenester til innbyggere og næringsliv, bl.a. gjennom bedre bruk av IKT. Britene klarte målet om å spare GBP 20 mrd. innen 2014/2015. De har også satt seg nye ambisiøse mål for innsparinger.
+
+Som en del av reformplanen ble det utarbeidet en digital strategi i 2012. Denne strategien beskriver hvordan forvaltningen skal bli «digital by default»:
+
+«By digital by default, we mean digital services that are so straightforward and convenient that all those who can use them will choose to do so whilst those who can’t are not excluded.»
+
+Strategien inneholder 16 tiltak, med særlig vektlegging av kompetanse og redesign av tjenester. Alle tjenester skal finnes på en felles inngangsportal, GOV.UK. Blant tiltakene er også forenkling av anskaffelsesprosedyrer, støtte for ikke-digitale brukere, ny teknologiplattform, fjerning av juridiske hindringer og samarbeid med partnere i næringsliv og frivillige organisasjoner.
+
+1.  **7.9.4 Store potensielle gevinster, manglende koordinering**
+
+Selv om det stadig produseres rapporter som viser store samfunnsøkonomiske gevinster av IKT-investeringer i offentlig sektor, ser tempoet i digitaliseringen ikke ut til å ta seg særlig opp. Som nevnt innledningsvis skyldes dette bl.a. manglende forståelse i offentlig sektor for digitalisering som strategisk virkemiddel.
+
+Ofte betraktes IKT i stor grad som fysisk infrastruktur. Man bygger helt nytt og gjør lite vedlikehold og justeringer underveis. Etter noen år er vedlikeholdsetterslepet så stort at hele systemet må erstattes. Dette fører også til at mange offentlige virksomheter sitter på IKT-løsninger med utdatert teknologi. Forsinket implementering betyr at man går glipp av gevinster i den perioden løsningen kunne vært på plass. Gevinster spises dessuten opp av høyere driftskostnader fordi både gammelt og nytt system må driftes parallelt. Treg prosjektering og implementering kan dessuten øke risikoen for at det innen prosjektet ferdigstilles har kommet ny og bedre teknologi som kanskje heller burde vært valgt.
+
+Det er ulike grunner til at tilsynelatende svært lønnsomme prosjekter ikke er igangsatt. Det vil alltid være en kø av samfunnsøkonomisk lønnsomme investeringer, og budsjettskranker og prioriterte formål på andre områder tilsier at man ikke kan realisere alle disse på kort sikt. Det kan også være et problem for IKT-satsingen at gevinstene ofte tilfaller andre enn dem som har ansvaret for å drive fram prosjektet. Dette reduserer insentivene for å drive fram lønnsomme prosjekter.
+
+En del virksomheter som ønsker å gjennomføre digitaliseringsprosjekter, rapporterer om at dagens finansieringsmuligheter ikke legger godt nok til rette for å få bevilgning til prosjekter, til tross for at de kan vise til positiv nytteverdi (Rambøll 2015) Dette gjelder særlig for bruttobudsjetterte virksomheter som ikke har egen inntektskilde. En del av disse prosjektene kan da havne i et vakuum, der virksomhetene ikke har midler til å finansiere prosjektene innenfor egne budsjettrammer, og der de ikke blir prioritert i satsingsforslagsprosessen. Samtidig opplever mange virksomheter at satsingsforslagsprosessen trekker digitaliseringsprosjektene i retning av større kompleksitet og omfang. Virksomhetene opplever at de forslagene som går gjennom satsingsforslagsprosessen, enten er regulatoriske, politiske prioriterte områder eller store tverrgående prosjekter, og at mellomstore virksomhetsspesifikke prosjekter ikke blir prioritert. Flere virksomheter opplever derfor at de må gjøre løsningene større enn nødvendig for å få finansiering gjennom satsingsforslagsprosessen. Dette er uheldig, siden erfaring viser at risikoen for å mislykkes med IKT-prosjekter vokser jo større og mer komplekse prosjektene blir.
+
+Som et svar på denne utfordringen etablerer myndighetene fra 2016 en medfinansieringsordning for små og mellomstore digitaliseringsprosjekter i staten. Medfinansieringsordningen innrettes som et investeringstilskudd som dekker deler av investeringskostnadene i prosjektet. Det er et kriterium at prosjektet kan vise til samfunnsøkonomisk lønnsomhet. Ordningen skal bidra til at flere lønnsomme og innovative digitaliseringsprosjekter blir gjennomført, og på den måten bidra til å øke digitaliseringstempoet i offentlig sektor. Samtidig skal ordningen også bidra til at gevinster realiseres som forutsatt. I 2016 er totalrammen for ordningen 75 mill. kroner. Det er Difi som skal forvalte ordningen, og i vurderingen av søknadene skal det legges vekt på virksomhetens plan for realisering av gevinster. Der hvor det er interne gevinster, skal disse tilbakebetales i tråd med gevinstrealiseringsplanen. Børmerutvalget (NOU 2015: 14) har foreslått å utvide statlige virksomheters adgang til å finansiere investeringer ved å trekke på fremtidige budsjetter fra tre til fem år. Dette er et tiltak som legger godt til rette for investeringer i IKT-løsninger der gevinstene i hovedsak tilfaller virksomheten selv.
+
+*Sterkere sentral styring*
+
+Flere[^51] har argumentert for at det er behov for en sterkere sentral styring for å sikre best mulig effektivisering av offentlig sektor gjennom bruk av digital teknologi. Med unntak av en overordnet styrings- og finansieringsmodell foreslått i rapporten Felles arkitektur i offentlig sektor fra 2007 (FAOS 2007), har det ikke blitt konkretisert hvordan en sterkere sentral styring kan organiseres og gjennomføres. Sektorprinsippet står sterkt i Norge, og ansvaret for å initiere og gjennomføre digitaliseringsprosjekter innenfor de ulike fagsektorene hører inn under ansvarsområdet til det enkelte fagdepartementet. Utfordringene som skapes av sektorprinsippet er manglende koordinering og mangel på helhetlig tenkning. Målene som settes for etatene, legger i for liten grad vekt på samhandling med andre virksomheter og derigjennom den totale samfunnsnytten.
+
+Dette fører til manglende gjennomføringsevne og omkamper. 22. juli-kommisjonen påpekte manglende samordning og evne til å gjennomføre besluttede tiltak. Kultur og ledelse har vært viktige faktorer bak dette bildet, der det kjempes kamper mellom sektorer og departementer. Beslutninger følges ikke opp, og man tillater omkamper. Denne kulturen får også konsekvenser på digitaliseringsområdet.
+
+Kommunal- og moderniseringsdepartementet (KMD) er gitt rollen som samordningsdepartement for IKT-politikken. Dette innebærer et ansvar for å identifisere sektorovergripende utfordringer, og å initiere, koordinere og følge opp tverrgående tiltak i forvaltningen. KMD har imidlertid ingen myndighet til å gjennomføre tiltak i sektorene for å fremme nødvendig samordning. Sektoransvaret gjelder, og ansvar for digitalisering i virksomhetene ligger hos det enkelte fagdepartement. Resultatet har blitt at digitaliseringen i staten er fragmentert, og at det er ikke en helhetlig prioritering av hvilke digitaliseringsprosjekter som igangsettes, se boks 7.8.
+
+1.  **Maktkamp og omkamp**
+
+Det har tidvis vært en offentlig disputt mellom Difi og Brønnøysundregistrene om hvem som er «digitaliseringsdirektoratet». Digital postkasse til innbygger er et eksempel der det har vært omkamp om vedtatte beslutninger. Difi har ansvar for digital postkasse til innbyggere, men Brønnøysundregistrene har stilt spørsmål ved valg av løsning. Denne type prosesser medfører både forsinkelser og unødig ressursbruk. Agenda Kaupang omtaler striden mellom Difi og Brønnøysundregistrene i rapporten om evalueringen av Difi (Agenda Kaupang 2014). De er klare i sin kritikk av de to eierdepartementene, NFD og KMD, og deres manglende evne til å samordne og sikre at vedtak følges opp av underliggende etater. Det pekes på at dette har hemmet det samlede digitaliseringsarbeidet og at forventede gevinster ikke realiseres.

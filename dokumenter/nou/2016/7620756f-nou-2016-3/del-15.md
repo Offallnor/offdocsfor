@@ -1,1201 +1,231 @@
-# NOU 2016: 3, del 15 av 20 (side 175–184)
+# NOU 2016: 3, del 15 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 175]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-mange av departementene har et smalt virke­
-område, og at fristelsen til detaljstyring og proble­
-mer med samordning derfor øker.
-
-7.3.4
-
-Benchmarking og evalueringer
-
-Norsk statsforvaltning har de siste tiårene nytt
-godt av en gunstig finansiell situasjon uten
-strenge krav om løpende effektivisering. For 2015
-og 2016 er det lagt opp til årlige budsjettkutt på
-0,5–0,7 pst. av driftsbudsjettene. En liknende løs­
-ning som den danske, se boks 7.1, vil åpne for økt
-transparens om administrative kostnader i norske
-statlige virksomheter og gi muligheter for effekti­
-visering uten at det går ut over kjerneoppgavene.
-For at en benchmarkløsning skal være effektiv og
-ikke gi merbelastning, bør den være basert på
-data som allerede er registrert eller innrapportert.
-Norge har en desentral løsning for lønns- og
-regnskapssystemer i statlige virksomheter.
-Mange virksomheter bruker tjenester fra Direkto­
-ratet for økonomistyring (DFØ). Alle virksomhe­
-ter rapporterer i tillegg inn detaljerte data etter ny
-kontoplan til DFØ. Statens tjenestemannsregister
-inneholder data om ansatte i staten. Statsbygg er
-nå i ferd med å etablere en database for statens
-lokaler.
-Disse dataene, og kanskje også andre, bør
-kunne koples sammen og gjøres tilgjengelige slik
-det f.eks. er gjort i den danske «Statens Bench­
-markdatabase». Virksomhetene kan da måle sine
-administrasjonskostnader opp mot andre, sam­
-menliknbare virksomheter. Dette vil lette arbeidet
-med effektivisering i statsforvaltningen, og styrke
-departementenes styringsdialog med virksom­
-hetene.
-Et problem i bruken av offentlige midler er at
-det ofte er uklart om resultatene man søker ved
-tildeling av midler oppnås. Evalueringer skal i
-prinsippet bidra til slik kunnskap. Det brukes
-anslagsvis 1,5 mrd. kroner på evalueringer i
-Norge hvert år (Hvidsten 2012). Spørsmålet er om
-denne betydelige evalueringsinnsatsen gir resul­
-tater i form av bedre politikkutforming, eller om
-evalueringene kan dekke over interesser og insen­
-tiver som bidrar til ineffektivitet. I perioden fra
-2005 til 2014 ble det i gjennomsnitt registrert over
-200 nye evalueringer på Evalueringsportalen.no
-årlig. Dette er evalueringer som er utført på oppdrag fra departementer og andre statlige virksom­
-heter. I tillegg kommer evalueringer initiert av
-kommuner og andre.
-Evaluering er et virkemiddel for å fremme
-kunnskapsbasert og formålseffektiv politikkutvik­
-ling. Det er stor variasjon i aktiviteter på ulike
-
-175
-Kapittel 7
-
-områder og i tilnærmingsmåter, metoder og aktø­
-rer. Noen evalueringer kan for eksempel være
-strategiske handlinger utført av parter med klare
-interesser og som potensielt kan komme til å igno­
-rere funn som ikke stemmer overens med egen
-ideologi. En evaluering vil først og fremst være en
-kontroll av hvorvidt fastlagte mål er nådd. Den
-danske Rigsrevisjonen (2005) viser til at evaluerin­
-ger sjelden stiller spørsmål ved gjeldende mål og
-normer.
-En gjennomgang fra DFØ (Moberg og Sæter
-2015) viser at evalueringsrapportene i liten grad
-er utformet med beslutningstakere som viktigste
-målgruppe. Det er derfor uklart om rapportene
-som bestilles gir god nok styringsinformasjon.
-Evaluering som planlegges samtidig med at
-det formuleres mål og styringsparametere kan gi
-beslutningstakere bedre og mer målrettet infor­
-masjon på et riktig tidspunkt. Dette forutsetter at
-det er lagt til rette for evaluering i implemente­
-ringsfasen. En metode for å legge til rette for eva­
-luering er innføre reformer som eksperimenter
-ved at man bruker randomiserte utvalg og lar for­
-skere studere effektene. For eksempel kan skole­
-reformer gjennomføres i et begrenset antall sko­
-ler, et begrenset antall klasserom og med et
-begrenset antall elever. Kunnskapsdepartemen­
-tet har satt i gang slik testing på enkelte områder
-(Lillejord m.fl. 2015).
-Ledere kan selv forbedre praksis ved å stille
-krav til når og hvordan evalueringer gjennomføres
-og hva slags informasjon en evalueringsrapport
-skal gi. Videre er det et ledelsesansvar å se til at
-måling, oppfølging og evaluering sees i sammen­
-heng. DFØ har gjennomgått et utvalg evaluerings­
-rapporter (Stat og styring 3 2015) og funnet at slik
-systematisk tilnærming ikke er vanlig i Norge i
-dag. Få virksomheter har en evalueringsfunksjon
-som sørger for en koordinert og lederforankret
-tilnærming. Oftere bestilles evalueringer når det
-oppstår en krise. Evalueringer bestilles også for å
-følge opp krav om rapportering når et prosjekt er
-avsluttet. Før beslutning om å iverksette store
-reformer og satsinger gjennomføres det evalue­
-ringer, spesielt om det er uenighet og behov for å
-begrunne tiltak som ønskes gjennomført. Ønsket
-om å avdekke utilsiktede virkninger kan være en
-viktig begrunnelse for slik evaluering.
-Målet med evalueringer er læring og at kunn­
-skapen fører til en mer effektiv politikkutforming.
-Det er imidlertid ikke noe system for hvordan
-resultatene av evalueringer brukes. Kravet om
-gjennomføring av evalueringer følger av regle­
-ment for økonomistyring i staten og fører til et
-stort antall evalueringer. Uten en plan for hvordan
-
-[Side 176]
-
-176
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-resultatene fra evalueringene skal brukes, kan
-gjennomføringen få preg av en rituell handling
-mer enn en sannhetssøkende prosess. Kravet om
-evaluering kan da innebære en administrativ
-byrde uten å fremme mer effektiv politikkutfor­
-ming. Pålegg fra EU om evaluering av ulike støtte­
-ordninger med svært strenge krav til hvordan eva­
-lueringen skal gjennomføres, vil kunne ha slike
-effekter.
-Selv om kvaliteten på evalueringen er god og
-svarene relevante, er det ikke gitt at resultatene
-blir brukt. De politiske prosessene vil i mange til­
-feller overstyre de faglige anbefalingene. Stad
-skipstunnel er et hyppig brukt eksempel på at
-politiske prosesser overstyrer kunnskapsbaserte
-politikkanbefalinger. Gjentatte utredninger og åtte
-samfunnsøkonomiske analyser har konkludert
-med at en slik investering ikke er lønnsom. Lokale
-interessenter med politisk støtte har holdt prosessen i gang, og forprosjekt for bygging av Stad
-skipstunnel er nå satt i gang med antatt byg­
-gestart i 2018. En kartlegging av nytten av evalue­
-ringer (Samset m.fl. 1993) viser at evalueringene
-ikke brukes i den utstrekning man kanskje kunne
-håpet. Forskerne intervjuet saksbehandlere og
-beslutningstakere i bistandsforvaltningen om
-hvilke læringsarenaer som var viktigst. Av en liste
-på 19 arenaer kom evalueringsrapportene på 15.
-plass.
-Den viktigste innvendingen mot dagens evalu­
-eringspraksis er kanskje at de fleste evaluerin­
-gene gjøres på et altfor sent tidspunkt. Samset
-(2015) beskriver det som at evalueringen ofte blir
-en post mortem-undersøkelse, fordi prosjektet er
-avsluttet – «pasienten er allerede død». For å få
-større nytte av evalueringer, bør de gjennomføres
-tidlig, før planleggingen av nye tiltak. Samset viser
-til den statlige ordningen for kvalitetssikring av
-store offentlige investeringstiltak som et interes­
-sant eksperiment med akkurat dette, se framstil­
-lingen under budsjettmekanismer i 7.4. Den for­
-melle konseptfasen for alle nye prosjekter inne­
-bærer at departementer og etater må gjennom­
-føre en evaluering i forkant, for å identifisere og
-evaluere de mest aktuelle løsningene på et gitt
-problem. Resultatet blir deretter kvalitetssikret
-ved hjelp av eksterne rådgivere, før det eventuelt
-legges fram for regjeringen som foretar kon­
-septvalget, og deretter for Stortinget som fastset­
-ter budsjettet. For andre statlige politikktiltak føl­
-ger det samme kravet til ex-ante evalueringer av
-utredningsinstruksen. Formålet med utrednings­
-instruksen er å framskaffe et best mulig beslut­
-ningsgrunnlag for beslutninger om statlige tiltak.
-Mangelfull utredning øker risikoen for at det fat­
-
-tes beslutninger som ikke lar seg gjennomføre,
-gir uønskede virkninger eller innebærer sløsing
-med samfunnets ressurser.
-Den gjeldende utredningsinstruksen ble fast­
-satt ved kgl. res. 24. juni 2005. Direktoratet for
-IKT og forvaltning (Difi) har dokumentert at
-etterlevelse av dagens utredningsinstruks er svak
-(Difi 2012). Riksrevisjonen konkluderte i Dok.
-3:10 (2012–2013) med at kunnskapsgrunnlaget
-for offentlige tiltak ofte ikke holder tilfredsstil­
-lende kvalitet. I Innst. 81 S (2013–2014) under­
-streker kontroll- og konstitusjonskomiteen beho­
-vet for tiltak på området.
-Kommunal- og moderniseringsdepartementet
-og Finansdepartementet er nå i siste fase av arbei­
-det med å revidere utredningsinstruksen, og ny
-instruks forventes fastsatt i februar 2016. DFØ
-har utarbeidet et utkast til veileder for instruksen.
-
-7.3.5
-Bruk av områdegjennomganger
-Områdegjennomganger kan være et verktøy for å
-evaluere ressursbruken og finne rom for nye satsinger. I OECDs (2013c) «Value for Money Nor­
-way» anbefales Norge å gjennomføre systema­
-tiske områdegjennomganger, bl.a. for å stimulere
-offentlige virksomheter til å analysere egen virk­
-somhet, lære av hverandre, forbedre kvaliteten og
-effektivisere virksomheten.
-På oppdrag fra Finansdepartementet og Kom­
-munal- og moderniseringsdepartementet har
-DFØ og Difi (DFØ 2015) kartlagt bruken av sek­
-toranalyser og evalueringer i en del andre land, og
-oppsummert erfaringer fra tidligere norske ord­
-ninger.
-Tidligere norske erfaringer med
-områdegjennomganger
-Områdegjennomgangene på 1980-tallet handlet
-om å identifisere nye tiltak og strategier i effektivi­
-seringen av offentlig sektor, og fremheves som
-den mest stabile ordningen. Det er likevel uklart
-om ordningen ga noen effekter eller resultater.
-Både departementsgjennomgangene på 1990-tal­
-let og gjennomgangen av tilskuddsordningene på
-1990- og 2000-tallet var innrettet mot å definere
-bedre krav for styring og kontroll med ressurs­
-bruken. Departementsgjennomgangene hadde
-sammenheng med innføringen av økonomiregel­
-verket i staten. Hovedmålet var å bidra til bedre
-styring og forvaltning av midler til administrative
-formål. I rapporten fra DFØ og Difi stilles det
-imidlertid spørsmål ved effekten av ordningen.
-Mange departementer var kritiske til nytten av
-
-[Side 177]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-gjennomgangene, bl.a. fordi det ikke var noe mål
-at gjennomgangen skulle gi grunnlag for innspa­
-ringer.
-Bruk av områdegjennomganger i noen andre land
-I kartleggingen av områdegjennomganger skiller
-DFØ/Difi mellom ulike typer budsjettgjennom­
-ganger. På den ene siden ser de på gjennomgan­
-ger som er direkte knyttet til budsjettprosessen
-og som primært har innsparing eller omfordeling
-som mål. På den andre siden ser de på ulike typer
-evalueringsordninger som ikke, eller i liten grad,
-er koplet til budsjettprosessen, og som har effekti­
-vitets- eller politikkutviklingsmål. I utvalget av
-gjennomganger som er vurdert, finner DFØ/Difi
-en klar overvekt av budsjettgjennomganger med
-formål å øke handlingsrommet i budsjettet ved å
-identifisere mulighetsrommet for innsparinger,
-gjerne fastsatt som prosentvise eller beløpsmes­
-sige mål. Alternativt kan gevinsten av økt effekti­
-vitet i en sektor tas ut i form av økt kvalitet (bedre
-tjenester) og/eller økt kvantitet (flere tjenester).
-Områdegjennomganger kan også være innrettet
-mot å legge grunnlag for endring i organisering
-og bruk av virkemidler, ved å identifisere områ­
-der, sektorer eller saksfelt som fungerer dårlig
-som følge av uklare roller, uheldig organisering,
-dårlige styringssystemer og svak utnytting av IKT.
-DFØ/Difi finner at ordningene de har vurdert,
-ofte har innslag av alle disse formålene.
-DFØ/Difi finner at gjennomganger der det
-kommuniseres tydelig til forvaltningen hva analy­
-sen skal brukes til gir økt gjennomslag og oppslut­
-ning. I rapporten trekkes mangelfulle oppfølgings­
-strategier fram som en svakhet ved flere av ord­
-ningene. Det er også for lite systematisk evalue­
-ring av effekter og resultater av ordningene. Det
-er viktig å skille mellom ordninger som skal løse
-akutte budsjettproblemer og ordninger som har
-mer langsiktige mål.
-Når man skal overføre erfaringer fra ett land
-til et annet er det nødvendig å ta hensyn til at sty­
-ringsmodeller kan variere. Rollen til samordnings­
-departementene er noe ulik fra land til land. Den
-norske modellen innebærer, ifølge DFØ/Difi,
-relativt sterke og selvstendige fagdepartementer
-og relativt sett svakere samordningsdepartemen­
-ter. Gjennomgående er erfaringen at effektive ord­
-ninger for budsjettformål er basert på sterke
-finansdepartementer med nødvendige fullmakter
-til å styre prosesser. DFØ/Difi peker på at for at
-norske ordninger skal kunne fungere over tid er
-det behov for å gi ansvarlig departement, for
-eksempel Finansdepartementet og/eller Kommu­
-
-177
-
-Kapittel 7
-
-nal- og moderniseringsdepartementet, nødven­
-dige styringsverktøy.
-
-7.3.6
-Kommisjonens vurderinger
-Bedre styring av den statlige forvaltning krever tyde­
-ligere oppdrag og begrensning i antall mål og krav
-den enkelte statlige virksomhet stilles overfor. Det
-må legges vekt på å klargjøre hovedmål og hvilke
-resultater for innbyggerne som forventes, og mindre
-vekt på styring av aktivitetene. Det bør gis en tydelig
-overordnet «marsjordre» om at løpende innovasjon
-i organisering, teknologibruk og tjenesteytelser for­
-ventes, og at gevinster skal hentes ut og gi rom for
-nye tilbud. Øverste politiske ledelse må være ansvar­
-lig for å se til at slike prosesser pågår.
-Det er krevende å få til omstillinger og avvikling
-av aktiviteter. Virksomhetene bør i større grad
-utnytte sitt handlingsrom for omprioriteringer
-innenfor sitt ansvarsområde, herunder å avvikle
-oppgaver og enheter som gir liten effekt til fordel for
-tiltak som gir større effekt for innbyggerne. I
-kapittel 5 er situasjonen for universiteter og høgsko­
-ler (UH-institusjoner) vurdert, og vi finner at flyt­
-ting av ressurser fra svake til gode forskningsmiljøer
-er mangelfull. Ledelsen ved institusjonene synes å
-mangle styringsrett og handlingsevne, særlig i for­
-bindelse med ombemanning og omlokaliseringer.
-Det ligger bindinger i tjenestemannslov og forvalt­
-ningslov og avtaleverk som begrenser handlingsmu­
-lighetene. Kommisjonen antar at slike begrensnin­
-ger har betydning på mange områder av offentlig
-sektor, både i stat og kommune. De institusjonelle
-begrensningene i offentlige virksomheters omstil­
-lings- og fornyingsevne og alternative organisasjons­
-former må vurderes kritisk.
-Om en skal begrense omfanget av sektorbyråkra­
-tiene og øke den samlede effektiviteten, må en dele­
-gere ansvar og akseptere at oppgaver løses på noe
-forskjellige måter i ulike deler av landet og i ulike
-kommuner. En generell heving av den faglige stan­
-darden i kommunene, som følge av en kommunere­
-form, kan være et viktig virkemiddel i en slik pro­
-sess. En bedre samordning mellom statlig og kom­
-munal virksomhet blir viktig. Opprettelsen av et fel­
-les departement for statlig forvaltning og den stat­
-lige politikk overfor kommunene (Kommunal- og
-moderniseringsdepartementet) gir et bedre grunn­
-lag for å se statlig og kommunal virksomhet i sam­
-menheng. Det er viktig at disse mulighetene tas i
-bruk på en aktiv og konstruktiv måte.
-Oppsplitting av departementer og sentralforvalt­
-ning i svært mange sektorer øker problemene med
-styring og samordning, se også kapittel 7.2. Ved
-framtidige endringer i regjeringen bør det være et
-
-[Side 178]
-
-178
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-klart siktemål å redusere antall departementer og
-statsråder.
-For å gjøre det lettere for virksomheter og depar­
-tementer å styre og begrense omfanget av adminis­
-trative utgifter, bør en utvikle et system for bench­
-marking av administrative utgifter som i størst
-mulig grad baseres på regnskaper og andre opp­
-gaver som allerede samles inn og som kan behand­
-les digitalt. Fastsettelse og aktiv oppfølging av en ny
-Utredningsinstruks er et viktig tiltak for en bedre og
-mer effektiv forvaltning.
-Kunnskapen fra evalueringer må brukes aktivt
-og systematisk i politikkutviklingen, både i forkant
-av beslutning, i forbindelse med implementering og
-i vurderingen av behov for endringer senere. Det bør
-gjennomføres bedre foranalyser før man setter i gang
-evalueringer. Det bør i større grad gjøres bruk av
-randomiserte kontrollerte eksperimenter, se kommi­
-sjonens første rapport.
-For mange tiltak bør tidsbegrensninger vurde­
-res, slik at en har stoppunkter der det kan gjøres
-endringer eller nødvendige tilleggstiltak for å oppnå
-ønsket effekt. En slik praksis kan også bidra til at til­
-tak som ikke har ønsket effekt avsluttes, og at unød­
-vendige kostnader dermed reduseres.
-Områdegjennomganger i form av såkalte «spen­
-ding reviews», der målet er å skape og frigjøre res­
-surser til annen anvendelse, kan være et mulig verk­
-tøy. I noen tilfeller vil en mer fullstendig gjennom­
-gang av et politikkområde være nødvendig for å se
-virkemiddelbruken i sammenheng og identifisere
-potensialet for bedre måloppnåelse. Slike gjennom­
-ganger kan innrettes på ulike måter, slik erfarin­
-gene fra andre land viser. For å sikre resultater er
-det nødvendig med klare mål for gjennomgangen.
-
-7.4
-7.4.1
-
-Drivere bak økt ressursbruk
-i offentlig sektor
-
-Ressursbruksmål og
-bemanningsnormer
-En rekke budsjettmekanismer som bl.a. følger av
-hvordan utgiftene på budsjettene blir bestemt,
-kan føre til for dårlig oppmerksomhet om effektiv
-ressursbruk. Én slik mekanisme er der mål for
-ressursbruk blir et mål i seg selv. Utgiftene som
-bevilges blir viktigere enn resultatene som opp­
-nås. I slike tilfeller vil effektivisering i beste fall
-kun bidra til at det blir rom for å gjøre noe som tid­
-ligere ikke ble prioritert i sektoren.
-Slike mål for ressursbruk dekker flere deler av
-offentlig sektor. Noen eksempler er:
-– Mål om 1 pst. av BNP til FoU, med en samlet
-kostnad på om lag 32 mrd. kroner i 2016.
-
-–
-–
-
-–
-–
-
-Mål om 1 pst. av BNI til bistand, tilsvarer om
-lag 33 mrd. kroner.
-Løfter om realvekst på 12 mrd. kroner til syke­
-husene over fire år, som legger press for opptrapping av bevilgningene. Fra 2013 til 2016 er
-veksten her 8,4 mrd. kroner.
-Rusplan med målsetting om opptrapping på 2,4
-mrd. kroner i perioden 2016–2020 vil koste
-nær 500 mill. kroner i økte bevilgninger per år.
-Bindinger fra Stortinget om at kommunenes
-inntekter minimum skal dekke økning i pen­
-sjonskostnader og forventede økte utgifter
-pga. demografi, som gir en kostnadsøkning på
-om lag 2,5 mrd. kroner i året.
-
-En annen type regler som vil binde opp res­
-sursbruken er regler for hvor sterkt ressursbru­
-ken skal vokse på spesielle områder. Den såkalte
-gylne regel i helsesektoren er en slik regel. Den
-går ut på at veksten i bevilgningene til psykisk
-helsevern og rusbehandling hver for seg skal
-være høyere i pst. enn bevilgningene til somatisk
-behandling. Regelen har, i mangel av bedre virke­
-midler, bidratt til å beskytte svake grupper. Like­
-vel kan den svekke arbeidet for å finne de mest
-effektive virkemidler for å gi disse pasientene
-gode tilbud. Regelen ble introdusert av regjerin­
-gen Bondevik II. Den har vært «sovende» fra
-2009, inntil den ble gjeninnført fra og med 2014 av
-Solbergregjeringen.
-En lignende mekanisme, der ressursinnsats
-blir et viktigere mål enn resultater er beman­
-ningsnormer. Offentlig sektors tjenesteproduk­
-sjon er gjennomgående arbeidsintensiv. Lønn­
-skostnadene utgjør 60–75 pst. av egenproduksjo­
-nen. Bemanningsnormer gjelder innenfor en
-rekke sektorer, bl.a. barnehage, grunnskole og
-videregående skole. Bemanningsnormer inne­
-bærer at man i realiteten unndrar en meget stor
-andel av kostnadsbasen fra produktivitetsforbe­
-dringer. Likevel har nye eller utvidede beman­
-ningsnormer blitt diskutert eller vedtatt for deler
-av offentlig sektor:
-– Strengere bemanningsnormer i barnehagesek­
-toren (diskutert)
-– Økt lærertetthet i barneskolen (innført på små­
-skoletrinnene, 1. til 4. klasse)
-– Fireårig forsøksordning på ungdomstrinnene
-fra 2013
-– Psykologer i alle kommuner (vedtatt)
-– Rekruttering av alle nyutdannede politifolk
-(gjennomført)
-– Bemanningsnorm for sykehjem (diskutert)
-
-[Side 179]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kostnaden ved å gjennomføre slike beman­
-ningsnormer er i mange tilfeller svært høye. Res­
-surser vil bli trukket vekk fra andre områder som
-kan få større problemer med å fylle opp stillinger
-med kompetent personale. På flere områder kan
-det være usikkert om hvorvidt økt bemanning
-øker kvaliteten. Bruk av bemanningsnormer kan
-også redusere innsatsen for å finne fram til tiltak
-som har størst positiv effekt på kvaliteten gitt de
-midler som settes inn.
-Bemanningsnormer kan også hindre innova­
-sjon i offentlig sektor. Utviklingen av «smarte
-læremidler» der datasystemene gir elevene kon­
-krete og individtilpassede tilbakemeldinger under
-løsning av oppgaver, gir betydelige muligheter for
-mer effektiv læring i kombinasjon med mindre
-bruk av lærerressurser (Teknologirådet 2015). En
-bemanningsnorm vil innebære at det ikke kan fri­
-gjøres midler for å finansiere investeringene i nye
-teknologiske løsninger, selv om dette vil kunne
-redusere behovet for lærertimer for hver elev.
-
-7.4.2
-Refusjonsordninger og delt ansvar
-En tredje mekanisme som er problematisk ut i fra
-et mål om effektiv ressursutnyttelse er refusjons­
-ordninger.
-I hovedsak er offentlig sektors tjenesteproduk­
-sjon innrettet slik at den virksomheten som
-beslutter omfanget av en aktivitet, også har bud­
-sjettansvaret. På enkelte områder er det imidlertid
-avvik fra dette ansvarsprinsippet, og konsekven­
-sen er ofte at kostnadene øker sterkt der de som
-beslutter tiltak som medfører økte kostnader ikke
-selv må dekke regningen.
-Kommunale pleie- og omsorgstjenester finan­
-sieres delvis av kommunene, delvis med ulike
-statlige øremerkede tilskudd og delvis med
-brukerbetaling. En kartlegging gjennomført av
-Difi (2015a) viser en kraftig økning i samlede til­
-skuddsmidler over Helse- og omsorgsdeparte­
-mentets budsjett. I 2010 var det 11 tilskuddsord­
-ninger med samlet bevilgning på 2,1 mrd. kroner.
-Dette økte til 17 ordninger i 2015 med samlet
-bevilgning 6,2 mrd. kroner. I tillegg kommer topp­
-finansieringsordningen for ressurskrevende helse­
-og omsorgstjenester under Kommunal- og moder­
-niseringsdepartementet.
-Det synes også som om nasjonale mål for
-antall heldøgns omsorgsplasser har fått en uheldig
-symboleffekt, som uttrykk for statlig vilje til satsing på pleietrengende, løsrevet fra omsorgsbildet
-i de ulike lokalsamfunn. Det gis en sterk sti­
-mulans til utbygging av sykehjemsplasser og
-omsorgsboliger gjennom et investeringstilskudd
-
-179
-Kapittel 7
-
-hvor kommunene får dekket opp mot 70 pst. av
-investeringskostnadene, inkludert momskompen­
-sasjon. Satsingen på heldøgns omsorg kan gå på
-bekostning av utbygging av hjemmebaserte tje­
-nester og nye teknologiske løsninger som trolig
-kan gi både en bedre og rimeligere eldreomsorg
-for noen brukere.
-Sverige og Danmark avviklet sine institusjoner
-i eldreomsorgen fra omkring 1990 (Daatland og
-Otnes 2015). I Danmark ble institusjonene gjort
-om fra «pleiehjem» til «ældreboliger» og etter
-hvert også «plejeboliger». De sistnevnte har
-såkalt tett pleiemiljø, og er bemannet og utstyrt
-som pleiehjem, men normalt med høyere
-boligstandard enn de tidligere pleiehjemmene.
-Eldre- og pleieboligene var fra da av juridisk og
-økonomisk regulert som boliger, og beboerne ble
-regnet som borgere og leietakere, ikke som pasi­
-enter eller klienter. Norge har beholdt sykehjem­
-mene. Om lag 32 000 av den norske eldrebefolk­
-ningen bor i dag i sykehjem og 8 000 i omsorgsbo­
-liger, i alt om lag 6 pst. av befolkningen over 67 år
-i det som omtales som heldøgns omsorgsplasser.
-Den kommende generasjon eldre vil ha et
-bedre økonomisk grunnlag for å ta vare på sine
-egne bolig- og omsorgsbehov enn noen tidligere
-generasjon. Den offentlige oppgaven må i større
-grad være å legge til rette for at disse mulighetene
-kan bli tatt i bruk. Boliger bør planlegges med
-utgangspunkt i livsløpsstandard og lokalisert slik
-at både den enkelte og hjelpetjenestene lett kan
-nå dem. Opplysninger om og tilrettelegging for
-bruk av nye teknologiske hjelpemidler må bli en
-sentral oppgave for kommunene. Ny teknologi
-kan gi bedre varsling og kommunikasjon med
-pleiepersonale og gi den enkelte eldre bedre
-muligheter for å hjelpe seg selv. Ikke minst vil
-dette gjelde mulighetene for å mestre kroniske
-sykdommer som kols og diabetes, samtidig som
-den enkelte kan bo i hjemlige omgivelser (Tekno­
-logirådet 2015).
-En særlig dyr ordning er toppfinansieringsord­
-ningen for ressurskrevende tjenester, som refunde­
-rer en andel av kommunenes utgifter til pleie- og
-omsorgstjenester for personer inntil 67 år med
-særlig store hjelpebehov. I 2015 fikk kommunene
-refundert 80 pst. av netto lønnsutgifter ut over et
-innslagspunkt på vel 1 mill. kroner. Antall motta­
-kere har gått opp fra 3 400 i 2004 til 7 500 i 2015.
-De statlige utgiftene har steget fra 1,5 mrd. kroner
-i 2004 til 8,3 mrd. kroner i 2015. Både ressursbruk
-per mottaker og antall mottakere har vokst bety­
-delig. En refusjonsgrad på 80 pst. gir svake insen­
-tiver til å begrense ressursbruken når utgiftene
-overstiger innslagspunktet og til å vurdere om
-
-[Side 180]
-
-180
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-andre løsninger kan gi økonomiske besparelser
-og minst like god behandling.
-Ordningen er samtidig et eksempel på tiltak
-som i stor grad er begrunnet med dagens kommu­
-nestruktur, der mange kommuner er så små at
-innbyggernes behov for særlig ressurskrevende
-tjenester oppfattes som en for stor byrde til å
-kunne håndteres innenfor rammefinansieringen
-av kommunene.
-Også ordningene for tekniske hjelpemidler vil i
-praksis medføre et delt finansieringsansvar som
-kan medføre økt ressursbruk. I dagens system er
-det slik at kommunene langt på vei er bestiller av
-tekniske hjelpemidler, mens staten betaler. Selv
-om staten i dag kvalitetssikrer vurderingene som
-gjøres av kommunene, innvilges i all hovedsak de
-hjelpemidlene kommunens ansatte søker om.
-Dersom det økonomiske ansvaret for denne typen
-hjelpemidler blir overført til kommunene, vil det
-innebære en styrking av kommunenes helhetsan­
-svar for brukerens situasjon, der man unngår en
-oppsplitting av ansvar og overføring av brukere
-mellom ulike offentlige nivåer og etater. Et kom­
-munalt ansvar legger til rette for god samordning
-mellom hele spekteret av kommunale velferdsord­
-ninger. En slik overføring vil også gi kommunene
-mer helhetlig økonomisk ansvar for å vurdere hva
-som samlet sett er best for brukerne.
-Regjeringen har nedsatt et ekspertutvalg som
-skal foreta en helhetlig gjennomgang av hjelpe­
-middelpolitikken. Utvalget skal vurdere endringer
-i dagens ordninger for å møte framtidige krav og
-forventninger.
-For enslige, mindreårige asylsøkere, dekker sta­
-ten 80 pst. av utgiftene dersom kommunene plas­
-serer barna i barnevernet. De gjennomsnittlige
-utgiftene per barn er om lag en million kroner.
-Antallet som omfattes av ordningen vokser sterkt.
-Et annet eksempel er legemidler på blå resept
-som skrives ut av leger og dekkes av Folketryg­
-den. En slik finansiell ansvarsdeling med fare for
-variasjon i forskrivning og manglende kostnadsbe­
-vissthet tilsier at det er viktig å følge opp forskriv­
-ningen. Utvikling av Reseptregisteret vil gjøre det
-enklere å vurdere legenes utskrivningspraksis, for
-eksempel gjennom benchmarking. For noen lege­
-midler, f.eks. kreftlegemidler, er ansvaret for
-finansiering overflyttet til de regionale helsefore­
-takene, som da kan ta et helhetlig ansvar for for­
-målseffektiv bruk av legemidlene.
-
-7.4.3
-Feilaktige priser og rammevilkår
-En annen mekanisme er feilprising, der de statlige
-virksomhetene stilles overfor priser som ikke
-
-reflekterer de underliggende kostnadene, og der­
-for må forventes å gjøre tilpasninger som ikke er
-de mest kostnadseffektive.
-Pensjonsutgifter er en vesentlig del av reelle
-lønnskostnader. De vil kunne utgjøre i størrelses­
-orden 15 pst. av bruttolønn i ordinære offentlige
-virksomheter. For ordinære forvaltningsorganer
-er det likevel slik at utgiftene i sin helhet dekkes
-av Statens pensjonskasse uten premiefinansiering
-fra virksomhetenes side. For yrkesgrupper med
-særaldersgrenser ville pensjonspremier utgjort
-langt mer enn 15 pst. Politiet og Forsvaret er to av
-flere etater med særaldersgrenser der man ikke
-har synliggjort de faktiske kostnadene ved ordnin­
-gene, og der etatene ikke stilles overfor de fulle
-personalkostnadene i egen organisasjon. Dette
-bidrar trolig til feilallokering mellom innsatsfakto­
-rer (personell vs. innkjøpte tjenester, personell vs.
-teknologi, grupper med særaldersgrenser vs.
-grupper uten). Dessuten gjør det at virksomhe­
-tene ikke har insentiver til å stoppe uheldige til­
-pasninger, for eksempel ved at politifolk skifter
-arbeidsplass sent i karrieren til stillinger med sær­
-aldersgrense.
-Børmer-utvalget tilrår i sin utredning (NOU
-2015: 14) i kapittel 9 at: «Det arbeides videre med
-forenkling og standardisering på områder der
-virksomhetene i dag behandles forskjellig, eksem­
-pelvis for pensjonspremier og feriepenger.» Stikk­
-ord vil være sammenlignbarhet og lik behandling.
-Børmer-utvalget foreslår at det skal bli obliga­
-torisk for statlige virksomheter å føre periodisert
-virksomhetsregnskap på virksomhetsnivå. Virk­
-somhetene skal fortsatt rapportere til statsregn­
-skapet etter kontantprinsippet, slik de gjør i dag.
-Et slikt periodisert virksomhetsregnskap vil gi
-mer komplett og detaljert informasjon enn kon­
-tantprinsippet, som i dag ligger til grunn for virk­
-somhetsregnskapet i to av tre statlige virksomhe­
-ter. Det vil også gi et grunnlag for mer konsistent
-sammenligning av regnskap over tid for den
-enkelte virksomhet og muligheter for sammenlig­
-ninger av bl.a. effektivitet på tvers i staten.
-Mangelfulle vurderinger av de reelle kostna­
-der til sikkerhet er en ytterligere mekanisme som
-kan bidra til lite effektiv ressursbruk. Innenfor
-vegsektoren og deler av helsesektoren gjøres det
-systematiske analyser av hvordan ulike tiltak kan
-redusere antall tapte liv. Det hører imidlertid til
-unntakene.
-Gjennomgående vil utgiftene til sikkerhet i
-mye større grad:
-– tilpasses pengerikeligheten i den angjeldende
-sektoren, slik at sikkerhetskrav i petrole­
-umsvirksomheten gjør at prisen per sparte liv
-
-[Side 181]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-–
-
-synes å være mye høyere enn f.eks. i bygge­
-bransjen.
-tilpasses fordi opplevelsen er at man ikke tør å
-stå ved en kalkulert risiko uansett hvor liten
-den er. Et eksempel er sikkerhetstiltak i pla­
-nene for nye regjeringskontorer, der planer om
-ikke lenger å kunne benytte nåværende regje­
-ringslokaler, ikke synes å stå i rimelig forhold
-til sikkerhetsnivået på andre områder. En
-mulig løsning kan være å innføre eksplisitte
-krav til hvordan slike sikkerhetsvurderinger
-skal gjennomføres.
-
-I første rapport ga kommisjonen i kapitel 11 en
-grundig vurdering av krav og reguleringer i bygge­
-og anleggssektoren og behovet for forenklinger.
-Slike krav har betydning for ressursbruken både i
-offentlig og privat sektor, og økte krav og regule­
-ringer har bidratt til en kraftig kostnadsvekst og
-en svekkelse av produktivitetsveksten i sektoren.
-Gjennomføringen av store statlige prosjekter er
-profesjonalisert de senere årene. Prosjekter på
-over 750 mill. kroner må gjennom en toleddet kva­
-litetssikring, først av konseptet (KS1), og senere
-av styringsunderlag og kostnadsoverslag (KS2).
-Hensikten med KS1 er å sikre at man ikke går
-veldig langt i planleggingen av et prosjekt før man
-har gjort et arbeid for å vurdere om hovedinnret­
-ningen av prosjektet er fornuftig (typisk eksempli­
-fisert av om man skal velge tunnel eller bro for å
-krysse en fjord). Hensikten med KS2 er å sikre at
-man har realistisk og fornuftig grunnlag for å
-styre fremdrift og kostnader når prosjektet skal
-gjennomføres. For begge formålene er det grunn
-til å tro at kvalitetssikringsmekanismen har gitt
-positive effekter. Den store gjenstående svakhe­
-ten er hva som skjer i prosjektenes tidlige fase fra
-KS1 til KS2, der en stor del av kostnadsveksten i
-prosjektene skjer. I en studie av 12 offentlige
-investeringsprosjekter har Concept påvist at
-økningen i forventet kostnad i prosjektenes tidlig­
-fase varierer fra 0,6–9,4 mrd. kroner, mens varia­
-sjonen i den etterfølgende gjennomføringsfase er
-langt mindre.
-På oppdrag fra Statsbygg har Menon Analyse
-sammen med DNV GL og ÅF Advansia gått gjen­
-nom kostnadsutviklingen for fire statlige bygge­
-prosjekter fra KS1 til KS2 (Menon 2015). Gjen­
-nom kvalitetssikringen er det dokumentert at
-flere av prosjektene har hatt en kraftig økning i
-forventede kostnader i forprosjektfasen fra KS1 til
-KS2: Campus Ås økte med over 3 mrd. kroner
-(138 pst.), Nasjonalmuseet økte med 1,9 mrd. kro­
-ner (54 pst.), Folkehelseinstituttet økte med over
-
-181
-
-Kapittel 7
-
-800 mill. kroner (30 pst.) og Arkivverket med over
-250 mill. kroner (46 pst.).
-I rapporten peker Menon på følgende årsaker
-for kostnadsveksten: endring i bruttoareal, areal­
-sammensetning, byggets standard (signalbygg,
-miljøambisjon mv.), lokalisering/tomtevalg og
-generelle byggekostnader. Når det gjelder de bak­
-enforliggende årsakene til endringene peker rap­
-porten på:
-1. KVU1/KS1 estimatene er for lave ift. de forut­
-setningene en la til grunn
-2. endring i behov og løsninger på en måte som
-ikke ble forutsett i KVU/KS1
-3. begrenset oppmerksomhet på å holde investe­
-ringskostnaden på nivå med KVU/KS1 estima­
-tene.
-I forkant av en KS1 vil de involverte ha interesse
-av å holde kostnadsestimater på et moderat nivå
-slik at konseptet blir valgt for videre planlegging.
-Men når denne milepælen først er unnagjort, har
-de involverte stor interesse og gode muligheter til
-å legge inn det de ønsker i prosjekter, for eksem­
-pel utvidelser, høyere standard mv. De involverte
-aktørene – både bruker og byggherre – har der­
-med kun få insentiver til å holde kostnadene nede
-i fasen mellom KS1 og KS2.
-Et eksempel på dette er at Statsbygg, som er
-involvert i de fleste statlige byggeprosjekter, ikke i
-tilstrekkelig grad måles på om de f.eks. klarer å
-holde kostnadene per kvadratmeter eller kostna­
-den per ansatt nede i fasen mellom KS1 og KS2.
-Hovedmålet for Statsbygg (ifølge tildelingsbrevet)
-er gode statlige lokalanskaffelser. Prosjekter skal
-gjennomføres innenfor styringsrammen og til
-avtalt tid, og lokalene skal være «bærekraftige og
-energieffektive». Til og med 2015 var Statsbygg
-pålagt å stille høyere energikrav til nye bygg enn
-kravene i teknisk forskrift. Dette kan i seg selv ha
-virket kostnadsdrivende, selv om det også gir
-muligheter for reduserte levetidskostnader. Prak­
-sisen følger av pålegg gjennom tildelingsbrevet og
-uttrykkes i f.eks. Statsbyggs miljøstrategi 2015–
-2018, der Statsbygg tar mål av seg å være en
-pådriver og rollemodell på miljøfeltet. I årsrappor­
-ten for 2014 viser Statsbygg selv til at de har flere
-såkalte forbildeprosjekter under prosjektering
-eller bygging med høye miljøambisjoner.
-I fasen fra KS1 og KS2 kan de involverte nokså
-trygt basere seg på en antakelse om at de ikke må
-endre konseptvalg, fordi dette sjelden eller aldri
-har skjedd. Men et betydelig «scope creep» kan
-1
-
-Konseptvalgutredning.
-
-[Side 182]
-
-182
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-gjøre at det alternativet som fremsto som det mest
-lønnsomme i forbindelse med KS1, ikke er det
-lenger. Det kan kanskje eksemplifiseres enklest
-med byggeprosjekter: dersom de nye byggene
-viser seg å bli langt dyrere enn man trodde i KS1,
-bør det være grunnlag for å revurdere beslutnin­
-gen om f.eks. å flytte Veterinærinstitusjonene fra
-Oslo til Ås, eller fra gamle regjeringskontorer til
-nye bygg.
-
-7.4.4
-
-Tiltak for å fange tidstyver og sikre
-effektivitetsgevinster
-
-Statlige virksomheter skal identifisere og rappor­
-tere inn unødvendige oppgaver og prosesser de
-opplever er forårsaket av andre, samt sette i gang
-lokale prosesser for å effektivisere egen virksom­
-het. Per november 2015 var det rapportert inn
-1 795 eksterne tidstyver, det vil si tidstyver som er
-forårsaket av andre enn den aktuelle virksomhe­
-ten. I noen tilfeller er samme tidstyv meldt inn av
-mange virksomheter.
-Eksempler på eksterne tidstyver som er fer­
-digbehandlet og fjernet er:
-– Olje- og energidepartementet har gjennomført
-en forskriftsendring som fjerner dobbeltarbeid
-hos NVE og fylkesmannen. I dag behandler
-NVE pålegg om miljøtiltak og dam-rehabilite­
-ring og enkelte vedtak knyttet til opprustning
-og utvidelse av kraftanlegg, mens fylkesman­
-nen gir samtykke til nødvendig ekspropriasjon.
-Dette innebærer et unødvendig dobbeltarbeid,
-ettersom vurderingene ofte er ganske sam­
-menfallende. For å redusere dobbeltarbeidet
-har myndighetene valgt å forenkle saksbe­
-handlingen for ekspropriasjon i bestemte typer
-vannkraftsaker, ved at NVE også skal gi sam­
-tykke til ekspropriasjon i disse sakene. For­
-skriftsendringen trådte i kraft 1.1.2016, og vil
-frigjøre ressurser hos fylkesmennene uten at
-NVEs arbeidsbyrde økes nevneverdig.
-– Staten betalte 210 000 kroner i 2014 for 60 000
-klimakvoter knyttet til de statsansattes reise­
-virksomhet. De administrative kostnadene
-knyttet til rapportering var på om lag 400 000
-kroner. Denne rapporteringen er nå fjernet og
-erstattet med et system basert på anslag for rei­
-sevirksomheten.
-– Tidligere måtte innbyggere som for eksempel
-får påvist hjertesykdom eller diabetes, søke
-Fylkesmannen om dispensasjon fra helsekra­
-vene for å beholde førerkortet. Fylkesmennene
-mener slik saksgang gir unødvendig byråkrati.
-Nå er ordningen endret, slik at helsetjenesten i
-
-større grad skal avgjøre om det kan gis dispen­
-sasjon.
-Tidstyvregisteringen har, i tillegg til å identifisere
-eget potensial for effektivisering, gitt virksomhe­
-tene et forum for å ta opp oppgaver som er pålagt
-av andre, og som oppleves å kreve uforholdsmes­
-sig mye ressurser i virksomheten. Av 1 795 rap­
-porterte eksterne tidstyver er bare 66 registrert
-som fjernet, og 312 som i ferd med å bli fjernet.
-Det påpekes at tidstyver som er registrert med
-uendret status, også kan være fjernet, men at
-dette ikke har blitt registrert i databasen. Mange
-virksomheter har også benyttet kravet om rappor­
-tering av tidstyver som en inspirasjon til en intern
-gjennomgang av ressursbruk. Fjerning av tidsty­
-ver krever ressurser til vurdering og gjennomfø­
-ring. Når den som bærer kostnadene ved en tids­
-tyv er en annen enn den som skal ta arbeidet med
-å fjerne den, vil dette arbeidet lett bli nedprioritert
-til fordel for virksomhetens egne prosesser, med
-svak fremdrift som resultat.
-I budsjettforslaget for 2015 introduserte Regje­
-ringen et effektivitetskutt kalt avbyråkratiserings­
-og effektivitetsreformen. Forslaget var opprinne­
-lig et kutt på 0,5 pst. som ble forhøyet til 0,6 pst.
-ved stortingsbehandlingen av budsjettet. I bud­
-sjettet for 2016 ble kuttet etter stortingsbehand­
-ling økt til 0,7 pst. Reformen bygger på lignende
-ordninger i Danmark, Finland og Sverige og anbe­
-falinger fra OECD. Den tar sikte på å sikre at
-gevinster av normale produktivitetsforbedringer
-kommer hele det statlige fellesskapet til gode og
-ikke bare fører til utilsiktet merforbruk i de
-enkelte etatene. Reformen gir virksomhetene et
-klart insentiv til å gå gjennom egne oppgaver og
-prosesser, på jakt etter oppgaver som kan utføres
-enklere eller som virksomheten til og med kan
-slutte å utføre. Effektivitetskuttet kan imidlertid
-også utfordre kapasiteten til å gjøre endringer.
-Stor grad av statlig detaljstyring kan gjøre det kre­
-vende å realisere effektivitetsgevinster.
-Det er grunn til å tro at det også i kommune­
-sektoren er muligheter til løpende effektivisering
-av virksomheten. I Danmark er det innført en ord­
-ning for uttrekk av slike gevinster, som inngår i
-den årlige forhandlingen om inntektsutviklingen
-mellom kommunesektoren og regjeringen. Det
-gjøres et uttrekk eller omprioriteringsbidrag på 1
-pst. av størstedelen av de kommunale utgiftene,
-hvorav en del blir tilbakeført til kommunesekto­
-ren til bruk på prioriterte områder. Det kan være
-grunn til å vurdere liknende tiltak i Norge.
-
-[Side 183]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-7.4.5
-Utdeling av rettigheter og privilegier
-På mange områder har offentlig forvaltning
-ansvar for reguleringer av en rekke rettigheter og
-for tildeling av privilegier med potensielt stor øko­
-nomisk verdi. Måten disse rettighetene blir for­
-delt på kan både ha stor betydning for hvor effek­
-tivt ressursene blir brukt, og for hvilke grupper
-som nyter godt av slike rettigheter og privilegier,
-f. eks. i form av konsesjoner eller skattefordeler.
-Under beskrives noen slike rettigheter og privile­
-gier.
-Kraftintensiv industri
-Det finnes en rekke eksempler på at kraftkre­
-vende industri gis betydelige fordeler gjennom
-bl.a. gratis utslippskvoter, lave kraftpriser og fra­
-fall av hjemfallskrav:
-Vederlagsfrie kvoter:
-– Innenfor EUs kvotesystem skjer det en omfat­
-tende tildeling av vederlagsfrie kvoter. Tildelin­
-gen er som hovedregel basert på historisk pro­
-duksjon multiplisert med utslippsfaktorer.
-Omfanget av sektorer som omfattes, er meget
-stort. Norske bedrifter, inkludert petrole­
-umsvirksomheten, forventes å kunne motta i
-størrelsesorden 130 mill. vederlagsfrie kvoter
-for perioden 2013–2020. Antallet vil kunne
-påvirkes av bl.a. kapasitetsendringer. Det er
-stor usikkerhet knyttet til kvoteprisen på lang
-sikt. Med en kvotepris på mellom 70 og 80 kro­
-ner per tonn CO2 har forventet tildeling av
-vederlagsfrie kvoter til norske bedrifter en
-verdi på mellom 9 og 10 mrd. kroner.
-– Ordningen er en del av EUs kvotesystem. Alle
-land som er del av kvotesystemet har utdelt
-vederlagsfrie kvoter til sine bedrifter, og
-reglene for tildeling av kvoter er harmonisert.
-Eventuelle endringer må derfor skje på euro­
-peisk nivå.
-Fritak for elsertifikatplikt:
-– Kraftleverandører og forbrukere med egen
-kraftanskaffelse har en lovpålagt plikt til å
-kjøpe sertifikater for en bestemt andel av sitt
-forbruk. Kraftkrevende industri er imidlertid
-ikke pålagt sertifikatplikt. Fritaket for elsertifi­
-katplikten utgjør en støtte på i størrelsesorden
-270 mill. kroner i 2014.
-– Elsertifikatordningen avsluttes i 2020 og bør,
-etter Produktivitetskommisjonens vurdering,
-ikke fornyes, se også tilråding i Produktivitets­
-kommisjonens første rapport.
-
-183
-Kapittel 7
-
-CO2-kompensasjon for industrien:
-– Det er opprettet en kompensasjonsordning for
-CO2-innslaget i kraftprisen. Ordningen inne­
-bærer at norsk industri delvis kompenseres for
-økte kraftpriser som følge av EUs kvotesystem
-for CO2-utslipp. Kompensasjonsordningen
-medfører at de deler av industrien som er
-omfattet av EUs kvotedirektiv ikke står overfor
-den reelle kvoteprisen. Ordningen kan føre til
-at det gjennomføres større og dyrere utslipps­
-reduksjoner innenfor kvotesystemet uten at de
-samlede utslippene reduseres. For 2014 ble det
-utbetalt 223 mill. kroner, mens det i 2016 er
-budsjettert med 524 mill. kroner til ordningen.
-– Kommisjonen mener ordningen bør avskaffes.
-Den bidrar til å svekke både insentivstrukturen
-og legitimiteten til kvotesystemet.
-Hjemfallsgaven:
-– Ved innføringen av konsolideringsmodellen i
-Ot.prp. nr. 61 (2007–2008) ble det åpnet for at
-private eiere av konsederte kraftverk kunne
-selge 2/3 eller mer til offentlige eiere før hjem­
-fall inntrer. Nåverdien av at staten på denne
-måten frafalt sitt framtidige krav på hjemfall ble
-anslått til i størrelsesorden 10–15 mrd. kroner
-i 2008.
-Oppdrettskonsesjoner
-Oppdrettskonsesjoner i sjø er et knapt gode med
-betydelig verdi. Oppdrettskonsesjonene som ble
-tildelt gjennom auksjon i 2013 ble verdsatt til mel­
-lom 55 og 66 mill. kroner. Utdeling av slike konse­
-sjoner til en pris lavere enn markedspris, slik det
-bl.a. ble gjort i konsesjonsrundene i 2009 og 2013,
-innebærer et betydelig subsidieelement til enkel­
-taktører. Konsesjonene er omsettelige, og gevin­
-sten kan dermed realiseres med én gang. Utde­
-ling ved auksjon gir en objektiv og effektiv måte å
-dele ut tillatelser på, i motsetning til skjønnsba­
-serte kriterier. Staten har blitt dømt til å betale
-erstatning til enkelte selskaper som ikke fikk kon­
-sesjon i 2009, da de var uenige i tolkningen av de
-skjønnsbaserte kriteriene.
-Auksjon innebærer at oppdrettstillatelsene går
-til de aktørene som verdsetter dem høyest. Høy
-betalingsvillighet vil bl.a. reflektere at de evner å
-produsere mer effektivt enn andre. Oppdrettskon­
-sesjoner i sjø bør som prinsipp deles ut til høystby­
-dende gjennom auksjon.
-I noen tildelingsrunder har det blitt delt ut rett
-til å øke eksisterende kapasitet framfor nye konse­
-sjoner. I 2015 kunne alle eksisterende oppdrettere
-for eksempel søke om 5 pst. økt kapasitet. Det
-
-[Side 184]
-
-184
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-innebærer et privilegium for allerede etablerte
-aktører framfor nye, og for store aktører framfor
-små. Dette er en inngangsbarriere som må antas å
-være konkurransehemmende. Alle utlysninger av
-oppdrettskonsesjoner bør som prinsipp være til­
-gjengelige for alle.
-I 2015 er det innført en ny type konsesjon,
-utviklingskonsesjoner. Det innebærer at kommer­
-sielle foretak kan få vederlagsfrie utviklingstillatel­
-ser i opptil 15 år mens de driver med utvikling
-som skal innebære betydelig innovasjon. Prosjek­
-tene kan være store og dermed få tildelt mange til­
-latelser. Underveis kan selskapene produsere og
-selge oppdrettsfisk på vanlig måte. Det er også
-bestemt at tillatelsene kan konverteres til kom­
-mersielle, tidsubegrensede tillatelser etter
-utviklingsperiodens utløp, mot et vederlag fastsatt
-til 10 mill. kroner. Dagens markedspris for kom­
-mersielle tillatelser kan, på bakgrunn av forrige
-auksjonsrunde, anslås å være om lag 60 mill. kro­
-ner. Utviklingskonsesjonene innebærer altså bety­
-delige privilegier, både fordi verdien av å produ­
-sere fisk i perioden kan være høy og fordi konver­
-tering til kommersielle tillatelser vil skje til sterkt
-rabatterte priser.
-Landbruk
-Landbruksnæringen er en av de mest privilegerte
-næringene i Norge, som er grundig behandlet i
-kommisjonens første rapport. Det ble pekt på at
-landbrukspolitikken består av et komplekst sys­
-tem av økonomiske og juridiske virkemidler som
-trolig innebærer betydelige velferdstap. Kommi­
-sjonen anbefalte bl.a. at støtte og reguleringer
-som hemmer effektive tilpasninger i næringen
-reduseres eller avvikles.
-Fiskeri
-Fiskekvoter tildeles i dag uten vederlag. Dette kan
-ses på som tildeling av et privilegium – retten til å
-fiske. Fiskeriressursene utgjør betydelige verdier
-for det norske samfunnet og gir opphav til res­
-sursrente som til nå ikke har vært beskattet.
-Begrunnelsen for dette har vært at ressursrenten
-skal tilfalle næringen og kystsamfunnene. Det er
-antakelig også en stor potensiell ressursrente som
-ikke realiseres, bl.a. på grunn av kvotesystemets
-utforming.
-For å realisere ressursrenten er det nødvendig
-å gjøre kvotesystemet mer fleksibelt, slik at kapa­
-siteten blir bedre utnyttet og lønnsomheten blir
-høyere. Et viktig argument for en ressursrentebe­
-skatning er også at det nå bare er forholdsvis få
-
-aktører som har adgang til å utnytte det knapp­
-hetsgodet som fiskeressursene er. Verdiøkningen
-som skapes ved utnytting av det knappe godet bør
-derfor tilføres fellesskapet. Dette er et argument
-som styrkes jo færre aktører som har en slik
-adgang til å drive fiske.
-Særbehandling av sjøfolk
-Maritim næring mottar betydelige privilegier, som
-for eksempel tilskuddsordningene for sysselset­
-ting av sjøfolk. Dette er en ordning som vrir res­
-sursbruk mellom næringer og utgjør en betydelig
-utgift på statsbudsjettet. Kommisjonen anbefalte i
-sin første rapport at en bør unngå å subsidiere
-anvendelse av arbeidskraftressurser i en spesiell
-næring.
-
-7.4.6
-
-Kommisjonens vurderinger
-
-Det overordnede målet for offentlig virksomhet må
-være gode resultater for innbyggerne, med en effek­
-tiv bruk av ressursene. Den viktigste mekanisme for
-å ivareta dette er budsjettprosessen, hvor alle
-interesser og ønsker blir avveid til en endelig priori­
-tering. Budsjettprosessen skal sette søkelys på kost­
-nader og nytte av ulike tiltak og de beste prosjektene
-skal velges ut. Budsjettprosessen skal også revurdere
-gamle prosjekter og virksomheter. Arbeidet med
-statsbudsjettet og årlige budsjettvedtak i kommuner
-og fylkeskommuner gir politisk handlefrihet og
-ansvar for pengebruken. Som vist i dette kapitlet er
-det mange føringer for pengebruken som reduserer
-handlefriheten og ansvaret.
-Når mål om en viss ressursinnsats eller beman­
-ning på eller over visse minstenormer blir styrende,
-svekkes motivasjonen for effektiv ressursbruk. Kom­
-misjonen mener generelt en må være varsom med
-slike ressursmål og detaljerte føringer for ressurs­
-innsatsen i offentlig sektor.
-Kommisjonen går inn for at statsbudsjettet gjen­
-nomgås systematisk med sikte på å begrense antall
-ordninger som binder budsjettet til bestemte normer
-for ressurs- eller bemanningsbruk. Refusjons- og til­
-skuddsordninger som svekker effektiviteten i kom­
-munal tjenesteyting bør også gjennomgås og stram­
-mes inn. De offentlige organer som har ansvar for
-en oppgave, bør i størst mulig grad ha et helhetlig
-økonomisk ansvar for løsningen av oppgaven, slik
-at ressursene brukes mest mulig effektivt.
-Kommisjonen støtter Børmer-utvalgets anbefa­
-ling om at det innføres et opplegg for kostnadsstyrt
-prosjektplanlegging i staten. Det vil kunne bidra til
-å redusere de betydelige kostnadsøkninger i offent­
-lige investeringsprosjekters tidligfaser. I tillegg bør
+En konsekvens av at det blir mange flere eldre i befolkningen er at etterspørselen etter arbeidskraft vil endres. Særlig vil etterspørselen etter helse- og omsorgstjenester øke kraftig. Økt produktivitet i helse- og omsorgssektoren vil være et viktig bidrag til å løse det framtidige arbeidskraftsbehovet. Denne sektoren er betydelig mer arbeidsintensiv enn den norske gjennomsnittsnæringen, og det innebærer at produktivitetsøkninger kan være særlig viktige her, samtidig som potensialet kan være stort. Økt bruk av velferdsteknologi kan f.eks. frigjøre arbeidskraft til andre oppgaver og redusere veksten i sysselsettingen i sektoren (Teknologirådet 2015). Historisk har sysselsettingen og utgiftene til helsesektoren imidlertid vokst klart sterkere enn det som kan forklares av demografiske forhold alene (Holmøy m.fl. 2014). Det tyder på at produktivitetsveksten i helsesektoren ikke har blitt tatt ut i form av lavere vekst i ressursbruken, men i økt standard og bedre tjenester. Høyere produktivitet i helse- og omsorgssektoren, inkl. bruk av ny teknologi og ny løsninger, vil imidlertid ikke være tilstrekkelig til å løse det økte arbeidskraftsbehovet alene. Også antallet ansatte i sektoren vil øke.
+
+I dag leveres store deler av omsorgstjenestene av offentlig sektor, og det offentlige betaler 75–80 pst. av de samlede helseutgiftene (NOU 2010: 13, Damvad 2014). Ansvaret er delt mellom kommunene og staten, der kommunene har ansvaret for primærhelsetjenesten og pleie- og omsorgstjenesten og staten har ansvaret for spesialisthelsetjenesten. I tillegg har fylkeskommunene ansvar for den offentlige tannhelsetjenesten. De langsiktige beregningene som ble presentert i kapittel 4, tegner en utvikling innen helsesektoren som ikke synes bærekraftig for offentlig sektor slik den er organisert i dag.
+
+Framover vil det trolig tvinge seg fram flere private tilbydere av helsetjenester. Større konkurranse i helsesektoren kan være positivt ved at det kan skape mer bevissthet om kostnadene og mer effektiv bruk av arbeidskraften i offentlig sektor. Samtidig kan det bidra til at helsevesenet i større grad blir todelt, der de med høyest inntekt i størst grad vil kunne benytte seg av det private helsetilbudet. Den totale effekten av en privatisering av helsesektoren vil være avhengig av hvordan fordelingen av tjenestene blir mellom offentlig og privat sektor og hvordan disse finansieres.
+
+Ifølge Hagen (2013) vil en større framvekst av private aktører trolig gi et bedre tilbud for enkle inngrep. Private sykehus kan tjene mest på å spesialisere seg på relativt enkle inngrep, mens større og dyrere oppgaver, som akuttberedskap og døgnbemanning, samt utdanning og forskning, kan bli overlatt til det offentlige. Det kan også tvinges fram et større skille mellom basistjenester og tilleggstjenester i helse- og omsorgssektoren. Økt etterspørsel etter helsetjenester og standardøkninger vil føre til store merutgifter på offentlige og kommunale budsjetter. For å holde igjen utgiftsveksten, kan staten og kommunene tilby visse minimumstjenester til en gitt standard, mens tjenester utover basistilbudet er noe den enkelte må betale for selv.
+
+*Økt tilstrømning og bedre bruk av arbeidskraften*
+
+Det økte behovet for arbeidskraft innen helse- og omsorgssektoren vil ifølge Statistisk sentralbyrås framskrivinger særlig gjelde helsefagarbeidere og sykepleiere (Roksvaag og Texmon 2012). Det anslås en underdekning på mellom 45 000 og 73 000 helsefagarbeidere og mellom 16 000 og 45 000 sykepleiere i 2035, avhengig av hvilke forutsetninger som legges til grunn.
+
+Automatisering av arbeidsoppgaver i næringslivet og andre deler av offentlig sektor kan potensielt frigjøre betydelige arbeidskraftressurser. I tillegg kan det økte ressursbehovet dekkes med arbeidskraft utenfra. Åpning av arbeidsmarkedet mot Øst- og Sentral-Europa har ført til en betydelig økning i arbeidsinnvandring, og økningen i antall årsverk i pleie- og omsorgssektoren de senere årene skyldes først og fremst det økte antallet med utenlandsk bakgrunn (Aamodt m.fl. 2011, Høst m.fl. 2015).
+
+En utfordring med å ansette utenlandsk arbeidskraft er imidlertid at innvandrere med de nødvendige kvalifikasjonene ofte kun blir i helse- og omsorgssektoren midlertidig, mens ufaglærte innvandrere har få egnede utdanningstilbud (Homme og Høst 2008, Høst m.fl. 2010). For innvandrere som kommer til Norge av andre årsaker enn arbeid, som flyktninger eller som følge av familiegjenforening, kommer det i tillegg andre integreringsutfordringer, se kapittel 6.4.3.
+
+En annen utfordring for de som ønsker å jobbe i helsesektoren, er å få godkjent sine utdanninger. Mellom 2008 og 2015 har over 3 200 sykepleiere som ønsker å jobbe i Norge, fått avslag. Det er i hovedsak sykepleiere med utdanning utenfor EØS-området, herunder nordmenn som har studert i utlandet. Den norske autorisasjonsordningen for helsepersonell har blitt kritisert for å være streng, at saksbehandlingen tar unødvendig lang tid og at kravene til å få autorisasjon er uoversiktlige. I Sverige, som i likhet med Norge er underlagt et EU-direktiv som avgjør om man er kvalifisert som sykepleier, er det derimot lettere å få autorisasjon. Dersom vi skal få brukt ressursene og kompetansen til de som kommer til Norge på en god måte, er det viktig at regelverket ikke er unødvendig strengt og rigid. For å gjøre autorisasjonssystemet mer oversiktlig og forståelig har myndighetene endret lovverket gjeldende fra og med 2016.
+
+Framover blir det også viktig å bruke kompetansen som allerede befinner seg i sektoren. Særlig kan dette skje ved å øke arbeidstiden for en del av dem som nå jobber deltid, se figur 7.7. For enkelte grupper er deltidsstilling en ønsket tilknytning til arbeidsmarkedet, f.eks. personer med nedsatt arbeidsevne og småbarnsforeldre, mens andre ønsker en høyere stillingsbrøk. Ifølge Statistisk sentralbyrås arbeidskraftundersøkelse er ufrivillig deltid særlig utbredt i helse- og omsorgssektoren, hvor hele 4 av 10 ønsket en høyere stillingsbrøk i 2014. Med andre ord er det et stort arbeidspotensiale som ikke blir realisert.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Utviklingen i andelen med heltidsarbeid. Prosent
+
+Høst m.fl. (2015).
+
+Den utstrakte bruken av deltid i helse- og omsorgssektoren må ses i sammenheng med at sektoren er avhengig av arbeidstidsordninger som dekker behovet for tjenester hele døgnet. De ansatte inngår i arbeidsplaner som dekker alle timer i døgnet alle dager i uken. Utfordringen med å redusere deltidsbruken i helse- og omsorgssektoren henger derfor tett sammen med utfordringene med skift- og turnusordningene, hvor det er vanskelig for arbeidsgiver å kombinere bemanningsbehovene med heltidsstillinger.
+
+Arbeidstidsordninger i forbindelse med skift- og turnusarbeid har vært drøftet i flere offentlige utvalg. Skift/turnusutvalget (NOU 2008: 17) viste til at bemanningsproblemer i helgene var sentralt innen helse- og omsorgssektoren, og at tiltak som ikke adresser problematikken rundt dette bare i begrenset grad kan bidra til mindre uønsket deltid. Utvalget konkluderte med at en ikke kan komme utenom en viss økning i helgefrekvensen i mange turnusplaner for å redusere omfanget av ufrivillig deltid, og at det i mange tilfeller også vil være behov for at enkelte arbeider hyppigere enn hver tredje helg. Et flertall i Arbeidstidsutvalget (NOU 2016: 1) mener at det er behov for endringer i loven for skift- og turnusarbeid for å få bedre arbeidstidsordninger i helse- og omsorgssektoren. Flertallet viser til at bemanningsproblemene i helgene, og konsekvensene det har for ufrivillig deltid, har eksistert i flere år, og at partene i arbeidslivet ikke har klart å finne noen løsning på dette. Endringene som foreslås av flertallet i arbeidstidsutvalget, går på å utvide arbeidsgivers styringsrett til å organisere arbeidstiden, dvs. gjøre unntak fra hovedreglene om gjennomsnittsberegning og daglig arbeidsfri for skift- og turnusordninger.
+
+*Relevant kompetanse*
+
+For å dekke det framtidige arbeidskraftbehovet i helse- og omsorgssektoren blir det, foruten å øke tilstrømningen og bruke den eksisterende arbeidskraften bedre, viktig at det er tilstrekkelig utdanningskapasitet for faglært arbeidskraft i sektoren og at flere velger slik utdanning.
+
+Fagopplæringen innen helse og pleie står overfor flere av de samme utfordringene som andre fag- og yrkesopplæringer, som sviktende rekruttering og lav gjennomføringsgrad (Høst m.fl. 2015, Nyen og Tønder 2014). Antall ferdigutdannede helsefagarbeidere, hjelpepleiere og omsorgsarbeidere har økt svakt etter 2010, men antallet er fortsatt om lag halvparten av hva det var før Kunnskapsløftet ble innført i 2006, se figur 7.8. Rekrutteringen til helsefag er særlig lav blant unge. Gjennomsnittsalderen for nyutdannede faglærte har ligget på mellom 30 og 35 år de siste tiårene. Utfordringen med lav ungdomsrekruttering finner man også i de andre nordiske landene (Høst 2006).
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Antall nyutdannede helsefagarbeidere, hjelpepleiere og omsorgsarbeidere
+
+Høst (2010) og Statistisk sentralbyrå.
+
+Den lave gjennomføringsgraden i helsearbeiderfaget har sitt motstykke i at en økende andel studenter velger å ta påbygning til generell studiekompetanse framfor å bli lærlinger. I tillegg øker antallet som tar påbygning etter fullført fagopplæring. Denne utviklingen må bl.a. ses i sammenheng med endringer i utdanningssystemet. Sammenslåingen av hjelpepleier- og omsorgsutdanningene til det nye helsearbeiderfaget etter 2+2 modellen i Kunnskapsløftet i 2006 førte til en halvering av antallet med yrkeskompetanse, mens antallet med studiekompetanse ble nesten doblet (Vibe m.fl. 2012). For å øke gjennomføringsgraden i faget ble det i stortingsmeldingen «Utdanning for velferd» foreslått en utprøving av vekslingsmodellen, se kapittel 6.3.1, som både kan tilpasses voksnes behov i utdanningsforløpet, og samtidig bidra til at unge får praksis gjennom hele utdanningsløpet, se Meld. St. 13 (2011–2012). Det ble også foreslått å prøve ut en Y-vei-ordning, hvor fagbrevet gir grunnlag for opptak til høyere utdanning, i den hensikt å øke status og rekruttering til yrket.
+
+Den lave gjennomføringsgraden og ungdomsrektrutteringen må også ses i sammenheng med lærlingemodellen i den kommunale sektoren. Mens lærlinger innen tradisjonelle lærefag som bygg og anlegg og mekaniske fag er en del av den ordinære arbeidsstokken, er det mer vanlig at lærlingene innen helsefag kun går på «toppen» av den ordinære bemanningen (Høst m.fl. 2014). Det innebærer at lærlinger i tradisjonelle fag inngår som en del av rekrutteringsstrategien til bedriftene, mens lærlinger innen helsefag i større grad kun er knyttet opp mot opplæring. Etter endt utdanning er det særlig vanskelig for helsefagarbeidere å få jobb da de må konkurrere med andre som står foran i køen, bl.a. eksisterende personell med lavere stillingsbrøker. Når behovet for faglærte vil øke framover, blir det viktig at lærlingemodellene ikke hindrer en god integrering av elevene i arbeidsmarkedet, men bidrar til at det tilbys nok lærlingplasser med gode jobbmuligheter etter endt utdanning.
+
+Forskning og elevundersøkelser viser også at elevene ikke finner karriereutsiktene i helsesektoren tilfredsstillende nok (Høst m.fl. 2015). Det omfatter både hvilke deler av sektoren de kan få jobb i, hva slags jobb de kan få, grad av autonomi i arbeidet og mulighetene for faste fulltidsstillinger. Av de som fullførte utdanningen i 2013, var det kun 18 pst. som fikk tilbud om fulltidsjobb i relevant stilling.
+
+*Styring av arbeidskraftressursene i helsesektoren*
+
+Sysselsettingen i helsesektoren utgjør en stadig økende andel av samlet sysselsetting. Utgiftene til spesialisthelsetjenesten har økt fra 8 pst. av samlede offentlige utgifter i 1990 til 11 pst. i 2015. Helse- og omsorgsdepartementet (HOD) er eier av de regionale helseforetakene (RHF) som på sin side eier helseforetakene. Som eier har HOD imidlertid ingen arbeidsgiverfunksjon for de ansatte i helseforetakene og er heller ikke part i tariffavtalene. Partene i tariffavtalen er Spekter som arbeidsgiverforening for helseforetakene og den enkelte tjenestemannsorganisasjon på arbeidstakersiden. Det er flere tariffavtaler som regulerer lønns- og arbeidsvilkår i helseforetakene.
+
+Driften i helseforetakene skjer 24 timer i døgnet året rundt. Virksomheten kan deles opp i planlagt aktivitet (elektiv virksomhet), som i det vesentligste skjer mellom 0700 og 1800 på ukedagene, og øyeblikkelig hjelp/vakt, som er aktivitet som er utenfor dette tidsrommet. Arbeidstiden for de fleste som går i turnus er 35,5 timer i uken i gjennomsnitt, men for legene, som har et tariffavtalt unntak fra arbeidsmiljøloven, kan arbeidstiden komme opp mot 60 timer i uken. Etter gjennomsnittsberegning vil imidlertid den gjennomsnittlige arbeidstiden for leger ligge mellom 40 og 45 timer i uken. Det vil typisk være forskjeller mellom forskjellige spesialiteter, hvilket sykehus den enkelte jobber ved, vaktbelastning mv.
+
+Selv om HOD er eier, er de ansatte i helseforetakene ikke statsansatte, men følger arbeidsmiljølovens regler. I utgangspunktet har arbeidsgiver styringsrett over arbeidstiden. I virksomheter som benytter skift- og turnusarbeid, som sykehusene, krever fastsetting av ordinære turnusplaner likevel i praksis en tariffavtale om unntak fra arbeidstidsbestemmelsene. Dette gjelder for eksempel for å få avtalt gjennomsnittsberegning av arbeidstiden, kortere hviletid mellom to vakter enn lovens utgangspunkt på 11 timer, eller for å sette opp nattevakter på 10 timer.
+
+Dersom partene ikke kommer fram til enighet, vil arbeidsgiver i ytterste konsekvens måtte sette opp en arbeidsplan med en fast arbeidstid på 35,5 timers uke, noe som vil innebære en overgang fra å sikre driftsbehovet til å fylle opp stillingsprosenten til den enkelte arbeidstaker. En slik ordning vil imidlertid heller ikke være i arbeidstakerne interesse, da den bl.a. vil innebære delte dagsverk, vakter med svært ulik lengde mv.
+
+I helse- og omsorgssektoren er det ofte uenighet om hyppigheten av helgearbeid. Det har utviklet seg en praksis for at en del helsepersonell ikke jobber oftere enn hver tredje helg, selv om verken arbeidsmiljøloven eller de sentrale tariffavtalene hindrer dette.
+
+Behovet for å inngå avtaler med de tillitsvalgte innebærer at etableres en rekke forhandlingsarenaer i sykehusene. Spekter har anslått at det er mellom 20 000 og 25 000 forhandlinger om arbeidstid i norske sykehus hvert år. Det kan stilles spørsmål ved om dette var hensikten da lovgiver flyttet avtaleadgangen fra arbeidsmiljøutvalgene og over til de lokale tillitsvalgte.
+
+Planlagt aktivitet på et sykehus krever involvering fra en rekke forskjellige yrkesgrupper (renholdere, sekretærer, pleiepersonell, radiografer, leger, sykepleiere mv.). I tillegg vil det også være behov for å samarbeide på tvers av flere avdelinger. Det kan planleggingsmessig være utfordrende å koordinere avtaler på tvers av ulike yrkesgruppene og forskjellige avdelinger.
+
+For brukere av spesialisthelsetjenesten vil det ha stor betydning om tidspunktet for planlagt aktivitet kunne utvides, f.eks. fram til kl. 2100 (tidspunktet for oppstart av nattarbeid i arbeidsmiljøloven). Med en slik endring ville brukerne også hatt mindre behov for fri fra sitt arbeid. Legenes tariffavtale begrenser i dag en slik løsning. En forutsigbar organisering med planlagt aktivitet fra f.eks. kl. 0700 til kl. 2100, vil kreve vesentlige endringer i dagens tariffavtaler.
+
+Dagens arbeidstidsregulering innebærer i praksis at fagforeningene har vesentlig innflytelse på arbeidsplanene i sykehusene. En endring av dette, uten at vernehensynene i arbeidsmiljøloven svekkes, ville ha lettet sykehusenes mulighet til å utnytte kapasiteten bl.a. på dyrt utstyr på en vesentlig bedre måte.
+
+Det gjøres mye godt arbeid i helseforetakene for å legge til rette for bedre utnyttelse av sykehusenes kapasitet, til beste for brukerne av spesialisthelsetjenesten. Et relativt stort antall pasienter møter ikke til planlagte kontroller mv. Hvis brukerne møter til planlagt aktivitet, vil kapasiteten i spesialisthelsetjenesten utnyttes bedre. På dette punktet foregår det arbeid i sykehusene, bl.a. ved bruk av sms-varsling.
+
+*Bruk av benchmarking for bedre styring i helsesektoren*
+
+I første rapport viste kommisjonen eksempler på sammenligninger mellom institusjoner og regioner for å få fram at det ofte er et stort potensiale for forbedringer dersom de mindre effektive lærer av de mest effektive. En rapport fra Riksrevisjonen (2014b) viste bruken av kapasiteten ved operasjonsstuene i sykehusene. Utnyttingen av kapasiteten ved operasjonsstuene varierte fra 38 pst. for det dårligste sykehus og opp til 68 pst. for det beste, se «Best Practice» i figur 7.9.
+
+Gjennomsnittet for alle de norske sykehus Riksrevisjonen hadde sett på var 53 pst., dvs. at stuene bare var i bruk i halvparten av arbeidstiden. Operasjonsstuene er blant de mest kostnadskrevende deler av virksomheten ved et sykehus. Det er mange forhold som påvirker hvor mye operasjonsstuene blir brukt, men en høyere utnyttelsesgrad vil bety kortere ventetider for pasientene og reduserte kostnader for sykehusene. Ved å sammenligne utnyttelsesgraden for norske sykehus kan man få et bilde på potensialet for å tilnærme seg de sykehusene som gjør det best i Norge. Det er også interessant å vurdere utnyttelsen av kapasiteten ved norske sykehus, med tilsvarende forhold i andre land. Figur 7.9 viser resultatene fra en benchmarking utført av helsedelen av det internasjonale rådgivingsselskapet KPMG for sykehus i Nederland, Storbritannia og Norge (de norske tallene er fra Riksrevisjonens undersøkelse). Tallene fra Nederland og Storbritannia indikerer at potensialet er enda større enn hva Riksrevisjonens rapport viste. I Nederland er gjennomsnittlig utnyttelsesgrad hele 80 pst. og «Best Practice» på hele 90 pst.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Gjennomsnittlig brukstid for operasjonsstuer
+
+KPMG.
+
+Utgangspunktet for undersøkelsen er den tid både rommet og staben er tilgjengelig og at operasjonen er planlagt. Blant de vanligste årsaker til at brukstiden likevel blir en god del lavere enn dette, er forsinkelser ved starten av sesjonen og ved slutten og at det ofte blir en del «turnover time» ved bytte av operasjons-sesjon. I Nederland er benchmarking mellom sykehus benyttet systematisk i en tiårsperiode og har gitt grunnlag for en rekke forbedringsprosjekter, både når det gjelder kvalitet og kostnader. Også i Storbritannia har benchmarking vært benyttet for å oppnå kostnadsbesparelser gjennom høyere brukstid for operasjonsstuene. Helsemyndighetene i Norge arbeider med videreutvikling av benchmarking som ledd i bedre styring og utnyttelse av ressursene. Det vil være nyttig også å gjøre bruk av internasjonale erfaringer på området, selv om forskjeller i sykehusstruktur og andre forhold kan gjøre direkte sammenlikninger vanskelige.
+
+1.  **7.6.4 Kommisjonens vurderinger**
+
+*Beregninger fra Statistisk sentralbyrå viser at det blir et stort behov for økt arbeidskraft i offentlig sektor de nærmeste tiårene. Dette gjelder særlig innenfor helse- og omsorg, men også for andre deler av offentlig sektor vil ønske om økt kvalitet på tjenestene kunne trekke arbeidskraftbehovet opp. I lys av dette vil kommisjonen påpeke følgende.*
+
+*For å kunne rekruttere riktig kompetanse mener kommisjonen at lønnssystemene i offentlig sektor bør gjøres mer fleksible. Med behov for store omstillinger i offentlig sektor, blir det viktig at arbeidsgiver gis mulighet til å ta ut effektiviseringsgevinster.*
+
+*Arbeidskraften må kunne bevege seg mellom offentlig og privat sektor uten vesentlig hindringer. En barriere som hindrer effektiv flyt av arbeidskraften mellom sektorene i dag, er pensjonssystemet, der verdien av opptjente pensjonsrettigheter kan påvirkes av at man bytter jobb mellom sektorene. For å øke mobiliteten mener kommisjonen at pensjonssystemene i offentlig og privat sektor må bli bedre tilpasset hverandre. Det er særlig behov for en gjennomgang av offentlig tjenestepensjon og AFP-ordningene.*
+
+*I offentlig sektor vil det framover særlig bli økt etterspørsel etter helse- og omsorgstjenester. Kommisjonen mener at økt produktivitet i helse- og omsorgssektoren, bl.a. gjennom bruk av ny teknologi, mer effektiv organisering og målrettet ressursbruk, vil være et viktig bidrag til å løse det framtidige arbeidskraftsbehovet, men at dette ikke vil være tilstrekkelig alene. Offentlig sektor må også klare å rekruttere flere inn i sektoren og utnytte potensialet fra den eksisterende arbeidsstokken bedre. En særlig utfordring er det høye antallet deltidsstillinger, hvor en stor andel rapporterer at de ønsker å jobbe mer. Kommisjonen støtter konklusjonene fra flertallet i Arbeidstidsutvalget mht. å gjøre endringer i arbeidsmiljøloven for at arbeidsgiver lettere skal kunne sette opp arbeidsplaner og dermed også tilby flere heltidsstillinger. Kommisjonen mener også at myndighetene må se nærmere autorisasjonsordningene for personer med helserelaterte utdanninger fra utlandet, ettersom regelverket fremstår unødvendig strengt og rigid.*
+
+*Framover blir det også viktig at det er tilstrekkelig utdanningskapasitet for faglært arbeidskraft i helse- og omsorgssektoren og at flere velger slik utdanning. Det er derfor bekymringsfullt at yrkesfagene sliter med sviktende rekruttering og lav gjennomføringsgrad. Kommisjonen mener at det må gjøres mer attraktivt å fullføre fagopplæringen framfor å velge påbygning til generell studiekompetanse, og at man bør undersøke om den såkalte «vekslingsmodellen» gir de ønskede resultatene. Det er også viktig å gjennomgå lærlingordningen og vurdere å knytte ordningen mer opp mot rekrutteringsstrategien i sektoren slik som i de mer tradisjonelle lærefagene. Flere heltidsstillinger vil også kunne gjøre yrket mer attraktivt.*
+
+1.  **Regionale strukturproblemer**
+
+    1.  **Regional organisering av statsforvaltningen**
+
+Regioninndelingen i statlige etater har ofte vært bestemt ut fra andre forhold enn hensynet til effektiv drift. Direktorater som har regionale nettverk, har i stor grad ulike geografiske regioner, slik at samordning regionalt er vanskelig. Dette kan være lite effektivt, både for etatene selv og for brukerne (husholdninger, næringsliv eller kommunene). Utviklingen i administrasjonen på ulike områder er slik sett i liten grad preget av felles normer og mål. På oppdrag fra Kommunenes sentralforbund har NIVI Analyse (2015) sett på den regionale inndelingen av statlige etater. Rapporten viser at etatene har valgt nesten like mange måter å organisere sin regioninndeling på som det er etater. Vinsand (2015) viser at 38 statlige etater ved inngangen til 2016 har valgt 36 ulike regionale inndelinger. Selv etater med nokså likartede oppgaver rettet mot beredskap, justis og kommunal virksomhet har til dels svært ulike regioninndelinger.
+
+Staten har som oftest valgt færre og større regioner enn fylkene. I intervallet mellom 10 og 20 regioner finner en Innovasjon Norge (15 regioner), de nye politidistriktene (12 regioner) og Bispedømmene og Heimevernet (11 regioner). Mange etater har færre enn 10 regioner, slik som Fiskeridirektoratet og Arbeidstilsynet (7 regioner) og Tollvesenet, Husbanken, Utlendingsdirektorat og Lagdømmene (6 regioner).
+
+Den vanligste statlige regioninndelingen er en struktur med 5 regioner. Det gjelder tolv etater med bl.a. NVE, Mattilsynet, Vegvesenet, Skatteetaten, Lånekassen, Statsbygg og Bufetat. Men av disse er det få som har identiske regioninndelinger. Statsped. og helseforetakene har en inndeling med 4 regioner.
+
+Flere av de statlige regioninndelingene går på tvers av fylkesgrensene, slik at ulike deler av fylkene tilhører ulike regioner for de berørte statlige etatene. Tabell 7.2 viser noen eksempler på dette.
+
+Bare NAV følger fylkesinndelingen konsekvent, og har i tillegg kontorer i alle kommuner. Dette er ikke styrt av NAV selv, men har vært formulert som et politisk krav.
+
+1.  Eksempler på statlige regioninndelinger
+
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+|-----------------|--------------------------|------------------|---------------|--------------------|------------|------------|---------------------|------------|------------|------------|-----------|--------|-------------|------------|----------|-----------|----------|-------|----------|
+| Statlig organ   | Oslo                     | Akershus         | Østfold       | Hedemark           | Oppland    | Buskerud   | Vestfold            | Telemark   | Aust-Agder | Vest-Agder | Rogaland  | H-land | Sogn og Fj. | Møre og R. | Sør-Trø. | Nord-Trø. | Nordland | Troms | Finnmark |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| NAV             | NAV                      | NAV              | NAV           | NAV                | NAV        | NAV        | NAV                 | NAV        | NAV        | NAV        | NAV       | NAV    | NAV         | NAV        | NAV      | NAV       | NAV      | NAV   | NAV      |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| F-mann          | FM                       | FM               | FM            | FM                 | FM         | FM         | FM                  | FM         | FM         | FM         | FM        | FM     | FM          | FM         | FM       | FM        | FM       |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Kartverket      | Oslo, Akershus, Buskerud | Hedmark, Oppland |               | Vestfold, Telemark | Agder      | Rogaland   | H-land, Sogn og Fj. | Møre og R. | Sør-Trø.   | Nord-Trø.  | Nord-land | Troms  | Finn-mark   |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Arbeidstilsynet | Oslo                     | A-hus og Ø-fold  | Indre Østland | Sør-Norge          | Vestlandet | Midt-Norge | Nord-Norge          |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Mattilsynet     | Region 1                 | Region 2         | Region 3      | Region 4           | Region 5   |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Toll            | Oslo og A-hus            | Øst              | Sør           | Vest               | Midt       | Nord       |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| IMDI            | Øst                      | Indre Øst        | Øst           | Sør                | Vest       | Midt       | Nord                |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Skatteetaten    | Øst                      | Sør              | Vest          | Midt               | Nord       |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Vegvesenet      | Øst                      | Sør              | Vest          | Midt               | Nord       |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+| Helseregion     | Sør-Øst                  | Vest             | Midt          | Nord               |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+|                 |                          |                  |               |                    |            |            |                     |            |            |            |           |        |             |            |          |           |          |       |          |
+
+Rapporten fra NIVI redegjør for utviklingen i andre nordiske land. Danmark har gjennomført en reform der de statlige amt-forvaltningene ble avløst av fem regionale statsforvaltninger. Dette har sammenheng med en vidtgående desentralisering av oppgaver i forbindelse med kommunereformen. I Sverige og Finland er det også gjennomført sammenslåinger og forenklinger mht. tradisjonell fylkesinndeling, men endringene har vært mindre omfattende.
+
+NIVI peker på to mulige modeller for å utvikle bedre løsninger for statlige regioninndelinger: Enten en «Bred samvirkemodell» med felles administrativ inndeling i 10–12 regioner, særlig for beredskaps- og kommuneorienterte etater, eller en «Smal samvirkemodell», med tettere sektoriell samordning av beslektede etater innenfor justis, infrastruktur og tjenesteyting og en felles administrativ inndeling med f.eks. fem regioner. Omfattende delegering av statlige oppgaver til større kommuner som følge av en vellykket kommunereform, bør etter NIVIs mening være en viktig del av en framtidig løsning.
+
+1.  **7.7.2 Noen virkninger for kommuner og fylkeskommuner**
+
+Ifølge Nilsen og Langset (2015) mener kommunene at den største utfordringen med å forholde seg til statlige etater skyldes det store antall statlige aktører, med ulike interesser, forventninger og rapporteringskrav. Kommunene opplever stor variasjon fra etat til etat når det gjelder samhandlingen. Når det gjelder selve inndelingen, pekes det særlig på grenseutfordringer (at en kommune f.eks. ligger i utkanten av et fylke) og avstandsproblemer, noe som gir lite personlig kontakt og dårlig samhandling. Kommunene framhever utfordringene mht. samfunnssikkerhet og beredskap og kommunal planlegging og utvikling.
+
+Kommunene kan, hvis det ikke er konflikt med myndighetene, som hovedregel treffe planvedtak med rettslig bindende virkning. Berørte statlig og regionale organ, andre berørte kommuner og Sametinget kan fremme innsigelse til forslag til kommuneplanens arealdel og reguleringsplan, se figur 7.10. Totalt gir dette 22 innsigelsesmyndigheter, i tillegg til nabokommuner. Det er særlig fylkeskommunen og fylkesmannen som kommer med innsigelser til arealplanene. 61 pst. av landets kommuner har 0,5 årsverk eller mindre tilgjengelig for å drive samfunnsplanlegging, mens 32 pst. av kommunene har 0,5 årsverk eller mindre til arealplanlegging. Dersom det legges til grunn at et fagmiljø per definisjon minimum må bestå av to personer, er det kun 28 pst. av kommunene som kan sies å ha et fagmiljø for å ivareta kommunens arealplanlegging, ifølge NIVI-analysen.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Innsigelser etter myndighet
+
+NIVI-analyse.
+
+Fylkeskommunene har liknende synspunkter og erfaringer som kommunene mht. å samhandle med statlige etater. De opplever ikke at staten er koordinert i sin opptreden. Det pekes på at styringssystemet i staten ikke tilrettelegger for regional samhandling på tvers av sektorer. NIVI Analyse finner at oppgave- og rollefordelingen mellom fylkesmann og fylkeskommune er preget av en viss kompetansestrid.
+
+Rapporten konkluderer med at den regionale inndelingen av statlige forvaltning i hovedsak er styrt av de sektorspesifikke interesser og hensyn, med liten vekt på koordinering med andre statlige virksomheter eller med fylkeskommuner og kommuner.
+
+Også kommunal forvaltning er svært oppdelt i sektorer. Bruken av kommunenes midler er sterkt påvirket av forskrifter, retningslinjer og tilsynstiltak fra sektororganene. Kommunal sysselsetting utgjør 3/5 av samlet offentlig sysselsetting. En effektiv allokering av denne arbeidskraften er derfor svært viktig for samlet effektivitet i offentlig sektor.
+
+Inntektssystemets prinsipper med rammefinansiering følges nokså lojalt, slik at det nå er lite bruk av øremerkede finansieringsordninger. Rapporten om Direktoratenes rolle i statens styring av kommunene (Difi 2013d) finner at realiseringen av nasjonale mål skjer gjennom større statlig aktivitet, flere regler, mer tilsyn og veiledning fra direktoratene. Derfor trenger direktoratene og tilsynsmyndighetene flere ansatte. Det henger ikke minst sammen med manglende kapasitet på kommunenivå som følge av en lite effektiv kommunestruktur. To tredjedeler av alle kommuner mangler jurister, og det er lav bemanning også andre fagområder. Interkommunalt samarbeid bidrar til å løse problemene på enkelte områder.
+
+Difi mener at direktoratene ofte kan bedre sin kunnskap om forholdene i kommunene og ha en bedre dialog med kommunene. De kan i større grad gjøre bruk av erfaringer ved innspill til utforming av nasjonal politikk. Det er ofte en uklar avveining mellom vektlegging av hensyn til nasjonal likebehandling og til kommunalt skjønn. I forberedelse av mange reformer er utfordringer knyttet til iverksettingen ikke godt nok forberedt. Det er ofte uklarheter knyttet til funksjonskrav der ordninger skal være «forsvarlige» eller «tilstrekkelige». Tilstrekkelig forberedelse i samsvar med Utredningsinstruksens intensjoner er ikke sjelden en mangelvare.
+
+Difi nevner en rekke nye lover og lovendringer som pålegger kommunene nye plikter, f.eks. naturmangfoldloven (2009) og sivilbeskyttelsesloven (2003). Opplæringsloven ble endret 17 ganger i perioden 1999 til 2009, og de fleste endringene ga kommunene nye plikter. Mange direktorater har forskriftskompetanse for oppfølging av målene på sine områder. Rundskriv kombinert med aktivt tilsyn fra direktorat og/eller fylkesmannsembetet vil av kommunene også oppfattes som nokså styrende.
+
+I første rapport peker kommisjonen på at en kommunereform er særlig viktig for bedre planlegging og koordinering i byområder som i dag preges av en fragmentert kommunestruktur. Internasjonal forskning finner sterke sammenhenger mellom produktivitet og urbanisering. En balansert utvikling for alle deler av landet taler for at det i denne sammenheng legges vekt utvikling av regionbyer, som også kan stimulere vekst og utvikling i områdene omkring.
+
+Slike regionbyer vil ofte mer hensiktsmessig kunne ha ansvar for videregående opplæring og transport som i dag drives av fylkeskommunene. Regjeringen varslet i Meld. St. 14 (2014–2015) at regionalt folkevalgt nivå utvikles parallelt med kommunereformen. Stortinget ba i Innst. 333 S (2014–2015) regjeringen legge fram en stortingsmelding våren 2016 med forslag til oppgaver for nytt regionalt folkevalgt nivå. I kapitel 16.6 i første rapport er det referert til utredninger foretatt omkring mulige framtidige regioninndelinger (Amdam m.fl. 2014). Det er bare gjort mindre endringer i strukturen de siste 200 årene. Dagens fylkesinndeling har ligget fast siden 1972. Samtidig har det skjedd store endringer innen bl.a. infrastruktur, kommunikasjon og bosetting som tilsier at denne strukturen ikke lenger er rasjonell.
+
+1.  **7.7.3 Kommisjonens vurderinger**
+
+*Et godt samspill mellom statlig sektoradministrasjon og den kommunale og fylkeskommunale forvaltningen er en forutsetning for en effektiv offentlig forvaltning. Den økte kapasiteten i direktoratene er et resultat av økende politisk overstyring av kommunene, som følges opp med tilsyn og rapportering. Nasjonale ønsker om bestemt utforming av tjenestetilbud og utjevning kolliderer med kommunalt ansvar for prioritering og tjenesteutforming. Dette bidrar til uklare ansvarsforhold og svekket effektivitet i kommunesektoren. Kommunereformen kan gi et bedre grunnlag for å redusere sektorstyringen av kommunene. Det bør uansett foretas en gjennomgang for å klargjøre ansvarsdelingen mellom kommunale og statlige oppgaver,*
+
+*Det er viktig at en kommunereform medvirker til at det skapes sterke regionbyer i alle landsdeler, i første rekke for å få til en rasjonell planlegging for sammenhengende bo- og arbeidsmarkedsområder, men også for å ta ut stordriftsfordeler ved større kommuner.*
+
+*Tiden er moden for en reform i fylkesstrukturen med sikte på markant færre og større regioner. Som ledd i en slik reformprosess må regional statlig forvaltning gjennomgås med sikte på bedre samordning og et mer effektivt og ensartet mønster i regional organisering. Som hovedregel bør den regionale statlige forvaltning samordnes med en ny fylkesstruktur. På enkelte områder kan imidlertid praktiske grunner tale for en annen inndeling.*
+
+*Kommisjonen viser til at finansieringsbehovet for offentlige tjenester vil komme under press på grunn av befolkningens aldring, og spesielt hvis produktivitetsveksten i den offentlige forvaltningen blir lav framover. Det blir derfor viktig å ta ut effektiviseringsgevinster der det er mulig. En bedre regionalfordeling av statlige virksomheter kan i mange tilfeller både gi mer effektiv drift og bedre tjenester til befolkningen.*
+
+1.  **Offentlige innkjøp**
+
+    1.  **Innledning**
+
+Det offentlige kjøper inn varer og tjenester fra privat sektor for godt over 450 mrd. kroner årlig – eller om lag 18 pst. av BNP for Fastlands-Norge, se kommisjonens første rapport. Offentlige innkjøp ser også ut til å vokse sterkere enn offentlige utgifter generelt. Ifølge Menon (2013) er det særlig tre årsaker til dette. Teknologiinnholdet i tjenesteproduksjonen har økt, og de teknologiske løsningene leveres stort sett av privat sektor, flere tjenester konkurranseutsettes og det ser ut til å være lettere å få gjennom økninger i utgifter til eksterne konsulenter enn i utgifter til fast ansatte.
+
+Kjøp av varer og tjenester fra private aktører er en viktig kilde til innovasjon og produktivitetsforbedringer i offentlig sektor. Samtidig pekte kommisjonen i første rapport på at anskaffelsesregelverket og praktiseringen av dette, sammen med organiseringen av innkjøpene, gir ineffektive anskaffelsesprosesser med høye administrative kostnader knyttet til gjennomføringen av anskaffelsen. Det kan derfor være store gevinster ved å legge til rette for mer effektive anskaffelser.
+
+Tabell 7.3 inkluderer innkjøp fra offentlig forvaltning (stat, kommune og forsvar) og offentlig forretningsdrift. Offentlige innkjøp omfatter utgifter til varer, tjenester og bruttorealinvesteringer i statlig og kommunal forvaltning, samt tilsvarende innkjøp foretatt av statlig og kommunal forretningsdrift. Innkjøp foretatt av offentlig eide foretak ellers (ASA/AS, SF, HF m.fl.) er ikke regnet med. Kjøp av varer og tjenester, som er det man kanskje først og fremst tenker på som offentlige innkjøp, utgjør om lag halvparten av offentlige innkjøp. Bruttoinvesteringer i fast realkapital utgjør om lag en tredel, og omfatter investeringer i offentlige bygninger, vei og bane med mer.
+
+1.  Offentlige innkjøp, mill. kroner og prosent av BNP for Fastlands-Norge
+
+|                                            |              |          |              |          |              |          |              |          |              |          |
+|--------------------------------------------|--------------|----------|--------------|----------|--------------|----------|--------------|----------|--------------|----------|
+|                                            | 2010         | 2011     | 2012         | 2013     | 2014         |          |              |          |              |          |
+|                                            |              |          |              |          |              |          |              |          |              |          |
+|                                            | Mill. kroner | % av BNP | Mill. kroner | % av BNP | Mill. kroner | % av BNP | Mill. kroner | % av BNP | Mill. kroner | % av BNP |
+|                                            |              |          |              |          |              |          |              |          |              |          |
+| Offentlige innkjøp i alt                   | 367 550      | 18       | 385 148      | 18       | 398 173      | 17       | 438 307      | 18       | 461 508      | 18       |
+| Kjøp av varer og tjenester                 | 209 484      | 10       | 208 821      | 10       | 214 420      | 9        | 228 975      | 9        | 234 263      | 9        |
+|                                            |              |          |              |          |              |          |              |          |              |          |
+| Produktkjøp til husholdningene<sup>1</sup> | 56 938       | 3        | 58 131       | 3        | 60 941       | 3        | 63 475       | 3        | 68 421       | 3        |
+| Bruttoinvestering i fast realkapital       | 101 128      | 5        | 118 196      | 5        | 122 811      | 5        | 145 857      | 6        | 158 824      | 6        |
+|                                            |              |          |              |          |              |          |              |          |              |          |
+
+<sup>1</sup> Produktkjøp til husholdningene er definert som offentlig forvaltnings kjøp/betaling av varer og tjenester fra private aktører og som formidles direkte videre til husholdningene. Størstedelen av dette er betaling for ulike helse- og omsorgstjenester og medisinsk utstyr levert fra private aktører. Andre eksempler på slike produktkjøp er det offentliges finansiering av skolebusskjøring utført av private busselskaper.
+
+Statistisk sentralbyrå.
+
+1.  **7.8.2 Regelverket for offentlige anskaffelser**
+
+Regelverket om offentlige anskaffelser har som formål å fremme økt verdiskaping i samfunnet ved å sikre mest mulig effektiv ressursbruk basert på forretningsmessighet og likebehandling. Regelverket skal også bidra til at det offentlige opptrer med stor integritet, slik at allmennheten har tillit til at offentlige anskaffelser skjer på en samfunnstjenlig måte. På EU/EØS-nivå er formålet med anskaffelsesreglene å bidra til realiseringen av et felles indre marked.
+
+Gevinster ved å ha et regelverk om offentlige anskaffelser knyttes i hovedsak opp mot effekten av å ha reell konkurranse om offentlige anskaffelser. Dette har en direkte priseffekt knyttet til selve objektet for anskaffelsen. Andre direkte gevinster kan være mer effektiv offentlig tjenesteproduksjon og verdiskaping gjennom innovasjon for den offentlige virksomhetens tjenesteproduksjon. Disse gevinstene må veies opp mot transaksjonskostnadene forbundet med gjennomføring av konkurransene. Det dreier seg om både kostnader på oppdragsgivernes og leverandørenes hånd.
+
+Kritikk om at anskaffelsesreglene er for detaljerte, kompliserte og formalistiske har ført til at det arbeides med å revidere regelverket både nasjonalt og i EU. Målet med endringene er enklere og mer fleksible regler, å redusere administrative byrder for både oppdragsgivere og leverandører, større rettslig klarhet, å legge bedre til rette for små og mellomstore bedrifter på markedet for offentlige anskaffelser og å legge bedre til rette for at offentlige oppdragsgivere kan ivareta ulike hensyn som bl.a. hensynet til innovasjon gjennom sine anskaffelser. EU har vedtatt et nytt direktiv som inneholder en rekke nye bestemmelser som skal bidra til å nå disse målene. Det innføres nye regler om elektronisk kommunikasjon som vil bidra til reduserte transaksjonskostnader for både oppdragsgivere og leverandører. Kravene til dokumentasjon forenkles, og det åpnes opp for større adgang til å velge konkurranse med forhandlinger og konkurransepreget dialog. Store kontrakter skal deles opp, eller det må begrunnes hvorfor dette ikke kan gjøres.
+
+For å legge til rette for innovasjon i offentlige anskaffelser innføres det også en helt ny kontraktstype, kalt innovasjonspartnerskap. Innovasjonspartnerskap skal legge til rette for at oppdragsgiver kan utvikle et innovativt produkt, en tjeneste eller et bygge- og anleggsarbeid sammen med én eller flere partnere, og deretter eventuelt kjøpe løsningen som er utviklet. Oppdragsgiver kan altså kombinere utviklingsdelen med innkjøpet* i én og samme kontrakt*. Det betyr at den som utvikler kan få en større sikkerhet for at den utviklede løsningen blir solgt. Innovasjonspartnerskap har derfor et stort potensial i å bidra til både næringsutvikling og til innovasjon i offentlig sektor. Kontraktsformen er bl.a. relevant innenfor IT-anskaffelser, hvor det er stort behov for fleksible prosesser.
+
+Parallelt med dette har Forenklingsutvalget (NOU 2014: 4) lagt fram anbefalinger om forenklinger i den norske delen av anskaffelsesregelverket. Utvalget kom med en rekke forslag, men det var også mange dissenser. En del av disse var knyttet til hvor stor vekt man skal legge på effektivitet framfor andre samfunnshensyn. Flertallet foreslo bl.a. en videreføring av den norske terskelverdien på 500 000 kroner for alle typer kontrakter (EUs grense er på 1,4 mill. kroner), mens mindretallet ønsket en høyere grense for bygge- og anleggskontrakter.
+
+Flertallet i utvalget understreker at formålet om effektiv bruk av samfunnets ressurser må tillegges særlig vekt ved tolkningen av regelverket under EU/ EØS-terskelverdiene. Svært mange anskaffelser under EU/EØS-terskelverdiene gjelder små verdier. Ved tvil om hvordan anskaffelsesregelverket skal forstås, bør man derfor etter flertallet i dette utvalgets vurdering legge til grunn den løsningen som fremmer effektiv ressursbruk, fremfor løsninger som isolert sett fremmer konkurranse, men som pålegger oppdragsgiver ekstra utgifter som ikke står i forhold til anskaffelsen.
+
+Utvalget foreslo at bestemmelser relatert til ikke-anskaffelsesfaglige hensyn skulle tas ut av regelverket. Dette innebærer at oppdragsgiver ikke skal ha plikt til å ta hensyn til for eksempel universell utforming og miljømessige konsekvenser ved planleggingen av en anskaffelse. Slike hensyn bidrar til å fordyre innkjøpene og også til å øke transaksjonskostnadene. Oppdragsgiver skal videre ikke ha plikt til å kreve fremlagt HMS-egenerklæring og skatteattester. Utvalget foreslo også å fjerne forskriftens bestemmelser om lønns- og arbeidsvilkår i kontrakter, vilkår om bruk av lærlinger, og såkalte antikontraktørklausuler. Det presiseres at oppdragsgiver likevel kan velge å vektlegge ikke-anskaffelsesfaglige hensyn ved å ta inn konkrete krav i konkurransegrunnlaget for den enkelte anskaffelse.

@@ -1,1225 +1,289 @@
-# Meld. St. 14 (2020–2021), del 17 av 27 (side 192–203)
+# Meld. St. 14 (2020–2021), del 17 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 192]
+## Regjeringens strategi
 
-190
+Høsten 2019 la Regjeringen frem en lavutslippsstrategi for 2050. Her legges de overordnede føringene for omstillingen til lavutslippssamfunnet. Det langsiktige målet for regjeringen er at Norge skal bli et lavutslippssamfunn med effektiv ressursbruk og et konkurransedyktig næringsliv. Den nødvendige omstillingen av norsk økonomi må også medvirke til en utvikling som sikrer naturmangfoldet og et bærekraftig velferdssamfunn. For å skape minst mulig konflikt mellom klima- og miljømålene og andre samfunnsmål kreves det god koordinering i bruken av virkemidler. Klimautfordringen og mange av de største miljøproblemene er globale og krever internasjonalt samarbeid. Norge vil strekke seg for å nå FNs bærekraftsmål i Norge og ute. Det innebærer:
 
-2020–2021
+- *Internasjonalt samarbeid.* Klimaproblemet er globalt og kan bare løses gjennom internasjonalt samarbeid. Sammen med EU fører vi en ambisiøs klimapolitikk som skiller seg ut i global sammenheng.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+- *Et lavutslippssamfunn, ikke et lavinntektssamfunn*. Virkemidlene bør innrettes slik at klima- og miljømålene oppnås med størst mulig sikkerhet og til lavest mulige kostnader for samfunnet. Vi må utnytte mulighetene som ligger i det grønne skiftet.
 
-dagens nivåer for gjennomsnittlig ressursbruk, se
-boks 7.5. Tilsvarende forutsetning ble også lagt til
-grunn i Perspektivmeldingen 2017 og benyttes i
-blant annet EU-kommisjonens langsiktige fremskrivinger. Med friskere aldring vil bruken av
-omsorgstjenester skyves ut i tid, og veksten i ressursbruken i omsorgssektoren dempes sammenlignet med demografialternativet.
-For det tredje vil flere friske år trekke i retning
-av at eldre kan stå lenger i arbeid. Økt sysselsettingsandel blant eldre bidrar til å redusere forsørgelsesbyrden målt ved forholdet mellom samlet
-befolkning og samlet sysselsetting i figur 7.11.
-Antakelsene om friskere aldring innebærer at inndekningsbehovet i basisforløpet dempes både
-gjennom økte skatteinntekter og reduserte utgifter til helse og omsorg.
-Fremskrivingene i basisforløpet gir et inndekningsbehov på 5,6 pst. av fastlands-BNP frem mot
-2060. Det tilsvarer et årlig gjennomsnittlig inndekningsbehov på i underkant av 5 mrd. kroner. Inndekningsbehovet tilsvarer en økning i den gjennomsnittlige skattesatsen på husholdningenes
-inntekter fra 24,6 pst. i 2021 til 25,7 pst. i 2030 og
-videre til 32,5 pst. i 2060.
-Basisforløpets antakelser om standardvekst,
-friskere aldring og arbeidsmarkedstilknytning
-trekker i ulike retninger, men bidrar samlet sett til
-å redusere inndekningsbehovet med 0,2 prosentenheter sammenlignet med demografiforløpet, se
-tabell 7.2.
+- *Forurenser skal betale*. Virkemidler bør velges ut fra kriteriet om at den som forurenser eller skader miljøet, skal bære kostnadene ved å redusere den negative påvirkningen til akseptabelt nivå. I klimapolitikken vil virkemidler som setter en pris på utslipp være helt sentrale.
 
-Til Perspektivmeldingen 2017 ble inndekningsbehovet i basisforløpet beregnet til 5,3 pst.
-Oppjusteringen av inndekningsbehovet i denne
-meldingen kan i hovedsak føres tilbake til utsiktene til en mer markert økning i andelen eldre i
-forhold til befolkningen i yrkesaktiv alder. Antakelsen om en sterkere økning i eldres yrkesaktivitet enn i forrige perspektivmelding trekker i motsatt retning, se boks 7.6. Et betydelig høyere
-utgangsnivå for fondskapitalen i SPU bidrar også
-til å dempe økningen i inndekningsbehovet sammenlignet med Perspektivmeldingen 2017.
-Fremskrivingen tar utgangspunkt i at de fleste
-krisetiltakene avvikles i løpet av 2021 og at fondsbruken er tilbake litt under 3 pst. i 2022. Lave fødselskull de siste årene bidrar i fremskrivingene til
-forholdsvis lav vekst i utgifter til barnehager, SFO
-og grunnskole frem mot 2030. Dette bidrar til å
-trekke ned samlet utgiftsvekst sammenlignet med
-veksten i fastlands-BNP og skattegrunnlaget i
-denne perioden, se figur 7.12. Fra midten av 2020tallet vil utgiftene til eldreomsorgen øke mer enn
-skattegrunnlaget, jf. utsiktene til økningen i
-befolkningen over 80 år i forhold til befolkningen i
-yrkesaktiv alder omtalt i boks 7.4.
-I fremskrivingene er fondsuttaket nokså stabilt, eller forsiktig stigende, som andel av fastlands-BNP frem mot 2035, se punkt 7.3.3. Dette
-bidrar isolert sett til å dempe økningen i inndekningsbehovet i denne perioden. Etter hvert som
-tilførselen til fondet avtar, vil fondet ikke lenger
-vokse som andel av verdiskapingen i fastlandsøko-
+- *Effektive virkemidler*. Miljøavgifter, omsettelige kvoter, direkte reguleringer, avtaler, informasjon og subsidier må kombineres mest mulig effektivt.
 
-Forsørgelsesbyrde
+- *Håndtering av klimarisiko*. Private og offentlige aktører må analysere og håndtere klimarelatert risiko. Tilpasning til klimaendringer og strammere global klimapolitikk er avgjørende for å redusere negative konsekvenser.
 
-Inndekningsbehov
+- *Støtte til teknologiutvikling*. Å utvikle og ta i bruk miljøteknologi og klima- og miljøvennlige energiteknologier er viktig for å møte klima- og miljøutfordringene, og kan også gi norsk næringsliv nye markedsmuligheter.
 
-1,2
+- *Globale effekter*. Virkemidlene i klimapolitikken må bidra til at globale utslipp går ned.
 
-1,2
+- *Bevaring av naturmangfold som menneskers livsgrunnlag*. Norge støtter arbeidet med nytt globalt rammeverk under FNs konvensjon for biologisk mangfold, og benytter et bredt spekter av virkemidler for å bevare naturmangfoldet i Norge.
 
-1,1
+- *Redusert forurensning.* Norge arbeider kontinuerlig for å styrke både felleseuropeisk og globalt regelverk for å begrense ulik forurensning. Blant annet ønsker Norge en ny helhetlig global avtale mot marin plastforsøpling og spredning av mikroplast.
 
-1,1
+- *Beskytte havet.* Havet og det marine miljøet skal beskyttes. Arbeidet skal innrettes mot bærekraftig forvaltning av havmiljø, akvakultur, fiskeri, matsikkerhet og ernæring. Sjømat er en viktig bidragsyter til verdens matsikkerhet.
 
-1,0
+# Redusert handlingsrom i statsbudsjettene
 
-0,9
-2000
+## Innledning
 
-1,0
+Sparingen i Statens pensjonsfond utland (SPU) og handlingsregelen for finanspolitikken legger til rette for en langsiktig forvaltning av petroleumsinntektene og for at finanspolitikken kan bidra til en stabil økonomisk utvikling. Med innfasingen av oljeinntektene har Norge de to siste tiårene hatt en vekst i budsjettene og et handlingsrom i finanspolitikken som få andre land har opplevd.
 
-2010
+I tråd med handlingsregelen er bruken av fondsmidler økt kraftig i møte med koronapandemien. Det har dempet de negative konsekvensene av pandemien og motvirket arbeidsledighet og tap av ellers levedyktige bedrifter. Det er innført omfattende ekstraordinære tiltak for å kompensere for tapte inntekter i husholdninger og bedrifter. Mange av tiltakene er generelle, men det er også innført ordninger for enkelte særlig utsatte næringer. De ekstraordinære tiltakene er midlertidige og skal fases ut etter hvert som situasjonen i økonomien bedres og behovene avtar. Enkelte av tiltakene ble justert eller faset ut allerede i løpet av fjoråret. I budsjettet for 2021 er det fortsatt en betydelig finanspolitisk innsats for å bringe Norge ut av koronakrisen. De offentlige utgiftene anslås litt lavere i 2021 enn i 2020, men bruken av fondsinntekter er anslått å ligge over 3 pst. av fondsverdien også i 2021. Utgiftene skal bringes videre ned etter hvert som situasjonen normaliseres. Det er nødvendig for å møte fremtidens utfordringer.
 
-2020
+Vi går nå inn i en periode hvor inntektene på statsbudsjettet forventes å vokse mindre, mens utgiftene til pensjoner, helse og omsorg fortsetter å øke i takt med en økende andel eldre. Utfordringer vi lenge har omtalt som langsiktige, er kommet nærmere. Om få år vil petroleumsproduksjonen avta og fondet vokse saktere. Perioden med sterk vekst i bruken av olje- og fondsinntekter er i hovedsak bak oss.
 
-2030
+Det er et gode både for den enkelte og for samfunnet at vi lever lenger. Samtidig vil færre yrkesaktive i forhold til eldre svekke skatteinngangen, og aldringen vil gi økte utgifter til pensjon og økt etterspørsel etter omsorgs- og helsetjenester. Også andre skatteinntekter er under press, blant annet fordi sterkere økonomisk integrasjon gjør det lettere å flytte overskudd og utgifter mellom land.
 
-2040
+Statens inntekter og utgifter må være i balanse over tid. Gjennom Statens pensjonsfond har den norske staten store inntekter som andre land ikke har. Pensjonsfondet og handlingsregelen skal legge til rette for en bærekraftig bruk av inntektene og balanse i offentlige finanser. Sett over noen år bestemmes det finanspolitiske handlingsrommet i hovedsak av utviklingen i skatte- og avgiftsinntektene fra fastlandsøkonomien, utviklingen i pensjonsfondet og bindinger på utgiftssiden i budsjettet. Innenfor disse rammene vil utviklingen i inntekter og utgifter fra et år til det neste avgjøre hvor mye som er tilgjengelig for å følge opp politiske planer og ambisjoner i statsbudsjettene i det enkelte år.
 
-2050
+Med mindre utgiftsveksten i statsbudsjettet dempes, eller inntektene øker mer enn det nå ligger an til, vil vi i årene fremover oppleve at utgiftene øker raskere enn inntektene. På litt lengre sikt vil en stadig større andel av befolkingen være eldre enn 80 år. Utgiftene til eldreomsorg vil øke kraftig, samtidig som fondsinntektene gradvis vil finansiere en mindre del av de offentlige utgiftene. Finansieringsbehovet vil bli større for hvert år som går. Da må inntektene økes eller utgiftene reduseres.
 
-0,9
-2060
+Utsiktene til økt finansieringsbehov må møtes med reformer som gjør offentlige velferdsordninger mer bærekraftige og forutsigbare. Pensjonsreformen er et viktig skritt, men beregningene i dette kapitlet viser at det må gjøres mer. Størst mulig sysselsetting og deltakelse i arbeidslivet er regjeringens hovedstrategi i møte med de langsiktige utfordringene. Samtidig må ressursene det offentlige rår over, utnyttes bedre og mer målrettet. Finansiering av fremtidens velferdssamfunn vil kreve gode og bevisste valg, og det kan ikke vente. Valgene må tas nå og i årene som kommer. Utviklingen i statsbudsjettene har i mer enn ti år gitt rom for betydelige satsinger på mange områder, blant annet utdanning, infrastruktur og forbedrede velferdsordringer. Stortinget har sluttet seg til ambisiøse mål for blant annet utbygging av infrastruktur, forsvar og bistand også for årene som kommer. Når handlingsrommet i budsjettene avtar, må nye tiltak i større grad finansieres gjennom bedre ressursbruk og omprioriteringer innenfor budsjettene. Slik kan vi fortsette å utvikle et godt og moderne velferdstilbud innenfor ansvarlige rammer. Arbeidet for innovasjon og forbedringer av velferdssamfunnet bør videreføres, og det blir enda viktigere når handlingsrommet reduseres.
 
-Demograﬁforløp
-Basisforløp
+Dette kapitlet omtaler utfordringer knyttet til finansieringen av fremtidens velferdssamfunn. Kapitlet belyser noen utviklingstrekk som er ventet å ha betydning for statsfinansene fremover og presenterer beregninger som illustrerer hvilken kurs vi er på og hvor stort behovet for tilpasninger vil være.
 
-6
+## Den økonomiske håndteringen av virusutbruddet[^157]
 
-6
+Koronapandemien er blitt møtt med svært omfattende økonomiske tiltak. I den akutte fasen ble det raskt etablert likviditetsstøtte og kompensasjonsordninger for bedriftene, og ordningene for inntektssikring for personer ble utvidet. Da de strengeste smitteverntiltakene kunne oppheves på forsommeren i fjor, ble politikken i større grad rettet inn mot å stimulere til arbeid, omstilling og ny aktivitet. På høsten, da vi ble rammet av den andre smittebølgen, var de fleste nødvendige ordninger allerede på plass. Utvidelsene av inntektssikringsordningene i folketrygden ble videreført, og kompensasjonsordningen for bedrifter med stort omsetningsfall ble gjeninnført. Samlet sett har staten kompensert for store deler av inntektsbortfallet i privat sektor og dermed bidratt til økonomisk trygghet for den enkelte og til å forhindre konkurser og tap av arbeidsplasser. Tiltakene har gitt et betydelig bidrag til å holde hjulene i gang i norsk økonomi. Uten raske og effektfulle økonomiske tiltak ville tilbakeslaget blitt betydelig større. Å bevare arbeidsplasser gjennom krisen er avgjørende for at aktiviteten raskt kan ta seg opp igjen når det kan lempes på smitteverntiltak og pandemien går mot slutten.
 
-5
+Samlet sett er budsjettimpulsen[^158] for 2020 anslått til 4½ pst. av BNP for Fastlands-Norge, som er den høyeste impulsen som er målt så lenge det er laget slike beregninger. Dette er på linje med den finanspolitiske responsen i andre OECD-land.[^159] I siste Economic outlook omtaler OECD den norske responsen som passende og trekker det frem som særlig positivt at budsjettopplegget for 2021 legger vekt på å få permitterte og ledige tilbake i jobb, styrke næringslivet og fremme grønn omstilling. Også fremover vil regjeringen tilpasse de økonomiske tiltakene til smittesituasjonen, rådende smitteverntiltak og den økonomiske utviklingen. Kompenserende tiltak er mest relevante i en situasjon med høy smitte og strenge smitteverntiltak som begrenser aktivtet. Slike tiltak kan imidlertid virke både passiviserende og motvirke viktig omstilling hvis de vedvarer lenger enn nødvendig. Når smitten er under kontroll og aktiviteten er på vei opp, bør det legges til rette for aktivitet, sysselsetting og omstilling. På vei ut av pandemien vil en avvikling av smitteverntiltak og støtteordninger i seg selv være aktivitetsstimulerende i mange tilfeller. Husholdningene har økt sin sparing betydelig under pandemien, og mange har utsatt planlagte kjøp og feriereiser mv. Når smitteverntiltak lempes på og usikkerheten avtar, kan det i seg selv gi betydelig vekst i konsum og investeringer og omsetningsøkning for mange næringer. Regjeringen vil fortsette å tilpasse og målrette de midlertidige tiltakene til situasjonen med sikte på best mulige insentiver til aktivitet når det er mulig.
 
-5
+Det er viktig for regjeringen at den store økningen i bruken av fondsmidler ikke skal føre til et permanent løft i de offentlige utgiftene, men være midlertidig og målrettet i de ulike fasene av krisen. Selv om vi har en stor økonomisk buffer i pensjonsfondet, er det ikke kostnadsfritt å finansiere økonomiske tiltak gjennom fondsuttak. Vedvarende høye budsjettunderskudd i dag påvirker statsfinansene på lengre sikt. Fremtidige generasjoner vil indirekte måtte betale for dagens offentlige forbruk gjennom høyere skatter eller lavere offentlig forbruk enn ellers. Utgiftene i offentlig forvaltning var allerede før krisen på et høyt nivå målt som andel av verdiskapingen i økonomien. I 2020 økte utgiftene til 66 pst. av BNP for Fastlands-Norge. Det er svært høyt både sett i lys av vår egen historie og sammenlignet med andre land. Samtidig som det er riktig å innføre tiltak for å hindre at arbeidsledigheten biter seg fast på et høyt nivå under en krise, bør ikke offentlig sektor på varig basis vokse på bekostning av privat sektor eller arbeidskraft låses til ulønnsom virksomhet. Det kan være særlig krevende i kriser hvor det offentlige gir støtte for å bevare eksisterende arbeidsplasser, men hvor krisen i seg selv kan føre til omveltninger i næringer og i måten vi jobber på. Støtte basert på en nærings størrelse og inntekter før krisen kan motvirke omstilling til nye markeder og produksjonsmåter. Å redusere pengebruken når økonomien igjen er i bedring, er også nødvendig for å kunne bruke finanspolitikken aktivt i kommende tilbakeslag.
 
-4
+De fleste av de midlertidige krisetiltakene er forlenget inn i 2021, men kan bli skalert ned eller avviklet i løpet av året, avhengig av den videre utviklingen av pandemien. Bruken av fondsmidler ligger an til å bli lavere enn i 2020. Med budsjettforliket i Stortinget tilsvarer uttaket fra fondet 3,2 pst. av fondsverdien ved inngangen til året. Offentlige utgifter anslås til 62 pst. av BNP for Fastlands-Norge i 2021, som er 4 prosentenheter lavere enn i fjor, men fortsatt 3 prosentenheter høyere enn i 2019. Regjeringen har som mål å redusere utgiftsnivået videre fremover. Det er nødvendig både av hensyn til bærekraften i statsfinansene, men også for å støtte opp under vekst og sysselsetting i privat sektor og nødvendige omstillinger i økonomien. En for stor offentlig sektor kan over tid svekke produktiviteten og den samlede vekstkraften i økonomien.
 
-4
+Regjeringens økonomiske politikk før og under koronapandemien har vært i tråd med det finanspolitiske rammeverket og handlingsregelen for bruken av fondsmidler, se boks 7.1. I møte med virusutbruddet hadde vi et merforbruk utover den langsiktige rettesnoren på 3 pst. av fondet for å bidra til å dempe de negative konsekvensene for økonomien. I hele regjeringsperioden frem til krisen har bruken av fondsmidler ligget under eller på 3 pst. Samlet sett har mindreforbruket akkumulert seg til rundt 300 mrd. kroner under denne regjeringen, medregnet den høye pengebruken i 2020 og 2021. Å bruke mer enn 3 pst. i møte med tilbakeslag er forenelig med å bruke mindre enn 3 pst. i gode tider, for å ivareta langsiktig bærekraft i statsfinansene.
 
-3
+Det finanspolitiske rammeverket
 
-3
+I likhet med de fleste andre land har Norge et finanspolitisk rammeverk som stiller krav til budsjettets balanse. Rammeverket i Norge er i tillegg tilpasset den spesielle situasjonen vi har med store, midlertidige petroleumsinntekter og store fondsinntekter.
 
-2
+Statens pensjonsfond utland (SPU) og handlingsregelen har siden 2001 angitt en plan for å bruke oljeinntekter over statsbudsjettet slik at disse også kommer fremtidige generasjoner til gode. I lov om Statens pensjonsfond fremgår det at statens netto kontantstrøm fra petroleumsvirksomheten ubeskåret skal tilføres Statens pensjonsfond utland, og at midlene i fondet bare kan overføres til statsbudsjettet etter vedtak i Stortinget. Fondets avkastning inntektsføres direkte i fondet. Siden 2001 er følgende retningslinjer lagt til grunn for uttak fra fondet (handlingsregelen):<sup>1</sup>
 
-2
+- Bruken av oljeinntekter skal over tid følge den forventede realavkastningen av Statens pensjonsfond utland.
 
-1
+- Det må legges stor vekt på å jevne ut svingninger i økonomien for å sikre god kapasitetsutnyttelse og lav arbeidsledighet.
 
-1
+I Meld. St. 29 (2016–2017) *Perspektivmeldingen 2017* ble forventet realavkastning i Statens pensjonsfond utland nedjustert fra 4 til 3 pst. Dette sluttet et samlet Storting seg til. Det finanspolitiske rammeverket legger til rette for at realverdien av fondet opprettholdes, til nytte for fremtidige generasjoner. Samtidig bidrar fondet og handlingsregelen til å skjerme statsbudsjettet fra kortsiktige svingninger i oljeinntektene og gir handlefrihet i finanspolitikken til å motvirke økonomiske tilbakeslag. Ved særskilt store endringer i fondskapitalen eller i faktorer som påvirker det strukturelle oljekorrigerte underskuddet fra ett år til det neste, kan en nødvendig justering av bruken av oljeinntekter tilbake mot banen for den forventede realavkastningen på 3 pst. fordeles over flere år. Når bruken av fondsmidler er økt usedvanlig mye på kort tid i møte med et kraftig tilbakeslag, slik som nå, er det viktig at den også reduseres igjen så snart den økonomiske situasjonen gjør det mulig.
 
-0
-
-0
-
--1
-
--1
-
--2
-
--2
+Bærekraften i handlingsregelen forutsetter at pensjonsfondet er faktisk sparing på statens hånd. Så lenge det er midler i fondet, skal et underskudd i statsbudsjettet dekkes ved overføringer derfra – og ikke ved låneopptak, jf. lov om Statens pensjonsfond.
 
--3
+Kapitalen i fondet skal ikke være en alternativ finansieringskilde for utgifter som ikke når opp i den ordinære budsjettprosessen. Midlene som overføres fra fondet til statsbudsjettet, inngår i en samlet budsjettprosess og øremerkes ikke til spesielle formål. En enstemmig finanskomité understreket likevel i 2001 at pengebruken skal rettes inn mot infrastruktur, kunnskap og vekstfremmende skattelettelser.<sup>2</sup> Midlene i fondet plasseres utelukkende i utlandet som en finansiell investering med sikte på høyest mulig avkastning over tid, innenfor en moderat risiko. At inntektene plasseres i utlandet legger til rette for forutsigbarhet i markedet for norske kroner. Det hindrer at fondsoppbyggingen i seg selv blir en kilde til ustabilitet i norsk økonomi.
 
--3
+<sup>1</sup> St.meld. nr. 29 (2000–2001) Retningslinjer for den økonomiske politikken.
 
--4
+<sup>2</sup> Innst. S. 229 (2000–2001) Innstilling fra finanskomiteen om retningslinjer for den økonomiske politikken.
 
--4
-2021
-
-2031
-
-2041
-
-2051
-
-2060
-
-Figur 7.11 Forsørgelsesbyrde (befolkning i forhold
-til samlet sysselsetting). Indekser. 2000=1
-
-Figur 7.12 Inndekningsbehov i basisforløpet. Andel
-av fastlands-BNP. Prosent
-
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
-
-Kilde: Finansdepartementet.
+\[Boks slutt\]
 
-[Side 193]
+## Lavere underliggende vekst i offentlige inntekter fremover
 
-2020–2021
+Vi går nå inn i en periode hvor veksten i inntektene på statsbudsjettet forventes å avta markert. Den årlige økningen både i skatte- og fondsinntekter er beregnet til å bli betydelig lavere frem mot 2030 enn i den foregående tiårsperioden, se figur 7.1. Perioden med innfasing av oljeinntekter er i hovedsak bak oss, slik anslagene nå står. Verdien av fondet, og dermed bruken av fondsmidler, anslås å bevege seg omtrent i takt med utviklingen i verdiskapingen fremover. Det er forutsatt en nær konjunkturnøytral bane for bruken av fondsmidler. I årene 2020–2022 fører pandemien til store endringer i utgifter og inntekter. For å rendyrke utsiktene på mellomlang sikt er disse årene utelatt fra tallgrunnlaget som presenteres i dette kapitlet.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Anslått årlig vekst i strukturelle skatte- og avgiftsinntekter og vekst i bruk av fondsinntekter. Mrd. 2021-kroner
 
-191
+Finansdepartementet.
 
-Boks 7.6 Endringer sammenlignet med Perspektivmeldingen 2017
-samlet yrkesfrekvens frem mot 2060 på 2,4 proFremskrivingene i denne meldingen legger til
-sentenheter sammenlignet med demografiforløgrunn en gjeninnhenting mot normal kapasitetspet. Til Perspektivmeldingen 2017 bidro oppjusutnytting i økonomien etter koronakrisen. Det
-teringen av eldres arbeidsmarkedstilknytning til
-legges også til grunn at de fleste koronarelaat samlet yrkesfrekvens ble oppjustert med 1,3
-terte tiltak fases ut gjennom 2021. Det er betydeprosentenheter. Med samme forutsetning for
-lig usikkerhet om hvordan pandemien over tid
-arbeidsmarkedstilknytning blant eldre som til
-vil påvirke kapasitetsutnyttingen i økonomien og
-Perspektivmeldingen 2017 ville inndekningsbedermed skattegrunnlaget for finansiering av
-hovet i basisforløpet i denne meldingen blitt 0,8
-offentlige utgifter.
-prosentenheter høyere.
-Viktige endringer i forutsetningene samEndringene bidrar samlet til at inndekningsmenlignet med fremskrivingene i Perspektivbehovet i basisforløpet beregnes til 5,6 pst. målt
-meldingen 2017 er som følger:
-som andel av fastlands-BNP. Det er 0,3 prosen– Oppdaterte befolkningsfremskrivinger innetenheter høyere enn anslaget for inndekningsbærer en mer markert økning i forholdet
-behovet i Perspektivmeldingen 2017.
-mellom antallet eldre og befolkningen i yrkeSammenlignet med forrige perspektivmelsaktiv alder, jf. boks 7.4. Det trekker isolert
-ding er det også gjort noen endringer i avgrenssett i retning av en oppjustering av inndekningene mellom basisforløpet og demografiforløpet.
-ningsbehovet frem mot 2060.
-Volumveksten i produktinnsats og investeringer,
-– Høy utgiftsvekst og store uttak fra fondet
-slik den måles i nasjonalregnskapsstatistikken,
-under pandemien har isolert sett ført til en
-har historisk vært høyere enn sysselsettingsreduksjon i fondskapitalen og det tilhørende
-veksten i offentlig forvaltning. I demografiforløpet
-bidraget fra fondsavkastningen til finansierini Perspektivmeldingen 2017 ble det innarbeidet
-gen av offentlige utgifter fremover. Svekkelet årlig veksttillegg på 0,6 prosentenheter for at
-sen av statsbudsjettet gjennom 2020 og 2021
-bruddet mellom historiske erfaringer og utvikbidrar isolert sett til å øke inndekningsbeholingen fremover ikke skulle bli for markert for
-vet frem mot 2060.
-denne delen av ressursbruken i offentlig tjenes– Fondet (SPU) anslås likevel betydelig høyere
-nå enn i Perspektivmeldingen 2017. Dette
-teyting. Ved oppdateringen av demografiforløpet
-i denne meldingen er bruk av arbeidskraft, probidrar til en oppjustering av fondsavkastninduktinnsats og investeringer i offentlig tjenesteygens bidrag til finansiering av offentlige utgifting i sin helhet bestemt ved videreføring av rester frem mot 2060 og isolert sett til å redusere
-sursbruken målt per innbygger. Til gjengjeld er
-inndekningsbehovet.
-vekstpåslaget for produktinnsats og investeringer beholdt i det oppdaterte basisforløpet med en
-Videre legges det nå til grunn en sterkere
-mer eksplisitt tolkning som standardvekst i tjeøkning i eldres yrkesaktivitet i basisforløpet enn i
-nesteytingen. Den nye avgrensingen av demoforrige perspektivmelding. Siden forrige perspektivmelding har det kommet på plass
-grafiforløpet som i større grad rendyrker betydningen av demografiske utviklingstrekk for
-endringer som vil styrke insentivene til å stå lenutviklingen i offentlige finanser, bidrar til å
-ger i arbeid også i offentlig sektor, se omtale i
-trekke ned inndekningsbehovet med 1,9 prosenkapittel 9. I tillegg har yrkesfrekvensen blant
-tenheter sammenlignet med en avgrensing av
-eldre økt de siste årene. Basisforløpet tar nå
-demografiforløpet som til Perspektivmeldingen
-utgangspunkt i at økning i forventet levealder
-2017.
-ved fødsel på 7 år frem mot 2060 forlenger yrkesaktiviteten med 2 år. Den økte pensjonsopptje1
-Med samme avgrensing av demografiforløpet som i Perningen som følger av et lenger yrkesliv kompenspektivmeldingen 2017, bidrar oppdaterte forløp for beserer for nærmere to tredjedeler av effekten av
-folkningsutviklingen, SPU-finansiering og oppdatert informasjon om dagens innretning av finanspolitikken til at
-levealdersjusteringen av pensjonsytelsene. Oppinndekningsbehovet frem mot 2060 anslås til 7,7 pst. som
-justeringen av yrkesfrekvensene for befolkninandel av fastlands-BNP, som er 1,7 prosentenheter høyere
-gen i alderen 62–74 år gir en oppjustering av
-enn til Perspektivmeldingen 2017.
+### Svakere underliggende vekst i skatteinntektene
 
-[Side 194]
+Offentlige velferdsordninger finansieres i hovedsak av skatter og avgifter fra fastlandsøkonomien, som dekker nær 80 pst. av offentlige utgifter. Norge og de øvrige skandinaviske landene har godt utbygde velferdsordninger. Det krever et forholdsvis høyt skatte- og avgiftsnivå. Da er det viktig at skattesystemet utformes slik at det gjør minst mulig skade på økonomiens vekstevne. Når verdiskapingen øker, vil skatteinntektene også øke, gitt uendrede skatte- og avgiftsregler. Samlet brakte skattesystemet inn 1 170 mrd. kroner i 2019, hvorav 1 030 mrd. kroner kom fra fastlandsøkonomien. Økonomiske tilbakeslag har store negative konsekvenser for statsfinansene på kort sikt, og i 2020 ble skatte- og avgiftsinngangen kraftig redusert i kjølvannet av virusutbruddet.
 
-192
+I beregningen av de *underliggende strukturelle, skatte- og avgiftsinntektene* er det i stor grad korrigert for konjunkturelle svingninger i skatteinngangen. Ved svært sterke konjunkturtilbakeslag, slik som i 2020, vil likevel noe av den faktiske nedgangen slå ut i en lavere beregnet underliggende skatteinngang fordi det tar lang tid før vi kommer tilbake til førkrise-nivåene, og fordi det kan være usikkert hvilket nivå vi skal tilbake til.
 
-2020–2021
+Samtidig var den trendmessige veksten i skatte- og avgiftsinntektene på vei ned allerede i årene før krisen, blant annet fordi arbeidsstyrken vokser saktere enn før som følge av lavere innvandring og flere eldre i befolkningen. Sammen med svakere utvikling i produktiviteten har det trukket ned vekstevnen i norsk økonomi og veksten i skatteinngangen. I tillegg har avgiftssystemet vært brukt for å gjøre det mer attraktivt å velge klimavennlige kjøretøy, noe som har bidratt til en gradvis nedgang i de bilrelaterte avgiftsinntektene over noe tid. Se nærmere omtale i kapittel 8.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Fremover må vi regne med at befolkningsutviklingen vil fortsette å trekke den underliggende veksten i økonomien og i skattene ned. I løpet av 2020-tallet anslås den årlige veksten i både sysselsetting og arbeidsstyrke å gå ned fra rundt 1 til ½ pst. Det er da lagt til grunn at pensjonsreformen og antatt flere friske leveår isolert sett har positiv innvirkning på yrkesdeltakelsen.
 
-nomien. Da vil også fondsuttaket på 3 pst. av fondskapitalen gradvis avta som andel av økonomien,
-og det tilhørende bidraget til inndekningsbehovet
-tilsvarer vel 2 prosentenheter målt som andel av
-fastlands-BNP over perioden 2035–2060.
-En videreføring av målet om at bistanden til
-utlandet opprettholdes på 1 pst. av brutto nasjonalinntekt (BNI), samtidig som forsvarsutgiftene
-kommer opp mot 2 pst. målt som andel av BNP, vil
-isolert sett bidra til å øke inndekningsbehovet i
-2060 med nær én prosentenhet sammenlignet
-med basisforløpet hvor disse utgiftene vokser i
-takt med økonomien.
+Med en videreføring av dagens skatte- og avgiftspolitikk anslås den årlige underliggende veksten i statens skatteinntekter å gradvis avta fra rundt 13 mrd. kroner i 2019 til rundt 10 mrd. kroner i gjennomsnitt i perioden frem til 2030. Til sammenligning ble den årlige veksten i disse inntektene anslått til vel 18 mrd. 2021-kroner i gjennomsnitt i nasjonalbudsjettene for 2011–2019, se figur 7.1.[^160]
 
-Oﬀentlig konsum og stønader
-frem mot 2060
-2,5
+### Svakere vekst i fondsinntekter
 
-2,5
+Sterk vekst i Statens penjonsfond utland har gitt rom for en betydelig økning i bruken av olje- og fondsinntekter i statsbudsjettet gjennom de siste to tiårene. I 2021 anslås hver sjette krone av offentlige utgifter å dekkes med overføringer fra fondet. Inntektene gjør at vi kan nyte godt av et høyere velferdsnivå og/eller lavere skattenivå enn vi ellers ville hatt.
 
-2,0
+Det har lenge vært klart at vi fremover ikke kan vente den samme sterke veksten i Statens pensjonsfond utland som vi hittil har sett. De nærmeste par årene vil fondet minke litt som andel av økonomien ettersom kontantstrømmen fra oljevirksomheten er midlertidig lav blant annet som følge av endringene i petroleumsskattesystemet, og uttaket fra fondet er høyt. Fra 2023 anslås inntektene fra oljevirksomheten å ta seg opp igjen, og uttaket anslås lavere. Fondsverdien og 3-prosentbanen vil dermed stige igjen frem mot rundt 2040, regnet som andel av verdiskapingen i fastlandsøkonomien. På lengre sikt, etter 2040, anslås 3-prosentbanen å avta fordi inntektene fra oljevirksomheten er ventet å bli lavere og veksten i fondskapitalen ikke lenger holder tritt med veksten i fastlandsøkonomien.
 
-2,0
+Når handlingsrommet i finanspolitikken skal vurderes, er det rimelig å ta høyde for usikkerhet i de fremtidige petroleumsinntektene og i markedsverdien av fondet. Anslagene for de fremtidige petroleumsinntektene avhenger av den videre utviklingen i petroleumsproduksjon, priser og kostnader. På kort sikt baseres produksjonsanslagene i stor grad på informasjon om vedtatt utbygde felt, mens de på lengre sikt i større grad er basert på et usikkert ressursanslag som også omfatter utvinning i områder som ikke er åpnet eller utredet. Det er også usikkert hvordan klimapolitikken vil påvirke olje- og gassprisene og norsk petroleumsvirksomhet på sikt. Se nærmere omtale i kapittel 3.
 
-1,5
+I takt med at petroleumsressurser er hentet opp av bakken og omplassert i finansiell formue, har usikkerhet om inntektene fra petroleumsproduksjon fått mindre betydning for handlingsrommet i finanspolitikken, mens usikkerheten om markedsverdien av fondet har fått større betydning, se boks 7.2. Det vil bli mer krevende å håndtere svingninger i fondsverdien når innskuddene av nye oljeinntekter reduseres. Til nå har fall i fondskapitalen raskt blitt gjeninnhentet av store innskudd til fondet og høy avkastning i etterfølgende år. Fremover, med lavere forventede innskudd til fondet, vil perioder med svak avkastning i finansmarkedene kunne innebære fall i fondsverdien som gjør det nødvendig å redusere bruken av fondsmidler, slik at vi unngår å tære på fondskapitalen over tid. Det er langt mer krevende å redusere pengebruken enn det er å holde den stabil eller øke den, ettersom det kan innebære innstramming i velferdsordninger eller andre prioriterte satsinger. Alternativt kan budsjettbalansen bedres ved å øke skattene, noe som også er krevende med et høyt skattenivå i utgangspunktet.
 
-1,5
+Det er også usikkerhet om nivået på det strukturelle oljekorrigerte budsjettunderskuddet, som er basert på anslag for strukturelle skatteinntekter mv. og budsjettets utgiftsside. Ved større tilbakeslag har mange land erfart at det de trodde var strukturelle og stabile skatteinntekter, bortfaller når konjunkturene snur, slik at budsjettunderskuddene viser seg å være høyere enn anslått. Også denne usikkerheten tilsier at vi bør gå forsiktig frem i den videre innfasingen av fondsmidler. Kostnadene ved å komme ut av kurs, med for stort strukturelt oljekorrigert underskudd, er blitt større enn da petroleumsinntektene var store og fondet steg raskt.
 
-1,0
+For at fondsuttaket over tid skal være 3 pst., må vi i normalår, som vil være de fleste år, ligge under 3 pst. Da kan vi gjøre større uttak ved store tilbakeslag. For eksempel har vi hatt større handlefrihet i møte med koronapandemien fordi bruken av fondsmidler i årene før krisen lå under den forventede avkastningen av fondet.
 
-1,0
+I arbeidet med denne meldingen er det som en beregningsteknisk forutsetning lagt til grunn at fondsverdien ved inngangen til 2022 er lik gjennomsnittlig verdi i 2020.[^161] Det var store svingninger i fondet gjennom 2020, og fondet var lavere enn den gjennomsnittlige verdien ved inngangen til året, men høyere ved utgangen etter betydelig oppgang mot slutten av året. Videre er det beregningsteknisk lagt til grunn at budsjettbalansen bedres slik at uttaket fra fondet kommer ned i underkant av 3 pst. i 2022, blant annet som følge av at mange midlertidige krisetiltak avvikles i 2021. Deretter er bruken av fondsmidler anslått å vokse i om lag samme takt som fondet, slik at uttaksprosenten blir liggende nokså stabil på i underkant av 3 pst. frem mot 2040. I årene etter 2040 vil fondet etter hvert vokse saktere enn verdiskapingen, og det er lagt til grunn et uttak på 3 pst.
 
-0,5
+Med en slik tilnærming vil den årlige bruken av fondsmidler i gjennomsnitt øke med 3–6 mrd. 2021-kroner årlig i den neste tiårsperioden, se figur 7.2.[^162] I gode år bør bruken av fondsmidler øke mindre enn dette, slik at det er rom for å bruke mer under økonomiske tilbakeslag. Til sammenligning økte bruken av fondsinntekter i gjennomsnitt med nesten 12 mrd. kroner årlig fra handlingsregelen ble innført i 2001 og frem til og med 2019.
 
-0,5
+Strukturelt oljekorrigert underskudd og forventet realavkastning i Statens pensjonfond utland med en gjennomsnittlig impuls på 0,0–0,1 pst. Prosent av BNP for Fastlands-Norge
 
-0,0
+Finansdepartementet.
 
-0,0
+I praksis innebærer en slik tilnærming at bruken av fondsmidler som hovedregel holdes uendret som andel av økonomien eller strammes inn når det ikke er nedgangstider eller økonomiske tilbakeslag, i tråd med regjeringens politikk i årene før virusutbruddet. Jo mer som holdes igjen i gode tider, desto bedre rustet er statsfinansene for fremtidige tilbakeslag. Hva som er godt tilpasset pengebruk i det enkelte år vil fremgå av konjunkturutsiktene for norsk økonomi, som legges frem i de årlige budsjettdokumentene. Handlingsregelen er fleksibel og legger til rette for at finanspolitikken kan bidra til stabilitet i offentlige tjenester og den økonomiske utviklingen.
 
--0,5
+Store svingninger i Statens pensjonsfond utland
 
--0,5
+Realisert 3-prosentbane og anslått 3-prosentbane i Perspektivmeldingen 2017 (PM17) med tilhørende usikkerhetsvifte. Prosent av BNP for Fastlands-Norge
 
--1,0
+Finansdepartementet.
 
--1,0
+Statens pensjonsfond utland er nå mer enn tre ganger så stort som verdiskapingen i fastlandsøkonomien. Verdien av et så stort fond, med 70 prosent aksjeandel, kan svinge mye. Anslag for risikoen i fondet viser at fondsverdien i to av tre år kan ventes å svinge med opp mot 10 prosent.<sup>1</sup> Gitt en fondsverdi på rundt 11 000 mrd. kroner tilsvarer det om lag 1 100 mrd. kroner. Gjennom fjoråret var det store svingninger i fondsverdien, særlig målt i utenlandsk valuta. I løpet av første kvartal 2020 falt fondet med rundt 15 pst., for så å ta seg opp igjen og øke betydelig mot slutten av året.
 
--1,5
+Svingningene i kroneverdien av fondet skyldes i hovedsak endrede kurser på aksjer og obligasjoner, samt endret kronekurs. I motsetning til aksjekursgevinster, som gjør oss rikere, øker ikke kronekursgevinster fondets internasjonale kjøpekraft. Svingningene i kronekursen får likevel praktisk betydning fordi det er kroneverdien av fondet som ligger til grunn for fremskrivingene av 3-prosentbanen og handlingsrommet i finanspolitikken. I noen perioder har kronekursen bidratt til å forsterke svingningene i fondets verdi målt i norske kroner, for eksempel i årene fra 2013 til 2015. I denne perioden ble fondet nær doblet i verdi, og om lag halvparten av oppgangen skyldtes en svekkelse av kronekursen. I andre perioder har endringer i kronekursen dempet svingningene i fondet, slik som under finanskrisen og under koronapandemien.
 
--1,5
-2021
+Samlet sett har endringer i kronekursen trukket opp fondsverdien med nesten 2 000 mrd. kroner i løpet av fondets levetid (t.o.m. tredje kvartal 2020). Kronekursen kan raskt snu den andre veien, og da kan verdien av fondet målt i norske kroner falle.
 
-Virkning på inndekningsbehovet av alternative
-forutsetninger
-For å kartlegge betydningen av valg av forutsetninger i basisforløpet viser figur 7.14 hvordan
-alternative antagelser om sentrale størrelser
-påvirker inndekningsbehovet. Figuren illustrerer
-også betydningen av alternative antagelser om
-innretningen av velferdsordningene (økte standarder i tjenesteytingen og lavere arbeidstid) for
-inndekningsbehovet.
-Basisforløpet bygger på en antakelse om
-moderat videre vekst i standarden i offentlig tjenesteyting. I fremskrivingene er det frem mot 2060
+De store svingningene i fondet gjør det utfordrende å anslå hvilken fondsverdi som bør ligge til grunn for finanspolitikken fremover. Samlet har fondsverdien og den forventede realavkastningen vokst betydelig siden Perspektivmeldingen 2017, i hovedsak som følge av endringer i verdsettingen av fondet og svakere kronekurs. Som illustrert i figur 7.3, var den forventede realavkastningen av fondet i 2020 i øvre sjikt av det som ville fremstått som et sannsynlig utfallsrom i forrige perspektivmelding. I denne meldingen er det beregningsteknisk lagt til grunn en fondsverdi ved inngangen til 2022 som er 5 pst. lavere enn den observerte verdien ved inngangen til 2021. Ved å legge til grunn en slik beregningsteknisk forutsetning tas det noe høyde for usikkerhet, men som risikoanslagene i fondet illustrerer, er svingningene i fondet langt større enn dette. Det kan heller ikke utelukkes mer markerte fall i fondsverdien i fremtiden, som ikke nødvendigvis vil gjeninnhentes på kort sikt. Usikkerheten i fondsverdien tilsier isolert sett at vi går forsiktig frem i den videre innfasingen av fondsmidler i norsk økonomi.
 
-2031
+<sup>1</sup> I Norges Bank Investment Management sin halvårsrapport for 2020 er følgende anslag oppgitt: «Ved utgangen av første halvår var den forventa absolutte volatiliteten til fondet på 9,8 prosent, eller om lag 1 020 milliardar kroner, mot 7,7 prosent ved inngangen til halvåret.»
 
-2041
+\[Boks slutt\]
 
-Stønader
+## Høyere vekst i regelstyrte og demografidrevne utgifter
 
-2051
-Oﬀentlig forbruk
+Samtidig som veksten i statens inntekter avtar, vil veksten i flere store utgiftsposter tilta. Det gjelder særlig utgifter til pensjoner, helse og omsorg. Utgiftene til de regelstyrte ordningene i folketrygden følger av regelverk fastsatt av Stortinget, og de årlige bevilgningene er anslag på utgifter, ikke en fastsatt budsjettramme. Med mindre det gjøres regelverksendringer, vil aldringen i befolkningen føre til at disse utgiftspostene øker betydelig fremover. Utgiftene til folketrygden utgjør rundt en tredjedel av statsbudsjettet og består blant annet av utgifter til alderspensjon, sykepenger, arbeidsavklaringspenger, uføretrygd, foreldrepenger, legemidler og andre helseformål.
 
-Figur 7.13 Endringer i offentlig konsum og stønader
-frem mot 2060. Basisforløpet. Andeler av fastlandsBNP. Prosentenheter
-Kilde: Finansdepartementet.
+Den årlige økningen i utgiftene til folketrygden og demografidrevne utgifter i helseforetakene og kommunesektoren forventes å bli høyere fremover enn i perioden vi har bak oss, se figur 7.4. Årene 2020, 2021 og 2022, som vil være særlig preget av pandemirelaterte utgifter, er utelatt i tallgrunnlaget i denne sammenhengen, slik at de to periodene skal bli sammenlignbare.
 
-lagt til grunn en årlig vekst i arbeidsinnsatsen i de
-offentlige tjenestene per innbygger på 0,1 pst.,
-noe som er svært beskjedent sammenlignet med
-veksten de siste 50 årene. Målt ved innsatsen av
+Anslått årlig vekst i folketrygden og demografidrevne kostnader i helseforetakene og kommunesektoren. Mrd. 2021-kroner
 
-Inndekningsbehov frem mot 2060
-Basisforløp
+Finansdepartementet, Kommunal- og moderniseringsdepartementet og Det tekniske beregningsutvalg for kommunal og fylkeskommunal økonomi.
 
-5,6
+### Flere eldre gir økte utgifter til pensjon
 
-Videreført (1993–2017) standardvekst
-Sekstimersdag
+Det er positivt at vi lever lengre. Samtidig har aldringen av befolkningen bidratt til høy vekst i folketrygdens utgifter de siste årene. Fra og med 2011 til og med 2019 økte de samlede utgiftene i folketrygden med om lag 9 mrd. kroner årlig, målt i faste 2021-kroner.[^163] Frem til 2030 ventes utgiftene å øke med nær 11 mrd. kroner per år i gjennomsnitt. Av dette utgjør utgiftene til alderspensjon alene over 7 mrd. kroner selv om pensjonsreformen isolert sett bidrar til å dempe økningen, se boks 7.3. Videre ventes utgiftene til legemidler og andre helseformål å øke med vel 2,5 mrd. kroner årlig. I siste del av perioden frem mot 2030 anslås utgiftsveksten i folketrygden å stige til om lag 12 mrd. kroner årlig.
 
-10,4
-14,0
+Virkninger av pensjonsreformen
 
-Høyere innvandring
-Høyere fruktbarhet
+Utviklingen i alderspensjon i folketrygden. Prosent av trend-BNP for Fastlands-Norge
 
-5,2
-5,8
+Finansdepartementet.
 
-Mer eﬀektiv forvaltning
-Høyere sysselsetting (10 pst. i 2060)
-Høyere privat produktivitetsvekst
-
-2,5
-1,4
-5,3
-
-Fondsverdi PM17
-Fondsverdi uten covid-bruk
-
-6,2
-5,4
-
-Lavere olje- og gasspris
-Høyere olje- og gasspris
-
-6,8
-4,3
-
-0,0
-
-5,0
-
-10,0
-
-15,0
-
-Figur 7.14 Inndekningsbehov frem mot 2060. Basisforløp og alternative scenarier. Andeler av fastlands-BNP.
-Prosent
-Kilde: Finansdepartementet.
-
-[Side 195]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-arbeidskraft per innbygger var årlig gjennomsnittlig standardvekst i sivil offentlig tjenesteyting 1,7
-pst. over perioden 1970–2017. Veksten avtok fra
-2,9 pst. i årene 1970–1993 til 0,7 pst. over perioden
-1993–2017. Dersom det i beregningen legges til
-grunn en standardvekst mer på linje med den
-gjennomsnittlige veksten gjennom perioden
-1993–2017, vil inndekningsbehovet øke betydelig,
-fra 5,6 pst. i basisforløpet til 10,4 pst., målt som
-andel av fastlands-BNP. Det tilsvarer et årlig
-behov for innstramming på i underkant av 9 mrd.
-kroner. Målt ved gjennomsnittlig skattesats på
-husholdningenes inntekter tilsvarer dette en
-økning fra 24,6 pst. i 2021 til 38,6 pst. i 2060.
-Økt arbeidsmarkedstilknytning blant eldre
-bidrar i basisforløpet til å styrke skattegrunnlaget.
-Arbeidsmarkedsreformer rettet inn mot kortere
-arbeidstid vil virke i motsatt retning. Det
-illustreres i et forløp hvor en gradvis innføring av
-seks timers arbeidsdag fører til en reduksjon i
-gjennomsnittlig arbeidstid frem mot 2060 med 15
-pst. sammenlignet med basisforløpet. Reduksjonen i arbeidstiden antas å bli i motsvart av en tilsvarende reduksjon i samlet tilgang på arbeidskraft målt i timer. Årslønnen reduseres da tilsvarende reduksjonen i arbeidstiden. Offentlig bruk
-av arbeidskraft, slik den antas å bli bestemt av
-befolkningsutviklingen og basisforløpets antakelser om ressursinnsatsen per innbygger innenfor
-de ulike offentlige tjenesteområdene, påvirkes
-ikke av endringene i arbeidstiden i dette beregningsalternativet. Målt i timer er dermed offentlig
-sysselsetting uendret sammenlignet med basisforløpet, men målt i personer øker sysselsettingen i
-offentlig forvaltning med 17,6 pst. Det innebærer
-at andelen av de sysselsatte som jobber i offentlig
-forvaltning, både målt i timer og personer, øker ved
-en reduksjon i arbeidstiden. Reduksjonen i skattegrunnlaget gir en økning i inndekningsbehovet
-med i overkant av 8 prosentenheter, til 14,0 pst.
-målt som andel av fastlands-BNP. Alternativet
-omtales nærmere i boks 4.1.
-En økning i sysselsettingen og tilhørende
-økning i skattegrunnlaget for finansieringen av
-offentlige utgifter vil ha stor betydning for inndekningsbehovet, jf. kapittel 4. Dersom sysselsettingen
-fram mot 2060 øker med 10 pst. sammenlignet
-med basisforløpet, vil inndekningsbehovet over
-samme periode bli redusert med 4,1 prosentenheter målt som andel av fastlands-BNP.
-Befolkningsfremskrivingenes alternativ med
-høyere innvandring beskriver et forløp hvor nettoinnvandringen øker til noe over 21 000 i 2040 og
-26 000 i 2060. Økningen sammenlignet med hovedalternativet er både knyttet til innvandrere fra Asia
-
-193
-
-og Afrika og innvandrere fra Europa, NordAmerika og Oseania. Sammenlignet med hovedalternativet, hvor den årlige nettoinnvandringen
-er anslått til om lag 10 000 personer, øker befolkningen med nær 10 pst. i 2060. Førstegenerasjons
-innvandrere har gjennomgående vært i tidlig
-yrkesaktiv alder når de kommer til landet. Dette
-bidrar til at alderssammensetningen av befolkningen blir mer gunstig fra et statsfinansielt synspunkt. Samtidig har innvandrere fra Asia og
-Afrika hatt lavere arbeidsmarkedstilknytning enn
-gjennomsnittet, jf. omtalen av potensialet for høyere arbeidsinnsats i kapittel 4. Dette demper de
-gunstige effektene på forsørgelsesraten. Høyere
-innvandring innebærer også at fondsinntektene
-må fordeles på en større befolkning og vil dermed
-dekke en mindre andel av samlede offentlige
-utgifter. Samlet bidrar en vedvarende høyere innvandring og tilhørende reduksjon i den demografiske forsørgelsesbyrden til noe lavere inndekningsbehov sammenlignet med basisforløpet.
-I alternativet med høy fruktbarhet øker fruktbarheten til 1,94 i 2040 og stabiliseres deretter på
-dette nivået frem mot 2060. Betydningen av
-endret fruktbarhet for inntektsutvikling og offentlige finanser er også omtalt i Bjertnæs m.fl.
-(2018).10 Sammenlignet med hovedalternativet,
-hvor fruktbarhetsraten stabiliseres på 1,74 etter
-2040, øker befolkningen med 4,8 pst. i 2060. Høyere fruktbarhet vil øke forsørgelsesbyrden i en
-lang periode fremover som følge av økte utgifter
-til offentlig tjenesteyting rettet mot barn og unge,
-samtidig som fondsinntektene over tid skal deles
-på en større befolkning. Over tid bidrar høyere
-fødselskull til å øke veksten i arbeidsstyrken og
-sysselsettingen. Dermed styrkes skattegrunnlaget for finansieringen av offentlige utgifter. Frem
-mot 2060 øker inndekningsbehovet marginalt (0,2
-prosentenheter) sammenlignet med basisforløpet,
-mens fortegnet snus dersom horisonten for fremskrivingene forlenges frem mot 2100.
-Produktivitetsveksten er avgjørende for velstandsutviklingen og veksten i verdiskapingen, og
-dermed også for skattegrunnlagene, se kapittel 3.
-Basisforløpet tar utgangspunkt i en gjennomsnittlig årlig vekst i timeverksproduktiviteten i fastlandsforetakene på 1,5 pst. En økning i årlig produktivitetsvekst på et halvt prosentpoeng vil føre
-til at fastlands-BNP per innbygger sammenlignet
-med basisforløpet øker med i overkant av 15 pst.
-frem mot 2060. Høyere produktivitetsvekst i privat
-10
-
-Bjertnæs, G., E. Holmøy & B. Strøm (2018). Langsiktige
-virkninger på offentlige finanser og verdiskapning av
-endringer i fruktbarhet. SSB Rapporter 2019/16.
-
-[Side 196]
-
-194
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-sektor har likevel begrenset betydning for bærekraften i offentlige finanser. Store deler av statens
-utgifter, som lønn til offentlig ansatte og overføringer til husholdningene, er knyttet til den generelle
-lønns- og produktivitetsveksten i privat sektor.
-Produktivitetsvekstens bidrag til vekst i skattegrunnlaget motsvares dermed langt på vei av høyere vekst i offentlige utgifter. Økt produktivitetsvekst bidrar likevel til at offentlige utgifter ved
-kjøp av varer og tjenester, slik de bestemmes av
-demografiske forhold, avtar sammenlignet med
-fastlands-BNP og skattegrunnlaget. Denne effekten motvirkes ved at høyere produktivitetsvekst
-samtidig vil redusere den relative betydningen av
-Statens pensjonsfond utland for finansiering av
-samlede offentlige utgifter.
-Produktivitetsvekst i offentlig forvaltning uten
-motstykke i høyere lønnsvekst vil derimot bidra til
-at det offentlige kan tilby bedre tjenester til lavere
-kostnader. Her kan også den generelle produktivitetsveksten ha betydning ved at ny teknologi, nye
-produksjonsmetoder og nye måter å organisere
-arbeidet på i privat sektor kan overføres til offentlig sektor. Ved en årlig innsparing i ressursbruken
-i offentlig forvaltning med 0,25 prosentenheter vil
-den samlede produktivitetsøkningen på om lag 10
-pst. bidra til å redusere inndekkingsbehovet frem
-
-2020–2021
-
-mot 2060 med 3,1 prosentenheter sammenlignet
-med basisforløpet.
-Ny teknologi kan også bidra til å trekke opp
-ressursbruken innenfor offentlig tjenesteyting.
-Studier fra OECD indikerer eksempelvis at innføring av ny teknologi, gjennom utvidet tilbud og
-flere behandlinger, har bidratt til å trekke opp
-utgiftsveksten innenfor helsesektoren. Samtidig
-kan utgiftsveksten innenfor helsesektoren ha
-bidratt til økt levealder og flere funksjonsdyktige
-leveår og dermed også til skattegrunnlaget for
-finansieringen av offentlige velferdsordninger, se
-også nærmere omtale i Meld. St. 18 (2018–2019)
-Helsenæringen – Sammen om verdiskaping og
-bedre tjenester.
-Etter hvert som kapitalen i Statens pensjonsfond utland har økt i størrelse sammenlignet med
-olje- og gassinntektene, har svingninger i fondsverdien fått økt betydning for handlingsrommet
-for de årlige budsjettoppleggene. Se nærmere
-omtale i punkt 7.3.3. Utgangsnivået for fondsverdien har også stor betydning for beregningene av
-det langsiktige inndekningsbehovet, se boks 7.4.
-Fondsverdien ved utgangen av 2021 anslås 1 300
-mrd. kroner høyere enn til Perspektivmeldingen
-2017. Uten denne oppjusteringen ville anslaget for
-inndekningsbehovet frem mot 2060 økt med 0,6
-prosentenheter sammenlignet med basisforløpet.
-
-Boks 7.7 Nettobidrag til offentlige finanser over livsløpet
-Statistisk sentralbyrå kartlegger hvordan inntektene og utgiftene for offentlig sektor avhenNetto overføringer per person etter alder
-ger av sammensetningen av befolkningen med
-hensyn til alder og kjønn. Offentlige ytelser
-betales i hovedsak ved skatter og avgifter fra
-1 200
-1 200
-befolkningen i yrkesaktiv alder, mens barn, ung1 000
-1 000
-dom og eldre mottar offentlige tjenester og overføringer. I gjennomsnitt skjer det en overføring
-800
-800
-fra den enkelte til offentlige budsjetter i yrkesak600
-600
-tiv alder, mens overføringen går motsatt vei for
-unge og gamle. I gjennomsnitt for befolkningen
-400
-400
-er overføringene noe høyere enn innbetalingene
-fra skatter og avgifter. Det er mulig når under200
-200
-skuddet kan dekkes av fondsinntekter. Figur
-0
-0
-7.15 gjengir resultater fra beregninger av gjennomsnittlige netto-overføringer fra det offent-200
--200
-lige etter alder i 2017.
-0 10 20 30 40 50 60 70 80 90 100
-Figur 7.15 Aldersprofiler: Netto overføringer etter
-alder i 2017. 1000 kroner
-Kilde: Statistisk sentralbyrå.
-
-[Side 197]
-
-2020–2021
-
-195
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 7.7 forts.
-sammen 6,3 mill. kroner frem til 25 år for en gutt
-som blir født i Norge. Over den delen av livsløpet en er bosatt i Norge, er dermed forskjellen i
-de samlede offentlige nettoutgiftene mellom en
-25 år gammel mannlig innvandrer fra landgruppe 3 og menn født i Norge på i overkant av
-5 mill. kroner i dette stiliserte regneeksemplet.
-Av tabellen ser en også at forskjellen mellom
-menn og kvinner med samme innvandrerbakgrunn er betydelig. Forskjellen kan blant annet
-ses i sammenheng med at kvinner jobber mer
-deltid og arbeider i yrker med lavere lønn enn
-menn. I tillegg lever kvinner lengre, noe som
-trekker i retning av høyere mottak av pensjon og
-større bruk av offentlige omsorgstjenester. Høyere kostnader for kvinner er også knyttet til barnefødsler. Høyere pensjonsinntjening blant
-menn trekker i motsatt retning. Samlet bidrar
-disse forholdene til at det er mindre forskjeller
-mellom innvandrere og ikke-innvandrere for
-kvinner enn for menn.
-
-Statistisk sentralbyrå utarbeider også beregninger for å belyse hvordan nettobidraget til offentlige finanser avhenger av landbakgrunn. De
-fleste innvandrerne kommer til Norge i en alder
-der yrkesdeltakelsen normalt er høy og der
-alderen for skolegang og utdanning langt på vei
-er tilbakelagt. På kort sikt vil derfor innvandring
-bidra gunstig til budsjettene. Etter hvert som
-innvandrerne blir eldre, vil nettobidraget til
-offentlige budsjetter avta. For førstegenerasjons
-innvandrere fra landgruppe 3, hvor de fleste
-kommer fra fattige land i Asia og Afrika, er
-nettobidraget til offentlige finanser negativt.
-Dette skyldes svakere arbeidsmarkedstilknytning og lavere lønn for disse gruppene, se tabell
-7.3.
-Beregningene viser at mannlige norskfødte
-personer gir et positivt bidrag til de offentlige
-budsjettene på i alt 3,2 mill. kroner fra 25 år og
-ut livet, mens tilsvarende for mannlige innvandrere fra landgruppe 3 er minus 8,3 mill. kroner.
-Samtidig har det offentlige nettoutgifter på til
-
-Tabell 7.3 Netto overføringer fra offentlig sektor til personer med ulik innvandrerbakgrunn
-0–24 år
-
-Fra 25 år
-
-Fra fødsel
-
-Kroner
-per år
-(i 1 000)
-
-Sum
-(mill.
-kroner)
-
-Kroner
-per år
-(i 1 000)
-
-Sum
-(mill.
-kroner)
-
-Kroner
-per år
-(i 1 000)
-
-Sum
-(mill.
-kroner)
-
-Menn
-
-254
-
-6,3
-
--48
-
--3,2
-
-34
-
-3,1
-
-Kvinner
-
-271
-
-6,8
-
-131
-
-8,8
-
-170
-
-15,6
-
-Menn
-
--64
-
--4,3
-
-Kvinner
-
-78
-
-5,2
-
-Menn
-
-50
-
-3,4
-
-Kvinner
-
-141
-
-9,4
-
-Menn
-
-124
-
-8,3
-
-Kvinner
-
-217
-
-14,5
-
-Ikke-innvandrere
-
-Innvandrere fra landgruppe 1
-
-Innvandrere fra landgruppe 2
-
-Innvandrere fra landgruppe 3
-
-Kilde: Statistisk sentralbyrå.
-
-[Side 198]
-
-196
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Svekkelsen av statsbudsjettet gjennom 2020
-og 2021 som følge av koronapandemien bidrar isolert sett til å redusere utgangsnivået for fondsverdien med 330 mrd. kroner. Uten denne reduksjonen i fondsverdien ville inndekningsbehovet frem
-mot 2060 vært 0,2 prosentenheter lavere målt som
-andel av fastlands-BNP.
-I basisalternativet er det tatt utgangspunkt i en
-langsiktig oljepris på 456 2021-kroner per fat og en
-langsiktig gasspris på 1,90 2021-kroner per sm3.
-Se nærmere omtale av disse forutsetningene i
-kapittel 3. Alternativforløp med høy og lav oljepris
-(+/- 20 pst.) bidrar til at inndekningsbehovet avtar
-eller øker med om lag 1¼ prosentenheter regnet
-som andel av fastlands-BNP.
-
-7.7
-
-–
-
-Oppsummering av strategier for en
-ansvarlig finanspolitikk
-
-En ansvarlig økonomisk politikk basert på handlingsregelen gir oss et godt utgangspunkt når inntektene fra petroleumsnæringen etter hvert vil
-avta og en større andel av befolkningen blir eldre
-og pleietrengende.
-Finansiering av fremtidens velferdssamfunn
-vil kreve gode og bevisste valg i årene som kommer.
-I de påfølgende kapitlene beskrives regjeringens strategier for å møte disse utfordringene og
-sikre bærekraften i det norske velferdssamfunnet.
-Bak strategiene ligger en forutsetning om at den
-økonomiske politikken må være ansvarlig også
-fremover. Følgende strategier bør være førende
-for utformingen av finanspolitikken i årene som
-kommer:
-– Den offentlige pengebruken tilpasses situasjonen
-i norsk økonomi, i tråd med handlingsregelen for
-
-–
-
-–
-
-2020–2021
-
-finanspolitikken: På kort sikt innebærer det at
-den høye pengebruken til midlertidige koronatiltak tas ned igjen etter hvert som økonomien
-bedres og behovene avtar. Det er en forutsetning for at vi skal bevare bærekraften i offentlige finanser på sikt og vil legge grunnlaget for
-et vekstkraftig og mangfoldig næringsliv også i
-fremtiden. Over tid skal det offentlige underskuddet, dvs. bruken av fondsinntekter, følge
-realavkastningen fra fondet.
-Bruken av fondsmidler bør som hovedregel holdes uendret eller strammes inn når det går godt i
-norsk økonomi: Når fondet slutter å vokse som
-andel av verdiskapingen i fastlandsøkonomien,
-vil tilbakeholdenhet i gode tider være en forutsetning for at finanspolitikken skal kunne brukes aktivt i dårligere tider. Også sårbarheten
-for svingninger i internasjonale finansmarkeder har økt etter hvert som en stadig større del
-av velferdssamfunnet er blitt finansiert med
-avkastningen av fondet. Jo mer tilbakeholden
-bruken av fondsmidler er i gode tider, desto
-bedre rustet er økonomien for fremtidige fall i
-fondsverdien eller økonomiske tilbakeslag.
-Vi må skape mer og inkludere flere: Finansiering
-av velferdssamfunnet forutsetter at det skapes
-rom for et vekstkraftig og variert næringsliv, og
-at sysselsettingen går opp.
-Når veksten i statens inntekter reduseres, må
-utgiftsveksten også tilpasses: Veksten i de store
-utgiftspostene må holdes under kontroll og nye
-tiltak finansieres gjennom bedre ressursbruk
-og omprioriteringer. Oppfølgingen av investeringsplaner og langsiktige mål må tilpasses
-handlingsrommet i budsjettene. Slik kan vi
-fortsette å utvikle et godt og moderne velferdstilbud innenfor ansvarlige rammer.
-
-[Side 199]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-197
-
-8 Strategier for bærekraftige offentlige finanser
-8.1
-
-Innledning
-
-Norge har solide offentlige finanser og en omstillingsdyktig økonomi. Da norsk økonomi ble truffet av det kraftigste sjokket i fredstid våren 2020,
-som følge av pandemien og strenge smitteverntiltak, hadde vi finanspolitisk handlefrihet til å møte
-krisen. Kraftige økonomiske mottiltak var riktig
-og nødvendig i den situasjonen. Tiltakene har gitt
-et betydelig bidrag til å holde hjulene i gang i
-norsk økonomi, og uten raske og effektfulle økonomiske tiltak ville tilbakeslaget blitt betydelig
-større. Det vil fortsatt være behov for økonomiske
-tiltak for å dempe velferdstap og motvirke langvarig skade på økonomien. Samtidig må det legges
-vekt på budsjettvirkninger og på at ordningene
-har riktige insentiver. Ekspertgruppen1 som på
-oppdrag fra Finansdepartmentet vurderte de økonomiske tiltakene våren 2020, understreket at
-store budsjettkostnader innebærer en stor reduksjon i verdien av Statens pensjonsfond og at det vil
-gi mindre midler til fremtidige offentlige tjenester.
-Gevinsten ved å bruke en krone ekstra i dag må
-veies mot nytten av å bruke den i fremtiden.
-Ekspertgruppen understreket også at tiltakene
-medfører uheldige insentivvirkninger på lengre
-sikt som kan gjøre den økonomiske innhentingen
-vanskeligere dersom tiltakene ikke fases ut i takt
-med at det ekstraordinære behovet avtar. Et
-utvalg er også satt ned for å vurdere utsiktene for
-norsk økonomi etter pandemien, se boks 3.3.
-De grunnleggende utfordringene for statsfinansene ved at veksten i statens utgifter ventes å
-bli sterkere enn veksten i statens inntekter, er
-ikke endret som følge av krisen, men har snarere
-rykket nærmere.
-Det er over mange år gjennomført politikk og
-reformer som øker økonomiens og velferdssystemets tilpasningsevne og bærekraft. Dette arbeidet må videreføres og styrkes. Det er ikke bærekraftig å bygge ut dagens velferdsordninger uten
-å ha trygghet for fremtidig finansiering. God kon1
-
-Ekspertgruppe ledet av S. Holden på oppdrag fra Finansdepartementet leverte 7. april 2020 rapporten Covid-19 – Analyse av økonomiske tiltak, insentiver for vekst og omstilling.
-
-troll med utgiftsveksten i statsbudsjettene, en
-vekstskapende næringspolitikk og et godt skattesystem er viktig, både for velferdssamfunnets
-langsiktige bærekraft og for å unngå brå kutt de
-kommende årene.
-Kapittel 7 viser at vi er på vei fra en periode
-med stort handlingsrom i offentlige budsjetter til
-en betydelig strammere budsjettsituasjon. Gjennom to tiår er vi blitt vant til at det er store midler
-til rådighet til finansiering av nye tiltak, uten at
-andre utgiftsposter må nedprioriteres. Fremover
-må vedtatte planer, nye satsinger og uforutsette
-utgifter i stadig større grad dekkes inn gjennom
-omprioriteringer og reduksjon i andre utgifter.
-Samtidig må det gjennomføres tiltak som øker
-handlingsrommet i budsjettene ved å øke inntektsveksten eller dempe utgiftsveksten på lengre
-sikt. Bedre ressursbruk og omprioriteringer
-innenfor budsjettene må til for at vi skal kunne
-fortsette å utvikle velferdssamfunnet.
-Med veksten i petroleumsinntektene har
-offentlige utgifter kunnet øke mer i Norge enn i
-andre land. Det har vært bred politisk enighet om
-en gradvis innfasing av petroleumsinntekter over
-statsbudsjettene. I dag disponerer det offentlige
-godt over seks av ti kroner som skapes i økonomien, og denne andelen bør ikke vokse. Over tid
-vil både vekstevne og velferdsnivå være avhengig
-av at vi, i likhet med de fleste andre land, finner
-inndekning for nye offentlige utgifter i form av
-omprioriteringer og bedre ressursbruk, og ikke
-ved økt bruk av oljepenger.
-Regjeringen har gjennomført en viktig skatteomlegging og vil holde skattenivået nede. Økt
-skatt vil gjøre det mindre attraktivt å jobbe og
-investere i Norge og svekke grunnlaget for å drive
-næringsvirksomhet. I Granavolden-plattformen
-legges det vekt på at skattesystemet skal fremme
-vekst og legge til rette for styrket konkurransekraft, som igjen skaper nye og lønnsomme
-arbeidsplasser. Skatte- og trygdesystemet må
-være innrettet slik at det er lønnsomt å arbeide.
-For å opprettholde skatteinntektene og sikre likebehandling må særordninger og unntak fra de
-generelle reglene begrenses.
-
-[Side 200]
-
-198
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Koronapandemien har preget Norge det siste
-året. Regjeringens strategi for veien videre; Norges
-vei ut av krisen: Skape mer, inkludere flere, ble lagt
-frem i mai 2020 og fulgt opp med ytterligere forslag for 2020 utover året. Regjeringen har tatt strategien videre i statsbudsjettet for 2021. Hensikten
-er å få aktiviteten opp og samtidig møte de langsiktige utfordringene for norsk økonomi. Strategien legger vekt på å få folk tilbake i jobb, satse på
-kompetanse, skape flere bein å stå på, legge til
-rette for grønn vekst, inkludere flere og bevare
-tryggheten og tilliten i det norske samfunnet.
-Strategien er nærmere beskrevet i boks 1.2.
-Regjeringen mener en slik strategi både vil
-bidra til å ta oss ut av krisen og være et steg på
-veien mot å løse de mer langsiktige utfordringene
-Norge står overfor. Pandemien forsterker og aktualiserer enkelte av disse utfordringene. En ny
-bevissthet om samfunnets sårbarhet forsterker
-behovet for god og effektiv ressursbruk.
-Pandemien er en påminner om at utfordringer
-ikke er noe som tilhører fremtiden. Noen utfordringer er tidskritiske og krever handling i dag,
-med rask effekt. Da koronapandemien inntraff,
-måtte den møtes med tiltak som raskt kunne stimulere økonomien, hindre konkurser og tap av
-arbeidsplasser og sikre inntekt til de som ble rammet. Andre utfordringer er ikke like tidskritiske,
-men krever likevel handling i dag, fordi effekten
-av tiltakene ikke oppnås like raskt. Vi kan ikke
-vente til i morgen med å iverksette tiltak om vi
-skal nå klimamålene. Vi må utstyre dagens unge
-med den utdanningen og kompetansen de trenger
-for å bidra i arbeidslivet og ta del i andre fellesskap. De langsiktige utfordringene blir større om
-vi ikke jobber med å løse dem i dag. Derfor går
-regjeringens svar på koronakrisen i samme retning som de langsiktige strategiene: Vi må skape
-mer og inkludere flere.
-I Perspektivmeldingen 2017 ble det presentert
-to hovedgrep, som Stortinget også sluttet seg til:
-Vi må få flere i arbeid, og vi må bruke ressurser
-mer effektivt. Disse ligger fast. Bedre bruk av ressursene i økonomien, og særlig av arbeidskraften,
-vil legge til rette for både økonomisk vekst og mer
-bærekraftige offentlige finanser. På den måten
-kan vi opprettholde viktige velferdsordninger og
-gjøre nødvendige omstillinger i nærings- og
-arbeidsliv. Samtidig må vi sørge for at velstandsveksten når frem til alle, og at vi når viktige mål,
-for eksempel for klima og FNs bærekraftsmål.
-Dette kapitlet omtaler strategiene som utgjør
-fundamentet for bærekraftige offentlige finanser:
-God ressursbruk (punkt 8.3), et vekstfremmende
-skattesystem (punkt 8.4) og ansvarlige rammer
-
-2020–2021
-
-for statsbudsjettet (punkt 8.5). Kapitlet synliggjør
-endringer som vil være avgjørende for å kunne
-opprettholde velferdssamfunnet fremover og for
-at offentlige finanser skal være bærekraftige over
-tid. Regjeringens strategier for god ressursbruk
-utdypes videre i kapitlene 9 til 12.
-
-8.2
-
-Et godt utgangspunkt
-
-Norge har et godt utgangspunkt for å møte utfordringene vi står overfor. Økonomien er sterk, med
-en stor og kompetent arbeidsstyrke og solide
-statsfinanser. Gjennom tidligere nedgangskonjunkturer har arbeidsmarkedet vist seg å ha god
-tilpasningsevne. Vi har et velutviklet samarbeid
-mellom staten og partene i arbeidslivet. Digitaliseringen har kommet lenger hos oss enn i de fleste
-andre land. Høy effektivitet går hånd i hånd med
-god omstillingsevne.
-Den internasjonale finanskrisen i 2008 med
-påfølgende lavkonjunktur påvirket Norge i mindre
-grad enn mange andre land. En rekke forhold ved
-norsk økonomi og norske finansmarkeder bidro
-til å dempe utslagene av krisen. Den norske reguleringen av finansmarkedene var på viktige områder strengere enn det som hadde vært vanlig i
-mange andre land. Dette, sammen med god inntjening i årene før krisen, bidro til at finansinstitusjonene var solide da krisen traff. I tillegg virket
-kraftig penge- og finanspolitisk stimulans og særskilte støttetiltak overfor finansmarkedene effektivt til å stabilisere utviklingen.
-Oljeprisfallet i 2014 fikk mindre konsekvenser
-for norsk økonomi enn fryktet, selv om mange
-lokalsamfunn og familier ble hardt rammet. Fra
-2013 til 2018 falt sysselsettingen i petroleumstilknyttede næringer med 80 000 personer. Regjeringen satte i verk målrettede tiltak for å støtte opp
-under aktivitet og sysselsetting i særlig utsatte
-områder. Sammen med lave renter, svakere krone
-og ansvarlige parter i arbeidslivet, som bidro med
-moderate inntektsoppgjør, brakte det norsk økonomi ut av konjunkturnedgangen. Petroleumsnæringen selv gjennomførte store kostnadskutt som
-økte lønnsomheten på sokkelen, og mange leverandørbedrifter fant nye omsetningsmuligheter i
-perioden hvor etterspørselen fra petroleumsnæringen var lav. Det viser at norsk økonomi har
-evne til å tilpasse seg skiftende forhold. Sysselsettingsveksten i privat sektor var god i årene etter
-oljeprisfallet og frem til pandemien våren 2020, og
-arbeidsledigheten var lav. Fra utgangen av 2016
-og frem til 1. kvartal 2020 økte sysselsettingen i
-privat sektor med nærmere 100 000 personer.
-
-[Side 201]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Koronakrisen har gjort det nødvendig med en
-økning i offentlig pengebruk som mangler sidestykke i vår historie, men det endrer ikke det faktum at Norge har et solid utgangspunkt for årene
-som ligger foran oss. Det er resultatet av mange
-gode valg. Vi har i internasjonal målestokk en
-effektiv offentlig forvaltning, og tilliten er høy
-både til offentlige myndigheter og mellom mennesker mer generelt. Vi står sammen når vi møter
-store utfordringer – regjering og opposisjon,
-arbeidstakere og arbeidsgivere. Over tid har vi
-også klart å gjennomføre viktige reformer for å få
-økonomien til å fungere bedre. Skattereformer,
-EØS-avtalen, handlingsregelen for bruk av petroleumsinntekter og pensjonsreformen er viktige
-eksempler fra de siste tiårene.
-Med skattereformen i 1992 gikk vi fra et system
-med høye skattesatser og omfattende fradrag til et
-system med lavere satser og færre fradrag. Disse
-prinsippene er videreført i regjeringens skatteomlegging i perioden 2014–2019, der blant annet
-skatt på alminnelig inntekt ble redusert fra 28 pst.
-til 22 pst. Lavere satser og bredere grunnlag
-bidrar til mer effektiv bruk av ressurser.
-EØS-avtalen utgjør et solid fundament for mye
-av sysselsettings- og velstandsutviklingen i Norge
-de siste 25 årene. Avtalen sikrer rettferdig adgang
-til vårt største eksportmarked, ved at norske og
-utenlandske bedrifter blir likebehandlet i hele det
-europeiske markedet.
-Petroleumsskattesystemet, oljefondet og handlingsregelen danner et rammeverk for finanspolitikken som er både fleksibelt og robust. Statsfinansene er solide. Petroleumsskattesystemet og
-statens direkte eierandeler i oljevirksomheten
-(SDØE) bidrar til at fellesskapet får en vesentlig
-del av gevinsten ved utvinning av den begrensede
-naturressursen. Handlingsregelen bidrar til en
-forsvarlig innfasing av oljeinntektene i norsk økonomi. Med sparingen i fondet deles inntektene
-med kommende generasjoner. Handlingsregelen
-legger til grunn at budsjettpolitikken kan benyttes
-til å jevne ut svingninger i produksjon og sysselsetting. I perioder med høy eller raskt stigende
-ledighet kan det brukes mer enn forventet realavkastning fra fondet for å stimulere produksjon
-og sysselsetting, mens det er omvendt i gode
-tider. I tillegg har vi et oversiktlig budsjettsystem
-som gir regjeringen og Stortinget god mulighet til
-å påvirke den økonomiske utviklingen og fordele
-ressurser.
-Pensjonsreformen har gjort det lønnsomt å stå
-lenger i jobb. Gjennom levealdersjustering har folketrygdens alderspensjon blitt tilpasset at befolkningen lever lenger. Mens en tidligere måtte
-
-199
-
-slutte å arbeide for å kunne bruke tidligpensjonsordningen AFP, er denne ordningen nå i privat
-sektor en livsvarig ytelse som ikke fordrer at man
-slutter i jobb. Ny offentlig tjenestepensjon ble vedtatt våren 2019 og vil fremover gi offentlig ansatte
-de samme gode insentivene til å stå lenger i
-arbeid. Reformen vil i tillegg bygge ned mobilitetshindrene i pensjonssystemet, slik at det blir
-lettere å bytte jobb mellom offentlig og privat sektor.
-Som følge av pensjonsreformen vil flere jobbe
-lenger, noe som øker verdiskapingen og skatteinntektene. Samtidig vil den langsiktige veksten i
-utgiftene til alderspensjon bli betydelig lavere enn
-den ellers ville vært, hovedsakelig som følge av
-levealdersjusteringen. I tillegg bidrar lavere årlig
-regulering av pensjon under utbetaling for de eldste årskullene til lavere vekst i utgiftene. Arbeidsog velferdsdirektoratet anslår at utgiftene til alderspensjon i 2030 blir 6 pst. eller 20 mrd. kroner
-lavere enn hva som hadde vært tilfelle uten pensjonsreformen.2 Pensjonsreformen ble påbegynt i
-2001 som et tverrpolitisk arbeid og er forberedt og
-gjennomført av ulike regjeringer de siste tyve
-årene. Virkninger av reformen er nærmere omtalt
-i boks 7.3.
-De senere årene er det gjennomført samferdselsreformer, kommunereform og en avbyråkratiserings- og effektiviseringsreform som skal
-bedre økonomiens virkemåte og bærekraften i
-offentlige finanser. Fremover må dette følges opp
-med nye tiltak som får flere i arbeid, og som
-bidrar til at vi får mer igjen for innsatsen i privat
-og offentlig sektor.
-På samferdselsområdet er Statens vegvesen
-omorganisert, veiselskapet Nye Veier AS er opprettet, og det er gjennomført en jernbanereform.
-Mye tyder på at veiene nå bygges mer effektivt og
-rimeligere enn før, og togruter som er lagt ut for
-anbud har så langt resultert i store driftsbesparelser. Tydeligere ansvarsplassering og bedre insentiver i sektoren har vært en viktig rettesnor. Reformene i samferdselssektoren er nærmere omtalt i
-boks 8.1.
-Kommunereformen skal gi flere bærekraftige
-og økonomisk robuste kommuner som kan levere
-gode og likeverdige tjenester til innbyggerne,
-drive en helhetlig og samordnet samfunns- og
-næringsutvikling og styrke lokaldemokratiet. Det
-norske systemet med en bred oppgaveportefølje
-og statlig rammefinansiering til kommunene gir
-innbyggerne mulighet til å påvirke hvordan opp2
-
-NAV (2020). Utviklingstrekk i folketrygden 2010-2030. Rapport 2/2020.
-
-[Side 202]
-
-200
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-gaver i lokalsamfunnet skal utføres, og kommunene har handlingsrom til å tilpasse tjenestene til
-lokale behov. Fordelene ved denne organiseringen svekkes av store forskjeller mellom kommunenes muligheter til å fylle sin rolle.
-
-2020–2021
-
-Fra 2014 til 2020 er antallet kommuner redusert fra 428 til 356. Det er fremdeles mange små
-kommuner i Norge, og det er nødvendig å fortsette arbeidet med kommunesammenslåinger.
-Små kommuner har høyere driftskostnader og
-
-Boks 8.1 Reformene i samferdselssektoren
-ransene om persontogtilbudene pågår for fullt.
-Et moderne og effektivt transportsystem kan
-Jernbanedirektoratet og Statens jernbanetilsyn
-legge til rette for vekst og en god samfunnsutfører myndighetsoppgavene i sektoren, mens
-utvikling. Ressursbruken på samferdsel er høy.
-øvrige virksomhetsområder i stor grad er skilt
-Regjeringen ønsker å prioritere de rette tiltaut som egne selskaper. Bane NOR SF er oppretkene og gjennomføre dem mest mulig effektivt.
-tet som et statlig foretak med ansvar for den
-I samferdselssektoren er det derfor gjennomnasjonale jernbaneinfrastrukturen. Organiserinført flere reformer de siste årene.
-gen legger til rette for konkurranse om gods- og
-Opprettelsen av Nye Veier AS og omorganisepersontogtrafikken og velfungerende jernbanering av Statens vegvesen. Nye Veier AS overtok
-markeder. Bane NOR har et mål om 15 pst. proansvaret for visse større veistrekninger fra Staduktivitetsøkning for utbyggingsaktiviteter fra
-tens vegvesen fra 2016. Nye Veier skal prioritere
-2018 til 2023. Foretaket har videre mål om å
-utbygging av veistrekningene som inngår i selredusere utbyggingskostnadene med 9 mrd.
-skapets portefølje etter samfunnsøkonomisk
-kroner innen 2029.
-lønnsomhet. Prioriteringsmodellen fører til konGevinstene ved jernbanereformen ventes å
-kurranse mellom prosjektene, med tanke på
-overstige kostnadene. Netto samlet gevinst er
-både reduserte utbyggingskostnader og økt
-anslått til 11 mrd. kroner i perioden 2014–2027,
-nytte. Nye Veier har som målsetting at kostnahvor beregnede reformkostnader på 1 mrd. krodene ved utbyggingen av strekningene i selskaner i årene 2014–2018 er trukket fra. Konkurpets portefølje skal være 20 pst. lavere enn før
-ranseutsettingen av persontogtrafikken er
-selskapet overtok de aktuelle veistrekningene.
-anslått å medføre en reduksjon i kostnader til
-Opprettelsen av Nye Veier har også skapt intern
-kjøp av persontogtjenester som summerer seg
-statlig konkurranse i veisektoren. Dette kan
-til 12,5 mrd. kroner for årene 2020–2031.
-bidra til kostnadsreduksjoner i fremtidige
-Kystverket har gjennomgått etatens organiseveiprosjekter. Se også omtale av Nye Veier i
-ring, styringssystemer og ressursutnyttelse.
-kapittel 12.
-Målet er en endret organisasjon som setter etaStatens vegvesen har endret organisasjonsten i stand til å møte utfordringer og krav som
-modell fra en regional organisering til en funkfølger av samfunnsutviklingen, teknologisk
-sjonsbasert organisering med divisjoner. Ny
-utvikling og nødvendige miljøhensyn. I dette ligorganisering gir muligheter for å samle likearger også krav til kostnadseffektivitet på kort og
-tede oppgaver i sterke fagmiljøer som kan levere
-lang sikt. Ny organisering skal blant annet gi
-god kvalitet til en lavere kostnad. Satsing på
-mer infrastruktur og bedre tjenester for pendigitalisering og selvbetjeningsløsninger i Stagene. Kystverket leverte sin utredning i februar
-tens vegvesen vil kunne gi reduserte kostnader
-2020, og det ble deretter besluttet at etaten
-og mer tilgjengelige tjenester for brukerne. Fra
-endres fra å ha en regionmodell til en funksjons1. januar 2020 er ansvaret for administrasjon av
-organisering. Kystverket har fortsatt kompetanfylkesveier overført fra Statens vegvesen til fylsearbeidsplasser der de tidligere hadde sine
-keskommunene.
-regionkontor.
-Jernbanereformen går særlig ut på å bryte
-Arbeidet med Nasjonal transportplan er
-opp monopoler for å legge til rette for effektiv
-endret for å få en mer strategisk planleggingsressursbruk gjennom konkurranse. Ny organiprosess og tydeligere mål om å prioritere de
-sering i jernbanesektoren ble innført i perioden
-beste og samfunnsøkonomisk mest lønnsomme
-2016–2017. Jernbanesektoren er i dag organitiltakene. Se også omtale av planlegging av samsert slik at konkurransene om persontogtrafikferdselsprosjekter i kapittel 12.
-ken skal gjennomføres på like vilkår, og konkur-
-
-[Side 203]
-
-2020–2021
-
-201
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-problemer med å tiltrekke seg tilstrekkelig kompetanse. Aldringen av befolkningen forsterker
-dette problemet og vil særlig ramme de minste
-kommunene. I storbyområdene kan en kommunestruktur som bedre gjenspeiler bo- og arbeidsområdene forenkle tjenesteproduksjonen og gi mer
-hensiktsmessig areal- og infrastrukturplanlegging. Arbeidet med kommunesammenslåinger må
-derfor fortsette, gjennom positive insentiver og
-verktøy for gode lokale prosesser. Reformen og
-utfordringene for kommunene er nærmere omtalt
-i kapittel 10.
-Avbyråkratiserings- og effektiviseringsreformen
-(ABE) ble innført i 2015. Praksisen bygger på lignende ordninger i Danmark, Finland og Sverige,
-samt anbefalinger fra OECD. Den forventede
-gevinsten av normale produktivitetsforbedringer
-hentes hvert år ut av budsjettene til den enkelte
-virksomhet og inngår i en helhetlig prioritering til
-ulike formål over statsbudsjettet. På den måten
-gjøres det en aktiv politisk vurdering av hvordan
-gevinstene fra offentlig produktivitetsvekst skal
-fordeles. Samtidig gis det et forutsigbart insentiv
-til å arbeide for effektiviseringer i de statlige virksomhetene. Det er viktig med effektiv ressursbruk også på prioriterte områder som har
-vekst i bevilgningene. Reformen omfatter derfor
-alle sektorer. ABE-reformen er nærmere omtalt i
-kapittel 10.
-Reformer og samfunnsøkonomisk lønnsomme investeringer kan styrke vekstevnen i økonomien. Regjeringen har prioritert investeringer i
-kunnskap og infrastruktur, samt vekstfremmende
-skattelettelser, se figur 8.1. Som redegjort for i
-Nasjonalbudsjettet 2021 viste beregninger gjort til
-fremleggelsen av budsjettet at om lag 11,6 pst. av
-handlingsrommet i perioden 2014–2021 er benyttet til satsing på kunnskap, og 11,5 pst. er benyttet
-til samferdselsformål. I tillegg har økte utgifter i
-folketrygden lagt beslag på om lag 25 pst. av
-handlingsrommet i denne perioden. Rundt 21 pst.
-av handlingsrommet er anvendt til å styrke kommuneøkonomien. Det inkluderer satsinger på
-kunnskap og samferdsel i kommunal regi.
-Kunnskap er nærmere omtalt i kapittel 9,
-mens offentlige investeringer er tema i kapittel 12.
-Gode investeringer gir oss mer velferd og er
-avgjørende for at Norge skal fortsette å ha et godt
-utgangspunkt for å møte utfordringene vi står
-overfor også i årene fremover.
-
-Prioriteringer av samferdsel, kunnskap
-og skattelettelser
-100
-
-100
-
-80
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-0
-
-0
-2002–2005
-
-2006–2013
-
-2014–2021
-
-Skattelettelser
-
-Kunnskap
-
-Samferdsel
-
-Øvrige formål
-
-Figur 8.1 Prioriteringer av samferdsel, kunnskap og
-skattelettelser. Prosent av samlet handlingsrom
-i budsjettene1
-1
-
-I beregningen av hvordan ulike områder er blitt prioritert,
-er de ekstraordinære tiltakene i 2020 og 2021 i forbindelse
-med koronapandemien holdt utenom. Utgiftene til samferdsel og kunnskap, samt skatte- og avgiftslettelser, er bredt
-definert i beregningene, uten at den vekstfremmende virkningen av de enkelte tiltakene er vurdert. Det vises til boks
-3.5 i Nasjonalbudsjettet 2015 for en nærmere omtale av beregningene.
-Kilde: Nasjonalbudsjettet 2021.
-
-8.3
-
-God ressursbruk
-
-Arbeidskraften er vår viktigste ressurs. Økt sysselsetting og effektiv ressursbruk er regjeringens
-hovedgrep i møte med de langsiktige utfordringene. Dette er grep som det i stor grad er politisk
-enighet om. I sin innstilling til Perspektivmeldingen 2017 viste finanskomiteen til at økt yrkesdeltakelse og evne til å få mer ut av offentlige ressurser vil være sentralt for å sikre trygge og fortsatt
-gode velferdsordninger. Komiteen understreket
-at velferdsordningene er avhengige av balanse
-mellom hvor mange som bidrar og hvor mange
-som mottar, og at det er en utfordring for samfunnet om for mange står utenfor arbeidslivet. Komiteen trakk også frem nødvendigheten av et skattesystem som bidrar med brede grunnlag, lave satser og en hensiktsmessig fordeling mellom forskjellige skattetyper. Det er bred politisk oppslutning om at skatte- og trygdesystemet må gjøre det
-lønnsomt å være i arbeid. Videre understreket
-komiteen at velstandsutviklingen må nå frem til
-alle. Komiteen fremhevet tilgangen til det europeiske markedet gjennom EØS-avtalen som en
+Selv om utgiftene til pensjon blir sterkt påvirket av den demografiske utviklingen, har politiske tiltak betydelig utgiftsdempende effekt. Pensjonsreformen fra 2011 legger til rette for økt yrkesdeltakelse blant eldre og demper utgiftsveksten til alderspensjon fra folketrygden.
+
+Pensjonsreformen er basert på:
+
+- Fleksibelt uttak: Adgang til uttak av alderspensjon fra 62 år.
+
+- Levealdersjustering: Alderspensjonen blir justert etter forventet levealder for hvert årskull. Så lenge levealderen øker, må hvert årskull jobbe lenger for å oppnå samme pensjon som eldre årskull.
+
+- Endret indeksering: Løpende pensjoner reguleres svakere enn gjennomsnittlig lønnsvekst.
+
+Utgiftene til pensjonister under 67 år økte kraftig de første årene etter innføringen av pensjonsreformen. Anledningen til å ta ut pensjon fra 62 til 66 år fikk på innføringstidspunktet en umiddelbar effekt for fem årskull, mens innsparingselementene i pensjonsreformen får gradvis økende effekt over tid. Til nå har den kostnadsdrivende effekten av fleksibelt uttak dominert, og samlet sett gitt merkostnader som følge av reformen. De fleksible uttaksreglene er nå fullt ut innfaset, og de senere årene har vi sett noe lavere vekst i utgifter til alderspensjon, se figur 7.5. Fremover vil de besparende elementene dominere. Arbeids- og velferdsdirektoratet<sup>1</sup> anslår at pensjonsreformen bidrar til at utgiftene til alderspensjon i 2030 blir 6 pst. eller 20 mrd. kroner lavere enn hva som hadde vært tilfelle uten reform, se figur 7.6. For status for arbeidet med pensjonsreformen se kapittel 9.
+
+Årlig utgiftsvirkning i folketrygden av pensjonsreformen. Mrd. 2021-kroner.<sup>1,2</sup>
+
+<sup>1</sup> Arbeids- og velferdsdirektoratets fremskrivinger av utgiftene til alderspensjon justeres med folketrygdens grunnbeløp (G). Dette avviker noe fra metoden som benyttes i Finansdepartementets publikasjoner, der fremskriving av alderspensjonsutgifter omregnes med veksten i G korrigert for det årlige fratrekket i reguleringen.
+
+<sup>2</sup> Ifb. stortingsbehandlingen av statsbudsjettet 2021 ble det vedtatt å øke alderspensjonene i 2021 utover ordinær regulering. Dette er ikke hensyntatt i figur 7.6.
+
+Arbeids- og velferdsdirektoratet.
+
+<sup>1</sup> NAV (2020). Utviklingstrekk i folketrygden 2010–2030. Rapport 2/2020.
+
+\[Boks slutt\]
+
+I tillegg til de store endringene som er tallfestet i figuren, ventes også statens utgifter til enkelte andre regelstyrte ordninger, som pensjonsordningen under Statens pensjonskasse (SPK) og tilskuddet til avtalefestet pensjon (AFP), å øke noe frem til 2030.
+
+I de årlige forslagene til statsbudsjett redegjøres det for forventet utvikling i utgiftene de neste tre årene, herunder forventet utvikling i regelstyrte ordninger og økte utgifter som følge av endringene i befolkningen. Folketrygden utgjør en vesentlig del av utgiftene. Andre store ordninger hvor utbetalingene følger av regelverk, er utgifter i SPK, statens utgifter til AFP, barnetrygd og utdanningsstøtte gjennom Statens lånekasse for utdanning. De regelstyrte utgiftene fremskrives på grunnlag av forventninger om utbetalingene forutsatt uendret regelverk, og forventet demografisk utvikling. Konsekvenser av regelverksendringer som foreslås i budsjetteringsåret, innarbeides også.
+
+### Etterspørselen etter helse- og omsorgstjenester øker
+
+Alderssammensetningen av befolkningen påvirker også kommunesektorens og helseforetakenes utgifter. Med en aldrende befolkning er særlig etterspørselen etter helse- og omsorgstjenester ventet å øke kraftig. De statlige bevilgningene til kommuner og helseforetak øker ikke automatisk, og økning i disse utgiftene er dermed ikke medregnet i handlingsrommet som er beskrevet i dette kapitlet. Det er likevel forventninger til høyere bevilgninger når etterspørselen øker som følge av endringer i befolkningen. Hvor store de samlede utgiftsøkningene på statsbudsjettet vil bli, avhenger av hvordan kostnader fordeles mellom stat/kommune og den enkelte innbygger.
+
+Fra og med 2011 til og med 2019 økte de demografidrevne utgiftene i kommuner og helseforetak med vel 4 mrd. kroner årlig. Økningen i disse utgiftene vil tilta i takt med at andelen av befolkningen over 80 år stiger, og økningen vil bli nær 5 mrd. kroner årlig de siste årene frem mot 2030.[^164]
+
+For kommunesektoren er det beregnet at de demografidrevne utgiftene vil øke med 2–3 mrd. kroner årlig frem til 2030. Økningen er størst i siste del av perioden. Det er tatt utgangspunkt i tall på merkostnader knyttet til endret demografi fra Det tekniske beregningsutvalget for kommunal og fylkeskommunal økonomi, og justert for at noe av dette dekkes av brukerbetalinger mv.
+
+Helsedirektoratet anslår for de nærmeste årene en behovsvekst som følge av befolkningsutviklingen på om lag 1,3 pst. i spesialisthelsetjenesten. Med utgangspunkt i disse tallene kan den årlige utgiftsveksten i spesialisthelsetjenesten anslås til knapt 2 mrd. kroner frem til 2030. Anslagene inkluderer demografidrevet økning i pensjonskostnadene i helseforetakene og kommunesektoren.
+
+I disse anslagene er det forutsatt at bruken av helse- og omsorgstjenester holdes konstant for personer i det enkelte alderstrinn. Dersom økende levealder går sammen med friskere aldring, vil det innebære mindre etterspørsel etter helse- og omsorgstjenester for en gitt alder og trekke i retning av svakere samlet vekst i utgifter til helse- og omsorgstjenester, se boks 7.5. De langsiktige fremskrivingene i punkt 7.6 illustrerer betydningen av friskere aldring for utviklingen i offentlige finanser. Det er særlig for omsorgstjenester at veksten i utgiftene blir lavere med friskere aldring. Samtidig hører det med til bildet at veksten blant yngre brukere av omsorgstjenester de siste tiårene har vært større enn den demografiske utviklingen skulle tilsi. Den største veksten i omsorgstjenestene har skjedd i tjenestetilbudet til aldersgruppen under 67 år. Forholdet mellom økning i levealder og helsetilstand er usikker og vil påvirkes av både helse- og omsorgstjenestens tilbud, sykdomsutvikling, livsstil og andre samfunnsmessige forhold. Internasjonalt har OECD beregnet at ressursbruk i helsetjenesten kan forklare over halvparten av veksten i forventet levealder siden 1990.[^165] Hvordan vi videreutvikler helse- og omsorgstjenestene, vil derfor påvirke utviklingen i forventede friske leveår. Internasjonale makrostudier konkluderer med at det først og fremst er medisinskteknisk utvikling som har drevet, og vil drive, kostnadsveksten i helse- og omsorgstjenesten.
+
+Kostnadene i offentlig tjenesteproduksjon vil øke mindre i den grad tjenestene blir utført mer effektivt.
+
+## Mindre handlingsrom i statsbudsjettene, men fortsatt høye forventninger på mange utgiftsområder
+
+### Handlingsrommet i budsjettene frem mot 2030
+
+Det gjennomsnittlige årlige handlingsrommet i statsbudsjettene til å dekke demografidrevne kostnader og nye satsinger vil bli betydelig redusert frem mot 2030. Handlingsrommet er her definert som årlig økning i skatte- og fondsinntekter, fratrukket økte utgifter til folketrygden. I perioden bak oss vokste handlingsrommet i gjennomsnitt med 21 mrd. kroner per år. I perioden frem mot 2030 vil veksten gå ned og i snitt ligge på 4 mrd. kroner per år, se figur 7.7 og tabell 7.1. Det er basert på fremskrivingene av inntektene i punkt 7.3 og utgiftene i punkt 7.4. Utviklingen forverres utover i perioden. Analysen forutsetter at den midlertidige økningen i utgifter i forbindelse med koronapandemien reverseres fra 2022. Handlingsrommet brukes til å dekke demografiske utgifter i helseforetakene og kommunene og andre prioriterte formål. Handlingsrommet i det enkelte budsjett kan også økes gjennom politiske tiltak.
+
+Anslått årlig vekst i strukturelle skatte- og avgiftsinntekter<sup>1</sup>, vekst i bruk av olje- og fondsinntekter, folketrygden og demografidrevne kostnader i helseforetakene og kommunesektoren. Mrd. 2021-kroner
+
+<sup>1</sup> I figuren er midtpunktet mellom fondsinntekter på 3–6 mrd. kroner tilsvarende 4,5 mrd. kroner lagt til grunn.
+
+Finansdepartementet.
+
+Anslått årlig gjennomsnittlig vekst i strukturelle skatte- og avgiftsinntekter, vekst i bruk av fondsmidler, folketrygden og demografidrevne kostnader i helseforetakene og kommunesektoren. Mrd. 2021-kroner
+
+03J1xt2
+
+|                                              | 2011–2019 | 2023–2030     |
+|----------------------------------------------|-----------|---------------|
+| Fondsmidler                                  | 12        | 3–6           |
+| Skatteinntekter                              | 18        | 10            |
+| = Samlet inntektsøkning                      | 30        | 13–16         |
+| – Utgiftsøkninger folketrygden               | 9         | 11            |
+| = Disponibelt handlingsrom                   | 21        | 4<sup>1</sup> |
+| Demografi helseforetakene og kommunesektoren | 4         | 4             |
+
+<sup>1</sup> I sammenstillingen er midtpunktet mellom fondsinntekter på 3–6 mrd. kroner tilsvarende 4,5 mrd. kroner lagt til grunn og avrundet til nærmeste hele tall, dvs. 5. Anslagene for fonds- og skatteinntekter omtales for øvrig i punkt 7.3.
+
+Finansdepartementet.
+
+Regjeringen og Stortinget har i perioden vi har bak oss hatt et stort handlingsrom tilgjengelig til å sette i verk ny politikk og dekke alle demografidrevne kostnader i kommuner og helseforetak – før omprioriteringer fra andre formål.
+
+Frem til 2030 anslås utgiftene til folketrygden å øke med knapt 11 mrd. kroner per år, mens statens inntekter er beregnet til å øke med anslagsvis 13–16 mrd. kroner per år (forutsatt en nær nøytral innretning av finanspolitikken). Det gjennomsnittlige årlige handlingsrommet til å dekke demografidrevne kostnader og nye satsinger blir da 4 mrd. kroner, en reduksjon på 16–19 mrd. kroner sammenlignet med perioden vi har bak oss.
+
+Den forventede veksten i demografidrevne kostnader i kommuner og helseforetak er beregnet til vel 4 mrd. kroner årlig i samme periode. Dersom slike utgifter i sin helhet skal dekkes over statsbudsjettene, vil hele det anslåtte handlingsrommet gå med til dette.
+
+Effektiviseringstiltak som øker handlingsrommet, slik som avbyråkratiserings- og effektiviseringsreformen, er ikke tatt med i fremskrivingene. Reformen frigjør årlig om lag 1,8 mrd. kroner til prioriterte formål i regjeringens forslag til statsbudsjett. Regjeringens strategier for økt handlingsrom i budsjettene omtales i kapittel 8 og utdypes i kapitlene 9–12.
+
+Drivkreftene som ligger bak det reduserte handlingsrommet i årene fremover, er først og fremst lavere vekst i fondsmidlene og skatteinntektene, samtidig som en økende andel eldre drar opp offentlige utgifter. Disse trendene, som gir betydelige utfordringer det nærmeste tiåret, forsterkes på lengre sikt og gir enda større utfordringer. Handlingsrommet blir da snudd til et innstrammingsbehov når demografidrevne utgifter regnes med, se punkt 7.6.
+
+### Utvalgte planer og ambisjoner
+
+Handlingsrommet i statsbudsjettet det siste tiåret har gitt rom for politiske planer og muliggjort betydelige satsinger på mange områder i tråd med forutsetningene Stortingets finanskomite la til grunn da handlingsregelen ble innført i 2001. Blant annet er offentlige investeringer i transport-infrastruktur mer enn doblet som andel av BNP for Fastlands-Norge i perioden 2006–2017. Stortinget har også sluttet seg til omfattende planer, mål og ambisjoner om fremtidige utgiftsøkninger.
+
+Når handlingsrommet i budsjettene reduseres, gir det økt behov for å gjøre omprioriteringer innenfor budsjettene og effektivisere ressursbruken. Når nye satsinger skal gjennomføres, vil det være nødvendig å prioritere bort noe annet.
+
+I Prop. 1 S Gul bok redegjøres det årlig for budsjettkonsekvenser av vedtatte tiltak for de nærmeste årene. I tillegg til utviklingen i regelstyrte ordninger som helserelaterte ordninger i folketrygden og utgifter til alderspensjon, både fra folketrygden, SPK og AFP, orienteres det om endringer som følger av igangsatte investeringer og inngåtte avtaler. De største postene er som regel investeringer i jernbane, riksveier, forsvarsmateriell og bygg. Utgiftene kan variere betydelig fra år til år. Det redegjøres også overordnet for kostnadene ved enkelte planlagte tiltak og ambisjoner, blant annet Nasjonal transportplan (NTP) og mål om forskning og bistand.
+
+Det fremgikk av budsjettfremlegget for 2021 at dersom alle langsiktige planer, mål og byggeprosjekter skal følges opp, vil det kreve mer enn det anslåtte handlingsrommet de nærmeste årene. De neste avsnittene belyser noen av disse områdene. Omtalene illustrerer at ambisjonene ikke kan innfris uten å omprioritere, effektivisere og redusere andre utgifter. Arbeidet for innovasjon og forbedringer av velferdssamfunnet bør videreføres selv om handlingsrommet reduseres. Samtidig må ambisjonsnivået i nye planer tilpasses den forventede budsjettsituasjonen.
+
+Langtidsplanen for forsvarssektoren
+
+Langtidsplanen for forsvarssektoren 2017–2020 utgjorde en betydelig satsing på forsvarssektoren. Regjeringen har i perioden prioritert forsvarssektoren gjennom betydelige bevilgningsøkninger. Bevilgningsnivået for 2020 ligger nominelt nesten 12 mrd. kroner over nivået for 2016, hvorav over 8 mrd. kroner er knyttet til tiltak i langtidsplanen 2017–2020. Regjeringen fortsetter å prioritere forsvarssektoren i inneværende langtidsplan. Den nye langtidsplanen tar sikte på at forsvarsbudsjettet i 2028 skal ligge om lag 17,3 mrd. 2021-kroner over vedtatt budsjett for 2020. I forbindelse med behandlingen av langtidsplanen vedtok Stortinget en rekke anmodningsvedtak som utredes av regjeringen. Det legges opp til en gradvis økning av bevilgningene til forsvarsformål, men det tas høyde for potensielt større investeringsutgifter i enkelte budsjettår. Regjeringen vil komme tilbake til den konkrete opptrappingen i det årlige budsjettarbeidet.
+
+Nasjonal transportplan
+
+Meld. St. 33 (2016–2017) *Nasjonal transportplan 2018–2029* la opp til en ramme for statlige midler på 933 mrd. kroner i årene 2018–2029, i tillegg til 131 mrd. kroner i bompenger (2017-prisnivå). Bevilgningene til NTP-formål er i gjennomsnitt økt reelt med 3,2 mrd. kroner årlig i perioden 2018–2021.
+
+Våren 2021 vil regjeringen legge frem Nasjonal transportplan 2022–2033. Arbeidet med ny NTP omtales i kapittel 12.
+
+Byggeprosjekter
+
+Departementene utreder lokalbehovet til virksomheter i egen sektor. De fleste behovene dekkes gjennom leie av lokaler. Når behovet skal dekkes av et statlig nybygg, gir departementene normalt Statsbygg i oppdrag å prosjektere nye bygg i sivil sektor. En lang rekke byggeprosjekter er for tiden under planlegging eller utbygging. Det største prosjektet er nytt regjeringskvartal. Eksempler på andre prosjekter er Ocean Space Laboratories og samlokalisering av campus ved NTNU. Dersom alle prosjektene som er under utbygging eller planlegging skal realiseres, vil utgiftene til byggeprosjekter i statlig sivil sektor anslagsvis øke fra vel 6 mrd. kroner i 2021 til knapt 15 mrd. kroner i 2024.
+
+Også de regionale helseforetakene har planer om store bygningsinvesteringer. Dersom prosjektene som inngår i de siste økonomiske langtidsplanene til de regionale helseforetakene skal realiseres, ventes statens utgifter til investeringslån å øke fra om lag 8 mrd. kroner i 2021 til om lag 10 mrd. kroner i 2024.
+
+Den faktiske utviklingen i utgiftene vil avhenge av hvilke prosjekter som settes i gang, når de igangsettes, og eventuelle endringer i prosjektene frem til igangsetting. Statlige investeringer og arbeidet med forbedring av byggeprosjekter gjennom god styring er nærmere omtalt i kapittel 12.
+
+FoU-bevilgninger – 1 pst. av BNP
+
+Regjeringen har en ambisjon om å øke den offentlige forskningsinnsatsen utover 1 pst. av BNP i en omstillingsfase, se St. Meld. 4 (2018–2019) *Langtidsplan for forskning og høyere utdanning 2019–2028*. I 2020 ligger samlede bevilgninger til forskning og utvikling (FoU) anslagsvis 1,1 mrd. kroner over 1 pst. av BNP. Over tid anslås kostnaden ved å videreføre en offentlig FoU-innsats på 1 pst. av BNP til om lag 0,7 mrd. 2021-kroner årlig.
+
+I Langtidsplanen for forskning og høyere utdanning lanserer regjeringen tallfestede opptrappingsplaner på til sammen 1,5 mrd. kroner i perioden 2019–2022, hvorav om lag 0,4 mrd. kroner inngikk i budsjettforslaget for 2021.
+
+Regjeringen foreslo i budsjettet for 2021 norsk deltakelse i flere av EUs rammeprogram i neste programperiode. Dette vil også føre til økte bevilgninger til FoU i årene fremover.
+
+Bistand – 1 pst. av BNI
+
+Ved behandlingen av 2017-budsjettet vedtok Stortinget følgende: «*Stortinget ber regjeringen avsette 1 pst. av BNI til bistand i de årlige budsjetter.»* Dersom BNI vokser i takt med BNP for Fastlands-Norge, innebærer vedtaket at bistandsbudsjettet må øke med anslagsvis 0,8 mrd. 2021-kroner årlig.

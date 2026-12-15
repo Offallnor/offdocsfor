@@ -1,1134 +1,267 @@
-# NOU 2015: 1, del 17 av 37 (side 197–208)
+# NOU 2015: 1, del 17 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 197]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-197
-
-Kapittel 11
-
-Kapittel 11
-
-Regulering av byggevirksomheten
-Dette kapitlet drøfter sammenhenger mellom reguleringer, konkurranse og produktivitet i byggenæringen. Kapitlet går grundigere inn på denne næringen, dels fordi den målte produktivitetsutviklingen i
-denne sektoren har vært svak de to siste tiårene og
-dels fordi reguleringene av sektoren har økt. Kommisjonen legger i dette kapitlet særlig vekt på offentlige krav og reguleringer som påvirker bygge- og
-tomtekostnadene som årsaker til kostnadsvekst og
-terskler for nyetableringer. Deler av tallgrunnlaget
-gjelder bygg- og anleggsnæringen under ett, og en del
-av utfordringene, gjelder også anleggsnæringen.
-Hovedvekt er likevel på byggenæringen.
-Bygge- og anleggsnæringen spiller en viktig rolle
-i norsk økonomi og har hatt økende betydning for
-produksjon og investeringer de senere årene. Boliginvesteringene utgjorde 44 pst. av de private fastlandsinvesteringene i 2013. Bygge- og anleggsnæringen, som leverer det meste av boliginvesteringene, sto for 12 pst. av bruttoproduktet i markedsrettet virksomhet i Fastlands-Norge. Lønnsomheten i
-næringen har generelt sett vært god. Samtidig er det
-indikasjoner på at innovasjonsgraden er lavere enn
-i andre næringer, og den målte produktivitetsveksten har vært lav siden midt på 1990-tallet.
-Kostnadene ved å bygge nye boliger har økt kraftig de siste årene. Årsakene til kostnadsveksten kan
-være mange, herunder økt kvalitet, dyrere materialer, mer kompliserte grunnforhold og dyrere tomter
-som følge av sentralisering, strengere byggtekniske
-krav og lav produktivitetsvekst i næringen. I perioder med sterkt etterspørselspress og kapasitetsbegrensninger kan høye priser også ha bidratt til å øke
-kostnadene gjennom høyere tomtepriser, økte lønninger og høyere fortjenestemarginer. Strengere
-reguleringer av byggenæringen har bidratt til kostnadsøkninger ved bygging av nye boliger. Det er
-behov for en grundig gjennomgang av om reguleringene i tilstrekkelig grad veier velferds- og energipolitiske hensyn og jordbruksvern opp mot hensynet til
-kostnadsutviklingen i byggeprosjekter. Det bør derfor
-være jevnlige, kritiske gjennomganger av reguleringene av næringen, for å vurdere om regelverket
-
-har utilsiktede konsekvenser og om det kan gjøres
-forenklinger.
-Den sterke produksjonsveksten i næringen kan
-tyde på at rammevilkårene relativt sett er gode. Det
-kan likevel stilles spørsmål ved om det er terskler i
-markedet som hindrer nye aktører i å etablere seg,
-noe som ville kunne øke effektiviteten og innovasjonsgraden i næringen. Kompliserte produkter,
-bl.a. som følge av offentlige krav, kan skape hindre
-for nye aktører. Få og dyre tomter, og lange og usikre
-reguleringsprosesser, kan også gi terskler for nyetableringer. Potensialet for økt internasjonal konkurranse kan være stort, herunder å få større skalerbarhet i produksjon gjennom utnyttelse av industrielle produksjons- og logistikkmetoder. Det er derfor
-grunn til å vente en utvikling med flere internasjonale aktører og arbeidstakere. Den internasjonale
-konkurransen bør stimuleres, og kommisjonen vil
-særlig peke på økt digitalisering av plan- og byggesaksprosesser og mer effektive og forutsigbare planprosesser som virkemidler for å fremme konkurransen. Samtidig har man hatt en utvikling med mer
-ufaglært arbeidskraft, og utfordringer med svart
-arbeid, brudd på lønns- og arbeidsbetingelsene og
-annen kriminalitet. Manglende kvalifikasjoner kan
-gjøre det krevende å sikre kvaliteten på byggeprosjektene. Arbeidslivskriminalitet kan skape vanskelige konkurranseforhold og presse ut seriøse aktører.
-
-11.1 Byggekostnader, boligpriser og
-verdiskaping
-Tall for utviklingen av byggekostnadene og boligprisene viser vekst i en rekke ulike faktorer. Figur
-11.1 viser fire indekser på pris- og kostnadsutviklingen fra 2003 til 2013.
-Byggekostnadsindeksen for eneboliger i tre fra
-Statistisk sentralbyrå viser en vekst over perioden
-2003–2013 på 46 pst. Veksten i konsumprisindeksen var til sammenligning 19 pst. Byggekostnadsindeksen viser prisveksten i material- og
-arbeidskraftkostnader. Den skal måle kostnadsendringene for en gitt kvalitet over tid.
-
-[Side 198]
-
-198
-
-Kapittel 11
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Produsentprisen for nye eneboliger, også den fra
-Statistisk sentralbyrå, ligger klart høyere med en
-vekst på 70 pst. over den samme perioden. Økningen indikerer at kostnadene knyttet til andre forhold enn de som måles gjennom innsatsfaktorene,
-også har økt. Mulige forklaringer kan være økte
-fortjenestemarginer i ulike ledd av produksjonskjeden, redusert produktivitet eller mer komplisert planlegging og grunnforhold, bl.a. som følge
-av endrede offentlige krav som påvirker planlegging eller bygging i tettere strøk. Produsentprisindeksen er en output-prisindeks for byggenæringen. Den skal i utgangspunktet måle prisutviklingen for kvalitativt like boliger, og tomtekostnadene skal ikke inngå. Det er vanskelig å korrigere
-for kvalitet, men det gjøres langs følgende dimensjoner: bruksareal, geografisk beliggenhet, antall
-bad, antall WC, antall peiser, ulike typer egeninnsats, finansiering, grunnforhold, ventilasjon, oppvarming, produksjonsmetode, badstue, sentralstøvsuger, flislagt bad, utbyggingsprosjekt, isolasjonstykkelse, solskjerming og hovedenergikilde.
-Figur 11.2 viser sammenhengen mellom ulike
-begreper i pris- og kostnadsindeksene for nye
-boliger.
-Byggekostnadene for boliger finansiert med Husbankens grunnlån økte fra 13 400 kroner per kvm i
-gjennomsnitt i 2003 til 24 400 kroner per kvm i
-2013, dvs. en økning på om lag 80 pst. Utviklingen
-i disse kostnadene skal i utgangspunktet omfatte
-både prisendringer og kvalitetsendringer. Kvalitetsendringer skyldes både endringer i boligkjøperes preferanser og endringer i Husbankens kvalitetskrav. Tomtekostnader er ikke inkludert.
-Norges Eiendomsmeglerforbunds boligprisindeks viser prisutviklingen på brukte boliger, og
-har en vekst på 106 pst. over perioden fra 2003 til
-2013. Prisene økte i gjennomsnitt fra 15 000 per
-kvm i januar 2003 til 31 000 per kvm i januar 2013.
-Figur 11.1 indikerer at innsatsfaktorene står
-for den sterkeste kostnadsveksten (byggekostnadsindeksen). Den høyere veksttakten for produsentprisindeksen indikerer at det også har vært
-en vekst i næringens fortjenestemarginer og/eller
-kostnadene ved planlegging og tomtetilrettelegging. Avstanden mellom veksten i produsentprisen og byggekostnadene for Husbankens grunnlån indikerer kostnadsveksten som følge av bl.a.
-kvalitetsendringer. Vekst i tomtekostnader og
-salgsfortjenester illustreres i forholdet mellom
-kostnadene og boligprisindeksen.
-Tomtekostnader og byggekostnader vil i prinsippet kunne påvirke hverandre. Økte byggekostnader kan, for gitt etterspørsel i boligmarkedet, gi
-reduserte tomtekostnader. Omvendt kan redu-
+Plasseringen av arbeidstiden gjennom døgnet og uka (dag, kveld, natt og/eller helg) er også av vesentlig betydning i mange typer virksomhet. Restaurantbransjen er et eksempel. Nye krav til åpningstider og tilgjengelighet har gjort at behovet for lang driftstid og stor fleksibilitet har økt også i andre bransjer. Internasjonalisering trekker i samme retning, bl.a. fordi samhandlingen med land i andre tidssoner har økt. Økte muligheter til å spre arbeidsinnsatsen over døgnet eller uka kan bidra til at produksjonsutstyr utnyttes bedre. Det kan øke produktiviteten, særlig der det er mye produksjonskapital bak hver arbeidstaker. På den annen side opplever de fleste arbeidstakere natt- og helgearbeid som belastende, og vil kreve at ubekvem arbeidstid kompenseres økonomisk. Størrelsen på den økonomiske kompensasjonen er ofte fastsatt i tariffavtale. Virksomhetenes eventuelle valg om å spre arbeidsinnsatsen utover døgnet og uka skjer derfor etter en avveining mellom produktivitets- eller andre gevinster ved lengre driftstid og økte kostnader som kompensasjon av ubekvem arbeidstid medfører. I private bedrifter vil en slik avveining skje ut fra hensynet til lønnsomhet og gitt de begrensningene som finnes i lov- og avtaleverk.
 
-Byggekostnader og boligpriser
-250
+Virksomheter i offentlig sektor forholder seg til andre og delvis mer komplekse mål enn å maksimere lønnsomheten. Her vil et valg om (for) lav bemanning på kveldstid og i helger gi innsparing på budsjettene, mens konsekvensene for en stor del bæres av en tredjepart, dvs. brukerne. Det er derfor en fare for at hensynet til brukerne tillegges for liten vekt. Figur 12.1 illustrerer problemet med for lav politibemanning på tidspunkter i uka da visse former for kriminalitet er høy, spesielt om kvelden og i helgene. Dette er omfattende beskrevet og dokumentert både i 22. juli-kommisjonens rapport (NOU 2012: 14) og i Politianalysen (NOU 2013: 9).
 
-250
+**\[:figur:figX-X.jpg\]**
 
-200
+1.  Behovet for og tilgjengeligheten av politi, hele landet. 2011
 
-200
+NOU 2012: 14 22-juli-kommisjonens rapport.
 
-150
+Et annet eksempel er at en del aktivitet på sykehusene bare drives innenfor et forholdsvis kort tidsrom på dagtid, slik at dyrt utstyr står ledig store deler av døgnet. Helse- og omsorgsdepartementet ga våren 2013 de regionale helseforetakene i oppdrag å iverksette tiltak som utvider sykehusenes driftstid for planlagt virksomhet til tidsrommet 08:00 til 17:00 i første omgang og deretter en ytterligere utvidelse til tidsrommet mellom kl. 06:00 og 21:00, dvs. innenfor hele tidsrommet for dagarbeid i arbeidsmiljøloven (Helse- og omsorgsdepartementet 2013, pressemelding. De formelle utfordringene med å få innført slike åpningstider lå først og fremst i tariffavtalene, og spørsmålet ble derfor tatt inn i forhandlingene om hovedtariffavtalen mellom Spekter og Legeforeningen. Resultatet ble at sykehusene, uten å inngå særskilt avtale med lokal fagforening, kan ha driftstid for planlagt virksomhet i tidsrommet 07:00 til 18:00. Også i skolen har tariffavtalte arbeidstidsreguleringer betydning for lærernes tidsbruk og styringsrett over arbeidstiden, se omtale i kapittel 17.
 
-150
+Reguleringen av arbeidstid både gjennom lov og tariffavtaler påvirker mulighetene til og kostnadene ved å benytte lang driftstid eller døgnkontinuerlig drift. Endringer av rammebetingelsene i loven endrer de praktiske mulighetene til å fordele arbeidstiden etter virksomhetens behov, men kan også endre kostnadene, enten direkte eller ved at referansepunktet for forhandlinger om økonomisk kompensasjon for ubekvem arbeidstid endres.
 
-100
+1.  **Hvordan fungerer dagens regelverk?**
 
-100
+    1.  **Regler og unntaksmuligheter – beskrivelse**
 
-50
+Arbeidsmiljøloven setter noen ytre rammer for arbeidstiden, men arbeidstiden er også regulert i tariffavtaler. Etter loven er for eksempel ukentlig arbeidstid som hovedregel 40 timer, mens den i tariffavtalene som hovedregel er satt til 37,5 timer. For skift- og turnusarbeid er både lovbestemt og tariffbestemt arbeidstid noe kortere. Enkelte yrkesgrupper har særavtaler om arbeidstid som gir andre og til dels bedre rettigheter. Forholdet mellom regulering i lov og regulering i avtaler skal vurderes av Arbeidstidsutvalget, som skal levere sin innstilling innen utgangen av 2015.
 
-50
+Arbeidsmiljølovens grenser for *alminnelig arbeidstid* angir hvor lang arbeidstiden kan være før arbeidet regnes som overtid per døgn, per uke og i gjennomsnitt over angitte perioder. Regjeringen har foreslått å øke grensen for hvor lang arbeidstiden maksimalt kan være i løpet av ett enkelt døgn når det benyttes gjennomsnittsberegning, jf. Prop. 48 L (2014 – 2015). Arbeides det *overtid*, kan en gå ut over grensene for tillatt alminnelig arbeidstid, men overtidsarbeidet må ha en særlig og tidsavgrenset grunn og må kompenseres med overtidstillegg. Det er videre lovbestemte grenser for overtid per uke, per fire uker og per år. Grensene per uke og per fire uker er også foreslått utvidet.
 
-0
-2003
+Arbeidsmiljøloven regulerer også *nattarbeid og søndagsarbeid*. Nattarbeid regnes som hovedregel som arbeid mellom kl. 21:00 og kl. 06:00. Nattarbeid og arbeid på søn- og helgedager er ikke tillatt med mindre arbeidets art gjør det nødvendig. Arbeidstaker som har jobbet på en søn- eller helgedag, skal som hovedregel ha fri påfølgende søn- eller helgedagsdøgn. Arbeidsgiver og arbeidstaker kan imidlertid avtale en annen rytme for søn- og helgedagsarbeidet. Arbeidstaker må uansett ha fri halvparten av søn- og helgedagene over en 26 ukers periode, og det ukentlige fridøgn må falle på en søn- eller helgedag minst hver tredje uke. Regjeringen har bl.a. foreslått at arbeidsgiver og arbeidstaker skal kunne avtale at det ukentlige fridøgn minst hver sjette uke skal falle på en søn- eller helgedag.
 
-0
-2005
+Arbeidstakere med ledende eller særlig uavhengig stillinger er unntatt fra bestemmelsene i arbeidsmiljøloven, såfremt arbeidstiden er forsvarlig. Det er også flere muligheter for å avvike fra hovedreglene gjennom avtale eller dispensasjon. Enkelte unntak kan avtales mellom arbeidsgiver og den enkelte arbeidstaker. Noe større unntak, bl.a. utvidet ramme for overtid og lengre alminnelig arbeidstid enkelte dager, kan avtales lokalt med tillitsvalgt i virksomhet som er bundet av tariffavtale.
 
-2007
+Ønskes videre unntak enn det som kan avtales med den enkelte eller lokalt, kan bedriftene i enkelte tilfeller søke om dispensasjon fra Arbeidstilsynet eller Petroleumstilsynet. Dersom det inngås avtale med fagforening med innstillingsrett etter arbeids- eller tjenestetvistloven (dvs. fagforening med flere enn 10 000 medlemmer og forhandlingsberettigede organisasjoner i det statlige tariffområdet), kan det i utgangspunktet gis unntak fra hele arbeidstidskapitlet i arbeidsmiljøloven, såfremt arbeidstidsordningen vurderes som forsvarlig.
 
-2009
+1.  **Arbeidstid i praksis**
 
-2011
+I 2013 hadde 67 pst. av arbeidstakerne arbeidstid innenfor ordinær dagtid (06:00 til 18:00). De øvrige 33 pst. arbeidet regelmessig utenom ordinær dagtid, herunder 24 pst. i skift- eller turnusordning. Helse- og sosialtjenester, transport og lagring og overnatting og servering skiller seg ut med en særlig høy andel arbeidstakere (om lag 50 pst.) som regelmessig arbeider utenom ordinær dagtid. Det er også mange med arbeid utenfor ordinær dagtid i industri og utvinning, samt i varehandelen.
 
-2013
+Gjennomsnittlig faktisk arbeidstid i 2013 var om lag 34 timer. Om lag 26 pst. av alle sysselsatte jobbet deltid i 2013. Det finnes ikke gode opplysninger om hvor mange arbeidstakere som regelmessig jobber overtid.
 
-Byggekostnadsindeks Statistisk Sentralbyrå
-Boligprisindeks, Norges Eiedomsmeglerforb.
-Produsentprisindeks for nye eneboliger,
-Statistisk Sentralbyrå
+Det meste av deltiden i norsk arbeidsliv er frivillig.[^94] I yrker med turnus, særlig i de kvinne-dominerte yrkene i helse- og omsorgssektoren, er deltidsbruken høy. Nærmere halvparten av kvinner i helse- og sosialtjenester jobbet deltid i 2013, mens deltidsandelen for kvinner i alt var i underkant av 40 pst. I den kommunale delen av helse- og omsorgssektoren er deltidsandelen enda høyere. En del av deltidsbruken i sektoren skyldes praksisen med arbeid kun hver tredje helg. Denne begrensningen medfører et stort behov for vikarer og deltidsansatte i små stillinger for å dekke opp bemanningsbehovet i helgene. Bruk av deltid skaper i seg selv behov for å dekke opp resterende arbeidstid med mer deltid. I helse- og omsorgssektoren er ufrivillig deltid relativt utbredt og dessuten mer varig enn i andre sektorer (Svalund 2011).
 
-Byggekostnader Husbankens grunnlån
+Seip m.fl. (2013) dokumenterer at lokalt avtalte unntak fra arbeidstidsbestemmelsene er svært vanlig, og vanligst blant virksomheter som har skift- eller turnusordning. Slike unntak kan for eksempel være avtale om gjennomsnittsberegning av arbeidstiden. Dette er vanligst blant offentlig eide virksomheter med mer enn 50 ansatte og skift- eller turnusordning. Blant samme type virksomhet hadde halvparten også fravik fra hviletidsbestemmelsene. Avvik fra overtidsbestemmelsene ble i størst grad brukt av større virksomheter i privat sektor. Avtaler om arbeid oftere enn annenhver søndag er relativt lite utbredt. Sett under ett for alle bestemmelsene er det svært utbredt å ha en eller annen form for unntak blant virksomheter med skift- eller turnusordning (mellom 60 og 78 pst.). Selv blant virksomheter der arbeidet i utgangspunktet skjer på ordinær dagtid, praktiserte om lag en tredel fravik fra de arbeidstidsbestemmelsene de ble bedt om å rapportere om.
 
-Figur 11.1 Byggekostnader og boligpriser. Indeks
-2003 = 100
-Kilder: Statistisk sentralbyrå, Husbanken, Eiendom Norge,
-FINN og Eiendomsverdi.
+Antall av unntak fra arbeidstidsbestemmelsene ved sentrale tariffavtaler er også stort, og det har vært en sterk økning i slike avtaler (Stokke m.fl. 2010). Forslaget fra Regjeringen til endringer i arbeidsmiljøloven, jf. Prop. 48 L (2014 – 2015), innebærer at tilsynene vil kunne gi dispensasjon også når partene i virksomheten har kompetanse til å etablere den aktuelle arbeidstidsordningen ved tariffavtale. Dette vil kunne føre til at flere virksomheter får mulighet til å søke tilsynene om dispensasjon, som et alternativ til unntak via tariffavtale.
 
-serte byggekostnader, igjen for gitt etterspørsel,
-bidra til økte tomtekostnader. Det er begrenset
-kunnskap om hvordan prisfastsettingen i tomtemarkedet fungerer i praksis, og om samspillet
-med pris- og kostnadsutviklingen i byggemarkedet. Over tid har det imidlertid vært en klar tendens til at tomtekostnadene, særlig i byene, har
-økt vesentlig raskere enn både byggekostnader
-og boligpriser, noe som reflekterer at tomter i
-byområder i økende grad er et knapt gode.
-Tomteprisene har økt sterkt de siste tiårene,
-særlig i sentrale strøk. For boliger finansiert med
-Husbankens grunnlån har gjennomsnittlige tomtekostnader per kvm for landet som helhet økt fra
-1 700 kroner i 2005 til 3000 kroner i 2013. I Bygganalyse (2011) ble byggekostnadene for en standard enebolig i Oslo på 247 kvm anslått til 4,25
-mill. kroner, og tomtekostnadene til 2,45 mill. kroner i 2011. Økningen i henholdsvis bygge- og tomtekostnadene ble anslått å ha om lag like stor
-betydning for økningen i de samlede prosjektkostnadene for en slik bolig i perioden 2003 – 2011.
-Det er grunn til å tro at utviklingen i tomtekostnadene i landet som helhet har vært svakere enn i
-Oslo-området i denne perioden.
+Det har vært gjennomført flere forsøk med ordninger som ikke krever dispensasjon fra arbeidsmiljøloven, med hensikt å redusere bruken av deltid (Moland og Bråthen 2012a). Noen slike ordninger er vikarpool (en ordning der tidligere «løse ekstravakter» samles til faste vikarstillinger), hyppigere arbeid i helgene, kombinasjon av deltidsstillinger ved flere arbeidssteder til større stillingsbrøker, økt grunnbemanning, kvalifiseringstiltak[^95] og alternative turnuser, slik som fleksibel turnus eller forhandlingsturnus. Alle tiltakene bidro ifølge denne studien til å øke gjennomsnittlig stillingsstørrelse. Størst effekt hadde økt grunnbemanning, etterfulgt av arbeid flere helger og kombinert arbeid ved flere arbeidssteder. Fleksibel turnus hadde dårligst effekt. Noen av tiltakene innebar imidlertid i utgangspunktet høyere kostnader for arbeidsgiver, slik som økt grunnbemanning og alternativ turnus med arbeidstidsforkortelse. I studien rapporteres det også at tiltakene bidro til å bedre tjenestekvaliteten og arbeidsmiljøet.
 
-[Side 199]
+I helse- og omsorgssektoren praktiseres og prøves det også ut en rekke alternative arbeidstidsordninger som krever unntak fra arbeidstidsbestemmelsene, slik som turnus med innslag av lange vakter. I mange tilfeller har hensikten med forsøkene vært å redusere deltidsbruken. Moland og Bråthen (2012a) finner i en studie av fem kommuner at langturnus med dispensasjon fra arbeidstidsbestemmelsene hadde god effekt på arbeidsmiljøet og tjenestekvaliteten. En studie av langturnusordninger i Bergen kommune finner at virkningene av ordningene var overveiende positive både når det gjaldt kvalitet i tjenestene, arbeidsmiljø og mulighetene for å øke andelen som jobber heltid (Moland og Bråthen 2012b). Om effektivitet heter det i rapporten at «suksess koster» – langvaktene utløste avspaseringstid og turnustillegg, og langturnusen førte videre til at det i større grad ble brukt (dyr) utdannet arbeidskraft med lang ansiennitet framfor (billig) ufaglært arbeidskraft. På den annen side sparte kommunen noe på lavere turnover og mindre tidsbruk på opplæring, samt at sykefraværet gikk ned. I rapporten pekes det på at noe av gevinsten i form av bedre kvalitet kunne tilskrives langturnusordningen i seg selv, men at mye også skyldtes at ordningen muliggjorde økt bruk av heltid. Det er usikkert om resultatene fra forsøkene i Bergen er overførbare til andre arbeidsplasser, i og med at langturnusordningene i stor grad var selvvalgt og frivillig fra de ansattes side. For å unngå slik utvalgsskjevhet bør en benytte eksperimentelle studier.
 
-199
+Blant annet i deler av industrien og i bygg og anlegg praktiseres en del rotasjons- og innarbeidingsordninger begrunnet i at arbeidstaker oppholder seg langt borte fra hjemmet. Ordningene krever store avvik fra hovedreglene i arbeidsmiljøloven og dermed avtale med fagforening med innstillingsrett. Med slike ordninger sparer arbeidsgiver utgifter til transport av arbeidstakere over lange avstander fordi antallet oppmøter reduseres, samtidig som arbeidstakerne får konsentrerte og effektive arbeidsperioder på arbeidsstedet og mest mulig sammenhengende fritid hjemme. Et eksempel på rotasjonsordning er skiftordningene i Nordsjøen, som innebærer konsentrasjon av arbeidstid og i mange tilfeller forkortet arbeidstid sammenlignet med skiftarbeidere på land. Den vanligste ordningen i dag er 14 – 28-rotasjon, det vil si 14 dager med vakter på 12 timer etterfulgt av en friperiode på 28 døgn. Tariffestet arbeidstid er imidlertid 33,6-timersuke (tilsvarende timetall som skiftarbeidere i helkontinuerlig skift på land). Med 14 – 28-rotasjon kommer man ikke opp i dette timetallet, og ordningen er derfor en deltidsordning. I henhold til noen tariffavtaler trekkes arbeidstakerne derfor om lag 8 pst. i lønn for manglende timer, mens det i andre avtaler er innrømmet lønnskompensasjon. Denne ordningen gir høyere kostnader i norsk oljevirksomhet sammenlignet med for eksempel på britisk sokkel. I perioden fra 2000 til 2010 ble kostnadsnivået for bore- og brønnoperasjoner mer enn doblet. Riggutvalget (2012) fant at driftskostnadene var om lag 90 pst. høyere i Norge enn i Storbritannia. Hovedårsaken til denne forskjellen var ifølge utvalget høyere personellkostnader i Norge. 63 pst. av forskjellen skyldes ulike arbeidstidsordninger, mens resten skyldes høyere indirekte lønnskostnader (21 pst.) og høyere timelønn (16 pst.). Lavere tidsbruk gjennom mer effektiv bore- og brønnoperasjoner kan kompensere for et høyere kostnadsnivå i Norge. Ifølge Riggutvalget er det imidlertid ikke dokumentert vesentlige forskjeller i boreeffektiviteten[^96] mellom Norge og Storbritannia, og de høyere kostnadene i norsk oljevirksomhet gir dermed svakere konkurranseevne for norsk oljenæring.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+Riggutvalget påpekte at det kan gi store gevinster, både for selskapene og for samfunnet, å få bore- og brønnkostnadene ned på britisk nivå. Reduserte kostnader ville ifølge utvalget gi en direkte effekt på kontantstrømmen fra petroleumssektoren gjennom høyere overskudd. Den direkte effekten på netto kontantstrøm over tid ble anslått til rundt 500 mrd. kroner, og noe under 300 mrd. kroner når tallene neddiskonteres, jf. figur 12.2. I tillegg kom de direkte effektene på kostnader ved brønnvedlikehold og kostnader ved «plugging» av brønner, som også vil være betydelige. Riggutvalget pekte også på en rekke indirekte virkninger, bl.a. endringer i lønnsomhet for prosjekter på felt i drift og økt lønnsomhet ved utbygging av nye felt. De direkte og indirekte effektene på nettokontantstrømmen anslås av Riggutvalget til over 1 000 mrd. kroner tilsammen. Slike anslag er naturligvis beheftet med stor usikkerhet, men anslaget viser likevel at det er betydelige økonomiske gevinster knyttet til en reduksjon i kostnadsnivået på norsk sokkel. Riggutvalget anbefalte i sin rapport at partene i arbeidslivet gjennomgår arbeidstidsordningene for offshorepersonell i lys av det særnorske kostnadsnivået og det økende behovet for kvalifisert arbeidskraft i årene som kommer.
 
-Kapittel 11
+**\[:figur:figX-X.jpg\]**
 
-Pris- og kostnadsindekser for nye boliger
+1.  Direkte effekt av en 30 pst. reduksjon i borekostnad knyttet til boring av nye utvinnings- og letebrønner fra flyttbare boreinnretninger. Mrd. kroner
 
-Materialer
-Arbeidskraft
-Maskiner
-Transport
+Riggutvalget (2012).
 
-Input pris=
-SSBs
-Byggekostnad
+Den lave arbeidstiden til norske oljearbeidere kan ses som en alternativ form for avlønning. Den samlet sett svært gode avlønningen i næringen gjenspeiler høy lønnsomhet. Alternativt kunne mer av inntjeningen bidratt til økt overskudd i selskapene, som skattlegges særlig høyt gjennom petroleumsskatten. Inntektene ville da i større grad kommet samfunnet som helhet til gode. I et lengre tidsperspektiv kan den høye avlønningen i norsk oljenæring, herunder arbeidstidsordningen, representere et tap for samfunnet også av andre grunner. Etter hvert som olje- og gassressursene tømmes, vil utvinningskostandene øke, og konkurransepresset i petroleumsnæringen øke. Dette kan bidra til å redusere andelen av norske petroleumsressurser som blir utvunnet.
 
-Output pris=
-produsentpris
+1.  **Kommisjonens vurderinger**
 
-Energi
-Andre kostn.
+Behovene for regulering av arbeidstid varierer mellom ulike deler av arbeidsmarkedet, og omfanget av unntak fra reguleringene er stort. Ulike arbeidstakergrupper ser også ut til å ha ulike preferanser når det gjelder arbeidstid.
 
-Produktivitet
-MVA
-Fortjenestemarginer
+Som gjennomgangen i dette kapitlet viser, er ulike typer avtaler om alternative arbeidstidsordninger utbredt. På den ene siden sikrer dette fleksibilitet og at det tas hensyn til lokale forhold. På den andre siden er mengden søknader om unntak til både fagforeningene og tilsynene stor, og innvilgede unntak må fornyes jevnlig. Systemet er derfor forholdsvis byråkratisk. Kommisjonen har ikke gått nærmere inn i spørsmålet om hva som er et hensiktsmessig system for å sikre tilstrekkelig fleksibilitet, men registrerer at Regjeringens forslag i Prop. 48 L (2014 – 2015) Endringer i arbeidsmiljøloven og allmenngjøringsloven med bl.a. økte rammer for overtid og gjennomsnittsberegning og økt adgang til å søke dispensasjon fra Arbeidstilsynet/Petroleumstilsynet, vil gi større fleksibilitet.
 
-Tomt
-Arkitekt og
-ingeniør
+Større fleksibilitet til å møte variasjoner i etterspørselen eller for å kunne forlenge driftstiden over større deler av døgnet og i helger, vil i mange tilfeller gi høyere produktivitet. I deler av offentlig sektor er det en fare for at bemanningen utenom ordinær dagtid blir lavere enn det som er optimalt, fordi konsekvensene av dette ikke rammer virksomheten som sådan, men snarere brukerne av offentlige tjenester. Produktivitetskommisjonen støtter derfor anbefalingene fra 22. juli-kommisjonen (NOU 2012: 14) og Politianalysen (NOU 2013: 9) om at bemanningen i politiet i større grad må tilpasses til behovet. Kommisjonen støtter også Helse- og omsorgsdepartementets initiativ til utvidet driftstid for planlagt virksomhet på sykehusene og mener en bør fortsette å jobbe for ytterligere utvidelser. Også i skolen har tariffavtalte arbeidstidsreguleringer betydning for lærernes tidsbruk og skoleledelsens styringsrett over arbeidstiden, jf. omtale i kapittel 17.
 
-Byggherrekostnader
+Kommisjonen ser at den høye deltidsbruken i helse- og omsorgssektoren gir produktivitetsutfordringer. Kommisjonen ser derfor positivt på at det arbeides med ulike tiltak for å øke andelen fulltidsstillinger i helse- og omsorgssektoren.
 
-Salgskostnader
+Arbeidstidsordninger i petroleumssektoren gir høyere kostnader i norsk oljevirksomhet enn for eksempel på britisk sokkel, og dermed svakere konkurranseevne for norsk oljenæring. Dette kan bidra til å redusere andelen av norske petroleumsressurser som blir utvunnet. Kommisjonen støtter Riggutvalgets anbefaling om at partene i norsk arbeidsliv gjennomgår arbeidstidsordningene for offshore personell på norsk sokkel, med sikte på å redusere det særnorske kostnadsnivået. Kommisjonen er videre enig med Riggutvalget i at det kan gi store gevinster, både for selskapene og for samfunnet, å få bore- og brønnkostnadene på norsk sokkel ned på britisk nivå.
 
-Salgspris =
-Kostnader for
-endelig eier
+Kommisjonen mener det er nødvendig å se nærmere på behovet for fleksibilitet, variasjoner i behovet for regulering mellom ulike deler av arbeidsmarkedet og muligheter for å regulere unntak fra arbeidsmiljøloven på en enklere måte. Det er oppnevnt et eget arbeidstidsutvalg, som vil komme inn på enkelte av problemstillingene.
 
-Andre kostn.
-Salgsfortjeneste
+1.  **Offentlige støtteordninger**
 
-Figur 11.2 Pris- og kostnadsindekser for nye boliger – sammenheng mellom begrepene
-Kilde: Statistisk sentralbyrå.
+*Offentlige støtteordninger til privat næringsliv kan fremme bedre effektivitet i økonomien og produktivitetsvekst. Offentlige tiltak som gir en bedrift eller en gruppe av bedrifter særskilte økonomiske fordeler, kan defineres som næringsstøtte. Ideelt sett skal næringsstøtten motvirke en eller annen form for markedssvikt eller bidra til å oppnå mål knyttet til fordeling. Næringsstøtten kan ha mange former, fra rene tilskudd til skjerming fra utenlandsk konkurranse. Støtteordninger overfor næringslivet kan ha forskjellige mål. Næringsstøtte som ikke korrigerer markedssvikt, fører til et samfunnsøkonomisk tap ved at ressursene ikke benyttes der de kaster mest av seg for samfunnet. Dette tapet forsterkes av at slik støtte må finansieres ved skatter.*
 
-Korrigert for den generelle prisstigningen har
-bruktboligprisen per kvadratmeter steget med
-90 pst. siden årtusenskiftet, jf. figur 11.3. Mens
-boligprisene falt kraftig i mange andre OECD-land
-som følge av finanskrisen fra 2008, var fallet i
-Norge lite og det ble raskt etterfulgt av oppgang,
-jf. figur 11.4. Deflateres boligprisene med årslønn
-eller disponibel inntekt for husholdningene er
-imidlertid prisveksten lavere. Det er også store
-geografiske variasjoner i prisveksten og prisnivået
-i ulike deler av landet.
-Byggenæringen har, i likhet med de fleste
-andre næringer i Norge, vært gjennom en lang
-periode med økt vekst i verdiskaping. Fra 1996 til
-2011 økte verdiskapingen i bygge-, anleggs- og
-eiendomsnæringen (BAE-næringen) med 265 pst.,
-mot 240 pst. for øvrig næringsliv (unntatt olje og
-gass). Næringen var tilsynelatende mer berørt av
-finanskrisen enn andre næringer, men Goldeng og
-Bygballe (2013) viser at veksten samlet sett for
-bygg- og anleggsnæringen likevel har vært godt
-over gjennomsnittet. De siste par årene er veksten
-i vareproduksjonen i hovedsak drevet av veksten i
-bygg og anlegg.
+*Om lag to tredeler av den budsjettmessige næringsstøtten går til landbruket (jordbruk, skogbruk og reindrift), det meste til jordbruket. I tillegg kommer skatteutgifter og skjermingsstøtte, samt at jordbruket er unntatt fra kvoteplikt og avgifter på klimagassutslipp. Ifølge OECD utgjorde den samlede støtten til jordbruket 21,5 mrd. kroner i 2013. Det tilsvarer om lag 450 000 kroner per årsverk.*
 
-Lønnsomheten i BAE-næringen har generelt
-sett vært god, selv om næringen er noe svekket
-etter finanskrisen. Bedriftene akkumulerte egenkapital og styrket soliditeten i hele perioden fram
-mot 2011, ifølge Goldeng og Bygballe (2013).
-Driftsmarginene ble imidlertid svekket i løpet av
-finanskrisen, og ingen av BAE-næringene har
-foreløpig kommet opp på nivået fra før finanskrisen. Entreprenørprisene ser ut til å svinge betydelig med konjunkturene. Det kan i noen grad ha
-sammenheng med at prisene på underleveranser
-som rørleggertjenester er svært konjunkturfølsomme, jf. Barlindhaug og Nordahl (2011).
+*Effektivitetstapet som følge av landbrukspolitikken kan være så høyt som 40 mrd. kroner årlig. Dette er en kostnad som må avveies mot nytten av landbrukets rolle for bosettingsmønster, miljøgoder og matvareberedskap. Et særlig problem er at virkningene av importvernet og andre reguleringer på konkurranse, og på effektiviteten i næringsmiddelindustrien og dagligvarehandelen, i liten grad er kjent. Jordbruksavtalesystemet er trolig bedre egnet til å sikre bøndene en ønsket inntektsutvikling enn til å korrigere markedssvikt til nytte for samfunnet.*
 
-11.2 Innovasjon, effektivitet og
-konkurranse i byggenæringen
-11.2.1 Effektivitetsutfordringer
-i byggenæringen
-Bygge- og anleggsnæringen satser mindre på
-forskning og utvikling enn mange andre næringer,
-og en rekke studier finner at næringen generelt
-sett er lite innovativ. Se gjennomgang av studier av
-innovasjon og FoU i bygge- og anleggsnæringen i
+*Kommisjonen mener at dagens landbrukspolitikk i for liten grad veier kostnadene ved budsjettstøtte, skjerming, unntak fra klimamål og særskilt skattebegunstigelse opp mot nytten av de målene man ønsker å oppnå. Kommisjonen mener at et mål om høyest mulig selvforsyning av jordbruksvarer gir lite mening, især dersom man ikke ser Norges matforsyningsevne i sammenheng med produksjonen av sjømat. Dersom det politiske hovedmålet likevel er å opprettholde selvforsyningen med jordbruksvarer, kan det trolig oppnås med langt lavere kostnader enn i dag. Samtidig mener kommisjonen at det vil være mulig å redusere klimagassutslippene fra jordbruket vesentlig ved omlegging av støtteordningene og ved ikke å unnta landbruket fra kvotesystemet eller fra klimaavgifter.*
 
-[Side 200]
+*Landbrukspolitikken er preget av en sammensatt og diffus målstruktur og et komplekst virkemiddelsystem som i praksis har vært utformet ut fra andre hensyn og prinsipper enn å korrigere markedssvikt med lavest mulige kostnader. Politikken innebærer trolig et betydelig tap av økonomisk effektivitet, selv når det tas hensyn til at markedssvikt forekommer og at kompenserende tiltak kan være relevant. Dette forsterkes av at de samfunnsøkonomiske konsekvensene av landbrukspolitiske hensyn på andre politikkområder/sektorer i liten grad er erkjent eller tatt tilstrekkelig hensyn til i politiske beslutningsprosesser. Det er uheldig at hensynet til skjermingen av landbruket og næringsmiddelindustrien (samt resten av matverdikjeden) kan svekke mulighetene for markedsadgang for norske sjømatprodukter som er mye viktigere for verdiskapingen i Norge. Norges generelt gode økonomi og sterke statsfinanser har trolig medvirket til at det har vært politisk mulig å holde landbruksstøtten på et høyt nivå.*
 
-200
+*Kystfisket har tradisjonelt vært en viktig del av inntektsgrunnlaget og kulturen langs kysten. Fisk og fiskeprodukter utgjør betydelige eksportverdier og er viktig for sysselsettingen i mange lokalsamfunn. Til tross for at fiskeriene er en næring som høster ressursrente, har foredlingsindustrien og deler av kystflåten svak lønnsomhet. Fiskerinæringen står overfor strukturelle utfordringer som forsterkes og delvis også forårsakes av reguleringer som demper produktivitetsvekst og innovasjon. Reguleringene av fiskerinæringen reduserer lønnsomheten og svekker insentivene til nødvendig omstilling. Reguleringer som hindrer realisering av ressursrenten bør mykes opp.*
 
-NOU 2015: 1
+*Energi- og klimapolitikk*
 
-Kapittel 11
+*Klimaproblemene er globale og kan bare løses hvis alle store utslippsland innfører tilstrekkelige virkemidler. Det har ingen betydning for klimaet om utslippene stammer fra kullkraftverk i Kina, avskoging i Brasil eller fra biltrafikk i Norge. Det tilsier at utslippene bør reduseres i de land og sektorer der det koster minst. En slik kostnadseffektiv tilnærming oppnås enklest ved at det koster omtrent det samme å slippe ut klimagasser overalt i verden. Vi er langt derfra i dag. Bare vel 10 pst. av verdens utslipp er pålagt en pris gjennom avgift eller kvoteplikt, mens en tilsvarende del av de globale utslippene er subsidiert. Globale klimagassutslipp har tiltatt de siste tiår.*
 
-Produktivitet – grunnlag for vekst og velferd
+*Norge fører en ambisiøs klimapolitikk. Sektorovergripende virkemidler, avgifter og deltakelse i det europeiske kvotesystemet, er hovedvirkemidlene i norsk klimapolitikk. Over 80 pst. av klimagassutslippene i Norge er underlagt økonomiske virkemidler. Som et tillegg til kvoter og avgifter brukes direkte regulering, standarder, avtaler og subsidier til utslippsreduserende tiltak. Satsing på forskning og utvikling er også viktig. Norge er blant de landene som har høyest karboneffektivitet, dvs. lavest utslipp per BNP-enhet.*
 
-Byggekostnader og boligpriser
-300
+*Om lag halvparten av norske klimagassutslipp (petroleumssektoren og store deler av industrien) omfattes av det europeiske kvotesystem. Det er den samlede kvotemengden som har betydning for samlede utslipp. Ytterligere tiltak overfor norske bedrifter som deltar i kvotesystemet reduserer norske utslipp, men fører til at utslippene i andre land øker tilsvarende.*
 
-300
-BP/Disponibel inntekt
+*Gjennomsnittlig pris på utslipp i Norge er om lag 220 kroner per tonn CO<sub>2</sub>-ekvivalenter, men det er store variasjoner mellom utslippskildene, fra null i landbruket til om lag 470 kroner per tonn CO<sub>2</sub>-ekvivalent i petroleumssektoren. Flere utslippskilder/sektorer er også pålagt andre klimabegrunnede virkemidler. For eksempel innebærer avgiftsfritak ved kjøp av elbiler, ifølge Statistisk sentralbyrå, en gjennomsnittlig kostnad for samfunnet på mer enn 4 500 kroner per tonn sparte CO<sub>2</sub>-utslipp*.
 
-250
-200
+*Samfunnsøkonomisk effektivitet tilsier at det ikke bør være for store forskjeller i karbonpris mellom ulike sektorer eller mellom land.*
 
-250
+*Klimapolitikken bør være sektorovergripende og kostnadseffektiv. Mål om innenlandske utslippsreduksjoner og sektormål kan føre klimapolitikken langt bort fra kostnadseffektivitet og bør derfor utformes med tilstrekkelig grad av fleksibilitet. Et nasjonalt mål bør uansett ikke omfatte kvotepliktig sektor.*
 
-BP/KPI
+*Grønn skattekommisjon, som ble satt ned sommeren 2014, skal bl.a. vurdere hvordan en grønn skatteomlegging kan bidra til bedre ressursutnyttelse og til å oppfylle målene i klimaforliket.*
 
-200
+*Det er ofte knyttet positive eksterne effekter til utvikling av teknologi. Tilstrekkelig teknologiutvikling med positive eksterne effekter krever offentlige bidrag. Samtidig er det klart at om ny utslippsreduserende teknologi skal bli tatt i bruk må utslipp av klimagasser prises.*
 
-BP/Gjennomsnittlig
-årslønn (TBU)
+1.  **Budsjettmessig næringsstøtte**
 
-150
+Finansdepartementet gjennomfører årlige beregninger av budsjettmessig næringsstøtte. Beregningene omfatter støtteordninger som finansieres over statsbudsjettets utgiftsside, dvs. tilskudd, lån eller garantier gitt på gunstige vilkår, samt manglende krav til avkastning på statlig aksjekapital. I Nasjonalbudsjettet 2015 framgår det at den budsjettmessige næringsstøtten i 2013 i alt utgjorde 22,3 mrd. kroner, hvorav 18 mrd. kroner var næringsrettet, jf. tabell 13.2. Over de siste syv årene har det vært en viss vekst i realverdien av støtten etter at den budsjettmessige støtten viste nedgang i flere år. Siden 2005 er den statlige budsjettmessige næringsstøtten økt med om lag 1,3 mrd. kroner i realverdi. I 2013 var næringsstøttens andel av BNP 0,74 pst.
 
-150
+1.  Samlet oversikt over statlig, budsjettmessig støtte, skatteutgifter og -sanksjoner rettet mot næringslivet og annen næringsstøtte i 2013 fordelt på næringer. Mrd. 2013-kroner
 
-100
+|                         |                       |                               |                     |      |
+|-------------------------|-----------------------|-------------------------------|---------------------|------|
+|                         | Budsjettmessig støtte | Skatteutgifter og -sanksjoner | Annen næringsstøtte | Sum  |
+|                         |                       |                               |                     |      |
+| Landbruk                | 14,8                  | 1,3                           | 7,6                 | 23,7 |
+| Fiske og havbruk        | 0,1                   | 0,6                           |                     | 0,7  |
+| Sjøfart og skipsbygging | 1,8                   | 2,8                           |                     | 4,6  |
+| Industri og tjenester   | 1,3                   | 21,9                          | 0,7                 | 23,9 |
+| Horisontale ordninger   | 4,3                   | 10,7                          |                     | 15,0 |
+|                         |                       |                               |                     |      |
 
-100
+Nasjonalbudsjettet 2015.
 
-50
+1.  Statlig budsjettmessig næringsstøtte etter formål i 2013. Nettokostnader. Mrd. 2013-kroner<sup>1</sup>
 
-50
+|                      |      |      |      |      |             |
+|----------------------|------|------|------|------|-------------|
+| Formål               | 2003 | 2008 | 2012 | 2013 | Anslag 2014 |
+|                      |      |      |      |      |             |
+| Horisontal støtte    | 3,4  | 3,7  | 5,2  | 4,3  | 5,0         |
+| Herav:               |      |      |      |      |             |
+|  FoU                 | 0,7  | 1,2  | 1,2  | 1,3  | 1,3         |
+|  Regional            | 1,5  | 1,5  | 1,4  | 1,4  | 1,2         |
+|  SMB                 | 0,4  | 0,4  | 0,5  | 0,5  | 0,4         |
+|  Miljø og energi     | 0,4  | 0,5  | 1,8  | 1,0  | 1,7         |
+| Næringsrettet støtte | 20,2 | 18,3 | 18,1 | 18,0 | 18,0        |
+| Herav:               |      |      |      |      |             |
+|  Landbruk            | 16,8 | 14,4 | 14,8 | 14,8 | 14,9        |
+|  Fiske og havbruk    | 0,2  | 0,2  | 0,1  | 0,1  | 0,1         |
+|  Skipsbygging        | 1,1  | 0,3  | 0,2  | 0,1  | 0,1         |
+|  Sjøfart             | 0,9  | 2,1  | 1,7  | 1,7  | 1,7         |
+| Sum                  | 23,7 | 22,0 | 23,4 | 22,3 | 23,1        |
+|                      |      |      |      |      |             |
 
-0
-1985
+<sup>1</sup> Deflatert med årlig prisendring for bruttonasjonalproduktet for Fastlands-Norge.
 
-0
-1990
+Nasjonalbudsjettet 2015.
 
-1995
+Støtten til landbruket utgjorde om lag to tredeler av den samlede næringsstøtten over budsjettets utgiftsside i 2013. Det alt vesentlige av landbruksstøtten er rettet mot jordbruket.
 
-2000
+1.  **Skatteutgifter**
 
-2005
+Skatte- og avgiftssystemet benyttes av og til som virkemiddel for å nå andre politiske mål enn å finansiere offentlige utgifter. Det kan gi utslag i unntak og særordninger som innebærer en støtte til enkelte grupper og aktiviteter og reduserer inntektene til staten. Eksempler er særordninger for næringsdrivende i jordbruket og industrien. Den beregnede støtten kalles skattesubsidier eller skatteutgifter.
 
-2013
+I motsetning til tilsvarende tiltak over budsjettets utgiftsside vedtar ikke Stortinget nivået på skatteutgifter og -sanksjoner i de årlige budsjettene. Tabell 13.3 illustrerer beregnede skatteutgifter direkte knyttet til næringsvirksomhetens skatte- og avgiftsinnbetaling innenfor ulike områder og sektorer.
 
-Figur 11.3 Boligpriser deflatert med konsumpriser, årslønn og disponibel inntekt for husholdningene. Indeks 1985 = 100
-Kilder: Statistisk sentralbyrå og Det tekniske beregningsutvalget for inntektsoppgjørene, Eiendom Norge, FINN og Eiendomsverdi.
+1.  Skatteutgifter for næringslivet. Mill. kroner, løpende priser
 
-Bygballe og Goldeng (2011). Effektiviteten i
-næringen svekkes også av produksjonsfeil som
-senere må rettes opp. De årlige kostnadene for å
-utbedre byggfeil er anslått å utgjøre 2–6 pst. av
-investeringskostnadene ved nybygging, ifølge
-Ingvaldsen (2008).
+|                                             |        |        |
+|---------------------------------------------|--------|--------|
+| Formål                                      | 2013   | 2014   |
+|                                             |        |        |
+| FoU                                         | 1 570  | 2 170  |
+| Skipsfart                                   | 2 799  | 3 073  |
+| Fiske                                       | 633    | 640    |
+| Landbruk                                    | 1 266  | 1 258  |
+| Industri                                    | 5 035  | 5 490  |
+| Transport vei                               | -340   | -280   |
+| Petroleumssektoren og tilknyttede tjenester | 17 266 | 16 925 |
+|                                             |        |        |
 
-Boligpriser
-280
+Nasjonalbudsjettet 2015.
 
-280
-260
+Næringsstøtten gjennom skattesystemet er størst for skipsfart og industri, når petroleumssektoren holdes utenom. For skipsfart er det en rekke ulike ordninger, herunder særlige skatteregler for rederier, fritak for miljøavgifter mv. I industrien er hovedvekten av subsidien knyttet til fritak for elavgift for kraftkrevende industri (4 100 mill. kroner i 2014). Fiskerinæringen får også betydelig støtte i form av skatteutgifter, bl.a. gjennom det særskilte fiskerfradraget. Jordbruksfradraget, som er det særskilte inntektsfradraget ved beskatning av næringsinntekt fra jord og hagebruk utgjør den klart største andelen av skattesubsidieringen av landbruket. For transport på vei er størstedelen av skatteutgiften knyttet til den lave veibruksavgiften på autodiesel. Skatteutgiften for FoU gjelder Skattefunnordningen som gir et særskilt fradrag for kostnader til FoU.
 
-Sverige
+I petroleumsvirksomheten er det en betydelig grunnrente. I tillegg til ordinær selskapsskatt er det derfor en særskatt på 51 pst. ved utvinning av ressursen. En godt utformet (nøytral) grunnrenteskatt kan sikre staten en betydelig del av grunnrenten uten å svekke investeringsinsentivene for selskapene og uten å skape effektivitetstap i økonomien. Et ekspertutvalg utredet petroleumsskattesystemet og påpekte i NOU 2000: 18 at de investeringsbaserte fradragene (avskriving samt friinntekt og rentefradrag i særskatt) er for sjenerøse. Disse vurderingene er gjentatt i Revidert Nasjonalbudsjett 2004 og Revidert Nasjonalbudsjett 2013 der det påpekes at selskapene får høyere investeringsfradrag enn de ville i en nøytral petroleumsskatt. I Nasjonalbudsjettet for 2015 er den årlige skatteutgiften ved for høye investeringsfradrag i petroleumsvirksomheten i 2014 anslått til 20,8 mrd. kroner.
 
-260
+I en nøytral grunnrenteskatt skal inntekter og kostnader ha like skattevilkår. Investeringskostnader får i dag et effektivt fradrag på 88 pst, jf. Prop. 150 LS (2012 – 2013). Etter skatt vil dermed selskapene bare dekke om lag 12 pst. av investeringskostnaden, mens de i en nøytral petroleumsskatt skulle dekket 25 pst. av investeringskostnaden etter skatt[^97]. Selskapenes lave investeringsandel etter skatt skaper sterke vridninger som kan gi seg utslag på flere måter. Samfunnsøkonomisk ulønnsomme investeringer kan være lønnsomme for selskapene etter skatt. Selskapene kan da ta umodne investeringsbeslutninger og gjennomføre prosjekter med høy investeringsrisiko samtidig som det reduserer selskapenes insentiver til kontroll med investeringskostnadene.
 
-240
+Petroleumsinvesteringene utgjør en vesentlig del av investeringene i Norge. De sterke vridningene i petroleumsskattesystemet medfører dermed en klar risiko for effektivitetstap i økonomien.
 
-Norge
+1.  **Horisontale ordninger**
 
-240
+Næringsstøtte som gis på tvers av næringer for å oppnå spesifikke politiske mål, såkalt horisontale ordninger, utgjorde i sum den nest største andelen av næringsstøtten over budsjettet utgiftsside etter støtten til landbruket. Denne formen for støtte er i hovedsak begrunnet med forskjellige former for markedssvikt. Staten bør så langt som mulig unngå ordninger der politikere og byråkrater «plukker vinnere». Brede, næringsnøytrale virkemidler vil normalt gi færre uheldige virkninger enn ordninger rettet inn mot enkeltnæringer eller bedrifter. Et eksempel på dette er ordningen med differensiert arbeidsgiveravgift.
 
-220
+Ofte er det likevel uklart om markedssvikten som brukes som begrunnelse for en støtteordning er reell. Selv i tilfeller der det er påvist markedssvikt bør det utvises tilbakeholdenhet med å tildele næringsstøtte, fordi det er vanskelig å unngå uønskede markedsvridninger som følge av like ordninger.
 
-Danmark
+Næringsstøtte begrunnet av miljø- eller energihensyn utgjør en betydelig del av den horisontale næringsstøtten. Eksempler på denne typen næringsstøtte er Miljøteknologiordningen under Innovasjon Norge, ordninger under Enova, CO<sub>2</sub>-kompensasjonsordningen under Klima- og miljødepartementet, utbetalinger fra NO<sub>x</sub>-fondet og el-sertifikatordningen. Noen av disse ordningene, herunder NO<sub>x</sub>-fondet og el-sertifikatordningen, inngår ikke i statsbudsjettet, og framkommer derfor ikke av oversikten i tabellene 13.1 og 13.2. Miljøproblemer som skyldes at markedsaktørene ikke priser inn de eksterne virkningene av at produksjon og forbruk gir utslipp, er klassiske eksempler på markedssvikt. Prising av utslipp gjennom avgifter eller kvotesystem gir imidlertid insentiver til kostnadseffektive utslippsreduksjoner. I Norge er i overkant av 80 pst. av utslipp av klimagasser priset. Næringsstøtte er en lite kostnadseffektiv måte å adressere denne formen for markedssvikt på, og innebærer en uheldig dobbeltregulering der utslipp allerede er priset.
 
-220
+En annen omfattende form for næringsstøtte er støtte som skal bedre tilgangen på kapital, særlig for små- og mellomstore bedrifter eller bedrifter i oppstartsfasen. Ordninger av denne typen er støtte som gis av Innovasjon Norge og SIVA, såkornfond, statlige selskaper som Investinor og Argentum, og eksportfinansiering i regi av Eksportkreditt Norge og GIEK. Det er i liten grad påvist markedssvikt som grunnlag for ordningene. Manglende tilgang på kapital for små bedrifter og bedrifter kan i stor grad forklares med lav forventet avkastning og høy risiko. Det må antas at det norske kapitalmarkedet er rimelig velfungerende, og at lønnsomme prosjekter i Norge vanligvis blir finansiert. Sammenlignet med andre land synes også tilgangen på kreditt for norske bedrifter god. OECD (2013f) refererer til en undersøkelse som rangerer Norge på en tredjeplass blant 144 land. Dersom staten gir støtte til bedrifter med lav forventet avkastning binder det opp samfunnets ressurser i lite produktiv virksomhet. I flere ordninger gir staten også risikoavlastning til private investorer. Dette gjelder bl.a. såkornfond. Dersom de private investeringene utløses av statens risikoavlastning innebærer det at staten i verste fall bidrar til at også privat kapital blir rettet mot ulønnsomme investeringer. Eksportfinansiering innebærer en subsidiering av visse typer eksport, særlig produksjon av skip og petroleumsinstallasjoner. Det begrunnes med at andre land har tilsvarende ordninger. Denne formen for subsidier vrir næringssammensetningen i retning av de næringene som subsidieres, og kan i verste fall motvirke innovasjon og omstilling i økonomien.
 
-200
+Forskning og utvikling gis støtte gjennom ordninger som Skattefunn og gjennom Innovasjon Norge og Norges forskningsråd. Kunnskap fra forskningsresultater er et offentlig gode, i betydningen at nytten ikke begrenses til dem som betaler for forskningen og hvor en aktørs bruk av kunnskapen ikke går ut over andre aktørers bruk. Det kan gi en for lav forskings- og utviklingsinnsats blant privat aktører. Dette er et eksempel på markedssvikt. Kommersialisering av forskningsresultater eller utvikling av teknologi som er spesifikk for en bedrift, gir imidlertid i hovedsak gevinster til bedriftene selv. I slike tilfeller er det ikke behov for særskilt støtte fra staten. Patentsystemet er også et virkemiddel som skal sørge for at gevinsten fra innovasjon internaliseres av bedriftene og som dermed reduserer behovet for offentlig støtte til FoU. Generelt kan det sies at desto nærmere FoU’en er rettet mot et kommersielt produkt, og i desto større grad gevinstene fra FoU’en tilfaller en enkeltbedrift, desto mindre grunn er det til å gi statlig støtte.
 
-200
+*Differensiert arbeidsgiveravgift*
 
-180
+Arbeidsgiveravgiften betales av arbeidsgiver som en andel av arbeidstakers lønn. Differensiert arbeidsgiveravgift innebærer at satsene varierer etter hvor virksomheten er lokalisert. Satsene er lavere i distriktene enn i sentrale strøk. Landet er delt inn i sju ulike arbeidsgiveravgiftssoner (sone 1, 1a, 2, 3, 4, 4a og 5). Satsene varierer fra 14,1 pst. i sentrale strøk (sone 1) til 0 pst. i Finnmark og Nord-Troms (sone 5).
 
-180
+Den differensierte arbeidsgiveravgiften er det mest omfattende distriktspolitiske virkemiddelet i Norge. I 2013 var det beregnet en avgiftslettelse på om lag 13 mrd. kroner for hele ordningen (sone 1a-5). Dette beløpet omfatter også støtte til offentlig forvaltning.
 
-160
+Differensiert arbeidsgiveravgift virker ved at den reduserer kostnaden ved å ansette personer i distriktene direkte. Ordningen er forutsigbar fordi den er automatisk tilgjengelig for alle bedrifter i distriktene, med unntak av visse sektorer. Differensiert arbeidsgiveravgift virker ved å favorisere bruk av arbeidskraft framfor andre innsatsfaktorer som f.eks. maskiner og transporttjenester, og ved å favorisere bruk av arbeidskraft i distriktene framfor i sentrale strøk. I den grad avgiftslettelsen ikke i sin helhet tilfaller bedriften, men veltes over i høyere lønn, kan subsidien fungere som en direkte bosettingsstøtte (høyere livsinntekt ved å arbeide og bo i distriktene).
 
-160
+Ordningen med differensiert arbeidsgiveravgift fører til at ressurser blir kanalisert til regioner med en lavere avkastning før skatt. Det innebærer at ordningen bidrar til å redusere den samlede produktiviteten i Norge, men den øker konkurransekraften til de bedriftene som nyter godt av ordningen. Kostnaden med å avvikle ordningen er at færre mennesker vil være bosatt i distriktene.
 
-140
+1.  **Landbruk og næringsmiddelindustri**
 
-140
+Tabell 13.1 gir en oversikt over samlet støtte fordelt på næringer, men tabellen fanger ikke opp skjermingsstøtte til næringsmiddelindustri og dagligvarehandel som følge av importvernet for landbruksprodukter. På 1990-tallet beregnet Statistisk sentralbyrå såkalte effektive støtterater for konkurranseutsatte næringer i Norge (Fæhn m.fl. 2001). Beregningene fanget opp virkningen av en rekke offentlige tiltak utover direkte budsjettstøtte på primærfaktoravlønningen i næringene. Også målt på denne måten utgjorde støtten til landbrukssektoren en betydelig andel av den samlede næringsstøtten (om lag 2/3 av i alt 37 mrd. kroner i 1998). Beregningene viste dessuten at ikke bare jordbruket, men også den landbruksbaserte næringsmiddelindustrien mottok betydelig støtte i form av skjerming fra importkonkurranse. Støtten til næringsmiddelindustrien ble den gangen anslått til om lag 1/3 av støttenivået til primærnæringene.
 
-120
+Ut over den tradisjonelle landbrukspolitikken spiller landbrukspolitiske hensyn en rolle som kan medføre vesentlige kostnader også på andre politikkområder:
 
-120
+- Klima- og miljøpolitikken. Jordbrukets eksterne kostnader i form av avrenning og klimagassutslipp er i stor grad unntatt fra sanksjoner i form av avgifter eller kvoter. Utslipp fra jordbruket representer 8,5 pst. av Norges samlede klimagassutslipp.[^98] Andelen er vel 12 pst. dersom utslipp fra jord regnes med (Grønlund og Harstad, 2014).
 
-100
+- Et restriktivt jordvern, uten klare regler for avveining av nytte og kostnader, kan medføre betydelig effektivitetstap i samferdselsprosjekter og ved arealdisponering i byområder.
 
-100
+- Lav momssats på matvarer. Da merverdiavgiften på matvarer ble redusert i 2001, var en del av begrunnelsen at det skulle bidra til redusert grensehandel og økt avsetningsgrunnlag for norskproduserte matvarer. Avgiftslettelsen ble introdusert på et tidspunkt med betydelig overproduksjon i jordbruket. I 2014 er den reduserte satsen for næringsmidler 15 pst., mens alminnelig sats i merverdiavgiften er 25 pst. Skatteutgiften ved redusert sats for matvarer og alkoholfrie drikkevarer anslås til om lag 14 mrd. kroner i 2014, dvs. om lag samme beløp som budsjettstøtten til jordbruket. I et frikonkurransemarked virker redusert momssats på samme måte som en produksjonssubsidie. Overveltningen i produsentpriser og omsetningsvolumer er ikke kjent,[^99] men virkningen for jordbruket fanges opp f.eks. i OECDs støtteberegninger.
 
-80
-1995
+- Norges restriktive handelspolitikk på landbruksområdet kan skade andre handelspolitiske interesser. Ikke minst gjelder dette fiskerisektoren der mange land forsvarer en proteksjonistisk politikk med de samme hensyn som Norge legger vekt på i sin landbrukspolitikk.
 
-80
-2000
+Nominelle støttebeløp sier i utgangspunktet lite om støttens virkninger på ressursallokeringen og effektiviteten i økonomien. Gaasland (2009) har ved hjelp av en generell likevektsmodell for norsk økonomi beregnet det samlede økonomiske velferdstapet som følge av landbruksstøtten og handelshindringer for norsk sjømateksport til mellom 1,2 og 2,7 pst. av BNP i 2004, tilsvarende mellom 21 og 47 mrd. kroner dette året.[^100] Det alt vesentlige av tapet skyldes landbrukspolitikken som gir opphav til ressursinnsats med liten eller ingen avkastning, tilskudd finansiert ved vridende skatter og tapt konsumentvelferd som følge av høye matpriser. Velferdstap som følge av et begrenset vareutvalg kommer på toppen av dette. I Perspektivmeldingen (2013) er det anslått at jordbruket genererte en negativ grunnrente på om lag 8000 kroner per innbygger i 2010. Det tilsvarer om lag 40 mrd. kroner.
 
-2005
+I tillegg til de økonomiske virkemidlene (tilskuddsordninger, importvernet og skatte- og avgiftsordninger) omfatter landbrukspolitikken en rekke juridiske virkemidler som påvirker næringsstruktur, eierforhold og konkurranse. Sektorlovgivningen på landbruksområdet består av omsetningsloven, konsesjonsloven, husdyrkonsesjonsloven, odelsloven og jordloven.[^101] I tillegg har samvirkeloven og primærnæringsunntaket i konkurranseloven konsekvenser for konkurransen i matvaremarkedet. Primærnæringsunntaket i konkurranseloven er en forutsetning for omsetningsloven og markedsordningene som gir samvirkeorganisasjonene Tine, Nortura og Felleskjøpet myndighet og midler til å regulere prisdannelsen/markedsbalansen i førstehåndsomsetningen av melk, kjøtt og korn. Markedsordningene forutsetter at markedsregulatorene har evne til å utøve markedsmakt i de aktuelle markedene. Trolig kan liberalisering av sektorlovgivningen på landbruksområdet i seg selv innebære vesentlige samfunnsøkonomiske gevinster, men dette er ikke vurdert nærmere her.
 
-2010
+1.  **Utviklingstrekk**
 
-2014
+*Sysselsetting, produksjon og produktivitet*
 
-Figur 11.4 Boligpriser i Norge1 og enkelte andre
-land, i realverdi. Indeks 1. kvartal 1995 = 100.
-1. kv.1995 – 4. kv.2013. Sesongjusterte tall
-1
+I 2012 var det 44 800 jordbruksbedrifter i Norge (Budsjettnemnda for jordbruket, 2014). Det samlede arbeidsforbruket er anslått til 49 200 årsverk, tilsvarende knapt 2 pst. av den samlede sysselsettingen i landet. I perioden 2000 – 2012 ble antall jordbruksbedrifter redusert med i gjennomsnitt 3,5 pst. per år, mens antall årsverk ble redusert med knapt 4 pst. per år. I løpet av de siste 50 årene har antall årsverk i jordbruket blitt redusert med nesten 80 pst., mens produksjonen har økt med nesten 70 pst., jf. figur 13.1. Produksjonen per foretak var i 2010 om lag 8 ganger høyere enn i 1961. Antall årsverk per foretak er likevel lavere i dag enn for 50 år siden. Produksjonsveksten har de senere årene avtatt. Flere dårlige avlingsår i kornproduksjonen er blant årsakene til dette.
 
-For Norge er 2. kvartal 2014 inkludert.
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
+**\[:figur:figX-X.jpg\]**
 
-Samtidig er det er store forskjeller i effektivitet
-innad i bygge- og anleggsnæringen. I et prosjekt
-gjennomført i perioden 2001–2006 undersøkte
-SINTEF 122 forholdsvis like boligblokkprosjekter,
-og utviklet en metode for sammenligning av prosjektene. De mest effektive prosjektene var dobbelt så effektive som prosjektene med lavest
-effektivitet. I gjennomsnitt hadde prosjektene en
-effektivitet på 79 pst. av det beste prosjektet. Det
-indikerer at potensialet for mer effektiv produksjon kan være betydelig.
+1.  Produksjon og sysselsetting i jordbruket. 1961 – 2010. Volumindekser 1961 = 100
 
-11.2.2 Mulige årsaker til effektivitetsutfordringer
-Lav innovasjonsgrad kan henge sammen med
-strukturelle forhold som gjør innovasjon og kunnskapsspredning vanskelig, jf. Ørstavik m.fl.
-(2003). Produksjonen består av kompliserte prosesser, hvor et stort antall ulike aktører må spille
-sammen. Det er mye kompetanse i næringen,
-men aktørene har svært ulik kompetanse. Det kan
-være utfordrende å få oversikt over problemer i
-gråsonene mellom ulike fagområder. I tillegg er
-det forskjeller fra ett prosjekt til et annet, og produksjonen må tilpasses den enkelte tomten og
-rammene for prosjektene.
-Bygge- og anleggsnæringen består av en overveiende andel små bedrifter. Over halvparten av
-bedriftene har en omsetning på mindre enn 10
-mill. kroner, jf. Goldeng og Bygballe (2013). Samtidig har næringen også en betydelig andel mellomstore bedrifter, og noen store bedrifter med
-mer enn500 mill. kroner i omsetning. Store bedrifter bruker mer ressurser på forskning og utvikling, og kostnadsbesparelsen ved standardisering
-er større. Standardiserte prosesser og prefabrikerte materialer ser ut til å være mer utbredt i en
-del andre land hvor det er flere store aktører,
-ifølge McKinsey (2010). Små bedrifter kan være
-fleksible, og bidra til utvikling av nye arbeidsformer. Imidlertid kan det være krevende for små,
-spesialiserte bedrifter å bidra til effektiv samhandling og innovasjon i kompliserte prosjekter.
-Bygge- og anleggsnæringen er en konjunkturutsatt næring, hvor det har vært store svingninger i aktiviteten. Dette har blitt framholdt som et
-hinder for næringens evne til å skape kumulative
-læringsprosesser over tid og på tvers av organisasjoner, jf. Ørstavik m.fl. (2013). I nedgangstider
-forsvinner kompetansen, mens ufaglært arbeidskraft og organisasjoner uten erfaring får store og
-krevende oppgaver i oppgangstider. Er etterspørselspresset for sterkt kan det bety at insentivene
-til kvalitetsforbedringer og langsiktig innovasjon
+Budsjettnemnda for jordbruket og Statistisk sentralbyrå.
 
-[Side 201]
+Figur 13.2 viser at kraftfôrkrevende husdyrproduksjon (fjørfe, egg, gris) har økt til dels betydelig siden 2005, mens melkeproduksjonen har vært konstant (innenfor en tilnærmet konstant totalkvote) og annen produksjon er redusert.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+**\[:figur:figX-X.jpg\]**
 
-201
+1.  Endring i produksjonsvolum i jordbruket. 2005 – 2014. Prosent
 
-Kapittel 11
+Budsjettnemnda for jordbruket.
 
-Boks 11.1 Produktivitetsmåling for bygge- og anleggsnæringen
-Ifølge Nasjonalregnskapet har produktivitetsutviklingen vært svært dårlig i bygge- og anleggsnæringen
-de siste 15–20 årene. Fra 1995 til 2005 falt produktiviteten, men den har tatt seg noe opp de siste årene. En
-slik utvikling virker lite rimelig, og måleproblemer
-kan her gjøre at en ikke får skilt ordentlig mellom
-kvantums- og prisutvikling. Videre omfatter beregningene av timeverk kun timeverk til ansatte og selvstendig næringsdrivende. Timeverk utført av innleid
-arbeidskraft inngår ikke, men føres som produktinnsats, og ikke lønnskostnader. Anslag på svart arbeid
-og ikke-betalt overtid er også mulige kilder til feilberegninger. Bygge- og anleggsnæringen er trolig
-den sektoren med høyest andel svart arbeid. Anslag
-fra Statistisk sentralbyrås undersøkelser fra 1998 og
-2002 tyder på at opp mot 40 pst. av totalt antall svarte
-arbeidstimer i økonomien er i bygge- og anleggsnæringen, jf. Andersen m.fl. (2014) og Pedersen (2003).
-Språkproblemer og manglende kompetanse om
-norske regler og byggemetoder kan bety at produktiviteten synker med økt arbeidsinnvandring, selv
-om det kan øke bedriftenes lønnsomhet og redusere kostnadene i produksjonen.
-Bygge- og anleggsnæringen er i Statistisk sentralbyrås produktivitetsmålinger basert på norsk
-Standard for næringsgruppering (SN 2007). SN
-2007 bygger på EUs næringsstandard NACE Rev. 2
-og FNs næringsstandard ISIC Rev. 3. I denne inngår:
-– utvikling av byggeprosjekter
-– oppføring av bygninger
-– anleggsvirksomhet
-– annen spesialisert bygge- og anleggsvirksomhet
-(f.eks. riving, grunnarbeid, ferdiggjøring av bygninger)
+I tiårsperioden 2003 – 2013 økte arbeidsproduktiviteten med 4,6 pst. per år i gjennomsnitt, mens kapitalproduktiviteten økte med 0,6 pst., jf. figur 13.3. Fra 2009 har imidlertid produktivitetsveksten avtatt målt ved alle produktivitetsmål. Det framgår for øvrig at TFP-veksten er langt lavere enn veksten i arbeidsproduktivitet i norsk jordbruk. Dette skyldes at økt arbeidsproduktivitet bl.a. kan forklares med økt kapitalinnsats og substitusjon. TFP-vekst måler produktivitetsvekst som ikke skyldes økt arbeids- eller kapitalinnsats.
 
-Næringsgruppen oppføring av bygninger har størst
-omsetning, jf. figur 11.5.
-Bygge- og anleggsnæringen inngår i en verdikjede med bl.a. eiendomsformidling og eiendomsutvikling, omtalt som BAE-næringen. Også
-andre næringer inngår i en verdikjede med byggeog anleggsnæringen, særlig produksjon av prefabrikkerte bygningselementer. Det har vært en kraftig økning i modul- og elementimport til norske
-byggeprosjekter, fra 1,4 mrd. kroner i 2002 til mer
-enn 4 mrd. kroner i 2012, ifølge Prognosesenteret
-(2014). En mulig årsak til svak målt produktivitetsutvikling i bygge- og anleggsnæringen er at større
-deler av produksjonen og produktivitetsutviklingen
-skjer gjennom prefabrikasjon, og at denne produktivitetsutviklingen ikke måles for bygge- og
-anleggsnæringen (Ingvaldsen og Edvardsen 2007).
-Den danske Produktivitetskommisionen (2013a)
-pekte på at aktiviteten i bygge- og anleggsbransjen
-de siste 20 årene har forskjøvet seg i retning av mindre anleggsvirksomhet og mer bygging og rehabilitering. Det kan også ha betydning for produktiviteten, ettersom produktiviteten i anleggsbransjen
-anses å være høyere enn for bygging og rehabilitering. Den danske kommisjonen mente at det prinsipielt sett bør skilles mellom bygging, rehabilitering
-og anlegg, og foreslo at Danmarks Statistik skulle
-samarbeide med representanter for bygge- og
-anleggsbransjen for å utvikle et bedre statistikkgrunnlag. Slike sammensetningseffekter ville være
-interessante å studere også for Norge.
+**\[:figur:figX-X.jpg\]**
 
-Omsetning i bygge- og anleggsvirksomheten
-100 000
+1.  Produktivitetsutvikling i jordbruket 2003 – 2013. Indeks 2003 = 100
 
-Oppføring av bygninger
+Budsjettnemnda for jordbruket.
 
-90 000
-80 000
-70 000
+Figur 13.4 sammenligner produktivitetsutviklingen i perioden 1991 – 2010 (målt ved TFP) i utvalgte land. Figuren viser at TFP-veksten i norsk jordbruk har vært relativt moderat sammenlignet med utviklingen i mange andre industrialiserte land.
 
-Bygging av veier og jernbaner
-Bygging av vann- og kloakkanlegg, og anlegg for
-elektrisitet og telekommunikasjon
+**\[:figur:figX-X.jpg\]**
 
-60 000
-Bygging av andre anlegg
-50 000
-40 000
+1.  Utvikling i total faktorproduktivitet i jordbruket i utvalgte land. Gjennomsnittlig årlig endring 1991 – 2010. Prosent
 
-Riving og grunnarbeid
+United States Department of Agriculture.
 
-30 000
+Nedgangen i sysselsettingen innebærer at grunnlaget for rent distriktspolitiske hensyn i landbrukspolitikken har endret seg. Bare i løpet av perioden 2000 – 2012 ble antall kommuner der sysselsetting i jordbruk, skogbruk og fiske utgjør mer enn 20 pst. av total sysselsetting, redusert fra 41 til 10 (Statistisk sentralbyrå 2014). Til sammen var 1 250 personer sysselsatt i primærnæringene i disse kommunene i 2012. Når det tas hensyn til at flere av kommunene først og fremst er fiskerikommuner, er det trolig mindre enn 1 000 personer som er sysselsatt i jordbruket i kommuner der jordbruket fremdeles er en dominerende yrkesvei og inntektskilde basert på definisjon ovenfor.
 
-Elektrisk installasjonsarbeid, VVS-arbeid og annet
-installasjonsarbeid
-
-20 000
-
-Ferdiggjøring av bygninger
-10 000
-0
-
-Annen spesialisert bygge- og anleggsvirksomhet
-
-Figur 11.5 Omsetning i bygge- og anleggsvirksomheten. T.o.m. 4. termin 2014. Mill. kroner
-Kilde: Statistisk sentralbyrå.
-
-[Side 202]
-
-202
-
-NOU 2015: 1
-
-Kapittel 11
-
-Produktivitet – grunnlag for vekst og velferd
-
-Relativ utvikling i timeverk etter utdanningsnivå
-pst.
-100
-90
-80
-
-Lang høyere utdanning
-
-70
-
-Kort høyere utdanning
-
-60
-
-VGO yrkesfag
-
-50
-VGO studiespesialisering
-40
-Grunnskole eller ukjent utdanning
-
-30
-20
-10
-0
-1972
-
-1977
-
-1982
-
-1987
-
-1992
-
-1997
-
-2002
-
-2007 2010
-
-Figur 11.6 Relativ utvikling i timeverk etter utdanningsnivå i byggehøringen
-Kilde: Statistisk sentralbyrå.
-
-svekkes. De siste 15–20 årene har det vært sterkt
-etterspørselspress i næringen.
-Bygge- og anleggsnæringen er dessuten en
-arbeidsintensiv næring, noe som kan gjøre at innovasjonspotensialet er lavere. Det har også vært en
-vekst i antall ufaglærte i byggenæringen siden
-1990-tallet, mens næringen i tiden før 1990 var preget av økende utdanningsnivå. Generelt sett har
-utdanningsnivået i byggenæringen stått stille de
-siste tiårene, jf. figur 11.6. I samme periode har
-kompleksiteten økt i mange byggeprosjekter.
-Aktører i næringen har pekt på lave marginer
-og ressursmangel som årsaker til lav innovasjonsgrad, og etterlyst mer offentlige midler. Samtidig
-er det pekt på at innovasjon og utvikling ikke skjer
-i de store forskningsprogrammene, men gjennom
-de enkelte byggeprosjektene og den daglige praksisen (Ingvaldsen og Edvardsen 2007).
-Også i andre land har byggenæringen utfordringer med effektivitet og byggfeil. I Storbritannia ble det på 1990-tallet gjennomført to offentlige
-utredninger som gjennomgikk næringens strukturelle utfordringer (Department of Trade and
-Industry, 1998 og Latham, Sir M, 1994). Dette
-bidro til tiltak for bedre byggeprosesser.
-For å bidra til en mer kunnskapsbasert byggenæring og økt kompetanse ble Bygg 21, et samarbeidsprogram mellom næringen og myndighetene, etablert i 2013. Programmet skal bidra til økt
-produktivitet og innovasjonstakt, samt færre
-byggfeil. Programmet har lagt fram tre nasjonale
-strategier for byggenæringen innenfor FoU og
-
-innovasjon, utdanning og kompetanseutvikling,
-og formidling av kunnskap og erfaringer. I strategien legges det til grunn at byggekostnadene
-potensielt kan reduseres med 20 pst. Langlo m.fl.
-(2014) har gjennomgått metoder for måling av
-produktivitet og prestasjoner i byggenæringen.
-De mener at dagens målemetoder i liten grad
-fremmer læring, og anbefaler at det utvikles et
-systematisk rammeverk for prestasjonsmåling.
-
-11.2.3 Konkurranse i byggenæringen
-Historisk har bygge- og anleggsnæringen vært
-lite utsatt for internasjonal konkurranse, ettersom
-produksjonen foregår innenlands. Med et felles
-indre marked i Europa har den internasjonale
-konkurransen økt, gjennom arbeidsinnvandring
-og utenlandske firmaer. Andelen utførende byggeog anleggsfirmaer hvor største eier er utenlandsk
-økte fra under 1 pst. i 2000 til 3 pst. i 2011, jf. Goldeng og Bygballe (2013). Dette omfatter arbeidsinnvandrere som organiserer seg i små firmaer. I
-2009 var 26 pst. av bedriftslederne i byggenæringen helt enig i at EU-utvidelsen har ført til økt
-konkurranse fra bedrifter fra nye EU-land, ifølge
-Andersen (2014). I 2013 var 51 pst. helt enig i
-dette.
-Lav innovasjonsgrad og lite effektive produksjonsmetoder kan være en indikasjon på at det er
-svak konkurranse i byggmarkedet, på tross av
-økningen i internasjonale aktører. Samtidig kan
-mange små bedrifter indikere at det er mulig for
-
-[Side 203]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-nye, små bedrifter å etablere seg i bransjen, og at
-konkurransevilkårene er gode. Trolig er det forskjeller i konkurransevilkårene mellom ulike deler
-av næringen. Mange underleverandører, som
-snekker-, rørlegger- og elektrikerbedrifter, er ofte
-små. Dette er bransjer hvor opplæring og kompetansenivå kan utgjøre primære etableringsterskler.
-I andre deler av næringen er det større aktører,
-innen bl.a. eiendoms- og boligutvikling i de store
-byene. Undersøkelser fra Trondheim og Oslo i
-2008 og 2009 tyder på at noen utviklere dominerer
-bildet, men at aktiviteten også er betydelig blant
-mindre utbyggere (Nordahl 2011). For eiendomsog boligutviklere kan etableringstersklene være
-større, da det krever investeringer i tomter og binding av kapital ved reguleringsprosessene. Konkurransetilsynet undersøker markedet for boligutvikling for å vurdere om det er forhold ved myndighetsregulering eller markedet som hemmer
-konkurransen og favoriserer store aktører.
-Andre forhold kan også være konkurransehemmende. Svart arbeid er trolig framtredende i
-deler av næringen. Ifølge Arbeidstilsynet (2013)
-skaper samtidig det høye aktivitetsnivået i byggenæringen og bruk av mange utenlandske
-arbeidstakere og virksomheter, høy risiko for
-ulovlige lønns- og arbeidsbetingelser. Arbeidstilsynets erfaring fra tilsyn er at ulovlige lønns- og
-arbeidsbetingelser oftest forekommer hos utenlandske virksomheter som utfører oppdrag
-nederst i en leverandørkjede. Én av tre utenlandske arbeidstakere oppgir i en undersøkelse gjennomført av Fafo (Andersen 2014) at de tjener mindre enn den allmenngjorte minstesatsen for
-ufaglærte. Svart arbeid og ulovlige lønns- og
-arbeidsvilkår kan skape vanskelige konkurranseforhold for seriøse aktører. Konkurransen og innovasjonen kan også hemmes av forhold på etterspørselssiden. Etterspørselssiden i byggmarkedet
-preges av mange private aktører som kun er i
-dette markedet én eller noen få ganger i livet.
-Byggmarkedet kan framstå som lite oversiktig for
-kjøperne, og mange kjøpere har begrenset kompetanse om produksjon av bygg. Det kan også
-være vanskelig for etterspørselssiden å avdekke
-dårlig kvalitet i byggene eller ulovlige arbeidsforhold.
-Regjeringen har i januar 2015 lagt fram en strategi mot arbeidslivskriminalitet. Strategien skal
-styrke innsatsen mot useriøse aktører i arbeidslivet, herunder byggenæringen. Dette gjelder bl.a.
-bestemmelser for å regulere antall underleverandører i offentlige anskaffelser, forbedre ordningen
-med ID-kort og videreutvikle ordningen med sen-
-
-203
-
-Kapittel 11
-
-tral godkjenning av foretak i bygge- og
-anleggsnæringen.
-Flere andre land har undersøkt konkurransesituasjonen i byggenæringen på bakgrunn av
-høye boligpriser og antatt lav boligbygging. Konkurrensverket (2013) i Sverige konkluderte bl. a.
-med at små entreprenører har vanskeligere for å
-klare kompliserte og lange plan- og byggesaksprosesser, og at lange prosesser hemmer
-investeringer. Office of Fair Trading (2008) i Storbritannia konkluderte i 2008 med at de i liten grad
-fant bevis på konkurranseproblemer ved bygging
-av nye boliger. Det pekes imidlertid på at huskjøpere opplever betydelige problemer med byggfeil,
-og at mangel på informasjon hos boligkjøpere kan
-være en årsak til at ikke bedre bygg utkonkurrerer dårligere bygg.
-
-11.3 Regelverk og konsekvensvurderinger
-11.3.1 Oversikt over relevant regelverk
-Tabell 11.1 gir en oversikt over sentrale lover og
-forskrifter som påvirker byggenæringen. I tillegg
-påvirkes næringen av skatte- og avgiftssystemet.
-Flere EU-direktiver legger også rammer for norsk
-regelverk, herunder byggevaredirektivet, bygningsenergidirektivet og tjenestedirektivet. Utvidelsen av EU i 2004 og EØS-områdets regler for
-fri bevegelse av kapital, arbeid og tjenester har
-hatt særlig stor betydning for byggebransjen.
-
-11.3.2 Noen overordnede problemstillinger
-Kostnader og nytte fordelt på ulike aktører
-Reguleringer kan innebære økte kostnader for
-byggenæringen og boligkjøpere selv om de samlet sett kan være samfunnsøkonomisk lønnsomme. I teorien vil økt kvalitet som representerer en økt nytte for kjøpere, føre til høyere betalingsvillighet. I slike tilfeller vil salgsinntektene
-også kunne økes. I praksis er ikke dette alltid tilfelle, i hvert fall ikke på kort sikt. Boligkjøperes
-betalingsvillighet for en del av kvalitetene som
-reguleres av teknisk forskrift er trolig liten. Det
-betyr ikke nødvendigvis at disse kvalitetene er
-uviktige for kjøper, men at de stoler på at det er
-ivaretatt av megler, utbygger og regelverk, jf. Barlindhaug (2012). Da må utbygger i første omgang
-bære kostnadene, og det kan føre til at færre prosjekter blir realisert.
-
-[Side 204]
-
-204
-
-Kapittel 11
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Omstillingskostnader og kompetansebehov
-Nye krav kan utløse behov for kompetanseheving
-og nye arbeidsmetoder i næringen. For eksempel
-har nye krav til energieffektivitet utløst behov for
-økt kompetanse blant håndverkere, entreprenører, rådgivende arkitekter og ingeniører, og innen
-byggevare- og modulproduksjon. Nye krav til tilgjengelighet og universell utforming har utløst
-behov for særskilt kompetanseheving i planleggingsfasen. Representanter for næringen har bl.a.
-uttalt at det var utfordrende at endringene i byggteknisk forskrift og standard for elektroinstallasjoner kom samtidig, jf. Kvinge (2012).
-
-Krav til kompetanse for å utføre byggearbeider må avveie hensynene til sikkerhet og kvalitet i
-bygg mot hensynet til nasjonal og internasjonal
-konkurranse. Det er i 2014 gjort endringer i regelverket for godkjenning av foretak og kvalifikasjonskrav, jf. omtalen nedenfor av saksbehandlingsregler i plan- og bygningsloven. Gjennom
-endringene er hensynet til like konkurransevilkår
-for foretak innenfor det europeiske, felles markedet tillagt vekt. Endringene har utgangspunkt i en
-sak reist av ESA, og skal sørge for at reglene ligger innenfor tjenestedirektivet. I tillegg til kvalifikasjonskrav vil både norske og utenlandske firmaer måtte kjenne til tekniske krav til bygg mv.
-
-Tabell 11.1 Oversikt over nasjonale regelverk som påvirker byggebransjen (ikke uttømmende)
-Hva
-
-Innhold
-
-Hvem
-
-Plan- og bygningsloven med forskrifter og veiledning
-
-Regulerer plan- og byggesaksprosess og byggtekniske krav
-
-KMD/Direktoratet for byggkvalitet
-
-Kulturminneloven
-
-Regulerer bl.a. fredede bygg
-
-MD/Riksantikvaren
-
-Energilovgivningen
-
-Har en egen forskrift som krever OED/NVE
-energimerking ved omsetning og
-utleie av bygg
-
-Brann- og eksplosjonsvernloven
-
-Inneholder bl.a. krav om forebyg- JD/Direktoratet for sikkerhet og
-gende sikringstiltak og vedlike- beredskap
-hold
-
-El-tilsynsloven
-
-Tar for seg elektriske anlegg og JD/ Direktoratet for sikkerhet og
-utstyr, el.trygghet, kvalifikasjons- beredskap
-krav til virksomheter og personell
-
-Helselovgivningen
-
-Gir bl.a. retningslinjer om inneklima, støy og radon
-
-HOD/Helsedirektoratet
-
-Arbeidsmiljølovgivningen
-
-Stiller krav til forhold på byggeplass og arbeidsplasser i bygg
-
-AD/Arbeidstilsynet
-
-Diskrimineringsloven
-
-Regulerer tilgjengelighet og uni- BLD/Likestillings- og diskrimineversell utforming i bygg
-ringsombudet
-
-Gir forbrukervern ved kjøp av
-Forbrukerlovgivningen
-bolig og håndverkertjenester
-(bustadoppføringslova, eiendomsmeglingsloven, avhendingsloven mv.)
-
-JD/BLD/Forbrukerrådet
-
-Kontrakts- og entrepriselovgivRegulerer privatrettslige forhold JD/FAD/NHD
-ningen (offentlig anskaffelseslov, mellom parter i byggeprosjekt
-avtalelov, kjøpslov mv.)
-Offentlige høringsinstanser i for- Retningslinjer for hvilke offentbindelse med planer og byggelige instanser som må høres i
-saker
-plan- og byggesaker
-
-Inntil 14 offentlige myndigheter
-
-Miljølovgivningen
-
-MD/Klima- og forurensingsdirektoratet/ Direktoratet for
-naturmangfold m. fl.
-
-Kilde: Meld. St. 28 (2011 – 2012).
-
-En rekke lover som setter miljøkrav ved utbygging
-
-[Side 205]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-for å kunne oppføre bygninger i tråd med regelverket.
-Standardisering, innovasjon og teknologinøytralitet
-Standardisering av produksjonen kan være et virkemiddel for økt effektivitet og lavere kostnader.
-Samtidig kan krav som fremmer standardisering,
-gi svakere insentiver til innovasjon. Byggteknisk
-forskrift består dels av minstekrav og dels av funksjonskrav. Minstekrav kan styre utviklingen i en
-samfunnsmessig ønsket retning, men kan svekke
-insentivene til å prøve ut andre løsninger. Ved
-funksjonskrav står utbyggere fritt i å oppfylle kravene på en rimeligst mulig måte, gitt at det kan
-dokumenteres at kravene er oppfylt. Funksjonskrav skal i større grad kunne bidra til innovasjon i
-byggenæringen, og i større grad være teknologinøytrale. Samtidig øker funksjonskrav behovet
-for dokumentasjon, noe som kan være en ulempe
-for mindre aktører.
-Tomtemarked og areal- og transportplanlegging
-Begrenset tilgang på tomter vil kunne hemme
-konkurransen og øke kostnader og priser. Mange
-kommuner har trolig nok regulerte tomter, jf. Barlindhaug (2002). Tomt er imidlertid et heterogent
-gode, og det er store forskjeller på hvor attraktive
-tomter er for utbygging og salg. Antall regulerte
-tomter er derfor bare delvis en indikator på tomtetilgangen. Andre kommuner kan ha ønske om å
-begrense omfanget av regulerte tomter av hensyn
-til kommunens veksttakt. Manglende kollektivtransport eller vegkapasitet kan også være årsaker til at tomter ikke er byggeklare eller at kommunene ikke regulerer til boligbygging. Samferdselsprosjekter i pressområder og områder egnet
-for boligbygging vil således kunne bidra til økt
-tomtetilbud og dempe etterspørselspresset i sentrale strøk.
-Større kommuner, særlig i store byområder,
-vil kunne medvirke til at kommunene tar et mer
-helhetlig ansvar for regionens samlede behov for
-tomter og boliger. Mer samarbeid på tvers av
-kommunegrensene vil også kunne ha slike effekter. Kommunal- og moderniseringsdepartementet har utarbeidet nye statlige planretningslinjer
-for bolig-, areal- og transportplanlegging, hvor
-betydningen av å planlegge for tilstrekkelig boligbygging blir framhevet. Innsigelser og medvirkningsprosesser kan også ha betydning for omfanget og plasseringen av regulerte boligtomter. Bindinger på arealbruken, f.eks. som følge av jord-
-
-205
-
-Kapittel 11
-
-vern, kan også begrense arealdisponeringen i sentrale strøk.
-Samtidig kan også markedet i seg selv bidra til
-lavt tomtetilbud. Med stigende priser og stor
-etterspørsel vil grunneiere kunne vurdere det
-som lønnsomt å utsette salget. Dette er beskrevet
-i internasjonal litteratur som «hold-out»-strategier,
-jf. Nordahl (2012). Attraktive tomter i sentrale
-strøk kan da bli liggende uutviklet. Mange tomter
-gir også inntekter uten videre utbygging, for
-eksempel som parkeringsplasser, lager eller
-industri. Det reduserer grunneiers insentiver til å
-bygge ut eller selge.
-Større utbyggere kan finne det ønskelig og
-lønnsomt å binde opp ressurser i tomtereserver,
-for å sikre jevn utbygging. Undersøkelser tyder på
-at utbyggernes tomtereserver i Oslo-området har
-økt fra tilsvarende tre til fem års boligproduksjon
-til ti års produksjon, jf. Nordahl (2012). Økende
-bruk av tomtereserver kan være en indikasjon på
-at utbyggere opplever tomtetilbudet som begrenset. Tomtereserver hos boligutviklingsselskaper
-kan samtidig redusere tomtetilbudet for andre, og
-det kan gjøre terskelen for nye aktører høyere.
-Reservene kan også benyttes til å porsjonere ut
-boligbyggingen og holde prisene oppe. Utbredt
-bruk av tomtereserver omtales som en utfordring
-blant flere aktører i næringen, jf. Barlindhaug og
-Nordahl (2011). Noen kommuner har forsøkt å tilrettelegge for mindre utbyggere, gjennom avtaler
-og salg av kommunale tomter.
-Forslag til tiltak for forenklinger og reduserte krav
-En rekke aktører har spilt inn forslag til forenklinger av regelverket og reduserte krav til bygging
-av boliger. Etter et høringsmøte i Kommunal- og
-moderniseringsdepartementet 3. november 2011,
-ble det på initiativ fra boligprodusentene og Byggenæringens Landsforbund opprettet et utvalg
-med sentrale aktører i boligmarkedet som skulle
-foreslå tiltak for å oppnå økt boligbygging på kort
-og lang sikt. Utvalget foreslo bl.a. reduserte krav
-til tilgjengelighet og universell utforming, sammenhengende utvikling av infrastruktur og boligbygging, og begrensninger i bruken av innsigelser (Boligprodusentenes forening m.fl. 2011).
-Det er de seneste årene gjennomført flere tiltak i tråd med utvalgets forslag, herunder presisering av føringene for innsigelser, nye statlige planretningslinjer for bolig-, areal- og transportplanlegging, justerte krav til tilgjengelighet og administrativ samordning av ansvaret for plan- og bygningslovgivningen.
-
-[Side 206]
-
-206
-
-Kapittel 11
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-11.3.3 Nærmere om utvalgte reguleringer og
-regelverksendringer
-Plandelen av plan- og bygningsloven
-Totalt 83 pst. av landets ikke-vernede arealressurser forvaltes etter plan- og bygningsloven. Avveiinger mellom ulike hensyn som ikke allerede er
-avklart i kommuneplanen, må håndteres i reguleringssaken. Ordningen med kommuneplaner
-bidrar følgelig til mer forutberegnelighet i den
-etterfølgende reguleringsprosessen og korter ned
-saksbehandlingstiden for detaljreguleringen. Mellom 60 og 70 pst. av reguleringsplanene som kommunene vedtar har utgangspunkt i private planforslag. En uregulert tomt har som oftest liten verdi,
-men en ferdig regulert tomt kan ha betydelig
-verdi. Verdistigningen som følge av reguleringen
-representerer ofte flere hundre prosent av den
-opprinnelige tomteverdien.
-Byggenæringens kritikk av plansystemet gjelder spesielt mangel på byggeklare tomter og lang
-planleggingstid. I tillegg møter enkelte kommuner kritikk for å ha satt særlige krav i reguleringsplanen.
-Kommunene kan gjennom reguleringsplaner
-stille krav til boligers utforming som ikke er regulert i teknisk forskrift. Det kan stilles krav til lysforhold, for eksempel at boliger ikke kun kan ha
-lysinngang fra nord. Det kan også stilles krav til
-boligenes størrelse. Oslo kommune har for
-eksempel en begrensing på antall små leiligheter i
-indre by, for å gi en balansert befolkningssammensetning og gode bomiljøer. I 2013 ble normen
-endret, med mulighet for større innslag av små
-leiligheter.1
-Det er grunn til å anta at behandlingstiden for
-reguleringsplaner har økt gjennom de siste tiår.
-Høringsfristen er nå seks uker, mens den tidligere
-var fire. Det skyldes at EU har krav til seks uker
-høring for Konsekvensutredninger (KU), noe
-Norge er bundet av. En viktigere årsak til økt tidsbruk er trolig at det er blitt flere hensyn (interesser) som skal samordnes og avklares gjennom
-planleggingen, for eksempel miljøforhold (klima,
-forurensing, naturmangfold, kulturminner og kulturmiljø), folkehelse, kriminalitetsforebygging,
-samfunnssikkerhet, jordvern, landskapsvern,
-1
-
-Ifølge leilighetsnormen skal det bygges maks 35 pst. små
-leiligheter (35 -50 kvm) og minst 40 pst. leiligheter over 80
-kvm (20 pst. kan bygges med utleieenheter på inntil 20
-kvm). Reglene inneholder kriterier for når det kan avvikes
-fra normen. Tidligere leilighetsnorm tilsa at det skulle bygges maks 20 pst. små leiligheter (40 – 50 kvm), minst
-30 pst. middels leiligheter (50 – 80 kvm), og minst 50 pst.
-over 80 kvm.
-
-hensynet til barn og unge mv. Alt dette er vurderinger som kan kreve til dels omfattende utredninger. Kravene til, og mulighetene for, medvirkning
-fra publikum, berørte grunneiere og sektormyndigheter er blitt vesentlig større enn før, noe
-som også bidrar til økt behandlingstid. Medvirkningsbestemmelsene kom inn i loven fra 1985.
-Mer av utbyggingen skjer nå i tettbygde områder. Jo tettere bebygde områder, desto mer komplisert blir gjennomføringen av planleggingen.
-Videre varierer planleggingskompetansen mellom
-kommunene, noe som gjør at framdrift og kvalitet
-på planprosessen også varierer. Det brukes i dag
-også mye tid på å finne ut hvem som skal bekoste
-nødvendig infrastruktur for større utbygginger, jf.
-for eksempel Fornebu-utbyggingen.
-Fram til 1985 ble alle reguleringsplaner stadfestet i Miljøverndepartementet, noe som bidro til
-lang saksbehandlingstid. Kommuners egengodkjenning av reguleringsplaner, som ble innført
-med den nye loven i 1985, var et betydelig forenklingsgrep. Det ga raskere prosesser og mer nærhet til beslutningene. Samtidig med denne endringen ble det imidlertid innført en ordning med
-innsigelser som begrenser kommunenes myndighet. Denne ordningen skal sikre at nasjonale og
-vesentlige regionale interesser blir godt nok ivaretatt. Innsigelsesmyndighetenes rolle er å formidle
-nasjonale og regionale mål og retningslinjer gjennom faglige råd og merknader, og eventuelt
-fremme innsigelse. En innsigelse betyr at kommunens planvedtak ikke blir rettslig bindende, og at
-myndigheten til å treffe planvedtak overføres til
-Kommunal- og moderniseringsdepartementet.
-I en rapport bestilt av Kommunens Sentralforbund (Asplan Viak og Agenda 2012) ble det konkludert med at praktiseringen av innsigelsesinstituttet varierer fra å være god og konstruktiv til å
-være misbruk av systemet. En høy andel innsigelser hadde grunnlag i ikke-juridiske dokumenter
-som stortingsmeldinger, konvensjoner mv. Dette
-er dokumenter hvor det åpnes for stor grad av
-skjønnsvurderinger. Ifølge undersøkelsen er også
-mange innsigelser ikke dokumentert ut fra nasjonale eller vesentlig regionale hensyn. Nesten halvparten av innsigelsesmyndighetene oppga at de i
-stor eller noen grad bruker innsigelsesinstituttet
-til å komme i dialog med kommunene. 13 pst. av
-de spurte i administrasjonen i kommunene og
-40 pst. blant innsigelsesmyndighetene mente at
-innsigelsesmyndighetene avveier interesser og
-bidrar til helhetsløsninger. I de tilfeller der innsigelsesmyndighetene ikke bidrar til helhetsløsninger, kan kommunene måtte mekle mellom ulike
-sektorinteresser i utviklingen av planforslagene. I
-
-[Side 207]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-NIBR-rapport 2013:10 Innsigelser etter plan- og
-bygningsloven blir det framhevet at tidlig medvirkning i planprosessene og økt koordinering
-mellom regionale myndigheter er viktig for å få til
-gode planløsninger og redusere antall innsigelser.
-Kommunal- og moderniseringsdepartementet
-har i rundskriv H-2/14 videreført rundskriv fra
-2013 om retningslinjer for bruken av innsigelser. I
-tilhørende brev av 17.02.2014 er det presisert at
-innsigelser bare skal fremmes når dette er nødvendig for å ivareta nasjonale og viktige regionale
-interesser, og at hensynet til lokaldemokratiet
-skal vektlegges sterkere framover. I tillegg er det
-igangsatt et forsøk i seks fylker hvor fylkesmannen gis myndighet til å samordne, og om nødvendig avskjære, statlige innsigelser. Forsøksordningen utvides med seks nye fylker i 2015. Foreløpige erfaringer tyder på at ordningen og signalene
-som er gitt i innsigelsesrundskrivet, fører til færre
-innsigelser.
-Loven pålegger samordning i saker som involverer flere sektorer. For å kunne utnytte denne
-effekten best mulig er det viktig å avdekke konfliktområder mellom berørte parter og interessenter så tidlig som mulig i prosessen. Konflikter som
-ikke allerede er avklart i kommuneplanen, må
-håndteres i reguleringssaken. Jo lenger kommunen kommer i sin planlegging uten at konfliktene
-av avdekket og håndtert, jo større er faren for at
-konfliktene medfører innsigelser. Dersom flere
-konflikter løses gjennom overordnede planer, som
-kommuneplan, vil det kunne være tidsbesparende. Det er foreslått innført nye tidsfrister for å
-redusere tiden en sak ligger i ro uten behandling.
-Undersøkelser viser at private forslagsstillere bruker lang tid på å framskaffe nødvendig dokumentasjon og opplysninger, og at kvaliteten på de private planforslagene ofte er mangelfulle. Det øker
-også tidsbruken i planprosessene.
-Utbyggingsavtaler
-Utbyggingsavtaler er en avtaleform som ble lovregulert i 2005, som en del av plan- og bygningsloven. I en del tilfeller er utbygging hindret av
-manglende kommunal finansiering av teknisk
-infrastruktur som vei, vann og anløp. Da kan avtaler om finansieringsbidrag fra utbyggere framskynde byggeprosessen. Lovreglene stiller krav til
-prosess og setter genser for hva kommunen kan
-kreve av bidrag fra utbyggere, ved at bidragene
-må stå i rimelig forhold til utbyggingens art og
-omfang. Det er også forbud mot at avtalene kan
-omfatte bidrag til «sosial» infrastruktur, som barnehager, skoler og sykehjem. Utbyggingsavtaler
-
-207
-
-Kapittel 11
-
-kan delvis fungere som et alternativ til at kommunen krever refusjon fra utbygger for opparbeiding
-av vei, vann og avløp etter regler angitt i plan- og
-bygningsloven.
-Bruken av slike avtaler har vært økende, og de
-kan medføre betydelige ekstrakostnader for
-utbyggere. I en undersøkelse utført av NIBR
-uttalte en representant for byggebransjen at de
-største kostnadene for regulering har sammenheng med utbyggingsavtaler. Utbyggeren mente
-det ofte innebar bidrag på 100 000 kroner per
-bolig for å dekke infrastrukturkostnader, jf.
-Kvinge m. fl. (2012). Effektene for boligbyggingen
-avhenger av hvordan ordningen blir praktisert i
-kommunene. Utbyggingsavtaler kan føre til at
-kommuner aksepterer utbygging i områder hvor
-de ikke selv prioriterer finansiering av nødvendig
-infrastruktur. Det kan også føre til at prosjekter
-blir skrinlagt på grunn av kostnadspåslagene. I en
-forhandlingssituasjon hvor utbygger har sterkt
-ønske om å bygge ut, og dette er mindre presserende for kommunen, kan også reglene om forholdsmessighet bli satt under press. Det vil si at
-utbygger i teorien kan se seg tjent med å finansiere mer enn reglene tilsier, framfor å utsette
-utbygging.
-Utbygging i områder med ledig kapasitet i
-infrastrukturen vil kunne være god ressursforvaltning og samfunnsøkonomisk lønnsomt. Kommunene benytter ofte rekkefølge-bestemmelser for å
-styre hvor infrastruktur må på plass før det kan
-bygges. Kombinert med kommunenes investeringsbudsjetter legger disse bestemmelsene føringer for hvor utbygginger kan finne sted. Mange
-kommuner kombinerer også rekkefølgebestemmelsene med forhandlinger om utbyggingsavtaler. Utbyggerne får da mulighet til å bygge i områder hvor infrastrukturen ikke er tilstrekkelig, ved
-selv å bidra til finansieringen. Utbyggingsavtaler
-kan på denne måten føre til at utbyggerne internaliserer kostnadene ved infrastrukturutbygging, og
-byggeprosjektene rettes mot områder hvor lønnsomheten er størst. Det kan gi økt samfunnsøkonomisk effektivitet, jf. Borge (2002).
-Saksbehandlingsregler i plan- og bygningsloven og
-byggesaksforskriften2
-Plan- og bygningsloven med forskrifter skal sikre
-kvalitet i bygg og hindre ulemper for omgivelsene
-og samfunnet. I tillegg er det bestemmelser som
-skal ivareta rettssikkerhet og sørge for effektiv
-byggesaksbehandling. I utgangspunktet er det
-2
-
-Forskrift 26. mars 2010 nr. 488 om byggesak.
-
-[Side 208]
-
-208
-
-Kapittel 11
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-nødvendig med en byggetillatelse, og en rekke tiltak skal også forestås av kvalifiserte foretak. Flere
-tiltak er unntatt fra søknadsplikt. For disse tiltakene er konsekvensene av eventuelle feil ikke så
-alvorlige at krav om saksbehandling står i forhold
-til ulempene for tiltakshaveren.
-Ulike forhold i et søknadspliktig byggetiltak
-behandles forskjellig, avhengig av om de berører
-omgivelsene eller ikke. Ytre forhold (naboer, forurensing, utseende mv.) skal vurderes av kommunen, eventuelt ved behandling av en egen søknad
-om rammetillatelse. Andre forhold (teknisk kvalitet mv.) er tiltakshaverens ansvar, eventuelt ved
-bruk av kvalifiserte foretak, og disse løsningene
-vil bare vurderes av kommunen ved tilsyn. Dette
-vil inngå i en igangsettingstillatelse.
-Det er stor variasjon i hvor lang tid kommunene bruker på byggesaksbehandling. Kompleksiteten i prosjektene, og hvor mye utbyggernes
-forslag avviker fra de foreliggende kommunale
-planene, kan ha betydning for tidsbruken. En del
-kommuner prioriterer å få raskt gjennom enkle
-saker, mens andre kommuner i større grad prioriterer behandlingen av saker etter når søknadene
-kommer inn. For å sikre større forutsigbarhet og
-minske negative konsekvenser av lang saksbehandlingstid ble det i 2003 innført tidsfrister for
-kommunens behandling av søknader om byggetillatelse.
-Kommunal- og moderniseringsdepartementet
-har i 2014 gjennomført flere tiltak for å forenkle
-og effektivisere byggesaksprosessene. Blant
-annet skal det gis unntak fra søknadsplikt for frittliggende bygg på under 50 kvm som ikke skal
-brukes til beboelse eller varig opphold, som garasjer, uthus og lignende. Byggesaksreglene er også
-forenklet med hensyn til reglene om nabovarsling, bl. a. ved at det ikke skal stilles krav om nytt
-nabovarsel i byggesak når tiltaket framgår detaljert nok i vedtatt detaljregulering eller områderegulering. I tillegg er det innført noen begrensninger i klageadgangen for byggesaker og skjerpede
-tidsfrister i saksbehandlingen.3 Endringene vil tre
-i kraft sammen med forskriften til bestemmelsene.
-Departementet har også initiert arbeidet med
-elektroniske saksbehandlingssystemer for å
-effektivisere saksbehandlingen. ByggSøk ble tatt i
-bruk for over 10 år siden og har vært et viktig første skritt i retning av en elektronisk byggesøknad.
-Nåværende ByggSøk bygger imidlertid på gam3
-
-Prop. 99 L (2013–2014) Endringer i plan- og bygningsloven
-(forenklinger i byggesaksdelen og oppheving av krav om
-godkjenning av foretak), oversendt Stortinget 14. mai 2014.
-
-mel teknologi som ikke tilfredsstiller dagens forventninger til regelsjekking og økt grad av selvbetjening. Det er også kostbart og tidkrevende å
-programmere om systemet når det kommer nye
-regler. Ved behandling av søknadspliktige byggesøknader er en rekke myndigheter involvert, og
-mye av denne involveringen er papirbasert. I tillegg har byggenæringen selv i varierende grad
-tatt i bruk digitale verktøy i prosjektutformingen.
-Økt bruk av digitale verktøy åpner for større grad
-av selvbetjent saksbehandling, og vil gjøre det
-enklere å følge regelverket. Det vil spare både
-næringen og kommunene for tid og kostnader.
-Direktoratet for byggkvalitet (DiBK) har utarbeidet en strategi for digitalisering av byggsektoren,
-med mål om bedre IKT-verktøy i alle faser av et
-byggs levetid. De identifiserte tiltakene er beregnet til å kunne spare samfunnet for om lag to mrd.
-kroner, med en investering på om lag 400 mill.
-kroner, jf. Oslo Economics (2014). Etter strategien
-skal de konkrete løsningene utvikles av kommunene og byggenæringen. DiBK skal først og
-fremst legge til rette for utviklingen.
-Kontroll, tilsyn og godkjenningsordning
-Fram til 1997 hadde kommunene et hovedansvar
-for å se til at kravene i teknisk forskrift var oppfylt.
-Fra 1997 ble ansvaret i større grad lagt på søker,
-prosjekterende og utførende, bl.a. fordi kommunene kontrollerte kvaliteten på byggverk i mindre
-grad enn regelverket forutsatte. Hensikten var
-bl.a. å redusere omfanget av byggfeil gjennom
-tydeligere ansvar hos tiltakshaver og hos de foretakene som utførte arbeidet. Reformen medførte
-endringer i ressursbruken både for næringen og
-kommunene. Den første tiden var det samlet sett
-noe økt ressursbruk til dokumentasjon for næringen. Samtidig har ordningen gitt byggenæringen
-større grad av ansvar for selv å styre oppfyllelsen
-av krav etter plan- og bygningsloven.
-Hovedprinsippet i 1997 var at tiltak skulle kontrolleres først og fremst gjennom egenkontroll, og
-at kommunene skulle føre tilsyn med at den planlagte kontrollen ble gjennomført. I 2003 ble det
-offentliges rolle ytterligere redusert ved at kontrollplanen ikke lenger skulle godkjennes av kommunen og at kommunale vedtekter ikke skulle
-godkjennes av departementet. Det er også gjort
-flere endringer etter 1997 for å forenkle systemet
-med kontroll og tilsyn.
-Som følge av et fortsatt stort omfang av byggfeil, ble det fra 2013 innført nye regler om uavhengig kontroll av bl.a. våtrom i småhus og konstruksjonssikkerhet i større hus.4 Kommunal- og
+*Næringsmiddelindustri om omsetning*

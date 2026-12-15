@@ -1,1405 +1,218 @@
-# Meld. St. 14 (2020–2021), del 16 av 27 (side 179–191)
+# Meld. St. 14 (2020–2021), del 16 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 179]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Fremover må vi regne med at befolkningsutviklingen vil fortsette å trekke den underliggende
-veksten i økonomien og i skattene ned. I løpet av
-2020-tallet anslås den årlige veksten i både sysselsetting og arbeidsstyrke å gå ned fra rundt 1 til ½
-pst. Det er da lagt til grunn at pensjonsreformen
-og antatt flere friske leveår isolert sett har positiv
-innvirkning på yrkesdeltakelsen.
-Med en videreføring av dagens skatte- og
-avgiftspolitikk anslås den årlige underliggende
-veksten i statens skatteinntekter å gradvis avta fra
-rundt 13 mrd. kroner i 2019 til rundt 10 mrd. kroner i gjennomsnitt i perioden frem til 2030. Til
-sammenligning ble den årlige veksten i disse inntektene anslått til vel 18 mrd. 2021-kroner i gjennomsnitt i nasjonalbudsjettene for 2011–2019, se
-figur 7.1.4
-
-7.3.2
-
-Svakere vekst i fondsinntekter
-
-Sterk vekst i Statens penjonsfond utland har gitt
-rom for en betydelig økning i bruken av olje- og
-fondsinntekter i statsbudsjettet gjennom de siste
-to tiårene. I 2021 anslås hver sjette krone av
-offentlige utgifter å dekkes med overføringer fra
-fondet. Inntektene gjør at vi kan nyte godt av et
-høyere velferdsnivå og/eller lavere skattenivå enn
-vi ellers ville hatt.
-Det har lenge vært klart at vi fremover ikke kan
-vente den samme sterke veksten i Statens pensjonsfond utland som vi hittil har sett. De nærmeste par
-årene vil fondet minke litt som andel av økonomien
-ettersom kontantstrømmen fra oljevirksomheten er
-midlertidig lav blant annet som følge av endringene
-i petroleumsskattesystemet, og uttaket fra fondet er
-høyt. Fra 2023 anslås inntektene fra oljevirksomheten å ta seg opp igjen, og uttaket anslås lavere.
-Fondsverdien og 3-prosentbanen vil dermed stige
-igjen frem mot rundt 2040, regnet som andel av verdiskapingen i fastlandsøkonomien. På lengre sikt,
-etter 2040, anslås 3-prosentbanen å avta fordi inntektene fra oljevirksomheten er ventet å bli lavere
-og veksten i fondskapitalen ikke lenger holder tritt
-med veksten i fastlandsøkonomien.
-Når handlingsrommet i finanspolitikken skal
-vurderes, er det rimelig å ta høyde for usikkerhet i
-de fremtidige petroleumsinntektene og i markedsverdien av fondet. Anslagene for de fremtidige
-petroleumsinntektene avhenger av den videre
-utviklingen i petroleumsproduksjon, priser og
-4
-
-Gjennomsnittet er basert på anslagene slik de ble oppgitt i
-de årlige nasjonalbudsjettene i perioden (realtidsanslag),
-regnet om til faste 2021-priser. Anslagene er gradvis blitt
-nedjustert gjennom perioden ettersom utviklingen i privat
-konsum og bilavgifter har vært svakere enn først antatt.
-
-177
-
-kostnader. På kort sikt baseres produksjonsanslagene i stor grad på informasjon om vedtatt
-utbygde felt, mens de på lengre sikt i større grad
-er basert på et usikkert ressursanslag som også
-omfatter utvinning i områder som ikke er åpnet
-eller utredet. Det er også usikkert hvordan
-klimapolitikken vil påvirke olje- og gassprisene og
-norsk petroleumsvirksomhet på sikt. Se nærmere
-omtale i kapittel 3.
-I takt med at petroleumsressurser er hentet
-opp av bakken og omplassert i finansiell formue,
-har usikkerhet om inntektene fra petroleumsproduksjon fått mindre betydning for handlingsrommet i finanspolitikken, mens usikkerheten om
-markedsverdien av fondet har fått større betydning, se boks 7.2. Det vil bli mer krevende å håndtere svingninger i fondsverdien når innskuddene
-av nye oljeinntekter reduseres. Til nå har fall i
-fondskapitalen raskt blitt gjeninnhentet av store
-innskudd til fondet og høy avkastning i etterfølgende år. Fremover, med lavere forventede innskudd til fondet, vil perioder med svak avkastning
-i finansmarkedene kunne innebære fall i fondsverdien som gjør det nødvendig å redusere bruken
-av fondsmidler, slik at vi unngår å tære på fondskapitalen over tid. Det er langt mer krevende å
-redusere pengebruken enn det er å holde den stabil eller øke den, ettersom det kan innebære innstramming i velferdsordninger eller andre prioriterte satsinger. Alternativt kan budsjettbalansen
-bedres ved å øke skattene, noe som også er krevende med et høyt skattenivå i utgangspunktet.
-Det er også usikkerhet om nivået på det strukturelle oljekorrigerte budsjettunderskuddet, som
-er basert på anslag for strukturelle skatteinntekter mv. og budsjettets utgiftsside. Ved større tilbakeslag har mange land erfart at det de trodde
-var strukturelle og stabile skatteinntekter, bortfaller når konjunkturene snur, slik at budsjettunderskuddene viser seg å være høyere enn anslått.
-Også denne usikkerheten tilsier at vi bør gå forsiktig frem i den videre innfasingen av fondsmidler. Kostnadene ved å komme ut av kurs, med for
-stort strukturelt oljekorrigert underskudd, er blitt
-større enn da petroleumsinntektene var store og
-fondet steg raskt.
-For at fondsuttaket over tid skal være 3 pst.,
-må vi i normalår, som vil være de fleste år, ligge
-under 3 pst. Da kan vi gjøre større uttak ved store
-tilbakeslag. For eksempel har vi hatt større handlefrihet i møte med koronapandemien fordi bruken av fondsmidler i årene før krisen lå under den
-forventede avkastningen av fondet.
-I arbeidet med denne meldingen er det som en
-beregningsteknisk forutsetning lagt til grunn at
-
-[Side 180]
-
-178
-
-fondsverdien ved inngangen til 2022 er lik gjennomsnittlig verdi i 2020.5 Det var store svingninger i fondet gjennom 2020, og fondet var lavere enn den gjennomsnittlige verdien ved inngangen til året, men
-høyere ved utgangen etter betydelig oppgang mot
-slutten av året. Videre er det beregningsteknisk lagt
-til grunn at budsjettbalansen bedres slik at uttaket
-fra fondet kommer ned i underkant av 3 pst. i 2022,
-blant annet som følge av at mange midlertidige krisetiltak avvikles i 2021. Deretter er bruken av fondsmidler anslått å vokse i om lag samme takt som fondet, slik at uttaksprosenten blir liggende nokså stabil
-på i underkant av 3 pst. frem mot 2040. I årene etter
-2040 vil fondet etter hvert vokse saktere enn verdiskapingen, og det er lagt til grunn et uttak på 3 pst.
-Med en slik tilnærming vil den årlige bruken
-av fondsmidler i gjennomsnitt øke med 3–6 mrd.
-2021-kroner årlig i den neste tiårsperioden, se
-figur 7.2.6 I gode år bør bruken av fondsmidler
-øke mindre enn dette, slik at det er rom for å
+## Arbeid med å avdekke og redusere klimarisiko
 
-bruke mer under økonomiske tilbakeslag. Til
-sammenligning økte bruken av fondsinntekter i
-gjennomsnitt med nesten 12 mrd. kroner årlig fra
-handlingsregelen ble innført i 2001 og frem til og
-med 2019.
-I praksis innebærer en slik tilnærming at bruken av fondsmidler som hovedregel holdes uendret som andel av økonomien eller strammes inn
-når det ikke er nedgangstider eller økonomiske
-tilbakeslag, i tråd med regjeringens politikk i
-årene før virusutbruddet. Jo mer som holdes igjen
-i gode tider, desto bedre rustet er statsfinansene
-for fremtidige tilbakeslag. Hva som er godt tilpasset pengebruk i det enkelte år vil fremgå av konjunkturutsiktene for norsk økonomi, som legges
-frem i de årlige budsjettdokumentene. Handlingsregelen er fleksibel og legger til rette for at
-finanspolitikken kan bidra til stabilitet i offentlige
-tjenester og den økonomiske utviklingen.
-6
+### Innledning
 
-5
+I 2017 oppnevnte regjeringen et bredt sammensatt utvalg for å vurdere klimarelaterte risikofaktorer og deres betydning for norsk økonomi, herunder finansiell stabilitet. Klimarisikoutvalgets utredning, NOU 2018: 17 *Klimarisiko og norsk økonomi*, har vært på høring. I Meld. St. 2 (2018–2019) *Revidert nasjonalbudsjett 2019* redegjorde regjeringen for sine vurderinger.
 
-2020–2021
+Arbeidet med å avdekke og redusere klimarisiko må ha både et globalt og et nasjonalt perspektiv. Norge, som en liten åpen økonomi, er avhengig av utviklingen internasjonalt. En tett integrert verden gjør at regionale hendelser kan få internasjonale ringvirkninger, og hendelser langt unna kan dermed få konsekvenser i Norge. Klimarisikoutvalget påpekte at det er stor usikkerhet om konsekvensene av klimaendringer, men at de kan ha alvorlige konsekvenser for livet på jorden. Den store usikkerheten knyttet til utviklingen internasjonalt gjør utfallsrommet for norsk økonomi stort. Det gjør det utfordrende å analysere økonomiske konsekvenser av endringene.
 
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Det er beregningsteknisk forutsatt en fondsverdi på 10 400
-mrd. kroner ved inngangen til 2022. Anslaget er basert på
-gjennomsnittlig fondsverdi i Norges Banks månedsstatistikk t.o.m. november 2020 samt anslått verdi for desember.
-Dersom fondsverdien derimot skulle blitt fremskrevet med
-utgangspunkt i siste historiske observasjon, en realavkastning på 3 pst. (årlig rate), gjeldende kontantstrømsanslag
-og anslag for uttak i 2021, ville fondsanslaget ved inngangen til 2022 vært vel 11 000 mrd. kroner.
-
-Den blå stiplede linjen i figur 7.2 angir en budsjettimpuls på
-0 pst., dvs. nøytral bane. Følges denne banen innebærer
-det en årlig økning i bruk av fondsmidler på 3 mrd. kroner.
-Den røde heltrukne linjen angir 3-prosentbanen. Fra 2023
-til 2030 stiger 3-prosentbanen i gjennomsnitt med 0,1 pst.
-Følges denne banen gir det en årlig økning i bruken av
-fondsmidler på 6 mrd. kroner i neste tiårsperiode. Stolpene
-som viser strukturelt oljekorrigert underskudd er t.o.m.
-2021 basert på budsjettallene i saldert budsjett for 2021.
-Stolpen for 2022 er anslag i denne meldingen.
-
-Bruk av fondsmidler
-12
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-3-prosentbane
-
-2
-
-2
-
-Nøytral bane (0 budsjettimpuls)
-Strukturelt, oljekorrigert underskudd
-
-0
-
-0
-2000
-
-2010
-
-2020
-
-2030
-
-2040
-
-2050
-
-2060
-
-Figur 7.2 Strukturelt oljekorrigert underskudd og forventet realavkastning i Statens pensjonfond utland med
-en gjennomsnittlig impuls på 0,0–0,1 pst. Prosent av BNP for Fastlands-Norge
-Kilde: Finansdepartementet.
-
-[Side 181]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-179
-
-Boks 7.2 Store svingninger i Statens pensjonsfond utland
-vel praktisk betydning fordi det er kroneverdien
-3-prosentbane i Perspektivmeldingen 2017
-av fondet som ligger til grunn for fremskrivingene av 3-prosentbanen og handlingsrommet i
-finanspolitikken. I noen perioder har kronekur14
-14
-sen bidratt til å forsterke svingningene i fondets
-verdi målt i norske kroner, for eksempel i årene
-12
-12
-fra 2013 til 2015. I denne perioden ble fondet
-10
-10
-nær doblet i verdi, og om lag halvparten av opp8
-8
-gangen skyldtes en svekkelse av kronekursen. I
-andre perioder har endringer i kronekursen
-6
-6
-dempet svingningene i fondet, slik som under
-4
-4
-finanskrisen og under koronapandemien.
-2
-2
-Samlet sett har endringer i kronekursen
-trukket
-opp fondsverdien med nesten 2 000
-0
-0
-mrd.
-kroner
-i løpet av fondets levetid (t.o.m.
-2000
-2005
-2010
-2015
-2020
-2025
-tredje kvartal 2020). Kronekursen kan raskt snu
-90 %
-den andre veien, og da kan verdien av fondet
-50 %
-målt i norske kroner falle.
-Strukturelt underskudd
-De store svingningene i fondet gjør det utforAnslått 3-prosentbane PM17
-drende å anslå hvilken fondsverdi som bør ligge
-Realisert 3-prosentbane
-til grunn for finanspolitikken fremover. Samlet
-har fondsverdien og den forventede realavkastFigur 7.3 Realisert 3-prosentbane og anslått 3ningen vokst betydelig siden Perspektivmeldinprosentbane i Perspektivmeldingen 2017 (PM17)
-gen 2017, i hovedsak som følge av endringer i
-med tilhørende usikkerhetsvifte. Prosent av BNP
-verdsettingen av fondet og svakere kronekurs.
-for Fastlands-Norge
-Som illustrert i figur 7.3, var den forventede
-Kilde: Finansdepartementet.
-realavkastningen av fondet i 2020 i øvre sjikt av
-det som ville fremstått som et sannsynlig utfallsrom i forrige perspektivmelding. I denne melStatens pensjonsfond utland er nå mer enn tre
-dingen er det beregningsteknisk lagt til grunn
-ganger så stort som verdiskapingen i fastlandsen fondsverdi ved inngangen til 2022 som er
-økonomien. Verdien av et så stort fond, med 70
-5 pst. lavere enn den observerte verdien ved
-prosent aksjeandel, kan svinge mye. Anslag for
-inngangen til 2021. Ved å legge til grunn en slik
-risikoen i fondet viser at fondsverdien i to av tre
-beregningsteknisk forutsetning tas det noe
-år kan ventes å svinge med opp mot 10 prosent.1
-høyde for usikkerhet, men som risikoanslagene
-Gitt en fondsverdi på rundt 11 000 mrd. kroner
-i fondet illustrerer, er svingningene i fondet
-tilsvarer det om lag 1 100 mrd. kroner. Gjennom
-langt større enn dette. Det kan heller ikke utefjoråret var det store svingninger i fondsverdien,
-lukkes mer markerte fall i fondsverdien i fremtisærlig målt i utenlandsk valuta. I løpet av første
-den, som ikke nødvendigvis vil gjeninnhentes på
-kvartal 2020 falt fondet med rundt 15 pst., for så
-kort sikt. Usikkerheten i fondsverdien tilsier isoå ta seg opp igjen og øke betydelig mot slutten
-lert sett at vi går forsiktig frem i den videre innav året.
-fasingen av fondsmidler i norsk økonomi.
-Svingningene i kroneverdien av fondet skyldes i hovedsak endrede kurser på aksjer og obli1
-I Norges Bank Investment Management sin halvårsrapgasjoner, samt endret kronekurs. I motsetning
-port for 2020 er følgende anslag oppgitt: «Ved utgangen
-til aksjekursgevinster, som gjør oss rikere, øker
-av første halvår var den forventa absolutte volatiliteten til
-fondet på 9,8 prosent, eller om lag 1 020 milliardar kroikke kronekursgevinster fondets internasjonale
-ner, mot 7,7 prosent ved inngangen til halvåret.»
-kjøpekraft. Svingningene i kronekursen får like-
-
-[Side 182]
-
-180
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-7.4
-
-Høyere vekst i regelstyrte og
-demografidrevne utgifter
-
-Samtidig som veksten i statens inntekter avtar, vil
-veksten i flere store utgiftsposter tilta. Det gjelder
-særlig utgifter til pensjoner, helse og omsorg.
-Utgiftene til de regelstyrte ordningene i folketrygden følger av regelverk fastsatt av Stortinget, og
-de årlige bevilgningene er anslag på utgifter, ikke
-en fastsatt budsjettramme. Med mindre det gjøres
-regelverksendringer, vil aldringen i befolkningen
-føre til at disse utgiftspostene øker betydelig fremover. Utgiftene til folketrygden utgjør rundt en
-tredjedel av statsbudsjettet og består blant annet
-av utgifter til alderspensjon, sykepenger, arbeidsavklaringspenger, uføretrygd, foreldrepenger,
-legemidler og andre helseformål.
-Den årlige økningen i utgiftene til folketrygden og demografidrevne utgifter i helseforetakene og kommunesektoren forventes å bli høyere
-fremover enn i perioden vi har bak oss, se figur
-7.4. Årene 2020, 2021 og 2022, som vil være særlig
-preget av pandemirelaterte utgifter, er utelatt i
-tallgrunnlaget i denne sammenhengen, slik at de
-to periodene skal bli sammenlignbare.
-
-7.4.1 Flere eldre gir økte utgifter til pensjon
-Det er positivt at vi lever lengre. Samtidig har aldringen av befolkningen bidratt til høy vekst i folkeÅrlig vekst i folketrygden og
-demograﬁ i helseforetak og kommuner
-Mrd. 2021-kroner
-
-2020–2021
-
-trygdens utgifter de siste årene. Fra og med 2011
-til og med 2019 økte de samlede utgiftene i folketrygden med om lag 9 mrd. kroner årlig, målt i
-faste 2021-kroner.7 Frem til 2030 ventes utgiftene
-å øke med nær 11 mrd. kroner per år i gjennomsnitt. Av dette utgjør utgiftene til alderspensjon
-alene over 7 mrd. kroner selv om pensjonsreformen isolert sett bidrar til å dempe økningen, se
-boks 7.3. Videre ventes utgiftene til legemidler og
-andre helseformål å øke med vel 2,5 mrd. kroner
-årlig. I siste del av perioden frem mot 2030 anslås
-utgiftsveksten i folketrygden å stige til om lag 12
-mrd. kroner årlig.
-I tillegg til de store endringene som er tallfestet i figuren, ventes også statens utgifter til
-enkelte andre regelstyrte ordninger, som pensjonsordningen under Statens pensjonskasse
-(SPK) og tilskuddet til avtalefestet pensjon (AFP),
-å øke noe frem til 2030.
-I de årlige forslagene til statsbudsjett redegjøres det for forventet utvikling i utgiftene de neste
-tre årene, herunder forventet utvikling i regelstyrte ordninger og økte utgifter som følge av
-endringene i befolkningen. Folketrygden utgjør
-en vesentlig del av utgiftene. Andre store ordninger hvor utbetalingene følger av regelverk, er
-utgifter i SPK, statens utgifter til AFP, barnetrygd
-og utdanningsstøtte gjennom Statens lånekasse
-for utdanning. De regelstyrte utgiftene fremskrives på grunnlag av forventninger om utbetalingene forutsatt uendret regelverk, og forventet
-demografisk utvikling. Konsekvenser av regelverksendringer som foreslås i budsjetteringsåret,
-innarbeides også.
-
-20
-
-7.4.2
-15
-
-10
-
-5
-
-Demograﬁ HF
-og kommune
-
-Demograﬁ HF
-og kommune
-
-Folketrygden
-Folketrygden
-
-0
-2011–2019
-
-2023–2030
-
-Figur 7.4 Anslått årlig vekst i folketrygden og
-demografidrevne kostnader i helseforetakene og
-kommunesektoren. Mrd. 2021-kroner
-Kilder: Finansdepartementet, Kommunal- og moderniseringsdepartementet og Det tekniske beregningsutvalg for kommunal og fylkeskommunal økonomi.
-
-Etterspørselen etter helse- og
-omsorgstjenester øker
-Alderssammensetningen av befolkningen påvirker også kommunesektorens og helseforetakenes
-utgifter. Med en aldrende befolkning er særlig
-etterspørselen etter helse- og omsorgstjenester
-ventet å øke kraftig. De statlige bevilgningene til
-kommuner og helseforetak øker ikke automatisk,
-og økning i disse utgiftene er dermed ikke medregnet i handlingsrommet som er beskrevet i
-dette kapitlet. Det er likevel forventninger til
-høyere bevilgninger når etterspørselen øker som
-følge av endringer i befolkningen. Hvor store de
-samlede utgiftsøkningene på statsbudsjettet vil
-7
-
-Eksklusive utgifter til dagpenger. Ved beregning av den
-underliggende utgiftsveksten holdes utgifter til dagpenger
-utenom.
-
-[Side 183]
-
-2020–2021
-
-181
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 7.3 Virkninger av pensjonsreformen
-–
-
-Alderspensjon i folketrygden
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-2000
-
-2010
-
-2020
-
-2030
-
-2040
-
-2050
-
-Figur 7.5 Utviklingen i alderspensjon i
-folketrygden. Prosent av trend-BNP for FastlandsNorge
-Kilde: Finansdepartementet.
-
-Selv om utgiftene til pensjon blir sterkt påvirket av
-den demografiske utviklingen, har politiske tiltak
-betydelig utgiftsdempende effekt. Pensjonsreformen fra 2011 legger til rette for økt yrkesdeltakelse
-blant eldre og demper utgiftsveksten til alderspensjon fra folketrygden.
-
-–
-
-–
-
-Pensjonsreformen er basert på:
-Fleksibelt uttak: Adgang til uttak av alderspensjon fra 62 år.
-Levealdersjustering: Alderspensjonen blir justert etter forventet levealder for hvert årskull. Så
-lenge levealderen øker, må hvert årskull jobbe
-lenger for å oppnå samme pensjon som eldre
-årskull.
-Endret indeksering: Løpende pensjoner reguleres svakere enn gjennomsnittlig lønnsvekst.
-
-Utgiftene til pensjonister under 67 år økte kraftig de
-første årene etter innføringen av pensjonsreformen.
-Anledningen til å ta ut pensjon fra 62 til 66 år fikk på
-innføringstidspunktet en umiddelbar effekt for fem
-årskull, mens innsparingselementene i pensjonsreformen får gradvis økende effekt over tid. Til nå har den
-kostnadsdrivende effekten av fleksibelt uttak dominert, og samlet sett gitt merkostnader som følge av
-reformen. De fleksible uttaksreglene er nå fullt ut innfaset, og de senere årene har vi sett noe lavere vekst i
-utgifter til alderspensjon, se figur 7.5. Fremover vil de
-besparende elementene dominere. Arbeids- og velferdsdirektoratet1 anslår at pensjonsreformen bidrar
-til at utgiftene til alderspensjon i 2030 blir 6 pst. eller
-20 mrd. kroner lavere enn hva som hadde vært tilfelle
-uten reform, se figur 7.6. For status for arbeidet med
-pensjonsreformen se kapittel 9.
-1
-
-NAV (2020). Utviklingstrekk i folketrygden 2010–2030.
-Rapport 2/2020.
-
-Utgiftsvirkning av pensjonsreformen
-Mrd. 2020-kroner
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-
-0
-
--5
-
--5
-
--10
-
--10
-
--15
-
--15
-
--20
-
--20
--25
-
--25
-2011
-
-2013
-
-2015
-
-2017
-
-2019
-
-2021
-
-2023
-
-2025
-
-2027
-
-2029 2030
-
-Figur 7.6 Årlig utgiftsvirkning i folketrygden av pensjonsreformen. Mrd. 2021-kroner.1,2
-1
-
-Arbeids- og velferdsdirektoratets fremskrivinger av utgiftene til alderspensjon justeres med folketrygdens grunnbeløp (G).
-Dette avviker noe fra metoden som benyttes i Finansdepartementets publikasjoner, der fremskriving av alderspensjonsutgifter omregnes med veksten i G korrigert for det årlige fratrekket i reguleringen.
-2
-Ifb. stortingsbehandlingen av statsbudsjettet 2021 ble det vedtatt å øke alderspensjonene i 2021 utover ordinær regulering.
-Dette er ikke hensyntatt i figur 7.6.
-Kilde: Arbeids- og velferdsdirektoratet.
-
-[Side 184]
-
-182
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-bli, avhenger av hvordan kostnader fordeles mellom stat/kommune og den enkelte innbygger.
-Fra og med 2011 til og med 2019 økte de
-demografidrevne utgiftene i kommuner og helseforetak med vel 4 mrd. kroner årlig. Økningen i
-disse utgiftene vil tilta i takt med at andelen av
-befolkningen over 80 år stiger, og økningen vil bli
-nær 5 mrd. kroner årlig de siste årene frem mot
-2030.8
-For kommunesektoren er det beregnet at de
-demografidrevne utgiftene vil øke med 2–3 mrd.
-kroner årlig frem til 2030. Økningen er størst i
-siste del av perioden. Det er tatt utgangspunkt i
-tall på merkostnader knyttet til endret demografi
-fra Det tekniske beregningsutvalget for kommunal og fylkeskommunal økonomi, og justert for at
-noe av dette dekkes av brukerbetalinger mv.
-Helsedirektoratet anslår for de nærmeste
-årene en behovsvekst som følge av befolkningsutviklingen på om lag 1,3 pst. i spesialisthelsetjenesten. Med utgangspunkt i disse tallene kan den
-årlige utgiftsveksten i spesialisthelsetjenesten
-anslås til knapt 2 mrd. kroner frem til 2030. Anslagene inkluderer demografidrevet økning i pensjonskostnadene i helseforetakene og kommunesektoren.
-I disse anslagene er det forutsatt at bruken av
-helse- og omsorgstjenester holdes konstant for
-personer i det enkelte alderstrinn. Dersom
-økende levealder går sammen med friskere aldring, vil det innebære mindre etterspørsel etter
-helse- og omsorgstjenester for en gitt alder og
-trekke i retning av svakere samlet vekst i utgifter
-til helse- og omsorgstjenester, se boks 7.5. De
-langsiktige fremskrivingene i punkt 7.6 illustrerer
-betydningen av friskere aldring for utviklingen i
-offentlige finanser. Det er særlig for omsorgstjenester at veksten i utgiftene blir lavere med friskere aldring. Samtidig hører det med til bildet at
-veksten blant yngre brukere av omsorgstjenester
-de siste tiårene har vært større enn den demografiske utviklingen skulle tilsi. Den største veksten i
-omsorgstjenestene har skjedd i tjenestetilbudet til
-aldersgruppen under 67 år. Forholdet mellom
-økning i levealder og helsetilstand er usikker og
-vil påvirkes av både helse- og omsorgstjenestens
-tilbud, sykdomsutvikling, livsstil og andre samfunnsmessige forhold. Internasjonalt har OECD
-beregnet at ressursbruk i helsetjenesten kan forklare over halvparten av veksten i forventet leveal8
-
-Historiske tall for helseforetakene er basert på de årlige
-anslagene for demografidreven aktivitetsvekst kommende
-år som nå presenteres i budsjettproposisjonene til Helseog omsorgsdepartementet.
-
-2020–2021
-
-der siden 1990.9 Hvordan vi videreutvikler helseog omsorgstjenestene, vil derfor påvirke utviklingen i forventede friske leveår. Internasjonale
-makrostudier konkluderer med at det først og
-fremst er medisinskteknisk utvikling som har drevet, og vil drive, kostnadsveksten i helse- og
-omsorgstjenesten.
-Kostnadene i offentlig tjenesteproduksjon vil
-øke mindre i den grad tjenestene blir utført mer
-effektivt.
-
-7.5
-
-Mindre handlingsrom
-i statsbudsjettene, men fortsatt
-høye forventninger på mange
-utgiftsområder
-
-7.5.1
-
-Handlingsrommet i budsjettene frem
-mot 2030
-
-Det gjennomsnittlige årlige handlingsrommet i
-statsbudsjettene til å dekke demografidrevne
-kostnader og nye satsinger vil bli betydelig redusert frem mot 2030. Handlingsrommet er her definert som årlig økning i skatte- og fondsinntekter,
-fratrukket økte utgifter til folketrygden. I perioden bak oss vokste handlingsrommet i gjennomsnitt med 21 mrd. kroner per år. I perioden frem
-mot 2030 vil veksten gå ned og i snitt ligge på 4
-mrd. kroner per år, se figur 7.7 og tabell 7.1. Det
-er basert på fremskrivingene av inntektene i
-punkt 7.3 og utgiftene i punkt 7.4. Utviklingen forverres utover i perioden. Analysen forutsetter at
-den midlertidige økningen i utgifter i forbindelse
-med koronapandemien reverseres fra 2022. Handlingsrommet brukes til å dekke demografiske
-utgifter i helseforetakene og kommunene og
-andre prioriterte formål. Handlingsrommet i det
-enkelte budsjett kan også økes gjennom politiske
-tiltak.
-Regjeringen og Stortinget har i perioden vi har
-bak oss hatt et stort handlingsrom tilgjengelig til å
-sette i verk ny politikk og dekke alle demografidrevne kostnader i kommuner og helseforetak –
-før omprioriteringer fra andre formål.
-Frem til 2030 anslås utgiftene til folketrygden
-å øke med knapt 11 mrd. kroner per år, mens statens inntekter er beregnet til å øke med anslagsvis
-13–16 mrd. kroner per år (forutsatt en nær nøytral innretning av finanspolitikken). Det gjennomsnittlige årlige handlingsrommet til å dekke
-demografidrevne kostnader og nye satsinger blir
-da 4 mrd. kroner, en reduksjon på 16–19 mrd.
-9
-
-OECD (2017). Health at a Glance 2017: OECD Indicators.
-Paris: OECD Publishing.
-
-[Side 185]
-
-2020–2021
-
-183
-
-Meld. St. 14
-Perspektivmeldingen 2021
+Konsekvenser for Norge av klimaendringer i andre land
 
-Handlingsrom. Mrd. 2021-kroner
-35
+Risikobildet for Norge ved klimaendringer er sammensatt og preget av usikkerhet. En utredning gjennomført av konsulentselskapet EY på oppdrag fra Miljødirektoratet vurderer risiko og muligheter for norsk økonomi og samfunn som følge av klimaendringer i andre land og regioner.<sup>1</sup>
 
-Inntekter
+Rapporten peker på at issmelting i Arktis som følge av klimaendringer, muliggjør nye transportmuligheter og handelsrelaterte gevinster. Samtidig øker det risikoen for skade på sårbar natur. Klimaendringer kan ifølge utredningen gi høyere matvarepriser, men samtidig bedre konkurranseforhold for norsk jordbruk. Høyere havtemperaturer kan føre til at fisk migrerer nordover, noe som kan gi økt fangstpotensial for norsk fiskerinæring, men effekten er usikker. Det pekes også på at klimaendringer vil kunne utløse og forsterke store internasjonale flyktningkriser og dermed øke antallet asylsøkere i Norge.
 
-Utgifter
+<sup>1</sup> Prytz, N., et al. (2018). Utredning om konsekvenser for Norge av klimaendringer i andre land. *EY Rapport.* Miljødirektoratet. Rapport nr. M-932.
 
-Inntekter
+\[Boks slutt\]
 
-Utgifter
+For å analysere klimarisiko er det vanlig å skille mellom fysisk klimarisiko og overgangsrisiko. Fysisk risiko er knyttet til konsekvensene av fysiske endringer i miljøet, mens overgangsrisiko er knyttet til klimapolitikken og den teknologiske utviklingen ved overgang til et lavutslippssamfunn.
 
-Fondsmidler
+Størrelsen på de fysiske klimaendringene i Norge avhenger av den videre utviklingen i globale utslipp av klimagasser. Dersom verden ikke klarer å redusere utslippene, kan de fysiske klimaendringene bli betydelige, med blant annet mer flom, overvann og jord- og steinskred. Økt gjennomsnittstemperatur og økt nedbør observeres allerede i Norge, og klimaendringene forventes å bli større frem mot 2100. Oppvarmingen går vesentlig raskere i Arktis enn ellers i verden. Vi ser allerede direkte konsekvenser av klimaendringer på Svalbard i form av økt skredfare og skader på infrastruktur. Samtidig vil klimaendringer i andre land påvirke Norge indirekte, i tillegg til de direkte nasjonale følgene.
 
-Demograﬁ HF
-og kommune
+Klimarisikoutvalget understreker at globale forhold er viktige for et lite land som Norge. Risikobildet for norsk økonomi er dominert av den indirekte fysiske risikoen knyttet til hvordan klimaendringene treffer andre land. Men også direkte fysisk risiko og overgangsrisiko kan bli viktig. En vellykket global klimapolitikk eller store teknologiske gjennombrudd kan ifølge utvalget redusere verdien av Norges gjenværende petroleumsressurser.
 
-Folketrygden
+Ifølge Klimarisikoutvalget fremstår Norge «*som mindre sårbar for klimaendringer enn de aller fleste andre land, og vurderes også å være blant de best stilte landene når det gjelder tilpasningsdyktighet.»* Utvalget viser til at «*Rike land på den nordlige halvkule er gjennomgående mindre utsatt for direkte negative virkninger av klimaendringene enn fattigere land i sør. Samtidig har rike land som Norge stort sett mer velfungerende institusjoner, et høyere utdanningsnivå og et mer variert næringsliv. Høyere inntektsnivå og fleksible arbeidsmarkeder gir større evne til å bære omstillingskostnader på veien til et lavutslippssamfunn.»*
 
-Skatteinntekter
+En ambisiøs global klimapolitikk vil innebære at både den globale produksjonen og bruk av fossil energi reduseres. Det fremgår av Revidert nasjonalbudsjett 2019 at «*Regjeringen legger opp til å følge opp utvalgets anbefaling om å stressteste offentlige finanser og nasjonalformue \[for klimarisiko\]. Det vil i den anledning etableres scenarier for olje-, gass- og CO*<sub>2</sub>*-priser, herunder et scenario som reflekterer ambisjonene i Parisavtalen.»*
 
-Folketrygden
+I resten av avsnittet gjøres det rede for arbeidet med å avdekke og redusere virkningene av klimarisiko. For en stresstesting av nasjonalformuen vises det til avsnitt 3.5.
 
-2011–2019
+### Om fysisk klimarisiko
 
-2023–2030
+Kunnskap om risiko er grunnleggende for å håndtere den best mulig. Hvert år påfører naturen skade og vedlikeholdsbehov på bygg og infrastruktur, blant annet som følge av flom, overvann og skred. I tillegg til slike materielle skader, kan naturskader også føre til tap av menneskeliv. Klimaendringene kan forsterke disse utfordringene.
 
-2023–2030
+Arbeidet med klimaendringer og klimarisiko er sektorovergripende. Klima- og miljødepartementet (KLD) legger til rette for regjeringens helhetlige arbeid med klimatilpasning. Miljødirektoratet koordinerer det nasjonale klimatilpasningsarbeidet på vegne av KLD. Direktoratet for samfunnssikkerhet og beredskap (DSB) bistår Justisdepartementet i å samordne arbeidet med sivil beredskap, herunder å bidra til en helhetlig og samordnet beredskap ved naturfare. DSB skal ha oversikt over sårbarhets- og beredskapsutviklingen i samfunnet, herunder klimarisiko, og ta initiativ for å forebygge hendelser med sikte på å hindre tap av liv, helse, miljø, viktige samfunnsfunksjoner og store materielle verdier. DSB arbeider bl.a. for en helhetlig og systematisk håndtering av samfunnssikkerhet i kommunene og fylkene.
 
-30
-25
+NVE er sentral i arbeidet med å avdekke og redusere klimarisiko knyttet til flom og skred. Gjennom datainnsamling og analyser av lange tidsserier, overvåker og vurderer NVE de hydrologiske effektene av klimaendringer i Norge. NVE kartlegger prioriterte områder som kan være utsatt for flom eller skred. NVE har hvert av de siste årene brukt om lag 50 mill. kroner på kartlegging og over 200 mill. kroner på bistand til bygging av fysiske sikringstiltak der den samfunnsøkonomiske nytten av tiltakene er høy.
 
-Fondsmidler
+Aktørene i kraftforsyningen er underlagt krav om å gjennomføre omfattende risikovurderinger og et bredt spekter av sikrings- og beredskapstiltak. Tiltakene skal virke mot alle typer uønskede hendelser og ekstraordinære situasjoner. Det omfatter værpåkjenninger og potensiell naturgitt skade som følge av klimaendringer. NVE leverer regelmessig en oppdatert vurdering av status og utvikling i sikkerhets- og beredskapstilstanden i kraftforsyningen. Klimaendringer fører også til økte påkjenninger på kraftanleggene. En stor andel av feil og avbrudd er relatert til værforhold som eksempelvis medfører at trær faller over kraftledninger.
 
-20
+Analyser viser at deler av Norge må forvente økt hyppighet av store flommer. Demninger med store bruddkonsekvenser skal dimensjoneres for å tåle en 1000-års flom. NVE anbefaler at dameierne tar hensyn til forventede økninger i flommene ved planlegging av nye og vedlikehold og oppgradering av eksisterende dammer. God varsling er viktig for å kunne håndtere hendelser. NVE arbeider for å utvikle kunnskap og verktøy, herunder bedre varsling.
 
-Andre
-prioriterte
-formål
+Klimaendringer kan gi økt skade og vedlikeholdsbehov for bygninger, veier, broer, jernbane, kraftlinjer og annen infrastruktur. Transportvirksomhetene arbeider med kartlegging av risiko og tiltak for å gjøre infrastrukturen mer robust og styrke evnen til å opprettholde transport til tross for påkjenninger fra ulike typer naturfarer. Regjeringen har opprettet nettverket Naturfareforum som skal bidra til å bedre samfunnets håndtering av naturfare, særlig overfor eksisterende bebyggelse og infrastruktur. Her deltar nasjonale, regionale og lokale aktører, blant annet Statens vegvesen og Bane NOR SF.
 
-15
-10
+Klimaendringene kan få betydning for både plassering av bygninger og for hvilke belastninger bygningene må tåle. Plan- og bygningsloven med forskrifter skal bidra til at nye bygninger tilpasses et endret klima. Ny kunnskap om potensielle fareområder og effekter av klimaendringer kan føre til at områder som tidligere har vært ansett som tilstrekkelig sikre for bebyggelse, ikke lenger innfrir kravene til sikkerhet i plan- og bygningsloven og i byggteknisk forskrift. God håndtering av overvann kan for eksempel innebære at det ikke bygges på de mest utsatte stedene. Sikring av utsatte partier av bekker og elver og vedlikehold av avløpsrør er avgjørende for å forebygge skade på byggverk, helse og miljø. Det et igangsatt arbeid med å følge opp forslag om endringer i plan- og bygningsloven fra Overvannsutvalget.
 
-Skatte inntekter
+Klimaendringene vil endre forutsetningene for mange viktige næringer som fiskeri, havbruk, jordbruk, reindrift, skipstrafikk og reiseliv. Økt ekstremvær og naturskade, samt endring i produksjonsforhold, gir risiko for økte kostnader. Klimaendringene krever tilpasning og omstilling. Havbruks- og fiskerinæringen står overfor risiko knyttet til fysiske klimaendringer, som skade på kaier, fartøy og oppdrettsanlegg. Det er risiko knyttet til endrede vekstforhold og økt hyppighet av sykdommer i havbruksnæringen, og endringer i arters utbredelse i fiskerinæringen. Som en del av forvaltningsplanarbeidet vil regjeringen gjennomføre en risikoanalyse for de norske havområdene om direkte og indirekte virkninger av klimaendringer på marine økosystemer, se Meld. St. 9 (2020–2021) *Mennesker, muligheter og norske interesser i nord*.
 
-5
+Informasjon, analyser, beslutningsprosesser og insentiver er viktig for å håndtere klimarisiko på en god måte i både privat og offentlig sektor. For å samle og spre kunnskap og veiledning om klimaendringer og klimatilpasning i Norge er nettsiden *klimatilpasning.no* opprettet. Innholdet her er spesielt rettet mot de som veileder, planlegger og tar beslutninger lokalt og regionalt. Norsk klimaservicesenter tilrettelegger og formidler klima- og hydrologiske data slik at de kan brukes til klimatilpasning og i videre forskning om effekten av klimaendringer på natur og samfunn. Nettsiden *klimaservicesenter.no* presenterer blant annet fremskrivinger av klimautvikling i Norge og klimaprofiler for fylkene og for Longyearbyen.
 
-Demograﬁ HF
-og kommune
+### Arealplanlegging i kommunene
 
-0
-2011–2019
+Klimaendringer påvirker kommunale oppgaver, som hvor det kan bygges, hva slags infrastruktur som bør utvikles, og hvordan innbyggernes liv og helse kan sikres. Kommunene er derfor sentrale i arbeidet med å håndtere klimarisiko.
 
-Figur 7.7 Anslått årlig vekst i strukturelle skatte- og avgiftsinntekter1, vekst i bruk av olje- og fondsinntekter,
-folketrygden og demografidrevne kostnader i helseforetakene og kommunesektoren. Mrd. 2021-kroner
-1
+Gjennom sivilbeskyttelsesloven er kommunene pålagt en beredskapsplikt med krav om å utarbeide en helhetlig risiko- og sårbarhetsanalyse. Kommunene skal kartlegge hvilke uønskede hendelser som kan inntreffe i lokalsamfunnet og vurdere sannsynligheten for at disse hendelsene inntreffer og konsekvenser for lokalsamfunnet.
 
-I figuren er midtpunktet mellom fondsinntekter på 3–6 mrd. kroner tilsvarende 4,5 mrd. kroner lagt til grunn.
-Kilde: Finansdepartementet.
+Plan- og bygningsloven er det sentrale verktøyet for å sikre god planlegging. Loven pålegger kommunene å «forebygge risiko for tap av liv, skade på helse, miljø og viktig infrastruktur, materielle verdier mv.», samt å sørge for at risiko- og sårbarhetsanalyser gjennomføres ved utarbeidelse av planer for utbygging. Kommunene skal ved behov fastsette hensynssoner som legger restriksjoner på bruk av områder som representerer fare, risiko eller sårbarhet. Planleggingen må blant annet ta hensyn til sårbarheten til kritiske samfunnsfunksjoner.
 
-kroner sammenlignet med perioden vi har bak
-oss.
-Den forventede veksten i demografidrevne
-kostnader i kommuner og helseforetak er beregnet til vel 4 mrd. kroner årlig i samme periode.
-Dersom slike utgifter i sin helhet skal dekkes over
-statsbudsjettene, vil hele det anslåtte handlingsrommet gå med til dette.
-Effektiviseringstiltak som øker handlingsrommet, slik som avbyråkratiserings- og effektiviseringsreformen, er ikke tatt med i fremskrivingene.
-Reformen frigjør årlig om lag 1,8 mrd. kroner til
-
-prioriterte formål i regjeringens forslag til statsbudsjett. Regjeringens strategier for økt handlingsrom i budsjettene omtales i kapittel 8 og utdypes i kapitlene 9–12.
-Drivkreftene som ligger bak det reduserte
-handlingsrommet i årene fremover, er først og
-fremst lavere vekst i fondsmidlene og skatteinntektene, samtidig som en økende andel eldre drar
-opp offentlige utgifter. Disse trendene, som gir
-betydelige utfordringer det nærmeste tiåret, forsterkes på lengre sikt og gir enda større utfordringer. Handlingsrommet blir da snudd til et inn-
-
-Tabell 7.1 Anslått årlig gjennomsnittlig vekst i strukturelle skatte- og avgiftsinntekter, vekst i bruk av
-fondsmidler, folketrygden og demografidrevne kostnader i helseforetakene og kommunesektoren.
-Mrd. 2021-kroner
-2011–2019
-
-2023–2030
-
-Fondsmidler
-
-12
-
-3–6
-
-Skatteinntekter
-
-18
-
-10
-
-= Samlet inntektsøkning
-
-30
-
-13–16
-
-– Utgiftsøkninger folketrygden
-
-9
-
-11
-
-= Disponibelt handlingsrom
-
-21
-
-41
-
-Demografi helseforetakene og kommunesektoren
-
-4
-
-4
-
-1
-
-I sammenstillingen er midtpunktet mellom fondsinntekter på 3–6 mrd. kroner tilsvarende 4,5 mrd. kroner lagt til grunn og avrundet til nærmeste hele tall, dvs. 5. Anslagene for fonds- og skatteinntekter omtales for øvrig i punkt 7.3.
-Kilde: Finansdepartementet.
-
-[Side 186]
-
-184
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-strammingsbehov når demografidrevne utgifter
-regnes med, se punkt 7.6.
-
-7.5.2 Utvalgte planer og ambisjoner
-Handlingsrommet i statsbudsjettet det siste tiåret
-har gitt rom for politiske planer og muliggjort
-betydelige satsinger på mange områder i tråd med
-forutsetningene Stortingets finanskomite la til
-grunn da handlingsregelen ble innført i 2001.
-Blant annet er offentlige investeringer i transportinfrastruktur mer enn doblet som andel av BNP
-for Fastlands-Norge i perioden 2006–2017. Stortinget har også sluttet seg til omfattende planer,
-mål og ambisjoner om fremtidige utgiftsøkninger.
-Når handlingsrommet i budsjettene reduseres, gir det økt behov for å gjøre omprioriteringer
-innenfor budsjettene og effektivisere ressursbruken. Når nye satsinger skal gjennomføres, vil det
-være nødvendig å prioritere bort noe annet.
-I Prop. 1 S Gul bok redegjøres det årlig for
-budsjettkonsekvenser av vedtatte tiltak for de
-nærmeste årene. I tillegg til utviklingen i regelstyrte ordninger som helserelaterte ordninger i
-folketrygden og utgifter til alderspensjon, både fra
-folketrygden, SPK og AFP, orienteres det om
-endringer som følger av igangsatte investeringer
-og inngåtte avtaler. De største postene er som
-regel investeringer i jernbane, riksveier, forsvarsmateriell og bygg. Utgiftene kan variere betydelig fra år til år. Det redegjøres også overordnet for
-kostnadene ved enkelte planlagte tiltak og ambisjoner, blant annet Nasjonal transportplan (NTP)
-og mål om forskning og bistand.
-Det fremgikk av budsjettfremlegget for 2021 at
-dersom alle langsiktige planer, mål og byggeprosjekter skal følges opp, vil det kreve mer enn det
-anslåtte handlingsrommet de nærmeste årene. De
-neste avsnittene belyser noen av disse områdene.
-Omtalene illustrerer at ambisjonene ikke kan innfris uten å omprioritere, effektivisere og redusere
-andre utgifter. Arbeidet for innovasjon og forbedringer av velferdssamfunnet bør videreføres selv
-om handlingsrommet reduseres. Samtidig må
-ambisjonsnivået i nye planer tilpasses den forventede budsjettsituasjonen.
-Langtidsplanen for forsvarssektoren
-Langtidsplanen for forsvarssektoren 2017–2020
-utgjorde en betydelig satsing på forsvarssektoren.
-Regjeringen har i perioden prioritert forsvarssektoren gjennom betydelige bevilgningsøkninger.
-Bevilgningsnivået for 2020 ligger nominelt nesten
-12 mrd. kroner over nivået for 2016, hvorav over
-
-2020–2021
-
-8 mrd. kroner er knyttet til tiltak i langtidsplanen
-2017–2020. Regjeringen fortsetter å prioritere forsvarssektoren i inneværende langtidsplan. Den
-nye langtidsplanen tar sikte på at forsvarsbudsjettet i 2028 skal ligge om lag 17,3 mrd. 2021-kroner
-over vedtatt budsjett for 2020. I forbindelse med
-behandlingen av langtidsplanen vedtok Stortinget
-en rekke anmodningsvedtak som utredes av
-regjeringen. Det legges opp til en gradvis økning
-av bevilgningene til forsvarsformål, men det tas
-høyde for potensielt større investeringsutgifter i
-enkelte budsjettår. Regjeringen vil komme tilbake
-til den konkrete opptrappingen i det årlige budsjettarbeidet.
-Nasjonal transportplan
-Meld. St. 33 (2016–2017) Nasjonal transportplan
-2018–2029 la opp til en ramme for statlige midler
-på 933 mrd. kroner i årene 2018–2029, i tillegg til
-131 mrd. kroner i bompenger (2017-prisnivå).
-Bevilgningene til NTP-formål er i gjennomsnitt
-økt reelt med 3,2 mrd. kroner årlig i perioden
-2018–2021.
-Våren 2021 vil regjeringen legge frem Nasjonal transportplan 2022–2033. Arbeidet med ny
-NTP omtales i kapittel 12.
-Byggeprosjekter
-Departementene utreder lokalbehovet til virksomheter i egen sektor. De fleste behovene dekkes
-gjennom leie av lokaler. Når behovet skal dekkes
-av et statlig nybygg, gir departementene normalt
-Statsbygg i oppdrag å prosjektere nye bygg i sivil
-sektor. En lang rekke byggeprosjekter er for tiden
-under planlegging eller utbygging. Det største
-prosjektet er nytt regjeringskvartal. Eksempler på
-andre prosjekter er Ocean Space Laboratories og
-samlokalisering av campus ved NTNU. Dersom
-alle prosjektene som er under utbygging eller
-planlegging skal realiseres, vil utgiftene til byggeprosjekter i statlig sivil sektor anslagsvis øke fra
-vel 6 mrd. kroner i 2021 til knapt 15 mrd. kroner i
-2024.
-Også de regionale helseforetakene har planer
-om store bygningsinvesteringer. Dersom prosjektene som inngår i de siste økonomiske langtidsplanene til de regionale helseforetakene skal realiseres, ventes statens utgifter til investeringslån å
-øke fra om lag 8 mrd. kroner i 2021 til om lag 10
-mrd. kroner i 2024.
-Den faktiske utviklingen i utgiftene vil
-avhenge av hvilke prosjekter som settes i gang,
-når de igangsettes, og eventuelle endringer i pro-
-
-[Side 187]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-sjektene frem til igangsetting. Statlige investeringer og arbeidet med forbedring av byggeprosjekter gjennom god styring er nærmere omtalt i
-kapittel 12.
-FoU-bevilgninger – 1 pst. av BNP
-Regjeringen har en ambisjon om å øke den offentlige forskningsinnsatsen utover 1 pst. av BNP i en
-omstillingsfase, se St. Meld. 4 (2018–2019) Langtidsplan for forskning og høyere utdanning 2019–
-2028. I 2020 ligger samlede bevilgninger til
-forskning og utvikling (FoU) anslagsvis 1,1 mrd.
-kroner over 1 pst. av BNP. Over tid anslås kostnaden ved å videreføre en offentlig FoU-innsats på 1
-pst. av BNP til om lag 0,7 mrd. 2021-kroner årlig.
-I Langtidsplanen for forskning og høyere
-utdanning lanserer regjeringen tallfestede opptrappingsplaner på til sammen 1,5 mrd. kroner i
-perioden 2019–2022, hvorav om lag 0,4 mrd. kroner inngikk i budsjettforslaget for 2021.
-Regjeringen foreslo i budsjettet for 2021 norsk
-deltakelse i flere av EUs rammeprogram i neste
-programperiode. Dette vil også føre til økte bevilgninger til FoU i årene fremover.
-Bistand – 1 pst. av BNI
-Ved behandlingen av 2017-budsjettet vedtok Stortinget følgende: «Stortinget ber regjeringen avsette
-1 pst. av BNI til bistand i de årlige budsjetter.» Dersom BNI vokser i takt med BNP for FastlandsNorge, innebærer vedtaket at bistandsbudsjettet
-må øke med anslagsvis 0,8 mrd. 2021-kroner årlig.
-
-7.6
-
-Langsiktig bærekraft i offentlige
-finanser
-
-Dersom innretningen av skattesystemet og velferdsordningene holdes som i dag, vil utgiftene
-vokse mer enn inntektene allerede om få år. Lenger frem i tid øker utfordringene. Vurderingene
-av langsiktig bærekraft i offentlige finanser i dette
-avsnittet tar utgangspunkt i at det over tid må
-være balanse mellom offentlig netto finansformue
-og fremtidige offentlige inntekter på den ene
-siden, og fremtidige offentlige utgifter på den
-andre siden.
-Fondsavkastningen er blitt en stadig viktigere
-finansieringskilde for staten og bidro i 2019 til å
-finansiere om lag 13 pst. av offentlige utgifter. Det
-tilsvarte 8 pst. av fastlands-BNP, en økning fra 2½
-pst. i 2001.
-
-185
-
-Perioden med innfasing av store oljeinntekter i
-økonomien ligger i hovedsak bak oss, og fremover vil bidraget fra fondet til å finansiere offentlige utgifter samlet avta noe målt i forhold til verdiskapingen frem mot 2060, se figur 7.2 og omtalen i
-punkt 7.3.2. Samtidig vil en aldrende befolkning
-isolert sett føre til at veksten i offentlige utgifter
-tiltar. Ubalanser mellom utgifter og finansieringsgrunnlag må dekkes inn, enten gjennom lavere
-offentlige utgifter eller gjennom høyere skatter.
-Inndekningsbehovet uttrykker hvilke tilpasninger
-av skattenivået som vil være nødvendig for å finansiere offentlige utgifter for en gitt bruk av fondsmidler innenfor handlingsregelen. Tallfestingen av
-inndekningsbehovet tar utgangspunkt i at de
-fleste krisetiltakene avvikles i løpet av 2021, som
-er startåret for beregningene, og at fondsbruken
-er tilbake til litt under 3 pst. i 2022. Inndekningsbehovet beregnes ved økonomiske fremskrivinger, som presenteres i ulike forløp med ulike forutsetninger, herunder det såkalte demografiforløpet og basisforløpet.
-Fremskrivingene som ligger til grunn for tallfestingen av inndekningsbehovet illustrerer hvordan blant annet endringer i befolkningsstrukturen
-kan gi utfordringer for videreføringen av offentlige velferdsordninger i et langsiktig perspektiv.
-Fremskrivingene illustrerer utfordringene, men
-er ikke prognoser for den økonomiske utviklingen
-eller veksten i offentlige utgifter og sier heller
-ikke noe om hvordan inndekningsbehovet bør
-møtes.
-Demografiforløpet
-Befolkningsvekst bidrar til høyere sysselsetting,
-høyere fastlands-BNP og større skattegrunnlag –
-og økte offentlige utgifter. Utgiftene til alderspensjon vil øke med antallet alderspensjonister, utgiftene til helse- og omsorgstjenester vil øke med
-antallet eldre og utgiftene til skole og barnehage
-vil øke med antallet barn og unge. Befolkningsfremskrivingene omtalt i boks 7.4 viser at vi står
-overfor endringer i befolkningssammensetningen som vil ha betydning for utviklingen i offentlige utgifter og skatteinntekter.
-Demografiforløpet illustrerer betydningen av
-demografiske drivkrefter for utviklingen i offentlige inntekter og utgifter. I demografiforløpet videreføres innretningen av de offentlige velferdsordningene og arbeidsmarkedstilknytningen etter
-alder, kjønn og landbakgrunn på dagens nivåer.
-Årlig vekst i timeverksproduktiviteten i fastlandsøkonomien er anslått til 1,3 pst.
-
-[Side 188]
-
-186
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 7.4 Befolkningsfremskrivinger
-nye anslaget for befolkningen i 2060 er vel 6 pst.
-I Statistisk sentralbyrås befolkningsfremskrivinlavere enn tilsvarende anslag fra 2018 og 13 pst.
-ger fra juni 2020 anslås folkemengden i hovedallavere enn anslaget i 2016.
-ternativet å øke fra 5,4 millioner ved utgangen
-av 2019 til 6,1 millioner i 2060, se figur 7.8. Det
-Befolkning. 1000 personer
-7000
-
-7000
-
-6000
-
-6000
-
-5000
-
-5000
-
-4000
-
-4000
-
-3000
-
-3000
-
-2000
-
-2000
-
-1000
-
-1000
-
-0–14
-15–19
-20–66
-
-0
-1846
-
-1866
-
-1886
-
-1906
-
-1926
-
-1946
-
-1966
-
-1986
-
-2006
-
-2026
-
-2046
-
-2066
+Arealplanlegging er sentralt for å forebygge tap og skader som følge av flom og skred. Nye statlige planretningslinjer for klima- og energiplanlegging og klimatilpasning ble vedtatt i 2018. Her ble retningslinjene for klima- og energiplanlegging utvidet til å omfatte klimatilpasning. Formålet med retningslinjene er at kommunene, fylkeskommunene og staten gjennom sin planlegging blant annet skal bidra til å begrense eller unngå virkninger av klimaendringer. En digital veileder til retningslinjene ble publisert på Miljødirektoratets hjemmeside i desember 2019. Veilederen skal hjelpe kommunene til å ivareta hensynet til klima i planarbeidet. Den er også relevant for andre forvaltningsnivåer og private aktører som utfører tjenester for forvaltningen eller utvikler forslag til planer.
 
-67–74
-75+
+Kommunene har det lokale ansvaret for arealplanlegging, og vil i fremtiden kunne bli økonomisk ansvarlig for skader som skyldes manglende tiltak for å møte klimaendringer.
 
-0
-2086 2100
+Med utgangspunkt i plan- og bygningsloven vedtok regjeringen i 2019 nye nasjonale forventninger til regional og kommunal planlegging. Hensikten er å formidle regjeringens prioriteringer slik at fylkeskommunene og kommunene kan ta hensyn til disse i sitt planarbeid.
 
-Figur 7.8 Befolkningen fordelt på aldersgrupper. 1846–2100. 1 000 personer
-Kilde: Statistisk sentralbyrå.
+Kommunal og moderniseringsdepartementet og Klima- og miljødepartementet har bedt Miljødirektoratet gjennomgå status for klimarisiko i kommunene. Formålet er å få bedre oversikt over hvordan kommunene er eksponert for klimarisiko, status for kommunenes kompetanse på området og deres arbeid med å håndtere klimarisiko, spesielt i arealplanlegging.
 
-Nedjusteringen har sammenheng med lavere
-innvandring og et lavere utgangsnivå for fruktbarheten. Hovedalternativet i befolkningsfremskrivingene tar utgangspunkt i en årlig nettoinnvandring på noe over 10 000 personer, som er
-mer enn halvert sammenlignet med fremskrivingene fra 2016 og 2018. Fruktbarheten antas å ta
-seg opp igjen fra dagens nivå på 1,53 barn per
-kvinne til 1,74 barn per kvinne frem mot 2060.
-Det er om lag det samme langsiktige nivået som
-Finansdepartementet la til grunn i Perspektivmeldingen 2017. Anslagene for forventet levealder ved fødsel er litt oppjustert sammenlignet
-med fremskrivingene fra 2018. For menn antas
-forventet levealder ved fødsel å stige med 8 år til
-89 år i 2060, mens den for kvinner antas å øke
-med 6 år til 91 år i 2060.
-Den demografiske forsørgelsesbyrden, målt
-ved forholdet mellom personer som er 67 år og
+Detaljerte høydedata kan være nyttig for kartlegging og arealplanlegging, herunder i vurderingen av fare for naturskader. Prosjektet nasjonal detaljert høydemodell sikter mot å samle svært detaljerte høydedata for hele landet. Arbeidet vil gi bedre grunnlag for klimatilpasning og flom- og skredforebygging. Data tilrettelegges fortløpende på Kartverkets hjemmesider for fri nedlastning og bruk.
 
-eldre og personer i alderen 20–66 år, vil øke
-fremover, og økningen er mer markert enn i
-fremskrivingene fra 2016 og 2018, se figur 7.9.
-Lavere innvandring og høyere forventet levealder bidrar til denne oppjusteringen. Samtidig
-som veksten i samlet befolkning er nedjustert,
-er veksten i antallet personer over 80 år høyere
-frem mot 2060 enn i befolkningsframskrivingene fra 2016 og 2018. Store fødselskull fra
-midten av 1940-tallet bidrar, sammen med økt
-levealder, til at befolkingen over 80 år vil vokse
-betydelig utover på 2020-tallet, se figur 7.10. De
-samme fødselskullene bidro til en gunstig utvikling i andelen i yrkesaktiv alder frem til 2010.
-Lavere fruktbarhet bidrar de nærmeste årene til
-en nedgang i forholdet mellom barn og unge og
-befolkningen i yrkesaktiv alder sammenlignet
-med befolkningsfremskrivingene fra 2018.
+NVE gir kommunene råd og veiledning i arbeidet med å vurdere flom- og skredfare i arealplaner, og i spørsmål tilknyttet andre temaer under NVEs forvaltningsområde, slik som vassdrags- og energianlegg og vassdragsinngrep som vurderes etter energi- og vassdragslovgivingen. NVE kan fremme innsigelse til planer som er i strid med nasjonale og vesentlige regionale interesser innen NVEs saksområder.
 
-[Side 189]
+Skadeforsikringsforetakene har informasjon og kunnskap om klima- og naturskaderisiko som kan være nyttig for offentlige organer. Det er behov for en mer permanent løsning for deling av skadedata fra forsikringsselskapene. Regjeringen har derfor gjennom Prop. 136 L (2019–2020) fremmet forslag om en ny bestemmelse i sivilbeskyttelsesloven. Bestemmelsen vil gjøre det mulig for forsikringsselskapene å dele skadedata med DSB og andre offentlige organer gjennom Kunnskapsbanken. Kunnskapsbanken inneholder i første omgang hovedsakelig data om naturfare og naturhendelser, men kan på sikt utvides til å dekke hele samfunnssikkerhetsfeltet.
 
-2020–2021
+### Naturskadeforsikringsordningen
 
-187
+Naturskadeforsikringsordningen sikrer bred tilgang til forsikring mot naturskade, men kan ifølge Klimarisikoutvalget gi manglende insentiver til skadeforebygging for forsikringskundene og i kommunenes arealplanlegging. I Revidert nasjonalbudsjett 2019 varslet regjeringen at den vil vurdere om kryssende hensyn tilsier en gjennomgang av ordningen.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Naturskadeforsikringsordningen er innrettet slik at den som kjøper brannforsikring i Norge, automatisk også er forsikret mot naturskade. Den bygger på et solidaritetsprinsipp som betyr at premien fastsettes etter samme sats uansett risiko for naturskade. Alle har derfor mulighet til å få naturskadeforsikring uansett hvor bygningen ligger. Premiesatsen er for tiden 0,07 promille av brannforsikringssummen.
 
-Boks 7.4 forts.
+Forsikringsselskaper som plikter å erstatte naturskade, skal være medlemmer i Norsk Naturskadepool. Poolen fastsetter premiesatsen og utlikner forsikringsutbetalingene mellom forsikringsselskapene. I år hvor naturskadeforsikring går med overskudd, settes overskuddet av som naturskadekapital i det enkelte selskapets regnskap. Naturskadekapitalen tilhører selskapet, men kan bare brukes til dekning av fremtidige naturskader.
 
-Demograﬁske forholdstall. Andeler av befolkningen i alderen 20–66 år. Prosent
-0,6
+Når en brannforsikret bygning er skadet ved naturulykke, kan kommunen velge å ikke gi tillatelse til reparasjon eller gjenoppbygging om det er fare for ny naturskade på stedet. Fra 2018 gir naturskadeforsikringen skadelidte rett til erstatning for tap av tomt og bygninger i slike tilfeller. Samtidig ble grensen for forsikringsselskapenes samlede ansvar ved en enkelt naturkatastrofe hevet fra 12,5 mrd. til 16 mrd. kroner.
 
-0,6
+I vurderingen av naturskadeforsikringsordningen må hensynet til effektivitet veies mot et prinsipp om solidarisk ansvar. I høringsrunden til rapporten fra Klimarisikoutvalget ble det pekt på at utvalgets forslag til omlegging av ordningen vil kunne gjøre det dyrere og vanskeligere å få forsikring mot naturskade i utsatte områder.
 
-0,5
+### Bedre vurderinger av klimarisiko i offentlig sektor
 
-0,5
+Et godt kunnskapsgrunnlag er viktig for å håndtere klimarisiko i offentlig sektor på en best mulig måte. Det fremgår av avsnittene ovenfor at berørte offentlige virksomheter jobber aktivt med fysisk klimarisiko i dag. Klimarisikoutvalget anbefalte i tillegg et rammeverk for rapportering om klimarisiko i offentlig sektor og på nasjonalt plan. I Revidert nasjonalbudsjett 2019 varslet regjeringen å vurdere denne anbefalingen.
 
-0,4
+Regjeringen har utviklet en oversikt over klimarisiko i selskaper der staten er eier, se omtale og målsettinger i Eierskapsmeldingen (Meld. St. 8 (2019–2020) *Statens direkte eierskap i selskaper*).
 
-0,4
+Risiko for staten bør vurderes på porteføljenivå, og det er enkeltprosjektenes bidrag til samlet risiko som er relevant, ikke den isolerte risikoen det enkelte prosjekt står overfor alene. Det kan tilsi at risiko bør vurderes på sektornivå eller nasjonalt nivå. Regjeringen vil derfor videre vurdere hvordan et slik rammeverk eventuelt kan tilpasses og benyttes i offentlig sektor og på nasjonalt plan.
 
-0,3
+Klimarisikoutvalget anbefaler staten å vurdere om TCFD-rammeverket[^149] kan tilpasses og gjøres gjeldende også for offentlige virksomheter og norsk økonomi. Utvalget mener en tilpasning av TCFD-rammeverket til å se på et lands eksponering for klimarisiko vil være et viktig bidrag til økt innsikt og bedre håndtering av klimarelaterte risikofaktorer for både privat og offentlig sektor. Utvalget setter i sin rapport opp forslag til et slikt rammeverk for klimarisikorapportering for norsk økonomi.
 
-0,3
+Når offentlige tiltak utredes, må klimarisiko vurderes der den gjør seg gjeldende. Klimarisikoen må ses i sammenheng med annen risiko og rammeverk som brukes for å håndtere risiko generelt. Som en oppfølging av Klimarisikoutvalgets rapport, vil eksisterende veiledningsmateriale om samfunnsøkonomiske analyser, inkludert veilederne for de mest berørte sektorene, gjennomgås for å sikre at klimarisiko er tilstrekkelig ivaretatt.
 
-0,2
+### Klimarisiko i privat sektor
 
-0,2
+Klimarisikoutvalget anbefaler at norske bedrifter tar i bruk TCFD-rammeverket for rapportering av klimarisiko på selskapsnivå. Utvalget mener at man bør vente med å innføre detaljerte lovkrav og anbefaler at norske myndigheter retter oppmerksomheten mot regelverksutviklingen i EU og i hvilken grad anbefalingene fra TCFD følges opp i markedet. Regjeringen mener at store norske virksomheter i sin selskapsrapportering bør inkludere informasjon om hvordan selskapet påvirkes av og håndterer klimarisiko. Hensynet til sammenlignbar rapportering på tvers av selskaper, sektorer og land tilsier at selskapene bør følge internasjonale standarder som TCFD-rammeverket. Fravær av rapportering der eiere ber om det, vil ikke være tillitsvekkende.
 
-0,1
+Klimaendringene og samfunnets tilpasning til dem samt overgang til et lavutslippssamfunn i tråd med Parisavtalens mål kan skape nye sårbarheter i det finansielle systemet, se nærmere omtale i kapittel 2.8 i Finansmarkedsmeldingen 2020. Norges Bank og Finanstilsynet har begge blitt medlem i «Network for Greening the Financial System». Nettverkets mål er å bygge kunnskap og spre beste praksis med hensyn til å håndtere klimarelatert risiko innenfor det finansielle systemet, og samtidig bidra til å fremme finansiering av investeringer som underbygger en bærekraftig utvikling. Regjeringen gir en nærmere omtale av arbeidet med å identifisere og håndtere klimarisiko i finansmarkedene i Finansmarkedsmeldingen 2020. I mars 2020 sluttet regjeringen seg til EUs internasjonale nettverk for bærekraftig finans («International Platform on Sustainable Finance»). Finansdepartementet representerer Norge i nettverket.
 
-0,1
+Velfungerende finansmarkeder fordeler kapital i henhold til forventet lønnsomhet, justert for risiko. Mangel på informasjon om klimarisiko i ulike investeringer kan gjøre det vanskeligere for markedet å prise risiko. Det kan føre til at kapitalmarkedene ikke formidler kapital til investeringene som gir best risikojustert avkastning. For at finansmarkedene så effektivt som mulig skal kunne bidra til omstilling og et samfunn med lave utslipp, har aktørene behov for kunnskap og informasjon om risikoen som følger av endringer i klima og klimapolitikk. For å legge til rette for at investeringer skjer på bakgrunn av informerte vurderinger av klimarelatert risiko har det blitt tatt initiativ til bedre, og mer sammenlignbar rapportering om hvilken risiko klimaendringer og endret klimapolitikk utgjør for selskapers forretningsmodeller.
 
-0
+Klima er en viktig, finansiell risikofaktor for Statens pensjonsfond utland (SPU) og Statens pensjonsfond Norge (SPN). For et langsiktig og bredt diversifisert fond som SPU, vil avkastningen på fondets investeringer over tid ha nær sammenheng med den avkastning som oppnås i de globale aksje- og obligasjonsmarkeder. Klimarelaterte risikofaktorer som påvirker veksten i verden, vil derfor også være relevante risikofaktorer for fondet. Risikoen kan likevel variere mellom aktivaklasser, geografier og industrier. Det vil også være store forskjeller mellom selskapene innad i en industri. Tilsvarende vil avkastningen av SPN i stor grad følge verdiskapingen i de markedene som fondet er investert i.
 
-0
-1970
+Finansdepartementet har igangsatt et arbeid for å belyse på hvilke måter klimaendringer, klimapolitikk og det grønne skiftet vil kunne berøre SPU. Dette vil bli omtalt i meldingen om Statens pensjonsfond våren 2021, se omtale i kapittel 2.
 
-1980
+### Klimarisiko i utbygging av oljefelt
 
-1990
+Petroleumssektoren står overfor både fysisk risiko og overgangsrisiko. Det er krav til enhver utbygging på norsk sokkel at den er tilpasset de natur- og klimamessige forhold på feltet, herunder eventuelle forventede endringer som følge av vær- eller klimaendringer. Overgangsrisiko dreier seg om mulige endringer i olje- og gasspriser eller driftskostnader på sikt som følge av teknologiutvikling, eller en ambisiøs global klimapolitikk.
 
-2000
+Det er oljeselskapene som, innenfor de rammene myndighetene har satt for petroleumsvirksomheten, planlegger og gjennomfører virksomheten på norsk sokkel. Et utbyggingsprosjekt påvirkes av en rekke risikoforhold av geologisk, teknisk, gjennomførings- og markedsmessig art. Vurderingen av usikkerheten knyttet til fremtidige olje- og gasspriser og kostnader knyttet til fremtidige utslipp fra produksjonen er økonomisk risiko som aktørene i næringen tar hensyn til i sin virksomhet.
 
-2010
+Olje- og gassmarkedet har alltid vært syklisk, noe som gjør at aktørene alltid har måtte forholde seg til produktprisrisiko. Finansmarkedene og selskapene krever en forventet avkastning for investeringer i petroleumsprosjekter som hensyntar det totale risikobildet. Avkastningskravet reflekterer risikoen i prosjektene uansett hvilke forhold den har opphav i. Risikoen er knyttet til en rekke faktorer, herunder fremtidige olje- og gasspriser, kostnader, teknologi og geologi samt fremtidige klimatiltak.
 
-2020
+Når oljeselskapene har besluttet å investere i et utbyggingsprosjekt, leverer de, etter at de enkelte selskapenes styrende organer har tatt investeringsbeslutning basert på selskapsinterne kriterier, en felles plan for utbygging og drift (PUD) til myndighetene. Selskapene baserer sin investeringsbeslutning på egne analyser av lønnsomhet og risiko. Aktører i kapitalmarkedet er gjerne involvert både på eier- og långiversiden. Rettighetshavergruppen som leverer inn PUD beskriver lønnsomhet og risiko for det konkrete prosjektet i utbyggingsplanen. Myndighetene stiller gjennom «Veiledning til plan for utbygging og drift» (PUD/PAD-veilederen) krav til at selskapene viser den totale økonomiske risiko i utbyggingsprosjektet med de viktigste usikkerhetsfaktorene. Stortinget godkjenner prosjektene før utbygging. Stortinget forelegges de største prosjektene før utbyggingsplanen sluttbehandles av Olje- og energidepartementet. I praksis presenterer selskapene i utbyggingsplanen sensitivitetsanalyser for store endringer i blant annet pris på olje og gass, ressursgrunnlag, investeringer og driftskostnader, herunder eventuell kvotepris og CO<sub>2</sub>-avgift. Sensitivitetsintervallet ligger typisk mellom 30 og 40 pst. avvik fra den forventede prisen som er utgangspunktet for lønnsomhetsberegningene. Sensitivitetsanalysen inneholder også en analyse av hvor lav olje- og gasspris et prosjekt kan tåle og fortsatt være lønnsomt (balansepris). I sin rapport viser Klimarisikoutvalget til at det mye som tyder på at oljeselskapene benytter et høyere avkastningskrav enn staten ved prosjektvurderinger. Dette trekker i retning av lavere investeringer på norsk sokkel enn det som er samfunnsøkonomisk lønnsomt. Utvalget viser videre at et gjennomgående trekk på norsk sokkel er at utbyggingsprosjekter har kort tilbakebetalingstid, noe som gjør at prisene på olje og gass lengre frem i tid har mindre betydning for om utbyggingene er lønnsomme. Utvalget viser også til at en stadig større andel av aktiviteten på norsk sokkel foregår i regi av selskaper med svært tett eieroppføling noe som setter normene for kapitalbruk og avkastning. I sin rapport peker utvalget også på at investeringsbeslutninger på norsk sokkel er avhengig av investeringsbeslutninger hos flere selskaper da aktiviteten drives av flere selskaper sammen i rettighetshavergrupper. Utvalget skriver videre at klimarisiko ikke i seg selv tilsier at beslutningssystemet for investeringer i petroleumssektoren bør endres. Ifølge Klimarisikoutvalget vil slike prissensitiviteter «*antakelig i stor grad fange opp virkningene også av en strammere klimapolitikk. En naturlig videreutvikling av dette rammeverket er å knytte disse vurderingene av robusthet til scenarioene for stresstesting av petroleumsformuen som helhet*». Sensitivitetsanalysene gir en indikasjon på petroleumsprosjektenes robusthet overfor endrede forutsetninger. Det vil alltid være usikkerhet knyttet til fremtidig pris på petroleum. Det gjelder også ved en utvikling i tråd med Parisavtalens temperaturmål. Regjeringen vil stille krav til at selskapene synliggjør klimarisiko i sine utbyggingsplaner. Ifølge Klimarisikoutvalget vil mer systematisk og sammenlignbar informasjon om robustheten ved nye utbyggingsprosjekter i møte med klimaendringene styrke tilliten til beslutningssystemet og samtidig gi økt innsikt om utviklingen i klimarisiko for den samlede gjenværende petroleumsformuen.
 
-2030
+For nærmere omtale av stresstesting av nasjonalformuen vises det til avsnitt 3.5.
 
-2040
+## Tap av naturmangfold
 
-2050
+Naturmangfoldet er menneskenes livsgrunnlag. Mangfoldet av dyr, planter og økosystemer gir oss blant annet tilgang til rent vann og ren luft, mat, medisiner og byggematerialer. Naturen binder store mengder karbon og bidrar dermed til å dempe global oppvarming.
 
-0–19 år
+Reduksjonen i verdens naturmangfold skjer raskere enn noen gang før i menneskehetens historie.[^150] Naturpanelets globale utredning om naturens tilstand, har vurdert naturens bidrag til menneskenes velstand og velferd. Produksjonen av mat, fisk, bioenergi og materialer har økt siden 1970, men på måter som i mange tilfeller ikke er bærekraftige. Det reduserer naturens evne til å understøtte grunnleggende tjenester i fremtiden. Landbruksproduksjonen er om lag tredoblet. Det har i hovedsak skjedd gjennom økt produksjon per arealenhet. En del steder er imidlertid jordkvaliteten redusert, og det har vært negativ utvikling i naturlige pollinatorer.
 
-2018
+Ifølge Naturpanelets rapport har endret bruk og nedbygging av naturarealer samt overutnyttelse av biologiske ressurser bidratt til tap av naturmangfold. En fersk rapport fra Food and Land Use Coalition (FOLU) beskriver potensialet som ligger i omlegging av verdens matvaner og endring i produksjonsmetoder, blant annet gjennom riktig prising av karbon og vann.[^151]<sup>,</sup>[^152] Dernest er klimaendringer en stadig viktigere tapsfaktor. Forurensning og invaderende fremmede arter er de to siste viktige enkeltfaktorene bak reduksjonen i naturmangfoldet.
 
-2016
+Verdens samlede areal av skog har endret seg relativt lite de siste tiårene. Likevel har det vært en betydelig reduksjon av tropisk skog, som har særlig stort biologisk mangfold.
 
-67 år og eldre
+Fra 1960 til 2000 ble verdens fangst av villfisk mer enn doblet, men har de siste 20 årene flatet ut. Om lag en tredel av verdens fiskebestander er overfisket. Samtidig har det vært sterk vekst i oppdrett, og på verdensbasis er produksjonen nå større fra oppdrett enn fra villfisk. Utviklingen innenfor fiske følger en generell trend der det genetiske mangfoldet blir redusert over tid, noe som blant annet kan gjøre bestandene mindre tilpasningsdyktige til endringer i livsmiljøet, herunder klima. Tap av genetisk mangfold i jordbruket utgjør en risiko for den globale matsikkerheten. Redusert naturmangfold innskrenker også en del av grunnlaget for utvikling av nye medisiner.
 
-20182
+Tap av naturmangfold er en global utfordring. Den skiller seg fra klimaproblemet ved at skaden avhenger av hvor naturinngrep og andre påvirkninger skjer. Men det er en gjensidig sammenheng mellom klima og naturmangfold. Klimaendringene skader naturmangfoldet fordi arter og økosystemer ikke er i stand til å tilpasse seg eller flytte i takt med økende temperaturer. Dette kan være særlig kritisk i økosystemer med spesiell eller liten artssammensetning, og når menneskelig aktivitet benytter arealer det kunne være aktuelt for arter å flytte til. Hav, jord og planter tar opp store mengder karbon, og bevaring av slike naturlige karbonlagre er et viktig tiltak for å redusere utslipp av CO<sub>2</sub>. Iblant kan det være konflikt mellom klimapolitikk og hensyn til naturmangfold. Et eksempel er produksjon av biodrivstoff eller skogplanting på bekostning av naturskog og andre naturlige økosystemer.
 
-20163
+En rapport fra FNs miljøprogram UNEP, GEO-6, slår også fast at til tross for stor innsats er det behov for ytterlige tiltak hvis en skal klare å stanse miljøforringelse globalt og dermed oppfylle miljødimensjonen i bærekraftsmålene for 2030.[^153] Rapporten peker på utryddelse av arter og landforringelse, sammen med klimaendringer, luftforurensning, marin forsøpling og redusert vannkvalitet. Områder med sterkt forringede økosystemer dekker om lag 29 pst. av landjorda. Områder med høy befolkningstetthet er gjennomgående mest utsatt.
 
-80+
+FNs konvensjon om biologisk mangfold er en sentral global avtale for bevaring og bærekraftig bruk av det biologiske mangfoldet. Nesten alle land har sluttet seg til Aichi-målene, som konkretiserer de generelle bestemmelsene i konvensjonen. På verdensbasis er nå om lag 15 pst. av landområdene og 7,5 pst. av havområdene ivaretatt gjennom ulike bevaringstiltak. Selv om dette er betydelig, er det fortsatt ikke tilstrekkelige til å sikre det biologiske mangfoldet. Mest avgjørende er å etablere og håndheve avtaler som regulerer uttak av fisk og andre ressuerser og hindrer foruresning. I Norge er vel 4 pst. av havområdene beskyttet som marine verneområder. Av større betydning er det at mer enn 50 pst. av norske havområder er ivaretatt gjennom ulike arealbaserte forvaltingstiltak.
 
-20184
+Stadig flere land har utviklet nasjonale strategier og handlingsplaner for bevaring av biologisk mangfold, men gjennomføringen er svak. Viktig arbeid gjenstår for å sikre at arealer som benyttes til blant annet jordbruk, akvakultur og skogbruk, forvaltes bærekraftig. Ikke-bærekraftig produksjon og forbruk er også en alvorlig og økende utfordring. Aichi-målene for 2020 vil derfor i det store og hele ikke nås. De negative trendene for økosystemer og biologisk mangfold vil undergrave fremgangen for 35 av de 44 delmålene under bærekraftsmålene som knytter seg til fattigdom, sult, helse, vann, byer, klima, hav og jord. Det forhandles nå om et nytt globalt rammeverk for naturen, som vil bli vedtatt på det første partsmøtet for konvensjonen om biologisk mangfold. Norge prioriterer blant annet å få på plass en ny mekanisme for å bedre gjennomføring av målene. Dette vil kunne innebære regelmessig rapportering og vurderinger av både nasjonal og global fremgang mot målene.
 
-20165
+Det meste av naturmangfoldet befinner seg utenfor områder underlagt arealbaserte tiltak, og vi må derfor sikre god forvaltning av alle arealer. I Havpanelet, som statsministeren leder, forplikter landene seg til at alle deres havområder skal forvaltes på en god måte. Naturpanelet er tydelige på at dagens globale utvikling med forringelse av natur vil føre til at Parisavtalen og FNs bærekraftsmål, som integrerer den økologiske dimensjonen med den økonomiske og sosiale, ikke nås. Bruk av naturen reguleres i veldig mange ulike bindende og ikke-bindende avtaler.
 
-2060
+### Utviklingen i Norge
 
-Figur 7.9 Demografiske forholdstall. Andeler av befolkningen i alderen 20–66 år. Prosent
-Kilde: Statistisk sentralbyrå.
+Sett i forhold til arealet har Norge en svært variert natur, og vi har lav befolkningstetthet. Tilstanden for naturmangfoldet er bedre hos oss enn i verden sett under ett. Selv om vi har opprettholdt bosetting i store deler av landet, har vi også landområder som ikke er sterkt påvirket av menneskelig aktivitet. I vår lille, åpne økonomi vil en god del av vårt avtrykk på naturmangfoldet være indirekte, og skje i de landene der varene vi importerer blir produsert.
 
-Befolkning
-100000
+Selv om tilstanden i norske økosystemer samlet er relativt god, har også vi utfordringer i våre økosystemer. Den klart sterkeste påvirkningsfaktoren er arealinngrep og arealbruksendringer. Naturindeksen for Norge viser at utfordringene gjelder flere av våre viktigste økosystemer. Ifølge indeksen har hav, kyst, fjell og åpent lavland hatt en svak nedgang i tilstanden de siste ti årene, mens skog har hatt en fremgang i den samme perioden. For våtmark er tilstanden tilnærmet stabil, men her er kunnskapsgrunnlaget spesielt svakt.
 
-100000
+Vi har tre nasjonale mål for naturmangfoldet i Norge.
 
-80000
+Det første målet er *at økosystemene skal ha god økologisk tilstand og levere økosystemtjenester*. Regjeringen har satt i gang et arbeid for å klargjøre hva en god tilstand i de enkelte økosystemene er, for deretter å fastsette forvaltningsmål. Når slike mål er fastsatt, vil regjeringen innrette den samlede virkemiddelbruken med sikte på å opprettholde tilstanden der den er god nok, eller forbedre tilstanden der den ikke er god nok.
 
-80000
+Arbeidet med å styrke norsk vannforvaltning etter vannforskriften, som gjennomfører EUs vanndirektiv i norsk rett, fortsetter. De helhetlige og sektorovergripende vannforvaltningsplanene med tilhørende tiltaksprogram er et viktig verktøy for å nå målet om godt vannmiljø i ferskvann, kystvann og grunnvann i Norge.
 
-60000
+Intakte myrer er viktige for naturmangfold og vannregulering, og de binder store mengder karbon. Forbud mot nydyrking av myr og restaurering av myr er tiltak som gjennomføres i Norge som kombinerte klima- og naturmangfoldstiltak – såkalte naturbaserte løsninger.
 
-60000
+Det andre nasjonale målet er at *ingen arter og naturtyper skal utryddes*, og at utviklingen til truede og nær truede arter og naturtyper skal bedres. Norsk rødliste for arter og Norsk rødliste for naturtyper angir hvilke arter og naturtyper som er vurdert som truet og nær truet. Av de 20 915 vurderte artene er om lag 5 pst. kritisk truet eller sterkt truet. Om lag 6 pst. vurderes som sårbare. Av de 258 vurderte naturtypene er om lag 3 pst. vurdert å være kritisk truet og 9 pst. sterkt truet, mens 17 pst. vurderes som sårbare. Regjeringen vurderer virkemidler etter naturmangfoldloven for å gi arter og naturtyper en særlig beskyttelse. Andre målrettede virkemidler for truet natur inkluderer bruk av juridiske sektorvirkemidler, bruk av plan- og bygningsloven og innsigelse til planer om inngrep i og nedbygging av naturområder, handlingsplaner og miljøforvaltningens og sektorenes økonomiske virkemidler til skjøtsel av leveområder, restaurering av ødelagt natur, og fjerning av fremmede arter. Dette skal bedre tilstanden for Norges mest truede arter og truede naturtyper.
 
-40 år
+Det tredje nasjonale målet er at *et representativt utvalg av norsk natur skal bevares for kommende generasjoner*. I dag er om lag 17 pst. av Norges fastlandsareal vernet som nasjonalparker, naturreservater eller landskapsvernområder. Vernet omfatter om lag 35 pst. av arealet over 900 meter over havet, slik at målet om representativt vern stort sett er oppnådd her. I lavtliggende områder er verneandelen til dels betydelig lavere. 4,1 pst. av norske havområder er beskyttet etter miljølovgivningen. Vernet omfatter om lag 3,6 pst. av hav og kystvann innenfor 12 nautiske mil langs fastlandet, og 4,5 pst. av skogen er vernet. Målet er å verne 10 pst. av skogarealet.
 
-40000
+## Forurensinger
 
-40000
+### Luftforurensinger
 
-67 år
+Luftforurensninger medfører risiko for skader på menneskers helse og på økosystemer. Luftforurensning skiller seg fra for eksempel klimautfordringen ved at det har avgjørende betydning hvor utslipp skjer og hvordan forurensningen spres i atmosfæren. Byer rammes hovedsakelig av egne utslipp. Luftforurensing kan også fraktes over lange avstander på tvers av landegrenser. Både lokale og nasjonale tiltak er avgjørende for å bedre luftkvaliteten. Internasjonale avtaler er viktige for å redusere grenseoverskridende luftforurensning. Tiltak for å redusere luftforurensning vil også kunne redusere utslipp av klimagasser.
 
-20000
+Helseskadelig luftforurensing fører til tap av leveår og redusert helsetilstand. På verdensbasis er lokal luftforurensning i byer og tettsteder et alvorlig miljøproblem. Health Effects Institute har anslått at på verdensbasis dør årlig om lag 4,4 mill. mennesker som følge av utendørs luftforurensning.[^154] Det europeiske miljøbyrået, EEA, har anslått at mellom 276 000 og 543 000 for tidlige dødsfall i EU i 2018 kunne tilskrives eksponering for fint svevestøv (PM<sub>2,5</sub>).[^155] Norge er et av landene med best luftkvalitet i Europa, ifølge EEA, se figur 6.8. Likevel har instituttet beregnet over 1 400 for tidlige dødsfall årlig som følge av luftforurensing i Norge.
 
-20000
+Luftforurensning. Konsentrasjon av PM<sub>2,5</sub>. 2016. µg/m<sup>3</sup>
 
-0 år
+Verdens helseorganisasjon.
 
-80 år
+Lokal luftforurensing er redusert i Norge det siste tiåret, men er fortsatt en utfordring en del steder. Utslipp fra veitrafikk, inkludert slitasje av vei, dekk og bremser, og fra forbrenningsprosesser i kjøretøysmotorer og utslipp fra vedfyring, er hovedkildene til høye nivåer av luftforurensing i Norge. Skipstrafikk og havneaktivitet kan også bidra til luftforurensing lokalt, og industrivirksomhet er noen steder en viktig kilde. Nitrogendioksid (NO<sub>2</sub>) og veistøv (PM<sub>10</sub>) er mest utfordrende for byer med mye trafikk, mens svevestøv av små partikler (PM<sub>2,5</sub>) generelt kan være et problem både i større byer og i en del mindre byer og tettsteder.
 
-0
+Tidligere var det nasjonale målet for luftkvalitet knyttet til høye forurensningsnivåer over kortere perioder. De mest alvorlige helseeffektene oppstår imidlertid ved langtidseksponering. Regjeringen endret derfor Norges mål fra 2017 slik at det nå er knyttet til årsmiddelkonsentrasjoner, og ikke times- og døgnmiddelkonsentrasjoner. Grenseverdiene for partikler (svevestøv) ble innskjerpet fra 2016. I alle norske byer er konsentrasjonen under grenseverdiene for de minste partiklene, PM<sub>2,5</sub>, mens overskridelser av grenseverdiene for de litt større partiklene, PM<sub>10</sub>, varierer noe fra år til år.
 
-0
-1846 1866 1886 1906 1926 1946 1966 1986 2006 2026 2046 2066 2086 2100
+Flere byer og tettsteder har iverksatt tiltak for å redusere utslippene. For de minste partiklene (PM<sub>2,5</sub>) har utslippene per kjøretøy gått ned på grunn av bedret motorteknologi, og det har vært en jevn utskifting av gamle vedovner med mer rentbrennende ovner. I tillegg har internasjonale avtaler bidratt til reduksjon i langtransporterte forurensinger, som er en viktig kilde for PM<sub>2,5</sub>. Tiltak som begrenser produksjon og spredning av svevestøv er blant annet renhold av veier, støvdemping, piggdekkgebyr og tiltak som reduserer kjøretøyenes fart og sikrer bedre flyt i trafikken. Ved akutt lokal luftforurensing kan det i byområder både iverksettes midlertidige endrede bompengetakster eller midlertidige forbud mot bestemte grupper av kjøretøy innenfor et område. Kommunene har i dag også mulighet til å etablere lavutslippssoner av hensyn til lokal luftkvalitet.
 
-Figur 7.10 Befolkningen i alderen 0, 40, 67 og 80 år. 1846–2100
-Kilde: Statistisk sentralbyrå.
+Luftforurensing kan også skade økosystemer og vegetasjon. Forsuring av ferskvann som følge av utslipp av nitrogenoksider (NO<sub>X</sub>), ammoniakk (NH<sub>3</sub>) og svoveldioksid (SO<sub>2</sub>), er fortsatt et merkbart miljøproblem i Norge, selv om det har avtatt betydelig siden 1980. Forsuring fører til redusert vannkvalitet og påvirker fiskebestander i vann og vassdrag i Sør-Norge. Over 80 pst. av nedfallet av svovel og nitrogen i Norge kommer fra kilder utenfor landets grenser. Tiltak som er gjennomført under Gøteborgprotokollen og tidligere internasjonale avtaler, har medført vesentlige utslippsreduksjoner i Europa, og følgelig også vesentlige reduksjoner i forurensningsbelastningen i Norge.
 
-Befolkningsfremskrivingene innebærer at i 2060
-vil litt over hver fjerde innbygger i Norge være
-innvandrer eller barn av innvandrere. I hovedalternativet i befolkningsfremskrivingene vil det
-meste av innvandringen fremover komme fra
+Flyktige organiske forbindelser (NMVOC), som også reguleres under Gøteborgprotokollen, kan inneholde kreftfremkallende stoffer. Disse forbindelsene bidrar, sammen med NO<sub>X</sub>, også til at det dannes bakkenært ozon, som kan føre til skader på helse, avlinger, annen vegetasjon og materialer. Bortsett fra ammoniakk, har norske utslipp av de nevnte gassene avtatt det siste tiåret. De årlige utslippene er nå under eller nær de nivåer Norge har forpliktet seg til ikke å overskride i den reviderte Gøteborgprotokollen. Forpliktelsene gjelder fra og med 2020.
 
-Asia, Afrika, Latin-Amerika eller Øst-Europa
-utenfor EU (landgruppe 3). Andelen innvandrere fra denne landgruppen vil trolig utgjøre
-drøyt 14 pst. av Norges befolkning om 40 år, mot
-7 pst. i dag.
+### Helse- og miljøfarlige kjemikalier og avfall
 
-[Side 190]
+Industrielt fremstilte kjemiske stoffer har mange nyttige anvendelser, men kan også virke negativt inn på miljøet og på menneskers helse. De mest skadelige er lite nedbrytbare og kan hope seg opp i levende organismer, og kan ha alvorlige langtidseffekter. Slike stoffer kan gjenfinnes i drikkevann og i maten vår. Norge har et nasjonalt mål om å stanse bruk og utslipp av slike miljøgifter og stoffer med tilsvarende bekymring. Utslippene av mange fleste miljøgifter er betydelig redusert siden 1995, blant annet som følge av strenge utslippskrav, regulering av industri og produkter, krav til avfallsbehandling og oppryddingstiltak i gamle forurensninger. Det er allikevel fortsatt utfordringer for å nå målet, særlig for nyere stoffer på markedet.
 
-188
+Miljøgifter og andre helse- og miljøfarlige kjemikalier spres blant annet via luft, vann, næringskjeder og i produkter som handles mellom land. Polare områder kan være særlig sårbare for utslipp og spredning av slike kjemikalier. For Norge er det derfor spesielt viktig med internasjonale reguleringer for å stanse bruk og utslipp i hele regioner og over hele verden, også når det gjelder håndtering og gjenbruk av avfall. Internasjonale avtaler sikrer også like rammevilkår for næringslivet på tvers av landegrenser. I tillegg til bruk av nasjonale virkemidler er norsk kjemikaliepolitikk derfor særlig rettet inn mot å videreutvikle det felles europeiske kjemikalieregelverket, særlig REACH, og de globale konvensjonene om kjemikalier og avfall.
 
-2020–2021
+Økt forbruk gir mer avfall. Stadig bedre håndtering av avfallet gjør at utslippene både av miljøgifter og klimagasser fra avfallsbehandling har gått ned. I dag samles 99 pst. av det farlige avfallet i Norge og leveres til godkjent behandling. I perioden 2015–2018 er matsvinnet i kartlagte deler av matbransjen redusert med anslagsvis 12 pst. I 2017 inngikk myndighetene og aktører i matkjeden en bransjeavtale mot matsvinn. Målet for avtalen er å halvere matsvinn innen 2030 i tråd med FNs bærekraftsmål. Som en oppfølging av avtalen utvikles det et rapporteringssystem for hele matkjeden som vil gi bedre statistikk.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Regjeringen vil utvikle en nasjonal strategi for sirkulær økonomi. Strategien skal bidra til å beskytte miljøet, redusere klimagassutslipp og sikre bærekraftig produksjon og konsum. Strategien skal også bidra til mer effektiv ressursutnyttelse og dermed legger til rette for bedre konkurranseevne for norsk næringsliv. Norge har langt på vei felles produkt- og avfallsregelverk med EU. EU-kommisjonen har lansert omstillingen til en sirkulær økonomi i kjernen av sin nye vekststrategi, *en grønn giv.*
 
-Antakelsen om videreføring av velferdsordningene innebærer at ressursbruken i offentlig tjenesteyting knyttes til befolkningsutviklingen. For
-individrettet tjenesteyting videreføres dagens
-nivåer for gjennomsnittlig ressursbruk i form av
-arbeidsinnsats per innbygger etter kjønn og alder.
-For eksempel holdes gjennomsnittlig ressursinnsats innenfor helse- og omsorgstjenester i hjemmet for en 80 år gammel kvinne i 2060 på samme
-nivå som i dag. For ikke-individrettet tjenesteyting, for eksempel politi og offentlig administrasjon, knyttes ressursbruken til samlet befolkningsvekst. Utviklingen i produktinnsats og investeringer i offentlig tjenesteyting antas å følge bruken av arbeidskraft i offentlig sektor.
-Produktivitetsvekst i offentlig tjenesteyting vil
-legge til rette for noe økt kvalitet på tjenestene,
-eller at ressursbehovet kan gå ned. I fremskrivingene holdes ressursbruken målt per innbygger
-konstant. Produktivitetsvekst i offentlig tjenesteyting tas dermed ut gjennom høyere standard i stedet for å trekkes inn og omdisponeres til andre
-formål. Fremskrivingene vil dermed i noen grad
-kunne overvurdere hvor mye ressurser som må
-til for å videreføre tjenesteinnholdet i ordningene
-fra dagens nivå.
-Aldringen av befolkningen trekker i retning av
-at offentlige utgifter, og spesielt utgifter til helse
-og omsorgstjenester for eldre, vil vokse sterkt
-fremover og utgjøre en stadig økende andel av
-BNP for Fastlands-Norge. Utgiftsveksten vil bli
-særlig markert for kommunene. I motsatt retning
-bidrar lave fødselstall til at at utgiftene rettet mot
+### Marin plastforsøpling og spredning av mikroplast
 
-barn og unge stiger lite. Med en voksende befolkning må også fondsavkastningen deles på flere
-slik at en større andel av velferdsordningene
-finansieres med utgangspunkt i verdiskapingen i
-fastlandsøkonomien. Frem mot 2060 gir demografiforløpet et inndekningsbehov tilsvarende 5,8 pst.
-av fastlands-BNP, se tabell 7.2.
-Basisforløpet
-I basisforløpet justeres forutsetningene i demografiforløpet på enkelte områder for å gi et mer
-realistisk forløp for å vurdere de langsiktige utfordringene for finanspolitikken.
-For det første innebærer antagelsen i demografiforløpet at standarden, målt ved arbeidsinnsats i offentlig tjenesteyting per innbygger, holdes
-uendret på dagens nivå, et markert brudd med
-utviklingen de siste 40 årene. På samme måte som
-i forrige perspektivmelding er det i basisforløpet
-innarbeidet fortsatt standardøkning både gjennom gjennomsnittlig ressursbruk per innbygger
-og gjennom høyere vekst i produktinnsats og
-investeringer sammenlignet med veksten i bruk
-av arbeidskraft, se tabell 7.2 og boks 7.6 for en
-sammenligning med fremskrivingene til Perspektivmeldingen 2017. Standardøkningen i basisforløpet er likevel begrenset sammenlignet med utviklingen perioden 1993–2017.
-For det andre vil økt levealder kunne gi flere
-friske leveår. Basisforløpet tar utgangspunkt i at
-det vil kunne redusere bruken av omsorgstjenester sammenlignet med en videreføring av
+Marin plastforsøpling og spredning av mikroplast er et økende globalt miljøproblem. Plast er nyttig i bruk, blant annet fordi stoffet er så holdbart. Det gjør imidlertid at plast er et alvorlig miljøproblem når den havner på avveie. Det kan ta flere hundre år før plast brytes ned i sjøen. Plastavfall kan transporteres med havstrømmene over store avstander og finnes igjen langt fra kilden – også urørte områder med liten menneskelig aktivitet, som i Arktis. På verdensbasis kommer de største mengdene plastavfall fra land med rask økonomisk vekst og uten gode system for avfallshåndtering, blant annet i Asia.
 
-Tabell 7.2 Inndekningsbehov i offentlige finanser i 2030 og 2060. Andel av BNP Fastlands-Norge. Prosent
-2030
+Mulighetene for økonomisk utnytting av ressursene i havet er store. Størst verdiskaping får vi ved å bruke havene på en bærekraftig måte. Denne tenkningen ligger til grunn for anbefalingene fra Havpanelet. Dette innebærer å opprettholde god økologisk tilstand. Det er viktig i et nasjonalt perspektiv, men også grunnleggende i vårt internasjonale engasjement. Marin plastforsøpling kan også true matsikkerhet og mattrygghet. Sjømat er en viktig bidragsyter til verdens matsikkerhet og ernæring. Det må legges til rette for bærekraftig forvaltning av havmiljø, akvakultur og fiskeri, matsikkerhet og ernæring.
 
-2060
+For å evaluere effektiviteten av tiltak er det behov for å overvåke marin forsøpling og mikroplast i hav og kystmiljøet og utvikle standardiserte målemetoder og indikatorer for dette nasjonalt og internasjonalt.
 
-2060 PM17
+Avfallet som havner langs norskekysten, kommer både fra norske kilder og fra andre land. For å bekjempe marin forsøpling trengs tiltak både nasjonalt og internasjonalt. Regjeringen har en bred tilnærming til å redusere marin forsøpling og spredning av mikroplast.[^156] I Norge er det forbudt å forsøple, og vi har et velfungerende avfallshåndteringssystem. Likevel havner plastavfall og mikroplast i havet også fra norske kilder. Særlig gjelder det plastavfall fra fiskeri- og oppdrettsnæringen og avfall fra forbrukere. En rekke EU-initiativer mot plastforurensning er også relevante for Norge, og flere av disse ender opp i konkret EØS-regelverk. EU har vedtatt å innføre en avgift fra 2021 på ikke-gjenbrukt innpakkingsplast. Avgift og krav om gjenbruk vil bidra til å stimulere utvikling av teknologi og logistikksystemer for gjenbruk av plast.
 
-Demografiforløp
+Det er tatt nye grep for å styrke oppryddingen av marin forsøpling i Norge og for å redusere tilførselen. Eksempler på nye tiltak som vurderes, er reguleringer av enkelte engangsartikler av plast og innføring av produsentansvar for enkelte plastprodukter. Det er også pågående prosesser for å redusere identifiserte tilførsler fra de viktigste landbaserte kilder til spredning av mikroplast, særlig kunstgressbaner, dekkslitasje, maling og tilsatt mikroplast i ulike produkter.
 
-0,0
+Havpanelet som ledes av Palaus president og statsminister Erna Solberg, studerer hvordan havøkonomien kan styrkes samtidig med at havkrisen løses. Dette omfatter bærekraftig fiske, havbaserte energiløsninger, turisme, redusert forurensning, nye tilnærminger til beskyttelse av marine områder og havøkonomi. Panelet jobber for å oppfylle bærekraftsmål 14 (Livet under vann) på en måte som samtidig bidrar til å oppfylle en rekke andre av bærekraftsmålene. Havpanelet presenterte sine konklusjoner for arbeidet i desember 2020. Planleggingen av gjennomføring av panelets videre arbeid er startet opp og vil bli presentert på FNs havkonferanse i juli 2021.
 
-5,8
+I 2017 ble det etter forslag fra Norge under FNs miljøforsamling enighet om på sikt å stanse tilførsel av plastavfall til havet. Det er behov for en ny global avtale som kan redusere marin forsøpling og mikroplast på en helhetlig og integrert måte. I 2019 ble Baselkonvensjonen endret, etter forslag fra Norge, slik at grensekryssende handel med plastavfall kontrolleres strengere.
 
-4,12
-
-+ Begrenset standardvekst1
-
-0,8
-
-3,3
-
-3,5
-
-+ Friskere aldring i eldreomsorgen
-
--0,3
-
--1,8
-
--1,4
-
-+ Økt yrkesdeltaking blant eldre
-
--0,1
-
--1,7
-
--0,9
-
-= Basisforløp
-
-0,4
-
-5,6
-
-5,3
-
-Demografiforløp
-
-0,0
-
-4,8
-
-3,4
-
-Basisforløp
-
-1,6
-
-4,7
-
-4,4
-
-Memo: Årlig inndekning mrd. 2021-kroner
-
-1
-
-Vekst i generell ressursbruk utover veksten i demografiske drivere bidrar med 0,2 prosentenheter i 2030 og 1,4 prosentenheter
-i 2060. Vekst i produktinnsats og investeringer utover veksten i generell ressursbruk bidrar til å trekke opp inndekkingsbehovet
-med 0,6 prosentenheter i 2030 og 1,9 prosentenheter i 2060.
-2
-Justert til samme avgrensing for standardvekst som i det oppdaterte demografiforløpet, jf. boks 7.6.
-Kilde: Finansdepartementet.
-
-[Side 191]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-189
-
-Boks 7.5 Friskere aldring
-Antakelsen om friskere aldring konkretiseHvorvidt økt levealder gir flere friske eller flere
-res ofte med et fast forhold mellom økning i
-syke år er av stor betydning for langsiktige anaantallet leveår og økning i antallet leveår uten
-lyser av offentlige finanser. I forskningslitteratusykdom, altså en utsatt sykelighet. I basisforløren pekes det på tre ulike hypoteser om forholpet antas det at økningen i forventet levealder på
-det mellom økt levealder og behovet for helse7 år frem til 2060 gir 3 ekstra friske leveår, slik at
-og omsorgstjenester. Antakelsen om utvidet
-omsorgsutgiftene til en 80-åring tilsvarer
-sykelighet innebærer at økningen i forventet
-omsorgsutgiftene til en 77-åring i dag. Demogralevealder faller sammen med en like stor eller
-fiforløpet beskriver en utvikling der økningen i
-større økning i antall år med sykelighet, mens
-forventet levealder motsvares av en like stor
-en antakelse om forkortet sykelighet innebærer at
-økning i antallet år med svekket funksjonevne,
-antall år med god helse øker mer enn forventet
-dvs. utvidet sykelighet slik dette ble definert
-levealder. Den tredje hypotesen om at en økning
-ovenfor.
-i levealder både vil bety flere «friske» år og flere
-Forutsetningen om friskere aldring er usik«syke» år, ligger mellom disse ytterpunktene.
-ker. Utviklingen i kroniske sykdommer, som for
-Det er denne antakelsen som synes å ha stått
-eksempel diabetes, kan avhenge av helsetjesterkest i litteraturen de senere år.
-nestens tilbud og også avhenge av livsstil og
-Hypotesene er omtalt i blant annet Perspeksamfunnsmessige forhold. Hvordan vi styrer
-tivmeldingen 2017, The 2018 Ageing Report fra
-helsetjenesten og samfunnsutviklingen, vil
-Europakommisjonen1, dokumentasjon av Statiskunne påvirke utviklingen i forventet friske
-tisk sentralbyrås befolkningsfremskrivinger fra
-2
-leveår. Det er også en forskjell i om økt levealder
-2018 og Statistisk sentralbyrås fremskrivinger
-skjer ved helsefremming eller ved større overleav etterspørselen etter arbeidskraft i helse- og
-velse ved sykdom. Det er behov for mer kunnomsorg mot 20603.
-skap om sammenhengen mellom økt levealder
-I kortsiktige utgiftsfremskrivinger for komog økt tjenestebehov. I et forskningsoppdrag for
-munesektoren og spesialisthelsetjenesten legFinansdepartementet, Kommunal- og moderniges det i dag til grunn at bruken av tjenester i
-seringsdepartementet og Helse- og omsorgsdeulike aldersgrupper for kommende budsjettår er
-partementet vil SINTEF forsøke å kartlegge
-lik bruken i det siste året vi har tilgjengelige forsammenhengen mellom utvikling i levealder,
-bruksdata for. Beregningene legger altså til
-endringer i helsetilstand og behovet for helsegrunn at en 80-åring i 2022 vil ha behov for like
-og omsorgstjenester.
-mye helse- og omsorgstjenester som en 80-åring
-i 2021. Det innebærer at vi i dag ikke tar hensyn
-1
-European Commission (2018). The 2018 Ageing Report:
-til effekten det kommende året av eventuelle
-Economic & Budgetary Projections for the 28 EU Memendringer i befolkningens helsetilstand.
-ber States (2016–2070). Institutional Paper 079. Luxembourg: Publications Office of the European Union.
-Europakommisjonen og Statistisk sentral2
-Leknes, S., S. A. Løkken, A. Syse & M. Tønnessen (2018).
-byrå legger til grunn effekter av friskere aldring
-Befolkningsframskrivingene 2018: Modeller, forutsetnini fremskrivinger av ressursbruken i eldreomsorger og resultater. SSB Rapporter 2018/21.
-3
-gen. Antakelsen har tidligere også beregningsHjemås, G., E. Holmøy & F. Haugstveit (2019). Fremskrivinger av etterspørselen etter arbeidskraft i helse- og omteknisk ligget til grunn i ulike dokumenter til
-sorg mot 2060. SSB Rapporter 2019/12.
-Stortinget, som stortingsmeldinger om fremtidens omsorgsutfordringer i 2006 og 2013.
+Norges bruk av havet og dets ressurser spenner vidt. Havet gir oss verdifulle naturressurser, er livsviktig ferdselsåre, leverandør av mat og økosystemtjenester og grunnlag for turisme og velferd. God forvaltning av havet nasjonalt og internasjonalt er dermed vesentlig for økt økonomisk utnyttelse av de marine ressursene. Det innebærer også å sikre god miljøtilstand i havet.

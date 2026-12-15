@@ -1,1887 +1,208 @@
-# NOU 2016: 3, del 9 av 20 (side 107–118)
+# NOU 2016: 3, del 9 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 107]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-av strukturelle endringer.26 Systemet kan etter
-revideringen i 2014 omfordele opp til hele 10 pst.
-av totalt basistilskudd i året.
-Retningslinjene for basisfinansiering har
-bidratt til økende dynamikk i instituttsektoren de
-siste årene. I 2015 ble for eksempel NIBIO oppret­
-tet ved sammenslåing av de tre instituttene i pri­
-mærnæringsarenaen. Det har kommet til nye
-institutter i basisfinansieringssystemet, og noen
-av de tidligere har gått ut gjennom overflytting til
-UH, nedlegging eller fusjoner, jf. tabell 5.5.
-Vurderinger av instituttsektorens betydning for
-næringslivet
-For næringslivet er det sentrale at det finnes til­
-gang til et FoU- og utredningsmarked som kan
-tilby de tjenester det er behov for. Næringslivet
-kan da forholde seg til universiteter og høyskoler,
-til instituttene, til det private tilbudet og til uten­
-landske tilbydere. Det private tilbudet består både
-av rene FoU- og utredningsmiljøer og av institu­
-sjoner med andre hovedformål, eksempelvis sel­
-ger Statoils forskningsavdeling både laboratorie­
-og FoU-tjenester til andre foretak. For næringsli­
-vet representerer instituttene dermed en del av
-kunnskapsgrunnlaget for videreutvikling av pro­
-dukter og prosesser, men tilfanget av slike leve­
-randører er ikke begrenset av offentlig delfinansi­
-erte institutter.
-Når disse forskningsinstituttene opptrer i opp­
-dragsmarkedet er det også i konkurranse, på den
-ene siden med universiteter og høyskoler som
-mottar mer støtte fra myndighetene, og på den
-andre siden med FoU- og utredningsaktører som
-ikke mottar noen slik støtte. Instituttene mener
-dermed at de vanskelig kan konkurrere mot UH
-som får stor støtte, mens vanlige aktører i marke­
-det mener at instituttene får oppdrag på grunn av
-den støtten disse får. Dette fører til en konkurran­
-sesituasjon som aktørene oppfatter som vanske­
-lig. Basisfinansieringen må ikke benyttes til å
-kryss-subsidiere instituttets økonomiske aktivite­
-ter.
-Forskningsinstituttene er svært heterogene.
-For instituttene som faller inn under retningslin­
-jene for basistilskudd, foreligger det god oversikt
-over komponentene som inkluderes i grunnlaget
-26
-
-I Meld. St. 18 (2014–2015) Konsentrasjon for kvalitet –
-Strukturreform i universitets- og høyskolesektoren viste
-regjeringen til de nye reglene for basisfinansiering av insti­
-tuttene og mente at systemet tilstrekkelig som regulerings­
-mekanisme for å sikre at det er institutter med god nok
-kvalitet som støttes. Regjeringen foreslo også at systemet
-bør få fungere i tre år før en eventuelt vurderer endringer.
-
-107
-
-Kapittel 5
-
-for tildelingen, se omtale foran. I 2014 hadde det
-minste, Norut Alta, knapt 12 årsverk hvorav knapt
-10 forskerårsverk. Til sammenligning hadde Stif­
-telsen SINTEF (tekn. ind.) henholdsvis 1050
-årsverk og 748 forskerårsverk. Nedenfor er det en
-gjennomgang av inntekter per forskerårsverk,
-publisering og instituttstørrelse.
-Forskningsinstitutter og publisering
-Oppdragsinntekt per forskerårsverk viser beta­
-lingsviljen blant instituttets kunder og er følgelig
-en indikator for relevansen av de tjenester institut­
-tet selger.27 Figur 5.16 illustrerer at denne varie­
-rer fra om lag 2 mill. kroner per årsverk til knapt
-150 000 kroner. Figuren illustrerer samtidig stor
-variasjon i publisering fra instituttene målt ved
-publiseringsindeks per forskerårsverk. Det fram­
-går av figuren at disse er negativt korrelert, slik at
-betalingsviljen ser ut til å være minst for tjenester
-fra de forskningsinstituttene som oppnår høyest
-poengsum på publiseringsindeks per årsverk.28
-Publisering er i utgangspunktet ikke et hoved­
-formål for et forskningsinstitutt. Det er som regel
-heller ikke en oppgave som næringslivskunder vil
-ønske å betale for. Kunder som foreninger og fond
-(Kreftforeningen, Røde Kors mv.) vil derimot
-kunne ha betalingsvilje for at FoU gis spredning
-og kan vurderes av andre. Offentlige kunder vil
-ofte ha formidling som ett av sine krav til
-forskningsaktivitetene som finansieres. Dette har
-slått ut i en bred tilnærming til begrepet publise­
-ring. Dette gir rom for strategisk tilnærming til
-publisering, der noen velkjente er samarbeid med
-andre miljøer, gjerne utenlandske om bøker, ny
-publisering av tidsskriftsartikler i bøker, bidrag
-fra løst tilknyttede forskere mv. Like viktig er det
-at en så bred tilnærming til publisering, der alt fra
-kvalitetsaspekter til formidlingsformål utenfor
-instituttets kundegruppe er vektlagt, fører til en
-indikator som har for mange mål. Det er derfor
-grunn til å gå gjennom bruken av en slik indikator
-i finansieringssystemet.
-I sammenheng med bruk av publiseringsin­
-dekser i finansieringssystemet er det forøvrig
-interessant å notere at Australia vurderer å gå
-bort fra publiseringer i sitt system. Det legges
-særlig vekt på at et akademisk miljø der «publish
-or perish» står sterkt ikke gir sterke nok insita­
-27
+I inntektsbeskatningen er egen bruk av formuesgoder, herunder bruken av egen bolig, ikke beskattet. Det gir motiv for å investere i egen bolig. Heller ikke delvis utleie av egen bolig (under 50 pst. av markedsverdien) er skattepliktig. Videre er det forholdsvis enkelt å omgå botidsreglene i gevinstbeskatningen av boliger, slik at gevinster ved salg av egen bolig blir skattefrie og tap blir fradragsberettigede. Samlet sett er dermed bolig kraftig favorisert i inntektsbeskatningen. Til tross for den mangelfulle inntektsbeskatningen av bolig gis det ubegrenset fradrag for gjeldsrenter, også for gjeldsrenter knyttet til boliglån. Dette er et brudd på symmetriprinsippet (inntekter og tilhørende kostnader bør behandles likt) som ellers tillegges stor vekt i det norske skattesystemet.
 
-28
+I formueskatten verdsettes ulike investeringsobjekter forskjellig. Finansformue, som bankinnskudd og børsnoterte aksjer, verdsettes til omsetningsverdi, mens andre eiendeler, som forretningsverdi (goodwill) inkludert egenutviklede immaterielle rettigheter og fremtidige pensjonsrettigheter, er unntatt fra formuesskatt. Primærboliger er verdsatt til 25 pst. av anslått markedsverdi, mens sekundærboliger og næringseiendom er verdsatt til 80 pst. av anslått markedsverdi (fra 2016). Boliger og næringseiendom er sjablongmessig verdsatt, noe som medfører at enkelte eiendommer kan verdsettes betydelig lavere enn det prosentandelen tilsier. Ikke-børsnoterte aksjer verdsettes på bakgrunn av den skattemessige formuesverdien av eiendelene i selskapene, i motsetning til børsnoterte aksjer som verdsettes til kursverdi. Verdsettingen av en rekke av disse eiendelene, inkludert immaterielle rettigheter, byr på særlige utfordringer. Den lave verdsettingen av enkelte eiendeler gjør at ikke-børsnoterte aksjer ofte verdsettes lavere enn børsnoterte aksjer. Dette svekker insentivet til å børsnotere et selskap. Skjevhetene i formuesskatten medfører videre at nordmenn som betaler formuesskatt, motiveres til å vri sparingen mot objekter som er lavt verdsatt. Gjeld er i tillegg verdsatt til full verdi, slik at personer som betaler formuesskatt, kan redusere sin skattepliktige nettoformue ved å gjeldsfinansiere investeringer i objekter som er lavt verdsatt.
 
-Instituttene kan også ha oppdragsinntekter fra utlandet.
-Det er de som har høyest inntekt per årsverk på nasjonal
-basis som også har høyest inntekt fra utlandet, og forholdet
-i figuren er derfor robust overfor dette.
-Korrelasjonskoeffisienten mellom de to størrelsene er om
-lag -0,45.
+Finansdepartementet anslår skatteutgiften forbundet med rabatten i formuesskatten for næringseiendom til 330 mill. kroner i 2015. Tekniske forhold rundt beregningen av skatteutgiften, samt at verdsettelsen av næringseiendommene trolig undervurderer markedsverdiene, særlig i perioder med lave renter, gjør at skatteutgiften trolig er betydelig høyere.
 
-[Side 108]
+Skjevhetene i inntekts- og formuesbeskatningen vrir sparingen mot fast eiendom og andre objekter som er behandlet gunstig skattemessig. Det er imidlertid mer uklart i hvor stor grad dette påvirker gjennomføringen av lønnsomme næringsinvesteringer i Norge. Hvis virksomheten kostnadsfritt kan erstatte norsk egenkapital med utenlandsk egenkapital eller gjeld, vil kun kapitalstrukturen endres, ikke finansieringskostnadene eller investeringsomfanget.
 
-108
+Ikke alle bedrifter kan antas å ha fri tilgang til internasjonale kapitalmarkeder. Særlig kan dette gjelde virksomheter i etableringsfasen som har utgangspunkt i FoU. Tradisjonelt antas det er viss «home bias», som vil si at investoren er mer tilbøyelig til å investere innenlands fordi det er mer ressurskrevende å opparbeide seg relevant kunnskap om investeringsprosjekter i andre land. I så fall kan økt pris på norsk egenkapital slå ut i økte finansieringskostnader for virksomheten.
 
-NOU 2016: 3
+Dersom både næringseiendom, sekundærboliger og primærboliger ble beskattet til markedsverdi, ville inntektene kunne brukes til å redusere formuesskattesatsen og således gjøre det mer attraktivt for norske eiere og husholdninger å plassere midler i andre investeringer enn eiendom.
 
-Kapittel 5
+Scheel-utvalget (NOU 2014: 13) har nylig drøftet kapitalbeskatningen i Norge i lys av den internasjonale utviklingen med mer mobile skattegrunnlag og reduserte selskapsskattesatser. Utvalget har i den sammenheng også vurdert hvordan skattesystemet påvirker investeringer i innenlandsk næringsvirksomhet. Scheel-utvalget peker på at det er mange faktorer som påvirker hvor attraktivt det er å investere i Norge. Skatt kan likevel ha merkbare effekter på marginen, særlig dersom skattenivået avviker fra det som er gjengs i andre land som er sammenliknbare med Norge. De effektive skattesatsene på investeringer er forholdsvis høye i Norge sammenlignet med land vi har mye økonomisk interaksjon med, som for eksempel Sverige, Danmark og Storbritannia. Etter Scheel-utvalgets oppfatning er det fare for at investeringsnivået i Norge vil reduseres dersom våre effektive skattesatser over tid er vesentlig høyere enn i de nevnte landene. Scheel-utvalget mente at reduksjoner i selskapsskatten er det mest målrettede virkemiddelet for å styrke de skattemessige insentivene for å investere i Norge.
 
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+1.  **5.4.7 Skattesubsidiering av nærings-FoU**
 
-Publisering og oppdragsinntekter
-Publiseringsindeks
+Som omtalt i kommisjonens første rapport kan man av ulike grunner ikke regne med at bedriftene vil utføre FoU i et samfunnsøkonomisk ønskelig omfang. Skatteinsentiver til FoU skal motivere bedrifter til økte FoU-investeringer ved å redusere deres marginale kostnader ved FoU. Skatteinsentivordninger er utbredt i EU og OECD, og er ofte kombinert med ordninger på utgiftssiden i budsjettet. Sammenlignet med direkte støtte gir skatteinsentiver bedriftene mulighet til å velge type og innretning på forskningen. Dette er gjerne motivert av en antakelse om at bedriftene selv er de beste til å identifisere områder der forskning og innovasjon kan lede til avkastning. De siste årene har både bruken av og generøsiteten i skatteinsentivordninger økt blant medlemslandene i EU og OECD (OECD 2014e og EU-Kommisjonen 2014).
 
-Mill. kroner
+Den utstrakte bruken av skatteinsentivordninger gjør det legitimt å stille spørsmål ved hvor effektive disse instrumentene er. Et spørsmål er i hvilken grad ordningene bidrar til økte FoU-investeringer, et annet spørsmål er om ordningene bidrar til at bedriftene blir mer produktive og innovative. En kan også stille spørsmål ved om ordningene virker forskjellig på forskjellig typer bedrifter (størrelse er en variabel som er studert).
 
-3,5
+Det ser ut til å være bred enighet i litteraturen om at skatteinsentivordninger stimulerer til økt FoU. Hvordan skatteinsentiver virker på produktivitetsvekst er imidlertid langt mindre studert, og tilgjengelig resultater gir et ikke entydig bilde. Nyere forskning oppsummert av OECD finner lite støtte for at mer generøse skatteinsentivordninger i større grad gjør bedriftene i stand til å lære fra den globale teknologifronten (Saia m.fl. 2015). Andrews m.fl. (2015) finner riktignok at mer generøse skatteinsentivordninger for små og mellomstore bedrifter kan bidra til lavere produktivitetsgap mellom bedrifter innen samme næring, men effektene utlignes av at flere virksomheter med lav produktivitet overlever, og dermed bidrar til å hindre en overflytting av ressurser til de mest produktive bedriftene. Det siste finner også Bravo Biosca m.fl. (2013) som understreker viktigheten av komplementære politikktiltak som bidrar til at lavproduktive bedrifter selekteres ut (for eksempel gjennom en effektiv konkurslovgivning).
 
-4
+Norge har en skatteinsentivordning, Skattefunn, som gir bedrifter med godkjente forskningsprosjekter et ekstra skattefradrag for kostnader til FoU. Skattefunn var i utgangspunktet kun en ordning for små og mellomstore bedrifter, men ble etter hvert utvidet slik at også store bedrifter kan søke. Etter gjeldene regler får små og mellomstore bedrifter fradrag for 20 pst. av prosjektkostnadene, mens store bedrifter får fradrag på 18 pst. (innenfor rammene som begrenser maksimalt fradragsgrunnlag). De siste årene er Skattefunn utvidet i flere omganger (2009, 2014 og 2015) og ordningen fremstår som relativt generøs sammenlignet med ordninger i andre land (OECD 2014e). De totale utgiftene forbundet med Skattefunn er anslått til i underkant av 2,5 mrd. kroner i 2015.
 
-3
+Statistisk sentralbyrå gjennomførte en grundig evaluering av Skattefunn i 2008 (Cappelen m.fl. 2008). Evalueringen fant at Skattefunn i hovedsak fungerer etter hensikten fordi den bidrar til mer FoU i foretakene, men det ser ikke ut til at dette er FoU som inneholder betydelige eksterne effekter. Skattefunn bidrar til økt innovasjonstakt gjennom utvikling av nye produksjonsprosesser, men bidrar i liten grad til utvikling av produkter som er nye for markedet. Bøler m.fl. (2015) finner at FoU-støtte gjennom Skattefunn ikke bare stimulerer til FoU, men også medfører at bedriftene blir mer internasjonalt rettet. Klemetsen (2015) finner at både skattefunn og FoU-støtte øker bedriftenes innovasjon målt ved patentering. Ifølge forfatteren favoriserer Skattefunn små og mellomstore bedrifter og bedrifter med lav FoU-intensitet, og har ingen effekt på patentering i store bedrifter. For store bedrifter har direkte FoU-støtte effekt. De seneste utvidelsene av Skattefunn er ikke evaluert, og regjeringen har varslet at det skal lyses ut en ekstern evaluering av utvidelsene i ordningen i 2009, 2014 og 2015.
 
-3,5
-3
+1.  **5.4.8 Kommisjonens vurderinger og anbefalinger**
 
-2,5
+*Kommisjonen har i kapittel 3 fremhevet at vi er ved et vendepunkt etter oppbyggingen av petroleumssektoren og at vår ressursøkonomi har påvirket de næringsmessige forutsetningene for ny vekst, både positivt og negativt. Mest positivt er utviklingen av teknologi og leverandørindustri i tilknytning til petroleumssektoren som vokser fram som ny stor eksportnæring. Men samtidig har vi fått nedbygging av tradisjonell industri som forventet, såkalt «hollandsk syke». Den konkurranseutsatte industrien som har overlevd er meget produktiv, men for liten. Den sterkeste veksten har vært i tjenesteytende næringer med varierende produktivitetsutvikling. Det konkurranseutsatte næringsliv må utvides og det samlede næringsliv må bli mer innovativt, med forbedringer i organisering, teknologi og produkter. Næringslivet nå er i for liten grad preget av internasjonale vekstbedrifter, tilstedeværelse i vekstmarkeder, immateriell kapital, og teknologiutvikling som utnytter global kunnskap.*
 
-2,5
-2
-2
-1,5
-1,5
-1
+*Kommisjonen mener at det viktigste er å lage gode forutsetninger for omlegging til kunnskapsøkonomi. Kunnskapsproduksjon og infrastruktur har grunnleggende svakheter som diskutert i kommisjonens første rapport, i tillegg til diskusjonen om forskning foran. Rammebetingelsene må legge til rette for fornyelse, innovasjon og samfunnsøkonomisk lønnsom ressursbruk. Økt konkurranse og internasjonalisering er viktige mekanismer, og politisk bestemte rammebetingelser, spesielt skattesystemet og kapitalmarkedet må stimulere til investeringer som bidrar til vekst.*
 
-1
+*I dette avsnittet har vi gått nærmere inn på innovasjon, entreprenørskap og nyetablering av bedrifter. En god næringsdynamikk krever et effektivt konkurranselovverk med få unntak for spesielle næringer. Sterk konkurranse gir insentiver til effektiv ressursbruk, og flere markeder bør åpnes for sterkere konkurranse. Med vårt høye lønnsnivå må norsk næringsliv være blant de fremste på å ta i bruk nye innovasjonsmodeller og digitale løsninger for å være konkurransedyktig. Myndighetene må fortsette å legge til rette med god digital infrastruktur og kompetanse som er nødvendig for å ta i bruk de teknologiske løsningene.*
 
-0,5
+*Disruptiv konkurranse som følge av nye teknologier, bør ikke hindres gjennom for strenge reguleringer. Samtidig må konkurransepolitikken sørge for at digitale monopoler ikke utnytter sin markedsmakt til å hindre etablering av nye aktører. Lovverket bør tilpasses nye applikasjonsbaserte tjenester, slik at norsk økonomi ikke går glipp av den betydelige teknologiske utviklingen i tjenestesektoren som kan ha konsekvenser for produktivitetsutviklingen. Skatteinnkrevingen må utformes slik at denne typen virksomhet fanges opp og aktiviteten blir en del av den ordinære økonomien.*
 
-0,5
+*Et annet hovedpunkt er at skattesystemet må fremme samfunnsøkonomisk lønnsomme investeringer. Scheel-utvalget mener at reduksjoner i selskapsskatten er det mest målrettede virkemiddelet for å styrke de skattemessige insentivene for å investere i Norge.* *Det er en svakhet i dagens skattesystem at investeringene vris fra teknologi og produksjonskapasitet i næringslivet til eiendom. Kommisjonen mener at samfunnsøkonomiske hensyn tilsier at eiendom bør beskattes mer enn i dag. Kommisjonen mener alle inntekter fra egen bolig ideelt sett bør skattlegges fullt ut. I tillegg bør ligningsverdiene av eiendom i formuesskatten økes til opp mot 100 pst. av markedsverdien. I formuesskatten bør en generelt jobbe for mer ensartet verdsetting av ulike formuesobjekter. Kommisjonen vil peke på at det å redusere skattefordelene ved å investere i eiendom kan gi inntekter som kan brukes til å redusere skattesatser på andre områder med positive produktivitetseffekter som resultat.*
 
-0
+*Kapitalmarkedet i Norge er åpent og rimelig velfungerende. Det er ingen klare indikasjoner på markedssvikt som ikke er dekket med eksisterende virkemidler for å skaffe kapital til virksomheter i etableringsfasen. Staten er imidlertid en tyngre aktør i kapitalmarkedet enn i andre land, og det private eierskapet er fragmentert og begrenset. Det er behov for mer «kompetent kapital», dvs. aktivt eierskap med kompetanse til å utvikle nye bedrifter. Det private eierskapet kan styrkes gjennom de omlegginger som er anvist for skattesystemet.*
 
-0
-0
+*Kommisjonen viser til at skatteinsentivordninger generelt kan bidra til økt FoU, men at virkningen på innovasjon og produktivitet ikke er entydig. Norges ene ordning, Skattefunn, fremstår som relativt generøs og er nylig utvidet i flere omganger. Kommisjonen viser til at Skattefunn skal evalueres og har ikke funnet grunnlag for å foreslå endringer i Skattefunn eller opprettelse av nye skatteinsentivordninger.*
 
-5
+*Norge har et noe lavt nivå på oppstart av selskaper. For å bygge opp en kultur for å starte bedrifter bør opplæring i entreprenørskap integreres bedre i skole og studier. Tiltak for nyetableringer må utformes slik at tiltakene ikke hindrer bedrifter i å vokse. Effektiv konkurshåndtering er sentralt for god flyt av ressursene, og hensyn til debitor og kreditor må veies på en hensiktsmessig måte. Muligheter for bedrifter til selv å velge et mer kreditorvennlig avtaleverk bør vurderes.*
 
-10
+*Universiteter og høyskoler bør gis sterkere insentiver til kommersialisering av forskningsresultater og samarbeid med næringslivet, se avsnitt 5.3. Dette vil skape nye, innovative selskaper med vekstmuligheter. Bedre tilgang på riktig kompetanse blir avgjørende for å lykkes i omstillingene framover. Dette gjelder også for entreprenørskap med grunnlag i FoU der tilgangen på kvalifisert arbeidskraft er særlig viktig.*
 
-15
-20
-25
-30
-35
-Nummer på institutt, rangert etter oppdragsinntekter
+*De samlede virkemidlene for innovasjon og entreprenørskap må ses opp mot utfordringene vi står ovenfor. Tilgjengelig forskning peker på at den offentlige innsatsen bør vris mot tiltak som styrker kommersialisering og mot større etablerte FoU-bedrifter. Offentlige midler til virksomheter i oppstartsfasen bør skje gjennom ordninger der også private aktører er med.*
 
-Publiseringsindeks per årsverk (venstre akse)
+1.  **Arbeidsmarkedet i omstilling**
 
-40
+    1.  **Innledning**
 
-45
+Arbeidskraften er vår viktigste ressurs. Et velorganisert og godt fungerende arbeidsmarked i privat og offentlig sektor er en forutsetning for en effektiv bruk av samfunnets samlede ressurser og bidrar til høy produktivitet.
 
-50
+Arbeidsmarkedet står overfor en rekke strukturendringer i årene framover. Som beskrevet i kapittel 3, vil det skje store endringer i næringsstrukturen som følge av at petroleumssektoren gradvis vil trappes ned. En aldrende befolkning innebærer at en synkende andel yrkesaktive må finansiere en økende andel eldre, samtidig som aldringen innebærer at etterspørselen etter tjenester innen bl.a. helse og omsorg vil øke betydelig i årene framover, se kapittel 4. Globalisering og et stadig mer åpent europeisk arbeidsmarked fører til at en økende del av arbeidsmarkedet utsettes for internasjonal konkurranse, og teknologisk utvikling gjør at stadig flere arbeidsoppgaver vil bli automatisert. Samtidig kan den betydelige økningen i antall asylsøkere innebære utfordringer mht. integrering i arbeidsmarkedet og føre til utfordringer for våre velferdsordninger. Endringer som kan komme av globalisering og teknologisk utvikling, er beskrevet nærmere i kapittel 6.2.
 
-Nasjonale (netto) oppdragsinntekter per årsverk (høyre akse)
+Disse omstillingene vil påvirke arbeidsmarkedet særlig langs to dimensjoner. For det første vil det komme nye krav til kunnskap. Kompetansen i befolkningen er en viktig kilde for produktivitet, og en overgang fra en ressursbasert til en mer kunnskapsbasert økonomi vil kreve høy kompetanse i befolkningen. Sammenlignet med andre land i OECD har vi en høyt utdannet arbeidsstyrke, men samtidig er vi blant landene med størst frafall fra videregående skole, særlig i yrkesfagene, og gjennomføringen i høyere utdanning er lav. Det er også relativt få som tar lengre universitetsutdanninger, dvs. mastergrad og doktorgrad i Norge enn i mange andre land, og i høyere utdanning har det vært lagt for liten vekt på real- og teknologifag. Tilgang på arbeidskraft med rette kvalifikasjoner og rett kompetanse vil bli avgjørende for en næringsdynamikk med høy grad av innovasjon, entreprenørskap og evne til adopsjon av ny teknologi, og dermed for produktivitetsveksten framover. Det blir også viktig at kompetansen flyter dit det er mest behov for den, og at det er færrest mulig hindringer i allokeringen av kompetanse. Arbeidsmarkedets funksjonsmåte og organisering, herunder lønnsdannelsen, vil også bli utfordret. Omstillingene kan føre til økende økonomiske ulikheter. Utfordringer knyttet til slike polariseringstendenser er også tema i dette kapitlet.
 
-Figur 5.16 Oppdragsforskning og publisering
-Kilde: NIFU.
+For det andre vil det bli behov for å mobilisere arbeidskraftressursene for å dekke det økte arbeidskraftsbehovet i private og offentlige tjenesteytende næringer og for å opprettholde høy velferd i årene framover. Det innebærer at flere må i arbeid og at arbeidskraftressursene må brukes på en effektiv måte, se boks 6.1. Flere av de strukturendringene vi står foran kan imidlertid gjøre det vanskeligere for enkelte grupper å få innpass i arbeidsmarkedet. Noen av de store endringene vil pågå over lang tid og det kan være lettere å tilpasse seg disse. Andre endringer vil skje raskere og kan skape ubalanser som vil bli vanskeligere å håndtere. De som vil oppleve størst utfordringer framover, er personer med lav kompetanse og personer med lav produktivitet. I dette kapitlet skal vi se nærmere på hvordan disse gruppene kan bli bedre integrert i arbeidsmarkedet i lys av de utfordringene vi står ovenfor.
 
-menter til koblinger mellom næringsliv og akade­
-mia.
-Forskningsinstitutter og størrelse
-Figur 5.17 viser en positiv sammenheng mellom
-størrelse og inntekter per forskerårsverk.29 Som
-det framgår av figuren, er det likevel noen store
-institutter som har relativt lave inntekter per for­
-skerårsverk og noen mindre institutter som har
-29
+1.  **Hvorfor ønske økt arbeidsinnsats?**
 
-Korrelasjonskoeffisienten mellom de to størrelsene er om
-lag 0,5.
+Det er vanlig å betrakte arbeidsføres arbeidsinnsats som et frivillig valg. Dette gjelder når man går inn i yrkeslivet, når man forlater det og blir pensjonist og valg av arbeidstid. Mange kan velge deltidsarbeid og det finnes mange muligheter for å arbeide mer enn det som svarer til en fulltidsjobb. Arbeidsledighet er det viktigste eksempelet på at den enkeltes arbeidsinnsats ikke alltid er selvvalgt.
 
-relativt høye inntekter per forskerårsverk. Det er
-altså i hovedsak, men ikke utelukkende, de tjenes­
-tene som de store forskningsinstituttene tilbyr
-som brukernes betalingsvilje er høyest for.
-De høyeste inntektene per forskerårsverk fin­
-nes i institutter som IFE og Marintek, som oppfyl­
-ler de typiske stordriftsbegrunnelsene for et insti­
-tutt. IFE forvalter bl.a. testreaktorene på Kjeller
-og i Halden, der mange brukere kan utnytte deres
-eksistens. IFE hadde nasjonale og internasjonale
-oppdragsinntekter på om lag 3,5 mill. kroner per
-årsverk i 2014. Marintek forvalter tilsvarende
-laboratorieutstyr for marin næring og hadde inn­
+Den enkeltes valg av arbeidsinnsats vil være en avveiing mellom nytten av å øke forbruket ved å jobbe litt mer og nyttetapet ved redusert fritid. I en slik situasjon kan man spørre om det er noen grunner til at myndighetene skulle ønske at arbeidsføre jobber mer enn de selv velger. Siden arbeidsinntekt beskattes, øker den enkeltes forbruksmuligheter med bare en del av de verdiene som skapes av arbeidsinnsatsen. Resten tilsvarer økt skatteinntekt som det offentlige bruker til to hovedformål: (i) Finansiering av kostnadene knyttet til offentlig tjenesteyting som brukerne direkte betaler lite eller ingenting av og (ii) trygder og andre kontantoverføringer til dem som av ulike grunner ikke klarer å forsørge seg selv.
 
-Antall årsverk og oppdragsinntekter
-Antall årsverk
-1200
+De skattene som direkte og indirekte er lagt på arbeidsinnsats, representerer dermed en ekstraverdi for samfunnet. Den enkelte yrkesaktive har imidlertid ikke noen insentiv til å ta hensyn til denne ekstraverdien når arbeid avveies mot fritid, fordi den tilfaller andre i samfunnet enn den yrkesaktive selv. Spesielt i velferdsstater som de skandinaviske, vil denne ekstraverdien være stor fordi relativt hard beskatning av arbeidsinnsats trengs for å finansiere høy grad av omfordeling via offentlige overføringer og et høyt offentlig tilbud av skattefinansierte tjenester. Det er dette som gjør det riktig å se på velferdsstaten som et «spleiselag», som krever at arbeidsføre jobber relativt mye selv om skattebyrden er relativt høy.
 
-Mill. kroner
-4
-3,5
+Den reelle beskatningen av arbeidsinnsats er relativt høy i Norge, og den omfatter flere typer direkte og indirekte skatter. Skattesatsene i Norge innebærer at verdiskapingen for samfunnet av økt arbeidsinnsats er nær det dobbelte av den økningen i forbruksmuligheter for den som jobber mer (Holmøy og Thoresen 2013). Gevinsten for samfunnet blir enda større hvis man klarer å øke arbeidsinnsatsen blant dem som opplever lite nyttetap ved å miste noe fritid. Dette gjelder først og fremst arbeidsledige, personer som av ulike grunner har problemer med å komme inn i arbeidsmarkedet, personer med nedsatt arbeidsevne og eldre som skyves ut av arbeidslivet før de selv vil. For å få personer til å gå fra trygd til arbeid er det viktig at de økonomiske insentivene ved en slik overgang er store nok.
 
-1000
+**\[Boks slutt\]**
 
-3
-800
+1.  **Strukturendringer i arbeidsmarkedet**
 
-2,5
-2
+    1.  **Globalisering og åpent europeisk arbeidsmarked**
 
-600
+Globalisering påvirker det norske arbeidsmarkedet gjennom flere kanaler. Ved at flere land i økende grad tar del i det internasjonale vare- og tjenestebyttet, herunder framvoksende økonomier og øst-europeiske land, øker den internasjonale arbeidsdelingen. Arbeidsintensiv produksjon flyttes til land med billig arbeidskraft, og arbeidskraft fra disse landene flytter til industriland. Næringsomstillinger som følger av dette, løfter produktiviteten både i industriland og framvoksende økonomier.
 
-1,5
+Tilstrømmingen av arbeidskraft til Norge har vært svært stor de siste årene. Gjennom EØS-avtalen har Norge vært en del av det åpne europeiske arbeidsmarkedet siden 1994, men det var først etter utvidelsen av EU og dermed EØS-området i 2004 at arbeidsinnvandringen skjøt fart. Ifølge registerbasert sysselsettingsstatistikk sto bosatte innvandrere og arbeidstakere på korttidsopphold for om lag tre firedeler av sysselsettingsveksten i Norge fra 2004 til 2014, se figur 6.1A.
 
-400
+**\[:figur:figX-X.jpg\]**
 
-1
-200
+1.  Sysselsatte personer etter bostatus. Akkumulert vekst fra 2004 (4. kvartal hvert år). 1 000 personer
 
-0,5
-0
+Statistisk sentralbyrå, Finansdepartementet og UDI.
 
-0
-0
+Tilstrømmingen av arbeidskraft har bidratt til å øke produksjonskapasiteten i norsk næringsliv og fjerne flaskehalser. Internasjonalt trekkes arbeidsinnvandring ofte fram også som en viktig faktor for økt produktivitet i mottakerlandene, men dette ser ikke ut til å ha vært tilfelle for Norge. Det kan ha sammenheng med at en stor andel av de som har kommet fra de nye EU-landene til Norge arbeider i tjenesteytende næringer med lav produktivitet, se kapittel 4 i Produktivitetskommisjonens første rapport. Arbeidsinnvandringen har også ført til at det har blitt større konkurranse om eksisterende jobber i store deler av arbeidsmarkedet.
 
-5
+Det er god grunn til å tro at arbeidsinnvandringen vil fortsette i årene framover. Velstands- og lønnsnivået i Norge er blant de høyeste i Europa og tidligere innvandrere fungerer som brohoder for videre innvandring. Omfanget av innvandringen framover kan også bli påvirket av den økonomiske utviklingen i Norge og etterspørselen etter arbeidskraft. Med den svakere økonomiske utviklingen det siste året og en økende arbeidsledighet, har det skjedd en nedgang i arbeidsinnvandringen til Norge. Arbeidsinnvandringen er likevel fortsatt høy sammenlignet med perioden før 2004.
 
-10
+Siden sommeren 2015 har vi opplevd en kraftig tilstrømning av innvandrere på grunn av krig og humanitære kriser i andre land. I 2015 søkte om lag 31 100 personer om asyl i Norge, en økning på rundt 170 pst. fra i fjor, se figur 6.1B. Det er ventet at mange vil være på flukt i Europa også i år, og UDI anslår at mer enn 30 000 personer vil søke om asyl i Norge i 2016. Det er trolig at flere som får innvilget asyl, også vil søke om familiegjenforening. For å håndtere asylsituasjonen og sikre en god integrering av de som får innvilget opphold i Norge, har flertallet av partiene på Stortinget blitt enige om en politisk avtale med flere integreringspolitiske tiltak. Regjeringen sendte en rekke tiltak for å stramme inn og gjøre det mindre attraktivt å søke asyl i Norge på høring i desember 2015.
 
-15
-20
-25
-30
-35
-Nummer på institutt, rangert etter oppdragsinntekter
+Stadig nye deler av næringslivet utsettes for internasjonal konkurranse. Holden-III-utvalget (NOU 2013: 13) viser til at norske bedrifter i økende grad søker oppdrag i andre land. Samtidig har svake hjemmemarkeder i mange EU-land bidratt til å øke interessen fra utenlandske aktører til å konkurrere om kontrakter i offentlig og privat sektor i Norge. Videre har teknologisk utvikling gjort det mulig i økende grad å kjøpe varer og tjenester fra andre land. For eksempel har DNB og andre store norske virksomheter satt ut driften av IT-systemer til indiske selskap, og internasjonal netthandel har vokst kraftig. Vedvarende høyere kostnader i Norge vil bidra til å forsterke disse trekkene i norsk økonomi, samtidig som en større del av tjenestesektoren kan møte økt konkurranse i tiden framover. Økt konkurranse vil være positivt for produktivitetsutviklingen og kan bidra til å redusere det høye norske kostnadsnivået, se kapittel 6 i Produktivitetskommisjonens første rapport. Men samtidig vil internasjonalisering skape utfordringer for lønns- og arbeidsforhold i Norge. For eksempel i internasjonale bedrifter med nasjonale bransjer/datterselskaper kan forholdet mellom arbeidsgiver og arbeidstaker bli mer komplisert, bl.a. ved at arbeidsgiverne får muligheter til å hente arbeidskraften fra flere land. Det kan også bli et økt press på tariffavtalene i norsk arbeidsliv. Konflikten i Norwegian i 2015 er et eksempel på denne type utfordring. Forskning viser også at arbeidstakere med lav kompetanse er særlig utsatt når internasjonaliseringen og konkurransen øker (Balsvik m.fl. 2015). Globale selskaper er, ifølge OECD (2015a), særlig viktige for innovasjon og innovasjonsspredning. Et godt rammeverk for slike selskaper vil kunne bidra til norsk produktivitetsvekst. Redusert selskapsskatt ble fremhevet av Skatteutvalget (NOU 2014: 13) som et av de viktigste tiltakene for et forbedret rammeverk på skatteområdet.
 
-Antall årsverk i alt (venstre akse)
+1.  **6.2.2 Teknologisk utvikling og automatisering av arbeidsoppgaver**
 
-Figur 5.17 Oppdragsforskning og størrelse
-Kilde: NIFU.
+Teknologisk utvikling er en av de viktigste drivkreftene for økt produktivitet. De siste tiårene har utviklingen innen IKT og automatisering av arbeidsoppgaver endret produksjonen av varer og tjenester og etterspørselsmønstre i betydelig grad. En rekke manuelle yrker er blitt mekanisert, og behovet for arbeidskraft er redusert i næringer der automatiseringen har funnet sted. Dette har ført til økt produktivitet i de yrkene som er blitt automatisert, og en overflytting av arbeidskraft til andre næringer (Graetz og Michaels 2015).
 
-40
-
-45
-
-Oppdragsinntekter (nasjonale og internasjonale) per årsverk (høyre akse)
-
-50
-
-[Side 109]
-
-109
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-tekter på drøyt 2 mill. kroner per forskerårsverk.
-På den andre siden hadde Fritjof Nansens Institutt
-oppdragsinntekter på om lag 150 000 kroner per
-forskerårsverk.
-Fra 2014 har nasjonale og internasjonale opp­
-dragsinntekter utgjort 2/3 av den resultatbaserte
-basisfinansieringen av forskningsinstitutter. Dette
-er en utvikling som vil støtte opp under dannelsen
-av sterkere og større institutter med større rele­
-vans for brukerne. For at den offentlige innsatsen
-som kanaliseres til forskningsinstituttene skal
-bidra til produktiviteten i næringslivet, er det vik­
-tig at innsatsen dreies mot de forskningstje­
-nestene som betalingsviljen er størst for. Det vil
-innebære at de mindre og svakeste instituttene
-må vokse eller slå seg sammen med bedre insti­
-tutter.
-
-Kapittel 5
-
-6,00 %
-5,00 %
-4,00 %
-3,00 %
-2,00 %
-1,00 %
-0,00 %
-t+1
-
-t+2
-
-t+3
-
-t+4
-
-t+5
-
-Antall år
-etter samarbeid
-
-Figur 5.18 Forskjell i produktivitet mellom bru­
-kere og ikke-brukere av instituttprosjekter. Prosent
-Kilde: Technopolis
-
-Resultater blant forskningsinstituttenes kunder
-Det er startet en evalueringsprosess for de fire
-gruppene institutter under regelverket for basistil­
-skudd. Det foreligger resultater fra gjennomgan­
-gen av miljøinstituttene. Et internasjonalt panel er
-satt sammen for å evaluere de teknisk-industrielle
-instituttene. Panelet vil levere sin sluttrapport i
-begynnelsen av 2016, sammen med et sett
-underlagsrapporter.
-Foreløpige resultater fra gjennomgangen av
-de teknisk-industrielle instituttene viser positive
-resultater samlet sett for omsetning og produktivi­
-tet blant foretak med instituttprosjekter sammen­
-lignet med en referansegruppe, jf. figur 5.18. De
-foreløpige beregningene viser også en netto øko­
-nomisk verdi i og i tilknytning til prosjektene, slik
-det beregnes i evalueringen.
-Den foreløpige vurderingen fra gruppen som
-står for gjennomgangen av de teknisk-industrielle
-instituttene er at sektoren som sådan betjener
-sine kunder på en god måte, og at forskningsre­
-sultater og metoder gis spredning til andre fore­
-tak og forskere. Når evalueringen er ferdigstilt,
-bør den gi grunnlag for å peke på forskjeller mel­
-lom de enkelte instituttene. Det planlegges også
-en evaluering av de samfunnsvitenskapelige insti­
-tuttene i 2016 og deretter av primærnæringsinsti­
-tuttene. Evalueringen bør utformes slik at de kan
-gi godt grunnlag til å sammenligne på tvers av
-disse tre sektorene.
-Instituttene i internasjonal konkurranse
-Det største internasjonale forsknings- og innova­
-sjonsprogrammer er i dag EUs Horisont 2020, der
-
-Norge er medlem. En gjennomgang av den nor­
-ske EU-porteføljen viser at de største instituttene
-alle har vunnet fram i konkurransen om prosjek­
-ter fra EUs programmer. Det finnes eksempler på
-små institutter som har relativt mange EU-pro­
-sjekter, men det er de minste instituttene som
-dominerer blant de som har svært få, eller ingen,
-EU-prosjekter (Norges forskningsråd 2014).
-Av sektorene i Norge, se figur 5.15, har insti­
-tuttsektoren den største deltakelsen i Horisont
-2020 totalt og i underdelene for industrielt leder­
-skap og samfunnsutfordringer. Sintef-konsernet
-er den største norske aktøren i Horisont 2020.
-Blant universitetene samsvarer ikke EU-deltakel­
-sen med størrelsen, og Universitetet i Bergen har
-fått mer i EU-støtte enn både Universitetet i Oslo
-og NTNU.
-Internasjonalt går utviklingen i retning av
-færre og større enheter i instituttsektoren, se for
-eksempel omtale av de nordiske landene i Forsk­
-ningsrådets instituttstrategi (Norges forsknings­
-råd 2014). Det betyr sterkere konkurranse i det
-internasjonale forskningsmarkedet når norske
-forskningsinstitutter møter stadig større og mer
-effektive nordiske og europeiske konkurrenter.
-
-5.3.5
-
-Kommisjonens vurderinger og
-anbefalinger
-Kunnskapsflyten mellom utdannings- og forsknings­
-systemet og næringslivet er avgjørende for produkti­
-viteten i økonomien. Den viktigste kanalen for
-kunnskapsflyt er kandidatene som bringer den glo­
-bale kunnskapsfronten fra universitetene ut i virk­
-somhetene. Forskningssamarbeid og kommersialise­
-
-[Side 110]
-
-110
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ring av forskningsresultater ser også ut til å ha
-betydning spesielt for store bedrifter og høyteknologi­
-bedrifter. Det relativt lave nivået på kommersialise­
-ring av forskningsresultater fra UH-sektor og lite
-FoU-samarbeid mellom UH og næringsliv målt ved
-sampublisering, kan gi grunn til bekymring.
-Kommisjonen har merket seg at den store insti­
-tuttsektoren i Norge tradisjonelt har vært sett på
-som en viktig kanal for kunnskapsoverføring mel­
-lom akademia og næringsliv. Kommisjonen ønsker
-å problematisere dette synet, både fordi den viten­
-skapelige produksjonen i instituttsektoren er betyde­
-lig lavere enn i UH-sektor og fordi instituttsektor i
-liten grad bidrar til kunnskapsoverføring gjennom
-utdanningskanalen. Spesielt mener kommisjonen
-det er uheldig i de tilfellene institutter har lite sam­
-arbeid med universitetene og mener forholdet mel­
-lom universitetene og instituttene bør vurderes.
-Kommisjonen støtter konsolideringen som pågår i
-instituttsektoren.
-Instituttsektoren har blitt mindre over de siste
-15–20 årene, og utgjør nå bare drøyt 20 pst. av
-norsk forskning. Endringene i forvalting av basistil­
-skuddene de siste årene, og særlig etter 2014, har
-bidratt til flere sammenslåinger og ny dynamikk
-blant instituttene.
-Konkurranseaspektene på området er vanske­
-lige, for det vil oppstå konkurranseflater der støtte­
-mottakere og ikke-støttemottakere byr på samme
-prosjekt, eller ved at mottakere med ulik støtteandel
-er tilbydere i samme sammenheng. Det innebærer
-at konkurransevirkinger av støtten må følges og vur­
-deres. Dette bør skje som et element i de årlige gjen­
-nomgangene av instituttene som faller inn under
-regelverket for basistilskudd. Det er ikke et mål å
-videreføre eller bygge opp offentlig finansierte tilbud
-der næringslivet vil kunne utvikle et godt tilbud.
-Indikatoren for publisering og betalingsviljen for
-instituttforskning spriker. For forskningsinstitutter
-som først og fremst skal gjøre seg nyttige for sine
-kunder og bidra til at funn og resultater tas i bruk,
-bør publisering ha som formål å speile kvaliteten,
-mens formidling uttrykkes gjennom faktisk bruk og
-kundenes betalingsvilje.
-Det er forskningstjenester fra de større institut­
-tene som har høy betalingsvilje blant kundene. I den
-fortsatte utviklingen av instituttsektor, må det vekt­
-legges at særlig større institutter ser ut til å levere
-det produktet kundene ønsker. Det betyr både at
-vekst, organisk eller gjennom sammenslåinger vil
-være viktig, og at områder der det ikke synes å være
-muligheter for vekst bør reduseres. De eksisterende
-større forskningsinstituttene har gjennomgående
-hevet seg godt i den internasjonale konkurransen
-om EU-midler, og flere institutter som er så store og
-
-faglig sterke bør utvikles for framtiden. Basisfinansi­
-eringen bør bidra til dette.
-Kommisjonen vil bemerke at de pågående evalu­
-eringene bør vektlegge å få fram kriterier slik at
-forskningsinvesteringene kan vurderes på tvers av
-de fire tema-arenaene for institutter, og ikke bare
-innen gruppene. Evalueringene må også anvendes
-aktivt til å forbedre strukturen i innen arenaene og
-på tvers av arenaer, med særlig vekt på effektene på
-brukerne av forskningsinstitutter. I oppfølgingen bør
-det også arbeides med å besvare indirekte spørsmål
-fra evalueringen, særlig om de positive virkningene
-den finner kan forsterkes.
-Fri etableringsrett og åpen adgang til utenland­
-ske forskningsinstitutter bidrar til at norske foretak
-får dekket sin etterspørsel etter slike tjenester. Begge
-deler bidrar til konkurranse i instituttsektoren, og
-følgelig til mer produktive institutter. Kommisjonen
-vil understreke at nye instituttene, som også kan få
-tilgang til offentlig støtte i konkurranse med de
-eksisterende instituttene, og en åpen tilgang til uten­
-landske tilbud vil bidra til å styrke norsk næringsliv.
-Teknologifagenes svake plass i UH-sektoren i
-Norge sammenlignet med andre land skyldes ikke
-bare instituttsektorens dominans innenfor teknologi­
-forskningen, men også en svakhet i finansieringssys­
-temet for universiteter og høyskoler. Kommisjonen er
-kritisk til at regjeringen har valgt ikke å følge opp
-anbefalingen fra Hægelandgruppen om nye finansi­
-eringskategorier for de ulike fagene innenfor høyere
-utdanning. Dette ville bedret finansieringen av tek­
-nologifagene, og gitt UH-sektoren økte insentiver til
-å tilby slik utdanning.
-Mangel på økonomiske insentiver i UH-sektoren
-er etter kommisjonens vurdering også en barriere
-mot at UH-sektorens forskningsresultater omsettes
-til høyproduktivt næringsliv. At satsingen på kom­
-mersialisering de siste 10 årene ikke har gitt nevne­
-verdige resultater, må ses i lys av at dette arbeidet
-har foregått motstrøms i en periode der UH-sektoren
-har fått økonomiske insentiver til å produsere stu­
-diepoeng og vitenskapelige publikasjoner. Kommi­
-sjonen støtter regjeringens forslag om å innføre slike
-insentiver i finansieringssystemet, men ikke nødven­
-digvis måten det gjøres på gjennom formelbasert
-premiering av oppdrags- og bidragsinntekter. Slike
-inntekter er ikke nødvendigvis et godt mål på kunn­
-skapsflyten fra UH til næringslivet, og premiering
-av disse inntektene kan få uintenderte konsekvenser
-som bidrar til å viske ut en samfunnsøkonomisk
-lønnsom arbeidsdeling mellom UH og næringsliv.
-Kommisjonen viser til systemet i Storbritannia med
-direkte målinger av forskningens betydning for bl.a.
-næringsliv. Dette gjøres gjennom fagfellevurdering
-
-[Side 111]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-av forskningens dokumenterte effekter i såkalte
-«impact cases».
-
-5.4
-
-Innovasjon og næringsdynamikk
-
-5.4.1
-Bakgrunn
-Entreprenørskap og innovasjon i næringslivet er
-viktig for å oppnå omstilling, vekst og produktivi­
-tet. Som beskrevet i kommisjonens første rapport
-innebærer innovasjon å etablere noe nytt og å
-bringe det til markedet. FoU er en viktig kilde til
-innovasjon i næringslivet, men bare en begrenset
-andel av næringslivets innovasjoner er basert på
-forskning. Innovasjon avhenger av tilgang til ideer
-og et miljø av kvalifiserte medarbeidere som kan
-relatere en ide til nye eller forbedrede produkter
-og prosesser. Det handler også om tilgang til pro­
-duksjonsressurser, finansiering, markeder og
-rammebetingelser som skattesystem, offentlige
-institusjoner mv.
-Ved overgangen fra en oljeøkonomi til en
-kunnskapsøkonomi må økonomien omstilles gjen­
-nom innovasjon og næringsdynamikk. Nærings­
-dynamikk er prosessen der ressurser flyttes mel­
-lom bedrifter og næringer, slik at lite produktive
-virksomheter legges ned og produktive virksom­
-heter kan vokse. For å få til dette, må det være
-gode rammebetingelser for innovasjonsspred­
-ning og omstilling, tilstrekkelig oppstart av nye
-selskaper, videreutvikling av eksisterende selska­
-per og nedleggelse av lite produktive selskaper.
-Som følge av globalisering, raske teknologis­
-kift og økt konkurranse har eierskapet internasjo­
-nalt blitt mer differensiert, mens eirskapsmangfol­
-det i Norge fortsatt er vesentlig mer begrenset.
-Dette skyldes bl.a. det store statlige eierskapet (se
-kapittel 14 i første rapport), men også at pensjons­
-systemet i større grad er basert på offentlige
-løpende skattefinansierte ordninger, enn på fonds­
-baserte ordninger, slik de har i mange andre land.
-Begrenset eierskapsmangfold kan påvirke nærings­
-livets evne til innovasjon, globalisering og omstil­
-ling over tid.
-I første rapport skriver kommisjon at det
-offentlige har en viktig rolle for innovasjon og
-entreprenørskap gjennom å sikre effektive ram­
-mebetingelser og gjennom spesifikke ordninger
-for støtte til FoU, innovasjon og entreprenørskap.
-I dette avsnittet går kommisjonen nærmere inn på
-rammebetingelser, nyetablering og nedleggelse,
-samt risikokapital og skattesystemets rolle for inn­
-ovasjon og nyetablering.
-
-5.4.2
-
-111
-
-Kapittel 5
-
-Rammebetingelser for
-innovasjonsspredning og omstilling
-Innovasjonsinnsatsen og omfanget av nyetablerin­
-ger har vært relativt lavt i Norge de senere årene.
-Den gode økonomiske situasjonen kan være én av
-forklaringene på dette. Med mindre drahjelp fra
-utbyggingen av petroleumssektoren og petrole­
-umsinntektene framover blir en høyere innova­
-sjonstakt viktig. Ifølge en modellbasert analyse av
-Lentz og Mortensen (2008), basert på danske
-data, forklarer seleksjon av bedrifter i markedet
-og forflytningen av arbeidskraft fra mindre til mer
-produktive bedrifter over halvparten av produkti­
-vitetsveksten. Lignende funn for Norge er presen­
-tert i utvalgets første rapport (NOU 2015: 1).
-Rask innovasjonsspredning er viktig for pro­
-duktivitetsutviklingen, og dette skjer ved at tekno­
-logi og løsninger i de mest innovative bedriftene
-gjøres tilgjengelig for andre bedrifter. Ifølge
-OECD (2015a) er en sentral del av fallet i produk­
-tivitetsveksten i Europa det siste tiåret forårsaket
-av en tregere spredning av innovasjoner. Tiltak for
-å øke hastigheten i innovasjonsspredningen frem­
-heves derfor som et viktig grep for økt produktivi­
-tet. Sentrale forhold OECD peker på er særlig
-makroøkonomisk stabilitet og sterk konkurranse.
-Behov for reformer for mer konkurranse i tjene­
-stesektoren, konkurslovgivning som gir mulighet
-til å feile og en høyere arbeidskraftmobilitet trek­
-kes også fram.
-Figur 5.19 viser hvordan arbeidskraftprodukti­
-viteten har utviklet seg i globalt «ledende» og
-«ikke-ledende» selskaper, der de ledende er de
-hundre mest produktive selskapene i henholdsvis
-industrien og tjenestesektoren. De mest produk­
-tive har hatt en langt sterkere produktivitetsutvik­
-ling enn de ikke-ledende, særlig i tjenestesekto­
-ren. Mer internasjonal konkurranse i tjenestesek­
-toren, som gjennomgående er mer skjermet enn
-industrien, må antas å kunne bidra til å øke pro­
-duktivitetsveksten. Den svake produktivitetsutvik­
-lingen i tjenestesektoren må også ses i sammen­
-heng med at deler av denne er sterkt regulert i
-mange land.
-Global tilknytning og eksperimentering med
-nye ideer pekes på av OECD som viktige faktorer
-for en effektiv spredning av innovasjoner. Gjen­
-nom adopsjon av ledende teknologi kan bedrifter
-bli mer produktive uten selv å være de som
-utvikler den nye teknologien. Som et lite land kan
-Norge kun være innovasjonsledende i noen få
-næringer eller nisjer, og for å sikre produktivitets­
-utviklingen må bedriftene ha insentiv og være i
-stand til å adoptere nye løsninger. Som omtalt i 5.3
-
-[Side 112]
-
-112
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Arbeidsproduktivitet i ledende og ikke-ledende selskaper
-B. Tjenestesektoren
-
-A. Industrisektoren
-150
-
-150
-
-150
-
-150
-
-140
-
-140
-
-140
-
-140
-
-130
-
-130
-
-130
-
-130
-
-120
-
-120
-
-120
-
-120
-
-110
-
-110
-
-110
-
-110
-
-100
-
-100
-
-100
-
-100
-
-90
-2001 2002 2003 2004 2005 2006 2007 2008 2009
-
-90
-
-90
-
-Ledende selskaper
-
-90
-2001 2002 2003 2004 2005 2006 2007 2008 2009
-
-Ikke-ledende selskaper
-
-Alle selskaper1
-
-Figur 5.19 Utviklingen i arbeidskraftproduktivitet i ledende og ikke-ledende selskaper. 2001–2009.
-Indeks 2001=100
-1
-
-Alle selskaper er ikke summen av ledende/ikke-ledende.
-Kilde: OECD (2015a).
-
-er høyt kunnskapsnivå i bedriftene en forutset­
-ning for adopsjon, og kunnskapsflyten mellom
-utdannings- og forskningssystemet og næringsli­
-vet er dermed avgjørende for produktiviteten.
-Direkteinvesteringer i form av utenlandsk
-eierskap er dokumentert å ha positive virkninger
-på produktivitet. Skatteutvalget (NOU 2014: 13)
-anbefalte en lavere selskapsskatt for bl.a. å til­
-trekke utenlandskeide selskaper til Norge. Sjokk i
-økonomien kan medføre store endringer og kre­
-vende omstillinger, men samtidig også økt innova­
-sjon og innovasjonsspredning. Ekholm m.fl. (2012)
-har analysert virkninger av en kraftig styrking av
-valutakursen, og funnet at det særlig er de store
-selskapene i eksportrettede næringer, som har
-økt produktiviteten. Ettersom sjokk kan ha posi­
-tive effekter bør det ikke nødvendigvis rettes
-avhjelpende tiltak mot næringer der sjokk fore­
-kommer.
-Det foregår en svært rask teknologisk utvik­
-ling, bl.a. innenfor digital økonomi. Flere av de
-nye teknologiene vil kunne få stor betydning for
-norsk næringsliv og organiseringen av produk­
-sjon og arbeid. Næringslivet er i stadig større
-grad nødt til å være oppdatert og ta i bruk slik tek­
-nologi for å kunne være konkurransedyktig i glo­
-bale markeder. Et høyteknologisk og digitalt
-ledende næringsliv skapes ved å ha god tilgang på
-høykvalifisert arbeidskraft, sterk konkurranse og
-åpenhet mot internasjonal påvirkning. Det er godt
-tilrettelagt for digitale løsninger i Norge. I en
-
-undersøkelse som måler hvor digitalisert et land
-er, kommer Norge helt på topp (El-Darwiche m.fl.
-2012). Sintef (2015) har i en rapport beskrevet
-noen teknologiske trender de tror blir viktige for
-Norge fremover og effekter dette vil ha på norsk
-næringsliv. De fremhever de norske mulighetene
-ved de teknologiske endringene, bl.a. som følge
-av en relativt god digital infrastruktur, høy grad av
-fleksibilitet og et kompetansebasert næringsliv.
-Samtidig kan det være grunn til å være bekymret
-for hvor godt forberedt norsk næringsliv er på de
-teknologiske endringene. I Teknas teknologibaro­
-meter kommer Norge dårligst ut på teknologisk
-nivå og teknisk kompetanse i en sammenligning
-med seks av våre naboland (Tekna 2015).
-En rask teknologisk utvikling krever en godt
-utdannet arbeidsstyrke for å være i stand til å ta i
-bruk den nye teknologien og utvikle nye produk­
-ter og tjenester. Samtidig kan en godt utdannet
-arbeidsstyrke føre til en raskere teknologisk
-utvikling, slik Acemoglu (1998) argumenter. Ny
-teknologi vil skape økt etterspørsel etter arbeids­
-kraft med høy kompetanse. Tilgang på denne
-typen arbeidskraft forsterker effektene av investe­
-ringer i ny teknologi og skaper en synergieffekt,
-der høykompetent arbeidskraft og teknologisk
-utvikling samvirker for økt produktivitetsvekst.
-Kompetanse vil derfor bli særlig viktig for å dra
-nytte av den teknologiske utviklingen, se kapittel
-6.
-
-[Side 113]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Det kan likevel være store forskjeller mellom
-næringer og mellom bedrifter innenfor hver
-næring i hvor forberedt de er på å ta i bruk nye
-teknologier og løsninger. I en rapport fra McKin­
-sey er dette illustrert med eksempler fra USA
-(McKinsey Global Institute 2015). Rapporten fin­
-ner at kun 18 pst. av det amerikanske digitalise­
-ringspotensialet er tatt ut. Selv om dette kan se
-noe annerledes ut for Norge, må det forventes at
-potensialet er stort også her. McKinsey anbefaler
-aktører i næringslivet å ta mer hensyn til forbru­
-kerengasjement, bruke nye innovasjonsmodeller,
-f.eks. partnerskap på tvers av sektorer, og å skaffe
-flere forskjellige inntektsstrømmer, for å redusere
-risikoen for disrupsjon av nye konkurrenter.
-Ny teknologi kan medføre disruptiv konkur­
-ranse. Det vil si at markeder raskt endres og nye
-aktører med ny teknologi oppstår. En slik rask
-omlegging kan f.eks. komme som følge av sensor­
-teknologi, roboter eller nye digitale løsninger.
-Eksempler er kamerabransjen, der utbredelsen av
-smarttelefoner med gode kameraer gjorde det
-vanskelig for tradisjonelle aktører å overleve, bok­
-markedet, der både internetthandel og e-bøker
-gjør konkurransen blant bokhandlere hardere, og
-transportsektoren, der utviklingen av førerløse
-biler og droner vil kunne få store konsekvenser
-for tradisjonelle transport- og fraktselskaper. Slik
-distruptiv konkurranse vil kunne bidra til økt pro­
-duktivitet, både direkte gjennom at den nye tekno­
-logien er mer effektiv og ved at den styrkede kon­
-kurransen øker produktiviteten hos de gjenvæ­
-rende aktørene. Samtidig er det en fare for at
-noen teknologier kan føre til at «vinneren tar alt»,
-slik at det oppstår store monopoler nasjonalt eller
-globalt. Dette vil særlig kunne være tilfellet der­
-som det er «nettverkseffekter» ved produktet, som
-vil si at kvaliteten på produktet øker når flere tar
-det i bruk. Eksempler på dette er selskaper som
-Facebook, Google og Finn.no.
-«Delingsøkonomi» er også en del av den poten­
-sielt disruptive teknologiske utviklingen, og nye
-forretningsmodeller skapes som følge av fenome­
-net. Delingsøkonomi kjennetegnes gjerne ved at
-mobilbaserte applikasjoner gjør det enklere, billi­
-gere og raskere for tilbydere og kunder å finne
-hverandre. Dette blir også omtalt som formidlings­
-økonomi eller plattformsøkonomi, ettersom det er
-formidlingen eller plattformen, og ikke delingen,
-som særlig skiller disse tjenestene fra andre tje­
-nester.
-De applikasjonsbaserte tjenestene kan bidra til
-økt innovasjon i tjenestenæringene. Utviklingen
-regnes som en del av delingsøkonomien, selv om
-mange av tjenestene er priset. Eksempler på dette
-
-113
-
-Kapittel 5
-
-er Uber og AirBnb, der førstnevnte er en tjeneste
-for bestilling av transport i privatbiler, mens sist­
-nevnte er en tjeneste for å formidle overnatting i
-leiligheter. Det eksisterer også norske selskaper,
-for eksempel Nabobil, som er en tjeneste for bilut­
-leie. Flere av disse tjenestene gir en bedre res­
-sursutnyttelse ved å lage markeder for bruk av
-private eiendeler, som privatbiler, leiligheter og
-mindre apparater.
-De applikasjonsbaserte tjenestene har ofte
-virkninger for andre aktører i næringen, f.eks. ved
-at priser på hotellovernattinger reduseres (Zervas
-m.fl. 2015) gjennom den økte konkurransen. Dermed gir disse tjenestene gevinster også for forbru­
-kere som ikke selv benytter de applikasjonsba­
-serte tjenestene. For å unngå konkurransevrid­
-ninger, bør de nye tjenestene møte samme vilkår
-som andre tjenester, men det kan være nødvendig
-å tilpasse vilkårene for å favne flere typer tjenes­
-ter. Lovverket er i liten grad tilpasset de applika­
-sjonsbaserte tjenestene, og medfører at flere av
-dem er i strid med gjeldende lover (Konkurranse­
-tilsynet 2015). Noe av aktiviteten kan være direkte
-ulovlig, f.eks. kan Uber-sjåfører i noen tilfeller
-bryte yrkestransportloven.30 I tillegg, dersom inn­
-tekten fra denne typen virksomhet blir stor nok,
-vil den være skattepliktig, og det vil dermed være
-et lovbrudd om den ikke rapporteres til skatte­
-myndighetene.
-Med den raske teknologiske utviklingen og
-det økende omfanget av applikasjonsbaserte tje­
-nester, er det vanskelig å ha et tilpasset lovverk på
-ethvert tidspunkt. Det kan imidlertid innrettes
-mer formålstjenlig enn i dag. Når tjenestenærin­
-ger blir en stadig større andel av økonomien, er
-det viktig å sikre produktivitetsvekst i disse nærin­
-gene. Å hindre innovative aktører adgang til mar­
-keder begrenser muligheten for produktivitets­
-vekst. Den videre utviklingen er vanskelig å spå,
-og det kan derfor være fordeler forbundet med å
-ha et lovverk som kan omfavne et vidt spekter av
-applikasjonsbaserte tjenester, fremfor spesielle
-regler for hver enkelt næring.
-Skattereglene bør være de samme for leveran­
-dører av de nye applikasjonsbaserte tjenestene
-som for andre aktører, selv om skatteinnkrevin­
-gen kan være krevende for flere av disse tjenes­
-tene. Det er risiko for at en del aktivitet vil foregå i
-den skjulte økonomien. Virksomheten i disse tje­
-30
-
-Samferdselsdepartementet har uttalt at Uber er i strid med
-yrkestransportloven. Politiet har gitt bøter til Uber-sjåfører
-for å drive drosjevirksomhet i strid med yrkestransportlo­
-ven, men Oslo tingrett frikjente i desember 2015 en Uber­
-sjåfør for brudd på yrkestransportloven. Saken er blitt
-anket.
-
-[Side 114]
-
-114
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-nestene foregår ofte ved at enkeltpersoner knyttes
-til hverandre gjennom en applikasjon på mobilte­
-lefonen, og dette gjør det vanskelig å føre kontroll
-over aktiviteten. Å lage avtaler med selskapene
-som har applikasjonen, der det settes krav om
-utlevering av informasjon for kontroll- og skatte­
-formål for å kunne operere i Norge, kan være en
-mulighet. Dersom disse aktørene ikke skattleg­
-ges på linje med andre vil det gi tapte inntekter for
-stat og kommune og urimelige konkurranseulem­
-per for andre aktører.
-Virksom konkurranse bidrar til at de minst
-lønnsomme bedriftene blir lagt ned og de mer
-lønnsomme forblir. Svak konkurranse kan føre til
-at ressurser blir «låst inne» i en bedrift eller
-næring, selv om de kunne vært mer produktive
-andre steder. Dette reduserer produktivitets­
-veksten. Hovedelementene i norsk konkurranse­
-lovgivning er beskrevet i kapittel 10 i kommisjo­
-nens første rapport. Et viktig prinsipp er at kon­
-kurranselovgivningen skal være generell og ikke
-inneholde for mange sektorspesifikke unntak
-eller tilpasninger i lovverket. Dette bidrar til like­
-behandling og effektiv konkurranse.
-Ordninger der spesielle rettigheter deles ut,
-for eksempel løyver eller kvoter, medfører ofte at
-etablering og tilbud begrenses. Bedrifter som er
-etablert i næringen beskyttes, mens potensielle
-nye bedrifter hindres tilgang. Det kan føre til høy­
-ere priser for forbrukere og bidra til at næringen
-blir mindre enn den ville vært ved fri etablering,
-samt at det blir færre arbeidsplasser i næringen
-enn hva produktivitetsnivået skulle tilsi. Dette kan
-også bety at organiseringen av næringen ikke blir
-hensiktsmessig, slik at innovasjon og forflytning
-av arbeidskraft både til og fra næringen hindres.
-Som beskrevet i første rapport fører unntak fra
-konkurranseloven, bl.a. unntak for samarbeid mv.
-innen landbruk og fiske, til svekkelse av konkur­
-ransen i disse næringene. Mer konkurranse vil
-styrke insentivene til produktivitetsforbedringer.
-Landbrukssektoren mottar betydelig statsstøtte
-og er beskyttet gjennom importvern. Regulerin­
-gen av disse næringene er utformet etter mange
-hensyn, men det er like fullt viktig å sørge for at
-tiltakene er effektive i å nå målene. Ved overgan­
-gen til et mer kunnskapsintensivt næringsliv er
-det nødvendig at ressurser flyttes fra næringer
-med lav produktivitet til nye næringer, og unntak
-fra konkurranseregler, næringsrettede subsidier
-og importvern kan hindre dette. Konkurransetil­
-synet har trukket fram importvernet som
-hovedårsaken til den utilstrekkelige konkurran­
-sen i dagligvaremarkedet. Skjermingen mot uten­
-landske aktører kan også være en viktig årsak til
-
-den svake produktivitetsutviklingen i nærings­
-middelindustrien, som målt ved antall sysselsatte
-utgjør om lag 20 pst. av norsk industri.
-Det offentlige driver virksomhet i konkur­
-ranse med det private. Der dette er tilfellet, kan
-det offentlige ha konkurransefordeler, bl.a. gjen­
-nom kryssubsidier og ingen skatteplikt. Dette
-gjør at konkurransen ikke foregår på like vilkår,
-og kan skape etableringshindringer og hindre
-vekstmuligheter for mer produktive aktører. Dermed kan også ressurser låses inne i virksomheter
-med lav produktivitet. Utskillingsplikt for offentlig
-økonomisk aktivitet kan forhindre dette, og gjøre
-konkurransen mer reell, se omtale i kapittel 7.6.5.
-
-5.4.3
-Nyetablering og vekstbedrifter
-Hvis eksisterende virksomheter i et marked ikke
-står ovenfor reell konkurranse, også fra nyetable­
-ringer, vil insentivene til effektiv drift være svake.
-Nye bedrifter kan bidra til å styrke konkurransen
-og utvikle nye innovative konsepter, og dermed øke
-produktiviteten. Nye bedrifter bidrar også til syssel­
-settingen, men det må tas høyde for at mange av de
-nye bedriftene legges ned igjen etter få år.
-En god økonomisk utvikling de siste to tiårene
-kan ha bidratt til å redusere antallet konkurser og
-nedleggelser og dermed også etablering av nye
-bedrifter. Mangel på ledig arbeidskraft kan videre
-ha begrenset nyetableringene i norsk næringsliv. I
-en situasjon der økonomien må omstille seg fra en
-oljeøkonomi til en kunnskapsøkonomi må opp­
-startsandelen forventes å øke. Tiltak som hindrer
-en slik omstilling kan svekke produktivitets­
-veksten. Som omtalt i kapittel 10 i første rapport
-kan offentlige reguleringer gjøre det kostbart og
-vanskelig å etablere nye virksomheter.
-Figur 5.20 viser antall ansatte i selskap med
-begrenset ansvar som ble opprettet i henholdsvis
-2006 og 2012, som andel av antall ansatte samlet i
-denne gruppen selskaper. Norge hadde i 2006 en
-noe lavere andel nyoppstartede målt på denne
-måten enn land det er naturlig å sammenligne seg
-med. Andelen var i 2012 om lag på linje med gjen­
-nomsnittet, bl.a. som følge av et betydelig fall i
-antall nye selskaper i mange land.
-Nyetablerte bedrifter forsvinner ofte få år etter
-oppstart. Et annet mål på hvordan næringsdyna­
-mikken fungerer er å se på betydningen av vekst­
-bedrifter, her definert som bedrifter med over 10
-pst. vekst i antall ansatte over en treårsperiode.
-Figur 5.21 viser at Norge har lav gjennomsnittlig
-sysselsetting i vekstbedriftene. Dette kan i noen
-grad forklares av Norges spesielle næringssam­
-mensetning, som kan gjøre at kapitalandelen er
-
-[Side 115]
-
-115
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Nye aksjeselskaper som andel av antall aksjeselskaper. Prosent.
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-e
-
-ew
-
-Sv
-
-Ø
-st
-er
-
-er
-
-U
-
-rik
-
-e
-ig
-
-ia
-Sp
-
-Ze
-
-N
-
-al
-
-or
-
-an
-
-d
-an
-
-nd
-la
-N
-
-Lu
-
-N
-
-xe
-
-ed
-
-m
-
-er
-
-bo
-
-m
-an
-D
-
-C
-
-ur
-
-k
-ar
-
-a
-ad
-an
-
-ra
-st
-Au
-
-SA
-
-12
-
-ge
-
-12
-
-g
-
-14
-
-lia
-
-14
-
-Rate av nye selskap 2012
-
-Rate av nye selskap 2006
-
-Figur 5.20 Nye aksjeselskaper med ansatte som andel av aksjeselskaper med ansatte. Prosent. 2006 og
-2012
-Kilde: OECD (2015d).
-
-særlig høy i enkelte vekstbedrifter. Samtidig kan
-en lav andel av arbeidskraften i bedrifter som vokser i antall ansatte tyde på at arbeidskraften er lite
-mobil. Det har blitt trukket fram at Norge har få
-oppstartselskaper som blir store. Sverige har per i
-dag flere såkalte «enhjørninger», dvs. oppstartsselskaper med en verdi over 1 mrd. USD.
-
-En stor del av nyetablerte virksomheter er
-selvstendig næringsdrivende. Figur 5.22 viser
-selvstendig næringsdrivende som andel av syssel­
-settingen. Norge ligger langt lavere enn de fleste
-andre land. Årsakene til dette kan bl.a. være for­
-skjeller i konkursregler for forskjellige organisa­
-sjonsformer, se omtale i 5.4.4.
-
-Gjennomsnittlig sysselsetting i vekstbedrifter
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-
-0
-
-0
-
-Kilde: OECD (2015d).
-
-e
-rik
-er
-st
-Ø
-
-e
-
-an
-kl
-Ty
-s
-
-ig
-Sv
-
-ita
-or
-
-br
-
-er
-
-nn
-
-ia
-an
-St
-
-Sp
-
-ga
-rtu
-Po
-
-N
-
-or
-
-ge
-
-nd
-ed
-N
-
-m
-xe
-Lu
-
-er
-
-bo
-
-la
-
-ur
-
-d
-an
-Irl
-
-e
-ik
-kr
-an
-Fr
-
-Fi
-
-nl
-
-an
-
-k
-ar
-D
-
-an
-
-m
-
-lg
-Be
-
-Figur 5.21 Gjennomsnittlig sysselsetting i vekstbedrifter. Antall ansatte. 2013
-
-d
-
-80
-
-ia
-
-80
-
-l
-
-100
-
-g
-
-100
-
-d
-
-120
-
-ia
-
-120
-
-[Side 116]
-
-116
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-OECD. Lav arbeidsledighet og et omfattende sosi­
-alt sikkerhetsnett reduserer risikoen ved å starte
-egen bedrift. Røed og Skogstrøm (2014) finner at
-oppsigelse som følge av konkurs, øker tilbøyelig­
-heten til entreprenørskap betraktelig, både for
-menn og kvinner, og mer enn tidligere forsknings­
-resultater tyder på. Andre studier finner også at
-arbeidsledighet som rammer den enkelte øker
-sannsynligheten for å starte selv, mens en gene­
-rell høy ledighet i arbeidsmarkeder reduserer
-entreprenørskap (Berglann m.fl. 2010). I sist­
-nevnte artikkel pekes det også på at de viktigste
-faktorene for beslutningen om å bli en entrepre­
-nør er yrkeskvalifikasjoner, familieressurser, kjønn
-og arbeidsmiljø.
-I en spørreundersøkelse om entreprenørskap i
-en rekke land (Bosma m.fl. 2011) kommer Norge
-ut på topp når det gjelder respondentenes oppfat­
-ninger av mulighetene til å starte opp som entre­
-prenør, men svært langt nede når det gjelder opp­
-fatningen om egne evner til å starte som entrepre­
-nør. En av hovedanbefalingene i OECD landrap­
-port om norsk økonomi i 2014 var å legge til rette
-for økt entreprenørskap ved å satse mer på real­
-fagsutdanninger og gi studenter entreprenørnyttige
-ferdigheter, som risikovurdering, personalledelse,
-prosjektplanlegging og finans (OECD 2014c).
-Interessen for å starte selskaper har økt de
-siste årene, og antallet som har søkt oppstartstil­
-skudd fra Innovasjon Norge har økt. Skogstrøm
-(2012) finner at andelen entreprenører i befolknin­
-gen er høyest blant personer med høy produktivi-
-
-I rapporten «The Nordic Growth Entreprene­
-urship Review» (NGER, 2012) er rammevilkårene
-for entreprenørskap i de nordiske landene gjen­
-nomgått. Norge kommer bak de andre nordiske
-landene, og når det sammenlignes med resten av
-OECD kommer Norge på trettendeplass. Norge
-skårer lavt på FoU-aktivitet i bedriftene og antall
-patenter. I rapporten pekes det på at offentlige til­
-tak for innovasjon og oppstart i stor grad er rettet
-mot utkantområder, mens entreprenøraktivitet er
-konsentrert i bynære områder. Rapporten gir råd
-om å forbedre rammebetingelsene for entrepre­
-nørskap, spesielt for å styrke små bedrifters evne
-til vekst.
-En del offentlige tiltak rettes mot små bedrif­
-ter. Dette kan styrke insentivene til å starte
-bedrift, og i så måte bidra til næringsdynamikken.
-Et problem er likevel at bedriftene kan få insenti­
-ver til å forbli små. Dersom tiltakene i stor grad er
-rettet kun mot små bedrifter, vil bedriften miste til­
-takene når den vokser. Flere av Innovasjon Nor­
-ges tiltak er primært rettet mot oppstartsfasen og
-små eller mellomstore bedrifter. For eksempel for­
-drer ordningen for forsknings- og utviklingskon­
-trakter at søkerbedriften har under 250 ansatte.
-Dette kan hemme insentivene for de produktive
-bedriftene til å vokse.
-Ifølge OECD (2014c) ligger forholdene relativt
-godt til rette for nyskaping og entreprenørskap i
-Norge. Regulatoriske etableringshindre er lavere
-enn i de fleste land. Samtidig er situasjonen i jobb­
-markedet viktig for entreprenørskap, ifølge
-
-Selvstendig næringsdrivende som andel av sysselsettingen. Prosent.
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-
-rik
-
-SA
-Ø
-
-st
-
-er
-
-U
-
-kl
-
-an
-
-e
-Ty
-s
-
-ig
-er
-
-ei
-Sv
-
-St
-
-Sv
-
-br
-
-ita
-
-nn
-
-ia
-an
-
-ge
-
-or
-
-Sp
-
-d
-
-or
-N
-
-Ze
-
-al
-
-la
-N
-
-ew
-
-er
-
-an
-
-nd
-la
-ed
-
-d
-an
-Irl
-
-k
-ar
-
-an
-nl
-Fi
-
-Is
-N
-
-D
-
-an
-
-m
-
-ad
-
-ia
-
-an
-
-lg
-C
-
-Be
-
-ra
-st
-Au
-
-Andel selvstendig næringsdrivende 2005
-
-e
-
-12
-
-d
-
-14
-
-ts
-
-14
-
-ia
-
-16
-
-nd
-
-16
-
-d
-
-18
-
-EU
-
-18
-
-a
-
-20
-
-lia
-
-20
-
-Andel selvstendig næringsdrivende 2013
-
-Figur 5.22 Selvstendig næringsdrivende som andel av sysselsettingen. Prosent. 2005 og 2013
-Kilde: OECD (2015d).
-
-[Side 117]
-
-117
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-vurdere hvor viktige slike effekter er for produkti­
-vitetsutviklingen, men for Storbritannina har den
-britiske sentralbanken anslått slike faktorer til å
-forklare 20–30 pst. av fallet i produktivitets­
-veksten etter finanskrisen (Bank of England
-2014). Dette baseres delvis på en forskningsartik­
-kel av Barnett m.fl. (2014), som ser på hvordan
-utviklingen i produktiviteten ville vært om utvik­
-lingen i selskapsnedleggelse etter finanskrisen
-hadde vært som på 1990-tallet.
-Figur 6.20 viser andelen av aksjeselskaper
-som ble lagt ned i 2011 og 2012 for en del land.
-Norge har relativt høy andel nedleggelser målt på
-denne måten. Nedleggelser påvirkes sterkt av
-konjunktursituasjonen, men et høyt antall nedleg­
-gelser kan sammen med høyt antall etableringer
-være en indikasjon på at næringsdynamikken er
-god. Det norske regelverket, bl.a. konkurslovgiv­
-ningen, kan være en av årsakene til det relativt
-høye antallet nedleggelser.
-Det var i alt 4 564 konkurser i Norge i 2013
-(Statistisk sentralbyrå 2015a), mens det var 48 094
-nedleggelser (Statistisk sentralbyrå 2015b). Det
-betyr at under 10 pst. av alle avviklinger av selska­
-per i Norge som følge av en konkurs. Norsk kon­
-kurslovverk kommer relativt godt ut i internasjo­
-nale sammenligninger, og Norge kommer også
-godt ut når det gjelder den tiden det tar å legge
-ned en bedrift (NGER 2012). For at nedleggelse
-skal foregå effektivt, er det viktig at offentlige støt­
-tetiltak ikke rettes direkte mot en enkelt næring
-
-tet, men lav utdanning. En forklaring kan være at
-mange med gode evner velger å avbryte utdannin­
-gen fordi de mener at skolesystemet ikke verdset­
-ter ferdighetene deres, og i stedet velger de å
-starte egne bedrifter. Dersom de som faller fra i
-utdanningssystemet kan skape sine egne arbeids­
-plasser, vil dette bedre utnyttelsen av arbeidskraf­
-ten, og ferdigheter til å starte bedrifter bør derfor
-være en del av et utdanningsløp.
-
-5.4.4
-Konkurs og nedleggelse
-Norsk økonomi står overfor store omstillinger
-framover. Samtidig som nye bedrifter vil komme
-til, vil bedrifter bli lagt ned. Det vil ofte være slik at
-nye virksomheter enten bør vokse raskt eller leg­
-ges ned slik at de ikke binder opp ressurser. Virk­
-som konkurranse vil sørge for at lavproduktive
-bedrifter selekteres ut og høyproduktive bedrifter
-kan vokse.
-Lave renter de siste årene kan ha bidratt til å
-redusere næringsdynamikken i mange land, ved
-økt omfang av såkalte «zombie»-selskaper (OECD
-2015d). Dette er selskaper som til tross for lav
-lønnsomhet og produktivitet ikke blir tvunget til å
-legge ned. For bankene kan det være bedre å
-skjule de potensielle tapene på balansen ved ikke
-å presse låntakerne til å betale renter og avdrag,
-mens andre kreditorer kan være redde for ikke å
-få noe igjen dersom man presser en kunde til å
-legge ned i et svakt marked. Det er vanskelig å
-
-Nedleggelser av aksjeselskaper som andel av aksjeselskaper. Prosent
-
-12,0
-
-12,0
-
-10,0
-
-10,0
-
-8,0
-
-8,0
-
-6,0
-
-6,0
-
-4,0
-
-4,0
-
-2,0
-
-2,0
-
-0,0
-
-0,0
-
-ke
-rri
-st
-e
-Ø
-
-U
-
-an
-kl
-Ty
-s
-
-an
-
-ge
-or
-
-Sp
-
-Ze
-ew
-
-N
-
-an
-al
-
-la
-N
-
-N
-
-ed
-
-er
-
-bo
-m
-xe
-Lu
-
-d
-
-nd
-
-g
-ur
-
-re
-Ko
-
-Ita
-
-el
-ra
-
-m
-
-Is
-
-ar
-
-a
-an
-D
-
-C
-
-an
-
-ad
-
-lia
-ra
-st
-Au
-
-SA
-
-14,0
-
-d
-
-14,0
-
-ia
-
-16,0
-
-a
-
-16,0
-
-lia
-
-18,0
-
-k
-
-18,0
-
-Figur 5.23 Nedleggelser av aksjeselskaper med ansatte per år som andel av aksjeselskaper med ansatte.
-Prosent. 2011 og 2012
-Kilde: OECD (2015d).
-
-[Side 118]
-
-118
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-eller bedrift. Den pågående omstillingen fra deler
-av petroleumssektoren er et eksempel der særtil­
-tak kan hindre næringsdynamikk og samfunns­
-økonomisk god bruk av ressursene. Samtidig kan
-staten lette overgangen for arbeidstakerne gjen­
-nom arbeidsmarkedstiltak og gode vilkår for vekst
-i øvrig næringsliv. Norsk næringspolitikk er de
-siste 30–40 årene endret fra relativt stor grad av
-støtte til enkeltnæringer gjennom særtiltak til mer
-generelle virkemidler og større nøytralitet, som
-har gitt en mer effektiv bruk av ressursene. Nor­
-ges forpliktelser i henhold til EØS-avtalen har
-vært et viktig ledd i denne utviklingen.
-Ved avvikling av selskaper gjennom konkurs
-er det en avveining mellom debitors (låntager) og
-kreditors (utlåner) interesser. Sterke rettigheter
-for debitor ved avvikling av aksjeselskaper gjør at
-risikoen ved å starte slike selskaper er lav og gjør
-det dermed lettere å starte opp. At ansvaret er
-begrenset betyr at kreditor ikke har krav på annet
-enn de verdiene som er i selskapet. Ved en ev.
-konkurs blir da ikke eiernes personlige formue
-trukket inn i oppgjøret. Kreditor vil ha interesse
-av å sikre sine investeringer best mulig, og der­
-som vernet av kreditor blir for svakt, vil de kunne
-være mindre villige til å låne ut midler. Dette vil
-hindre nyetableringer og vekst i etablerte bedrif­
-ter som trenger kapital. Derfor må de to hensy­
-nene veies opp mot hverandre. Når debitorhensy­
-net er sterkt, kan dette føre til et større rentepå­
-slag i markedet enn hva som ville vært tilfellet når
-kreditorhensynet er tillagt mer vekt (Hart 2006).
-Ofte vil vurderingen av risiko være vanskelig for
-kreditor, bl.a. pga. asymmetrisk informasjon om
-debitors tilbakebetalingsevne/-vilje. En mulig løs­
-ning på dette er å la debitor selv velge en mer kre­
-ditorvennlig konkursavtale mot lavere renter
-(Hart 2006). Dermed kan bedriftene velge hvilken
-løsning som passer best for deres risikostruktur.
-Behovet for dette vil avhenge av tilgangen på kapi­
-tal, og denne ser ut til å være god i Norge, se
-omtale under 5.4.5.
-I den nyeste «Doing Business»-rapporten til
-Verdensbanken (World Bank Group 2015) blir
-Norge rangert på en åttendeplass blant verdens
-land for løsning av insolvens (økonomisk under­
-balanse og problemer med å betale). Norge har en
-særlig høy skår på tidsbruk og kostnad sammen­
-lignet med andre land, mens skåren er lavest for
-behandlingen av omorganisering ved insolvens,
-som kan tilskrives måten uenighet blant kredi­
-torer behandles på i norsk konkurslovgivning.
-Mulige forbedringer Verdensbanken peker på kan
-være å behandle kreditorene mer likt og sikre at
-
-kreditorer ved uenighet får minst like mye som de
-ville fått ved avvikling av selskapet.
-I tillegg til konkursreglene for selskaper er det
-egne regler for selskaper med personlig ansvar
-(enkeltmannsforetak, ansvarlige selskap og delt
-ansvar). For disse selskapsformene er eier(ne)
-personlig ansvarlige og vil kunne gå personlig
-konkurs. Regelverket for personlig konkurs i
-Norge vurderes som strengt i internasjonal sam­
-menheng. Det ser også ut til å være en sammen­
-heng mellom konkursregelverket for personer og
-for selskaper, der land med strengt regelverk for
-personer oftere har et mildere regelverk for sel­
-skapskonkurs (Norge og Sverige), mens det mot­
-satte gjelder andre land (USA og Canada). Dette
-kan påvirke hvilken selskapsform som velges, og
-er en mulig forklaring på den lave andelen selv­
-stendig næringsdrivende i Norge.
-Forhold for nedleggelse av selskaper og nivået
-på oppstarter henger sammen. Det ser ut til å
-være mer entreprenørskap i land med entrepre­
-nørvennlig konkurslovgivning enn i andre land
-(Lee m.fl. 2010). Et lovverk som gjør det lite risi­
-kofullt å gå konkurs gjør det også mindre risi­
-kofullt å starte selskap. Det ser også ut til at redu­
-serte barrierer for feiling tiltrekker bedre, og ikke
-bare flere entreprenører (Ebhart m.fl. 2014).
-Når kunnskap forsvinner ved konkurs, kan
-den samfunnsøkonomiske kostnaden ved nedleg­
-gelse være betydelig. Dersom kunnskapen i ste­
-det går til andre selskaper og spres ved at kunn­
-skapen blir tilgjengelig, kan nedleggelse være en
-viktig faktor for en bedre innovasjonsspredning
-og produktivitetsvekst. Hoetker og Agarwal
-(2007) finner ved et studium av teknologisektoren
-i USA at det er forskjeller i hvordan innovasjon
-spres etter et selskap legges ned. De bruker
-patentsiteringer som et mål på innovasjonsspred­
-ning. I hovedsak svekker avviklingen av et selskap
-innovasjonsspredningen i næringen, men paten­
-tene til selskapet siteres også etter nedleggelsen,
-selv om det skjer i mindre grad enn tidligere. De
-peker på at offentlige støtteordninger til selskaper
-i særlig innovative næringer bør tas hensyn til
-kunnskapen som er blitt til i selskapet også etter
-at selskapet har blitt avviklet, og at det offentlige
-kan sette krav om at denne kunnskapen skal være
-åpent tilgjengelig dersom et selskap som har fått
-støtte går konkurs.
-
-5.4.5
-
-Tilgang på risikokapital og
-betydningen av norsk eierskap
-Etablering av nye virksomheter og vekst i eksis­
-terende virksomheter krever tilgang på kapital.
+Det er meget usikkert hvordan den teknologiske utviklingen vil endre produksjonsmønstre fremover og hvilke arbeidsoppgaver som erstattes av maskiner. En stadig raskere teknologisk utvikling vil trolig føre til at maskiner i økende grad overtar mer avanserte arbeidsoppgaver – såkalte «kognitive» rutineoppgaver – og ikke bare «mekaniske» rutineoppgaver som fram til nå (Brynjolfsson og McAfee 2012, 2014, Frey og Osborne 2014). Dette kan øke behovet for omstillinger og fleksibilitet i arbeidsmarkedet. Flere studier har forsøkt å anslå slike effekter. Ekeland m.fl. (2015) anslår at en tredjedel av dagens jobber vil kunne bli borte de neste 20 årene som følge av automatisering, selv om slike anslag er svært usikre. Som figur 6.2A illustrerer har enkelte yrkesgrupper svært høy sannsynlighet for å bli automatisert (over 95 pst.), og om lag like mange som har svært lav sannsynlighet (mindre en 5 pst.). De som ifølge undersøkelsen har 70 pst. eller høyere sannsynlighet for å bli automatisert tilsvarer om lag 30 pst. av samlet sysselsetting.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Automatisering
+
+Ekeland m.fl. (2015).
+
+Analysen er basert på en metode utviklet av Frey og Osborne (2013). De finner at den tilsvarende andelen i USA er 10 prosentpoeng lavere enn i Norge. Ifølge en finsk studie har finske arbeidstakere om lag samme sannsynlighet for å bli automatisert som norske (Pajarinen og Rouvinen 2014), mens svenske arbeidstakere ifølge en annen studie har om lag samme sannsynlighet for å bli automatisert som amerikanske (SSF 2014).
+
+Slik automatisering vil føre til økt produktivitet, men vil også stille vårt samfunn overfor utfordringer, særlig når det gjelder å skape jobber for dem som blir automatisert bort. Disse utfordringene vil variere mellom ulike deler av arbeidsmarkedet og vil trolig være størst for arbeidstakere med lav kompetanse, se figur 6.2B. Eksempler på yrker som kan være særlig utsatt, er regnskapsførere, maskinførere/-operatører, selgere, butikkmedarbeidere og resepsjonister. Automatisering av «kognitive» rutineoppgaver kan bety at også mange jobber med middels store krav til kompetanse vil bli borte. Jobber som vil være minst utsatt for automatisering, befinner ifølge Ekelund m.fl. (2015) seg i offentlig sektor og enkelte tjenesteytende næringer og omfatter f.eks. lærere, ingeniører, personer med lederoppgaver og flere jobber i helse- og omsorgssektoren.
+
+Automatiseringen har endret sammensetningen av sysselsettingen i flere land allerede. Autor m.fl. (2006) og Autor og Dorn (2013) beskriver hvordan kunnskapsbasert teknologisk fremgang har senket kostnadene ved å automatisere oppgaver i USA, og hvordan yrker med høy grad av rutineoppgaver, særlig i vareproduksjonen, har forsvunnet fra det amerikanske arbeidsmarkedet de siste tiårene. Dette er illustrert i figur 6.3A, hvor det framgår at det vært en nedgang i etterspørselen etter sysselsatte med middels til lav kompetanse. Videre peker disse studiene på at befolkningens økte etterspørsel etter tjenester, har ført til at mange av de som tidligere utførte rutineoppgaver i vareproduserende næringer, har funnet arbeid i tjenesteytende næringer, samtidig som en økende andel av nyutdannede har blitt ansatt i tjenestenæringene. Siden kvalifikasjonskravene i tjenesteytende næringer ofte er lavere enn i vareproduserende næringer, har næringsendringene ført til en framvekst av lavkompetansejobber med lavere lønninger. I kombinasjon med at kunnskapsbasert teknologisk endring trekker i retning av økt etterspørsel og høyere lønninger for arbeidskraft med høy kompetanse, har dette ført til en økende polarisering i det amerikanske arbeidsmarkedet, med økte lønnsforskjeller som resultat.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Polarisering
+
+<sup>1</sup> Kompetanseskalaen er konstruert ved at yrker er rangert etter gjennomsnittlig lønnsnivå i hvert yrke i 1980.
+
+<sup>2</sup> Sysselsettingen er målt ved utførte timeverk. Yrkene er rangert etter gjennomsnittslønnen i hvert land over hele tidsperioden. For fordeling av yrker i grupper se Goos m.fl. (2014), tabell 1.
+
+Autor og Dorn (2013) og Goos m.fl. (2014).
+
+Flere europeiske land har opplevd en tilsvarende polarisering i arbeidsmarkedet de siste tiårene (Goos og Manning 2007, Goos m.fl. 2009, Goos m.fl. 2011). I Norge har man sett liknende utviklingstrekk, men de har så langt vært mindre markerte enn i flere andre land, se figur 6.3B. Antall jobber i bransjer med høyt utdanningsnivå, som helse, undervisning og forretningstjenester, har økt kraftig i Norge, og den sterke velstandsveksten de siste 10–15 årene har ført til økt etterspørsel etter arbeidsintensive tjenester hvor kravene til kvalifikasjoner ikke er like store, som rengjøring, transport, hotell og restaurant (Dølvik m.fl. 2014).
+
+I tillegg til automatisering fører den teknologiske utviklingen, med stor grad av innovasjon og adopsjon, til at det utvikles nye tjenester. Dette kan gi økt produktivitetsvekst i tjenestesektoren, men den sterke konkurransen og den løse tilknytningen til arbeidsmarkedet for arbeidstakere innen mange tjenestesektorer kan samtidig forsterke polariseringen i arbeidsmarkedet.
+
+1.  **Utfordringer for den norske modellen**
+
+Flere trekk ved den nordiske samfunns- og arbeidslivsmodellen har bidratt til høy omstillings- og innovasjonsevne og god produktivitetsutvikling (Barth og Moene 2014). Det er ulike oppfatninger om hva som er de viktigste elementene i modellen. Mange legger vekt på samarbeid og institusjoner i arbeidsmarkedet som også bidrar til inntektsutjevning. Andre legger vekt på at landene har satset på et utdanningssystem som fanger opp alle. Et høyt utdanningsnivå, bl.a. som følge av at kostnadene ved å ta utdanning er lave, er sentralt for omstilling og produktivitet. Et tredje element er universelle og ganske sjenerøse velferdsordninger som reduserer usikkerheten for arbeidstakere som blir berørt av omstilling. Et fjerde element er demokratiske politiske systemer som med bred deltagelse og representasjon fra hele landet og sosiale grupper, har gitt institusjoner med bred oppslutning og stor legitimitet. Velfungerende skattesystem, godt utbygd infrastruktur og offentlige tjenestetilbud i hele landet har fremmet økonomisk utvikling. Det har imidlertid også vært kritikk av den nordiske modellen, spesielt at den skaper utenforskap og avhengighet av velferdsordninger for store grupper med lav kompetanse og at den gir mangelfulle insentiver til kompetansebygging, innovasjon og entreprenørskap. Her konsentreres diskusjonen om forholdene i arbeidsmarkedet.
+
+Selv om man ofte omtaler modellen som «nordisk» eller «skandinavisk» er det forskjeller mellom landene når det gjelder lønnsdannelse, velferdssystemer mv. (Dølvik m.fl. 2014).[^35] Den nordiske modellen er heller ikke statisk. De strukturendringene som er beskrevet over, vil påvirke alle de nordiske landenes samfunns- og arbeidslivsmodeller. Endringer som foretas i ett land, f.eks. innstramming i trygdeordninger eller liberalisering av arbeidstidsordninger, vil også påvirke de andre landenes mulighet for å videreføre egne ordninger.
+
+Norsk næringsliv har vist stor evne til omstilling. Lønnsdannelsen, som er kjennetegnet ved en høy grad av koordinering, har gitt en sammenpresset lønnsstruktur. Sammen med høye krav til produktivitet og kompetanse til arbeidstakerne, har den jevne inntektsfordelingen og et gjennomsnittlig høyt lønnsnivå i internasjonal sammenheng, ført til at lite produktive bedrifter har tapt i konkurransen mot nye og eksisterende bedrifter med høyere produktivitet og vekstpotensial (Agell og Lommerud 1991, Wallerstein og Moene 1997). Denne syklusen av oppstart og nedleggelse, som har fått betegnelsen kreativ destruksjon etter Schumpeter (1942), er en forutsetning for et omstillingsdyktig arbeidsmarked og det som driver endringene i etterspørselen etter arbeidskraft. Selv om det er de nye bedriftene som bidrar mest til nettoveksten i sysselsettingen, er det de eksisterende bedriftene som står for de store bruttostrømmene i arbeidsmarkedet. Bruttostrømmene er viktige for omfordeling av jobber mellom bedrifter, sektorer og regioner.
+
+Med sitt ansvar for gjennomføringen av lønnsoppgjørene i Norge har partene i arbeidsmarkedet spilt en viktig rolle i utviklingen av den norske modellen. I tillegg skjer mye av reguleringen av arbeidsmarkedet gjennom kollektivt avtaleverk, i tillegg til at partene støtter opp om omstillinger i økonomien. Norge har vært preget av en stor grad av tillit mellom sentrale aktører i økonomien, ikke minst mellom myndighetene og partene i arbeidslivet, men gjennomgående også mellom de politiske partiene og partene i arbeidslivet. Dette har bidratt til god beslutningsdyktighet over tid (Dølvik m.fl. 2014).
+
+Høye krav til produktivitet kan imidlertid ha gjort det vanskelig for enkelte grupper å få innpass i arbeidsmarkedet. Balansen mellom relativt generøse velferdsordninger og tilstrekkelige insentiver til å stå i arbeid er en viktig del av den nordiske modellen. Denne balansen kan bli truet av de endringene som beskrives i dette kapitlet.
+
+Sammenhengen mellom den nordiske modellen og innovasjon er et omdiskutert tema i den internasjonale forskningslitteraturen. Acemoglu m.fl. (2014) mener den nordiske modellen leverer gode resultater fordi det er andre land som leder an i innovasjonen. De fremhever at den amerikanske modellen gir sterkere insentiver til innovasjon enn de nordiske, særlig gjennom større lønnsforskjeller som gjør det mer lønnsomt å yte ekstra innsats. Stiglitz (2015) mener derimot at sikkerhetsnettet i de nordiske landene, i form av generelle velferdsordninger med gjennomgående høyt nivå på ytelsene, har bidratt til innovasjon ved å redusere risikoen ved å feile, se omtale i kapittel 6 i Produktivitetskommisjonens første rapport.
+
+1.  **6.3.1 Kompetanse blir viktigere**
+
+Den norske samfunnsmodellen har gjort det mulig for en stor andel av befolkningen å ta videregående utdanning, noe som bidrar til å forklare det høye produktivitetsnivået. Det norske utdanningssystemet gir rett til videregående opplæring og vårt skolesystem bygger på et enhetsskoleprinsipp hvor grunnkvalifisering av befolkningen, uavhengig av sosioøkonomisk bakgrunn, står sentralt. Myndighetene tilbyr også gunstige låne- og stipendordninger for personer som tar høyere utdanning og fagskole. Samtidig har utdanningssystemet klare svakheter som påpekt i Produktivitetskommisjonens første rapport. Resultatene er ikke spesielt gode i et internasjonalt perspektiv, særlig sett opp mot de ressursene som brukes i sektoren, og frafallet er stort, både i videregående og høyere opplæring. Med de strukturendringene vi nå ser i arbeidsmarkedet blir kompetanse enda viktigere. Fleksibiliteten i utdanningssystemet vil bli satt på prøve og behovet for oppgradering av kompetanse gjennom hele livsløpet vil stille nye krav både til arbeidstakere og arbeidsgivere framover.
+
+*Tilbud av og etterspørsel etter høyere kompetanse*
+
+Overgangen fra en ressursbasert til en mer kunnskapsbasert økonomi, økende globalisering og teknologisk utvikling trekker i retning av at etterspørselen etter arbeidskraft med høy kompetanse vil øke framover. En viktig drivkraft er en voksende kunnskapsintensiv tjenestesektor. Både utvikling av produkter, tjenester og ny teknologi, samt adopsjon av kunnskap som andre har utviklet, krever høy kompetanse. Kunnskapsbaserte teknologiske endringer skaper også muligheter for synergieffekter når bedrifter ansetter flere personer med høy kompetanse. Med stadig raskere teknologisk utvikling vil dette kunne øke etterspørselen etter flere typer høy kompetanse.
+
+Med økt etterspørsel etter høy kompetanse blir det nødvendig at flere enn i dag tar utdanning av høyere grad. Selv om Norge generelt har en høyt utdannet arbeidsstyrke, er det relativt få som tar de lengste utdanningene. Andelen personer med master- eller doktorgradsutdanning i Norge ligger like under gjennomsnittet blant OECD-landene, se figur 6.4. Dette gjelder også når man ser på hele voksenbefolkningen under ett (25–64 år).
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Andel av befolkningen (30–34 år) med Master- eller doktorgrad. Prosent
+
+OECD Education at a Glance 2015.
+
+Det siste tiåret har det særlig vært mangel på ingeniører. Dette har i stor grad vært dekket gjennom innvandring (Gjefsen m.fl. 2014). OECD peker også på at Norge har svært lav andel unge med realfagsutdannelse sammenlignet med andre land (OECD 2014c). Fra NAVs og NHOs arbeidsmarkedsundersøkelser og fra Innovasjonsundersøkelsene meldes det om at mangel på riktig kompetanse, særlig med bakgrunn i tekniske og matematiske fag, hindrer bedriftene i å ekspandere og innovere.
+
+Personer med høyere utdanning er ikke jevnt fordelt i økonomien. Framveksten av petroleumssektoren de siste tiårene, inklusiv en stor leverandørindustri, har skapt jobbmuligheter for mange med høyere utdanning og trukket til seg mye arbeidskraft med høy kompetanse, særlig innen tekniske og matematiske fag. I offentlig sektor har det vært vanskelig å rekruttere denne typen kompetanse, bl.a. som følge av det høye lønnsnivået i privat sektor for denne arbeidskraften. Fallet i oljeprisen siden sommeren 2014 og den påfølgende aktivitetsnedgangen i petroleumsrelatert industri, har imidlertid ført til at flere med naturvitenskapelig og teknisk bakgrunn har gått fra petroleumsrelaterte næringer til andre deler av næringslivet og til offentlig sektor. Dette kan avhjelpe kompetansemangelen på kort sikt, mens det på lengre sikt blir nødvendig med flere personer med lang høyere utdanning. Offentlig sektor har også mangel på arbeidskraft med kort høyere utdanning, bl.a. lærere og helsefagsutdannede, mens sektoren har tiltrukket seg flere med høyere utdanning innen økonomi og administrasjon, samfunnsfag og humanistiske fag.
+
+En lang periode med høy vekst i økonomien kan være en medvirkende årsak til at mange ikke fullfører utdanningsløpet og at ikke flere velger å ta høyere grader. Når økonomien går godt, er etterspørselen etter arbeidskraft i næringslivet og i offentlig sektor generelt høy og arbeidsmarkedet absorberer mye av de tilgjengelige arbeidskraftressursene. I slike perioder vil insentivene til å ta lange utdanninger lett svekkes.
+
+En annen forklaring på at insentivene til å ta lang høy utdanning er relativt sett lavere i Norge, kan være den sammenpressede lønnsstrukturen. Den ekstra lønnen høyere utdanning gir gjennom livsløpet i gjennomsnitt er blant de laveste i OECD, se figur 6.5.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Lønnspremie fra høyere utdanning i OECD-land i 2013
+
+OECD Education at a Glance (2015).
+
+Utdanningspolitikken spiller en viktig rolle for oppbyggingen av kompetanse i befolkningen, og utdanningssystemet er myndighetenes viktigste virkemiddel for å påvirke kunnskapskapitalen.[^36] Dynamikken i utdanningsmarkedet skal sørge for at det blir utdannet tilstrekkelig med kandidater som har den kompetansen som etterspørres i arbeidsmarkedet. På tilbudssiden er det imidlertid grunn til å stille spørsmål ved om insentivene til å levere gode kandidater både til forskning og næringsliv er sterke nok, se kapittel 5. Andelen som rapporterer at de har for høy eller for lav kompetanse, har ikke økt blant høyt utdannede i arbeidsmarkedet de siste årene. Dette skyldes bl.a. at studentenes valg har endret seg i tråd med arbeidsmarkedets behov, men også at et generelt godt arbeidsmarked over tid har bidratt til at de aller fleste har fått seg jobb. Likevel, som beskrevet over, tyder undersøkelser på at det er kompetansemangel på flere områder. OECD peker også på at det er et potensial for produktivitetsgevinster som kan realiseres dersom vi kan få til et bedre samsvar mellom bedriftenes behov for kompetanse og arbeidstakernes kompetanse, se figur 6.6. Dersom næringsutvikling og teknologiutvikling bidrar til større og raskere skifter i bedriftenes og det offentliges behov for kompetanse, vil kravene til fleksibilitet i utdanningssystemet også øke.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Andel av arbeidsstyrken med enten for høyt eller for lavt anslått kompetansenivå (høyre akse), og mulig produktivitetsgevinst av en bedre fordeling av arbeidskraftressursene (venstre akse)
+
+2.  . 2012. Prosent
+
+OECD.
+
+I den første rapporten pekte Produktivitets-kommisjonen på at den resultatbaserte finansieringen i universitets- og høyskolesektoren som ble introdusert med kvalitetsreformen, har hatt uheldige konsekvenser for dimensjoneringen av undervisningstilbudet i høyere utdanning. Det har blitt opprettet for mange tilbud og plasser innenfor billige fag, som lavere grads studier innenfor samfunnsvitenskap og økonomisk-administrative fag, på bekostning av realfagene. Dette er ikke i samsvar med arbeidslivets behov framover og kan ha en negativ effekt på produktiviteten i økonomien. En ekspertgruppe ledet av Hægeland (2015) foreslo å utvikle profil- og kvalitetsavtaler mellom myndighetene og utdanningsinstitusjonene som skal inneholde mer samarbeid med samfunns- og næringsliv, for å avdekke hva som er arbeidslivets behov for kompetanse.
+
+Ekspertgruppen pekte også på at utviklingen i Europa det siste tiåret har gått i retning av at insentivbasert finansiering i større grad enn tidligere brukes som styringsinstrument for å nå fastsatte mål for høyere utdanning og forskning. I Danmark har dimensjoneringen av utdanningstilbudet blitt mer sentralisert de senere årene, bl.a. for å redusere rekrutteringen til utdanninger hvor arbeidsledigheten er høy (Damvad 2014). Konkrete prioriteringer fra myndighetene til institusjonene har økt, med krav om hvor kutt skal foretas. Et slikt system, der myndighetene i større grad styrer utdanningsinstitusjonene, kan imidlertid også være problematisk. Et tettere samarbeid mellom utdanningsinstitusjonene og næringslivet om kompetansebehov er trolig en bedre løsning.
+
+Den lave gjennomføringen i høyere utdanning innebærer sløsing med ressurser. Produktivitets-kommisjonen pekte i den første rapporten på flere tiltak for å bøte på problemene. Studentene bør ha sterkere økonomiske insentiver til å ta en grad. Forskning tyder på at mer målrettede virkemidler, som særskilte stipendordninger, har en god effekt (Gunnes m.fl. 2013). Hægeland-gruppen anbefalte at myndighetene etablerer stipend for å fullføre hele bachelor-, master- og doktorgrader. En annen mulighet er å ettergi deler av studielån ved endt utdanning. Som eneste land i Skandinavia, har Norge innført en delvis ettergivelse ved fullføring av enkelte utdanninger på høyere grads nivå, hvor drøyt 300 studenter fikk avskrevet 50 000 kroner ved fullføring av enkelte lærerutdanninger i 2014 (Damvad 2014).
+
+For å styrke gjennomføringen i høyere utdanning og rekrutteringen til spesifikke studieprogram kan myndigheter og utdanningsinstitusjonene også gi bedre informasjon om arbeidsmarkedsutsiktene ved ulike utdanningsvalg. Det gjelder både bedre veiledning overfor kommende studenter og økt kvalitet på informasjonsarbeidet, se omtale i Produktivitetskommisjonens første rapport. Det gjelder både generell veiledning og mer fagspesifikk informasjon. I Norge har informasjonsarbeidet hittil vært nokså fragmentert og mest rettet mot karriereveiledning i ulike former (Damvad 2014). Framover kan det bli et større behov for nasjonale informasjonsopplegg, med særlige satsinger mot spesifikke fagområder og lange utdanningsløp.
+
+Økt etterspørsel etter høy og relevant kompetanse kan også påvirke lønningene i arbeidsmarkedet. Et underskudd av personer med høy kompetanse kan presse opp lønningene i en eller flere næringer og sektorer. Dette vil gi større avkastning av høyere utdanning, som kan stimulere flere til å velge lenger studieløp og bidra til at gjennomføringsgraden øker. Større regionale eller næringsvise lønnsforskjeller vil også kunne føre til at høy kompetanse raskere finner fram til områder der den er mest etterspurt.
+
+Framover blir det også viktig at innvandrere med høy kompetanse får mulighet til å benytte seg av denne og blir raskt integrert i arbeidsmarkedet. I en del yrker er det nødvendig med autorisasjon og godkjenning av utdanning. For innvandrere fra EØS-området gjelder EU sitt felles lovverk og direktiver som gjør det forholdsvis enkelt å få godkjent sine utdanninger. For innvandrere utenfor EØS-området er det imidlertid vesentlig vanskeligere å få autorisasjon, se omtale om dette i kapittel 6.3.4.
+
+*Tilbud og etterspørsel etter lav- og mellomkompetanse*
+
+Den norske modellen, med relativt små lønnsforskjeller i et internasjonalt perspektiv, har ført til at lavtlønnede i Norge gjennomgående tjener mer enn sammenlignbare grupper i de fleste andre land. Det innebærer at kravene til kompetanse og kvalifikasjoner også er høye. Disse kravene kan føre til at det for mange lønnstakere med lav kompetanse er vanskelig å få innpass og oppnå et permanent fotfeste i arbeidsmarkedet.
+
+Flere av de endringene arbeidsmarkedet står foran vil kunne øke utfordringene for gruppen med lav og middels kompetanse framover. Siden sommeren 2015 har Norge opplevd en kraftig tilstrømming av flyktninger og asylsøkere. Mange av innvandrerne har ikke den kompetansen som etterspørres i det norske arbeidsmarkedet, og andre har problemer med å dokumentere sine kvalifikasjoner. Særlig språkproblemer, men også kulturforskjeller og diskriminering, kan gjøre det vanskelig å få innpass i arbeidsmarkedet. Også blant ungdom har mange problemer med å komme inn i arbeidsmarkedet. Dette gjelder særlig ungdom uten fullført utdanning. Selv om de fleste ungdommer starter på en videregående skole, er frafallet stort, spesielt i yrkesfaglige utdanninger. Hvis flere blir stående utenfor arbeidsmarkedet over lang tid, risikerer man et langt og varig utenforskap. Det er uheldig for den enkelte fordi arbeid er en viktig del av deltakelsen i et samfunn. Samtidig vil det legge større press på trygdeordningene og bærekraften i velferdsstaten.
+
+Fra etterspørselssiden i arbeidsmarkedet kan automatisering av arbeidsoppgaver føre til at flere oppgaver som i dag utføres av personer med lav og middels kompetanse, blir erstattet av maskiner (Ekeland m.fl. 2015). I mange jobber og for mange yrker er antallet sysselsatte allerede sterkt redusert, f.eks. bankfunksjonærer, sekretærer og billettkonduktører. Teknologiutviklingen kan gi nye bølger av yrker som blir automatisert bort. Oljesektoren og fiskerinæringen har til nå tatt inn en del ungdommer med lite utdanning. En nedbygging av oljesektoren vil bety redusert tilgang på denne typen jobber.

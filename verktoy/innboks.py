@@ -163,7 +163,7 @@ def main():
         kilde = {"docx": "Word-fil", "odt": "ODT-fil", "epub": "epub-fil", "html": "HTML-side", "rtf": "RTF-fil", "zip": "RTF-fil"}[fra]
         linjer = [x for x in hode.split("\n") if not x.startswith("- Tekst:")]
         i = next((k for k, x in enumerate(linjer) if x.startswith("- Kudos:")), len(linjer))
-        linjer.insert(i, f"- Tekst: fra {kilde} lastet opp {time.strftime('%Y-%m-%d')}, ikke fra PDF. Tabellene er med. "
+        linjer.insert(i, f"- Tekst: fra {kilde} lagt inn {time.strftime('%Y-%m-%d')}, ikke fra PDF. Tabellene er med. "
                          "Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.")
         deling.skriv(r["fil"], "\n".join(linjer), tekst)
         r.update(tekstkilde="rtf" if fra == "zip" else fra, ord=str(ny), tabeller=str(len(re.findall(r"(?m)^\|.*\|$\n^\|[ :|-]+\|$", tekst))

@@ -1,1061 +1,222 @@
-# Meld. St. 14 (2020–2021), del 19 av 27 (side 216–226)
+# Meld. St. 14 (2020–2021), del 19 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 216]
+## Et godt utgangspunkt
 
-214
+Norge har et godt utgangspunkt for å møte utfordringene vi står overfor. Økonomien er sterk, med en stor og kompetent arbeidsstyrke og solide statsfinanser. Gjennom tidligere nedgangskonjunkturer har arbeidsmarkedet vist seg å ha god tilpasningsevne. Vi har et velutviklet samarbeid mellom staten og partene i arbeidslivet. Digitaliseringen har kommet lenger hos oss enn i de fleste andre land. Høy effektivitet går hånd i hånd med god omstillingsevne.
 
-2020–2021
+Den internasjonale finanskrisen i 2008 med påfølgende lavkonjunktur påvirket Norge i mindre grad enn mange andre land. En rekke forhold ved norsk økonomi og norske finansmarkeder bidro til å dempe utslagene av krisen. Den norske reguleringen av finansmarkedene var på viktige områder strengere enn det som hadde vært vanlig i mange andre land. Dette, sammen med god inntjening i årene før krisen, bidro til at finansinstitusjonene var solide da krisen traff. I tillegg virket kraftig penge- og finanspolitisk stimulans og særskilte støttetiltak overfor finansmarkedene effektivt til å stabilisere utviklingen.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Oljeprisfallet i 2014 fikk mindre konsekvenser for norsk økonomi enn fryktet, selv om mange lokalsamfunn og familier ble hardt rammet. Fra 2013 til 2018 falt sysselsettingen i petroleumstilknyttede næringer med 80 000 personer. Regjeringen satte i verk målrettede tiltak for å støtte opp under aktivitet og sysselsetting i særlig utsatte områder. Sammen med lave renter, svakere krone og ansvarlige parter i arbeidslivet, som bidro med moderate inntektsoppgjør, brakte det norsk økonomi ut av konjunkturnedgangen. Petroleumsnæringen selv gjennomførte store kostnadskutt som økte lønnsomheten på sokkelen, og mange leverandørbedrifter fant nye omsetningsmuligheter i perioden hvor etterspørselen fra petroleumsnæringen var lav. Det viser at norsk økonomi har evne til å tilpasse seg skiftende forhold. Sysselsettingsveksten i privat sektor var god i årene etter oljeprisfallet og frem til pandemien våren 2020, og arbeidsledigheten var lav. Fra utgangen av 2016 og frem til 1. kvartal 2020 økte sysselsettingen i privat sektor med nærmere 100 000 personer.
 
-Eﬀektive formuesskattesatser
-1,2
+Koronakrisen har gjort det nødvendig med en økning i offentlig pengebruk som mangler sidestykke i vår historie, men det endrer ikke det faktum at Norge har et solid utgangspunkt for årene som ligger foran oss. Det er resultatet av mange gode valg. Vi har i internasjonal målestokk en effektiv offentlig forvaltning, og tilliten er høy både til offentlige myndigheter og mellom mennesker mer generelt. Vi står sammen når vi møter store utfordringer – regjering og opposisjon, arbeidstakere og arbeidsgivere. Over tid har vi også klart å gjennomføre viktige reformer for å få økonomien til å fungere bedre. Skattereformer, EØS-avtalen, handlingsregelen for bruk av petroleumsinntekter og pensjonsreformen er viktige eksempler fra de siste tiårene.
 
-1,2
+Med *skattereformen* i 1992 gikk vi fra et system med høye skattesatser og omfattende fradrag til et system med lavere satser og færre fradrag. Disse prinsippene er videreført i regjeringens skatteomlegging i perioden 2014–2019, der blant annet skatt på alminnelig inntekt ble redusert fra 28 pst. til 22 pst. Lavere satser og bredere grunnlag bidrar til mer effektiv bruk av ressurser.
 
-1,0
+*EØS-avtalen* utgjør et solid fundament for mye av sysselsettings- og velstandsutviklingen i Norge de siste 25 årene. Avtalen sikrer rettferdig adgang til vårt største eksportmarked, ved at norske og utenlandske bedrifter blir likebehandlet i hele det europeiske markedet.
 
-1,0
+*Petroleumsskattesystemet, oljefondet og* *handlingsregelen* danner et rammeverk for finanspolitikken som er både fleksibelt og robust. Statsfinansene er solide. Petroleumsskattesystemet og statens direkte eierandeler i oljevirksomheten (SDØE) bidrar til at fellesskapet får en vesentlig del av gevinsten ved utvinning av den begrensede naturressursen. Handlingsregelen bidrar til en forsvarlig innfasing av oljeinntektene i norsk økonomi. Med sparingen i fondet deles inntektene med kommende generasjoner. Handlingsregelen legger til grunn at budsjettpolitikken kan benyttes til å jevne ut svingninger i produksjon og sysselsetting. I perioder med høy eller raskt stigende ledighet kan det brukes mer enn forventet realavkastning fra fondet for å stimulere produksjon og sysselsetting, mens det er omvendt i gode tider. I tillegg har vi et oversiktlig budsjettsystem som gir regjeringen og Stortinget god mulighet til å påvirke den økonomiske utviklingen og fordele ressurser.
 
-0,8
+*Pensjonsreformen* har gjort det lønnsomt å stå lenger i jobb. Gjennom levealdersjustering har folketrygdens alderspensjon blitt tilpasset at befolkningen lever lenger. Mens en tidligere måtte slutte å arbeide for å kunne bruke tidligpensjonsordningen AFP, er denne ordningen nå i privat sektor en livsvarig ytelse som ikke fordrer at man slutter i jobb. Ny offentlig tjenestepensjon ble vedtatt våren 2019 og vil fremover gi offentlig ansatte de samme gode insentivene til å stå lenger i arbeid. Reformen vil i tillegg bygge ned mobilitetshindrene i pensjonssystemet, slik at det blir lettere å bytte jobb mellom offentlig og privat sektor.
 
-0,8
+Som følge av pensjonsreformen vil flere jobbe lenger, noe som øker verdiskapingen og skatteinntektene. Samtidig vil den langsiktige veksten i utgiftene til alderspensjon bli betydelig lavere enn den ellers ville vært, hovedsakelig som følge av levealdersjusteringen. I tillegg bidrar lavere årlig regulering av pensjon under utbetaling for de eldste årskullene til lavere vekst i utgiftene. Arbeids- og velferdsdirektoratet anslår at utgiftene til alderspensjon i 2030 blir 6 pst. eller 20 mrd. kroner lavere enn hva som hadde vært tilfelle uten pensjonsreformen.[^168] Pensjonsreformen ble påbegynt i 2001 som et tverrpolitisk arbeid og er forberedt og gjennomført av ulike regjeringer de siste tyve årene. Virkninger av reformen er nærmere omtalt i boks 7.3.
 
-0,6
+De senere årene er det gjennomført samferdselsreformer, kommunereform og en avbyråkratiserings- og effektiviseringsreform som skal bedre økonomiens virkemåte og bærekraften i offentlige finanser. Fremover må dette følges opp med nye tiltak som får flere i arbeid, og som bidrar til at vi får mer igjen for innsatsen i privat og offentlig sektor.
 
-0,6
+På *samferdselsområdet* er Statens vegvesen omorganisert, veiselskapet Nye Veier AS er opprettet, og det er gjennomført en jernbanereform. Mye tyder på at veiene nå bygges mer effektivt og rimeligere enn før, og togruter som er lagt ut for anbud har så langt resultert i store driftsbesparelser. Tydeligere ansvarsplassering og bedre insentiver i sektoren har vært en viktig rettesnor. Reformene i samferdselssektoren er nærmere omtalt i boks 8.1.
 
-0,4
+Reformene i samferdselssektoren
 
-0,4
+Et moderne og effektivt transportsystem kan legge til rette for vekst og en god samfunnsutvikling. Ressursbruken på samferdsel er høy. Regjeringen ønsker å prioritere de rette tiltakene og gjennomføre dem mest mulig effektivt. I samferdselssektoren er det derfor gjennomført flere reformer de siste årene.
 
-0,2
+*Opprettelsen av Nye Veier AS og omorganisering av Statens vegvesen*. Nye Veier AS overtok ansvaret for visse større veistrekninger fra Statens vegvesen fra 2016. Nye Veier skal prioritere utbygging av veistrekningene som inngår i selskapets portefølje etter samfunnsøkonomisk lønnsomhet. Prioriteringsmodellen fører til konkurranse mellom prosjektene, med tanke på både reduserte utbyggingskostnader og økt nytte. Nye Veier har som målsetting at kostnadene ved utbyggingen av strekningene i selskapets portefølje skal være 20 pst. lavere enn før selskapet overtok de aktuelle veistrekningene. Opprettelsen av Nye Veier har også skapt intern statlig konkurranse i veisektoren. Dette kan bidra til kostnadsreduksjoner i fremtidige veiprosjekter. Se også omtale av Nye Veier i kapittel 12.
 
-0,2
+Statens vegvesen har endret organisasjonsmodell fra en regional organisering til en funksjonsbasert organisering med divisjoner. Ny organisering gir muligheter for å samle likeartede oppgaver i sterke fagmiljøer som kan levere god kvalitet til en lavere kostnad. Satsing på digitalisering og selvbetjeningsløsninger i Statens vegvesen vil kunne gi reduserte kostnader og mer tilgjengelige tjenester for brukerne. Fra 1. januar 2020 er ansvaret for administrasjon av fylkesveier overført fra Statens vegvesen til fylkeskommunene.
 
-0,0
+*Jernbanereformen* går særlig ut på å bryte opp monopoler for å legge til rette for effektiv ressursbruk gjennom konkurranse. Ny organisering i jernbanesektoren ble innført i perioden 2016–2017. Jernbanesektoren er i dag organisert slik at konkurransene om persontogtrafikken skal gjennomføres på like vilkår, og konkurransene om persontogtilbudene pågår for fullt. Jernbanedirektoratet og Statens jernbanetilsyn utfører myndighetsoppgavene i sektoren, mens øvrige virksomhetsområder i stor grad er skilt ut som egne selskaper. Bane NOR SF er opprettet som et statlig foretak med ansvar for den nasjonale jernbaneinfrastrukturen. Organiseringen legger til rette for konkurranse om gods- og persontogtrafikken og velfungerende jernbanemarkeder. Bane NOR har et mål om 15 pst. produktivitetsøkning for utbyggingsaktiviteter fra 2018 til 2023. Foretaket har videre mål om å redusere utbyggingskostnadene med 9 mrd. kroner innen 2029.
 
-0,0
-Banksparing
+Gevinstene ved jernbanereformen ventes å overstige kostnadene. Netto samlet gevinst er anslått til 11 mrd. kroner i perioden 2014–2027, hvor beregnede reformkostnader på 1 mrd. kroner i årene 2014–2018 er trukket fra. Konkurranseutsettingen av persontogtrafikken er anslått å medføre en reduksjon i kostnader til kjøp av persontogtjenester som summerer seg til 12,5 mrd. kroner for årene 2020–2031.
 
-Aksjer
+*Kystverket* har gjennomgått etatens organisering, styringssystemer og ressursutnyttelse. Målet er en endret organisasjon som setter etaten i stand til å møte utfordringer og krav som følger av samfunnsutviklingen, teknologisk utvikling og nødvendige miljøhensyn. I dette ligger også krav til kostnadseffektivitet på kort og lang sikt. Ny organisering skal blant annet gi mer infrastruktur og bedre tjenester for pengene. Kystverket leverte sin utredning i februar 2020, og det ble deretter besluttet at etaten endres fra å ha en regionmodell til en funksjonsorganisering. Kystverket har fortsatt kompetansearbeidsplasser der de tidligere hadde sine regionkontor.
 
-Sekundærboliger
-
-Næringseiendom
-
-Primærbolig
-
-Eﬀektiv formuesskattesats, 2013
-
-Eﬀektiv formuesskattesats, 2016
-
-Eﬀektiv formuesskattesats, 2021
-
-Gjeld verdsettelse, 2021
-
-Figur 8.11 Utviklingen i effektiv formuesskattesats for ulike formuesobjekter.1 Prosent
-1
-
-I figuren vises verdsettelsen av gjelden som tilordnes de ulike formuesobjektene som andel av markedsverdien.
-Kilde: Finansdepartementet.
-
-aksjer og driftsmidler, inkludert næringseiendom,
-bidrar til å dempe de negative effektene av formuesskatten.
-
-8.4.5 Skatt på forbruk
-Merverdiavgiften er en generell avgift på innenlands forbruk av varer og tjenester, og har som
-formål å skaffe inntekter til staten.
-Selv om dagens merverdiavgift i utgangspunktet er en generell avgift på forbruk, er det flere
-unntak, fritak og reduserte satser. I Norge er matvarer omfattet av redusert sats på 15 pst., mens
-flere tjenester er omfattet av lav sats på 12 pst.
-Den lave satsen er som følge av pandemien midlertidig redusert til 6 pst. frem til 1. juli 2021.
-Enkelte varer og tjenester har fritak ved såkalt
-nullsats, som innebærer full fradragsrett for merverdiavgift på vare- og tjenesteinnsats, samtidig
-som det ikke beregnes merverdiavgift av omsetningen. Flere tjenester er unntatt fra merverdiavgiftssystemet, blant annet finansielle tjenester, helsetjenester og undervisning. Virksomheter som
-står utenfor merverdiavgiftssystemet, får ikke fradrag for merverdiavgift på varer og tjenester som
-de anskaffer.
-Bruk av reduserte satser, fritak og unntak
-medfører at en fjerner seg fra et enkelt, generelt
-system med én sats på alt forbruk av varer og tjenester. Dermed vil merverdiavgiften påvirke sammensetningen av forbruk og produksjon og valget
-mellom egenproduksjon og eksternleveranser i
-
-sektorer som er unntatt fra avgiftsplikten. I tillegg
-blir de administrative kostnadene høyere.
-Et ekspertutvalg anbefalte i NOU 2019: 11
-Enklere merverdiavgift med én sats at merverdiavgiften utformes med én sats. Da blir merverdiavgiften nøytral og enkel å praktisere. Utvalget foreslo derfor å avvikle lave satser og fritak i merverdiavgiftssystemet. Utvalget mente også at merverdiavgiftssystemet er lite egnet til å ivareta andre
-hensyn, som fordeling, miljø og folkehelse og at
-andre virkemidler er mer målrettet.
-
-8.4.6 Adferdskorrigerende skatter
-Adferdskorrigerende skatter brukes som virkemiddel for å redusere omfanget av for eksempel
-helse- og miljøskadelige aktiviteter i samfunnet.
-Personer og bedrifter kan ikke forventes å ha
-oversikt over og ta hensyn til de samlede konsekvensene for samfunnet når de tar sine beslutninger. Prisene i markedet gir heller ikke slik informasjon når vi har å gjøre med såkalte eksterne
-kostnader. Dette er kostnader som aktiviteter
-påfører samfunnet, uten at den som er ansvarlig
-for aktiviteten må betale for ulempen andre påføres. Adferdskorrigerende skatter fører til at konsumentprisene i større grad inkluderer samfunnets kostnader ved skadelige aktiviteter.
-Adferdskorrigerende skatter hjelper oss til å ta
-bedre valg, ved å styre oss vekk fra helse- og miljøskadelige produkter og aktiviteter.
-
-[Side 217]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Mens de fleste skatter fører til mindre effektiv
-ressursutnyttelse, vil adferdskorrigerende skatter,
-som helse- og miljørelaterte avgifter, bidra til
-bedre ressursbruk. Uten noen form for betaling
-for skaden, vil det for eksempel produseres og forbrukes for mye av produkter som skader miljøet.
-Ved å inkludere en kostnad for miljøskade og
-sørge for at forurenser betaler, bidrar miljøavgifter til at den miljøskadelige aktiviteten reduseres,
-og det samlede resultatet blir bedre for samfunnet. Samtidig gir adferdskorrigerende skatter
-insentiv til å utvikle ny teknologi. Avgifter på miljøskadelige utslipp skaper for eksempel et marked
-for null- og lavutslippsteknologi som ellers ikke
-hadde eksistert. Adferdskorrigerende skatter
-som gjør at markedsprisene reflekterer samfunnets kostnader ved aktiviteten, bør benyttes der
-det er praktisk mulig. Regjeringen vil fortsatt
-legge prinsippet om at forurenser betaler til grunn
-i skattepolitikken.
-Hensikten med adferdskorrigerende skatter er
-å begrense den skadelige aktiviteten. Over tid kan
-derfor skattegrunnlaget og provenyet bli redusert,
-og i noen tilfeller forsvinne helt. Hvor store disse
-effektene er, avhenger blant annet av nivået på
-skatten og hvor enkelt det er å endre adferd.
-Teknologiutvikling kan gi nye muligheter til å
-påvirke adferd i fremtiden, og det kan føre til at
-adferdskorrigerende skatter får større effekt. Et
-eksempel på samspillet mellom teknologiutvikling
-og adferdskorrigerende skatter er utviklingen i
-utslipp fra nye biler. CO2-komponenten i engangsavgiften, som ble innført i 2007, har påvirket bilkjøpernes valg og ført til at bilene på norske veier
-slipper ut mindre CO2. Som følge av lavere batterikostnader og nye og forbedrede modeller med økt
-batterikapasitet, er elbiler blitt et reelt alternativ til
-konvensjonelle biler. De gunstige skattereglene
-ved kjøp av elbil gir dermed et betydelig større
-provenytap i dag enn de gjorde da de ble innført.
-Utviklingen i statens inntekter fra bilavgifter er
-nærmere beskrevet i boks 8.2.
-Mulighetene for å ta i bruk mer miljøvennlige
-alternativer avhenger av dagens og fremtidens
-teknologi. Grunnlaget for dagens adferdskorrigerende skatter vil derfor trolig reduseres over tid.
-Samtidig vil ny teknologi, og forskning på hvilke
-konsekvenser ulik økonomisk aktivitet har for
-samfunnet, danne grunnlag for nye adferdskorrigerende skatter.
-
-8.4.7 Skatt på ikke-mobile skattegrunnlag
-Mobile skattegrunnlag og en åpen økonomi
-begrenser norsk handlingsrom på skatteområdet.
-
-215
-
-Men ikke alle skattegrunnlag er like mobile. Et
-eksempel på immobile skattegrunnlag er selskapsoverskudd opptjent gjennom utnyttelse av
-naturressurser. Utnyttelse av begrensede
-naturressurser kan gi opphav til ekstraordinær
-høy avkastning, såkalt grunnrente. Størrelsen på
-grunnrenten kan avhenge av etterspørsel, pris,
-kostnaden ved utvinning eller høsting og naturgitte forhold som ressursens kvalitet og tilgjengelighet.
-Norge er rikt på naturressurser, og skattlegging av grunnrente har gitt et betydelig bidrag til
-finansieringen av våre velferdstjenester. Naturressursene tilhører fellesskapet, og fellesskapet bør
-ta en stor del av overskuddet ved utnyttelse av
-naturressursen. I Granavolden-plattformen understreker regjeringspartiene at naturressurser bør
-beskattes slik at overskuddet tilfaller fellesskapet,
-samtidig som selskapene kan utvinne lønnsomme
-ressurser. Selskapsskattesatsen i Norge er redusert fra 28 pst. i 2013 til 22 pst. fra og med 2019. I
-samme periode ble grunnrenteskattene for petroleum og vannkraft økt for å opprettholde provenyet fra disse næringene.
-Overskudd i grunnrentenæringer kan hentes
-inn gjennom beskatning, auksjoner og andre virkemidler. Når grunnrenteskatten er nøytralt utformet, vil den ikke påvirke skattyterens adferd. Prosjekter som er lønnsomme før grunnrenteskatt,
-vil også være lønnsomme for selskapene etter
-skatt. Inntekter fra nøytrale skatter på grunnrente
-reduserer behovet for vridende skatter.
-
-8.4.8 Grunnlagsutvidelser
-Et vekstfremmende skattesystem er kjennetegnet
-av brede grunnlag og lave skattesatser. Effektivitetstapet ved beskatning øker mer enn proporsjonalt med skattesatsen. Brede grunnlag gjør det
-mulig å holde lave skattesatser og dermed
-begrense de samfunnsøkonomiske kostnadene
-ved beskatning. Brede grunnlag er også nødvendig for at progressiviteten i skattesystemet skal
-virke etter hensikten, og er en forutsetning for at
-skattesystemet skal fungere godt som automatisk
-stabilisator.
-Ulike unntak og særordninger som avviker fra
-de generelle reglene, gjør skattesystemet mindre
-effektivt og mer komplisert. For å kunne finansiere et gitt nivå på offentlige utgifter må andre
-skatter økes for å opprettholde de samlede skatteinntektene. Unntak og særordninger i skattesystemet krever derfor en god begrunnelse, og
-det må vurderes om formålet nås mer effektivt
-ved bruk av andre virkemidler.
-
-[Side 218]
-
-216
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 8.2 Inntektene fra bilrelaterte avgifter faller sterkt
-kg og pris på 300 000 kroner og en stor elbil
-Avgifter på kjøp, eie og bruk av bil har tradisjomed vekt på 2 500 kg og pris på 1 000 000 kronelt vært en viktig inntektskilde for staten. I
-ner.
-toppåret 2007 utgjorde bilrelaterte særavgifter
-Bruken av bilavgiftene som virkemiddel for å
-nær 76 mrd. 2021-kroner, se figur 8.13. Transstimulere til overgang til null- og lavutslippsbiler
-portsektoren står for en stor del av CO2-utslipgir resultater. Miljødifferensierte avgifter og
-pene i ikke-kvotepliktig sektor. For å redusere
-fritak for elbiler er en viktig årsak til at slike
-disse utslippene brukes sterke virkemidler for å
-biler utgjør en økende andel av nybilparken.
-fase inn kjøretøy som har lave eller ingen
-Samtidig har statens inntekter fra de bilrelaterte
-utslipp. Engangsavgiften er differensiert etter
-særavgiftene gått ned de siste årene, med i gjenCO2- og NOX-utslipp. I tillegg er elbiler ikke
-nomsnitt nær 3 mrd. kroner årlig, se figur 8.13A.
-ilagt engangsavgift, merverdiavgift, trafikkforSalget av elbiler har økt særlig mye de siste
-sikringsavgift, omregistreringsavgift eller veiårene, og i 2020 utgjorde elbiler 54 pst. av nybilbruksavgift. Virkemidler i klimapolitikken er
-salget, mens biler med hybriddrift utgjorde 29
-beskrevet nærmere i kapittel 6.
-pst. Høyt salg av elbiler reduserer inntektene fra
-engangsavgift og merverdiavgift. I takt med at
-Verdi av avgiftsfritak for elbiler
-andelen elbiler i bilparken øker, får vi også
-lavere inntekter fra trafikkforsikringsavgift,
-omregistreringsavgift og drivstoffavgifter. Økt
-500
-500
-salg og bruk av biler med lavere drivstofforbruk, blant annet hybridbiler, har også bidratt til
-400
-400
-lavere inntekter fra drivstoffavgifter og lavere
-engangsavgift. Den store omsetningen av
-300
-300
-biodrivstoff utover omsetningskravet har også
-200
-200
-vært en viktig forklaring på at det har vært en
-nedgang i inntekter fra veibruksavgiften, da
-100
-100
-biodrivstoff er unntatt en slik avgift.
-I statsbudsjettet for 2021 er inntektene fra
-0
-0
-bilrelaterte særavgifter anslått å være 24 mrd.
-Liten elbil
-Mellomstor
-Stor elbil
-kroner lavere enn i 2013. Inntektsbortfall som
-elbil
-følge av fritak for merverdiavgift for elbiler komMerverdiavgift
-Engangsavgift
-mer i tillegg. Verdien av merverdiavgiftsfritakene for elbil er økt fra om lag 600 mill. kroner i
-2013 til 8,5 mrd. kroner i 2020 i faste 2020-kroFigur 8.12 Verdi av avgiftsfritak for elbil.1
-ner, dvs. en økning på vel 1 mrd. kroner i gjen1 000 kroner
-1
-nomsnitt per år, se figur 8.13B. Samlet kan poliBeregnet avgiftsbesparelse i 2021 for en elbil med vekt
-1 600 kg og pris 300 000 kroner, en elbil med vekt 2 000
-tikken for å redusere utslipp fra veitransport ha
-kg og pris 600 000 kroner og en elbil med vekt 2 500 kg
-ført til at årlige avgiftsinntekter har gått ned
-og pris 1 000 000 kroner med avgiftsfritak sammenlignet
-med mellom 3 og 4 mrd. kroner per år i perimed avgift etter generelle regler i merverdiavgiften og
-engangsavgiften.
-oden 2013–2021.
-Kilde: Finansdepartementet.
-I kapittel 6 er det lagt til grunn at nullutslippsbiler utgjør 90 pst. og 95 pst. av nybilsalget
-i henholdsvis 2025 og 2030. Om dagens avgiftsVerdien av avgiftsfritakene på kjøpstidspunktet
-fordeler for elbiler videreføres, anslås videre
-er forskjellig for ulike elbiler. Mens mange små
-årlig nedgang i avgiftene å fortsette i samme
-elbiler ikke ville hatt engangsavgift selv uten fritakt som i dag frem til 2026, dvs. med 3–4 mrd.
-tak og en relativt begrenset merverdiavgiftskroner årlig. Deretter anslås nedgangen i de bilbelastning, utgjør begge fritakene betydelige
-relaterte særavgiftene til rundt 1 mrd. kroner
-avgiftsbortfall for store elbiler som har høy vekt
-årlig frem mot 2030.
-og pris. Figur 8.12 viser forskjellen i avgiftsbesparelse mellom en liten elbil med vekt på 1 600
-
-[Side 219]
-
-2020–2021
-
-217
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 8.2 forts.
-Inntekter fra bilrelaterte særavgifter og verdi av elbilers fritak for merverdiavgift
-A. Inntekter fra bilrelaterte særavgifter. 1
-80
-
-B. Skatteutgift ved elbilers merverdiavgiftsfritak. 2
-80
-
-9
-
-9
-
-70
-
-70
-
-8
-
-8
-
-60
-
-60
-
-7
-
-7
-
-6
-
-6
-
-5
-
-5
+Arbeidet med *Nasjonal transportplan* er endret for å få en mer strategisk planleggingsprosess og tydeligere mål om å prioritere de beste og samfunnsøkonomisk mest lønnsomme tiltakene. Se også omtale av planlegging av samferdselsprosjekter i kapittel 12.
 
-4
+\[Boks slutt\]
 
-4
+*Kommunereformen* skal gi flere bærekraftige og økonomisk robuste kommuner som kan levere gode og likeverdige tjenester til innbyggerne, drive en helhetlig og samordnet samfunns- og næringsutvikling og styrke lokaldemokratiet. Det norske systemet med en bred oppgaveportefølje og statlig rammefinansiering til kommunene gir innbyggerne mulighet til å påvirke hvordan oppgaver i lokalsamfunnet skal utføres, og kommunene har handlingsrom til å tilpasse tjenestene til lokale behov. Fordelene ved denne organiseringen svekkes av store forskjeller mellom kommunenes muligheter til å fylle sin rolle.
 
-2005
+Fra 2014 til 2020 er antallet kommuner redusert fra 428 til 356. Det er fremdeles mange små kommuner i Norge, og det er nødvendig å fortsette arbeidet med kommunesammenslåinger. Små kommuner har høyere driftskostnader og problemer med å tiltrekke seg tilstrekkelig kompetanse. Aldringen av befolkningen forsterker dette problemet og vil særlig ramme de minste kommunene. I storbyområdene kan en kommunestruktur som bedre gjenspeiler bo- og arbeidsområdene forenkle tjenesteproduksjonen og gi mer hensiktsmessig areal- og infrastrukturplanlegging. Arbeidet med kommunesammenslåinger må derfor fortsette, gjennom positive insentiver og verktøy for gode lokale prosesser. Reformen og utfordringene for kommunene er nærmere omtalt i kapittel 10.
 
-2006
+*Avbyråkratiserings- og effektiviseringsreformen (ABE)* ble innført i 2015. Praksisen bygger på lignende ordninger i Danmark, Finland og Sverige, samt anbefalinger fra OECD. Den forventede gevinsten av normale produktivitetsforbedringer hentes hvert år ut av budsjettene til den enkelte virksomhet og inngår i en helhetlig prioritering til ulike formål over statsbudsjettet. På den måten gjøres det en aktiv politisk vurdering av hvordan gevinstene fra offentlig produktivitetsvekst skal fordeles. Samtidig gis det et forutsigbart insentiv til å arbeide for effektiviseringer i de statlige virksomhetene. Det er viktig med effektiv ressursbruk også på prioriterte områder som har vekst i bevilgningene. Reformen omfatter derfor alle sektorer. ABE-reformen er nærmere omtalt i kapittel 10.
 
-2007
-
-2008
+Reformer og samfunnsøkonomisk lønnsomme investeringer kan styrke vekstevnen i økonomien. Regjeringen har prioritert investeringer i kunnskap og infrastruktur, samt vekstfremmende skattelettelser, se figur 8.1. Som redegjort for i Nasjonalbudsjettet 2021 viste beregninger gjort til fremleggelsen av budsjettet at om lag 11,6 pst. av handlingsrommet i perioden 2014–2021 er benyttet til satsing på kunnskap, og 11,5 pst. er benyttet til samferdselsformål. I tillegg har økte utgifter i folketrygden lagt beslag på om lag 25 pst. av handlingsrommet i denne perioden. Rundt 21 pst. av handlingsrommet er anvendt til å styrke kommuneøkonomien. Det inkluderer satsinger på kunnskap og samferdsel i kommunal regi.
 
-2009
-
-2010
-
-2011
-
-2012
-
-2013
-
-2014
-
-2015
-
-2016
-
-2017
-
-2018
-
-2019
-
-2020
-
-2021
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-3
-
-3
-
-20
-
-20
-
-2
-
-2
-
-10
-
-10
-
-1
-
-1
-
-0
-
-0
-
-0
-2005
-
-2008
-
-2011
-
-2014
-
-2017
-
-Avgift på kjøp av bil
-
-Avgift på eie av bil
-
-Veibruksavgift
-
-CO2-avgift
-
-0
-2013 2014 2015 2016 2017 2018 2019 2020
-
-2020
-
-Elavgift
-
-Figur 8.13 Inntekter fra bilrelaterte særavgifter og verdi av elbilers fritak for merverdiavgift. Mrd. kroner
-1
-
-Avgifter på kjøp av bil er engangsavgift og omregistreringsavgift. Avgifter på eie av bil er trafikkforsikringsavgift (tidligere
-årsavgift) og vektårsavgift. Inntektene fra elavgiften for biler anslås til 0,2 mrd. kroner i 2021 og er derfor knapt synlige i
-figuren. Inntektstallene er deflatert med statsbudsjettets utgiftsdeflator og gir dermed uttrykk for bidraget til statens kjøpekraft.
-2
-Skatteutgiften for 2020 er oppdatert per januar 2021.
-Kilde: Finansdepartementet.
-
-Dagens bilavgiftssystem er ikke bærekraftig
-verken med hensyn til proveny eller miljø. Inntektene fra bilavgiftene faller kraftig og eksterne
-kostnader ved bruk av kjøretøy, utenom utslipp
-av CO2, er enten ikke priset eller er priset på en
-lite treffsikker måte. I de kommende årene vil
-det derfor være nødvendig med betydelige
-endringer i bilavgiftene, dersom bilavgiftene
-skal være bærekraftige. I Nasjonalbudsjettet
-2021 la regjeringen derfor frem noen prinsipper
-for hvordan et slikt fremtidig bilavgiftssystem
-skal utformes. Et bærekraftig bilavgiftssystem
-gjeldende fra 2025 skal:
-– prise de eksterne kostnadene bruk av kjøretøy medfører. Dette gjøres gjennom avgifter
-på bruk av alle kjøretøy.
-– inneholde avgifter på kjøp og eie av kjøretøy.
-Disse avgiftene brukes for å oppnå både
-ønsket proveny og klima- og miljømål.
-– baseres på stabile avgiftsgrunnlag, slik at
-avgiftsgrunnlagene ikke forvitrer ved
-endringer i kjøretøyparken.
-
-–
-–
-
-utformes mest mulig teknologinøytralt, slik
-at teknologispesifikke særregler avvikles.
-utformes på en måte som ivaretar fordelingshensyn.
-
-Prinsippene for et fremtidig bærekraftig bilavgiftssystem sier noe om hvordan bilavgiftssystemet bør være utformet fra 2025. I de kommende årene bør bilavgiftene gradvis endres i
-retning av disse prinsippene. Regjeringen har et
-mål om at salget av nye biler nesten bare består
-av nullutslippsbiler i 2025. I en overgangsfase,
-frem til overgangen til nullutslippsbiler er fullført, må bilavgiftene derfor balansere hensynene til et bærekraftig bilavgiftssystem og hensynet til å nå måltallene for nullutslippskjøretøy.
-Konkrete forslag til endringer i avgiftene vil presenteres i de årlige budsjettene.
-
-[Side 220]
-
-218
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Det er ressurssterke skattytere som er best i
-stand til å utnytte særregler, noe som bidrar til å
-undergrave omfordelingen gjennom skattesystemet. Dersom det er ønskelig å støtte en
-bestemt aktivitet eller gruppe i samfunnet, er tiltak finansiert over statsbudsjettets utgiftsside ofte
-både mindre kostbare og mer treffsikre. Inntektene fra ulike skatter og avgifter bør som hovedregel ikke øremerkes bestemte utgiftsformål. Slike
-bindinger hindrer effektiv prioritering av offentlige utgifter.
-
-8.4.9 Forenkling av skatter og avgifter
-Et effektivt skatte- og avgiftssystem forutsetter et
-oppdatert og lett forståelig regelverk som er utformet slik at man så langt som mulig slipper manuelle prosesser i fastsettelse og innkreving.
-Reglene bør være så enkle som mulig slik at de
-som driver næringsvirksomhet i større grad kan
-prioritere verdiskaping og produksjon fremfor
-administrasjon knyttet til etterlevelse, rapportering og innbetaling av skatter og avgifter. Også for
-personlig skattytere og skatte- og avgiftsmyndighetene er det en målsetting at reglene er så enkle
-som mulig. Et enklere system vil blant annet bidra
-til å redusere etterlevelseskostnadene og øke
-rettssikkerheten.
-For å kunne møte brukernes behov og forventninger, og for å opprettholde det offentliges
-skatteinntekter, er det også viktig at regelverket
-er digitaliseringsvennlig og at skattemyndighetene benytter moderne teknologiske løsninger.
-Skatteetaten har over flere år modernisert og
-utviklet etatens IT-systemer. Det har bidratt til
-enklere rapportering for næringslivet og en mer
-effektiv skatteadministrasjon. Gode digitale løsninger bidrar også til at det er enklere for
-næringslivet å betale riktig skatt.
-Skatteetaten samler også inn opplysninger til
-skatte- og avgiftsformål. Mange av disse opplysningene har et potensial for gjenbruk. Gjenbruk
-av slike opplysninger kan gi forenklinger for
-næringslivet og mer effektive offentlige tjenester
-ved at data som allerede er samlet inn, gjenbrukes
-under visse forutsetninger til andre formål.
-Over lengre tid har det også pågått et systematisk arbeid med å modernisere regelverket for
-skatt og avgift. Dette har gitt store forenklinger
-både for næringslivet, personlig skattytere og
-myndighetene. Et felles forenklingsprosjekt mellom Finansdepartementet og Skatteetaten har vurdert flere forenklingstiltak som ble presentert i
-Prop. 1 LS (2019–2020). Det pågår stadig arbeid
-med å identifisere, utrede og innføre nye moderni-
-
-2020–2021
-
-serings- og forenklingstiltak på skatte- og avgiftsområdet. Det er viktig at dette arbeidet fortsetter i
-årene fremover for å sikre at reglene og de teknologiske løsningene er fremtidsrettede og tilpasset
-samfunnsutviklingen.
-Skattesystemet inneholder imidlertid en rekke
-særordninger som er administrativt krevende for
-næringslivet, personlig skattytere og Skatteetaten.
-Særordninger øker kompleksiteten i skatte- og
-avgiftssystemet. Selv om hensikten med den
-enkelte særordningen kan være god, gir summen
-av kompliserende ordninger et uoversiktlig, mindre effektivt og administrativt krevende skattesystem som blir vanskeligere å digitalisere.
-
-8.4.10 Retningslinjer for et vekstfremmende
-skattesystem
-Det er behov for stabile og brede skattegrunnlag
-som kan finansiere fremtidens velferdstjenester,
-med minst mulig negative konsekvenser for
-arbeidstilbud og investeringer og med utjevnende
-effekt. Skattesystemet skal være vekstvennlig, og
-det skal lønne seg å arbeide. Det vil bidra til at
-økonomien kan vende tilbake til en tilstand med
-høy sysselsetting og god ressursutnyttelse etter
-en lavkonjunktur, for eksempel etter koronapandemien. Regjeringen vil fortsatt prioritere arbeidet med å forenkle skatte- og avgiftssystemet.
-Regjeringens skattepolitikk har gitt reduserte
-skattesatser på selskapsoverskudd, lønn, investeringer og sparing. De siste årene har det vært en
-klar dreining i retning av mer skatt på forbruk og
-miljøbegrunnede avgifter, og flere skatte- og
-avgiftsgrunnlag har blitt utvidet. Det bidrar til å
-gjøre økonomien mer vekstkraftig. Skatteomleggingene er i tråd med anbefalinger fra IMF, OECD
-og Skatteutvalget (NOU 2014: 13).
-Skattesystemet må fornyes og tilpasses
-endrede rammebetingelser og nye utviklingstrekk. Sammensetningen og innretningen av skatter og avgifter vil bli viktig for hvor godt Norge vil
-lykkes i å stimulere bedrifter og husholdninger til
-å ta valg som er til det beste både for den enkelte
-og for samfunnet. Regjeringen vil arbeide for nødvendige tilpasninger og forbedringer i skatte- og
-avgiftssystemet slik at kostnadene ved beskatning
-blir så lav som mulig. Prinsippene om brede skattegrunnlag, lave skattesatser, skattemessig likebehandling og symmetrisk behandling av inntekter
-og utgifter ligger fast.
-Noen utviklingstrekk gjør det uunngåelig eller
-svært krevende å forhindre at skattegrunnlagene
-svekkes. Det samlede skattegrunnlaget av lønn og
-pensjon kan svekkes som følge av aldringen av
-
-[Side 221]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-befolkningen, og selskapsskattegrunnlaget er
-under press. Regjeringen har iverksatt tiltak mot
-overskuddsflytting, men ytterligere tiltak må gjennomføres for å møte utfordringene med den digitaliserte økonomien.
-En gjennomgang av særlige skatte- og avgiftsordninger utgjør en viktig del av regjeringens
-arbeid med å forenkle og avbyråkratisere.
-Regjeringen legger vekt på å styrke arbeidslinjen. Inntektssikringsordninger som faller helt
-eller delvis bort når en begynner å arbeide, kan
-virke som en ekstra skatt på arbeid og kommer på
-toppen av betalt skatt. Effektive marginalskatter
-på arbeid må ikke bli for høye. En vellykket politikk på dette området vil også hjelpe vanskeligstilte husholdninger ut av såkalte lavinntektsfeller,
-det vil si fra en situasjon med vedvarende lavinntekt og til et bedre liv og økt velferd. Å stimulere
-til høy arbeidsdeltakelse og føre en økonomisk
-politikk som bidrar til lav arbeidsledighet vil motvirke ulikhet og utenforskap.
-Et effektivt skattesystem innebærer at vi må ta
-vare på og utnytte store skattegrunnlag med lave
-samfunnsøkonomiske kostnader. Merverdiavgiften bør være en generell avgift på forbruk, med få
-unntak, fritak og reduserte satser. Regjeringen vil
-videreføre grunnrenteskatt for petroleumsvirksomhet og vannkraftverk, slik at en stor del av
-avkastningen fra utnyttelse av naturressursene tilfaller fellesskapet. Mål og forpliktelser om å bidra
-til å begrense klimaendringer og motvirke miljøog helseskader bør gjennomføres kostnadseffektivt og i tråd med prinsippet om at forurenser betaler. Ved å korrigere adferd gjennom sektorovergripende miljøavgifter, vil alle forurensere bli stilt
-overfor samme kostnad ved å forurense. Internasjonale anbefalinger tilsier også at vi bør gjennomføre grønne skattevekslinger, der en øker miljøbegrunnede skatter og avgifter for å redusere andre,
-mer vridende skatter. Regjeringen har lagt stor
-vekt på grønn skatteveksling. Under denne regjeringen er de miljørelaterte avgiftene økt med 6,7
-mrd. kroner, samtidig som de samlede skattene er
-redusert med 34,1 mrd. kroner.
-
-8.5
-8.5.1
-
-Ansvarlige rammer for
-statsbudsjettet
-
-Premisser for arbeidet med
-statsbudsjettet
-Solide statsfinanser og god kontroll preger de norske statsbudsjettene. Vi har et oversiktlig budsjettsystem med en samlet behandling av alle statens utgifter, kommuneøkonomien og folketryg-
-
-219
-
-den. Det gir regjeringen og Stortinget god mulighet til å bruke budsjettet til å påvirke den økonomiske utviklingen og fordele ressursene mellom
-prioriterte formål. Handlingsregelen har bred
-politisk tilslutning og setter rammer for den årlige
-bruken av olje- og fondsinntekter. Regjeringen setter rammer for departementenes utgifter og inntekter tidlig i arbeidet med budsjettet. Også Stortinget vedtar overordnende rammer for statsbudsjettets utgifter og inntekter tidlig i sin behandling
-av regjeringens forslag til budsjett. Det gir god
-finanspolitisk styring, og samtidig handlefrihet
-innenfor rammene til det enkelte departement og
-den enkelte fagkomité.
-Den forventede reduksjonen i handlingsrom i
-årene fremover legger nye premisser for arbeidet
-med å utforme statsbudsjettene. De siste 10–15
-årene har regjering og Storting kunnet behandle
-forslag om nye langsiktige planer og investeringsprosjekter med forventning om økt handlingsrom
-i budsjettene. Fremover vil det i større grad være
-nødvendig å finne inndekning for nye satsinger
-gjennom omprioriteringer og reduksjoner i andre
-utgifter, samtidig som mål og planer må kunne tilpasses budsjettsituasjonen i det enkelte år. For å
-øke handlingsrommet i budsjettene må det også
-gjennomføres tiltak som øker inntektsveksten
-eller demper utgiftsveksten. I en situasjon med
-redusert handlingsrom er det ekstra viktig at budsjettene gir god informasjon om kostnader og
-konsekvenser av nye tiltak.
-Dersom budsjetteringen ikke er realistisk,
-eller fremtidige forpliktelser og virkninger av nye
-tiltak ikke er godt forstått, kan det komme ubehagelige overraskelser når utgiftene skal betales. I
-årene etter finanskrisen erfarte mange land at det
-er krevende å gjennomføre kutt på enkeltområder
-fra ett år til det neste for å finansiere overraskende inntektsbortfall eller kostnadsøkninger.
-Flere erfarte også at brå kutt kan gi uønskede fordelingsvirkninger. Antakelig vil vi i mange land se
-lignende problemer når kostnadene for tiltak i forbindelse med pandemihåndteringen skal dekkes
-inn.
-I Norge er vi i den heldige situasjonen å ha en
-buffer av oppsamlede petroleumsinntekter som i
-tråd med rammeverket for handlingsregelen
-bidrar til å dekke de uforutsette kostnadene.
-Ekspertgruppen14, som på oppdrag fra Finansdepartementet vurderte samfunnsøkonomiske virkninger av de økonomiske tiltakene som er satt inn
-14
-
-Ekspertgruppe ledet av S. Holden på oppdrag fra Finansdepartementet leverte 7. april 2020 rapporten Covid-19 – Analyse av økonomiske tiltak, insentiver for vekst og omstilling.
-
-[Side 222]
-
-220
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-i møte med koronapandemien, pekte likevel på at
-en stor reduksjon i verdien av Statens pensjonsfond går på bekostning av fremtidig velferdstilbud. Verdien av å bruke midler nå må avveies mot
-verdien av å ha midlene til rådighet senere, og det
-samlede omfanget av oljepengebruken må være
-forståelig og godt begrunnet.
-I NOU 2015: 14 Bedre beslutningsgrunnlag og
-bedre styring vurderte Børmer-utvalget det norske
-budsjettsystemet. Utvalget skulle gi et bedre
-beslutningsgrunnlag for statlige prioriteringer og
-fremme effektiv bruk av offentlige midler. Hovedbudskapet fra utvalget var at det norske budsjettsystemet er velfungerende og ikke bør endres i
-retning av mer kompliserte systemer. Utvalget
-mente likevel at beslutningsinformasjonen som
-legges frem for Stortinget bør utvides og forbedres. Fremleggene bør inneholde en klar problemformulering, tydelige mål eller ambisjonsnivå, alternative løsninger og gode konsekvensvurderinger, med tydelig redegjørelse for alle
-nytte- og kostnadsvirkninger. Regjeringen har satt
-i gang flere tiltak for å følge opp rådene, noen av
-disse er beskrevet i boks 8.3.
-
-2020–2021
-
-Børmer-utvalget vurderte særskilt hvordan
-langsiktige budsjettkonsekvenser best tas hensyn
-til i statsbudsjettet. Utvalget fremholdt at bindende flerårige budsjetter kan gi dårligere evne til
-å styre det samlede utgiftsnivået, selv om det motsatte er intensjonen. Dette gjelder særlig når det
-lenge har vært sterk vekst i budsjettene. Dersom
-utgiftsnivået på et enkeltområde bindes på et høyt
-nivå, og det i ettertid blir nødvendig å stramme
-inn i offentlige budsjetter, vil det måtte kuttes mer
-på andre områder. Dersom slike innstramminger
-blir for krevende politisk, kan utfallet bli svekket
-finanspolitisk kontroll.
-Utvalget mente at ettårige budsjetter ikke er til
-hinder for rasjonell fremdrift av prosjekter, siden
-Stortinget i henhold til § 6 i bevilgningsreglementet kan gi fullmakt for staten til å inngå kontrakter
-med tredjepart i hele investeringsperioden. Utvalget konkluderte med at det heller enn endringer i
-budsjettsystemet bør legges vekt på å opprettholde fleksibiliteten i budsjetteringen for hvert
-enkelt år, og samtidig redegjøre godt for de langsiktige budsjettmessige konsekvensene av tiltakene som foreslås, slik at man kan unngå for
-mange langsiktige bindinger.
-
-Boks 8.3 Utredningsinstruksen og tiltak for bedre etterlevelse
-Det slås fast at samfunnsøkonomiske analyser
-Ufullstendig eller manglende utredning øker risiskal brukes for å vurdere tiltak som kan forvenkoen for at det fattes beslutninger som ikke kan
-tes å gi vesentlige nytte- eller kostnadsvirkningjennomføres, som gir uønskede virkninger eller
-ger.
-som innebærer sløsing med samfunnets ressurRegjeringen har også satt i verk mekanismer
-ser. Et godt beslutningsgrunnlag legger til rette
-for å bidra til etterlevelse av kravene i utredfor effektiv og målrettet gjennomføring av tiltak
-ningsinstruksen:
-etter at vedtaket er fattet. Utredningsinstruksen
-– Regelrådet har som formål å bidra til at
-er et sentralt virkemiddel for å øke kvaliteten på
-næringslivet ikke påføres unødvendige byrbeslutningsgrunnlaget for statlige tiltak.
-der gjennom nytt eller endret regelverk.
-Formålet med utredningsinstruksen er å
-– Digitaliseringsrådet skal hjelpe statlige virklegge et godt grunnlag for beslutninger om statsomheter i å lykkes med digitaliseringsprolige tiltak, som for eksempel reformer, regesjekter. Rådet skal også bidra til at statlige
-lendringer og investeringer. Instruksen etablevirksomheter lærer av hverandres suksesser
-rer minimumskrav til utredning i form av seks
-og feil.
-spørsmål som skal besvares i alle utredninger:
-– Direktoratet for økonomistyring (DFØ) eva1. Hva er problemet, og hva vil vi oppnå?
-luerer kvaliteten på statlige utredninger, og
-2. Hvilke tiltak er relevante?
-har etablert flere kompetansetiltak for bedre
-3. Hvilke prinsipielle spørsmål reiser tiltakene?
-beslutningsgrunnlag.
-4. Hva er de positive og negative virkningene
-av tiltakene, hvor varige er de, og hvem blir
-berørt?
-5. Hvilket tiltak anbefales, og hvorfor?
-6. Hva er forutsetningene for en vellykket gjennomføring?
-
-[Side 223]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-I Prop. 1 S (2016–2017) Gul bok redegjorde
-regjeringen for sine forslag til oppfølging, i tråd
-med Børmer-utvalgets tilrådninger. Det ble blant
-annet vist til at Gul bok inneholder et eget kapittel
-med oversikt over flerårige budsjettkonsekvenser
-av regjeringens forslag til statsbudsjett. Nasjonalbudsjettet presenterer vurderinger av handlingsrommet i finanspolitikken på mellomlang og lang
-sikt, der budsjettets inntekts- og utgiftsside ses i
-sammenheng. Det ble videre opplyst at Finansdepartementet vil fortsette dette arbeidet, og tar
-sikte på å videreutvikle og forbedre både analyser
-og fremstilling ytterligere. Perspektivmeldingen
-er en del av arbeidet med å formidle hvordan
-handlingsrommet ser ut på mellomlang og lang
-sikt.
-
-8.5.2
-
-Statsbudsjettet skal gjenspeile de
-faktiske statlige utgiftene
-Normalt dekker staten utgiftene til drift og investeringer samtidig med at forbruket eller investeringen finner sted. Det gjør det mulig å vurdere
-budsjettets virkning på økonomien i det enkelte
-år. Børmer-utvalget understreket at man bør
-unngå ordninger som gir dårlig informasjon om
-de reelle, langsiktige budsjettkonsekvensene,
-eller der kostnader skyves fremover i tid, såkalt
-«obskure» ordninger. Utvalget tilrår å unngå forskutteringsordninger,
-rentekompensasjonsordninger og ordninger med betydelig vekst fra små
-oppstartsbevilgninger. Når veksten i inntektene
-på statsbudsjettet avtar, kan det bli mer krevende
-enn forutsett å finne dekning for utgiftsøkningene
-slike ordninger medfører.
-En del avgiftsordninger utenom statsbudsjettet
-innebærer at staten inndrar kjøpekraft fra
-næringsaktører og forbrukere som pålegges
-brukt til bestemte formål, og som dermed ikke
-inngår i prioriteringen opp mot andre utgiftsformål. Dette gjør at statsbudsjettet ikke gir en fullstendig oversikt over ressursene det offentlige rår
-over. Det er besluttet å endre budsjetteringspraksis eller avvikle flere konstruksjoner av denne
-typen:
-– elsertifikatordningen, som finansierer utbygging av fornybar energi gjennom et tillegg på
-strømprisen, skal avvikles. Kraftproduksjon
-som settes i drift etter 2021, får ikke være med
-i ordningen. Produsentene i ordningen vil
-motta sertifikater over en 15-årsperiode. Ordningen vil dermed være avviklet senest i 2036.
-– påslaget på nettariffen, som delfinansierer Enovas ordninger gjennom overføringer til Klima-
-
-–
-
-221
-
-og energifondet, er fra 2017 tatt inn som en del
-av statsbudsjettet.
-konsesjonsavgiftsfondet for vannkraft ble avviklet i 2014.
-
-Rentekompensasjonsordninger er tilskuddsordninger der staten forplikter seg til å gi tilskudd til å
-dekke mottakerens renteutgifter for bestemte
-investeringer i fremtidige år. Formålet med ordningene har vært å stimulere kommunene og fylkeskommunene til investeringer på bestemte
-områder. De siste årene har det blitt innvilget tilsagn om rentekompensasjon knyttet til investering i skole- og svømmeanlegg, kirkebygninger
-og fylkesveier. Rentekompensasjon gis over 20 år.
-Det er ikke åpnet for å gi nye tilsagn i budsjettet
-for 2021. En rentekompensasjonsordning vil ha
-ubetydelige budsjettvirkninger i oppstartsperioden, men vil gi sterkere virkning i økonomien enn
-det som kommer til syne i budsjettet, og vil dermed gi et feil inntrykk av hvordan finanspolitikken påvirker økonomien. Dette skyldes at utgiftene føres på statsbudsjettet i tilbakebetalingsperioden for lånene, og ikke i takt med at investeringene foretas.
-Forskuttering er en form for lånefinansiering
-og dekker tilfeller der bompengeselskap, kommuner, fylkeskommuner, næringsliv eller andre går
-inn med midler i et prosjekt og forskutterer fremtidige statlige bevilgninger etter fullmakt fra Stortinget. Når prosjekter lånefinansieres, påløper
-rentekostnader som ellers ikke ville inntruffet, og
-utgiftene skyves fremover i tid. Dette tilsier at
-bruk av forskutteringsordninger bør begrenses.
-Norge har ikke behov for å finansiere investeringer med lån slik en del andre land har. Regjeringens modell for Offentlig-privat samarbeid (OPS)
-i veisektoren, som ble presentert for Stortinget i
-Meld. St. 25 (2014–2015), unngår de uheldige
-sidene ved lånefinansiering. Samtidig kan man
-utnytte fordelen av samarbeid med private, blant
-annet ved at utbygger får et mer helhetlig ansvar
-for å se investering og driftsutgifter i sammenheng. Modellen sørger for at OPS-prosjekter gjøres til gjenstand for prioritering på statsbudsjettet
-på lik linje med prosjekter som gjennomføres med
-tradisjonelle kontrakter, og at påvirkningen på
-økonomien synliggjøres i budsjettene. Modellen
-kan og bør også benyttes for OPS-prosjekter i
-andre sektorer, og det er besluttet en modell for
-OPS i de regionale helseforetakene som følger
-dette mønsteret.
-Statlige selskaper finansieres på ulike måter
-avhengig av virksomhetens formål. Noen av selskapene staten eier, driver ren forretningsmessig
-
-[Side 224]
-
-222
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-virksomhet i konkurranse med privat næringsliv
-og med forventning om finansiell avkastning på
-innskutt kapital som svarer til risikoen. Kapitalinnskudd til slik virksomhet regnes ikke som en
-utgift på statsbudsjettet, men som en omplassering av formue. Andre selskaper ivaretar ulike
-oppgaver de er pålagt av myndighetene, noen ganger i tillegg til kommersiell drift. Hvis slike statlig
-pålagte oppgaver ikke finansieres som ordinære
-utgifter over statsbudsjettet, ville budsjettets
-påvirkning på økonomien fremstå som mindre
-enn den er, og oppgaven unndras fra helhetlig prioritering opp mot andre viktige formål på statsbudsjettet. Etablert praksis om at lånefinansiering
-av statlige utgifter ikke skal forekomme så lenge
-det er midler i Statens pensjonsfond utland, ble
-derfor etter forslag fra regjeringen inntatt i Lov
-om Statens pensjonsfond 17. juni 2019. Hvis handlingsregelen skal oppfylle sin hensikt, kan det
-ikke etableres ordninger der statlige utgifter holdes utenom det oljekorrigerte underskuddet på
-statsbudsjettet.
-Den nye OPS-modellen og tydeliggjøringen av
-premissene for handlingsregelen i Lov om statens
-pensjonsfond er viktige bidrag til å videreføre et
-godt og transparent budsjettsystem, og god
-finanspolitisk kontroll.
-
-8.5.3
-
-Statsbudsjettet må ha rom for
-omprioritering når nye utgifter
-kommer til
-Utgiftene i statsbudsjettet er i stor grad bundet
-opp av store velferdsordninger og driftsutgifter
-som det er vanskelig å redusere betydelig fra ett
-år til det neste. På grunn av arbeidskontrakter og
-leieavtaler er det normalt vanskelig å redusere
-utgifter til drift betydelig fra ett år til det neste dersom andre uforutsette utgifter skulle oppstå. Vi
-har også et stort antall rettighetsbaserte ordninger
-der lov eller andre stortingsvedtak bestemmer
-både hvem som er berettiget og hvor store beløp
-den enkelte har krav på. Slike bevilgninger, som
-er gitt stikkordet «overslagsbevilgning», utgjorde
-i saldert statsbudsjett for 2021 til sammen 673
-mrd. kroner av samlede utgifter på 1 515 mrd. kroner, utenom lånetransaksjoner og petroleumsvirksomhet.
-I arbeidet med budsjettet utarbeides anslag for
-størrelsen på overslagsbevilgningene, men endelig størrelse på utgiftene avhenger av hvor mange
-som har rett til å motta støtte eller tjenester etter
-underliggende lover og stortingsvedtak. Rettighetsbaserte ordninger gjør arbeidet med budsjettet mer uforutsigbart, ettersom utgiftene til flere
-
-2020–2021
-
-ordninger varierer mye. En stor del av den årlige
-veksten i statsutgiftene kommer også fra slike
-ordninger. Størrelsen på bevilgningene er ofte
-fastlåst på kort sikt, fordi lov- og regelendringer
-normalt tar noe tid. For enkelte ytelser, som alderspensjonen i folketrygden, vil nytt regelverk måtte
-fases inn over lang tid.
-Når store deler av budsjettet er bestemt av
-langsiktige vedtak og mål, begrenses det politiske
-handlingsrommet til å endre budsjettene det
-enkelte år. Når endringer i rettighetsbaserte ordninger skal vurderes, må derfor behovet for forutsigbarhet hos mottakerne veies opp mot behovet
-for kontroll med statsfinansene og handlingsrom i
-fremtidige budsjetter.
-Ressursmål og normer er politiske mål om at en
-viss mengde ressurser skal benyttes til et formål
-uavhengig av behovsvurderinger. Målet om at
-internasjonal bistand skal utgjøre 1 pst. av bruttonasjonalinntekt og målet om å ha to polititjenestemenn per 1000 innbyggere, er eksempler på
-slike mål. Denne typen mål må reserveres for få
-og spesielt viktige områder, da et statsbudsjett
-med mange mål som automatisk vokser i takt med
-økonomien vil gi for lite rom for fleksibilitet og
-nye prioriteringer. Det er også en fare for at oppmerksomheten kan dreies bort fra kvaliteten på
-tiltakene når fokuset rettes mot ressursinnsats.
-Politiske mål bør som hovedregel angi hva som
-skal oppnås i form av resultater for samfunnet
-eller brukergrupper, heller enn å angi hvor mye
-ressurser som skal brukes.
-Politiske mål og planer kan skape sterke forventinger om økte bevilgninger, selv om de ikke
-er juridisk forpliktende. Planene er ofte viktige
-redskaper for ressursfordeling og videre arbeid i
-sektoren de gjelder for, og det kan være vanskelig
-å avvike fra dem selv når budsjettsituasjonen eller
-ny kunnskap tilsier det. Nasjonal transportplan og
-Langtidsplanen for forsvaret er eksempler på slike
-omfattende planer. For at langsiktige planer skal
-fungere som strategiske dokumenter, bør de gi
-føringer eller prinsipper for hvilke mål som skal
-oppnås og hvilke tiltak som skal prioriteres først
-dersom oppfølgingstakten som er lagt til grunn
-ikke lar seg realisere. Uten slike føringer kan
-uventede kostnadsøkninger eller redusert handlingsrom medføre at oppfølgingen av planen blir
-vilkårlig. En plan bør inneholde en entydig målstruktur, eller en annen mekanisme for prioritering under usikkerhet, eksempelvis prioritering
-etter samfunnsøkonomisk lønnsomhet. Regjeringen har gjort endringer i arbeidet med kommende Nasjonal transportplan for å oppnå en mer
-strategisk planleggingsprosess. Dette vil bidra til
-
-[Side 225]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-den strategiske styringen og legge til rette for at
-det er prosjektene med størst nytte i forhold til
-kostnadene som prioriteres.
-Til tross for store bindinger er det sett over
-noen år betydelig rom for endringer i statsbudsjettet. Langsiktige planer, regelverk og vedtak kan
-endres. Med trangere budsjetter i årene fremover
-vil det, i tråd med god ressursbruk, være viktig at
-nye tiltak i større grad ledsages av omprioriteringer, og å unngå ytterligere bindinger som reduserer muligheten til å omprioritere på statsbudsjettet.
-
-8.6
-
-Oppsummering av strategier for
-bærekraftige offentlige finanser
-
-Norge har et godt utgangspunkt med solide statsfinanser, en godt kvalifisert arbeidsstyrke, høy
-yrkesdeltakelse, et velutviklet samarbeid med partene i arbeidslivet og en omstillingsdyktig økonomi. Regjeringen vil fortsette arbeidet med reformer som styrker sysselsettingen, øker effektiviteten i økonomien og gjør offentlige finanser mer
-bærekraftige.
-– God ressursbruk: Arbeid er vår viktigste ressurs. Størst mulig deltakelse i arbeidslivet er
-regjeringens viktigste strategi for å sikre et
-bærekraftig velferdssamfunn og legge til rette
-for handlingsrom i budsjettene fremover. Høy
-sysselsetting kan motvirke ulikhet, utenforskap og lavinntekt. Samtidig må ressursene det
-offentlige rår over utnyttes bedre og mer målrettet, slik at viktige politiske mål ivaretas og
-
-–
-
-–
-
-223
-
-velferdstilbudet kan videreutvikles i tråd med
-samfunnsutviklingen.
-Et vekstfremmende skattesystem: Stabile og
-brede skattegrunnlag er nødvendig for å finansiere fremtidens velferdstjenester. Skattesystemet må utformes med minst mulig negative
-konsekvenser for arbeidstilbud og investeringer. Prinsippene om brede skattegrunnlag,
-lave skattesatser, skattemessig likebehandling
-og symmetrisk behandling av inntekter og
-utgifter ligger fast. Unntak og særordninger i
-skattesystemet bør vurderes kritisk. Mål og
-forpliktelser på klima- og miljøområdet bør
-gjennomføres kostnadseffektivt og i tråd med
-prinsippet om at forurenser betaler.
-Ansvarlige rammer for statsbudsjettet: En
-ansvarlig budsjettpolitikk må ivaretas i tråd
-med handlingsregelen. Statsbudsjettene skal
-gi god innsikt i virkninger av nye tiltak og i den
-forventede utviklingen i inntekter og utgifter,
-slik at vedtak kan gjøres på et godt beslutningsgrunnlag. Bindinger på fremtidige budsjetter
-skal begrenses, slik at det er tilstrekkelig rom
-for omprioriteringer til å finansiere ny politikk
-eller uventet reduksjon i handlingsrommet.
-
-Disse strategiene utgjør fundamentet for bærekraftige offentlige finanser. Regjeringens strategier for god ressursbruk utdypes i de påfølgende
-kapitlene, som omhandler inkludering i arbeidslivet, organiseringen av offentlig sektor, de mest
-sentrale velferdsordningene og statlige investeringer.
-
-[Side 226]
-
-224
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-9 Styrket kompetanse – inkludere flere i arbeidslivet
-9.1
-
-Innledning
-
-Høy sysselsetting er en forutsetning for å fremme
-inkluderende og bærekraftig vekst og for å nå
-FNs bærekraftsmål om redusert inntektsulikhet.
-Regjeringens viktigste strategi for et bærekraftig
-velferdssamfunn med bærekraftige offentlige
-finanser er å få flere i arbeid. Økt arbeidsinnsats
-sammen med høy kompetanse i arbeidsstyrken
-gir høyere økonomisk vekst og bredere skattegrunnlag. Bedre inkludering i arbeidslivet kan
-også gi lavere trygdeutgifter. For den enkelte vil
-det å komme i jobb bety en stabil inntekt og økt
-livskvalitet.
-Veien til arbeid og deltakelse i samfunnet går
-gjennom utdanning og kunnskap. I et samfunnsperspektiv er også deltakelsen i arbeidslivet den viktigste faktoren for redusert ulikhet. Mange ønsker å
-ta mer del i arbeidslivet, men får av ulike grunner
-ikke muligheten. I fremtiden kan vi ikke ta oss råd
-til at store grupper ikke inkluderes i arbeidslivet.
-FNs bærekraftsmål tar særlig sikte på å inkludere flere unge og personer med nedsatt funksjonsevne i arbeidslivet. Mobilisering av arbeidskraft må skje på mange felt og i mange grupper.
-Det må legges til rette for at flere med helseproblemer og med innvandrerbakgrunn kommer i
-arbeid. Det er særlig viktig å unngå at ungdom
-starter sitt voksenliv ved å gå på helserelaterte
-ytelser. En urovekkende økning i antallet unge
-uføre må snus. Samtidig må eldre stå lenger i
-arbeid etter hvert som levealderen øker. Selv om
-pensjonsreformen allerede har bidratt til at flere
-eldre er i jobb, må reformen gjennomføres og
-videreutvikles i flere år fremover.
-For å øke sysselsettingen er vi avhengig av at
-arbeidsgivere etterspør arbeidskraften til personer som i dag står utenfor arbeidslivet. Arbeidsgivere har også et ansvar for å tilrettelegge for et
-godt og inkluderende arbeidsmiljø, slik at færre
-støtes ut og flere gis innpass i arbeidslivet.
-Formell kompetanse har blitt stadig viktigere
-for å komme inn i arbeidslivet. Mye tyder på at
-denne utviklingen vil fortsette i tiden som kommer.
-Flere må fullføre videregående opplæring og grunnlaget starter allerede i barnehagen. Det må videre
-
-legges bedre til rette for at personer kan fylle på
-med ønsket kompetanse gjennom arbeidslivet. Riktig og tilstrekkelig kompetanse er avgjørende for
-sysselsettingen, særlig for å lykkes med omstilling
-mot et mer høyteknologisk arbeidsliv. Det kan vi
-oppnå ved å kvalifisere flere, legge til rette for et
-inkluderende arbeidsliv og sørge for at velferdsordningene støtter opp under yrkesdeltakelse.
-Kunnskap og kompetanse er også avgjørende
-for økonomiens vekstevne. Høy kompetanse krever også omfattende satsing på etter- og videreutdanning og at man fremmer forsknings- og innovasjonsaktiviteter i arbeidslivet.
-Koronapandemien har gitt dramatiske virkninger for arbeidsmarkedet, med kraftig økt arbeidsledighet og fall i sysselsettingen. Det er betydelig
-usikkerhet om utviklingen fremover. Erfaringer
-fra tidligere kraftige lavkonjunkturer både i Norge
-og andre land tilsier at det kan være risiko for
-langvarige negative virkninger på sysselsetting,
-arbeidsledighet og produksjonsnivået i økonomien. I slike situasjoner rammes utsatte grupper
-hardest, slik som innvandrere, ungdom, personer
-med lav utdanning og de som sliter med helsemessige utfordringer. Vedvarende høy arbeidsledighet gjør det enda vanskeligere for grupper som
-står utenfor, å komme seg inn i arbeidslivet. Utfordringen blir å unngå at utenforskapet blir større.
-Samtidig har pandemien illustrert betydningen av velferdsordningene og solide inntektssikringsordninger. Gode inntektssikringsordninger virker som en automatisk stabilisator, og har
-dempet utslagene av krisen både for den enkelte
-og for økonomien som helhet.
-Utdanningssektoren har spilt en viktig rolle i
-tidligere kriser ved at unge i større grad har gått
-inn i høyere utdanning og tatt lengre utdanning
-når arbeidsmarkedet har vært svakt. Også denne
-gangen har antall søknader til høyere utdanning
-økt. Gjennom Utdanningsløftet 2020 gjennomfører regjeringen en forsterket satsing på utdanning
-og kompetanse, bl.a. ved å opprettet nye studieplasser innenfor fagområder der arbeidslivet har
-stort behov for kompetanse.
-Dette kapitlet drøfter hva vi kan gjøre for å få
-flere i arbeid og for å styrke kunnskap og kompe-
+Prioriteringer av samferdsel, kunnskap og skattelettelser. Prosent av samlet handlingsrom i budsjettene<sup>1</sup>
+
+<sup>1</sup> I beregningen av hvordan ulike områder er blitt prioritert, er de ekstraordinære tiltakene i 2020 og 2021 i forbindelse med koronapandemien holdt utenom. Utgiftene til samferdsel og kunnskap, samt skatte- og avgiftslettelser, er bredt definert i beregningene, uten at den vekstfremmende virkningen av de enkelte tiltakene er vurdert. Det vises til boks 3.5 i Nasjonalbudsjettet 2015 for en nærmere omtale av beregningene.
+
+Nasjonalbudsjettet 2021.
+
+Kunnskap er nærmere omtalt i kapittel 9, mens offentlige investeringer er tema i kapittel 12. Gode investeringer gir oss mer velferd og er avgjørende for at Norge skal fortsette å ha et godt utgangspunkt for å møte utfordringene vi står overfor også i årene fremover.
+
+## God ressursbruk
+
+Arbeidskraften er vår viktigste ressurs. Økt sysselsetting og effektiv ressursbruk er regjeringens hovedgrep i møte med de langsiktige utfordringene. Dette er grep som det i stor grad er politisk enighet om. I sin innstilling til Perspektivmeldingen 2017 viste finanskomiteen til at økt yrkesdeltakelse og evne til å få mer ut av offentlige ressurser vil være sentralt for å sikre trygge og fortsatt gode velferdsordninger. Komiteen understreket at velferdsordningene er avhengige av balanse mellom hvor mange som bidrar og hvor mange som mottar, og at det er en utfordring for samfunnet om for mange står utenfor arbeidslivet. Komiteen trakk også frem nødvendigheten av et skattesystem som bidrar med brede grunnlag, lave satser og en hensiktsmessig fordeling mellom forskjellige skattetyper. Det er bred politisk oppslutning om at skatte- og trygdesystemet må gjøre det lønnsomt å være i arbeid. Videre understreket komiteen at velstandsutviklingen må nå frem til alle. Komiteen fremhevet tilgangen til det europeiske markedet gjennom EØS-avtalen som en vital forutsetning for vår velferdsutvikling. Det samme gjelder vår tilknytning til Det internasjonale valutafondet (IMF), Verdens handelsorganisasjon (WTO) og andre handelsavtaler. Det er bred enighet om at et konkurransedyktig næringsliv, høy arbeidsinnsats og høy produktivitet både i privat og offentlig sektor er avgjørende for fremtidens velferd.
+
+Scenarioene under viser hvordan ulike antakelser om arbeidstilbudet og ulike former for effektivisering påvirker offentlige finanser. Et scenario beskriver en mulig fremtidig tilstand og viser oss potensialet som ligger i god ressursbruk. Det er ikke en prognose, men en fremskriving av økonomien for å belyse konsekvensene av mulige utviklingstrekk og valg. Tabell 8.1 viser effektene ulike scenarioer kan ha på handlingsrommet i offentlige finanser. Beregningene illustrerer hvordan og i hvilken grad strategiene for økt sysselsetting og mer effektiv ressursbruk kan bidra til at offentlige finanser og velferdsstaten blir mer bærekraftig.
+
+Beregningene viser at det er særlig gunstig for offentlige finanser hvis vi lykkes med å redusere antall uføretrygdede, redusere sykefraværet, få flere over fra deltid til heltid, få flere eldre til å stå lenger i arbeid og få flere innvandrere i arbeid. Økt arbeidsdeltakelse vil styrke velferden og budsjettene og er viktige skritt for å kunne opprettholde de offentlige velferdsordningene i fremtiden. Økt deltakelse og inkludering er dessuten viktig for den enkelte og for å redusere ufrivillig utenforskap og motvirke inntektsulikhet.
+
+Beregningene illustrerer at effektiv bruk av midlene over statsbudsjettet kan gi et viktig bidrag til økt handlingsrom, selv om tallene er vesentlig mindre enn for tiltak som øker sysselsettingen. Anslått produktivitetsvekst i offentlig sektor på ½ pst. hentes allerede ut igjennom ABE-reformen og gir et årlig bidrag til handlingsrommet på vel 1,8 mrd. kroner. ABE-reformen innebærer et kontinuerlig arbeid for å ta i bruk ny teknologi og nye arbeidsmåter i alle statlige virksomheter. Det gir et betydelig bidrag til handlingsrommet for ny politikk, som det er viktig å legge til rette for og støtte opp under. Dette arbeidet er beskrevet nærmere i kapittel 10.
+
+I tillegg er det laget et scenario for kostnadsreduksjoner i investeringsprosjekter. Med det høye investeringsnivået som er planlagt fremover, er det ekstra viktig at vi får mest mulig ut av ressursene også på dette området.
+
+Koronapandemien påvirker situasjonen på arbeidsmarkedet og bruken av helserelaterte ytelser som sykepenger, både i Norge og land vi sammenligner oss med. Utslagene pandemien gir på sysselsetting, arbeidsledighet og sykefravær kan endres raskt, blant annet som følge av smittesituasjonen og behov for smitteverntiltak. Scenarioene tar derfor utgangspunkt i nivåer før virusutbruddet.
+
+Scenarioer med økt sysselsetting og bedre ressursbruk. Økt handlingsrom i offentlige finanser. Mrd. 2021-kroner
+
+03J1xt2
+
+| *Scenarioer med økt sysselsetting – jevn innfasing over ti år*                        | Full effekt<sup>1</sup> |
+|---------------------------------------------------------------------------------------|-------------------------|
+| Redusere antall uføretrygdede, forskjellen mellom norsk og svensk uføreandel halveres | 44                      |
+| Redusert sykefravær, norsk sykefravær ned mot svensk nivå                             | 20                      |
+| Deltid til heltid, hver fjerde deltidsarbeider over på heltid                         | 30                      |
+| Økt sysselsetting blant innvandrere                                                   | 10                      |
+| Flere eldre i arbeid                                                                  | 12                      |
+| Unge tidligere i arbeid                                                               | 5                       |
+| *Scenarioer med mer effektiv ressursbruk*                                             |                         |
+| Effektiviseringsgevinster i kommunesektoren, ½ pst. i året                            | 1,4<sup>2</sup>         |
+| Mer effektiv utbygging av infrastruktur og bygg, 15 pst. over ti år                   | 0,5                     |
+| *Allerede innført*                                                                    |                         |
+| ABE-reformen, ½ pst. i året for statlig forvaltning                                   | 1,8<sup>3</sup>         |
+
+<sup>1</sup> Scenarioene for økt sysselsetting er beregnet slik at de gjennomføres i perioden 2022 til 2031 og gir størst effekt i 2031. Effektiviseringsgevinster i kommunesektoren og ABE-reformen vil i reelle størrelser gi omtrent det samme beløpet år for år forutsatt at det ikke er realvekst i de offentlige utgiftene. Dette gjelder også scenarioet for mer effektiv utbygging av infrastruktur og bygg, men dette er beregnet slik at effektiviseringseffekten er uttømt i 2031.
+
+<sup>2</sup> Beregningen er basert på kommunenes inntekter i 2021 slik de ble anslått til Prop. 1 S (2020–2021).
+
+<sup>3</sup> Tallet er innsparingen for ABE-reformen oppgitt i Prop. 1 S (2020–2021).
+
+Finansdepartementet.
+
+Enkelte av scenarioene overlapper, og noen av scenarioene vil kunne ha innvirkning på de andre. Eksempelvis kan inkludering i arbeidslivet av personer med helserelaterte utfordringer påvirke både sykefraværet og deltidsandelen. Tallene kan derfor ikke summeres til en anslått totaleffekt. Scenarioene er laget slik at tilstanden som beskrives, skal kunne oppnås innen ti år, men forteller ikke hvilke tiltak som er nødvendige for å komme dit. Det ville kreve betydelige endringer i virkemiddelbruk og konkrete endringer i dagens politikk å oppnå flere av disse tilstandene. For eksempel vil det være krevende å oppnå de store reduksjonene i sykefravær og uførhet som her illustreres. Det vil også ta tid å utrede og gjennomføre endringer.
+
+### Økt sysselsetting
+
+Økt sysselsetting har et betydelig potensial for å styrke offentlige finanser, se figur 8.2. Økt sysselsetting vil bidra til økte skatteinntekter. I tillegg vil overgang fra trygd til arbeid redusere trygdeutgiftene. I Norge vil økt sysselsetting i stor grad ledsages av en slik dobbelgevinst, siden de fleste i arbeidsdyktig alder som ikke jobber, mottar en eller annen form for offentlig ytelse til livsopphold. I scenarioene ser man denne effekten særlig tydelig når det legges til grunn at økt sysselsetting gir en tilsvarende reduksjon i sykefravær eller uføretrygd.[^169]
+
+Scenarioer med økt sysselsetting. Illustrasjon av årlig økt handlingsrom i perioden 2022–2031. Mrd. 2021-kroner.
+
+Finansdepartementet.
+
+De beregnede effektene må ses på som avvik fra de langsiktige fremskrivingene (basisalternativet) i kapittel 7. Der ble det i hovedsak lagt til grunn at ulike gruppers tilknytning til arbeidsmarkedet holdes uendret fra i dag, med unntak av en gradvis økning i yrkesdeltakelsen blant eldre.
+
+Færre på uføretrygd
+
+Rundt én av seks personer mellom 18 og 66 år mottar en helserelatert ytelse, som sykepenger, arbeidsavklaringspenger eller uføretrygd. Samlet sett har andelen på helserelaterte ytelser gått litt ned de seneste årene, men vi har fortsatt langt flere på slike trygder enn andre OECD-land. Dette er beskrevet nærmere i kapittel 4. Forskjellen mellom Norge og andre OECD-land på dette området kan ikke forklares av dårligere helsetilstand i den norske befolkningen. Levealderen i Norge er for eksempel høy og økende. Mange av dem som mottar helserelaterte ytelser, kunne sannsynligvis ha deltatt i arbeidslivet dersom det lå til rette for det.
+
+Personer på helserelaterte ytelser utgjør en betydelig, potensiell arbeidskraftreserve. Dersom *uføreandelen* i Norge kom ned til svensk nivå, og hele reduksjonen ble motsvart av økt sysselsetting, ville vi fått 160 000 flere sysselsatte. Det er neppe mulig å få til på så kort tid som ti år. Et mer sannsynlig, men fortsatt optimistisk scenario for de neste ti årene er at halvparten av disse kommer over i arbeid, altså 80 000 flere i jobb. En slik økning må skje gradvis. Flere må bli avklart til arbeid i perioden med arbeidsavklaringspenger, slik at færre går over til uføretrygd, og flere som mottar uføretrygd må komme i arbeid. I vurderingen av forskjellen mellom Norge og Sverige må det også tas hensyn til at en større andel av de som står uten arbeid i Sverige, mottar andre stønader eller blir forsørget av familien enn i Norge. Forskjellen i uføreandel mellom Norge og Sverige motsvares derfor ikke fullt ut av en tilsvarende høyere sysselsetting i Sverige.
+
+I beregningen av hva et scenario med færre på uføretrygd betyr for offentlige finanser, er det lagt til grunn at halvparten av de uføre går inn i arbeidsmarkedet, at de jobber 75 pst. av gjennomsnittlig arbeidstid og mottar gjennomsnittlig timelønn. Det er dessuten lagt til grunn at den økte sysselsettingen fordeles jevnt over de neste ti årene, med 8 000 personer per år. Gitt disse forutsetningene anslås dette scenarioet å kunne styrke budsjettene med om lag 4,4 mrd. 2021-kroner årlig. Samlet sett ville dette økt handlingsrommet om ti år med 44 mrd. kroner.
+
+Lavere sykefravær
+
+Erfaringsmessig er det vanskelig å få folk tilbake til arbeidsmarkedet når de først er blitt uføretrygdet. Et mer realistisk scenario kan derfor være at uføretrygd forebygges ved hjelp av redusert *sykefravær.*[^170]
+
+Dersom forskjellen i sykefraværet mellom Norge og Sverige reduseres med to tredjedeler over ti år, tilsvarer det en økning i sysselsettingen på om lag 20 000 personer, eller 2 000 personer per år. Rent teknisk vil redusert sykefravær bidra til å øke gjennomsnittlig arbeidstid for de sysselsatte. Over tid vil færre syke også føre til færre på arbeidsavklaringspenger, og i siste instans færre uføre, slik at sysselsettingen øker ytterligere. Det er beregningsteknisk lagt til grunn at reduksjonen i vikarbruk som følge av lavere sykefravær ikke vil ha negative effekter på sysselsettingen. Redusert sykefravær vil øke verdiskapingen og redusere kostnadene for arbeidsgiver, noe som vil kunne øke etterspørselen etter arbeidskraft.
+
+Budsjettene anslås å bli styrket med i gjennomsnitt 2 mrd. 2021-kroner i året ved en slik reduksjon i sykefraværet. Økte skatteinntekter som følge av økt sysselsetting står for halvparten av forbedringen av handlingsrommet, mens reduserte utgifter til sykepenger, arbeidsavklaringspenger og uføretrygd står for det resterende. Samlet sett vil dette scenarioet øke handlingsrommet om ti år med 20 mrd. kroner. Mange land, deriblant Danmark og Storbritannia, har lavere sykefravær enn Sverige. En reduksjon i sykefraværet til deres nivå vil ytterligere styrke offentlige budsjetter.
+
+Deltid til heltid
+
+Deltidsandelen i Norge er høyere enn i våre naboland, særlig blant kvinner, se figur 8.3.
+
+Andel sysselsatte i deltidsarbeid. Prosent. 2019
+
+OECD.
+
+Over tid er det en tendens til at høyere utdanning leder til høyere stillingsandel. Selv om det meste av deltiden i Norge er frivillig,[^171] har vi i dette scenarioet lagt til grunn at hver fjerde av de som i dag jobber deltid går over til heltid. Det ville gitt et betydelig utslag i sysselsettingen og tilsvart en økning på om lag 70 000 personer i full stilling. Faset inn jevnt over ti år ville det styrket budsjettene med 3 mrd. 2021-kroner kroner årlig, noe som samlet sett ville gitt 30 mrd. kroner i økt handlingsrom om ti år. I beregningen er det lagt til grunn at deltidsarbeidende som går over i heltidsstilling ikke har hatt en ytelse fra det offentlige som de mister ved å gå over i full jobb. Dette scenarioet gir derfor økte skatteinntekter, men ikke reduserte utgifter.
+
+Økt sysselsetting blant innvandrere
+
+Innvandrere fra enkelte land har vesentlig lavere yrkesaktivitet enn majoritetsbefolkningen, se omtale i kapittel 4. Som det fremgår av drøftingen der, henger det sammen med både botid, utdanningsbakgrunn og språkferdigheter. I et arbeidsmarked som særlig etterspør kvalifisert arbeidskraft, betyr fullført videregående utdanning mer for sysselsetting enn innvandrerbakgrunn, se omtale i kapittel 9. Hadde vi lykkes bedre med å få innvandrere i jobb, ville det ha bidratt til en markert bedring av offentlige finanser. Regjeringens strategi for å inkludere flere innebærer blant annet påfyll av kompetanse.
+
+For å illustrere potensialet i en vellykket integreringspolitikk, kan vi anta at en tredjedel av gapet i arbeidsmarkedstilknytningen mellom innvandrere fra landgruppe 3[^172] og majoritetsbefolkningen lukkes over de neste ti årene. Det vil kunne øke sysselsettingen med i overkant av 20 000 personer. Gitt en gradvis og jevn innfasing over perioden, ville det kunne øke skatteinntektene med 0,8 mrd. kroner per år, eller 8 mrd. kroner ti år frem i tid.
+
+Mange av innvandrerne som ikke er sysselsatt, mottar en eller annen form for offentlig støtte. De som ikke er født i Norge, mottar i mindre grad helserelaterte ytelser enn de som er født i Norge. Det skyldes lavere sysselsetting og at inngangsporten til helserelaterte ytelser ofte består i å ha vært i jobb. Innvandrere mottar derimot andre ytelser, som sosialhjelp og dagpenger, i større grad enn andre. Samlet sett blir dermed andelen av de ikke-sysselsatte som mottar en eller annen form for offentlig stønad omtrent lik for innvandrere og de som er født i Norge. Det er krevende å gi sikre anslag for effekten på offentlige utgifter av en mer vellykket integrering, men på usikkert grunnlag anslås det at utgiftene til introduksjonsprogrammet, sosialhjelp og lavere tilstrømming til uføretrygd vil redusere offentlige utgifter med om lag 0,2 mrd. kroner per år. Beregningen tar ikke hensyn til eventuelle økte utgifter forbundet med å få flere innvandrere i jobb.
+
+Samlet styrkes offentlige finanser med om lag 1 mrd. kroner per år i scenarioet med økt sysselsetting blant innvandrere, noe som gir om lag 10 mrd. kroner i økt handlingsrom om ti år.
+
+Flere eldre i arbeid
+
+Det er særlig etter fylte 62 år at mange slutter å jobbe, se figur 8.4. Valg av tidspunkt for å gå av med pensjon henger blant annet sammen med utdanningsnivå, helse, samt insentiver og muligheter til å fortsette i jobb. Pensjonsordningene spiller også en rolle, og særlig aldersgrensen for når det er mulig å ta ut alderspensjon, som er 62 år.
+
+Andel sysselsatte i befolkningen per 4. kvartal 2019, etter kjønn og alder. Prosent
+
+Statistisk sentralbyrå.
+
+Forlenget yrkeskarriere blant eldre kan bidra til å bedre offentlige finanser vesentlig. Pensjonsreformen fra 2011 har allerede bidratt til høyere sysselsetting blant eldre, og samme oppadgående utvikling ser vi i våre naboland, se figur 8.5. Vi kan vente en ytterligere økning i sysselsettingen blant eldre fremover. Omleggingen av offentlig tjenestepensjon vil bidra til at også offentlig ansatte får sterkere insentiver til å stå lenger i arbeid, se omtale i kapittel 9. Sysselsettingen blant eldre har økt sterkere i enkelte av våre naboland enn hos oss. Det illustrerer at vi har et potensial for fortsatt økning.
+
+Sysselsettingsandeler i alderen 55–64 år i utvalgte land. Prosent
+
+OECD.
+
+Basisforløpet, som det er redegjort for i kapittel 7, legger til grunn en økning i forventet levealder ved fødsel med syv år frem til 2060. Det fører til en forlenging av tilknytningen til arbeidsmarkedet med to år og kompenserer for nærmere to tredjedeler av effekten av levealdersjusteringen på pensjonsnivåene. Scenarioet med økt yrkesaktivitet blant eldre er basert på at de som er i aldersgruppen mellom 62 og 74 år utsetter tilbaketrekningen fra arbeidsmarkedet med ytterligere ett år i løpet av en tiårsperiode. Samlet tilsvarer det en økt sysselsetting på vel 46 000 personer.
+
+Eldre har lavere arbeidstid enn gjennomsnittet av befolkningen, se figur 8.6. Mest realistisk er det nok derfor at forlenget yrkeskarriere blant eldre går sammen med en noe lavere arbeidstid, anslagsvis 30 pst. under gjennomsnittet. Arbeidstiden utgjør dermed rundt 60 pst. av en full stilling, siden gjennomsnittlig arbeidstid blant de sysselsatte i Norge er om lag 87 pst. Den årlige bedringen av budsjettene som følger av den økte yrkesaktiviteten blant eldre tilsvarer 1,2 mrd. 2021-kroner per år, basert på en jevn innfasing gjennom de neste ti årene.[^173] Samlet sett øker dette handlingsrommet om ti år med 12 mrd. kroner.
+
+Faktisk arbeidstid per sysselsatt etter alder. Antall timer per uke. 2019
+
+Statistisk sentralbyrå.
+
+Unge tidligere i arbeid
+
+Både andelen som fullfører videregående opplæring og andelen som fullfører høyere utdanning innen et gitt antall år, har vist en positiv utvikling de siste årene. Likevel er det fortsatt et potensial for å få unge raskere inn i og gjennom utdanning. 22 pst. av norske studenter venter mer enn to år fra avsluttet videregående skole til de begynner på høyskole eller universitet, og gjennomstrømmingen i både høyere utdanning og videregående utdanning kan bli bedre. 22 pst. av de unge fullfører ikke videregående opplæring i løpet av seks år, se omtale i kapittel 4. Av studentene som startet på en universitets- eller høyskoleutdanning for første gang i 2011, fullførte 68 pst. en grad i løpet av åtte år. Andelen som fullførte studiene var størst blant de yngste studentene. Hvis de unge gjennomfører utdanningen ett år raskere, og dermed kommer ett år tidligere ut i arbeidslivet, vil sysselsettingen kunne øke med 10 000 personer. I tillegg til økte skatteinntekter, vil dette kunne spare utgifter både i utdanningssystemet og til studiestøtte. Det er beregningsteknisk lagt til grunn at ett år tidligere start i arbeidslivet kommer ved at en tredjedel starter tidligere i utdanning, mens to tredjedeler gjennomfører utdanningen raskere.
+
+Faset inn over ti år, og medregnet både økte skatteinntekter og reduserte utdanningsutgifter, vil budsjettene kunne styrkes med 0,5 mrd. 2021-kroner i året. Handlingsrommet i budsjettet om ti år vil i så fall øke med 5 mrd. kroner. Effekten blir halvert om man i stedet legger til grunn at utdanningen gjennomføres et halvt år raskere.
+
+### Bedre ressursbruk
+
+I det følgende presenteres ulike scenarioer som illustrerer hvordan mer effektiv ressursbruk kan bidra til økt handlingsrom på budsjettene. Scenarioene tar som utgangspunkt at det med ABE-reformen allerede hentes ut en beregnet produktivitetsgevinst på ½ pst. årlig fra statlige virksomheter, tilsvarende vel 1,8 mrd. kroner per år. En årlig produktivitetsbedring gjennom ABE-reformen betyr ikke at jobben med mer effektiv ressursbruk er ferdig. Selv om det kan være mulig å hente ut høyere produktivitetsgevinster i enkeltvirksomheter, for eksempel i forbindelse med omorganiseringer, er det ikke realistisk å legge til grunn som et scenario at man over tid kan hente ut mer enn ½ pst. beregnet generell produktivitetsvekst i hele offentlig sektor. Budsjettreduksjoner utover ABE-bidrag må derfor skje som følge av aktive politiske prioriteringer. ABE-reformen omfatter imidlertid bare statlige virksomheter. Scenarioene viser hva kommuner kan finansiere innenfor egne budsjetter hvis de stiller samme krav til effektivitet som statlige virksomheter.
+
+Effektiviseringsgevinster i kommunesektoren
+
+Kommunesektoren har ansvaret for en stor del av tjenesteproduksjonen i offentlig forvaltning, og står for om lag 20 pst. av samlet sysselsetting i Norge. Samlede inntekter tilsvarer om lag 19 pst. av BNP for Fastlands-Norge. Dersom kommunene hadde stilt samme effektiviseringskrav som statlige virksomheter møter, tilsvarende ½ pst. av driftsutgiftene, ville kommunenes handlingsrom isolert sett økt med 1,4 mrd. kroner årlig, eller 14 mrd. kroner etter 10 år.[^174]
+
+Senter for økonomisk forskning ved NTNU har utarbeidet beregninger for effektiviteten i de kommunale tjenestene. Beregningene beskriver den enkelte kommunes effektivitet i forhold til beste etablerte praksis. Sammenligninger mellom kommunene avdekker store forskjeller i tjenestetilbud og effektivitet, også korrigert for innbyggertall. Det tilsier at det er et betydelig potensial for effektivisering i de kommunene som kommer dårligst ut. I tillegg kan større kommuner utnytte potensielle stordriftsfordeler bedre. Kommunereformen som trådte i kraft 1. januar 2020, skal blant annet bidra til bedre tjenester og mer effektiv drift gjennom større enheter og sterkere fagmiljøer.
+
+Som følge av ny teknologi og nye arbeidsmåter kan det legges til grunn at det skjer produktivitetsforbedringer i tjenesteproduksjonen i alle kommuner over tid, på samme måte som dette forventes for statlige virksomheter. I analyser fra Det tekniske beregningsutvalg for kommunal og fylkeskommunal økonomi (TBU) av effektivitet i kommunale tjenester anslås det, på usikkert grunnlag, at samlet effektivitet i kommunene i gjennomsnitt økte med om lag 0,25 pst. per år i perioden 2008–2018.[^175] Det har imidlertid vært en tendens til svekket effektivitet fra 2013. Fra 2018 til 2019 gikk samlet effektivitet ned med 1,4 prosentenheter.[^176] Tendensen til lavere effektivitet de siste årene kan til dels skyldes innføringen av bemanningsnormer i barnehage og skole, som innebærer at det blir flere voksne per barn i barnehagen og færre elever per lærer i skolen. Normene er innført med den hensikt å øke kvaliteten i sektorene, og innføringen er fullfinansiert. I en overgangsperiode har det vært gitt ekstraordinære bevilgninger for å støtte nødvendig omstilling i kommunene. Nedgangen i samlet effektivitet kan også være et resultat av manglende tilpasning til mindre barnekull, som har gitt færre barn i barnehage. I analysen fra TBU anslås det, på usikkert grunnlag, at utgiftene til barnehage, skole og pleie og omsorg kan reduseres med om lag 20 pst. uten at det går utover kvaliteten i tjenesteproduksjonen. Det viser at det fortsatt er et stort potensial for læring mellom kommuner og at insentivene til å effektivisere kan være for svake.
+
+Det er utarbeidet et verktøy den enkelte kommune kan bruke for å måle egen produktivitet. Kommunene kan velge å sammenligne seg med andre kommuner i samme kommunegruppe når de vil analysere resultatene nærmere. Det kan gi ekstra informasjon å også sammenligne seg med kommuner som analysene har plukket ut som referansekommuner. Å analysere hvorfor egen kommune kommer dårligere ut enn disse referansekommunene, er trolig et godt utgangspunkt for læring og forbedring av egen produktivitet.
+
+Bedre investeringer
+
+Tall fra Statistisk sentralbyrå og oppfølgende dybdestudier fra Transportøkonomisk institutt og Frisch-senteret viser at produktivitetsutviklingen i bygg- og anleggsbransjen har vært svak de siste 10 til 20 årene.[^177] Svak produktivitetsutvikling over tid kan indikere et uutnyttet potensial for billigere og mer effektiv utbygging av statlige investeringsprosjekter.
+
+Sektorvise vurderinger av transportinfrastruktur bekrefter dette. En områdegjennomgang av Statens vegvesen i 2017 viste et betydelig potensial for økt effektivitet og anbefalte å sette som mål å bygge og drifte vei 15 pst. billigere enn i 2016. Den pekte blant annet på mulighet for mer effektiv planlegging. På bakgrunn av områdegjennomgangen ble etatens effektiviseringskrav skjerpet inn, effektiviseringsarbeidet utvidet og det ble besluttet å gjennomføre en reform av trafikant- og kjøretøyområdet. Bane NOR SF arbeider mot et mål om å oppnå 15 pst. produktivitetsøkning for utbyggingsaktiviteter innen 2023 sammenlignet med 2018. Foretaket har videre mål om å redusere utbyggingskostnadene med 9 mrd. kroner innen 2029. Nye Veier AS har som målsetting at kostnadene ved utbyggingen av strekningene i selskapets portefølje skal være 20 pst. lavere enn da selskapet overtok strekningene.
+
+Både Statsbygg og bygg- og eiendomsnæringen identifiserer et tilsvarende potensial innen byggsektoren. Næringen har satt et mål om 33 pst. kostnadsreduksjon innen 2025,[^178] og Statsbygg har startet et utviklingsprosjekt hvor målet er å redusere kostnadene i byggeprosjekter med 20 pst. innen 2025.[^179] I tillegg viser områdegjennomgangen av bygge- og eiendomspolitikken i statlig sivil sektor også et effektiviseringspotensial, og det er vurdert mål og mulige tiltak for økt kostnadseffektivitet. Regjeringen utreder nå ulike tiltak, og vil komme tilbake til Stortinget på egnet måte.
+
+Med utgangspunkt i hva som ble investert i bygg i statlig sivil sektor, vei (utenom Nye Veier) og jernbane i 2020, ville en gradvis effektivisering på 15 pst. over en tiårsperiode tilsvare en årlig innsparing på om lag 0,5 mrd. kroner, eller 5 mrd. kroner i økt handlingsrom etter 10 år. Realisering av slike effektiviseringsgevinster i statlige investeringer vil kreve målrettet innsats. Tiltak for bedre statlige investeringer er nærmere drøftet i kapittel 12 i denne meldingen.
+
+Staten har også potensial for å opptre mer samlet i bygge- og eiendomspolitikken, på tvers av virksomheter. Årlig leier staten kontorlokaler for om lag 6 mrd. kroner i markedet. Regjeringen har som mål å redusere disse kostnadene med 15 pst. innen 2029, noe som utgjør om lag 900 mill. kroner. For å nå dette målet, må staten være en profesjonell leietaker med felles praksis og tydelige krav til hvordan leie i markedet skal utføres. Statsbygg har utviklet en standard gjennomføringsmetodikk for anskaffelse av lokaler, og har bygget opp en rådgivningstjeneste som er basert på statlige virksomheters behov. Fra 1. mars 2020 skal statlige virksomheter i sivil sektor, unntatt NAV og Politiet, bruke Statsbygg som rådgiver ved leie i markedet. Ordningen vil bli evaluert.
+
+I gjennomsnitt leier staten i dag større lokaler enn det den fastsatte arealnormen for nye statlige kontorlokaler tilsier. Databasen Statens lokaler viser store variasjoner i kvadratmeterpris og arealbruk, både innad i ulike etater og fra sektor til sektor. Databasen kan brukes til å identifisere innsparingsmuligheter. Gode sammenligninger av lokalbruk og leiekostnader er et godt utgangspunkt for å standardisere eller optimalisere arealbruken i offentlig sektor, og dermed gi ønskede kostnadsgevinster for staten. Redusert arealbruk innebærer også reduserte klimagassutslipp.
+
+### Strategier for vekst, økt sysselsetting og god ressursbruk
+
+Scenarioene viser at det er særlig viktig med tiltak som sørger for at arbeidskraften utnyttes godt. På dette området står vi overfor flere store utfordringer. Aldringen av befolkningen gjør det vanskeligere å holde sysselsettingsandelene oppe og fører til at en synkende andel yrkesaktive må betale for en økende andel pensjonister. Petroleumssektoren og tilknyttede næringer vil gradvis legge mindre beslag på arbeidskraft. Samtidig vil behovene for arbeidskraft i helse- og omsorgssektoren øke kraftig, se omtale i kapittel 11. Den teknologiske utviklingen vil stille mange overfor nye og skjerpede kompetansekrav, samtidig som mange mangler den kompetansen som kreves for å få jobb i det norske arbeidslivet. Økt arbeidsledighet som følge av koronapandemien stiller arbeidslivet overfor ytterligere utfordringer.
+
+Hvor godt vi klarer å inkludere flest mulig i arbeidslivet, og i hvilken grad arbeidsstyrken har riktig og høy nok kompetanse til å møte disse omstillingene, blir derfor avgjørende. Disse utfordringene og regjeringens strategier for å løse dem omtales i kapittel 4 og 9 i denne meldingen.
+
+God bruk av ressursene over statsbudsjettet oppnås gjennom kunnskapsdrevet politikkutvikling, god og kostnadseffektiv bruk av ny teknologi, hensiktsmessig organisering og ansvarsfordeling og tydelige prioriteringer. De viktigste offentlige oppgavene må gis prioritet, samtidig som oppgavene må løses effektivt. Hvis vi skal bevare det norske velferdssamfunnet og ha vekst og likeverdige levekår i alle deler av landet, må vi fortsette å arbeide systematisk for innovasjon og effektiv ressursbruk i offentlig sektor.
+
+Regjeringens innsats for bedre offentlig ressursbruk omtales i kapittel 10, 11 og 12 i denne meldingen. Kapitlene tar for seg strategier for henholdsvis innovasjon og bedre ressursbruk i offentlig sektor, bærekraftige velferdsordninger og hvordan vi kan få mer igjen for pengene som går til offentlige investeringer.
+
+Disse strategiene kan både gi økte skatteinntekter ved at flere arbeider og at næringslivet blir mer produktivt, og reduserte utgifter ved at færre trenger stønader og at kvaliteten på offentlige tjenester opprettholdes med redusert ressursinnsats. Samtidig er det viktig å legge til rette for vekst i privat sektor. Her har innrettingen av skattesystemet en sentral rolle.

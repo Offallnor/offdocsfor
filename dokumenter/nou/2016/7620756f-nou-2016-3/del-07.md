@@ -1,1671 +1,344 @@
-# NOU 2016: 3, del 7 av 20 (side 84–95)
+# NOU 2016: 3, del 7 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 84]
-
-84
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-dering, begrenset datatilfang og metodiske utfor­
-dringer, tilsier at mål på forskningskvalitet må tol­
-kes med en viss varsomhet.
-Basert på en analyse av siteringsdata for
-forskning i en rekke land, konkluderer Benner og
-Öquist (2014) med at norsk forskning siden 1990
-har endret seg fra lite omfang og en relativt isolert
-tilværelse, til et respektabelt nivå. Forskningen i
-Norge kjennetegnes i dag av rimelig god gjen­
-nomsnittskvalitet, men likevel med få miljøer som
-klarer å hevde seg på den internasjonale
-forskningsfronten.
-Til tross for denne bedringen skårer Norge
-svakere enn ledende nasjoner som Danmark,
-Nederland og Sveits på alle siteringsindikatorer:
-Gjennomsnittlig siteringsindeks (indikator for
-gjennomsnittskvalitet, se figur 5.1), andel mest
-siterte artikler (indikator for verdensledende
-forskning) og andelen artikler som ikke siteres
-(indikator for lav synlighet).
-Norge har heller ingen universiteter blant de
-beste i Europa, i henhold til Leiden-rangeringen
-som er basert på siteringsdata. Storbritannia,
-Sveits og Nederland har universiteter i Europa­
-toppen innenfor de fleste fagområder. Danmark
-og Sverige har også enkelte toppinstitusjoner.
-Tabell 5.1 viser utvalgte lands beste plassering.
-Fordi resultatene er sterkt avhengige av de mest
-siterte artiklene – som er få – vil resultatene for
-enkeltinstitusjoner kunne variere en del fra år til
-år. Det kan også være institusjoner med relativt få
-
-publikasjoner som av den grunn kommer veldig
-godt ut (jfr. Karolinska institutet innenfor miljø).
-Bildet av Norge som et stykke bak de ledende lan­
-dene er imidlertid konsistent over tid.
-Karakteristikken av Norge som en middels
-god forskningsnasjon avspeiles i figur 5.4, som
-gjengir resultatene i fagevalueringer i regi av Nor­
-ges forskningsråd siden 2006. Dette er evaluerin­
-ger av forskningsmiljøer innenfor et fagfelt, gjen­
-nomført av internasjonale ekspertpaneler. Mange
-små miljøer ved høyskoler og forskningsinstitut­
-ter deltar ikke i evalueringene. Figuren inkluderer
-kun evalueringer der det er satt karakter på den
-vitenskapelige kvaliteten ved enkeltmiljøer (grup­
-per eller institutter), og utelukker dermed alle
-evalueringer innenfor humaniora og samfunnsvi­
-tenskap, med unntak av økonomifaget, samt en
-del andre fag.5 Til sammen inngår 727 evaluerte
-miljøer i figuren.
-Hovedtyngden (40 pst.) av forskningsmiljøene
-er vurdert til å ha en standard man normalt må
-forvente av et forskningsmiljø (rundt karakteren
-3), og det gjelder både for universitetene og insti­
-tuttsektoren. Ifølge evalueringen av medisinsk forsk­
-ning tilsier et slikt nivå at kunnskapsutviklingen
-5
-
-Følgende fag er inkludert: teknologifag; IKT; matematikk;
-botanikk, zoologi og økologi; fysiologi; molekylærbiologi;
-klinisk medisin; samfunnsmedisin og helsefag; psykologi
-og psykiatri; geofag; fysikk; kjemi; økonomi; farmasi. Fage­
-valueringene er publisert på Forskningsrådets hjemmesi­
-der.
-
-Tabell 5.1 Landets beste plassering blant europeiske universiteter: gjennomsnittlig siteringsrate innen­
-for hvert fagområde (justert for ulike disipliner innenfor fagfeltet)
-UK
-
-Sveits
-
-Nederland Danmark
-
-Sverige
-
-Finland
-
-Norge
-
-32
-Karolin.
-
-26
-Aalto
-
-98
-UiB
-
-Kognitive vitenskaper
-
-1
-11
-Oxford EPF Laus.
+*Kommisjonen ser at en drivkraft bak den politiske overstyringen av forskningen er praktiseringen av sektorprinsippet for forskning, statsrådsansvaret og budsjettprosessen. Den forskningspolitiske koordineringen er svak. Myndighetene med koordineringsansvar (Kunnskapsdepartementet og Forskningsrådet) ser ut til å akseptere en slik oppstykket politikk for å sikre finansiering fra alle departementer. Kommisjonens vurdering er at regjeringen må sørge for en sterkere grad av koordinering, fordi systemet slik det fungerer i dag ikke fremmer kvalitet og effektivitet. Dette kan gjøres ved at Statsministerens kontor i større grad bruker sin særegne rolle som regjeringens eneste faste fellesorgan (Smith 2015). Alternativt må ett departement få et større ansvar for forsknings- og innovasjonspolitikken, slik det er løst i ledende forsknings- og innovasjonsnasjoner som Sveits, Danmark og Storbritannia.*
 
-20
-Maastr.
+*Norges internasjonalt unike organisering av den nasjonale konkurransearenaen for forskning i ett forskningsråd med mange formål og oppgaver, fører etter kommisjonens syn til at hensynet til vitenskapelig kvalitet svekkes. Kommisjonen mener en velfungerende konkurransearena er avgjørende for å heve kvaliteten på norsk forskning. Kommisjonen viser til at de ledende forskningsnasjonene i Europa har beholdt en tradisjonell arbeidsdeling mellom forskningsråd som hovedsakelig styrer midler til forskning av høyeste kvalitet, og mer innovasjonsrettede råd som styrer midlene inn mot tematisk prioriterte områder. Kommisjonen mener at en slik tydeliggjøring av ansvaret for vitenskapelig kvalitet bør vurderes, men har ikke gått inn i spørsmålet om hvordan offentlig finansiert anvendt forskning og oppdragsforskning organiseres.*
 
-23
-Aarhus
+*Dersom Norge skal beholde den nåværende organiseringen er det etter kommisjonens vurdering nødvendig å dempe kreftene som setter vitenskapelig kvalitet under press. Dette vil bl.a. innebære å rydde i Forskningsrådets mange oppgaver, sørge for vekst i virkemidler som fremmer vitenskapelig kvalitet (som FRIPRO og SFF), og forsterke mekanismer som sikrer finansiering av fremragende forskning og forhindrer finansiering av svak forskning. Det gjelder også de tematiske områder hvor høy samfunnsnytte brukes som argument for å godta lav kvalitet. Programmene bør være færre, større, bredere og mer langsiktige. Kommisjonen foreslår at programstyrene ikke baseres på representativitet, men på faglig kompetanse, og at det strammes inn på kriteriene for tildeling av midler slik at kravet til vitenskapelig kvalitet blir dominerende.*
 
-Geofag og miljø
+*Kommisjonen er også kritisk til at internasjonalisering av forskningen i så stor grad handler om å skaffe midler fra EUs forskningsprogram. EUs forskningsprogram har samme svakheter som den anvendte forskning innenlands med detaljerte føringer og kriterier som svekker hensynet til vitenskapelig kvalitet. Forskning av høyere kvalitet stimuleres av European Research Council. Kommisjonen er derfor kritisk til at myndighetene ikke har fulgt opp Hægelandgruppens forslag om å øke insentivene knyttet til midler fra ERC. Generelt er god tilknytning til den beste internasjonale forskning viktigst for kunnskapsproduksjonen.*
 
-2
-Bristol
+*Forskningsrådets dobbeltrolle som bevilgende og rådgivende er etter kommisjonens vurdering uheldig. Kommisjonen viser til at de ledende forskningsnasjonene har etablert uavhengige organer som gir regjeringen forskningspolitiske råd.*
 
-5
-U Laus.
+*Kommisjonen registrerer at norsk UH-sektor ikke har maktet å skape institusjoner i internasjonal toppklasse, selv om forskningen på en del områder er i toppklasse. Institusjonene har i for liten grad maktet å omstille ressurser fra områder med svak forskning til områder med forskning på internasjonalt nivå. Tilsynelatende er dette et resultat både av nasjonalt styringsopplegg som ikke setter krav og belønner kvalitet tydelig nok, og interne forhold i institusjonene, med sterkt forsvar for bevaring av gamle aktiviteter. De styringsmessige forholdene omfatter et finansieringssystem som i liten grad gir insentiver til kvalitet, og at institusjonene har lite autonomi på viktige områder som økonomi og personalforvaltning på grunn av deres tilknytningsform til staten.*
 
-6
-Twente
+*Kommisjonen viser til at to offentlige utvalg har anbefalt fristilling av UH-institusjonene for bl.a. å fremme bedre ledelse internt i institusjonene, uten at dette er fulgt opp av myndighetene. Kommisjonens vurdering er at UH-institusjonene har behov for økt autonomi spesielt når det gjelder rekruttering, fordi attraktive karriereveier og konkurransedyktige betingelser er helt nødvendig for å tiltrekke seg de største talentene nasjonalt og internasjonalt. Kommisjonen støtter myndighetenes etablering av en innstegsstilling (tenure track), men er kritisk til at det har tatt mer enn 10 år å få denne på plass, og at det bare er en begrenset prøveordning. Kommisjonen støtter myndighetenes innstramming av opprykksordningen gjennom å gi institusjonene større autonomi når det gjelder å stille krav til ansattes kompetanse.*
 
-42
-DTU
+*Når det gjelder finansieringssystemet etterlyser kommisjonen grep som i langt større grad flytter ressurser fra lav til høy kvalitet i UH-sektoren, altså mer konkurranse og sterkere seleksjon enn det dagens system legger opp til. Det betyr at en større andel av statstilskuddet bør konkurranseutsettes, og at denne konkurransen må premiere kvalitet. Slik publiseringsindikatoren er utformet i dag, premieres et altfor stort spekter av publikasjoner, herunder publikasjoner med lav kvalitet. Etter kommisjonens syn vil et stadig større raffinement i det formelbaserte finansieringssystemet likevel ikke løse grunnleggende problemer med målforskyvning og at for lite av midlene fordeles etter kvalitet. Kommisjonen vil foreslå sterkere bruk av fagfellevurdering av institusjonenes resultater, et system som er tatt i bruk i bl.a. Storbritannia. Fagfellevurdering bør legges til grunn for omfordeling mellom institusjonene. Kommisjonen viser til at slik fagfellevurdering allerede gjennomføres i Norge i regi av Forskningsrådet, men registrerer at disse evalueringene – i likhet med evalueringer på en rekke andre områder – ikke får konsekvenser. Kommisjonen viser også til et forslag fra NHO om å løfte ut deler av statstilskuddet til UH-sektoren til en konkurransearena for forskning forbeholdt universiteter og høyskoler.*
 
-1
-84
-Karolin. U E Finl
+1.  **Samarbeid mellom akademia og næringsliv**
 
-69
-UiB
+    1.  **Om betydningen av kunnskapsflyt mellom universiteter og næringsliv**
 
-2
-1
-York EPF Laus.
+De høyere utdanningsinstitusjonene (UH-sektoren) har en viktig rolle i innovasjonssystemet, gjennom å tiltrekke seg talent, utvikle ny kunnskap og utdanne kandidater innenfor mange felt. Koblingene mellom de ulike aktørene er viktige for et velfungerende innovasjonssystem, og svak kobling mellom universiteter og næringsliv kan være en flaskehals som forhindrer økonomien i å dra nytte av den globale teknologiutviklingen.
 
-14
-Utrecht
+Som nevnt ovenfor, er det de ferdigutdannede kandidatene fra UH-sektoren som står for hovedstrømmen av kunnskap fra UH-sektoren til næringslivet. Forskningsbasert utdanning av høy kvalitet gjør studentene i stand til å hente inn kunnskap fra den globale teknologifronten. Dette hever absorpsjonskapasiteten i næringslivet når kandidatene senere går ut i jobb. Utdanning av lav kvalitet gir derimot studentene innføring i utdatert og lavproduktiv teknologi, og bidrar til å senke produktiviteten i næringslivet.[^17]
 
-42
-DTU
+Også forskningssamarbeid mellom næringsliv og universiteter hever produktiviteten i bedriftene (Andrews m.fl. 2015), trolig fordi universitetsforskerne er nærmere knyttet til den internasjonale kunnskapsfronten. Dermed øker tempoet på teknologispredningen til bedriftene, samtidig som finansiering fra bedriftene bedrer universitetsforskernes muligheter til internasjonalt samarbeid med dertil hørende kunnskapsoverføring fra utlandet. Samarbeid mellom universiteter og næringsliv hjelper de mest produktive bedriftene med å holde tritt med den internasjonale fronten, og de mindre produktive med å ta innpå fronten.
 
-48
-81
-Uppsala Helsinki
+Det er særlig bedrifter som innoverer på fronten, målt ved at de patenterer, som har mye FoU-samarbeid med universiteter. Dette skjer i form av teknologibedrifters samarbeid med universitetene, kjøp av FoU-tjenester fra universitetene, eller annen form for kommersialisering av forskningsresultater fra universitetene (lisensiering av patenter mv. og etablering av spin-off-bedrifter). Patentering har særlig utbredelse i et lite sett fag og næringer, bl.a. farmasi og elektronikk, som preges av avansert teknologianvendelse. For det store flertall av bedrifter er imidlertid andre sentrale mekanismer for overføring av den globale kunnskapen til bedriftene langt viktigere, som læring fra konkurrenter, leverandører og andre bedrifter i samme foretak Crespi m.fl. (2008). Slike læringseffekter forklarer en stor del av produktivitetsforskjellene mellom bedrifter.
 
-70
-UiT
+I Norge er universiteter og høyskoler lovpålagt å bidra til innovasjon og verdiskaping basert på resultater fra forskning.[^18] Det er likevel ikke et mål at UH-sektoren skal samarbeide mest mulig med næringslivet, eller kommersialisere mest mulig. En samfunnsøkonomisk lønnsom arbeidsdeling mellom UH og næringsliv tilsier at UH-sektoren konsentrerer seg om langsiktig grunnleggende forskning med store eksterne effekter, fordi næringslivet selv har insentiver til å besørge forskning som gir raske og kommersialiserbare resultater. For å maksimere samfunnsmessig verdi bør UH-forskningens resultater i størst mulig grad være offentlig tilgjengelige, slik at andre forskere kan bygge videre på dem og slik at næringsliv og offentlig sektor kan ta resultatene i bruk.
 
-2
-Leiden
+Det kan være en konflikt mellom langsiktig grunnforskning og vitenskapelig kvalitet omtalt i 5.2.1 på den ene siden, og samarbeid mellom UH-sektor og næringsliv på den annen, dersom universitetene i for stor grad vektlegger konsulentoppdrag. Samarbeid på universitetenes egne premisser kan derimot fremme grunnforskning. I praksis ser det ut til at det er de UH-ansatte som publiserer mest og siteres mest som også samarbeider mest med næringslivet (Salter 2014). Det ser også ut til å være en positiv sammenheng mellom vitenskapelig kvalitet og kommersialisering (Guldbrandsen 2009). Evalueringen av teknologisk forskning i Norge peker på nettopp grunnforskningen som avgjørende for innovasjon. Evalueringen identifiserer kun to forskningsmiljøer i verdenstoppen: SIMlab og Marine Structures som begge ligger på NTNU. Begge miljøene skårer også maksimalt på relevans og samarbeid med næringslivet.
 
-45
-Aalborg
+Et problematisk område er patentering av forskningsresultater, fordi dette kan ha negative konsekvenser for den langsiktige produksjonen av ny kunnskap (Guldbrandsen 2009). Patentering kan bidra til kunnskapsflyten i enkelte tilfeller, men kan også være en hindring.
 
-28
-18
-Stockh. Helsinki
+1.  **5.3.2 Omfanget av kunnskapsflyt mellom UH-sektor og norsk næringsliv**
 
-112
-UiO
+Den direkte kunnskapsflyten mellom UH og næringslivet skjer gjennom personmobilitet, oppdrags- og samarbeidsprosjekter og næringslivets bruk av publiserte eller patenterte forskningsresultater,[^19] se oversikten nedenfor. Fremstillingen er basert på Spilling m.fl. (2015), Salter (2015), Thune m.fl (2014), OECD (2013) og Forskningsbarometeret fra 2015 der ikke annet er oppgitt.
 
-Biologi
-Matem., IKT, ing.
+Mobilitet av ferdige kandidater fra høyere utdanning til næringslivet, er den mest omfattende form for kunnskapsflyt. Den er noe større til offentlig enn til privat sektor: litt under halvparten av de høyt utdannede jobber i privat sektor, selv om sektoren utgjør 70 pst. av sysselsettingen.
 
-3
-Brunel
+Formelt samarbeid mellom arbeidsliv og utdanningsinstitusjonene, gjennom praksisplass, skriving av oppgave i en virksomhet, gjesteforelesninger og samarbeid om innhold, er omfattende i profesjonsutdanningene (lærer, sykepleier, lege, mv.), men er ellers lite utbredt.
 
-Medisin
+En studie fra Storbritannia (PACEC 2015) viser at kandidater etablerer langt flere bedrifter enn universitetene selv, men at bedriftene er mindre. Kandidater fra ingeniør- og kunst/designutdanninger er mest aktive. I Norge er ikke omfanget av student- og kandidatbedrifter systematisk kartlagt.
 
-1
-8
-Oxford EPF Laus.
+Det er liten mobilitet av ansatte mellom høyere utdanningsinstitusjoner og næringsliv.
 
-15
-38
-Amsterd. Københ.
+Figur 5.11 viser at utenlandske FoU-miljøer – ofte utenlandske bedrifter innen samme konsern – er en like stor leverandør av FoU-tjenester til norsk næringsliv som norsk institutt- og UH-sektor til sammen. Instituttsektoren er også en mye større FoU-leverandør til næringslivet enn UH-sektoren. Blant de innovasjonsaktive bedriftene er UH-sektoren viktigere. Om lag 30–40 pst. av disse samarbeider med universiteter eller høyskoler om FoU og innovasjon.
 
-50
-84
-Stockh. Helsinki
+**\[:figur:figX-X.jpg\]**
 
-103
-UiT
+1.  Næringslivsfinansiert FoU etter utførende sektor (prosent av næringslivets FoU-utgifter 2013)
 
-Natur-vitenskap
+Indikatorrapporten 2015.
 
-4
-3
-Cambr. EPF Laus.
+FoU-samarbeid mellom UH og næringslivet er mindre omfattende i Norge enn i de fleste andre land vi sammenligner oss med. Ikke nødvendigvis i form av UH-sektorens FoU-inntekter fra næringslivet; her ligger Norge i en stor gruppe land sammen med bl.a. Danmark og Sverige med ca. 4 pst. finansiering fra næringsliv. OECDs gjennomsnitt ligger på snaue 6 pst. Det er kun i et fåtall land – bl.a. Sveits og Tyskland – at næringslivet står for 10 pst. eller mer av UH-sektorens FoU-inntekter.
 
-1
-Utrecht
+Det er spesielt når det gjelder sampublisering med næringslivet, at norsk UH-sektor kommer dårlig ut også sammenlignet med våre naboland. Ifølge Leiden-rankeringen for 2014 har både Sverige, Danmark og Finland universiteter helt i toppen av listen over de universitetene i verden som sampubliserer mest med næringslivet, mens Norge ligger langt nede på denne rankeringen.[^20]
 
-8
-Aarhus
+Nær halvparten (45 pst.) av de vitenskapelig ansatte i UH-sektoren har hatt samarbeid med private bedrifter i løpet av en treårsperiode, mens 79 pst. har samarbeidet med offentlig sektor. Bare 14 pst. har deltatt i forskningssamarbeid med næringslivet og 18 pst. med offentlig sektor. FoU-samarbeid med næringslivet er vanligst i teknologifagene (om lag 40 pst. av ansatte) og naturvitenskap, minst vanlig i medisin, samfunnsvitenskap og særlig humaniora (5 pst. av de ansatte).
 
-28
-78
-Stockh. Helsinki
+Kommersialisering av forskningsresultater i regi av UH skjer gjennom lisensiering av patenter og annen immateriell kapital eller i form av bedriftsetablering/spin-off. Denne kanalen for kunnskapsflyt fra UH til næringsliv er antakelig den minst omfattende, og den er heller ingen viktig inntektskilde for UH-sektoren (90 mill. kr. i 2014 fra aksjesalg og lisensinntekter). Bedriftsetableringer og patentering ligger på et stabilt lavt nivå. Lisensinntektene er økende.
 
-119
-NTNU
+Også når det gjelder kommersialisering skårer norsk UH-sektor relativt lavt på de fleste indikatorene, sammenlignet med landene vi sammenligner oss med. Ansatte ved norske (og svenske) UH-institusjoner rapporterer inn mange oppfinnelser/forretningsideer sammenlignet med land som Danmark og Nederland, men Norge skårer langt lavere enn disse to landene på antall patentsøknader og innvilgede patenter. NTNU står for flest patenter i norsk UH-sektor. Norge skårer ikke så verst på lisensinntekter, og disse har økt de siste årene. Medisin og helsefag er størst på denne type kommersialisering. Universitetet i Oslo skårer her høyest i Norge, gjennom satsingen på biomedisin. Norsk og dansk UH-sektor skårer relativt lavt på bedriftsetableringer, mens Sverige og Nederland her ligger høyt. NTNU står for flest bedriftsetableringer i Norge.
 
-Samfunns-vitenskap
+1.  **5.3.3 Barrierer mot FoU-samarbeid mellom UH-sektor og næringsliv**
 
-4
-Durham
+Dette avsnittet gir en gjennomgang av mulige barrierer mot forskningssamarbeid med næringslivet og kommersialisering i UH-sektoren, med unntak av tilgang på risikokapital som er omtalt særskilt i kapittel 5.4.
 
-1
-Geneve
+*Tilbudssiden: UH-sektorens relevans for næringslivet*
 
-2
-Leiden
+FoU-samarbeid og kommersialisering forekommer hyppigst blant vitenskapelig ansatte i teknologifag,[^21] og det er også innenfor teknologifag at samarbeidet er økende. En barriere mot samarbeid med næringslivet er at dette fagområdet har en relativt liten plass i norsk høyere utdanningssektor (figur 5.12 venstre). UH-sektoren er således relativt lite relevant som innovasjonspartner for næringslivet, sammenlignet med UH-sektoren i mange andre land.
 
-8
-DTU
+**\[:figur:figX-X.jpg\]**
 
-15
-Stockh.
+1.  Teknologifagenes plass i forskningen i UH-sektoren i nordiske land (venstre figur) og fordelingen av teknologisk forskning i Norge mellom UH-sektor og instituttsektor (høyre figur)
 
-38
-Turku
+Indikatorrapporten 2015.
 
-25
-NTNU
+Årsaken til lav andel teknologifag i norsk UH-sektor er for det første svak rekruttering av studenter til realfagene, jfr. realfagsproblemet i utdanningssektoren som er omtalt i kommisjonens første rapport. For det andre har finansieringssystemet for UH-institusjonene heller forsterket enn kompensert for dette realfagproblemet, ved å gjøre det relativt ulønnsomt å etablere studieplasser i slike fag. Hægelandgruppen foreslo å øke finansieringssatsen for utstyrskrevende fag i sitt forslag til endringer av finansieringssystemet for UH-sektor. Dette forslaget er ikke fulgt opp av myndighetene.
 
-3
+En tredje årsak til lav andel teknologifag i norsk UH-sektor er en stor teknisk-industriell instituttsektor. Denne utfører dobbelt så mye FoU i teknologifag som UH-sektoren (figur 5.12 høyre). Forskning som i våre naboland er lagt til UH-sektoren, foregår i stor grad i instituttsektoren i Norge.
 
-10
+Arbeidsdelingen mellom UH og instituttsektor, er illustrert i figur 5.13. UH-institusjonene konsentrerer aktiviteten rundt vitenskapelig publisering, mens instituttsektoren publiserer lite og konsentrerer aktiviteten om oppdrag for andre. I den første evalueringen av Forskningsrådet fra 2001 ble instituttsektorens størrelse problematisert, bl.a. ved at det ble stilt spørsmål om hvorvidt den store instituttsektoren bidrar til å opprettholde en relativt isolert UH-sektor i Norge. Slik isolasjon kan være uheldig for økonomiens innovasjonsevne, ikke minst sett på bakgrunn av kunnskapsoverføringen til næringslivet som skjer gjennom utdanning av kandidater i UH-sektor. Instituttsektoren bidrar i liten grad til utdanning av arbeidskraften. Det foreligger imidlertid ikke dokumentasjon som er egnet til å besvare spørsmålet om instituttsektorens størrelse kan ha slike negative konsekvenser. Instituttsektoren selv hevder at den snarere har en brobyggerrolle, og får støtte for det i en del evalueringer. Andre evalueringer påpeker at arbeidsdelingen er uheldig og medfører for sterk konkurranse mellom institutt- og UH-sektor på bekostning av samarbeid. Instituttsektoren er nærmere omtalt i kapittel 5.3.4.
 
-10
+**\[:figur:figX-X.jpg\]**
 
-34
+1.  Arbeidsdelingen mellom UH-sektor og instituttsektor. Vitenskapelig publisering (vertikal akse) og oppdrag for andre (horisontal akse). Sirkelens størrelse representerer sektorens størrelse målt i antall FoU-årsverk
 
-34
+Produktivitetskommisjonen basert på statistikk fra Forskningsrådet og Tilstandsrapporten.
 
-68
+Den norske modellen med universiteter og høyskoler som statlige forvaltningsorganer har vært en av drivkreftene bak opprettelsen av den store instituttsektoren. De statlige reguleringene har gjort det mer attraktivt for UH-institusjonene å organisere eksternt finansiert forskning i randsoneinstitutter enn som en del av UH-institusjonens ordinære drift. Det er vanskelig å se for seg en sterk økning i FoU-samarbeid mellom UH og næringsliv uten at de teknisk-industrielle forskningsinstituttene knyttes nærmere UH-institusjonene, men fusjoner er lite attraktivt for instituttene så lenge UH-institusjonene er statlige forvaltningsorganer.[^22] Olsen og Holden (2015) foreslår kraftigere insentiver for samarbeid i form av klynger, fellesprosjekter og sentra. I Danmark er de fleste instituttene fusjonert med UH-institusjonene, men det gjenstår å se om det blir en suksess.
 
-99
+*Tilbudssiden: Insentiver og kapasitet i universitets- og høyskolesektoren*
 
-Snitt, beste plassering
-Kilde: Leiden 2014.
+Evalueringene av forskning i ingeniørfag og mikrobiologi – to forskningsfelt med stort kommersielt potensial – problematiserer den svake vektleggingen av kommersialisering i mange av forskningsmiljøene i universitets- og høyskolesektoren. Blant faktorene som nevnes er mangel på veiledning og støtte for spin-off-bedrifter, manglende lokale retningslinjer for eierskap til immaterielle verdier for vitenskapelige ansatte og eventuelt mangelfull kunnskap om disse blant de ansatte, manglende økonomiske insentiver for investorer og mangel på risikokapital. I teknologifagene knyttes manglende kommersialisering også til problemer med å finansiere nysgjerrighetsdrevet forskning, som ifølge evalueringen er det vanlige startpunktet for teknologiinnovasjon.
 
-31
-ETH Zur.
+Tidligere var negative holdninger i forskermiljøene rapportert som en av de største barrierene mot kommersialisering og næringslivssamarbeid. Ifølge Spilling m.fl. (2015) har dette endret seg betydelig. Likevel er omfanget av kommersialisering og samarbeid med næringslivet ganske stabilt. Dette skyldes at rammebetingelsene de vitenskapelige ansatte jobber under ikke er endret tilsvarende. Rammebetingelsene – og da særlig finansieringssystemet – har stor betydning for i hvilken grad slikt arbeid blir vektlagt av UH-institusjonene.
 
-[Side 85]
+Finansieringssystemet i høyere utdanning i Norge premierer produksjon av studiepoeng og forskningspublikasjoner. Dette innebærer en risiko for målforskyvning vekk fra de høyere utdanningsinstitusjonenes øvrige oppgaver. En gjennomgang av de resultatbaserte finansieringssystemene for UH-sektoren i en rekke land viser at Norge er et av få land som ikke premierer næringssamarbeid og kommersialisering i finansieringssystemet (MoE New Zealand). I en del land premieres eksterne inntekter som indikator for kunnskapsoverføring, og norske myndigheter har nylig vedtatt å gjøre det samme. I Storbritannia har myndighetene nylig etablert et system der universitetene selv må dokumentere nyttevirkninger for samfunnet. Dokumentasjonen blir gjenstand for fagfellevurdering og legges til grunn ved fordeling av basisbevilgning (Rosenberg 2015). Sverige vurderer å opprette et tilsvarende system.
 
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+Å premiere patenter og lisensinntekter frarådes bl.a. av Salter (2015) og den danske produktivitetskommisjonen (2014) da dette i noen tilfeller bidrar til å bremse kunnskapsproduksjonen. Patenter er ikke nødvendigvis et godt mål på kunnskapsoverføring fra UH-sektor til næringsliv. Insentiver knyttet til patenter kan også øke barrierene mot samarbeid mellom universiteter og næringsliv, fordi det vil være uaktuelt for mange bedrifter å finansiere et forskningssamarbeid uten å få rettigheter til oppfinnelsene. En gjennomgang av forskningsevalueringssystemene i 16 land fra 2008 fant at bare to land inkluderte patenter i insentivsystemet (Coryn 2008).
 
-85
+I tillegg til finansieringssystemet, er lovregulering av eiendomsrett eller bruksrett til oppfinnelser en rammefaktor for kommersialisering. Før 2003 hadde ansatte i UH-sektoren selv rettighetene til å utnytte sine oppfinnelser, dvs. økonomiske insentiver på individnivå. Etter opphevelsen av det såkalte lærerunntaket i 2003 er disse insentivene svekket. Ifølge Spilling m.fl. (2015) har ikke lovendringen medført noen markant endring i omfanget av patentering med forskermedvirkning, men patentene eies i økende grad av institusjonene og spin-off-bedrifter i stedet for av forskerne selv.
 
-Kapittel 5
+UH-institusjonene ble samtidig pålagt å ta et større ansvar for kommersialiseringen, bl.a. gjennom å etablere teknologioverføringskontorer (TTO) for å bistå forskerne med kommersialiseringen. På drøye 10 år har de fem største universitetene etablert TTOer som samarbeider med andre lokale aktører. Særlig de siste to årene har det vært en sterk vekst i antall bedrifter etablert av UH-sektoren ved hjelp av disse TTOene. Det er imidlertid store variasjoner mellom de ulike fagmiljøene og hvordan de forholder seg til kommersialisering, og det er i mange tilfeller vanskelig for TTOene å komme i inngrep med forskerne. Ifølge (Spilling m.fl. 2015) har alle TTOene potensial for å gjøre mer, til dels betydelig mer, men dette hindres av forhold som bl.a. henger sammen med at insentivstrukturen ved institusjonene ikke fremmer entreprenørskap.[^23]
 
-Antall forskningsmiljøer
+Vitenskapelig ansatte som har arbeidserfaring fra næringslivet deltar langt oftere i eksternt samarbeid enn andre vitenskapelig ansatte. UH-ansatte med nettverk i næringslivet har også lettere for å skaffe privat risikokapital til kommersialisering av forskningsresultatene. Mobiliteten fra næringslivet til UH-institusjoner er lav. Det er ingen juridiske hindringer mot at universiteter og høyskoler ansetter personer fra næringslivet i såkalte toerstillinger (midlertidig, inntil 20 pst. stilling).
 
-Evaluering av vitenskapelig kvalitet
-350
+*Etterspørselssiden: Bedriftenes absorpsjonskapasitet*
 
-350
+Mangel på relevante samarbeidspartnere i næringslivet er en hemmende faktor for forskningssamarbeid, og dette kan henge sammen med svak absorpsjons- og innovasjonskapasitet i deler av næringslivet. Norsk næringsliv er lite FoU-intensivt. Ifølge Solberg (2014) er det spesielt de store bedriftene i Norge som er lite FoU-intensive, sammenlignet med store bedrifter i andre land. Mange næringer har et lavt utdanningsnivå med under 20 pst. høyt utdannede. Ansatte med høyere grads utdanning (masternivå) finner vi hovedsakelig i de oljerelaterte næringene og i deler av tjenesteproduksjonen i privat sektor. Under 10 pst. av FoU-personalet i næringslivet har doktorgrad, men andelen er økende. Langvarig underskudd på teknologifaglig arbeidskraft i Norge kan ha bidratt til å holde FoU-kapasiteten i næringslivet nede, se omtale i kommisjonens første rapport.
 
-300
+Lav FoU-kompetanse i næringslivet kan medføre at FoU-samarbeidet som er initiert av forskningssektoren er dominert av forskningsinstitusjonene og deres FoU-behov, mens bedriftene deltar passivt og hovedsakelig for å utvikle nettverk (Gulbrandsen m.fl. 2015 om SFI). Samarbeid som lykkes kjennetegnes av bedrifter med FoU-erfaring og ressursmessig evne til å realisere prosjektet, og langvarige og tette relasjoner mellom forskningsmiljøer og bedrift (Menon 2011). Samtidig tyder innspill Produktivitetskommisjonen har fått fra næringslivet på at relasjons- og nettverksbasert samarbeid kan by på utfordringer når bedriftene ønsker å etablere seg innenfor nye teknologier der de ikke har kontakter i forskningsinstitusjonene.
 
-300
+Figur 5.14 viser hvordan bedriftenes innovasjonsevne (målt ved patentering) øker med ansattes utdanningsnivå. Mens under 0,6 pst. av alle bedrifter søker patent i løpet av et år, gjelder dette nesten tre ganger så mange av bedriftene der over 10 pst. av de ansatte har utdanning på minst mastergradsnivå.[^24]
 
-250
+**\[:figur:figX-X.jpg\]**
 
-250
+1.  Innovative bedrifter etter ansattes utdanningsnivå
 
-200
+Klemetsen 2015.
 
-200
+Innovasjonslitteraturen ser bl.a. på betydningen av lokale økosystemer for innovasjon og entreprenørskap. Slike systemer består av hovedsakelig høyere utdanningsinstitusjoner, myndigheter og næringsliv. Geografisk nærhet fremmer kunnskapsflyt fra UH-sektor til næringslivet (se Bikard og Marx (2015) for en oversikt over litteraturen). I tillegg til relativt lite kommersialisering i norsk UH-sektor, se omtalen ovenfor, hemmes lokale økosystemer av utilstrekkelig kapasitet i det lokale næringslivet til å nyttiggjøre seg kunnskapen fra UH-sektoren. Et eksempel er at Trøndelag huser Norges største FoU-miljø innenfor teknologi (NTNU/SINTEF), samtidig som sysselsettingen i høyteknologisk produksjon og tjenesteyting i Trøndelag ligger under landsgjennomsnittet. Virkemidler som kan bøte på slik geografisk mistilpasning, er bl.a. å kanalisere offentlige FoU-midler til FoU-institusjoner i geografisk nærhet til teknologibedrifter, eller at geografisk isolerte FoU-institusjoner etablerer satellitt-campuser nær bedriftene.
 
-150
+Forskningsbasert innovasjon er kostbart, og drives fram av aktive sluttbrukere som ser mulighet til høy inntjening eller store kostnadsbesparelser. Mye av FoU-samarbeidet mellom næringsliv og universiteter har derfor foregått i oljerelatert virksomhet. Offentlig sektor har svakere insentiver til å etterspørre kostnadsbesparende teknologi fra næringslivet. En stor offentlig sektor i Norge kan dermed også ha bidratt til lite FoU-samarbeid mellom næringsliv og UH-sektor.
 
-150
+*Sammenheng i forsknings-, innovasjons- og næringspolitikk*
 
-100
+Forskningspolitikken, innovasjonspolitikken og den øvrige næringspolitikken er ulikt innrettet: I forskningspolitikken og i innovasjonspolitikken styres mye av ressursene inn mot spesifikke tematiske, teknologiske og næringsmessige prioriteringer, mens næringspolitikken har som mål å være nøytral. Videre styres forskningspolitikken og innovasjonspolitikken delvis av ulike prioriteringer.[^25] Det største skillet ligger i at innovasjonspolitikken i større grad enn forskningspolitikken tar hensyn til distriktspolitiske målsettinger.
 
-100
+Mangel på sammenheng i virkemiddelapparatet medfører en risiko for at kommersialiserbare forskningsresultater ikke omsettes til innovasjoner, fordi de ikke kommer inn under innovasjonspolitikkens prioriterte næringer eller geografiske områder. Omvendt kan det bli vanskelig å stimulere til nye prosesser, produkter og tjenester med stor innovasjonshøyde innenfor tematiske og geografiske områder der det ikke eksisterer gode forskningsmiljøer.
 
-50
+Ulike departementer har ansvar for å koordinere hhv. regjeringens forskningspolitikk (Kunnskapsdepartementet) og innovasjonspolitikk og næringspolitikk (Nærings- og fiskeridepartementet). Koordineringen av de store politikkområdene er svak, på grunn av den sterke sektorstyringen i Norge. Noen områder blir neglisjert fordi de faller mellom de ulike departementenes ansvarsområde. Kommersialisering av forskning er et slikt felt.
 
-50
+Spilling m.fl. (2015) viser til at mangelen på samordning i det norske forsknings- og innovasjonssystemet har blitt påpekt i eksterne evalueringer av OECD i 2008, av Riksrevisjonen i 2012, og i Technopolis’ siste evaluering av Norges forskningsråd fra 2012.
 
-Karakterkriteriene:
-5=Excellent: International
-front position
-4=Very good: High degree of
-originality, international
-publications, high productivity,
-very relevant to the field
-internationally.
-3=Good: The standard
-normally to be expected.
-2=Fair: Acceptable quality,
-modest international profile,
-much routine work, no original
-contributions to the field.
-1=Weak: Quality below good
-standards, meagre publication
-profile, no original research,
-little relevance to problem
-solving.
+Flere land har gjort endringer i departementsstrukturen for nettopp å få mer verdiskaping ut av offentlige forskningsmidler. I større grad legges ansvar for næring, innovasjon, forskning, og utdanning til større verdiskapingsdepartementer (Danmark, England og Sveits er eksempler på ulike opplegg). Benner og Öquist nevner spesielt Nederland som eksempel på et land som fører en konsistent politikk gjennom å prioritere forskning og innovasjon i de teknologiene og næringene som står sterkt i Nederland (Top Sectors).
 
-0
+1.  **5.3.4 Om instituttsektorens betydning for innovasjon og adopsjon i næringslivet**
 
-0
-1
+Begrepet «instituttsektor» brukes om en heterogen samling av forskningsinstitutter som får direkte støtte i ulike former fra myndighetene, se også omtale tidligere i kapitlet. Instituttenes formål er å tilby anvendt forskning av høy kvalitet med relevans for næringsliv, forvaltning og samfunnet for øvrig i et oppdragsmarked. Sektoren har også ansvar for å utvikle kunnskap på nasjonalt prioriterte områder.
 
-2
+I norsk statistikk og annen sammenheng presenteres sektoren som en egen forskningsutførende sektor, og altså ikke som en del av universitets- og høyskolesektoren eller av næringslivet. Instituttene er en gruppe ulike foretak, selvstendige eller tilhørende et konsern.
 
-3
+Figur 5.15 viser forholdet mellom og utviklingen i de tre forskningsutførende sektorene over lengre tid. Siden starten av 1990-tallet har instituttsektoren vokst klart mindre enn de to andre sektorene. I 1991 stod instituttsektoren for 35 pst. av samlet FoU, mens denne andelen i 2014 er nede på 23 pst. Fra 2013 til 2014 hadde instituttsektoren en realnedgang på om lag 2 pst. Forskingsinstituttene har dermed fått en gradvis mindre rolle.
 
-4
+**\[:figur:figX-X.jpg\]**
 
-5
+1.  FoU-utgifter etter sektor for utførelse 1991–2014. Mill. kroner, faste priser.<sup>1</sup>
 
-Karakter
-Universiteter/universitetssykehus
+<sup>1 </sup>Tall for 2014 er foreløpige. Årlige tall fra 2003.
 
-Høyskoler
+NIFU og Statistisk sentralbyrå.
 
-Institutter
+Forskningsinstituttene leverer tjenester til offentlig forvaltning, næringslivet og til ulike internasjonale kunder. Samlede inntekter fordeles på oppdragsinntekt, bidragsinntekt, inntekt fra forvaltningsoppgaver og basisfinansiering.[^26]
 
-Figur 5.4 Evaluering av den vitenskapelige kvaliteten ved norske forskningsmiljøer. Antall miljøer etter
-karakter og sektor
-Kilde: Produktivitetskommisjonen, basert på Forskningsrådets fagevalueringer.
+Hoveddelen av virksomheten i forskningsinstitutter foregår i institutter som er underlagt *retningslinjer for statlig basisfinansiering av forskningsinstitutter.* Dette er institutter som mottar basisbevilgning fra Norges forskningsråd. Ved inngangen til 2015 var det 51 slike institutter. Dette inkluderer bl.a. seks enkeltforetak under SINTEF-konsernet i Trondheim og to under IRIS i Stavanger.
 
-går relativt sakte. Miljøer på nivå 3 er i liten grad
-internasjonalt synlige og dermed ikke attraktive
-for samarbeid med de beste miljøene internasjo­
-nalt – en faktor som er viktig for å få tilgang til den
-globale forskningsfronten. Under 10 pst. av miljø­
-ene hevder seg helt i verdenstoppen (karakter 5).
-Dette er nesten utelukkende universitetsmiljøer,
-med unntak av sterke faggrupper ved institutter
-som Simula og Folkehelseinstituttet. Det er like­
-vel mange miljøer som holder et svært høyt nivå
-(karakter 4), og som har potensial til å bli verdens­
-ledende. Hvert fjerde forskningsmiljø er vurdert
-til et nivå under det man må kunne forvente av et
-forskningsmiljø (karakter 1 eller 2). Enkelte av
-disse skårer relativt høyt på relevans for nærings­
-og samfunnsliv, men det er forskningsmiljøene
-med høy vitenskapelig kvalitet som generelt også
-skårer høyest på samfunnsmessig relevans.
+Instituttene som faller inn under *retningslinjene for basisfinansiering* hadde i 2014 en samlet omsetning nær 9 mrd. kroner. Tabell 5.3 viser inntektene etter instituttarena fordelt på de omtalte inntektsformene. Det fremgår av tabellen at de teknisk-industrielle instituttene er størst, og de har både høyest driftsinntekt og høyest samlet inntekt. De skiller seg også ut med å ha den klart største andelen av sine driftsinntekter fra oppdragsforskning.
 
-Det ser ut til å være store forskjeller mellom
-fag. I fag som matematikk og økonomi holder
-hovedvekten av miljøene et svært høyt nivå
-(karakter 4 eller 5), selv om det finnes lavtpreste­
-rende miljøer også i disse fagene. Innenfor deler
-av medisinsk forskning, psykologi og psykiatri er
-bildet omvendt. Her ligger hovedtyngden under
-karakter 3, altså under forventet nivå, selv om det
-også finnes verdensledende og svært gode mil­
-jøer. I fag som kjemi og ingeniørfag ligger hoved­
-tyngden av miljøene på karakteren 3. Det må tas
-forbehold om at karaktersettingen kan variere
-mellom fag, selv om kriteriene for å sette karakter
-er tilnærmet likelydende i alle evalueringene.
-Ifølge Benner og Öquist (2014) har Norge
-ikke klart å utnytte den sterke veksten i res­
-sursbruk på forskning de siste 20 årene – på over
-50 pst. – til omstilling fra den mer gjennomsnitt­
-
-[Side 86]
-
-86
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-lige forskningen til den grensesprengende forsk­
-ningen som er med på å flytte den globale kunn­
-skapsfronten.
-Både siteringsdataene og fagevalueringene
-viser likevel at kvaliteten på norsk forskning har
-økt betraktelig de siste 10–20 årene. Evalueringen
-av teknologifaglig forskning konkluderer med at
-det publiseres mer nå enn ved forrige evaluering
-for ti år siden, men at det fortsatt er rom for forbe­
-dring, og spesielt når det gjelder publisering i
-topp-tidsskriftene. Innenfor enkelte sentrale fagfelt for norsk økonomi, som energisystemer og
-olje- og gassteknologi, finner evalueringen verken
-fremragende miljøer eller synlig forbedring siden
-forrige evaluering. Evalueringen finner også en
-vedvarende mangel på grunnleggende og nysgjer­
-righetsdrevet forskning i teknologifagene.
-Evalueringen av biologisk, medisinsk og helse­
-faglig forskning fra 2011 konkluderer med at kvali­
-teten har økt, både i form av publikasjoner og siteringer, og nå ligger godt over verdensgjennom­
-snittet. Anbefalingene fra tidligere evalueringer
-har i høy grad blitt fulgt opp lokalt av forskningsin­
-stitusjonene, men det er likevel mange svakheter
-som består ti år etter forrige evaluering (mer om
-svakhetene nedenfor). Sentrale myndigheter –
-departementer og Forskningsrådet – har i liten
-grad fulgt opp anbefalingene på sine områder,
-ifølge evalueringspanelene.
-
-5.2.3
-
-Barrierer mot høy vitenskapelig
-kvalitet i norsk forskning
-Hvilke barrierer hindrer norsk forskning i å nå et
-høyere nivå? Svarene på dette bør ideelt sett baseres på kunnskap om hvilke forhold som fremmer
-forskning med høy grad av originalitet og gjen­
-nomslagskraft, og i hvilken grad disse forholdene
-er til stede i Norge. Når det gjelder hvilke faktorer
-som fremmer god forskning, er gjennomgangen
-nedenfor i basert på Benner (2015) og Aghion
-m.fl. (2010). Vurderingen av hvorvidt disse forhol­
-dene er til stede i Norge og hva som eventuelt bør
-gjøres, er hovedsakelig basert på Benner og Öqu­
-ist (2014), fagevalueringene av norske forsknings­
-miljøer nevnt ovenfor, ulike offentlige utredninger
-og i noen grad den siste evalueringen av Forsk­
-ningsrådet (Arnold and Mahieu 2012). Kommisjo­
-nen har også forsøkt å trekke lærdom av de euro­
-peiske landene som skårer høyt på målinger av
-vitenskapelig kvalitet.
-Forhold som ser ut til å være viktige forutset­
-ninger for høy vitenskapelig kvalitet i forskningen
-kan gruppes i tre hovedområder:
-
-1. Forskningspolitisk styring som prioriterer
-vitenskapelig kvalitet.
-2. Forskningsinstitusjoner som har mye auto­
-nomi og som samtidig deltar i hard konkur­
-ranse om forskningsmidler.
-3. Ledelse ved forskningsinstitusjonene som har
-legitimitet (meritterte forskere), stort hand­
-lingsrom og entydig oppdrag.
-Nedenfor følger en vurdering av utvalgte deler av
-det norske forskningssystemet opp mot disse kri­
-teriene. Systemets omfang og struktur målt i kro­
-ner, etter finansierende og utførende sektor, er
-illustrert i figur 5.5.
-Forskningspolitisk styring som prioriterer vitenskapelig
-kvalitet
-Myndighetenes sterkeste virkemiddel i forsk­
-ningspolitikken er finansieringen. Figur 5.5 viser
-at hver femte forskningskrone (21 pst.) i Norge –
-nesten halvparten av de offentlige forskningsmid­
-lene – er direkte tilskudd fra myndighetene til uni­
-versitets- og høyskolesektoren (UH-sektoren).6
-Produktivitetskommisjonen var i sin første rap­
-port kritisk til det norske finansieringssystemet
-for UH-sektoren, som premierer kvantitet framfor
-kvalitet. Kommisjonen påpekte også at dis­
-triktspolitiske og andre hensyn ofte ser ut til å gå
-foran hensynet til kvalitet i styringen av UH-sekto­
-ren. Styringen av universiteter og høyskoler drøf­
-tes nærmere i eget avsnitt nedenfor.7
-Den nest største finansieringsstrømmen for
-offentlige forskningsmidler går via Norges forsk­
-ningsråd. Denne kanalen utgjør 10 pst. av de
-totale og drøye 20 pst. av de offentlige FoU-mid­
-lene. Det er enighet i alle kildene nevnt over om at
-vitenskapelig kvalitet vektlegges for lite når mid­
-lene fra Forskningsrådet fordeles.
-Det kan være flere årsaker til at vitenskapelig
-kvalitet vektlegges for lite i tildeling av midler fra
-Forskningsrådet. For det første er den norske
-forskningsrådsmodellen med kun ett forsknings­
-råd unik i internasjonal sammenheng. Begrunnel­
-sene for dette er koordineringsbehovet som følger
-av sektorprinsippet (se nedenfor), økt vektlegging
-6
-7
-
-For en detaljert beskrivelse av finansieringsstrømmene
-vises det til Indikatorrapporten 2015, kapittel 2.
-UH-sektoren omfatter også universitetssykehusene. Helse­
-forskningen er det største og raskest voksende forsknings­
-feltet i UH-sektoren. Finansieringen av forskningen ved
-universitetssykehusene kanaliseres hovedsakelig fra Hel­
-sedepartementet gjennom de regionale helseforetakene.
-Kommisjonen har ikke kapasitet til å se nærmere på denne
-finansieringskanalen.
-
-[Side 87]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-87
-
-Kapittel 5
-
-Forskningssystemets omfang og struktur
-
-Figur 5.5 Totale FoU-utgifter fordelt etter finansierende og utførende sektor (prosent, 2013)
-Kilde: Indikatorrapporten 2015.
-
-av tverrfaglighet i forskningspolitikken og det
-nære forholdet mellom grunnforskning og
-anvendt forskning. Organiseringen medfører at
-Forskningsrådets vedtekter omfatter mange opp­
-gaver, og at de ulike styrene er satt sammen av
-representanter fra mange deler av samfunnet. I
-andre land er det en klar arbeidsdeling mellom
-råd som finansierer nysgjerrighetsdrevet forsk­
-ning etter strenge vitenskapelige kvalitetskrav –
-der de styrende organene består av velrenno­
-merte forskere – og råd som finansierer forskning
-med spesifikke samfunnsnyttige formål (anvendte,
-strategiske satsinger, innovasjon mv.), der de sty­
-rende organene også inkluderer representanter
-fra samfunns- og næringsliv, herunder departe­
-menter og interesseorganisasjoner. Den norske
-rådsmodellen kan ha ført til en ubalanse i disfavør
-av forskning som holder høy vitenskapelig kvali­
-tet, på grunn av de mange andre hensyn som spil­
-ler inn i fordeling av forskningsmidler.
-
-Det kan også tenkes at den sterke maktkon­
-sentrasjonen ett forskningsråd innebærer, kombi­
-nert med iboende vanskeligheter med å måle virk­
-somhetens resultater og effekter, fører til et sys­
-tem med for lite disiplin i måloppnåelse, og for
-stort spillerom for interessegrupper. At departe­
-menter og interesseorganisasjoner deltar i søk­
-nadsbehandlingen som representanter for bru­
-kere, bidrar også til å dreie oppmerksomheten
-vekk fra vitenskapelig kvalitet i tildelingene. Selv
-om medlemmene i ulike bevilgende organer i
-utgangspunktet skal pekes ut på bakgrunn av fag­
-lig kompetanse, er det i praksis også andre hensyn som spiller inn.
-En annen årsak til at vitenskapelig kvalitet
-vektlegges for lite, er at Forskningsrådet styres
-gjennom separate tildelingsbrev fra hvert enkelt
-departement, med til sammen om lag 500 mål og
-budsjettføringer for å ivareta departementenes
-behov.8 Dette er en konsekvens av kombinasjonen
-
-[Side 88]
-
-88
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-av sektorprinsippet for forskning, budsjettproses­
-sen og statsrådsansvaret. Forskningspolitikken i
-Norge er basert på et prinsipp om at hvert enkelt
-departement har ansvar for utvikling og bruk av
-forskning for og om sin egen forvaltningssektor,
-ofte knyttet til viktige samfunnsproblemer. Dette
-kan brytes ned i det smale sektoransvaret, som er
-departementenes behov for politikkrelevant kunn­
-skap, og det brede sektoransvaret, som for eksem­
-pel helsesektorens behov for kunnskap for å
-kunne gi god behandling.
-Praktiseringen av sektorprinsippet for forsk­
-ning må forstås i lys av den sterke sektoriseringen
-i norsk forvaltning, som skyldes både praktiserin­
-gen av statsrådsansvaret – der statsråden har et
-fullstendig ansvar på sitt oppgaveområde overfor
-Stortinget – og måten budsjettprosessen i regje­
-ringen er lagt opp på. Budsjettprosessen er preget
-av et sterkt finansdepartement som styrer på bud­
-sjettramme for det enkelte departement, og i liten
-grad av overordnede prioriteringer mellom ulike
-formål der flere departementer har et ansvar.
-Dette fører til en kamp om ressurser mellom de
-ulike statsrådene, der ingen statsråd har interesse
-av å arbeide for bevilgninger som de ikke selv
-kontrollerer (Clemet 2007, Difi 2014). Regjerin­
-gen har dermed opp mot 16 «forskningsministre»
-som i liten grad har interesse av å samordne sine
-forskningsbevilgninger slik at samfunnets totale
-forskningsbehov ivaretas best mulig. Når alle
-disse statsrådene i tillegg oppfattes å være ansvar­
-lige overfor Stortinget for at bevilgningen brukes
-i henhold til Stortingets vedtak, vil alle departe­
-mentene ha et stort behov for stram styring av
-midlene som kanaliseres gjennom Forsknings­
-rådet, for å unngå at statsråden stilles i forlegen­
-het overfor Stortinget. Det ser også ut til å være
-ulik praksis mellom ulike departementer i hvor
-detaljerte føringer de legger i budsjettforslagene.
-Dette kan være avhengig av personer og tradisjo­
-ner i de ulike departementene.
-Evalueringen av Forskningsrådet (Arnold og
-Mahieu 2012) peker på at i og med at ingen statsminister har tatt det overordnede ansvaret for
-forskningspolitikken, har det ikke vært noen – og
-er fortsatt ingen – «dommer» på toppen av sty­
-ringshierarkiet. Kunnskapsdepartementet (KD)
-har ansvar for å koordinere forskningspolitikken,
-
-men denne koordineringen er svak, uten myndig­
-het til budsjettmessig overprøving. Slik myndig­
-het forventes å bli møtt med at øvrige departe­
-menter trekker sine forskningsmidler ut. Dette
-kan skje i form av reduserte forskningsbevilgnin­
-ger, eller at bevilgningene vris i retning av mer
-direkte oppdragsforskning. KDs suksess i koordi­
-neringen av forskningspolitikken måles hovedsa­
-kelig i størrelsen på regjeringens samlede bevilg­
-ning til forskning. Koordineringsbehovene som
-følger av sektorprinsippet er en av de viktigste
-begrunnelsene for å ha kun ett forskningsråd i
-Norge, med de svakhetene dette medfører (se
-omtalen ovenfor).
-Ifølge evalueringen av Forskningsrådet bidrar
-også Forskningsrådet selv til den sterke oppsplit­
-tingen av midlene. Dette skyldes Forsknings­
-rådets dobbeltrolle som bevilgende og rådgivende
-organ. For å øke forskningsbevilgningene fra
-departementene, er det i rådets interesse å få
-detaljerte føringer som forplikter departemen­
-tene. At både KD og Forskningsrådets mål i stor
-grad handler om å maksimere de offentlige
-forskningsbevilgningene – samtidig som dette
-innebærer at de må akseptere sterke føringer fra
-øvrige departementer – fører til et stort antall mål
-og føringer i styringen av Forskningsrådet. Stør­
-relsen på pengebruken kan på denne måten bli
-viktigere mål på virksomheten enn resultatene.
-Begrunnelsen for sektorprinsippet for
-forskning er bl.a. at det skal gjøre forvaltningen
-og sektoren mer kunnskapsbasert. En uheldig
-side ved denne måten å organisere forskningspoli­
-tikken på – i tillegg til det store omfanget av førin­
-ger det medfører – er at forskningsbehov på tvers
-av departementsgrensene (for eksempel IKT) blir
-underfinansiert, og at departementenes egne
-kunnskapsbehov vektlegges sterkere enn sekto­
-rens behov. Ifølge evalueringen av Forsknings­
-rådet prioriterer de fleste departementene det
-smale sektoransvaret (forskning med relevans for
-politikkutvikling), og ikke den langsiktige kunn­
-skapsoppbyggingen for sektoren.9
-Figur 5.6 viser fordelingen av den konkurran­
-sebaserte tildelingen av forskningsmidler i Norge
-og Danmark. Norge skiller seg fra Danmark spe­
-sielt ved det store omfanget av tematisk bundet
-
-8
-
-9
-
-Kommisjonen har foretatt en opptelling av mål og føringer i
-12 tildelingsbrev fra departementene til Forskningsrådet.
-Tallet er i overenstemmelse med Eltun (2013) som fant at
-antall føringer i 4 tildelingsbrev varierte mellom 150 og 250
-fra år til år. Askim (2015) kategoriserer Forskningsrådet
-som et ekstremtilfelle når det gjelder antall føringer fra
-departementene.
-
-Kulturdepartementet, Nærings- og fiskeridepartementet
-og Olje- og energidepartementet står for ca. 75 pst. av
-bevilgningene til Forskningsrådet, og tar et større ansvar
-for sektorens forskningsbehov enn øvrige departementer
-(med unntak av Helse- og omsorgsdepartementet som
-kanaliserer det meste av midlene gjennom helsefore­
-takene).
-
-[Side 89]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Mrd NOK 2013
-
-Forskningsfinansiering
-6
-5,5
-5
-4,5
-4
-3,5
-3
-2,5
-2
-1,5
-1
-0,5
-0
-
-6
-5,5
-5
-4,5
-4
-3,5
-3
-2,5
-2
-1,5
-1
-0,5
-0
-Norge
-
-Danmark
-
-Private fond
-Strategiske programmer og innovasjonsprogrammer
-Sentre for eksellens
-Frie midler
-
-Figur 5.6 Forskningsfinansiering i Norge og
-Danmark gjennom nasjonale konkurransearenaer
-(offentlige forskningsråd og private fond) etter
-virkemiddeltype. Mrd. norske kroner 2013
-Kilde: Produktivitetskommisjonen, basert på statistikk fra Sty­
-relsen for forskning og innovasjon, Danmarks Statistik, Forsk­
-ningsrådet og NIFU.
-
-finansiering og innovasjonsprogrammer, og få pri­
-vate alternativer til statlig finansiering.
-Den politiske overstyringen begrenser Forsk­
-ningsrådets handlingsrom til å kanalisere midlene
-til den kvalitativt beste forskningen.10 Evaluering
-av Forskningsrådets programmer er en mulig
-kilde til informasjon om hva som kjennetegner
-styringen av programmer som har fungert godt
-og mindre godt når det gjelder å fremme vitenska­
-pelig kvalitet i norsk forskning. En svakhet er at få
-programmer er evaluert – noe også evalueringen
-av Forskningsrådet har påpekt – og at evaluerin­
-gene ikke er gjennomført på en standardisert
-måte som muliggjør sammenligning av funnene i
-de ulike evalueringene. Evalueringene skal
-bedømme programmenes resultater opp mot pro­
-grammenes målsettinger. I de tilfellene målsettin10
-
-Oppsplitting av ressursene i svært mange programmer er i
-tillegg administrativt krevende, og bidrar til at det er langt
-flere bevilgende organer og administrativt ansatte i det nor­
-ske rådssystemet sammenlignet med det danske.
-Forskningsrådets sekretariat utgjør ca 450 årsverk. De dan­
-ske rådene (Grundforskningsfonden, Det Frie Forsknings­
-rådet, Innovasjonsrådet og Det rådgivende rådet DFIR) har
-sekretariater på til sammen rundt 100 årsverk. Danmark
-har i tillegg et direktorat (som dels huser disse sekretaria­
-tene), så det er vanskelig å sammenligne. Forskningsrådet
-har 60-70 bevilgende organer mot 7 i det danske offentlige
-systemet.
-
-89
-
-Kapittel 5
-
-gene er tallrike og vage, blir evalueringene tilsva­
-rende utydelige. Flere av evalueringene omtaler i
-liten grad den vitenskapelige kvaliteten i forsknin­
-gen som er kommet ut av programmene.
-Av faktorer som hindrer programmene i å nå
-sine mål, spesielt om høy vitenskapelig kvalitet,
-nevnes: manglende vilje fra departementene til å
-legge sin finansiering i felles satsinger; detaljert
-sektorstyring i form av sterke og skiftende førin­
-ger fra departementene; detaljerte tematiske
-føringer fra fagmiljøene som deltar i utarbeidelsen
-av programplanene; føringer om samarbeid med
-internasjonale miljøer; utilstrekkelig fagkompe­
-tanse i programstyrer og fagpaneler; og små
-bevilgninger. Faktorer som ifølge evalueringene
-har fremmet den vitenskapelige kvaliteten er
-klare forskningspolitiske visjoner for program­
-mene kombinert med langsiktighet. Fri prosjekt­
-støtte, dvs. uten tematiske eller andre føringer
-utover vitenskapelig kvalitet, vurderes som vellyk­
-ket mht. oppnådd vitenskapelig kvalitet, men reali­
-sering av gode prosjekter begrenses av de økono­
-miske rammene.
-En illustrasjon av kostnaden som følger av
-politisk overstyring er antallet fremragende pro­
-sjekter som ikke får støtte fra Forskningsrådet,
-men som kunne fått støtte dersom midler ble flyt­
-tet fra innvilgede prosjekter med lavere anslått
-kvalitet. I løpet av 2013 og 2014 fikk søknader om
-til sammen 215 mill. kroner avslag på tross av at
-de ble vurdert som fremragende av internasjonale
-eksperter (tabell 5.2). Samtidig ble det innvilget
-over 700 mill. kroner til prosjekter av mer middels
-kvalitet, og da hovedsakelig i de handlingsrettede
-programmene, som er gjenstand for mest politisk
-styring.
-Tabellen må ses på som en illustrasjon av et
-poeng, heller enn et fasitsvar i kroner og øre. Til
-det er det for mye uklarheter med hensyn til om
-karaktersettingen er sammenlignbar mellom de
-ulike programtypene. For eksempel er det rimelig
-å anta at karaktersettingen er mindre ambisiøs
-innenfor fag der kvaliteten gjennomgående er
-lavere (såkalt «gaussing»). Det kan også fore­
-komme strategiske tilpasninger i valg av fag­
-eksperter, eller at fagekspertene selv ser seg tjent
-med å inflatere karakterene, men dette er ikke
-dokumentert.
-Som en konsekvens av at mange gode prosjek­
-ter gis avslag har myndighetene trappet opp finan­
-sieringen av fri prosjektstøtte. Et mer kostnadsef­
-fektivt alternativ for å oppnå det samme kunne
-være å gi Forskningsrådet bredere fullmakter til å
-flytte ressurser mellom programmer.
-
-[Side 90]
-
-90
-
-Kapittel 5
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Tabell 5.2 Søknader om forskerprosjekter etter programtype og utfall, alle utlysninger fra Forsknings­
-rådet i 2013 og 2014. Mill. kroner
-
-Karakter 7
-Karakter 6
-Under karakter 6
-
-Fri
-prosjektstøtte
-
-Handlings­
-rettede
-programmer
-
-Store
-programmer
-
-Brukerstyrte
-innovasjons­
-programmer
-
-Alle
-forsker­
-prosjekter
-
-Innvilget
-
-503
-
-346
-
-262
-
-0
-
-1111
-
-Avslått
-
-196
-
-10
-
-9
-
-0
-
-215
-
-Innvilget
-
-486
-
-967
-
-793
-
-436
-
-2682
-
-Avslått
-
-2231
-
-887
-
-800
-
-117
-
-4034
-
-Innvilget
-
-0
-
-548
-
-30
-
-140
-
-718
-
-Kilde: Produktivitetskommisjonen basert på beregninger fra Forskningsrådet.
-
-Etter at svak koordinering av forskningspolitik­
-ken har vært kritisert i eksterne evalueringer og av
-Riksrevisjonen, har regjeringen iverksatt tre tiltak:
-– Langtidsplan for forskning: Denne angir en
-opptrapping av forskningsressurser og priori­
-tering av tema og teknologier for en fireårspe­
-riode. Langtidsplanen har virket i to år, og har
-ført til et positivt skift for de fleste opptrap­
-pingsmålene. Når det gjelder de tematiske og
-teknologiske prioriteringene, er disse ikke
-konkretisert på et nivå som gjør det enkelt å
-måle regjeringens faktiske prioritering av disse
-fremfor andre temaer og teknologier.
-– Årlig toppmøte om forskning ledet av statsmi­
-nisteren, som har som formål å få innspill til
-forskningspolitikken fra akademia og det
-øvrige samfunns- og næringsliv.
-– Forbedring av mål- og resultatstyringen av
-Forskningsrådet: En prosess har pågått i flere
-år. Framdriften hemmes av at departementene
-ikke har en felles forståelse av hvor grensen
-går mellom god og for detaljert styring, og har
-ulikt syn på hva bedre styring av Forsknings­
-rådet betyr (Difi 2015).
-Autonomi og konkurranse i UH-sektor
-I en analyse av universiteter i Europa og USA, fin­
-ner Aghion m.fl. (2010) at det er en sammenheng
-mellom autonomi og konkurranse på den ene
-siden, og universitetenes kvalitet og produktivitet
-på den andre. Konkurranse i seg selv har liten
-betydning hvis universitetet ikke har handlings­
-rom til å respondere på konkurransen. Selvstyre
-uten konkurranse medfører en fare for målfor­
-skyvning vekk fra samfunnets interesser. Kombi­
-nasjonen autonomi og konkurranse antas å være
-overlegen direkte styring, fordi myndighetene har
-lite informasjon om hvordan undervisning og
-forskning ved et universitet bør drives.
-
-Norske universiteter har mye autonomi når
-det gjelder dimensjonering (som f.eks. studenttall), fagtilbud og faglig innhold, men lite auto­
-nomi på sentrale områder som personalforvalt­
-ning og økonomi (se figur 5.7). Dette henger
-sammen med at universitetene i Norge er statlige
-forvaltningsorganer11, og er underlagt regulerin­
-ger som tjenestemannslov, forvaltningslov og forbud mot låneopptak. Reguleringene begrenser
-universitetenes muligheter til å etablere attraktive
-karriereveier og til å foreta investeringer. De fører
-også til tilpasninger der institusjonene skiller ut
-aktivitet i egne virksomheter for å unngå regule­
-ringen (slik som randsoneinstitutter).
-To utvalg (Mjøs-utvalget og Ryssdal-utvalget)
-har tidligere utredet universitetenes tilknytnings­
-form, og i begge tilfeller konkluderte flertallet
-med at universitetene bør fristilles. Anbefalingen
-er ikke fulgt opp av myndighetene. Fristilling av
-universiteter har vært en internasjonal trend
-siden 1980-tallet. Norge er et av få land der univer­
-sitetene fortsatt er forvaltningsorganer direkte
-underlagt departementet. Argumentene mot fris­
-tilling som kom fram i høringsrundene, er hoved­
-sakelig at fristilling vil svekke arbeidstakernes ret­
-tigheter og det overordnete politiske og nasjonale
-ansvaret for høyere utdanning, at sektoren blir
-mer avhengig av markedet, og at ledelsen ved
-institusjonene ikke er i stand til å håndtere et så
-stort ansvar.
-Hard konkurranse om eksterne forsknings­
-midler bidrar til å utløse og forsterke en kvalitets­
-kultur ved institusjonene. Norske universiteter
-henter inn lite inntekter i konkurranse med andre,
-både nasjonalt gjennom Forskningsrådet og inter­
-11
-
-Statlige forvaltningsorganer med særskilte fullmakter til å
-disponere eksterne inntekter fullt ut til virksomhetens for­
-mål, samt til å få overført resultatet av årets drift til påføl­
-gende budsjettår (nettobudsjetterte virksomheter).
-
-[Side 91]
-
-91
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Autonomi
-
-Universitetsautonomi
-Faglig
-
-Organisering
-
-Personal
-
-Økonomi
-
-•Studenttall
-
-•Tilsetting,
-
-•Rekruttering
-
-•Forutsigbarhet
-
-•Opptakskrav
-
-oppsigelse og vilkår
-
-•Lønn
-
-•Overskudd
-
-•Opprette og
-
-for rektor,
-
-•Oppsigelser
-
-•Låneopptak
-
-nedlegge studietilbud
-
-•Styresammensetning
-
-•Forfremmelser
-
-•Eie bygg
-
-•Innhold
-•Undervisningsspråk
-
-•Fakultets- og
-instituttstruktur,
-
-•Kvalitetssikring
-
-•Etablering av egne
-
-•Sette
-studieavgifter
-
-selskaper
-
-Norge (2)
-Storbrittania (3)
-Finland (5)
-Sveits (9)
-Sverige (14)
-Danmark (18)
-Nederland (23)
-.
-.
-.
-Hellas (27)
-Frankrike (28)
-
-Storbrittania (1)
-Danmark (2)
-Finland (3)
-Norge (8)
-Nederland (12)
-Sverige (19)
-Sveits (19)
-.
-.
-.
-Tyrkia (27)
-Luxembourg (28)
-
-Storbritannia (2)
-Sverige (3)
-Sveits (3)
-Finland (6)
-Danmark (9)
-Norge (13)
-Nederland (16)
-.
-.
-.
-.
-Hellas (28)
-
-Storbritannia(3)
-Nederland (5)
-Danmark (10)
-Sveits (12)
-Finland (15)
-Sverige (15)
-Norge (20)
-.
-.
-.
-Hellas (26)
-Kypros (28)
-
-Figur 5.7 Universitetsautonomi i Norge og utvalgte europeiske land.
-Landene er rangert fra høy til lav autonomi (plassering i parentes)
-Kilde: Eastermann m.fl. (2011).
-
-nasjonalt gjennom EU og andre fond. Dette er for­
-søkt fremstilt i figur 5.8, som også tar hensyn til at
-ressursnivået i høyere utdanning varierer mellom
-landene. Nasjonal statistikk viser at det bare er
-NTNU og NMBU som er i nærheten av å nå opp
-mot de andre landene når det gjelder andelen inn­
-tekter som hentes fra konkurransearenaer for
-forskning.
-En årsak kan være en relativt sjenerøs basisfi­
-nansiering som reduserer nødvendigheten av
-eksterne midler, selv om den ikke er mer generøs
-enn i Danmark og Sveits, som henter inn mer fra
-konkurransearenaen. En annen årsak kan være at
-en stor andel av Forskningsrådets midler er bun­
-det opp i tematiske satsinger som ekskluderer
-mye av den nysgjerrighetsdrevne forskningen ved
-universitetene. Figur 5.9 viser at instituttsektoren
-henter ut større bevilgninger fra Forskningsrådet
-enn UH-sektoren, med unntak av Fri prosjekt­
-støtte.12 Norge har heller ikke samme nivå på pri­
-vate forskningsfond som en del andre land. I Danmark bidrar private fond med store beløp til å
-12
-
-Når det gjelder de største fagfeltene, er støtte fra
-Forskningsrådet til samfunnsvitenskapelig og teknologisk
-forskning omtrent likt fordelt mellom instituttsektoren og
-UH. UH henter ut noe mer enn instituttsektor innenfor
-matematisk-naturvitenskapelige fag.
-
-finansiere grunnforskning ved universitetene (jfr.
-Figur 5.6 ovenfor).
-Figur 5.8 viser at finske og svenske universite­
-ter er i en særstilling når det gjelder å hente inn
-ressurser fra konkurransearenaene. Benner og
-Öquist advarer mot å la utviklingen gå så langt, og
-viser til at svenske og finske universiteter hvor
-forskningsprosjektene (og ikke forskningsgrup­
-pene) er blitt den organiserende enheten i
-forskningen ved universitetene, og hvor universi­
-tetene er redusert til «forskningshoteller» uten
-lederskap og kvalitetskontroll. I landene som skå­
-rer høyest på forskningskvalitet utgjør konkur­
-ranseinntektene om lag 20 pst. av ressursene i
-UH-sektoren, sammenlignet med 7 pst. i Norge og
-rundt 30 pst. i Sverige og Finland. Figuren illustre­
-rer også at studieavgifter utgjør en langt større del
-av UH-sektorens inntekter i Storbritannia enn i de
-øvrige landene i Europa.
-Konkurranse om UH-sektorens største inntekt­
-skilde – statstilskuddet – brukes i økende grad
-som et virkemiddel for å fremme vitenskapelig
-kvalitet i forskningen. I Norge utgjør den resultat­
-baserte omfordelingen (forskningsinsentivene)
-knappe fem pst. av UH-sektorens samlede statstil­
-skudd, mens utdanningsinsentivene utgjør hele 24
-pst. Den resultatbaserte omfordelingen er også i
-
-[Side 92]
-
-92
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-USD PPP per student
-
-Inntektskilder for UH-sektoren
-25 000
-
-25 000
-
-20 000
-
-20 000
-
-15 000
-
-15 000
-
-10000
-
-10000
-
-5 000
-
-5 000
-0
-
-0
-Sveits
-
-Danmark
-
-Statstilskudd
-
-Sverige
-
-Norge
-
-Konkurransearena forskning
-
-Finland
-
-Nederland
-
-Storbritannia
-
-Studieavgifter, oppdrag og andre inntekter
-
-Figur 5.8 Inntektskilder for UH-sektoren i utvalgte land, målt i kjøpekraftjusterte USD per student 2011
-Kilde: Beregnet av Produktivitetskommisjonen, basert på statistikk over ressursnivå fra OECD Education at a Glance (2014) og inn­
-tektskilder fra Aghion m.fl. (2010) for andre land enn Norge, og Tilstandsrapporten 2014 for Norge. Aghion m.fl. er basert på spør­
-reskjemadata som kan ha en del feilkilder sammenlignet med de norske administrative dataene. For eksempel har ikke finske uni­
-versiteter rapportert tall for oppdragsinntekter.
-
-liten grad basert på kvalitet i forskningen. Det skil­
-les mellom to kvalitetsnivåer på vitenskapelige
-publikasjoner, men dagens utforming av systemet
-stimulerer og belønner kvantitet og lav kvalitet.
-Produktivitetskommisjonen var i sin første rapport
-kritisk til det norske finansieringssystemets premi­
-ering av kvantitet fremfor kvalitet, og mente dette
-systemet setter vitenskapelig kvalitet under press.
-Den konkurranseutsatte delen av det norske
-finansieringssystemet er rent formelbasert, mens
-
-land som Storbritannia har et større innslag av
-skjønn i form av fagfellevurdering av institusjone­
-nes resultater. Mens formelbaserte systemer
-innebærer en høy risiko for målforskyvning for å
-skåre høyt på indikatorene som premieres, ankla­
-ges mer skjønnsbaserte systemer for å fremme
-nepotisme.
-Delvis basert på anbefalingene fra en ekspert­
-gruppe (Hægelandgruppen) har myndighetene
-nylig vedtatt å endre finansieringssystemet for
-
-Programmidler fra Forskningsrådet
-1 600
-
-1 600
-
-1 400
-
-1 400
-
-1 200
-
-1 200
-
-1 000
-
-1 000
-
-800
-
-800
-
-FRIPRO
-Store programmer
-Handlingsrettede prog.
-600
-
-600
-
-400
-
-400
-
-200
-
-200
-
-0
-
-Brukerstyrte
-innovasjonsprog.
-
-0
-Næringslivet
-
-Instituttsektoren
-
-Universitetsog høyskolesektoren
-
-Figur 5.9 Fordeling av programmidler fra Forskningsrådet etter programtype og sektor
-Kilde: Forskningsrådet i tall 2014.
-
-[Side 93]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-universiteter og høyskoler. Det legges i hovedsak
-opp til en justering av det eksisterende systemet,
-men to nye resultatkomponenter innføres:
-– Institusjonene premieres for kandidatproduk­
-sjon (i tillegg til studiepoeng), for å stimulere til
-økt gjennomføring (Produktivitetskommisjo­
-nen advarte mot dette i sin første rapport).
-– Oppdrags- og bidragsinntekter blir en ny resul­
-tatindikator som omfordeler ressurser mellom
-institusjonen, for å stimulere til økt samarbeid
-med bl.a. næringslivet.
-Myndighetene vil også igangsette arbeid med
-«flerårige utviklingsavtaler» mellom Kunnskaps­
-departementet og den enkelte UH-institusjon. Det
-er uklart om slike avtaler skal knyttes til finansier­
-ingssystemet, i form av omfordeling av dagens
-basisfinansiering, slik Hægeland-gruppen foreslo.
-Myndighetene har valgt å ikke følge opp
-Hægelandgruppens forslag om kvalitetsfrem­
-mende bonus for stipender fra Det europeiske
-forskningsrådet (ERC). I stedet vil myndighetene
-utrede innføring av siteringer av vitenskapelig
-publikasjoner som resultatkomponent i finansier­
-ingssystemet, for å fremme vitenskapelig kvalitet.
-Ledelse i UH-sektor
-Ut fra det relativt høye nivået på basisfinansierin­
-gen, burde den norske UH-sektoren kunne hevde
-seg bedre internasjonalt. En av Benner og Öquists
-hovedforklaringer på manglende gjennombrudds­
-forskning i Norge er at ressursene i for liten grad
-brukes aktivt for å fremme kvalitet. Universite­
-tene mangler akademisk lederskap og dermed
-kultur for akademisk eksellens. Sjenerøs basisfi­
-nansiering oppfattes som bundet opp, og fordeles
-på mange, altfor små forskningsmiljøer uten kraft
-og ambisjoner. Det tas for lett på rekruttering, og
-kun unntaksvis har universitetene ambisjoner om
-å rekruttere blant de beste internasjonalt. Det er
-for lett å bli professor, mangel på finansiering og
-karriereløp for lovende forskere, og lav mobilitet.
-Fagerberg-utvalget var bekymret over at
-mange forskere produserer svært lite eller ingen­
-ting, og at dyktige forskere mange steder mangler
-driftsmidler. Utvalget pekte på ledelsesansvaret,
-bl.a. for systematisk rekruttering av produktive
-medarbeidere og tilleggelegging for velfunge­
-rende forskningsgrupper.
-For svak ledelse – personalmessig og strate­
-gisk – er også gjennomgangstema i fagevaluerin­
-gene av norsk forskning. Evalueringen av teknolo­
-giforskningen fra 2015 peker på at det finnes
-svake enkeltgrupper innenfor alle felt, på grunn
-
-93
-Kapittel 5
-
-av mangel på ledelse og/eller lite fordelaktig
-atmosfære for å drive forskning på internasjonalt
-nivå. Evalueringen peker også på at rekruttering
-har vært og fortsetter å være den viktigste flaske­
-halsen.
-Evalueringen av medisinsk forskning viser til
-at forbedringene som er oppnådd de siste 10
-årene antakelig skyldes at det er etablert større
-forskningsgrupper med bedre ledelse. Mange
-flaskehalser består imidlertid. Panelet som evalu­
-erte mikrobiologisk forskning karakteriserer den
-norske basisfinansieringen som relativt høy, men
-veldig lite fleksibel sammenlignet med andre land.
-Dette er spesielt knyttet til at det er tilnærmet
-umulig å flytte på eller si opp ansatte, eller legge
-ned forskningsaktivitet som ikke holder mål. Kon­
-sekvensen er at det blir vanskelig å bygge opp kri­
-tisk masse innenfor nye forskningsfelt med stort
-potensial. Panelet kobler denne mangelen på flek­
-sibilitet direkte til Norges lave skår på målinger av
-vitenskapelig kvalitet: «All countries have oddities
-in their research funding schemes, but Norway
-seems to have far too many constraints, which are
-unreasonable and limit performance».
-Danmark, Nederland og særlig Sveits nevnes
-av Benner og Öquist som land med god ledelse av
-UH-institusjonene, mens ledelsen av de norske
-institusjonene er svak. Årsakene til mangel på
-ledelse og strategisk bruk av ressursene i norsk
-forskning ligger i forhold som dels er påført uten­
-fra og dels er selvpåførte. Begrensningene utenfra
-inkluderer forhold nevnt ovenfor, bl.a. restriksjo­
-nene som følger av at UH-sektoren er statlige for­
-valtningsorganer direkte underlagt departemen­
-tet (tjenestemannslov, forbud mot låneopptak
-mv.). Det generelt høye ansattvernet i Norge spil­
-ler også inn.
-Den særnorske opprykksordningen hjemlet i
-universitets- og høyskoleloven har bidratt til lav
-mobilitet og svekket institusjonenes muligheter til
-å holde en høy faglig standard. Institusjonene har
-måttet gi opprykk til egne ansatte som er blitt til­
-kjent kompetanse ved søknad på utlyst stilling ved
-andre institusjoner. Dette har ført til mange fiktive
-søknader på stillinger ved institusjoner som setter
-lave krav. En forskriftsendring fra 2015 gjør det
-mulig for institusjonene å sette en stopper for
-denne praksisen. Institusjonene tillates nå sette
-høyere kompetansekrav for ulike stillingstyper
-enn de nasjonale minstekravene, og institusjonen
-trenger ikke godkjenne opprykksvurderinger
-gjort ved andre institusjoner. Det gjenstår å se om
-institusjonene vil benytte seg av denne mulighe­
-ten.
-
-[Side 94]
-
-94
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Finansieringen bidrar til å redusere rommet
-for ledelse gjennom høy grad av tematisk binding
-av midlene fra Forskningsrådet, og ved at friske
-midler gjerne kommer med aktivitetskrav i form
-av øremerkede rekrutteringsstillinger eller studie­
-plasser. Alle slike eksternt påførte satsinger trek­
-ker med seg midler fra basisbevilgningen, fordi
-insentivene videreføres nedover på fakultets- og
-instituttnivå (se Langfelt m.fl. (2014) for en ana­
-lyse av myndighetenes satsing på matematikk,
-naturvitenskap og teknologi).
-Av selvpålagte forhold kan nevnes at forestil­
-lingen om at 50 pst. av vitenskapelig ansattes
-arbeidstid skal gå til forskning står sterkt, og av
-mange oppfattes som en rettighet knyttet til prin­
-sippet om akademisk frihet. Det ser også ut å
-være tradisjoner knyttet til at alle ansatte skal ha
-like vilkår. At mange institusjoner velger å opprett­
-holde ordningen med valgt ledelse, kan også
-bidra til mindre endringsvilje og lavere ledelses­
-kompetanse, for eksempel når det gjelder perso­
-nalforvaltning. Et forhold som gjelder alle offent­
-lige virksomheter er at kostnaden knyttet til oppsi­
-gelser ofte anses som for høy, slik at ressurser
-bindes opp i uproduktiv arbeidskraft.
-
-Mange institutter har opprinnelig mottatt
-grunnbevilgning fra ulike departementer for å
-utføre forskning og annet arbeid innenfor departe­
-mentets sektor. Dette gjelder institutter som i sin
-tid ble opprettet av departementene, men også
-institutter opprettet av UH-sektoren og andre.
-Forskningsrådet har i økende grad fått ansvar for
-å fordele grunnbevilgningene basert på et sett
-indikatorer som både tar hensyn til vitenskapelig
-kvalitet og samfunnsnytte. Et sentralt formål med
-dette har vært å gi instituttene insentiver til å for­
-bedre kvalitet og relevans. Evalueringen av
-Forskningsrådet advarte mot et slikt rent formel­
-basert system, fordi det erfaringsmessig har uin­
-tenderte konsekvenser.
-I praksis har omleggingen ført til relativt lite
-omfordeling av midler – kun 60 av 900 mill. basiskroner i 2011 (Damvad 2012) – fordi departemen­
-tene som har ansvar for bevilgningene på de ulike
-fordelingsarenaene bestemmer hvor stor andel
-som skal omfordeles, og velger å sette denne lavt.
-Forskningsrådet har fastsatt kriterier for å komme
-inn under ordningen for basisbevilgning, men har
-ikke mandat til å fjerne institutter fra ordningen.
-Dette avgjøres av departementene. Instituttsekto­
-ren er nærmere omtalt i kapittel 5.3.4.
-
-Instituttsektor og vitenskapelig kvalitet
-Norge har en stor instituttsektor sammenlignet
-med andre land.13 Dette må ses i sammenheng
-med at offentlig finansiering av forskning i Norge
-i større grad kanaliseres til anvendt forskning, og
-at næringslivet i større grad kjøper FoU enn å
-utføre det selv, enn hva som er tilfelle i øvrige nor­
-diske land og f. eks. i Nederland. Norge har såle­
-des et relativt stort anvendt FoU-marked, som har
-skapt rom for en stor instituttsektor (Solberg m.fl.
-2012).
-Instituttsektoren er svært konkurranseutsatt,
-og de fleste har relativt små grunnbevilgninger
-sammenlignet med UH-sektoren. Instituttsekto­
-ren lykkes relativt godt med å hente inn støtte fra
-Forskningsrådet og EU, men mange institutter er
-avhengig av kortsiktige oppdrag og konsulent­
-virksomhet som gir lite rom for å produsere
-forskning på høyt internasjonalt nivå. Med få unn­
-tak er derfor den vitenskapelige produksjonen i
-form av fagfellevurderte artikler lavere i insti­
-tuttsektoren enn i UH-sektoren. Siteringsdata
-tyder på at de artiklene instituttsektoren produse­
-rer har like høy vitenskapelig kvalitet som arti­
-klene fra UH-sektoren.
-13
-
-For en definisjon av instituttsektoren, se Indikatorrappor­
-ten 2014 kapittel 2.3.
-
-5.2.4
-Høytpresterende forskningsnasjoner
-Ifølge Benner (2015b) karakteriseres nasjoner
-som skårer høyt på internasjonale målinger av
-forskningskvalitet, som Sveits, Nederland og Danmark, av at de har en forholdsvis bred vitenskape­
-lig elite, at de har universiteter med stort vitenska­
-pelig gjennomslag innenfor omtrent alle fagfelt, og
-at de har utviklet mekanismer for å sikre at den
-vitenskapelig produksjonen ligger over – eller høyt
-over – verdensgjennomsnittet.
-I sin gjennomgang av det svenske forsknings­
-systemet identifiserte Öquist og Benner (2012) en
-rekke kjennetegn ved ledende forskningsnasjo­
-ner, som Danmark, Sveits og Nederland til for­
-skjell fra Sverige og Finland med gjennomgående
-lavere forskningskvalitet.
-Öquist og Benner hevder at politikken i de
-ledende landene vektlegger undervisning og
-forskning i UH-sektor foran samspill med sam­
-funn og næringsliv. I Finland og Sverige har myn­
-dighetene gått langt i vektlegging av samspill,
-samfunnsnytte og innovasjon.
-I de ledende landene er institusjonene sikret
-høy basisfinansiering. Svenske og finske universi­
-teter er mer avhengige av ekstern finansiering.
-I de ledende landene er institusjonene selv i
-stand til å styre ressursene mot høy kvalitet. Uni­
-
-[Side 95]
-
-95
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-versitetene bruker egne kvalitetskontroller som
-grunnlag for fordeling av forskningsressurser
-mellom fakultetene.
-Universitetsledelsen i de ledende landene priori­
-terer rekruttering for å heve kvalitet i forskning og
-undervisning. Det er utviklet attraktive karriereveier.
-Basert på fremstillingen foran er det rimelig å
-si at Norge skiller seg fra de ledende landene ved
-at forskningspolitikken i mindre grad vektlegger
-vitenskapelig kvalitet, og har til felles med Sverige
-og Finland at samfunnsnytte gjennomgående
-verdsettes høyere. Norge skiller seg også fra de
-ledende landene når det gjelder ledelse og karrie­
-reveier. Det Norge har felles med de ledende lan­
-dene er hovedsakelig høy basisfinansiering (målt
-per student), selv om denne er betydelig høyere i
-Sveits og også noe høyere i Danmark enn i Norge.
-Kommisjonen har sett på styringen av
-forskningsråd og universiteter i Nederland, Sveits,
-Danmark og Storbritannia. Norge er i en særstil­
-ling ved at ett forskningsråd skal koordinere de
-forskningspolitiske målsettingene for mange
-departementer. I Nederland, Sverige og Finland
-er den tradisjonelle strukturen beholdt, der
-næringsdepartementet har ansvar for innovasjons­
-rådet, og forskningsdepartementet har ansvar for
-forskningsråd (evt. et landbruksdepartement har
-ansvar for landbruksforskningsråd mv.). I Storbri­
-tannia, Sveits og Danmark har man valgt å slå
-sammen departementene for å koordinere politik­
-ken, slik at ett departement har ansvar for viten­
-skap og innovasjon, men likevel er arbeidsdeling
-mellom de bevilgende rådene beholdt.
-Norge er i en særstilling ved at både bevil­
-gende og rådgivende myndighet er samlet i
-Forskningsrådet. Alle de øvrige landene har egne
-organer med ansvar for å gi myndighetene, enten
-det ansvarlige departement eller regjeringen, råd
-om forskningspolitikken. I noen land har enkelte
-forskningsråd også denne oppgaven, men da ikke
-alene. Erfaringene med slike råd er blandet. Figur
-5.10 illustrerer organiseringen av forskningsråds­
-funksjonen i de ulike landene.
-Norge skiller seg også fra de ledende landene i
-styringen av universitetene, både når det gjelder til­
-knytningsform til staten og ledelse. Ingen av de
-ledende landene ser ut til å styre universitetene
-direkte fra departementet på den måten Norge gjør.
-
-5.2.5
-
-Kommisjonens vurderinger og
-anbefalinger
-
-Et utdannings- og forskningssystem som ikke holder
-tritt med den internasjonale kunnskapsfronten, vil
-heller ikke kunne bidra tilstrekkelig til næringslivets
-
-Kapittel 5
-
-Forskningspolitisk organisering
-Norge
-Dep
-
-Dep
-
-Dep
-
-Bevilgende og
-rådgivende
-forskningsråd
-
-Nederland, Sverige, Finland
-Dep
-
-Dep
-
-Forskningspolitisk
-rådgiver
-
-Forskningspolitisk
-rådgiver
-
-Bevilgende
-forskningsråd
-
-Bevilgende
-forskningsråd
-
-Storbritannia, Danmark, Sveits
-Dep
-
-Forskningspolitisk
-rådgiver
-
-Bevilgende
-forskningsråd
-
-Bevilgende
-forskningsråd
-
-Bevilgende
-forskningsråd
-
-Figur 5.10 Forskningspolitisk organisering
-i utvalgte land
-innovasjons- og adopsjonsevne. Kommisjonen viser
-til sin første rapport for vurderinger og anbefalinger
-med sikte på å heve kvaliteten i utdanningssystemet.
-I dette kapitlet har kommisjonen sett spesielt på
-grunnforskning og vitenskapelig kvalitet, som har
-stor betydning for landets kunnskapsbeholdning og
-dermed evne til å adoptere den globale teknolo­
-gifronten og bidra til å flytte fronten gjennom inno­
-vasjon.
-Norsk forskning ligger på et middels godt nivå
-internasjonalt. Både omfang og kvalitet har økt de
-siste tiårene, bl.a. som følge av økte ressurser, økt
-autonomi for institusjonene, og at Norges Forsk­
-ningsråd har satset sterkere på kvalitetsfremmende
-virkemidler som FRIPRO og Sentre for fremragende
+1.  Forskningsinstitutter. Mill. kroner, 2014
+
+|                                    |               |                 |                 |                 |                      |        |
+|------------------------------------|---------------|-----------------|-----------------|-----------------|----------------------|--------|
+|                                    | Driftsinntekt | Bidrags-inntekt | Oppdragsinntekt | Basisbevilgning | Forvaltningsoppgaver | Totalt |
+|                                    |               |                 |                 |                 |                      |        |
+| Samfunnsvitenskapelige institutter | 1 096         | 49 %            | 51 %            | 170             | 30                   | 1 296  |
+| Miljøinstitutter                   | 990           | 42 %            | 58 %            | 170             | 43                   | 1 203  |
+| Primærnæringsinstitutter           | 1 141         | 51 %            | 49 %            | 265             | 356                  | 1 761  |
+| Teknisk-industrielle institutter   | 4 200         | 22 %            | 78 %            | 320             | 44                   | 4 564  |
+| Sum                                | 7 427         | 33 %            | 64 %            | 925             | 473                  | 8 824  |
+|                                    |               |                 |                 |                 |                      |        |
+
+Nifu.
+
+Resten av FoU-aktiviteten i instituttsektoren fant sted ved forskningsinstitutter som mottar basisfinansiering direkte fra departement, i hovedsak Havforskningsinstituttet og Forsvarets forskningsinstitutt, og ved andre FoU-utførende institusjoner.
+
+Tabell 5.4 inneholder en oversikt over disse og oppsplitting av deres inntekter i 2014. Andre institusjoner med FoU inkluderer statlige etater, helseforetak uten universitetssykehusfunksjoner og museer. Ved disse institusjonene vil FoU som regel ikke være hovedformålet ved virksomheten.
+
+1.  Andre forskningsinstitutter. Mill. kroner, 2014
+
+|                             |         |                 |                      |                  |                                |
+|-----------------------------|---------|-----------------|----------------------|------------------|--------------------------------|
+|                             | Totalt  | Basisbevilgning | Forvaltningsoppgaver | Bidragsinntekter | Øvrig oppdragsinntekt og annet |
+|                             |         |                 |                      |                  |                                |
+| SIFO                        | 39,9    | 20,2            | 6,4                  | 10,8             | 2,6                            |
+| SIRUS                       | 49,9    | 48,7            | \-                   | 0,3              | 0,9                            |
+| STAMI                       | 132,2   | 111,6           | \-                   | 14,1             | 6,5                            |
+| Uni Research Helse          | 93,1    | \-              | 58                   | 14,3             | 20,8                           |
+| Uni Research Miljø og Klima | 109,8   | \-              | \-                   | 58,8             | 51,0                           |
+| Havforsknings-instituttet   | 1 110,9 | \-              | 593,9                | 223,1            | 294,0                          |
+| NIFES                       | 156,5   | \-              | 89,6                 | 65,5             | 1,4                            |
+| FFI                         | 858,9   | 198,1           | \-                   | 20,3             | 640,5                          |
+| Uni Research                | 86,5    | \-              | \-                   | 30,2             | 56,3                           |
+| Samlet                      | 2 637,8 | 378,5           | 747,9                | 437,3            | 1 074,1                        |
+| *Memo* ordinære institutter | 8 824,2 | 924,5           | 472,7                | 2 441,2          | 4 985,7                        |
+|                             |         |                 |                      |                  |                                |
+
+Nifu.
+
+*Hvorfor støtter det offentlige instituttsektoren?*
+
+At det offentlige har en rolle å spille innenfor forskning, er generelt akseptert, se omtalen foran i kapitlet. Hovedbegrunnelsen er at når en investering i forskning er nedlagt, kan funn og resultater anvendes eller videreutvikles av andre uten at de samme grunnlagsinvesteringene må legges ned en gang til. Dette skiller forskning fra andre investeringer, der for eksempel bare foretaket som kjøper en maskin vil ha adgang til den. Forskning som skjer i et institutt vil ha et større potensial for gjenbruk og videreutvikling, forutsatt at instituttet har mange kunder og kan utføre faglig sterkt arbeid. Forskningsinstituttene kan dermed ha en spesiell formidlingsrolle mot sine kunder i forskningssystemet.
+
+Et særlig forhold knyttet til forskningsinstitutter er eksistensen av stordriftsfordeler. Den typiske enhetsinvesteringen kan være stor og større enn behovet i de fleste foretak, og vil ofte ikke ha annen anvendelse. Et laboratorium, en skipstank eller et kjernefysisk testanlegg vil være eksempler på dette. Når tilbudet først eksisterer, kan flere brukere hver kjøpe en andel som står i henhold til de behov de har. Samtidig vil grensekostnaden ved bruk når den først er anskaffet være lav, slik at det er vanskelig å dekke samlede kostnader. Det samme vil gjelde der investeringen er i kunnskap istedenfor fysisk kapitalutstyr. Dette er særlig relevant i forskning, der spesifikk kunnskap kan ta lang tid å bygge opp.
+
+At resultater og metoder fra forskning finner anvendelse eller videreutvikles på nye områder, omtales gjerne som opsjonsverdien av forskningskapasitet («lokal kapasitet»). I gjennomgangen av de nukleære forskningsreaktorene i Norge, la ekspertutvalget bl.a. vekt på at slike anlegg genererer kunnskap om mulige framtidige energikilder.[^27]
+
+Myndighetene har videre en rekke spesifikke forskningsbehov, som gjerne betegnes forvaltingsforskning. Dette inkluderer behovet for at det er et miljø som kan gjennomføre den nødvendige forskningen, f.eks. er det bare myndighetene som har interesse av å overvåke fiskestammer i Atlanterhavet eller sende forskningsskip til Antarktis. Organiseringen av dette i form av institutter med tilskudd til forvaltningsforskning har få alternativer.
+
+*Virkemidler overfor instituttsektoren*
+
+Basisbevilgningen er i dag et resultat av *Retningslinjer for statlig basisfinansiering av forskningsinstitutter, *fastsatt av Kunnskapsdepartementet i juli 2014. Dette regelsettet var basert på en resultatbasert modell som ble innført fra 2009, men strammet opp og utviklet bl.a. som oppfølging av ulike evalueringer av forskningsinstituttene og av Norges forskningsråd.
+
+For å kvalifisere for inkludering under retningslinjene er det krav om at et institutt skal ha minst 20 FoU-årsverk og en gitt andel oppdragsforskning, en andel bidragsforskning og et omfang av publisering.[^28] Inkludering i systemet er altså ikke en rettighet, men skjer på grunnlag av en vurdering av resultater på disse områdene. Grunnlaget for beregning etter retningslinjene er basert på fire komponenter:
+
+- Publikasjonspoeng teller 30 pst. i finansieringsmodellen
+
+- Avlagte doktorgrader teller 5 pst. i finansieringsmodellen
+
+- Nasjonale oppdragsinntekter teller 45 pst. i finansieringsmodellen
+
+- Internasjonale inntekter teller 20 pst. i finansieringsmodellen
+
+Fra og med innføringen av retningslinjene for basisfinansiering i 2014 har det vært en årlig gjennomgang av institutter som er innenfor ordningen, for å vurdere om de fortsatt tilfredsstiller kravene for statlig basisfinansiering slik de er nedfelt i retningslinjene. Hvis et institutt over tid ikke tilfredsstiller kravene, skal Forskningsrådet og instituttet starte en prosess som inkluderer drøftelser av strukturelle endringer.[^29] Systemet kan etter revideringen i 2014 omfordele opp til hele 10 pst. av totalt basistilskudd i året.
+
+Retningslinjene for basisfinansiering har bidratt til økende dynamikk i instituttsektoren de siste årene. I 2015 ble for eksempel NIBIO opprettet ved sammenslåing av de tre instituttene i primærnæringsarenaen. Det har kommet til nye institutter i basisfinansieringssystemet, og noen av de tidligere har gått ut gjennom overflytting til UH, nedlegging eller fusjoner, jf. tabell 5.5.
+
+1.  Noen større endringer i instituttsektor de siste årene
+
+<table>
+<tbody>
+<tr class="odd">
+<td><p>2013</p></td>
+<td><p>Telemarkforskning Notodden avviklet.</p></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>2014</p></td>
+<td><p>Arbeidsforskningsinstituttet (AFI) og NOVA gikk inn i Høgskolen i Oslo og Akershus (HiOA).</p></td>
+</tr>
+<tr class="even">
+<td><p>2015</p></td>
+<td><p>Uni Research innlemmet i basisfinansieringsordningen, Bjerknessenteret ut og over til UiB.</p></td>
+</tr>
+<tr class="odd">
+<td><p>2015</p></td>
+<td><p>Norut Alta og Norut Tromsø fusjonerte i juni 2015.</p></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>2015</p></td>
+<td><p>Bioforsk, Skog og landskap og Norsk institutt for landbruksøkonomisk forskning slått sammen til et nytt statlig institutt, Norsk institutt for bioøkonomi (NIBIO).</p></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>2015</p></td>
+<td><p>Polytec inngår som datterselskap til Uni research.</p></td>
+</tr>
+<tr class="even">
+<td><p>2015</p></td>
+<td><p>Tel-tek vurderer sammenslåing med UiA.</p></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>2016</p></td>
+<td><p>NIBR og SIFO går inn i HiOA.</p>
+<p>Instituttene CMR, Nansensenteret og Ui vurderer sammenslåing.</p></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+*Vurderinger av instituttsektorens betydning for næringslivet*
+
+For næringslivet er det sentrale at det finnes tilgang til et FoU- og utredningsmarked som kan tilby de tjenester det er behov for. Næringslivet kan da forholde seg til universiteter og høyskoler, til instituttene, til det private tilbudet og til utenlandske tilbydere. Det private tilbudet består både av rene FoU- og utredningsmiljøer og av institusjoner med andre hovedformål, eksempelvis selger Statoils forskningsavdeling både laboratorie- og FoU-tjenester til andre foretak. For næringslivet representerer instituttene dermed en del av kunnskapsgrunnlaget for videreutvikling av produkter og prosesser, men tilfanget av slike leverandører er ikke begrenset av offentlig delfinansierte institutter.
+
+Når disse forskningsinstituttene opptrer i oppdragsmarkedet er det også i konkurranse, på den ene siden med universiteter og høyskoler som mottar mer støtte fra myndighetene, og på den andre siden med FoU- og utredningsaktører som ikke mottar noen slik støtte. Instituttene mener dermed at de vanskelig kan konkurrere mot UH som får stor støtte, mens vanlige aktører i markedet mener at instituttene får oppdrag på grunn av den støtten disse får. Dette fører til en konkurransesituasjon som aktørene oppfatter som vanskelig. Basisfinansieringen må ikke benyttes til å kryss-subsidiere instituttets økonomiske aktiviteter.
+
+Forskningsinstituttene er svært heterogene. For instituttene som faller inn under retningslinjene for basistilskudd, foreligger det god oversikt over komponentene som inkluderes i grunnlaget for tildelingen, se omtale foran. I 2014 hadde det minste, Norut Alta, knapt 12 årsverk hvorav knapt 10 forskerårsverk. Til sammenligning hadde Stiftelsen SINTEF (tekn. ind.) henholdsvis 1050 årsverk og 748 forskerårsverk. Nedenfor er det en gjennomgang av inntekter per forskerårsverk, publisering og instituttstørrelse.
+
+*Forskningsinstitutter og publisering*
+
+Oppdragsinntekt per forskerårsverk viser betalingsviljen blant instituttets kunder og er følgelig en indikator for relevansen av de tjenester instituttet selger.[^30] Figur 5.16 illustrerer at denne varierer fra om lag 2 mill. kroner per årsverk til knapt 150 000 kroner. Figuren illustrerer samtidig stor variasjon i publisering fra instituttene målt ved publiseringsindeks per forskerårsverk. Det framgår av figuren at disse er negativt korrelert, slik at betalingsviljen ser ut til å være minst for tjenester fra de forskningsinstituttene som oppnår høyest poengsum på publiseringsindeks per årsverk.[^31]
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Oppdragsforskning og publisering
+
+NIFU.
+
+Publisering er i utgangspunktet ikke et hovedformål for et forskningsinstitutt. Det er som regel heller ikke en oppgave som næringslivskunder vil ønske å betale for. Kunder som foreninger og fond (Kreftforeningen, Røde Kors mv.) vil derimot kunne ha betalingsvilje for at FoU gis spredning og kan vurderes av andre. Offentlige kunder vil ofte ha formidling som ett av sine krav til forskningsaktivitetene som finansieres. Dette har slått ut i en bred tilnærming til begrepet publisering. Dette gir rom for strategisk tilnærming til publisering, der noen velkjente er samarbeid med andre miljøer, gjerne utenlandske om bøker, ny publisering av tidsskriftsartikler i bøker, bidrag fra løst tilknyttede forskere mv. Like viktig er det at en så bred tilnærming til publisering, der alt fra kvalitetsaspekter til formidlingsformål utenfor instituttets kundegruppe er vektlagt, fører til en indikator som har for mange mål. Det er derfor grunn til å gå gjennom bruken av en slik indikator i finansieringssystemet.
+
+I sammenheng med bruk av publiseringsindekser i finansieringssystemet er det forøvrig interessant å notere at Australia vurderer å gå bort fra publiseringer i sitt system. Det legges særlig vekt på at et akademisk miljø der «publish or perish» står sterkt ikke gir sterke nok insitamenter til koblinger mellom næringsliv og akademia.
+
+*Forskningsinstitutter og størrelse*
+
+Figur 5.17 viser en positiv sammenheng mellom størrelse og inntekter per forskerårsverk.[^32] Som det framgår av figuren, er det likevel noen store institutter som har relativt lave inntekter per forskerårsverk og noen mindre institutter som har relativt høye inntekter per forskerårsverk. Det er altså i hovedsak, men ikke utelukkende, de tjenestene som de store forskningsinstituttene tilbyr som brukernes betalingsvilje er høyest for.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Oppdragsforskning og størrelse
+
+NIFU.
+
+De høyeste inntektene per forskerårsverk finnes i institutter som IFE og Marintek, som oppfyller de typiske stordriftsbegrunnelsene for et institutt. IFE forvalter bl.a. testreaktorene på Kjeller og i Halden, der mange brukere kan utnytte deres eksistens. IFE hadde nasjonale og internasjonale oppdragsinntekter på om lag 3,5 mill. kroner per årsverk i 2014. Marintek forvalter tilsvarende laboratorieutstyr for marin næring og hadde inntekter på drøyt 2 mill. kroner per forskerårsverk. På den andre siden hadde Fritjof Nansens Institutt oppdragsinntekter på om lag 150 000 kroner per forskerårsverk.
+
+Fra 2014 har nasjonale og internasjonale oppdragsinntekter utgjort 2/3 av den resultatbaserte basisfinansieringen av forskningsinstitutter. Dette er en utvikling som vil støtte opp under dannelsen av sterkere og større institutter med større relevans for brukerne. For at den offentlige innsatsen som kanaliseres til forskningsinstituttene skal bidra til produktiviteten i næringslivet, er det viktig at innsatsen dreies mot de forskningstjenestene som betalingsviljen er størst for. Det vil innebære at de mindre og svakeste instituttene må vokse eller slå seg sammen med bedre institutter.
+
+*Resultater blant forskningsinstituttenes kunder*
+
+Det er startet en evalueringsprosess for de fire gruppene institutter under regelverket for basistilskudd. Det foreligger resultater fra gjennomgangen av miljøinstituttene. Et internasjonalt panel er satt sammen for å evaluere de teknisk-industrielle instituttene. Panelet vil levere sin sluttrapport i begynnelsen av 2016, sammen med et sett underlagsrapporter*.*
+
+Foreløpige resultater fra gjennomgangen av de teknisk-industrielle instituttene viser positive resultater samlet sett for omsetning og produktivitet blant foretak med instituttprosjekter sammenlignet med en referansegruppe, jf. figur 5.18. De foreløpige beregningene viser også en netto økonomisk verdi i og i tilknytning til prosjektene, slik det beregnes i evalueringen.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Forskjell i produktivitet mellom brukere og ikke-brukere av instituttprosjekter. Prosent
+
+Technopolis

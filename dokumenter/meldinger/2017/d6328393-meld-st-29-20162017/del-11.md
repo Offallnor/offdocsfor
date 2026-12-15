@@ -1,1970 +1,345 @@
-# Meld. St. 29 (2016–2017), del 11 av 18 (side 127–140)
+# Meld. St. 29 (2016–2017), del 11 av 17
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2017/d6328393-meld-st-29-20162017.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/
 - Original-PDF: https://www.regjeringen.no/contentassets/aefd9d12738d43078cbc647448bbeca1/no/pdfs/stm201620170029000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 18 tabeller, 126 figurer, 740 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 127]
+I Norge har forskjellene i markedsinntekt på individnivå økt de siste 30 årene.[^59] Fram til begynnelsen av 1990-årene skyldtes dette økte forskjeller i arbeidsinntekter (lønns- og næringsinntekter). Etterhvert har kapitalinntekter fått økt betydning for samlede inntekter og dermed bidratt til økt ulikhet.[^60] I Norge har vi ikke sett et skift i ulikheten i markedsinntektene i forbindelse med finanskrisen. Dette har trolig sammenheng med at utviklingen i arbeidsmarkedet var bedre i Norge enn i mange andre OECD-land. Økt arbeidsledighet i Norge i etterkant av oljeprisfallet og det påfølgende tilbakeslaget i norsk økonomi trekker isolert i retning av økte inntektsforskjeller. Samtidig er sektorer og områder der avlønningen av arbeid og kapital var særlig høy, sterkest rammet. Det trekker i retning av reduserte inntektsforskjeller.
 
-2016–2017
+Fordelingen av formue er også en viktig faktor bak økonomiske forskjeller. Formue gir avkastning som kan investeres i blant annet utdanning og bolig og dermed gi en tryggere økonomi for den enkelte.
 
-127
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Boks 6.3 Betydning av god allokering av ressurser
-bedriftene i sektoren. Bedriftsavvikling vil ha en
-I OECD (2017) Business Dynamics and Productipositiv effekt så lenge bedriftene som avvikles
-vity benytter Raknerud og Iancu mikrodata for
-har et lavere produktivitetsnivå enn gjennomnorske aksjeselskap (inkl. offentlig eide selskasnittet av bedriftene. Motsatt vil nyetableringer
-per) i fastlandsøkonomien til å dekomponere
-trekke opp dersom de har høyere produktivitetssamlet vekst i produktivitet. Forfatterne skiller
-nivå enn gjennomsnittet.
-mellom fem kilder til produktivitetsvekst:
-Vekst i timeverksproduktiviteten som ikke
-bedriftsspesifikk vekst, reallokeringer mellom
-henger sammen med reallokeringer, har Raknebedrifter innad i samme næring, reallokering
-rud og Iancu kalt bedriftsspesifikk vekst. Denne
-mellom næringer, bedriftsetablering og bedriftsveksten kan skyldes økt verdiskaping i bedrifavvikling. Bidraget til samlet produktivitetsvekst
-tene (for gitt faktorinnsats) som følge av andre
-fra reallokering av arbeidskraft skjer ved at
-endringer enn reallokeringer. Veksten kan for
-ansatte beveger seg mellom bedrifter med ulikt
-eksempel komme av omstruktureringer, bruk
-produktivitetsnivå. Hvis en ansatt flytter fra en
-av ny teknologi, endring i ledelse mv.
-bedrift med lav produktivitet til en bedrift i
-De ulike kildene til vekst i produktivitet er
-samme næring med høyere produktivitet, vil det
-vist ved søylene i figur 6.7. Den heltrukne kurgi et positivt bidrag til samlet produktivitet, selv
-ven viser årlig produktivitetsvekst gjennom periom det ikke er noen bedriftsspesifikk produktioden 1996–2014. Figuren viser at reallokering
-vitetsvekst. Denne reallokeringen kan skje melav arbeidskraft innad i næringer er viktigere for
-lom bedrifter i samme næring eller mellom
-den samlede produktivitetsveksten enn reallokenæringer.
-ringer mellom næringer. En årsak kan være at
-Effekten av bedriftsetablering og -avvikling
-arbeidskraften har næringsspesifikke egenskapå samlet produktivitet avhenger av de etableper som gjør den mest verdifull innenfor samme
-rende og avviklende bedriftenes produktivitetsnæring.
-nivå sammenliknet med gjennomsnittet av
-
-Produktivitetsvekst 1996–2014
-6%
-
-6%
-Bedriftsspesifikk vekst
-Reallokering mellom næringer
-Reallokering innad i en næring
-Bedriftsetablering
-Bedriftsavvikling
-Total produktivitetsvekst
-
-4%
-
-4%
-
-2%
-
-2%
-
-0%
-
-0%
-
--2%
-
--2%
-1996-1998
-
-1999-2001
-
-2002-2004
-
-2005-2007
-
-2008-2010
-
-2011-2014
-
-Figur 6.7 Dekomponert produktivitetsvekst i fastlandsøkonomien1
-1
-
-Dekomponert i bidrag fra reallokering av arbeidskraft innad og mellom næringer, bedriftsetablering- og avvikling og
-bedriftsspesifikk vekst.
-Kilde: OECD (2017).
-
-[Side 128]
-
-128
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-Boks 6.3 forts
-Når det gjelder den relative betydningen av de
-ulike kildene til produktivitetsvekst, ser vi at i
-perioden 1996–1998 var reallokering av arbeidskraft mellom bedrifter i samme næring den viktigste kilden til samlet produktivitetsvekst, mens
-fra 2002 til 2007 var produktivitetsveksten
-internt i bedriftene den dominerende kilden.
-Figur 6.7 illustrerer at bedriftsavvikling bidrar
-positivt til veksten, i tråd med det man kan forvente. Bedrifter som legges ned er i gjennomsnitt mindre produktive enn foretak som overlever. Hva gjelder betydningen av bedriftsetableringer er bildet mindre intuitivt. I perioden
-2002–2007 trekker etablering av nye bedrifter
-produktivitetsveksten samlet sett betydelig ned.
-Det siste virker å være i strid med konvensjonell
-teori om kreativ destruksjon, dvs. at gamle foretak erstattes av nye og mer produktive foretak.
-
-Raknerud og Iancu viser at sterk sysselsettingsvekst i nye foretak innenfor tjenestenæringer
-som transport og lagring samt forretningsmessig tjenesteyting (herunder særlig bemanningsselskaper) bidro til å redusere samlet produktivitetsvekst i perioden 2002–2007. Mye av sysselsettingsveksten i disse næringene kom som
-arbeidsinnvandring fra andre skandinaviske
-land og nye EU-land etter EU-utvidelsen i 2004.
-Raknerud og Iancu beregner at denne effekten
-bidro til å redusere produktivitetsveksten med
-om lag ett prosentpoeng årlig i perioden 2002–
-2007. Arbeidsinnvandring kan imidlertid ikke
-forklare den sterke nedadgående produktivitetsveksten i Fastlands-Norge gjennom perioden
-2005–2014 (se den heltrukne kurven i
-figur 6.7).
-
-arbeidsstyrken er betydelig høyere blant de som
-mister jobben, se boks 6.4.
-At befolkningen blir eldre er relevant for produktiviteten på flere måter. Produktiviteten for
-den enkelte kan svekkes av rene fysiologiske
-grunner. På den annen side kan erfaring være viktig i mange yrker. Dersom ny teknologi eller
-andre forhold gjør det nødvendig med ny kompetanse kan det være rimeligere for arbeidsgiverne
-å skaffe seg kompetansen ved å ansette yngre
-arbeidere enn å investere i kompetansen til eldre
-arbeidstakere. Gunstige tidligpensjonsordninger
-kan øke faren for at eldre arbeidstakere blir skjøvet ut av arbeidslivet når kravene til kompetanse
-blir høyere. Sammensettingen av offentlig konsum og investeringer kan også tenkes å endre seg
-når befolkningen blir eldre (høyere investeringer i
-tjenester som helse og omsorg, og mindre i
-undervisning og infrastruktur). Dette kan trekke
-ned den samlede produktivitetsveksten.
-
-Economic Forum, kaller tiden vi er inne i «den
-fjerde industrielle revolusjonen». Det pekes på at
-endringene vi ser i dag ikke er drevet av store teknologiske utviklinger i seg selv, men en overgang
-til nye systemer innenfor en digital infrastruktur.
-Allerede nå ser vi at innsamling og videreutvikling
-av store datamengder påvirker informasjonsflyten i samfunnet og hvordan selskaper og individer
-tar sine valg. En teknologisk utvikling i retning av
-en mer digitalisert hverdag påvirker dermed
-etterspørselen etter og produksjonen av varer og
-tjenester. En rekke selskaper som baserer sin forretningsmodell på digitale løsninger og plattformer, har vokst fram de senere årene.
-Digitalisering kan føre til bortfall av arbeidsplasser, men historisk har man sett at arbeidslivet
-i stor grad har møtt denne utviklingen gjennom
-omstillinger. Selv om arbeidsplasser har blitt
-endret, har det ikke blitt færre jobber. Teknologisk utvikling har bidratt til høyere produktivitet
-og mer lønnsomme arbeidsplasser.
-Digitaliseringen kan likevel tvinge fram
-endringer i arbeidslivet. Hvis omstillingene skjer
-mellom veldig ulike bransjer eller mellom virksomheter som er lokalisert langt fra hverandre,
-kan kravet til omskolering og geografisk mobilitet
-blant arbeidstakerne øke og omstillingskostnadene bli større både for den enkelte og for samfunnet. Det er derfor viktig at samfunnet legger til
-
-Digitalisering
-Økonomien er i kontinuerlig endring. Hvilke faktorer som er viktigst for produktivitetsutviklingen
-endrer seg over tid. Lenge var det økt utdanning
-som særlig ble vurdert å være viktigst for veksten
-i produktiviteten. I de senere årene har betydningen av ny teknologi blitt trukket fram som særlig
-viktig. Internasjonale organisasjoner, som World
-
-[Side 129]
-
-2016–2017
-
-129
+Både i Norge og i andre OECD-land er husholdningenes formue mye skjevere fordelt enn inntekten. I gjennomsnitt har de 20 pst. minst formuende en negativ netto formue (gjeld overstiger bruttoformuen), mens de 10 pst. mest formuende eier om lag halvparten av all netto formue. Til sammenligning står de 10 pst. med høyest inntekt for nærmere en firedel av samlet inntekt. Tallgrunnlaget for formuesfordelingen er vesentlig mer mangelfullt enn for inntektsfordelingen, men indikerer at privat formue har blitt skjevere fordelt de siste tiårene i enkelte land.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+SSB har beregnet Gini-koeffisienten for fordelingen av nettoformuen blant husholdningene i Norge til 66,5, og den tilsvarende verdien for inntektsfordelingen til 24,7.[^61]
 
-Boks 6.4 Svakere omstillingstakt?
-kommer til. En lavere omstillingstakt kan derfor
-Salvanes (2017) har sett på omstillingstakt og
-ha bidratt til å trekke veksten i produktivitenen
-kostnadene ved omstillinger i årene før og etter
-ned. Salvanes ser også på hva som skjer med
-finanskrisen i 2008. Han definerer omstillingsraarbeidsmarkedstilknytning og lønn for dem som
-ten som summen av hvor mange jobber som falmister jobben når bedrifter legges ned. Den
-ler bort og hvor mange nye som kommer til
-største effekten er at andelen som faller ut av
-hvert år i prosent av det samlede antall jobber.
-arbeidsstyrken er betydelig høyere blant dem
-Figur 6.8A viser at omstillingsraten har vært falsom mister jobben, se figur 6.8B. Derimot viser
-lende gjennom hele perioden 2001–2014. Etter
-resultatene at bedriftsnedleggelse har mindre
-finanskrisen er det særlig nedgang i jobbskapineffekt på lønn på lengre sikt enn hva man har
-gen som trekker omstillingsraten ned. Det er
-funnet i f.eks. USA.
-positivt for produktivitetsutviklingen at lavproduktive jobber faller bort mens mer produktive
+1.  **<u>Lavinntekt og fattigdom</u>**
 
-Omstilling
-A. Jobbskapings- og omstillingsrater, 2001–2014
-30
+Alle som bor i Norge, har rett til midler til livsopphold. Fattigdom i absolutt forstand, dvs. sult og mangel på bolig, er derfor ikke et stort problem i Norge. Det å ha klart mindre enn andre i samfunnet kan likevel oppleves som vanskelig. Det relative fattigdomsbegrepet er derfor vanlig å bruke i land som ikke har absolutt fattigdom. Med relativ fattigdom ser man på den enkeltes økonomi sammenliknet med befolkningen for øvrig. Det er vanlig å ta utgangspunkt i inntekt og forbruksmuligheter.
 
-30
+Forekomsten er lav i Norge og de andre nordiske landene. Figur 7.4 viser andel med vedvarende lavinntekt i ulike europeiske land i 2014. Samtidig har andelen personer med lavinntekt i Norge gjennomgående et høyere inntektsnivå enn personer med lavinntekt i mange andre land. Denne forskjellen forsterkes av det godt utbygde offentlige tjenestetilbudet i Norge, som gir høyere forbruksmuligheter for et gitt inntektsnivå. For eksempel vil verdien av offentlige tjenester som skole, barnehage og et offentlig helsevesen ha stor betydning for økonomien til barnefamilier og barns levekår.
 
-25
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-25
+1.  <u>Andel med vedvarende lavinntekt</u><sup><u>1</u></sup><u> i ulike europeiske land. 2014. 60 pst. av medianen</u>
 
-20
+<sup><u>1</u></sup><u> Regnet etter EUs ekvivalensskala.</u>
 
-20
+<u>Eurostat.</u>
 
-15
+I 2015 utgjør 50 pst. av medianen for en aleneboende i Norge 176 700 kroner, mens 60 pst. av medianen utgjør 212 000 kroner. Tall fra Eurostat viser at kjøpekraften dette gir er høyere enn i de fleste andre land.[^62] Figur 7.5 viser at andelen med vedvarende lavinntekt i Norge over perioden 1996–2015, målt ved både 50 og 60 pst. av medianinntekten, har vært relativt stabil siden slutten av 1990-tallet og på 2000-tallet, men har økt siden 2010. 60 pst. av medianen er benyttet som lavinntektsgrense videre i dette kapitlet dersom ikke annet er spesifisert.
 
-15
-10
+Sammensetningen av gruppen med vedvarende lavinntekt har endret seg over tid. Opptrapping av minstepensjonen har ført til at det er færre eldre i gruppen. Andelen alderspensjonister med vedvarende lavinntekt har gått ned fra i underkant av 30 pst. på slutten av 1990-tallet til i underkant av 10 pst. i perioden 2012–2014. Enslige eldre utgjør likevel fortsatt en relativt stor gruppe av de med vedvarende lavinntekt.
 
-10
-5
+Høy innvandring og svakere arbeidstilknytning blant innvandrere har bidratt til at antallet husholdninger med lavinntekt likevel har holdt seg oppe.
 
-Jobbskaping
+Personer med innvandrerbakgrunn er overrepresentert i gruppen med vedvarende lavinntekt. Blant personer med flyktningebakgrunn har mer enn fire av ti vedvarende lavinntekt. Andelen vedvarende lavinntekt blant innvandrere reduseres imidlertid betraktelig med økt botid, uavhengig av landbakgrunn. Blant arbeidsinnvandrere er andelen med vedvarende lavinntekt høyere enn blant nordmenn, men lavere enn for innvandrere ellers.
 
-Jobbnedlegging
+I perioden 2012–2014 var enslige under 35 år og enslige forsørgere overrepresentert i gruppen med vedvarende lavinntekt. Par med barn er ikke overrepresentert. Andelen barn i familier med vedvarende lavinntekt har derimot økt. Økningen har først og fremst sammenheng med et større omfang av barn med innvandrerbakgrunn[^63] med lavinntekt. Hyppigheten av vedvarende lavinntekt øker med økt antall barn i husholdningen.
 
-Netto jobbskaping
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Omstilling
+1.  <u>Andelen personer i Norge med vedvarende lavinntekt</u><sup><u>1</u></sup><u>. 1996–2015. 50 og 60 pst. av medianinntekten</u>
 
-B. Sysselsetting i årene før og etter omstilling
-100
+<sup><u>1</u></sup><u> Alle personer eksklusive studenter. Studenter er definert som personer som bor alene siste året i perioden og som mottar studielån. Regnet etter EUs ekvivalensskala.</u>
 
-100
+<u>Statistisk sentralbyrå.</u>
 
-95
+En del viktige levekårsfaktorer fanges ikke opp av begrepet vedvarende lavinntekt. For eksempel er tilgang på helsehjelp viktig for levekårene. Tilgang på helsehjelp er avhengig av inntekt i land med mindre offentlig finansiert helsetilbud enn Norge. Tilsvarende er tilgang på utdanning i mange land avhengig av inntekten, noe som kan medføre lavere sosial mobilitet.
 
-95
+Eurostat har utviklet en indikator (AROPE) som fanger opp flere levekårsfaktorer, se figur 7.6. Indikatoren fanger ikke bare opp den konvensjonelle tilnærmingen til fattigdom ved å inkludere de som bor i husholdninger med lavinntekt, men også de som står i fare for å havne i sosialt utenforskap. Sosial inkludering og fattigdomsbekjempelse er et av 2020-målene i EU og inngår i FNs nye bærekraftmål. I Norge vurderes knappe 14 pst. av befolkningen ut fra AROPE-indikatoren å ha risiko for å havne i fattigdom eller i sosialt utenforskap, mot 24 pst. i euroområdet. Kun Island hadde en lavere andel enn Norge. Tall fra EU viser at kvinner har klart høyere risiko for å havne i fattigdom eller i sosialt utenforskap enn menn. Det samme gjelder unge voksne og lavt utdannede sammenliknet med befolkningen for øvrig. Norge har relativt høy forskjell mellom kjønnene, og Sverige er blant landene med de høyeste kjønnsforskjellene i EU. Norge og Norden for øvrig skiller seg også ut ved at landene har få fattige som er i arbeid. Det understreker at tilknytning til arbeidsmarkedet er en av de viktigste faktorene for inkludering, integrering og fattigdomsbekjempelse, og i enda større grad i Norge der lønnsstrukturen er mer sammenpresset.
 
-90
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-90
+1.  <u>Andel av befolkningen i fare for å havne i fattigdom og sosialt utenforskap. AROPE. 2014. Prosent</u>
 
-85
+<u>Eurostat.</u>
 
-85
+Mange land har likevel et betydelig innslag av personer som har lavinntekt til tross for at de er i arbeid, se figur 7.7. Den sammenpressede lønnsstrukturen, samt at trygdesystemet er basert på tidligere arbeidsinntekt, innebærer at i Norge og de andre nordiske landene er sysselsetting i større grad en forsikring mot fattigdom og sosialt utenforskap enn i mange andre land. Både dagpenger, sykepenger, uføretrygd og alderspensjon er basert på tidligere arbeidsinntekt.
 
-5
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Ikke jobbtap
-80
+1.  <u>Fattigdomsrater for personer i og uten arbeid. 2011. Prosent</u>
 
--5
-2001
+<u>OECD.</u>
 
-80
+1.  **<u>Sosial mobilitet</u>**
 
-0
+Internasjonale studier viser at det er en tendens til at inntektsulikhet går i arv i mange land. En utfordring med dette er at ulikhet i én generasjon kan feste seg og gi forskjeller i muligheter til å lykkes for nye generasjoner. Det er både uheldig for den enkelte som risikerer å ikke få utnyttet sitt potensial fullt ut og for samfunnet som går glipp av viktig talent. Studier viser for eksempel at sannsynligheten for at en person registrerer nye patenter, er betydelig høyere blant de som har vokst opp i en familie med høy inntekt enn for andre personer.[^64]
 
-0
+Analyser viser at tendensen til at ulikhet går i arv er svakere i Norge enn i mange andre land. Graden av mobilitet, eller mangel på sådan, varierer mye mellom landene. Utdanningspolitikken forklarer mye av forskjellene.[^65] Figur 7.8 viser inntektsmobiliteten mellom generasjoner målt ved hvordan sønnenes plassering i inntektsfordelingen samsvarer med fedrenes plassering på samme alder.[^66] En lav verdi på dette målet for inntektsmobilitet innebærer en svak sammenheng mellom fedre og deres sønners plassering i inntektsfordelingen, og dermed høy grad av inntektsmobilitet. Mer presist uttrykker tallet i figuren hvor mye høyere det er forventet at barnets inntekt vil være (i prosent), når en går fra én inntektsgruppe av foreldre til en annen med 1 pst. høyere inntekt. Norge har en verdi på 0,17.[^67] I Japan er påvirkningen fra foreldre til barn dobbelt så sterk (0,34), mens den er om lag tre ganger så sterk i Storbritannia (0,5).
 
--5
-2003 2005 2007 2009
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-2011
+1.  <u>Korrelasjon i inntekt mellom generasjonene for noen utvalgte land</u>
 
-Jobbtap
-75
+<u>Corak (2016).</u>
 
-75
+En alternativ indikator er sannsynligheten for at et barn som vokser opp i en familie hvor faren tilhører de 20 pst. av befolkningen med lavest inntekt, selv ender opp blant de 20 pst. med høyest inntekt. Dersom familiebakgrunn ikke har noe å si, er det 20 pst. sannsynlighet for at dette skjer. I USA er denne sannsynligheten i gjennomsnitt på 7,5 pst. Til sammenligning er sannsynligheten 13,5 pst. i Norge, 11,7 pst. i Danmark og 13,4 pst. i Canada.[^68]
 
-2014
--3
+Det er en rekke faktorer som samvarierer med sosial mobilitet. Lite geografisk segregering etter etnisitet og inntekt, lav inntektsulikhet, god kvalitet på grunnskolen, høy sosial kapital og stabile familieforhold synes å samvariere sterkt med høy grad av sosial mobilitet. Figur 7.9 viser at mangel på inntektsmobilitet målt ved inntektselastisiteten mellom fedre og sønner samvarierer positivt med Gini-koeffisienten for noen land.[^69]
 
--2
+**<u>\[:figur:figX-X.jpg\]</u>**
 
--1
+1.  <u>Inntektsmobilitet og inntektsulikhet målt med Gini-koeffisient i prosent for noen utvalgte land</u>
 
-0
+<u>Corak (2016) og Verdensbanken.</u>
 
-1
+1.  **<u>Drivkrefter bak inntektsulikhet</u>**
 
-2
+    1.  **<u>Spredning av markedsinntekt</u>**
 
-3
+Fallende lønnsandeler, endringer i arbeidsmarkedet og endringer i demografi og husholdningsstruktur har ført til at ulikheten i markedsinntekter, det vil si inntekt før det tas hensyn til offentlige stønader og skatter, har økt i mange OECD-land, inkludert Norge.
 
-4
+*<u>Fordelingen av inntekt mellom kapital og arbeid har endret seg i mange land</u>*
 
-5
+Lønnsandelene har falt i mange OECD-land, i gjennomsnitt fra 66 pst. tidlig i 1990-årene til 62 pst. på slutten av 2000-årene. Ettersom formue er mer ulikt fordelt enn inntekt, vil en økning i kapitalens andel av markedsinntekten trekke i retning av økt ulikhet.
 
-6
+Nedgangen i lønnsandelene i OECD-området kan trolig forklares med teknologisk utvikling, globalisering og redusert organisasjonsgrad i arbeidslivet. Teknologisk utvikling, særlig innenfor informasjons- og kommunikasjonsteknologi, har økt produktiviteten og automatisert produksjonen. Dette har igjen ledet til mer investering i kapital og maskiner. Inntekter som tidligere gikk til arbeidstakere, går nå i større grad til eierne av maskinene og programvaren som erstatter arbeidskraften, og dette trekker kapitalandelen opp.[^70]
 
-7
+Videre kan kapitaleierne ha fått større andel av gevinsten fordi arbeidskraften har fått redusert forhandlingsposisjon gjennom blant annet lavere organisasjonsgrad, mindre grad av kollektive forhandlinger og økt bruk av midlertidige stillinger og innleid arbeidskraft. Dette er et tydelig trekk blant annet i USA.
 
-Figur 6.8 Omstilling. Prosent av arbeidsstyrken
-Kilde: Salvanes (2017).
+I Norge har vi ikke i samme grad sett et fall i lønnsandelene. Lønnsandelen av faktorinntektene i Fastlands-Norge har holdt seg om lag uendret siden 1970, se figur 7.10.[^71] Høy organisasjonsgrad og stort innslag av kollektive forhandlinger kan ha bidratt til at reallønnen har holdt tritt med produktivitetsutviklingen. Norsk arbeidskraft har i de siste tiårene også i mindre grad blitt utsatt for økende internasjonal konkurranse fra lavkostland som Kina enn andre vestlige land.
 
-rette for å nyttiggjøre seg arbeidskraften som frigjøres.
-Omstillingsdyktige bedrifter og individer er en
-forutsetning for veksten i produktiviteten fremover. I en stadig mer digitalisert verden vil vår
-evne til å ta i bruk og videreutvikle ny teknologi
-bli særlig viktig. Ifølge EUs digitale økonomi- og
-samfunnsindeks for 2016 ligger Norge i front i
-EØS-området når det kommer til bruk av internett
-i befolkningen, og vi er også langt fremme på digitale offentlige tjenester for individer og næringslivet. I World Economic Forums Networked Readinesss Index, som skal si noe om lands evne til å nyttiggjøre seg ny teknologi og digitalisering, kom-
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-mer Norge på fjerdeplass av 139 land, kun slått av
-Singapore, Finland og Sverige.
+1.  <u>Lønnsandel i prosent av samlet faktorinntekt i Fastlands-Norge</u>
 
-6.6
+<u>Statistisk sentralbyrå.</u>
 
-Betydningen av den økonomiske
-politikken og gode institusjoner
+*<u>Endringer i arbeidsmarkedet har bidratt til endringer i</u><u> </u><u>relative l</u><u>ø</u><u>nninger</u>*
 
-Gode rammevilkår i privat sektor og mobilitet i
-arbeidsmarkedet er viktig for de omstillingene
-norsk økonomi står overfor. Mobilitet i arbeidsmarkedet er viktig for at talent kan utvikles og
-anvendes best mulig. Reguleringer må utformes
-slik at man unngår innlåsing av arbeidskraft eller
-bedrifter, og legge til rette for at nye bedrifter
+Globaliseringen har hatt stor betydning for arbeidsmarkedet og derigjennom for spredningen av lønnsinntekter. Reduserte handelsbarrierer bidrar til å jevne ut lønningene mellom land for samme type arbeidskraft. Samtidig skaper globaliseringen ikke bare vinnere, men også tapere, innad i landene. Økt handel fører til at land skifter produksjon fra virksomhet hvor de har en konkurransemessig ulempe til virksomhet der de har et komparativt fortrinn. I industriland har det ført til at arbeidsintensiv produksjon har blitt lagt ned og flyttet til land med billig arbeidskraft, mens mer kapitalintensiv produksjon har økt. Slike næringsomstillinger løfter produktiviteten både i industriland og framvoksende økonomier, men innad i mange industriland har også lønnsforskjellene økt. Grupper med lite utdanning har sakket akterut.[^72] Konkurranse fra lavkostland har gjort det nødvendig å begrense lønnsveksten for at bedriftene skal kunne overleve, og arbeiderne har lettere akseptert at enkelte produksjonsprosesser blir automatisert.
 
-[Side 130]
+Globaliseringen har også ført med seg økt arbeidsinnvandring i mange vestlige land. Arbeidsinnvandringen til Norge har først og fremst berørt byggenæringen og tjenesteytende næringer med lav produktivitet. Dette har lagt press på lønningene i disse sektorene. Isolert sett har derfor arbeidsinnvandringen bidratt til økte inntektsforskjeller i Norge. Samtidig har Norge innført tiltak mot sosial dumping som demper disse virkningene. Arbeidsinnvandrere som ikke har en tilstrekkelig høy produktivitet til å forsvare minstesatsen i tariffavtalene, vil ikke få jobb i Norge. Innvandring har til sammenlikning hatt relativt liten virkning på inntektsulikheten i mange andre OECD-land.[^73]
 
-130
+Fortsatt høy innvandring, og særlig fra flyktninger med lav kompetanse, vil kunne gi utfordringer for lønnsdannelsen i Norge fremover. Hvis produktiviteten til innvandrerne ikke står i forhold til de relativt høye lønningene som arbeidstakere med lave formelle kvalifikasjoner har i Norge, kan en få problemer med at mange havner utenfor arbeidslivet. Det kan legge press nedover på de lave lønningene dersom en ønsker å opprettholde full sysselsetning.
 
-2016–2017
+Teknologisk endring er også en viktig drivkraft for økte lønnsforskjeller i mange land. Automatisering av arbeidsoppgaver har pågått i mange tiår og har endret produksjonen av varer og tjenester. Manuelle yrker er blitt automatisert, og behovet for arbeidskraft er redusert i mange næringer. Arbeidskraft har flyttet over til andre næringer, spesielt til tjenesteytende næringer. Siden kvalifikasjonskravene i en del tjenesteytende næringer er lavere enn i vareproduserende næringer, har næringsendringene ført til fremvekst av lavkompetansejobber med lavere lønninger. I kombinasjon med at kunnskapsbasert teknologisk endring trekker i retning av økt etterspørsel og høyere lønninger for arbeidskraft med høy kompetanse, har dette ført til en økende polarisering i arbeidsmarkedet i mange land, med økte lønnsforskjeller som resultat.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Dette gjelder også Norge, selv om virkningen her har vært mer moderat enn i flere andre land. Antall jobber i bransjer med høyt utdanningsnivå, som i helsesektoren, undervisning og innenfor forretningstjenester, har økt kraftig i Norge. Den sterke velstandsveksten de siste ti–femten årene har ført til økt etterspørsel etter arbeidsintensive tjenester hvor kravene til kvalifikasjoner ikke er like store, som innenfor rengjøring, transport og i hotell- og restaurantnæringen.
 
-Boks 6.5 Hva kan Norge lære av andre land?
-eksempel på en 43. plass av 138 land når det gjelInntektsnivået i Norge er blant verdens høyeste.
-der behandling av byggekontrakter. I Word EcoSelv om vi har vært heldige med vår tilgang på
-nomic Forums nyeste konkurransekraftundernaturressurser, skyldes det høye inntektsnivået
-søkelse skårer Norge dårlig på infrastruktur
-hovedsaklig at vi har utnyttet ressursene godt.
-(særlig veistandard) selv om Norge samlet sett
-Produktivitetsnivået i Norge er høyt sammenlikgjør det bra.
-net med mange andre land. Vi kommer også
-Også OECD gjennomfører referansetestingodt ut i en rekke internasjonale sammenlikninger der formålet er å kartlegge forskjeller melger av konkurransekraft. I Verdensbankens raplom land på områder som er viktige for vekst og
-port Doing Business 2017 er Norge rangert som
-produktivitet. I disse gjennomgangene kommer
-nummer seks når det gjelder hvor lett det er å
-Norge dårlig ut innen utdanning og samferdsel,
-starte og drive virksomhet.
-særlig målt i forhold til ressursene som brukes i
-Likevel kan vi ha mye å hente på å utnytte
-disse sektorene.
-ressursene enda bedre. Norge havner for
+Den teknologiske utviklingen fører også til at det utvikles nye tjenester. Dette kan gi økt produktivitetsvekst i tjenestesektoren, men den sterke konkurransen og den løse tilknytningen til arbeidsmarkedet for arbeidstakere innen mange nye tjenestesektorer kan samtidig forsterke polariseringen i arbeidsmarkedet.[^74]
 
-OECDs indikatorer for produktmarkedsregulering
-3,5
+OECD peker på at kvalitet i de jobbene som skapes også er viktig for livskvaliteten til den enkelte. Mer enn halvparten av jobbene som ble skapt i OECD fra 1995 til 2013 var av «lav kvalitet», definert av OECD som deltidsjobber, midlertidige jobber uten mulighet for fast ansettelse og jobber med liten mulighet for personlig utvikling. Det betyr at tall for sysselsettingsutviklingen ikke vil gi et fullstendig bilde av utviklingen i arbeidsmarkedet. I Norge er deltidsarbeid i hovedsak frivillig og har bidratt til den høye yrkesdeltakelsen vi har blant kvinner.
 
-3,5
-Norge
+Globaliseringen og den teknologiske utviklingen skaper også såkalte «vinneren tar alt»-markeder som trekker i retning av økt ulikhet.[^75] Når digitaliseringen gjør at nye produkter kan distribueres globalt med nær null i marginalkostnad, slik som mobilapplikasjoner, vil de som leverer de beste produktene kunne dominere hele markedet. I mer tradisjonelle markeder begrenser marginalkostnadene mulighetene for ekspansjon, noe som gir rom for flere tilbydere. Avkastningen for de få som lykkes i å utnytte nye teknologier og dominere hele markeder, kan bli svært høye, mens inntektene til andre stagnerer eller faller.
 
-3,0
+Virkningen som globalisering og teknologisk endring har hatt på spredningen i lønn, har vært vesentlig svakere i Norge enn i mange andre land. Frontfagmodellen med en høy grad av koordinering i lønnsdannelsen og en lønnsdannelse med relativt sterk forhandlingsmakt til lavinntektsgrupper har bidratt til forholdsvis små lønnsforskjeller i Norge.[^76] I internasjonal sammenheng betaler norske bedrifter relativt høy lønn sett i forhold til produktiviteten til ansatte med lav utdanning, men dette motvirkes av relativt lav lønn sett i forhold til produktiviteten til de med høy utdanning. Samtidig har det skjedd en gradvis omstilling i retning av at flere har høy utdanning, mens mange av arbeidsoppgavene som krever lav utdanning er blitt flyttet ut av Norge eller blitt automatisert. Universelle og ganske sjenerøse velferdsordninger reduserer usikkerheten for norske arbeidstakere som omfattes av omstilling, og er en viktig forklaring på hvorfor så mange i Norge har fått ta del i inntektsveksten.
 
-3,0
+*<u>Endringer i kvinners yrkesak</u><u>tivitet og i husholdningsstruktur</u>*
 
-Gjennomsnitt OECD
-2,5
-
-2,5
-Beste praksis
-
-2,0
-
-2,0
-
-1,5
-
-1,5
-
-1,0
-
-1,0
-
-0,5
-
-0,5
-
-0,0
-
-0,0
-Statlig eierskap Involvering i
-Regulatorisk Administrative Kompleksitet i
-regulative
-forretningsdrift beskyttelse av byrder ved
-prosedyrer
-oppstart av
-eksisterende
-virksomheter
-bedrifter
-Statlig kontroll
-
-Barrierer mot entreprenørvirksomhet
-
-Eksplisitte
-barrierer
-
-Andre barrierer
-
-Barrierer mot handel og
-investeringer
-
-Figur 6.9 Norske resultater i OECDs indikatorer for produktmarkedsreguleringer. 2013
-Kilde: OECD.
-
-Figur 6.9 viser OECDs indikatorer for produktmarkedsreguleringer på noen områder som kan
-være viktig for konkurranse og vekst. Samlet
-ligger Norge nær gjennomsnittet i OECD, men
-indikatorene viser at det er flere områder der
-norske reguleringer ligger et godt stykke fra
-beste praksis. Det gjelder for eksempel reguleringer som beskytter eksisterende bedrifter.
-Når eksisterende bedrifter er beskyttet av regelverk som gjør det vanskelig å etablere nye virksomheter (for eksempel drosjer, post, elforsyning og fiske), kan det hindre effektiv konkurranse og ressursutnyttelse.
-
-Ifølge beregninger gjort av OECD og IMF
-kan produktivitetsgevinstene ved å nærme seg
-beste praksis være betydelige. Produktivitetskommisjonen understreket også dette. Redusert
-statlig eierskap, reduserte etableringsbarrierer,
-økt konkurranse og økt åpenhet mot utlandet
-var blant områdene kommisjonen la vekt på.
-Referansetesting kan være nyttig for å
-avdekke mulige viktige områder for reformer. For
-å kunne bruke resultatene i politikkutformingen
-kreves det at man går dypere inn i hva avvik fra
-beste praksis skyldes, og hva forskning kan gi av
-veiledning om hvilke tiltak som er mest effektive.
-
-[Side 131]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-kommer til. Næringspolitikk og reguleringer må
-fremme, ikke hemme, omstillinger.
-Myndighetenes rolle kan ikke være å støtte
-opp under bedrifter eller bransjer som går dårlig.
-På samme måte er det umulig for staten å beslutte
-hvilke næringer som er lønnsomme eller skal
-vokse fram. Produktiviteten må drives fram fra
-næringslivet. Næringslivet må finne de lønnsomme investeringene, og endre sin virksomhet
-fra det som ikke er lønnsomt til det som er lønnsomt.
-Den økonomiske politikken skal understøtte
-en balansert økonomisk utvikling, med god ressursutnyttelse. Det er knyttet velferdstap til store
-svingninger i produksjon og sysselsetting. En politikk for en stabil økonomisk utvikling skal bidra til
-at husholdninger, bedrifter og offentlig forvaltning effektivt kan møte uforutsette hendelser.
-Politikken bør søke å forebygge ubalanser som
-har sin rot i innenlandske forhold, samtidig som
-økonomien gjøres i stand til å møte forstyrrelser
-som kan komme utenfra.
-Et godt skattesystem er et av de viktigste virkemidlene det offentlige rår over for å legge til
-rette for høy produktivitet. Skattesystemet bør i
-størst mulig grad likebehandle ulike næringer,
-investeringer og eieformer. Skattesystemet bør
-innrettes slik at det ikke bidrar til å låse ressurser
-inne i uproduktive virksomheter. Kombinasjonen
-av brede skattegrunnlag, lave skattesatser og
-skattemessig likebehandling av næringer, virksomheter og investeringer vil bidra til at ressursene utnyttes best mulig.
-Tilgang til kapital er en nødvendig forutsetning for omstilling og utvikling av næringslivet. Et
-velfungerende kapitalmarked vil bidra til at kapitalsøkere effektivt kobles med kapitaleiere som
-ønsker å investere sin kapital. Hvor effektivt kapitalsøkere kobles med dem som besitter kapital,
-avhenger blant annet av investorers og långiveres
-tilgang til informasjon om forventet lønnsomhet
-og risiko. Konkurransen mellom tilbyderne og i
-hvilken grad kapitalen er mobil over landegrenser
-og regioner, er også av betydning. Myndighetene
+Det har vært en sterk oppgang i yrkesaktiviteten blant kvinner i mange land siden andre verdenskrig. Isolert sett har dette bidratt til lavere ulikhet i de fleste land.[^77] Den samlede virkningen på ulikhet av kvinnenes inntog i arbeidsmarkedet er også avhengig av om kvinner med lav lønn er gift eller samboende med menn som også har lav lønn. Tall fra OECD viser at andelen som gifter seg med en partner på samme inntektsnivå, øker i de fleste OECD-land.[^78] Dette bidrar isolert sett til økte forskjeller, men effekten har ikke vært særlig sterk i Norge.[^79]
 
-131
+1.  **<u>Ulikhet og kvinner og menn</u>**
 
-spiller en viktig rolle i å legge til rette for effektive
-kapitalmarkeder gjennom å sørge for finansiell
-stabilitet og bidra til at aktørene i markedet har tillit til det finansielle systemet. Staten er også en
-betydelig aktør i kapitalmarkedet gjennom både
-det direkte eierskapet og ulike virkemidler som
-f.eks. såkornfond, lånekapital og investeringsselskaper. Store selskaper med god lønnsomhet har
-gjerne tilgang til kapital fra flere kilder, både
-nasjonalt og internasjonalt. Små og mellomstore
-bedrifter kan i større grad være avhengig av å
-hente inn egenkapital eller lån i Norge, ofte regionalt eller lokalt, og tilgangen til kapital kan være
-mer utfordrende. Det reiser spørsmålet om hvorvidt koblingen mellom kapitaleiere og kapitalsøkere kan bli bedre.
-Det er mange kilder til innovasjon i næringslivet. Innovasjon er ofte kunnskapsbasert og kan
-bygge på forskning og utviklingsarbeid (FoU),
-men kan også være erfaringsbasert. Det er ingen
-direkte sammenheng mellom nivået på FoU-utgifter og økonomisk vekst. For at den forskningsbaserte kunnskapen skal styrke vekstevnen i økonomien, må resultatene gi grunnlag for innovasjon
-som er samfunnsøkonomisk lønnsom.
-Kvaliteten på samfunnets institusjoner er en
-viktig faktor for å forklare forskjeller mellom rike
-og fattige land (Acemoglu og Robinson (2012)).
-Høy produktivitetsvekst krever institusjoner som
-fremmer innovasjon og konkurranse. Omvendt vil
-svake institusjoner hemme økonomisk vekst.
-Internasjonale sammenlikninger viser at Norge
-har gode samfunnsinstitusjoner.
-Gjennomgående har folk høy tillit til hverandre og til myndighetene, og til at avtaler blir
-etterlevd og kontrakter oppfylt. Flere studier har
-vist en positiv sammenheng mellom tillit og økonomisk vekst. Figur 6.10 sammenlikner tillit i EU
-og EFTA-landene, og Norge oppnår en høy skår,
-kun slått av Danmark og Finland. Tilliten mellom
-sentrale aktører i norsk økonomi, ikke minst mellom myndighetene og partene i arbeidslivet, har
-bidratt til god beslutningsdyktighet over tid.
+Det er betydelige forskjeller i inntekt mellom kvinner og menn. Kvinners bruttoinntekt utgjorde i gjennomsnitt om lag 67 pst. av menns bruttoinntekt i 2015. Blant heltidsansatte tjente kvinner i 2016 i gjennomsnitt om lag 88 pst. av menns lønn, marginalt over nivået i tiåret tidligere. Den viktigste grunnen til forskjellene er at kvinner og menn arbeider i ulike sektorer, bedrifter, yrker og stillinger. Kvinner dominerer innenfor offentlig sektor og særlig innenfor undervisning og helse. Menn arbeider i større grad innenfor privat sektor og tekniske yrker. Lønnsnivået, særlig for utdanningsgrupper, er høyere i privat sektor enn i offentlig sektor. De mange kvinnene med høy utdanning i staten, helseforetakene, skoleverket og kommunene, har derfor lavere lønnsnivå enn grupper med samme utdanningsnivå i privat sektor.<sup>1</sup>
 
-[Side 132]
+På individnivå har forskjellene i arbeidsinntekt økt for menn. Blant kvinnene har forskjellene i de fleste land vokst mindre, og i Norge har de blitt redusert. Kvinners yrkesdeltakelse har derfor hatt en dempende effekt på utviklingen i ulikhet på husholdningsnivå. Tall fra OECD viser imidlertid at det er forskjeller mellom ulike utdanningsgrupper. Mens økt antall yrkesaktive kvinner med relativt lav utdanning (og inntekt) har bidratt til å dempe forskjellene, har økt antall yrkesaktive kvinner med høy utdanning bidratt til moderat økte forskjeller.<sup>2</sup>
 
-132
+<sup><u>1</u></sup><u> NOU 2008: 6 </u>*<u>Kj</u><u>ø</u><u>nn og l</u><u>ø</u><u>nn </u><u>–</u><u> Fakta, analyser og virkemidler for likel</u><u>ø</u><u>nn.</u>*
 
-2016–2017
+<sup><u>2</u></sup><u> OECD (2015) </u>*<u>In It Together: Why Less Inequality Benefits All</u>*<u>, Paris.</u>
 
-Meld. St. 29
-Perspektivmeldingen 2017
+**<u>\[Boks slutt\]</u>**
 
-Rangering av tillit
+I tillegg har endringer i husholdningsstrukturen bidratt til økt ulikhet. Antall husholdninger med én voksen person har økt i de fleste OECD-land. Det må sees i sammenheng med at antall eldre har blitt flere, og at kvinner i større grad er blitt økonomisk uavhengige. I Norge består 38 pst. av alle privathusholdninger av én person. I 1960 besto bare 14 pst. av husholdningene av én person. Fordelingsutvalget (NOU 2009: 10) anslo at om lag 20 pst. av økningen i Gini-koeffisienten fra 1986 til 2006 (som var om lag 13 pst.) kan forklares med endringer i husholdningssammensetningen. Andelen aleneboende under 35 år med vedvarende lavinntekt, målt som under 60 pst. av medianinntekten over tre år, økte fra om lag 17 pst. i 1997–1999 til om lag 28 pst. i 2012–2014. I tillegg til veksten i antall aleneboende, spiller også en økt andel enslige forsørgere med vedvarende lavinntekt inn. Mens om lag 8 pst. av enslige forsørgere hadde under 60 pst. av medianinntekten i perioden 1997–1999, noe som var om lag på gjennomsnittet for befolkningen som helhet, hadde andelen økt til om lag 21 pst. i perioden 2012–2014.
 
-Serbia
+1.  **<u>Fordelingspolitikken</u>**
 
-Kypros
+*<u>Overf</u><u>ø</u><u>ringer og skatt</u>*
 
-Bulgaria
+I Norge og de fleste OECD-land bidrar overføringer og skatt i betydelig grad til å jevne ut forskjeller, se figur 7.11. I gjennomsnitt bidro overføringer og skatt til å redusere Gini-koeffisienten i OECD-land med om lag 25 pst. på slutten av forrige tiår. I Norge bidro overføringer og skatt til å redusere ulikheten i markedsinntekt med om lag 38 pst. i 2015. I tillegg bidrar skattefinansierte offentlige tjenester til betydelig omfordeling.
 
-Kroatia
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Frankrike
+1.  <u>Gini-koeffisienter for markedsinntekter og inntekt etter overføringer og skatt.</u><sup><u>1</u></sup><u> 2014 eller seneste tilgjengelige år. Prosent</u>
 
-Ungarn
+<sup><u>1</u></sup><u> Ekvivalentinntekt (OECD-skala).</u>
 
-Portugal
+<u>OECD.</u>
 
-Hellas
+Skattesystemets viktigste bidrag til omfordeling er å finansiere brede og gode velferdstjenester og overføringsordninger for sikring av inntekt. I tillegg gir skattesystemet et direkte bidrag til omfordeling.
 
-Tsjekkia
+Figur 7.12 viser utviklingen i Gini-koeffisienten for markedsinntekt og for disponibel inntekt etter overføringer og skatt for Norge i perioden 1986 til 2015. Figuren viser at den målte ulikheten i markedsinntekt økte fram til midten av 1990-årene,[^80] for deretter å stabilisere seg når man ser bort fra enkelte år med store kortsiktige utslag på grunn av tilpasninger til nye skatteregler i 2001, 2006 og 2015. Bidraget til omfordeling fra overføringer og skatt har vært relativt stabilt over perioden.
 
-Luxemburg
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Italia
+1.  <u>Gini-koeffisienten for markedsinntekt, inntekt etter overføringer og skatt.</u><sup><u>1</u></sup><u> Prosent. 1986–2015</u>
 
-Tyskland
+<sup><u>1</u></sup><u> Ekvivalentinntekt per forbruksenhet (EU-skala).</u>
 
-Belgia
+<u>Statistisk sentralbyrå.</u>
 
-Estland
+I OECD-området har skatte- og overføringssystemet siden midten av 1990-tallet blitt mindre omfordelende, og det har i mindre grad kompensert for ulikheter i markedsinntekten. Dette skyldes i hovedsak innstramminger i overføringssystemet. På skattesiden har det vært en trend mot reduserte maksimale marginale skattesatser for personlige inntekter. Samtidig har imidlertid skattene blitt redusert for lavere inntekter i mange land.[^81]
 
-Slovakia
+*<u>Offentlige tjenester</u>*
 
-0
-Østerrike
+Forbruksmulighetene til den enkelte husholdning påvirkes ikke bare av inntekten, men også av tilbudet og bruken av offentlig finansierte velferdstjenester. Barnehage, utdanning, helsetjenester og eldreomsorg er blant tjenestene de aller fleste benytter seg av i løpet av livet. Figur 7.13 viser at de skandinaviske landene har høye utgifter til slike tjenester sammenliknet med andre OECD-land, og at de er klart høyere enn de direkte overføringene.
 
-0
-UK
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-1
-Polen
+1.  <u>Offentlige utgifter til helse- og sosialtjenester, utdanning og overføringer i OECD som andel av BNP.</u><sup><u>1</u></sup><u> 2013</u>
 
-2
+<sup><u>1</u></sup><u> Offentlige utgifter til helse- og sosialtjenester samt overføringer dekker ytelser i forbindelse med alderdom, gjenlevende, uføre, helse, familie, barnehage, aktive arbeidsmarkedsprogrammer, arbeidsledighet, boligstøtte og andre sosiale områder. Utdanning omfatter grunnskole til høyere utdanning inkl. doktorgradsnivå. (ISCED 1–8).</u>
 
-1
-Malta
+<u>OECD og Finansdepartementet.</u>
 
-2
+Gratis eller subsidierte offentlige tjenester utgjør en betydelig andel av kjøpekraften til husholdningene, og betyr relativt mer for personer med lav inntekt.[^82] I gjennomsnitt for OECD-land bidrar offentlige tjenester til å øke disponibel inntekt inkludert verdien av tjenestene, med noe over 75 pst. for den femdelen av befolkningen som har lavest inntekt. For femdelen med høyest inntekt var det tilsvarende tallet i underkant av 15 pst.[^83] I Norge bidrar verdien av offentlige tjenester til å øke disponibel inntekt med anslagsvis 35 pst. Dette er høyt sammenliknet med andre OECD-land. Gratis skolegang og rimelig utdanning betyr mest, og omfanget av det offentlige helsetilbudet er også klart over gjennomsnittet.
 
-Litauen
+Tall publisert av EU viser at verdiene av de offentlige tjenestene reduserer ulikheten i alle landene som er med i studien, og i gjennomsnitt med knapt 20 pst., se figur 7.14. Norge er blant landene der offentlige tjenester reduserer ulikheten mye. Den samme studien viser også at antallet med lavinntekt etter EUs definisjon reduseres med minst 40 pst. i de fleste land når man tar hensyn til verdien av offentlige tjenester. For Norge om lag halveres antallet med lavinntekt.[^84]
 
-3
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Sveits
+1.  <u>Gini-koeffisienter for disponibel inntekt og utvidet inntekt (inkl. verdien av offentlige tjenester</u><sup><u>1</u></sup><u>) i utvalgte europeiske land. 2009.</u><sup><u>2</u></sup><u> Prosent</u>
 
-3
+<sup><u>1</u></sup><u> Inkluderer verdien av helsetjenester, varig pleie, utdanning og andre offentlige tilbud for barn.</u>
 
-Spania
+<sup><u>2</u></sup><u> Ekvivalentinntekt. Disponibel inntekt etter EU-skalaen, og utvidet inntekt etter behovsjustert EU-skala.</u>
 
-4
+<u>Aaberge m.fl. (2016).</u>
 
-Irland
+1.  **<u>Ulikhet og </u><u>ø</u><u>konomisk vekst</u>**
 
-5
+Det å sikre at så mange som mulig får ta del i velstandsveksten kan være et mål i seg selv, men det kan også være viktig for å unngå sosial uro, politisk ustabilitet og svekket tillit til det politiske systemet. Store og økende forskjeller kan også være uheldig for den økonomiske veksten.
 
-4
+Både inntektsnivå og inntektsfordeling er resultatet av et samspill mellom økonomiske, sosiale og institusjonelle forhold. Det er derfor stor variasjon i ulikhet mellom land på om lag samme inntektsnivå. Dette er illustrert i figur 7.15 som viser inntektsulikhet målt med Gini-koeffisienten og BNP per innbygger i ulike OECD-land.
 
-Romania
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-5
+1.  <u>Inntektsulikhet</u><sup><u>1</u></sup><u> og inntektsnivå.</u><sup><u>2</u></sup><u> OECD-land utenom Luxembourg</u>
 
-Latvia
+<sup><u>1</u></sup><u> Målt med Gini-koeffisienten basert på inntektstall fra 2014 eller siste tilgjengelige år.</u>
 
-6
+<sup><u>2</u></sup><u> Målt med BNP per innbygger i USD, løpende priser og kjøpekraftskorrigert for 2014.</u>
 
-Slovenia
+<u>OECD og Finansdepartementet.</u>
 
-7
+Norge er et av OECD-landene med høyest BNP per innbygger. Samtidig har få land jevnere fordeling av inntektene. Også de andre nordiske landene og enkelte andre små, nordeuropeiske land har både høy materiell levestandard og lav inntektsulikhet. USA og Sveits har høyere BNP per innbygger enn den norske fastlandsøkonomien[^85], men særlig USA har en klart skjevere inntektsfordeling.
 
-6
+Forholdet mellom økonomisk vekst og ulikhet er sammensatt, og påvirkningen går trolig begge veier.
 
-Sverige
+Produktivitetsdrevet økonomisk vekst kan trekke i retning av økt ulikhet dersom produktivitetsgevinster først og fremst havner hos dem med middels eller høyere inntekt. Dette kan reflektere at lavinntektshusholdninger i mindre grad tar del i markedsbaserte aktiviteter, og dermed ikke får ta del i produktivitetsveksten som skjer der. Det kan også være et resultat av at automatisering og teknologisk endring presser lave lønninger nedover, se avsnitt 7.5.1. Økonomisk vekst drevet av økt sysselsetting trekker derimot i retning av lavere ulikhet ved at det særlig øker inntektene til de som har middels og lave inntekter.[^86]
 
-7
+Ulikhet kan på sin side også bidra til høyere vekst. Inntektsforskjeller gir insentiver til økt arbeidsinnsats og til å investere mer i utdanning. Det kan også gi entreprenører insentiver til å ta mer risiko, ettersom de vil beholde en større andel av gevinsten dersom de lykkes. Det har også blitt argumentert for at jo større forskjellene er, jo høyere er den samlede sparingen. I en økonomi hvor samlet sparing er viktig for investeringsnivået, vil det gi økt økonomisk vekst. I en liten åpen økonomi som Norge, med relativt velutviklede kapitalmarkeder og god mobilitet av kapital til og fra utlandet, har denne faktoren trolig mindre betydning.
 
-Island
+Ulikhet kan imidlertid også bidra til lavere økonomisk vekst. OECD[^87] peker på at imperfekte kapitalmarkeder kan føre til at den enkeltes evne til å investere blir avhengig av nivået på deres inntekt og formue. Personer med lav inntekt og formue kan da ha problemer med å gjennomføre lønnsomme investeringer. Et eksempel er at fattige husholdninger kan la være å ta utdanning fordi de ikke kan betale skolepenger, selv om avkastningen på utdanningen for både personen og samfunnet er høy. Slik underinvestering blant fattige husholdninger kan føre til at den samlede økonomiske aktiviteten blir lavere. Videre kan stigende ulikhet gi motreaksjoner fra velgerne ved at de mister tilliten til politikere, og blir mer tilbøyelig til å støtte for eksempel proteksjonistisk politikk. Dette kan gi dyrere varer, noe som ofte vil ramme de med lavest inntekt, samt reduserte insentiver til å investere og dermed svakere vekst. I mer ekstreme tilfeller kan ulikhet føre til politisk ustabilitet, sosial uro og lavere tillit mellom ulike grupper i samfunnet. Svekket tillit til myndigheter og offentlige institusjoner kan også bidra til lavere vekst. Tillit til for eksempel rettsvesenet er en forutsetning for inngåelse av kontrakter. Stor ulikhet kan også svekke veksten i den samlede konsumetterspørselen og på den måten svekke den økonomiske veksten. Rike personer sparer normalt en høyere andel av inntekten enn fattige. Store forskjeller vil da gi lavere samlet etterspørsel enn dersom inntektene var mer jevnt fordelt. En sterk utvikling i konsumetterspørsel gir et signal til markedet om at det er nødvendig med nye investeringer for å dekke etterspørselen. En svak utvikling i konsumetterspørselen gir derimot lavere investeringer, noe som svekker veksten.[^88]
 
-8
+Sammenhengene mellom vekst og fordeling er komplekse, og en del av drivkreftene er vanskelig å måle. Siden institusjonelle forhold er viktige, vil effektene variere mellom land. Det er også store tidsetterslep mellom årsak og virkning. Bedre grunnutdanning vil for eksempel gi seg utslag i fordelingen mange år senere. Det er likevel gjort enkelte empiriske analyser som prøver å estimere hvordan ulikhet påvirker økonomisk vekst.[^89]<sup>,</sup>[^90]<sup>,</sup>[^91] Disse analysene indikerer at det kan være en negativ sammenheng mellom ulikhet og økonomisk vekst. Resultatene er omstridte, blant annet fordi analysene er gjort på et veldig aggregert nivå.
 
-Nederland
+Det vil være en rekke institusjonelle, sosiale, geografiske og historiske forhold som påvirker både vekst og fordeling. Andersen og Maibom (2016)[^92] viser for eksempel til at analysene over ikke tar hensyn til at land er svært forskjellige. De finner at mens en del land har mye å gå på med hensyn til både å øke veksten og redusere ulikhet, er det en del andre land som har kommet langt og ligger nær en grense for hva man kan få til av økt vekst uten å også øke ulikhetene. Det siste gjelder blant annet Norge og de andre nordiske landene.
 
-9
+Et viktig spørsmål er hva som gjør at Norge har klart å utnytte mulighetene til å kombinere høy økonomisk vekst og relativt lav ulikhet og dermed ligger nært denne grensen. OECD peker spesielt på utdanning som et tiltak som både reduserer forskjellene og som stimulerer til økt vekst. Tilbud av sosial forsikring gjennom ulike trygdeordninger kan også stimulere til høyere risikotaking og vekst ettersom et offentlig sikkerhetsnett bidrar til å redusere konsekvensene av å falle utenfor arbeidsmarkedet. Det kan motvirke de negative insentivvirkningene av høyere skattesatser.[^93] Omfordeling som oppfattes som rettferdig, antas også å bidra til et mer stabilt samfunn med mindre grad av sosial uro. Høy tillit til myndighetene og til hverandre kan dessuten bidra til høyere vekst gjennom økt vilje til investeringer. Kombinasjonen av sentralisert og lokal lønnsdannelse har gitt en sammenpresset lønnsstruktur samtidig som det har stimulert til høy produktivitet og høy arbeidsinnsats.[^94]
 
-8
+1.  **<u>Regjeringens strategi</u>**
 
-Norge
+Norge har klart å holde den økonomiske veksten høy, og den har i langt større grad enn i mange andre land kommet hele befolkningen til gode. Vi skårer også høyt på indikatorer for livskvalitet. Samtidig er drivkreftene som har bidratt til økende ulikhet i mange land, også virksomme i Norge. I tillegg trekker økt innvandring i retning økte inntektsforskjeller. For å videreføre høy velstandsvekst kombinert med små forskjeller, må vi lykkes med å holde høy deltakelse i arbeidsmarkedet og høy kompetanse i befolkningen.
 
-9
+Regjeringen mener at viktige elementer for å bevare et samfunn med små forskjeller og begrense antallet som lever i fattigdom vil være:
 
-Finland
+- *<u>H</u><u>ø</u><u>y sysselsetting og lav ledighet. </u>*<u>Høy deltakelse i arbeidslivet og et fleksibelt arbeidsliv er viktig for samlet verdiskaping, og avgjørende for å bekjempe fattigdom.</u>
 
-10
+- *<u>Flere fra trygd til ordin</u><u>æ</u><u>rt arbeid.</u>*<u> Inntektssikringsordningene må utformes slik at de stimulerer til arbeid og begrenser antall personer på helserelaterte ytelser. Flere personer i utsatte grupper må bli bedre inkludert i arbeidslivet.</u>
 
-Danmark
+- *<u>Vellykket integrering av innvandrere.</u>*<u> Innvandrere skal bli bedre inkludert i arbeidslivet.</u>
 
-10
+- *<u>God kvalitet i utdanningssystemet. </u>*<u>Skolesystemet skal gi alle en god grunnutdanning og den nødvendige kompetansen for å delta i arbeidslivet.</u>
 
-Figur 6.10 Gjennomsnittlig rangering av tillit til andre1, 2013
-1
+- *<u>Et godt trygdesystem. </u>*<u>Trygdeordningene skal være et sosialt sikkerhetsnett. Samtidig må de ikke legge hindre i veien for deltakelse i arbeidslivet.</u>
 
-Målt som gjennomsnittet av individuell rangering på en skala fra 0 (ingen tillit) til 10 (full tillit).
-Kilde: Eurostat.
+- *<u>Et godt skattesystem.</u>*<u> Skattesystemets viktigste bidrag til omfordeling er å finansiere brede og gode velferdstjenester og ordninger for sikring av inntekt. I tillegg skal skattesystemet fordele finansieringsbyrden rettferdig.</u>
 
-6.7
+- *<u>H</u><u>ø</u><u>y tillit og </u><u>å</u><u>penhet.</u>*<u> Høy tillit, både mellom folk og til myndigheter, er viktig for en velfungerende økonomi og for den enkeltes livskvalitet. Åpenhet om myndighetenes arbeid bidrar til at befolkningen har tillit til beslutningene som tas.</u>
 
-Regjeringens strategi
+- *<u>En velfungerende l</u><u>ø</u><u>nnsdannelse.</u>*<u> Lønnsdannelsen er partenes ansvar. Det er viktig å legge til rette for både fleksibilitet og omstillingsevne for arbeidslivet, høy yrkesdeltakelse og en jevn fordeling.</u>
 
-Produktivetsutviklingen i Norge fra 2005 til 2015
-har vært bekymringsfull. Små forskjeller i nivået
-på produktivitetsveksten vil over år gi store forskjeller i levestandard. For å kunne videreføre og
-utvikle velstand og velferd må produktivitetsveksten tilta både i privat og offentlig sektor.
-Regjeringen vil særlig peke på følgende elementer som viktige for å bidra til høy produktivitets- og velstandsvekst:
-– Høy kompetanse. Å ta i bruk nye produksjonsmetoder og effektivisere produksjon krever
-høy kompetanse. Et godt utdanningssystem og
-høy forsknings- og utviklingsinnsats er derfor
-avgjørende.
-– God omstillingsevne. Vekst forutsetter evne til
-omstilling både internt i bedrifter og for den
-enkelte arbeidstaker. Det krever en arbeidsstyrke som er mobil mellom bedrifter, næringer og geografiske områder.
-– En effektiv næringspolitikk. Offentlige reguleringer må utformes slik at en unngår innlåsing
-av arbeidskraft eller bedrifter, og legger til
-rette for at nye bedrifter kommer til.
-– Legge til rette for digitalisering. Digitalisering
-kan styrke næringslivets konkurranseevne og
-samfunnets samlede produktivitet. Regjeringen vil legge til rette for digitalisering gjennom
+1.  **<u>En stor og kompetent arbeidsstyrke</u>**
 
-–
+    1.  **<u>Innledning</u>**
 
-–
-–
+En stor og kompetent arbeidsstyrke er vår viktigste ressurs. Hvor mange timer vi i gjennomsnitt jobber betyr mye for levestandarden i Norge. Forholdet mellom antallet som forsørger og antallet som forsørges er også avgjørende for bærekraften i fellesfinansierte velferdstjenester.
 
-–
+To sentrale utviklingstrekk med betydning for offentlige finanser gjør seg gjeldende fremover:
 
-–
+For det første blir befolkningen eldre. Forventet levealder ved fødsel har steget markert de siste hundre årene og forventes å stige videre i tiårene fremover. Det er først og fremst en stor velferdsgevinst, og reiser samtidig noen utfordringer for velferdsstaten. I dag er det drøyt fire personer i aldersgruppen 20–66 år per person i aldersgruppen over 66 år. I løpet av de neste femti årene vil forholdstallet reduseres helt ned til om lag 2,5.
 
-gode, tilpassede rammebetingelser og ved å
-fjerne hindringer for digitalisering.
-En åpen økonomi. Selv om Norge er i front når
-det gjelder teknologisk utvikling på enkelte
-områder, skjer det aller meste av teknologiutviklingen utenfor landets grenser. En åpen økonomi og et høyt kompetansenivå bidrar til at
-Norge kan dra nytte av denne utviklingen.
-Effektiv konkurranse. Konkurranse fremmer
-mer effektiv produksjon, både i privat og
-offentlig virksomhet.
-Et godt skattesystem. Kombinasjonen av brede
-skattegrunnlag, lave skattesatser og skattemessig likebehandling av næringer, virksomheter og investeringer vil bidra til at ressursene
-utnyttes best mulig. Skattesystemet bør utformes slik at det gir insentiver til å skape verdier
-og lønnsomme arbeidsplasser.
-God infrastruktur. Effektiv ressursutnyttelse
-avhenger av god kvalitet på infrastruktur som
-veier, jernbane, kraftnett, telenett, bredbånd og
-vannforsyning.
-Effektive kapitalmarkeder. Tilgang til kapital er
-en nødvendig forutsetning for omstilling og
-utvikling av næringslivet. Kapitalmarkedet må
-være velfungerende og bidra til at kapitalsøkere effektivt kobles med kapitaleiere som
-ønsker å investere sin kapital.
+For det andre har innvandringen til Norge økt markert de siste ti årene og forventes å bli betydelig også i tiårene fremover. Mange blir boende permanent. Mens innvandrere i dag utgjør vel 13 pst. av befolkningen, vil andelen øke til 24 pst. i 2060 i hovedalternativet i Statistisk sentralbyrås befolkningsfremskrivninger, men anslaget er usikkert. Den økte andelen innvandrere understreker viktigheten av at innvandrere får en stabil og varig deltakelse i det norske arbeidsmarkedet.
 
-[Side 133]
+Sysselsettingen i Norge er høy sammenliknet med de fleste andre OECD-land. Det er fordi flere kvinner, personer over 55 år og innvandrere deltar i arbeidslivet i Norge. Sysselsettingen blant menn i aldersgruppen 25-54 år i Norge er imidlertid ikke særlig høy sammenliknet med tilsvarende aldersgruppe i andre OECD-land.
 
-2016–2017
+Den gjennomsnittlige arbeidstiden per sysselsatt er derimot lav i Norge. Det skyldes både lavere avtalt arbeidstid, lange permisjonsordninger, høyt sykefravær og utbredt deltidsarbeid. Til tross for at mange deltar i arbeidslivet i Norge, er antall arbeidede timer per innbygger dermed om lag som gjennomsnittet for EU-landene.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Det er også flere i yrkesaktiv alder som mottar helserelaterte trygdeytelser enn i mange andre land. Utviklingen i helsetilstanden i befolkningen kan ikke forklare dette mønsteret. Ordningene for inntektssikring må utformes slik at de stimulerer til å delta i arbeidslivet i større grad enn i dag. Arbeidsgivere har også en nøkkelrolle for å få til et arbeidsliv der alle kan delta.
 
-133
+Det er naturlig at langvarig vekst i velstandsnivået også tas ut i økt fritid. Det har vi erfart. Mer fritid gir mindre skatteinntekter og mindre fellesgoder til alle. Jo mindre vi velger å jobbe i fremtiden, desto større blir velferdsstatens utfordringer. Det er derfor en viktig samfunnsoppgave å legge til rette for høyt arbeidstilbud.
 
-7 Ulikhet og livskvalitet
-7.1
+En viktig fellesnevner blant de som er utenfor arbeidsmarkedet, er lav kompetanse eller kompetanse som ikke passer med arbeidslivets behov. Mens sysselsettingsgraden blant personer med høy leseferdighet er om lag 90 pst., er den bare litt over 60 pst. blant personer med lav leseferdighet. Tilsvarende er sysselsettingen mye høyere blant personer med høy utdanning enn blant personer med bare grunnskole. Et flertall av ungdom med nedsatt arbeidsevne har lav kompetanse og ikke fullført skolegang. Innvandrere har i gjennomsnitt klart lavere kompetanse enn majoritetsbefolkningen når denne måles i norskspråklige tester. Flyktninger med utdanning fra Norge har høyere sysselsetting enn flyktninger med tilsvarende utdanningsnivå fra utlandet. Høy kompetanse er helt sentralt for et velfungerende arbeidsmarked fremover. I tillegg til å bidra til økt sysselsetting, bidrar økt kompetanse også til høyere produktivitet både for den enkelte og for kollegaer.
 
-Innledning
+Norge har hatt et kompetansefortrinn som er i ferd med å forsvinne. Mens den eldre befolkningen i Norge ligger helt i OECD-toppen på målinger av ferdigheter, er ferdighetene i yngre generasjoner mer gjennomsnittlig. Norge har ikke lenger en spesielt godt utdannet befolkning. Selv om en høy andel av befolkningen har høyere utdanning, er det forholdsvis få som har lang høyere utdanning. Samtidig er det en betydelig andel som har grunnskole som høyeste fullførte utdanning. Frafallet i videregående skole er stort og større enn i de fleste sammenliknbare land. Det har ligget stabilt siden midten av 1990-tallet, men med en liten bedring de aller siste årene.
 
-Velstandsveksten må komme alle til gode. Norge
-har lykkes godt med det, og bedre enn en del
-andre land. Det siste året har gitt flere eksempler
-på at store og vedvarende forskjeller kan bidra til
-sosial uro, politisk ustabilitet og lavere tillit til det
-politiske systemet. Usikkerheten det skaper kan
-gå utover folks livskvalitet, og også gi reduserte
-insentiver til å investere og lavere vekst.
-Innsats, arbeid og vilje til å ta risiko ved oppstart av nye bedrifter og arbeidsplasser skal lønne
-seg. Det er en viktig drivkraft for nye investeringer, nye ideer og utvikling, og dermed for økonomisk vekst. Ulik innsats, ulik tilknytning til
-arbeidsmarkedet og ulik risikotaking vil bidra til
-en viss ulikhet.
-Samtidig er for store forskjeller uheldig. Ulikhet kan oppstå fordi muligheten til å lykkes blir
-påvirket av forhold som helt eller delvis er utenfor
-den enkeltes kontroll. Dårlige levekår i oppveksten og dårlig tilgang og ulik kvalitet på sentrale
-tjenester som utdanning og helsetjenester kan
-skape forskjeller i muligheter. Slike forskjeller kan
-forplante seg over generasjoner ved at levekårsproblemer og lav utdanning går i arv. Lav inntekt som skyldes vanskelig familiebakgrunn, sykdom og «uflaks» oppleves av de fleste som urettferdig. Det kan også svekke vekstkraften i økonomien.
-De siste tiårene har inntektsforskjellene mellom land blitt redusert, og antallet som lever i
-absolutt fattigdom er kraftig redusert. Samtidig
-har forskjellene innad i flere land økt, både i fremvoksende økonomier og i OECD-landene.
-I Norge er inntektene jevnere fordelt enn i
-mange andre land, ulikheten har ikke økt mye, og
-Norge skårer høyt på ulike indikatorer for livskvalitet. Det er ganske få som har svært lav inntekt i
-Norge, og det er forholdsvis stor grad av sosial
-mobilitet mellom generasjoner.
-Teknologisk endring og globalisering gir
-mange vinnere, men også tapere. Økt handel og
-arbeidsmobilitet har gitt press nedover på lønningene, særlig for arbeidere med lav utdannelse og
-kompetanse. I mange land har kapitalen tatt en
+Høy kompetanse blir enda viktigere fremover på grunn av teknologisk utvikling og automatisering. Vi kan få et arbeidsmarked med økt etterspørsel etter særlig høyt utdannet arbeidskraft og sviktende etterspørsel etter personer med lave kvalifikasjoner. Den teknologiske utviklingen kan i større grad rette seg mot oppgaver som typisk krever noe utdanning, men som etterhvert kan utføres av maskiner. Det kan føre til mindre behov for yrker i den midtre delen av lønnsfordelingen. Vi må legge til rette for at de som mister jobben i forbindelse med automatisering lykkes med å kvalifisere seg for de mer kompetansekrevende stillingene.
 
-større andel av veksten, og arbeidsledigheten har
-økt. Endringer i arbeidsmarkedet har ført til fremvekst av jobber med lave kompetansekrav og lav
-lønn, kombinert med stadig større etterspørsel
-etter høykompetent arbeidskraft. Samtidig har
-mange jobber med middels kompetansekrav og
-lønn blitt automatisert bort. Reduserte skattesatser på høye inntekter har økt disponibel inntekt
-blant høyinntektsgruppene i enkelte land.
-Norge står overfor mange av de samme teknologiske og økonomiske drivkreftene som andre
-land. Konsekvensene av økt mobilitet av arbeidskraft har også påvirket det norske arbeidsmarkedet. Stor arbeidsinnvandring har bidratt til å holde
-lønnsveksten i enkelte sektorer, som bygg, nede.
-Det har trolig bidratt til økt ulikhet også i Norge.
-Samtidig har vi omfattende og i hovedsak
-offentlige finansierte tjenester innenfor utdanning
-og helse som både virker omfordelende og bidrar
-til høy produktivitet og vekst. Forholdsvis sjenerøse, universelle sosiale forsikringsordninger
-reduserer inntektstapet for de som mister jobben.
-I tillegg bidrar godt samarbeid om lønnsdannelsen til fleksibilitet og omstillingsevne for norsk
-næringsliv og til stabil høy sysselsetting.
-Norge har også dratt nytte av økte priser på
-olje og andre råvarer. Vi har større innslag av
-råvarebaserte næringer enn de fleste andre vestlige land, mens innslaget av ferdigvareproduksjon
-er mindre. Kinas økte rolle i verdenshandelen har
-dermed vært mindre utfordrende for oss enn for
-de fleste andre vestlige land. Fallet i oljeprisen har
-imidlertid vist at internasjonale drivkrefter påvirker norsk økonomi.
-Å få flest mulig til å delta i arbeidslivet vil være
-avgjørende for å unngå større forskjeller fremover. Kvalifisering til deltakelse i arbeidsmarkedet
-må derfor være sentralt. Det krever god kvalitet i
-utdanningssystemet. Særlig er det viktig med løsninger som bidrar til at personer med lav utdanning, dårlige norskkunnskaper, helsemessige
-eller andre utfordringer får et fotfeste i ordinær
-sysselsetting. Trygdeordningene skal utgjøre et
-sosialt sikkerhetsnett. Samtidig må trygde- og
-skattesystemet gi tilstrekkelige insentiver til deltakelse i arbeidslivet. I et langsiktig perspektiv er
+At vi lykkes godt med opplæring i arbeidslivet, er viktig for å møte et arbeidsliv med økte krav til omstilling. Samtidig må vi lykkes bedre med formell utdanning. Vi må gi alle barn en god grunnutdanning og heve andelen med særlig høy kompetanse. Svake grupper i arbeidsmarkedet må få tilegnet seg nødvendig kompetanse for å komme i jobb.
 
-[Side 134]
+1.  **<u>Demografisk utvikling</u>**
 
-det ikke opprettholdbart om stadig større grupper
-faller utenfor arbeidsmarkedet og mottar ulike former for trygd. Dette svekker landets vekstevne og
-statsfinansene. Det er spesielt uheldig for den det
-gjelder, da arbeid gir økonomisk trygghet, gir
-mulighet til å delta i samfunnslivet og i mange tilfeller er helsebringende.
+Sammensetningen av befolkningen har stor betydning for et lands produksjonsevne. De siste hundre årene har bedre helse bidratt til at forventet levealder ved fødsel har økt med mer enn to år per tiår. Fra 1990 har økningen vært på hele syv år for menn og om lag fire år for kvinner. Samtidig har antall friske leveår økt, og siden 2005 mer enn forventet levealder. Vi lever dermed en større del av livet med god helse sammenliknet med tidligere.
 
-OECDs indikatorer for livskvalitet
-12
-10
+I de siste befolkningsfremskrivingene fra Statistisk sentralbyrå (SSB), se boks 8.1, er det ventet at levealderen vil fortsette å øke med om lag fem år for kvinner og syv år for menn fram til 2060 og med ytterligere hhv. tre år for kvinner og fire år for menn fram mot neste århundreskifte. Andelen eldre over 67 år i befolkningen anslås å øke fra 14 pst. i dag til 22 pst. i 2060, se figur 8.1. Blant de aller eldste blir økningen enda sterkere. Andelen over 80 år vil utgjøre 12 pst. av befolkningen i 2100, mot 4 pst. i dag. Flere eldre vil føre til at forsørgerbyrden øker. Mens det i dag er vel 20 personer over 67 år per 100 personer i yrkesaktiv alder avgrenset til 20–66 år, kan det i 2060 være om lag 40, og i 2100 nærmere 50 eldre per 100 yrkesaktive. For at ikke forsørgerbyrden skal være høyere i 2060 enn i dag måtte grensen for yrkesaktive forsørgere utvides med seks år til 73 år. Det illustrerer utfordringene med en aldrende befolkning.
 
-OECD-gjennomsnitt
+1.  **<u>N</u><u>æ</u><u>rmere om befolkningsfremskrivingene</u>**
 
-10
+<!-- -->
 
-0
+1.  <u>Sentrale forutsetninger i befolkningsfremskrivingene</u><sup><u>1</u></sup>
 
-0
-Miljø
+|                                 |        |                                               |        |        |
+|---------------------------------|--------|-----------------------------------------------|--------|--------|
+|                                 |        | Alternative forutsetninger i 2060<sup>2</sup> |        |        |
+|                                 |        |                                               |        |        |
+|                                 | 2015   | M                                             | H      | L      |
+|                                 |        |                                               |        |        |
+| Fruktbarhet (barn per kvinne)   | 1,73   | 1,74                                          | 1,96   | 1,53   |
+| Forventet levealder for nyfødte |        |                                               |        |        |
+| – menn                          | 80,2   | 87,2                                          | 90,3   | 83,3   |
+| – kvinner                       | 83,9   | 89,2                                          | 91,9   | 86,0   |
+| Nettoinnvandring per år         | 29 800 | 27 000                                        | 58 000 | 15 000 |
+|                                 |        |                                               |        |        |
 
-2
-Trygghet
+<sup><u>1</u></sup><u> Befolkningsfremskrivinger fra 2016.</u>
 
-2
-Arbeid
+<sup><u>2</u></sup><u> M=Middelalternativet (Hovedalternativet), H=Høyalternativet, L=Lavalternativet</u>
 
-4
+<u>Statistisk sentralbyrå.</u>
 
-Balanse arbeid-fritid
+SSBs befolkningsfremskrivinger bygger på forutsetninger om fruktbarhet, levealder og nettoinnvandring. På hvert av disse områdene utarbeides det tre alternativer; høy- og lavalternativer og hovedalternativ. Tabell 8.1 oppsummerer sentrale forutsetninger i fremskrivingene.
 
-4
+Gjennomsnittlig antall barn per kvinne antas å holde seg relativt stabilt på dagens nivå fremover. Siden 1975 har fruktbarheten variert mellom 1,6 og 2,0 barn pr. kvinne. Fruktbarheten har falt noe siden 2009 og ligger nå på om lag 1,7 barn pr. kvinne.
 
-Helse
-
-6
+I hovedalternativet legges det til grunn en nettoinnvandring på 26 000–27 000 i gjennomsnitt per år, mer enn dobbelt så høyt som 30-årsperioden fram til 2004, men likevel om lag 10 000 personer lavere enn gjennomsnittet for de siste ti årene. I hovedalternativet vil antallet innvandrere øke fra om lag 700 000 personer i dag, eller 13 pst. av befolkningen, til 1,4 millioner personer i 2045 og videre til 1,7 millioner personer i 2060, eller 24 pst. av befolkningen. Innvandringen påvirker aldringen i samfunnet. Innvandrere er relativt unge når de kommer og bidrar i første omgang til å bremse aldringen av befolkningen. Hvis deres levealder og fruktbarhet nærmer seg det innenlandske nivået, vil imidlertid innvandringen på lang sikt bare påvirke befolkningens størrelse og ikke dens alderssammensetning. Utviklingen i det langsiktige forholdet mellom antall forsørgede og antall forsørgere avhenger dermed i hovedsak av hvordan sysselsettingen utvikler seg i den befolkningen som til enhver tid bor her. Konsekvenser av ulike antakelser om innvandring er nærmere drøftet i kapittel 3.
 
-Nettverk
+SSBs alternativer for henholdsvis høy og lav vekst og sterk og svak aldring illustrerer usikkerheten i fremskrivingene. I alternativet med sterk aldring vil antall personer i yrkesaktiv alder pr. innbygger over 66 år halveres fram til 2060 og avta ytterligere fram til 2100. I alternativet med svak aldring vil forholdet mellom forsørgere og forsørgede avta med i overkant av 20 pst. fram til 2060, og stabilisere seg deretter.
 
-6
+I alternativet med høy vekst passerer Norge seks millioner innbyggere allerede om ti år, og den kraftige veksten fortsetter helt fram til 2100. I alternativet med lav vekst kommer ikke antallet innbyggere opp i seks millioner i beregningsperioden. Befolkningen slutter å vokse rundt 2060, før den gradvis avtar igjen.
 
-Bolig
+**<u>\[Boks slutt\]</u>**
 
-8
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-Utdanning
+1.  <u>Alderssammensetning i befolkningen. I millioner personer</u>
 
-8
+<u>Statistisk sentralbyrå.</u>
 
-Styring og deltakelse
-
-Livskvalitet
-
-Et godt liv handler ikke bare om materiell velstand, men også om en rekke andre faktorer som
-offentlige myndigheter i større eller mindre grad
-kan påvirke gjennom politiske beslutninger. En
-rekke ikke-økonomiske forhold har betydning for
-livskvaliteten. En del av disse forholdene er kvalitative og subjektive. Det gjør det særlig utfordrende å måle «livskvalitet».
-Mål på livskvalitet bør kunne baseres på tilgjengelig statistikk. Målene bør som hovedprinsipp søke å måle faktiske forhold snarere enn
-bruk av tjenester. For eksempel er det bedre å
-benytte folks oppfatning av egen helsesituasjon
-som mål på helsetilstand i befolkningen enn antall
-legebesøk. Indikatorene bør i så liten grad som
-mulig påvirkes av at ulike mennesker reagerer
-med ulike handlinger. Det er ikke alle som i
-samme grad melder noe til politiet, men det betyr
-ikke at de som ikke anmelder, ikke er utsatt for
-noe kriminelt.
-Det er ikke ønskelig å måle ressursbruk framfor resultater. For eksempel kan flere politifolk
-være bra, men et visst antall politifolk er ikke i seg
-selv målet. Målet er at færre skal bli utsatt for noe
-kriminelt og at færre skal føle seg utrygge.
-Når man måler livskvalitet, er det nyttig å
-skille mellom forhold som i forholdsvis stor grad
-kan påvirkes gjennom innretningen av politikken
-og forhold som i liten grad påvirkes på denne
-måten. Samtidig må man være forsiktig med å
-tolke observerte endringer fra et år til et annet
-som resultat av bestemte politiske tiltak.
-Flere internasjonale organisasjoner har
-utviklet statistikk som belyser ulike aspekter ved
-livskvalitet og levekår. Viktigst er FNs Human
-Development Index (HDI) og OECDs Better Life
-Index (BLI).
-HDI-indikatoren inkluderer forventet levealder, utdanning og BNP per innbygger i en helhetlig vurdering av et lands utvikling. Sammen med
-land som Australia, New Zealand, USA og Canada
-har Norge ligget høyt i denne rangeringen siden
-den startet i 1980. I 2015 var Norge rangert som
-nummer 1. Indeksens styrke er at den er enkel og
-
-12
-Norge
-
-Inntekt
-
-7.2
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Tilfredshet med livet
-
-134
-
-Figur 7.1 OECDs indikatorer for livskvalitet1
-1
-
-Indikatoren for inntekt inkluderer både inntekt og netto
-finansformue. Relativt lav finanssparing og stor gjeld knyttet
-til bolig bidrar til å trekke indikatoren ned for Norge.
-Kilde: OECD. How’s life index. 2015.
-
-dermed kan utarbeides for en rekke land og langt
-tilbake i tid. Den supplerer BNP og viser at land
-på samme inntektsnivå lykkes svært forskjellig
-med å dekke innbyggernes mest grunnleggende
-behov. Det er samtidig små forskjeller fra år til år i
-indeksverdiene for landene i toppsjiktet, og indikatoren brukes først og fremst for å måle utviklingen i fattige land.
-I 2010 presenterte FN en justert indeks som
-også omfattet inntektsfordeling. Også med denne
-utvidede indikatoren er Norge på topp. De andre
-nordiske landene rykker flere plasser oppover,
-mens for eksempel USA faller klart tilbake.
-OECDs indikator for livskvalitet (Better Life
-Index) tar sikte på å belyse både viktige økonomiske størrelser og verdier knyttet til menneskers subjektive og objektive opplevelser, som
-sosiale forhold og miljø. Indikatorsettet er i hovedsak basert på eksisterende OECD-statistikk. Settet består av i alt 24 indikatorer fordelt på 11
-hovedkategorier. OECD trekker fram blant annet
-utdanningsnivå og sysselsetting, men også helse,
-miljø og styringssystem som viktige for livskvaliteten. Generelt skårer Norge bedre enn gjennomsnittet i OECD på de fleste mål, se figur 7.1. Norge
-skiller seg særlig positivt ut med hensyn til
-arbeidsmarked, balanse mellom arbeid og fritid
-og tilfredshet med livet. Samtidig ligger vi ikke
-like langt over gjennomsnittet når det gjelder
-
-[Side 135]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-utdanning og kompetanse. Det siste underbygges
-blant annet av gjennomsnittlige resultater på
-OECDs utdanningsundersøkelser.
-OECD har analysert hvordan forhold knyttet
-til jobben og arbeidslivet påvirker den enkeltes
-livskvalitet. Lønn og inntektsulikhet, jobbsikkerhet og arbeidsmiljø trekkes fram som viktig for
-den overordnede jobbkvaliteten. Norge ligger,
-sammen med flere andre nordeuropeiske land og
-Australia, på topp i rangeringen av jobbkvalitet.
-Ungdom og de med lavest kompetanse skårer dårligst langs alle dimensjoner av jobbkvalitet, også i
-Norge.
-Tillit mellom folk og tillit til myndigheter er
-viktig for samfunnet og for personers livskvalitet.
-Høy grad av åpenhet hos myndigheter og forvaltning er viktig for å bidra til fortsatt høy tillit. Høy
-valgdeltakelse er ett av de vanligste målene på tillit og tiltro til at de politiske prosessene fungerer i
-folks interesse. I Norge er valgdeltakelsen like
-under 80 pst., mot like under 70 pst. i OECD.
-Tillit er også viktig politisk kapital som kan
-gjøre reformer enklere å gjennomføre, og som
-holder kostnader ved administrasjon nede, se
-nærmere omtale i kapittel 9.
-
-7.3
-
-Utviklingen i økonomisk ulikhet
-
-7.3.1 Inntekts- og formuesulikhet
-Fra 1981 til 2013 ble andelen av verdens befolkning som har mindre enn 1,9 USD å leve for per
-dag, redusert fra om lag 42 pst. til om lag 11 pst.
-Den økonomiske veksten har i de siste 10–20
-årene vært sterkere for land med lav og middels
-inntekt enn for land med høy inntekt. På verdensbasis har dermed forskjellene mellom land blitt
-redusert.
-Likevel har ikke alle fått ta del i den globale
-økonomiske veksten på samme måte, se
-kapittel 2. Innad i mange OECD-land har inntektsforskjellene økt de siste 30 årene, se figur 7.2A.
-Figuren viser nivået på og endringen i Gini-koeffisienten1 for disponibel inntekt (etter overføringer
-og skatt) fra midten av 1980-årene fram mot i dag
-for en rekke OECD-land.
-
-1
-
-Gini-koeffisienten er et vanlig mål på den generelle inntektsulikheten i et samfunn og benyttes som oftest til å
-sammenlikne inntektsulikhet mellom land og over tid. Dersom alle har lik inntekt, er Gini-koeffisienten null. Dersom
-kun én person har hele inntekten i samfunnet, er det maksimal ulikhet og Gini-koeffisienten får verdien 1. I denne meldingen er Gini-koeffisienten skalert til et tall mellom 0 og
-100.
-
-135
-
-De nordiske landene er blant landene med
-lavest ulikhet, men også her har ulikheten økt
-over de siste 30 årene. Finland og Sverige har hatt
-en relativt stor økning i ulikheten. Land som USA,
-Mexico og Tyrkia har betydelig høyere ulikhet i
-disponibel inntekt enn det som er vanlig i Europa.
-Mange fremvoksende økonomier utenfor OECD
-har også svært ujevn fordeling av inntektene, og
-ulikheten har økt i en del av landene.2
-I Norge har den økonomiske veksten i større
-grad enn i enkelte andre land kommet hele befolkningen til gode, men også her har ulikheten økt
-noe. Figur 7.2B viser utviklingen de siste 30 årene
-i Gini-koeffisienten i Norge med og uten aksjeutbytte. Gini-koeffisienten har økt fra om lag 21 til
-om lag 27 fra 1986 til 2015. En stor del av økningen skjedde imidlertid tidlig i perioden. Det siste
-tiåret har endringen vært relativt liten. Figur 7.2C
-viser årlig og akkumulert prosentvis endring i
-Gini-koeffisienten i denne perioden. I de fleste
-årene har denne indikatoren økt svakt, med noen
-større svingninger rundt årene 2000, 2005 og 2015
-som har sammenheng med endringer i skattereglene. I 2005 førte endringer i aksjebeskatningen
-til store uttak av aksjeutbytte som senere ble tilbakeført til bedriftene som egenkapital. Også i 2015
-ser vi spor av det samme. Det ble gjort store uttak
-av utbytte i 2015 for å unngå økt personskattesats
-på utbytte fra 2016.
-Figur 7.3A viser at realinntektsveksten før
-skatt per husholdning i Norge har vært sterk de
-siste 30 årene. Dette gjelder både grupper med
-relativt lav og høy inntekt. Realveksten i medianinntekten har vært noe svakere enn for øvrige
-grupper. Det henger trolig sammen med at det er
-mange barnefamilier rundt medianinntekten.
-Over perioden har realverdien av kontantytelser
-til barnefamilier blitt redusert. Fra 1986 har realveksten i medianinntekten vært om lag 57 pst. i
-Norge, mens veksten i P90 (inntekten hvor 90 pst.
-av befolkningen har lavere inntekt) har vært om
-lag 80 pst. Realveksten i P20 (inntekten hvor
-20 pst. av befolkningen har lavere inntekt) har
-vært om lag 78 pst. Realveksten i husholdningsinntekt etter skatt har også vært sterk i
-Norge, særlig for de eldre husholdningene uten
-barn.
-Forskjellene i realinntektsveksten mellom inntektsgruppene i Norge er små sammenliknet med
-USA, særlig sett i forhold til hvor sterk veksten
-har vært. I USA har realinntekten per husholdning kun økt med om lag 10 pst. for medianinntek2
-
-OECD (2015) In it Together: Why Less Inequality Benefits
-All, Paris.
-
-[Side 136]
-
-136
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-A. Utvikling i inntektsulikhet. Disponibel inntekt (etter overføringer og skatt) målt med Gini i 19851 og 2013
-eller siste tilgjengelige år. Prosent
-50
-
-50
-
-45
-
-45
-1985
-
-40
-
-2013
-
-40
-
-35
-
-35
-
-30
-
-30
-
-25
-
-25
-
-20
-
-20
+Økt forsørgerbyrde vil ha konsekvenser for det offentlige tjenestetilbudet. Forbruket av helsetjenester blant 70-åringer er omtrent dobbelt så høyt som blant 40-åringer. Deretter øker behovet og forbruket av tjenester med stigende alder. Så langt har innvandrere bidratt til å trekke gjennomsnittsalderen i befolkningen ned. Det vil kunne endres over tid, etter hvert som botiden til de første store innvandrergruppene øker.
 
-15
+Innvandringen til Norge har gått i bølger, men med en klar økning de siste vel ti årene, se nærmere omtale i kapittel 3. Utvidelsene av EU i 2004 og 2007 ga en markert økning i arbeidsinnvandringen fra nye EU-land samtidig som det har vært en betydelig innvandring av personer med flyktningbakgrunn over tid. En del utvandrer igjen etter få år, særlig studenter og innvandrere fra vesteuropeiske EU-land. For flyktninger, familiegjenforente og innvandrere fra nye EU-land er bildet annerledes. Av disse har rundt tre av fire bosatt seg permanent.
 
-15
+Hvor stor innvandringen blir fremover, er usikkert. I befolkningsfremskrivingene illustreres usikkerheten ved alternative forutsetninger for nettoinnvandring. I dag er drøyt 13 pst. av befolkningen innvandrere, mens norskfødte med innvandrerbakgrunn utgjør 3 pst. I hovedalternativet øker disse andelene til hhv. 24 og 9 pst. i 2060.
 
-10
+Forventet økt levealder og fortsatt høy nettoinnvandring innebærer høy befolkningsvekst fremover. Befolkningen i Norge anslås i hovedalternativet å passere syv millioner innen 2060. I alternativet med høy vekst passerer Norge seks millioner innbyggere allerede om ti år, og den kraftige veksten fortsetter helt fram tl 2100. I alternativet med lav vekst kommer ikke antallet opp i seks millioner innbyggere i beregningsperioden. Befolkningen slutter å vokse rundt 2060, før den gradvis avtar igjen.
 
-10
+1.  **<u>Potensial for </u><u>ø</u><u>kt arbeidstilbud</u>**
 
-5
-
-5
-
-0
-
-k
-
-je
-
-Ts
-
-a
-ki
-D
-
-an
-
-m
-
-k
-ar
-
-l
-a
-lia nd an llas nia rae SA rkia ico
-22 lia
-ge and lgi rige land arn and urg rike ada
-x
-l
-U
-l
-or
-e tan Is
-D stra Ita ala Jap
-bo ank an
-Be Sve der Ung sk
-N Fin
-Ty Me
-H ri
-m Fr
-y
-C
-EC Au
-Ze
-b
-e
-e
-T
-r
-O
-x
-N
-o
-ew
-Lu
-St
-N
-
-0
-
-B. Utvikling i Gini-koeffisienten for Norge.
-1986-2015. Med og uten aksjeutbytte. Prosent
-
-C. Årlig og akkumulert endring i Gini-koeffisienten
-for disponibel inntekt siden 1986. Prosent
-
-35
-
-35
-
-60
-
-30
-
-30
-
-25
-
-25
-
-20
-
-20
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-0
-
-0
-
--10
-
--10
-
--20
-
--20
-
-10
-
-Gini, disponibel inntekt
-
-10
-
-5
-
-Gini, disponibel inntekt, ekskl.
-aksjeutbytte
-
-5
-
-0
-
-0
-1986 1990 1994 1998 2002 2006 2010 2014
-
-60
-
-50
-
-Årlig prosentvis
-endring
-
-50
-
-40
-
-Akkumulert vekst
-fra 1986
-
-40
-
-30
-
-30
-
--30
-
--30
-1986 1990 1994 1998 2002 2006 2010 2014
-
-Figur 7.2 Utviklingen i inntektsulikhet i Norge og enkelte andre land
-1
-
-For en del land er Gini-koeffisienten fra et år rundt 1985 brukt. For enkelte land er verdien fra et noe senere tidspunkt (Tsjekkia
-(1992), Ungarn (1991) og Australia (1995) brukt.
-Kilder: Statistisk sentralbyrå og OECD (2015).
-
-ten og 8 pst. for P20. Høyinntektsgruppene er de
-eneste gruppene som har hatt en klar realinntektsvekst i denne perioden. Realinntekten til P90
-har økt med om lag 30 pst.
-Sterkere vekst i Norge enn i USA skyldes dels
-at produktivitetsveksten har vært litt sterkere,
-dels den meget sterke bytteforholdsgevinsten vi
-hadde etter årtusenskiftet. Kapitalandelen har
-dessuten ikke økt i Norge i motsetning til en del
-andre land, se avsnitt 7.5.1.
-Disponibel inntekt er summen av inntekter fra
-arbeid og kapital (markedsinntekter) og overføringer fratrukket skatt. Fra midten av 1980-årene
-
-til midten av 1990-årene økte ulikheten i markedsinntekten mer enn ulikheten i den disponible inntekten i OECD. Deretter stabiliserte ulikheten i
-markedsinntektene seg fram mot finanskrisen,
-mens svakere omfordeling gjennom fordelingspolitikken førte til fortsatt økning i ulikheten i disponibel inntekt. I de første årene av finanskrisen
-økte ulikheten i markedsinntekt betydelig, men
-fordelingspolitikken, og særlig arbeidsledighetstrygden, bidro til å delvis motvirke dette, slik at
-økningen i ulikheten i disponibel inntekt ikke var
-like stor. I de senere årene, med svak økonomisk
-bedring og fortsatt høy arbeidsledighet i mange
-
-[Side 137]
-
-2016–2017
-
-137
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Realinntektsvekst for ulike posisjoner i inntektsfordelingen
-A. Realinntektsvekst før skatt per husholdning
-for Norge. Indeks 1986=100
-
-B. Realinntektsvekst før skatt per
-husholdning i USA. Indeks 1986=100
-200
-
-200
-
-200
-
-190
-
-P20
-
-190
-
-190
-
-180
-
-P50 (median)
-
-180
-
-180
-
-170
-
-P90
-
-170
-
-170
-
-160
-
-160
-
-160
-
-150
-
-150
-
-150
-
-150
-
-140
-
-140
-
-140
-
-140
-
-130
-
-130
-
-130
-
-130
-
-120
-
-120
-
-120
-
-120
-
-110
-
-110
-
-110
-
-110
-
-100
-
-100
-
-100
-
-100
-
-200
-
-1987 1991 1995 1999 2003 2007 2011 2015
-
-P20
-P50 (median)
-P90
-P95
-
-190
-180
-170
-160
-
-1987 1991 1995 1999 2003 2007 2011 2015
-
-Figur 7.3 Realinntektsvekst for ulike posisjoner i inntektsfordelingen. Inntekt før skatt per husholdning.
-Indeks 1986 = 100
-Kilder: Statistisk sentralbyrå og US Census Bureau.
-
-land, har ulikheten i markedsinntekt fortsatt å øke
-i OECD-området. Samtidig har fordelingspolitikken blitt svekket, hovedsakelig på grunn av et
-skift fra ekspansiv finanspolitikk til innstramminger i offentlige budsjetter i mange land.3
-I Norge har forskjellene i markedsinntekt på
-individnivå økt de siste 30 årene.4 Fram til begynnelsen av 1990-årene skyldtes dette økte forskjeller i arbeidsinntekter (lønns- og næringsinntekter). Etterhvert har kapitalinntekter fått økt betydning for samlede inntekter og dermed bidratt til
-økt ulikhet.5 I Norge har vi ikke sett et skift i ulikheten i markedsinntektene i forbindelse med
-finanskrisen. Dette har trolig sammenheng med
-at utviklingen i arbeidsmarkedet var bedre i
-Norge enn i mange andre OECD-land. Økt
-3
-
-4
-
-5
-
-OECD (2011) Divided We Stand: Why Inequality Keeps
-Rising, Paris og OECD (2015) In It Together: Why Less Inequality Benefits All, Paris.
-R. Aaberge og M. Mogstad (2011) Robust inequality comparisons, Journal of Economic Inequality 353–371, viser at
-Gini-koeffisienten for lønns- og næringsinntekt (arbeidsinntekt) økte fra 1980 til 1990 for menn i alderen 20–65 år.
-Hovedrapporten fra teknisk beregningsutvalg for inntektsoppgjørene (2016) viser at Gini-koeffisienten for heltidsekvivalent lønn har økt for både kvinner og menn i perioden 1997-2015.
-Noe av økningen kan trolig forklares med endringer i skattereglene fra 1992, hvor kapitalinntekter i større grad enn
-tidligere ble registrert.
-
-arbeidsledighet i Norge i etterkant av oljeprisfallet
-og det påfølgende tilbakeslaget i norsk økonomi
-trekker isolert i retning av økte inntektsforskjeller. Samtidig er sektorer og områder der avlønningen av arbeid og kapital var særlig høy, sterkest
-rammet. Det trekker i retning av reduserte inntektsforskjeller.
-Fordelingen av formue er også en viktig faktor
-bak økonomiske forskjeller. Formue gir avkastning som kan investeres i blant annet utdanning
-og bolig og dermed gi en tryggere økonomi for
-den enkelte.
-Både i Norge og i andre OECD-land er husholdningenes formue mye skjevere fordelt enn
-inntekten. I gjennomsnitt har de 20 pst. minst formuende en negativ netto formue (gjeld overstiger
-bruttoformuen), mens de 10 pst. mest formuende
-eier om lag halvparten av all netto formue. Til
-sammenligning står de 10 pst. med høyest inntekt
-for nærmere en firedel av samlet inntekt. Tallgrunnlaget for formuesfordelingen er vesentlig
-mer mangelfullt enn for inntektsfordelingen, men
-indikerer at privat formue har blitt skjevere fordelt de siste tiårene i enkelte land.
-SSB har beregnet Gini-koeffisienten for fordelingen av nettoformuen blant husholdningene i
-Norge til 66,5, og den tilsvarende verdien for inntektsfordelingen til 24,7.6
-
-[Side 138]
-
-138
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-7.3.2 Lavinntekt og fattigdom
-Alle som bor i Norge, har rett til midler til livsopphold. Fattigdom i absolutt forstand, dvs. sult og
-mangel på bolig, er derfor ikke et stort problem i
-Norge. Det å ha klart mindre enn andre i samfunnet kan likevel oppleves som vanskelig. Det relative fattigdomsbegrepet er derfor vanlig å bruke i
-land som ikke har absolutt fattigdom. Med relativ
-fattigdom ser man på den enkeltes økonomi sammenliknet med befolkningen for øvrig. Det er vanlig å ta utgangspunkt i inntekt og forbruksmuligheter.
-Forekomsten er lav i Norge og de andre nordiske landene. Figur 7.4 viser andel med vedvarende lavinntekt i ulike europeiske land i 2014.
-Samtidig har andelen personer med lavinntekt i
-Norge gjennomgående et høyere inntektsnivå enn
-personer med lavinntekt i mange andre land.
-Denne forskjellen forsterkes av det godt utbygde
-offentlige tjenestetilbudet i Norge, som gir høyere
-forbruksmuligheter for et gitt inntektsnivå. For
-eksempel vil verdien av offentlige tjenester som
-skole, barnehage og et offentlig helsevesen ha
-
-6
-
-Tallene er for 2014 og ekskluderer studenthusholdninger.
-Negative nettoformuer er satt til null i beregningen av Ginikoeffisienten for formue. Tallet undervurderer trolig de
-reelle forskjellene i formue fordi en benytter skattemessige
-verdier som kan være betydelig lavere enn markedsverdien. Dette gjelder særlig ikke-børsnoterte aksjer. Tallene
-inkluderer imidlertid beregnet markedsverdi for boliger.
-
-2016–2017
-
-stor betydning for økonomien til barnefamilier og
-barns levekår.
-I 2015 utgjør 50 pst. av medianen for en aleneboende i Norge 176 700 kroner, mens 60 pst. av
-medianen utgjør 212 000 kroner. Tall fra Eurostat
-viser at kjøpekraften dette gir er høyere enn i de
-fleste andre land.7 Figur 7.5 viser at andelen med
-vedvarende lavinntekt i Norge over perioden
-1996–2015, målt ved både 50 og 60 pst. av medianinntekten, har vært relativt stabil siden slutten av
-1990-tallet og på 2000-tallet, men har økt siden
-2010. 60 pst. av medianen er benyttet som lavinntektsgrense videre i dette kapitlet dersom ikke
-annet er spesifisert.
-Sammensetningen av gruppen med vedvarende lavinntekt har endret seg over tid. Opptrapping av minstepensjonen har ført til at det er færre
-eldre i gruppen. Andelen alderspensjonister med
-vedvarende lavinntekt har gått ned fra i underkant
-av 30 pst. på slutten av 1990-tallet til i underkant av
-10 pst. i perioden 2012–2014. Enslige eldre utgjør
-likevel fortsatt en relativt stor gruppe av de med
-vedvarende lavinntekt. Høy innvandring og svakere arbeidstilknytning blant innvandrere har
-bidratt til at antallet husholdninger med lavinntekt
-likevel har holdt seg oppe.
-Personer med innvandrerbakgrunn er overrepresentert i gruppen med vedvarende lavinntekt.
-Blant personer med flyktningebakgrunn har mer
-7
-
-Det er kun i Luxembourg at kjøpekraften ved 60 pst. av
-medianen er høyere enn i Norge i 2015.
-
-Andel med vedvarende lavinntekt i 2014
-25
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-
-0
-
-Isl
-a
-Ts nd
-jek
-Da kia
-nm
-ark
-Sto Nor
-rbr ge
-ita
-nn
-Sv ia
-eri
-g
-Fin e
-lan
-d
-Ky
-Ne pros
-de
-rla
-Fra nd
-nk
-r
-Øs ike
-ter
-rik
-Un e
-Lu
-ga
-xe
-r
-mb n
-ou
-rg
-Be
-l
-Ty g i a
-sk
-lan
-d
-Slo
-ve
-nia
-Slo
-va
-kia
-Ma
-lta
-Po
-len
-La
-tv
-Es ia
-tla
-nd
-Po
-rtu
-ga
-l
-Ita
-lia
-Sp
-an
-ia
-He
-lla
-s
-Lit
-au
-e
-n
-Bu
-lga
-Ro ria
-ma
-nia
-
-25
-
-Figur 7.4 Andel med vedvarende lavinntekt1 i ulike europeiske land. 2014. 60 pst. av medianen
-1
-
-Regnet etter EUs ekvivalensskala.
-Kilde: Eurostat.
-
-[Side 139]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Utviklingen i vedvarende lavinntekt
-10
-
-10
-
-8
-
-8
-
-6
-
-60 pst. av medianen
-
-6
-
-50 pst. av medianen
-4
-
-2
-
-2
-
-0
-
-0
-1996-1998
-1997-1999
-1998-2000
-1999-2001
-2000-2002
-2001-2003
-2002-2004
-2003-2005
-2004-2006
-2005-2007
-2006-2008
-2007-2009
-2008-2010
-2009-2011
-2010-2012
-2011-2013
-2012-2014
-2013-2015
-
-4
-
-Figur 7.5 Andelen personer i Norge med
-vedvarende lavinntekt1. 1996–2015. 50 og 60 pst.
-av medianinntekten
-1
-
-Alle personer eksklusive studenter. Studenter er definert
-som personer som bor alene siste året i perioden og som
-mottar studielån. Regnet etter EUs ekvivalensskala.
-Kilde: Statistisk sentralbyrå.
-
-enn fire av ti vedvarende lavinntekt. Andelen vedvarende lavinntekt blant innvandrere reduseres
-imidlertid betraktelig med økt botid, uavhengig av
-landbakgrunn. Blant arbeidsinnvandrere er andelen med vedvarende lavinntekt høyere enn blant
-nordmenn, men lavere enn for innvandrere ellers.
-I perioden 2012–2014 var enslige under 35 år
-og enslige forsørgere overrepresentert i gruppen
-med vedvarende lavinntekt. Par med barn er ikke
-overrepresentert. Andelen barn i familier med
-vedvarende lavinntekt har derimot økt. Økningen
-har først og fremst sammenheng med et større
-omfang av barn med innvandrerbakgrunn8 med
-lavinntekt. Hyppigheten av vedvarende lavinntekt
-øker med økt antall barn i husholdningen.
-En del viktige levekårsfaktorer fanges ikke
-opp av begrepet vedvarende lavinntekt. For
-eksempel er tilgang på helsehjelp viktig for levekårene. Tilgang på helsehjelp er avhengig av inntekt i land med mindre offentlig finansiert helsetilbud enn Norge. Tilsvarende er tilgang på utdanning i mange land avhengig av inntekten, noe som
-kan medføre lavere sosial mobilitet.
-8
-
-Personer med innvandrerbakgrunn er personer som selv
-har innvandret eller som er norskfødte med innvandrerforeldre.
-
-139
-
-Eurostat har utviklet en indikator (AROPE)
-som fanger opp flere levekårsfaktorer, se figur 7.6.
-Indikatoren fanger ikke bare opp den konvensjonelle tilnærmingen til fattigdom ved å inkludere
-de som bor i husholdninger med lavinntekt, men
-også de som står i fare for å havne i sosialt utenforskap. Sosial inkludering og fattigdomsbekjempelse er et av 2020-målene i EU og inngår i FNs
-nye bærekraftmål. I Norge vurderes knappe
-14 pst. av befolkningen ut fra AROPE-indikatoren
-å ha risiko for å havne i fattigdom eller i sosialt
-utenforskap, mot 24 pst. i euroområdet. Kun
-Island hadde en lavere andel enn Norge. Tall fra
-EU viser at kvinner har klart høyere risiko for å
-havne i fattigdom eller i sosialt utenforskap enn
-menn. Det samme gjelder unge voksne og lavt
-utdannede sammenliknet med befolkningen for
-øvrig. Norge har relativt høy forskjell mellom
-kjønnene, og Sverige er blant landene med de
-høyeste kjønnsforskjellene i EU. Norge og Norden for øvrig skiller seg også ut ved at landene har
-få fattige som er i arbeid. Det understreker at tilknytning til arbeidsmarkedet er en av de viktigste
-faktorene for inkludering, integrering og fattigdomsbekjempelse, og i enda større grad i Norge
-der lønnsstrukturen er mer sammenpresset.
-Mange land har likevel et betydelig innslag av
-personer som har lavinntekt til tross for at de er i
-arbeid, se figur 7.7. Den sammenpressede lønnsstrukturen, samt at trygdesystemet er basert på
-tidligere arbeidsinntekt, innebærer at i Norge og
-de andre nordiske landene er sysselsetting i
-større grad en forsikring mot fattigdom og sosialt
-utenforskap enn i mange andre land. Både dagpenger, sykepenger, uføretrygd og alderspensjon
-er basert på tidligere arbeidsinntekt.
-
-7.4
-
-Sosial mobilitet
-
-Internasjonale studier viser at det er en tendens til
-at inntektsulikhet går i arv i mange land. En utfordring med dette er at ulikhet i én generasjon kan
-feste seg og gi forskjeller i muligheter til å lykkes
-for nye generasjoner. Det er både uheldig for den
-enkelte som risikerer å ikke få utnyttet sitt potensial fullt ut og for samfunnet som går glipp av viktig talent. Studier viser for eksempel at sannsynligheten for at en person registrerer nye patenter,
-er betydelig høyere blant de som har vokst opp i
-en familie med høy inntekt enn for andre personer.9
-Analyser viser at tendensen til at ulikhet går i
-arv er svakere i Norge enn i mange andre land.
-Graden av mobilitet, eller mangel på sådan, varie-
-
-[Side 140]
-
-140
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Andel av befolkningen i fare for å havne i fattigdom og sosialt utenforskap
-35
-
-35
-30
-25
-
-Spania
-
-UK
-
-Euroområdet
-
-Tyskland
-
-Danmark
-
-Sverige
-
-30
-25
-
-Norge
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-0
-
-0
-Lav arbeidsintensitet
-
-Betydelige materielle mangler
-
-I fare for å havne i fattigdom og
-sosialt utenforskap
-
-Figur 7.6 Andel av befolkningen i fare for å havne i fattigdom og sosialt utenforskap. AROPE. 2014.
-Prosent
-Kilde: Eurostat.
-
-rer mye mellom landene. Utdanningspolitikken
-forklarer mye av forskjellene.10 Figur 7.8 viser
-inntektsmobiliteten mellom generasjoner målt
-
-ved hvordan sønnenes plassering i inntektsfordelingen samsvarer med fedrenes plassering på
-samme alder.11 En lav verdi på dette målet for inntektsmobilitet innebærer en svak sammenheng
-mellom fedre og deres sønners plassering i inn-
-
-9
-
-Bell, A., R. Chetty, X. Jaravel, N. Petkova, J. Van Reenen
-(2016) The lifecycle of Inventors, Working Paper, 13. juni
-2016.
-10
-Se OECD (2010) A Family Affair: Intergenerational Social
-Mobility across OECD Countries, i Going for Growth 2010,
-Paris.
-
-11
-
-Inntektselastisiteten måler hvor stor andel av inntektsforskjellene for en generasjon som overføres til den neste
-generasjonen.
-
-Lavinntekt i og utenfor arbeid
-80
-
-80
-Andel lavinntekt blant personer uten arbeid
-
-70
-
-Andel lavinntekt for personer i arbeid
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-
-10
-
-10
-
-0
-
-0
-ke
-
-ri
-
-nk
-
-a
-Fr
-
-D
-
-an
-
-m
-
-k
-ar
-Ø
-
-ri
-
-er
-
-st
-
-ke
-
-St
-
-or
-
-it
-br
-
-an
-
-a
-ni
-
-Po
-
-l
-
-en
-
-Irl
-
-a
-
-nd
-
-a
-
-kl
-
-s
-Ty
-
-nd
-Fi
-
-nl
-
-a
-
-nd
-N
-
-or
-
-ge
-H
-
-el
-
-l
-
-as
-
-N
-
-e
-ed
-
-rla
-
-nd
-
-Be
-
-l
-
-a
-gi
-
-Ita
-
-lia
-O
-
-EC
-
-D
-r
-Po
-
-tu
-
-l
-ga
-
-Ja
-
-Figur 7.7 Fattigdomsrater for personer i og uten arbeid. 2011. Prosent
-Kilde: OECD.
-
-p
-
-an
-
-Sp
-
-a
-
-a
-ni
-Sv
-
-er
-
-i
-
-ge
-
-U
-
-SA
-
-lia
-
-tra
-
-s
-Au
-
-C
-
-an
-
-a
-
-da
+Det norske arbeidsmarkedet er i all hovedsak velfungerende. En stor del av befolkningen i Norge er sysselsatt og vi har over tid hatt lav arbeidsledighet. Mange som søker jobb er bare kortvarig arbeidsledig.

@@ -1,1303 +1,246 @@
-# Meld. St. 29 (2016–2017), del 15 av 18 (side 182–194)
+# Meld. St. 29 (2016–2017), del 15 av 17
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2017/d6328393-meld-st-29-20162017.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/
 - Original-PDF: https://www.regjeringen.no/contentassets/aefd9d12738d43078cbc647448bbeca1/no/pdfs/stm201620170029000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 18 tabeller, 126 figurer, 740 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 182]
-
-182
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-annet Produktivitetskommisjonen. Det gjelder
-også for offentlige tjenester. For å utløse dette
-potensialet kreves politisk initierte tiltak, både i
-form av enkelttiltak og strukturelle reformer.
-
-9.4.1 Organisering
-Hensiktsmessig organisering er nødvendig for å
-møte nåværende og fremtidige utfordringer.
-Organiseringen av tjenestetilbudet, både internt i
-den enkelte virksomhet, mellom virksomheter og
-ansvarsområder, mellom ulike forvaltningsnivåer
-og geografisk, har betydning for hvor effektiv sektoren er.
-Organisering i og mellom virksomheter
-Virksomhetslederes evne til å skape resultater er
-vesentlig for produktiviteten i offentlig sektor. Det
-omfatter å ta strategiske og operative beslutninger, motivere medarbeidere og legge til rette for
-gode prosesser og riktig disponering av ressurser.
-Ledere må skape kultur for endring og evne å prioritere mellom oppgaver, herunder nedprioritere
-oppgaver når nye oppgaver kommer til. Effektivitet i oppgaveløsningen og egnede tiltak for å
-oppnå dette er viktige forutsetninger for å lykkes.
-Både OECD og Produktivitetskommisjonen
-har anbefalt at Norge gjennomfører systematiske
-gjennomganger for å forbedre kvaliteten og effektivisere offentlige virksomheter. Områdegjennomganger kan også benyttes for å identifisere ordninger eller aktivitet som har lav nytte eller politisk
-prioritet og dermed kan avvikles. Regjeringen har
-iverksatt enkelte områdegjennomganger og vurderer hvordan verktøyet kan bidra til å forbedre
-grunnlaget for beslutninger om offentlige budsjetter.
-Organisering på tvers av forvaltningsnivåer og
-ansvarsområder
-Hensiktsmessig oppgavefordeling mellom stat og
-kommune er viktig for å oppnå effektiv drift og et
-velfungerende demokrati. Det bidrar til at nødvendige helhetlige og sektorovergripende prioriteringer og vurderinger gis en folkevalgt forankring.
-Prinsippet om at oppgaver bør legges på lavest
-mulig effektive nivå har siden oppgavefordelingsutvalget la fram sin innstilling i 2000 ligget til
-grunn for vurdering av oppgavefordelingen. I
-dagens organisering av kommunene har alle de
-samme oppgavene. Fordi oppgaveporteføljen
-bestemmes ut fra hvilke oppgaver de minste kom-
-
-2016–2017
-
-munene kan klare, setter det samtidig begrensninger på hvilke oppgaver kommunene kan ha.
-Oppgavefordelingsutvalget pekte også på at
-oppgaver som krever stor grad av samordning
-overfor brukerne og oppgaver som krever stor
-grad av koordinering, bør legges på samme forvaltningsnivå. Det kan være krevende. Samhandlingsreformen i helsesektoren fra 2012 er et forsøk på å svare på behovet for bedre koordinering
-av tjenestene mellom kommunehelsetjenesten og
-spesialisthelsetjenesten.
-Lov om forsøk i offentlig forvaltning (forsøksloven) gir anledning til å etablere forsøk som
-verktøy for å utvikle nye løsninger for oppgavehåndtering og modeller for oppgaveløsning.
-Kommuner, fylkeskommuner og statlige organ
-kan på denne måten prøve ut løsninger med en
-annen fordeling av oppgaver mellom forvaltningsnivåene.
-Geografisk organisering
-En hensiktsmessig kommunestruktur som setter
-kommunene i stand til å yte gode tjenester til innbyggerne på en effektiv måte, er avgjørende for å
-få en best mulig utnyttelse av samfunnets ressurser. Kommunestrukturen i Norge har stort sett
-vært uendret de siste femti årene. Regjeringens
-arbeid med en kommunereform må blant annet
-ses på bakgrunn av de omfattende endringene
-som har skjedd siden da. For femti år siden var
-avstand et vesentlig større problem enn i dag.
-Siden da har det vært en omfattende utbygging av
-transportinfrastrukturen over hele landet. Forrige
-store kommunereform på 1960-tallet skjedde før
-bilen ble allemannseie og mens flyreiser fortsatt
-var svært dyre og rutetilbudet mindre utbygd. I
-tillegg har nye IKT-løsninger gitt mulighet for å
-jobbe desentralt og skape større fagmiljøer uten
-samme krav til samlokalisering. IKT-løsninger gir
-også mulighet til å kommunisere med kommunene digitalt. Kommunene har dessuten fått stadig flere oppgaver og mer ansvar. I denne perioden har det vært en betydelig økning i folketallet i
-de store kommunene og nedgang i de små, se
-figur 9.10.
-Kommunene må også kunne håndtere nye velferdsreformer. Det økte behovet for tjenester som
-følger av økningen i antall eldre vil være en utfordring for alle kommuner, men særlig i de minste
-kommunene, se figur 9.11. Større kommuner kan
-legge til rette for at flere oppgaver kan overføres
-fra fylkeskommunene, fylkesmannen og staten for
-øvrig. Flere oppgaver vil kunne gi kommunene
+1.  **<u>Differensiert arbeidsgiveravgift og andre ordninger innenfor skatte- og a</u><u>v</u><u>giftspolitikken</u>**
 
-[Side 183]
+*<u>Differensiert arbeidsgiveravgift</u>*
 
-2016–2017
+Formålet med den differensierte arbeidsgiveravgiften er å stimulere til økt sysselsetting og bosetting i distriktene på en ubyråkratisk måte. Den differensierte arbeidsgiveravgiften er et eksempel på et virkemiddel som er direkte rettet mot det en ønsker å gjøre noe med. Det er samtidig det mest omfattende distriktspolitiske virkemiddelet i Norge. Avgiftslettelsen er beregnet til om lag 13,8 milliarder kroner i 2017. Dette beløpet omfatter også støtte til offentlig forvaltning. Støtten til privat sektor utgjør om lag 8,2 mrd. kroner i 2017.
 
-183
+Arbeidsgiveravgiften betales av arbeidsgiver som en andel av arbeidstakers lønn. Differensiert arbeidsgiveravgift innebærer at satsene varierer etter hvor virksomheten er lokalisert. Satsene er lavere i distriktene enn i sentrale strøk. Landet er delt inn i sju arbeidsgiveravgiftssoner. Satsene varierer fra 14,1 pst. i sentrale strøk til 0 pst. i Finnmark og Nord-Troms. Den differensierte arbeidsgiveravgiften regnes som driftsstøtte etter ESAs retningslinjer for regionalstøtte.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Differensiert arbeidsgiveravgift virker ved at den reduserer kostnaden ved å ansette personer i distriktene hvor satsen er lavere. Ordningen er forutsigbar fordi den er tilgjengelig for alle bedrifter i distriktene, med unntak av visse sektorer, og ligger fast over et lengre tidsrom. Differensiert arbeidsgiveravgift virker ved å favorisere bruk av arbeidskraft fremfor andre innsatsfaktorer, som for eksempel maskiner og transporttjenester, og ved å favorisere bruk av arbeidskraft i distriktene fremfor i sentrale strøk. I den grad avgiftslettelsen ikke i sin helhet tilfaller bedriften, men veltes over i høyere lønn, kan subsidien fungere som en indirekte bosettingsstøtte (høyere livsinntekt ved å arbeide og bo i distriktene).
 
-Befolkningsutvikling i kommunene
-50
+Ordningen med differensiert arbeidsgiveravgift er et ubyråkratisk virkemiddel som er direkte rettet mot målet om å styrke sysselsettingen og bosettingen i distriktene og motvirke arbeidsledighet. Samtidig pekte Produktivitetskommisjonen i sin første rapport på at ordningen fører til at ressurser blir kanalisert til regioner med en lavere avkastning før skatt. Ordningen bidrar dermed til å redusere den samlede produktiviteten.
 
-50
+Regjeringen vil arbeide for å videreføre ordningen med differensiert arbeidsgiveravgift. Dagens regelverk og kart for differensiert arbeidsgiveravgift gjelder fram til 31. januar 2020. I samarbeid med Finansdepartementet gjennomfører Kommunal- og moderniseringsdepartementet nå en evaluering av ordningen. Evalueringen skal ferdigstilles i 2018 og vil være et viktig kunnskapsgrunnlag.
 
-40
+*<u>Andre ordninger innenfor skatte- og avgiftspolitikken</u>*
 
-40
+Omsetning av elektrisk kraft og energi levert fra alternative energikilder til husholdningsbruk i fylkene Finnmark, Troms og Nordland, er fritatt for merverdiavgift. Strøm til husholdningsbruk har alltid vært fritatt for merverdiavgift i disse fylkene. Fritaket ble begrunnet med det relativt høye forbruket av elektrisk kraft i landsdelen og de høye kraftprisene i området. Tiltaket medfører at strømregningen for husholdningsbruk i Nord-Norge, avhengig av kraftprisen, blir om lag 1 mrd. kroner mindre, og at en husholdning med gjennomsnittlig strømforbruk sparer om lag 4 000 kroner per år.
 
-30
+Tiltakssonen i Finnmark og Nord-Troms ble etablert i 1990, i en periode med høy arbeidsledighet og fraflytting. Situasjonen for næringsliv og befolkningsutvikling er i dag en annen, og begrunnelsen for disse ordningene er derfor svakere. Ett av tiltakene som ble innført, var fritak for avgift på elektrisk kraft. I dag har husholdninger og offentlig forvaltning fullt fritak, mens næringsvirksomhet betaler redusert sats. Det innebærer at også primærnæringene og privat tjenesteyting betaler redusert sats, mens disse næringene er ilagt ordinær sats i resten av landet. Støtten til næringslivet og offentlig forvaltning gjennom fritak og redusert sats knyttet til Tiltakssonen utgjør i dag om lag 250 mill. kroner.
 
-30
+Skattytere bosatt i Tiltakssonen for Finnmark og Nord-Troms betaler lavere inntektsskatt enn andre skattytere. Tiltakene anslås å gi reduserte skatteinntekter på 845 mill. kroner i 2016. Tiltakene antas å virke rekrutterende og bostabiliserende, særlig for aldersgruppen 18–40 år og for de med høyere utdanning.[^118] Det er imidlertid uklart hvor sterk effekten er.
 
-20
+Tiltakssonen har også lavere selskapsskatt (20,5 pst. mot 24 pst. i resten av landet). Den relative differansen har økt de siste årene ved at selskapsskatten i tiltakssonen er redusert med like mange prosentpoeng som ellers i landet.
 
-20
+Det er også ulike skattetiltak overfor næringsvirksomhet som i større eller mindre grad kan ha en distriktspolitisk begrunnelse. Det gjelder en lang rekke skatteordninger overfor landbruket. Jordbruksfradraget er den største enkeltordningen og innebærer et inntektsfradrag på maksimalt 166 400 kroner per gårdsbruk. Jordbruksfradraget anslås å redusere skatteinntektene med 840 mill. kroner i 2016. Fiskerne mottar fiskerfradrag, som er et inntektsfradrag på maksimalt 150 000 kroner. Fiskerfradraget anslås å redusere skatteinntektene med 215 mill. kroner i 2016.
 
-10
+1.  **<u>N</u><u>æ</u><u>ringsst</u><u>ø</u><u>tte</u>**
 
-10
+*<u>Landbruksst</u><u>ø</u><u>tte</u>*
 
-0
+Landbruk og landbruksbaserte næringer bidrar til aktivitet og sysselsetting i distriktene. Landbruket skal bidra til lønnsom og trygg matproduksjon i tråd med forbrukernes interesser, produsere fellesgoder og bidra til sysselsetting og verdiskaping i hele landet. Landbrukspolitikken har fire overordnede mål: matsikkerhet, landbruk over hele landet, økt verdiskaping og bærekraftig landbruk med lavere utslipp av klimagasser. Innenfor disse rammene er hovedformålet at matproduksjonen skal være kostnadseffektiv.
 
-0
+Landbruket bidrar til spredt bosetting først og fremst ved å gi sysselsettingsmuligheter i utkantstrøk. Ressursgrunnlaget i Norge er spredt og vilkårene for jordbruksdrift varierer. Store deler av jordbruksproduksjonen foregår i distrikter med høy støtte per produsert enhet. 12 mrd. kroner av budsjettstøtten over jordbruks- og reindriftsavtalene i 2016 har distriktspolitiske mål som begrunnelse eller anses som særlig viktig for bosetting i distriktene. De differensierte tilskuddssatsene premierer særlig småskalaproduksjon i distriktene. For eksempel varierer årlig tilskudd per melkeku fra 7 100 kroner for et stort bruk på Jæren til 43 500 kroner for et lite bruk i Finnmark, se figur 10.6.
 
--10
+**<u>\[:figur:figX-X.jpg\]</u>**
 
--10
+1.  <u>Årlig budsjettstøtte per melkeku fordelt på foretak av ulik størrelse i forskjellige regioner, 2016</u>
 
--20
+<u>Landbruks- og matdepartementet.</u>
 
--20
+Nesten to tredeler av den budsjettmessige næringsstøtten går til landbruket (jordbruk, skogbruk og reindrift). I tillegg kommer verdien av skjermingsstøtten som følge av importvernet for landbruksprodukter, målt ved differansen mellom norske råvarepriser og verdensmarkedsprisene. Det er også reduserte skatteinntekter fra jordbruks- og reindriftsfradrag og andre skatte- og avgiftsordninger. Ifølge OECD utgjorde den samlede støtten til jordbruket i Norge 26,2 mrd. kroner i 2015. Skattesubsidier utgjør 1 mrd. kroner mens resten fordeler seg ganske likt på skjermingsstøtte og budsjettstøtte. Støtten tilsvarer 570 000 kroner per årsverk og drøyt 180 pst. av netto inntekter i sektoren. Sammenliknet med 1995 er realverdien av samlet støtte redusert med 4 pst. I samme periode har antall årsverk gått ned med om lag 50 pst., slik at realverdien av samlet støtte per årsverk har økt med om lag 90 pst.
 
--30
+Produktivitetskommisjonen mener at landbrukspolitikken bærer preg av en diffus målstruktur og et komplekst virkemiddelsystem. Kommisjonen peker på at den sterke reguleringen har ført til en lite effektiv ressursbruk og lav verdiskaping i sektoren. I handelspolitikken kan beskyttelsen av jordbruket gå på bekostning av offensive interesser på andre områder, for eksempel på sjømatområdet. Videre er det i liten grad tatt klimahensyn ved utforming av støtten til jordbruket. Sektoren er i stor grad unntatt fra sanksjoner i form av avgifter eller kvoter. Grønn skattekommisjon viser til at de produksjonene som har de største klimagassutslippene per enhet (sau, storfe), også er de som får mest støtte.
 
--30
-Under
-1 000
+Næringer basert på naturressurser kan gi inntekter ut over normal avlønning av arbeid og kapital, såkalt ressursrente. Beregninger fra Finansdepartementet anslår at jordbruket genererte en negativ ressursrente på om lag 7 000 kroner per innbygger i 2016. Samlet tilsvarer det om lag 36 mrd. kroner. Beregningen er usikker og gir ikke et fullstendig uttrykk for hvilket effektivitetstap som følger av landbrukspolitikken. Beregningene fanger ikke opp kostnadene ved skjermingsstøtte og budsjettstøtte, men heller ikke verdien av jordbrukets bidrag til kollektive goder som matsikkerhet, kulturlandskap og bosettingsmønster.
 
-1 0001 999
+Til tross for sterke økonomiske insentiver til å opprettholde sysselsettingen i næringen, har landbrukets betydning for bosetting og sysselsetting vært avtakende i hele etterkrigsperioden. I 2014 var det 43 000 jordbruksbedrifter i Norge, og samlet arbeidsforbruk i jordbruket var beregnet til 47 000 årsverk.[^119] Til sammenligning var det 149 000 jordbruksbedrifter og 180 000 årsverk i jordbruket i 1970. På 2000-tallet var den gjennomsnittlige årlige nedgangen i antall årsverk 4,1 pst. Etter 2010 har den årlige nedgangen vært klart lavere.
 
-2 0003 999
+I likhet med andre næringer skaper landbruket ringvirkninger. En rapport fra Menon[^120] angir for eksempel at innkjøp fra landbruket gir grunnlag for 17 000 sysselsatte i varehandel og andre leverandørnæringer. Landbruket er også en leverandør til næringsmiddelindustrien. Sysselsettingen som følge av landbruket og leverandørnæringene er spredt geografisk. Det er få kommuner hvor sektoren betyr mye for sysselsettingen. Ifølge tall fra SSB var det i 2015 19 kommuner der sysselsetting i jordbruk, skogbruk og fiske etter arbeidssted utgjorde mer enn 20 pst. av total sysselsetting. Disse kommunene er små, og 16 av dem har under 1 000 sysselsatte totalt.
 
-4 0007 999
+Både IMF og OECD har pekt på at det finnes mer effektive virkemidler for å bevare bosetting enn virkemidler som i stor grad tar utgangspunkt i støtte rettet mot jordbruket. IMF skriver i sin vurdering av norsk økonomi og norsk økonomisk politikk for 2016[^121] at en reduksjon av støttenivået til jordbruket vil kunne ha positive fordelingseffekter, samtidig som det vil frigjøre ressurser som kan nyttes til en rimeligere og mer effektiv distriktspolitikk, eller i annen og mer produktiv virksomhet. Hovedmålet i landbrukspolitikken om kostnadseffektiv matproduksjon kunne isolert sett vært ivaretatt mer effektivt og til lavere kostnader dersom andre mål ble vektlagt mindre.
 
-8 00011 999
+*<u>Fiskerin</u><u>æ</u><u>ringen</u>*
 
-12 00019 999
+Fiskeriene, i likhet med landbruket, reguleres ut fra andre hensyn enn de rent økonomiske. Samtidig er fiskerinæringen i hovedsak eksportrettet og konkurranseutsatt, og dermed gjenstand for krav til å drive lønnsomt. Forbedret markedsadgang for fiskerinæringen kan bidra til å styrke lokale næringsgrunnlag og arbeidsmarkeder.
 
-20 00039 999
+I norsk fiskeripolitikk har det vært lagt stor vekt på å opprettholde en differensiert fiskeflåte med mange små fartøy og en stabil geografisk fordeling av aktiviteten, for å opprettholde bosetting og sysselsetting langs kysten. I tillegg til aktiviteten knyttet til det tradisjonelle fisket, har fiskemottak og foredlingsbedrifter på land generert ytterligere aktivitet. Sysselsetting innen fiskerinæringen har likevel vært avtakende i mange år. Ved utgangen av 2015 var det registrert 11 100 fiskere (heltid og deltid) og 5 900 fiskerfartøy. I 1970 var det registrert 43 000 fiskere og 36 200 fiskerfartøy.
 
-40 000- 100 000- 200 000 Norge i alt
-99 999 199 999 og mer
+Utviklingen innen fiskeripolitikken har gått i retning av regulering fremfor subsidier over statsbudsjettet for å oppnå de distriktspolitiske målene. På 1960-tallet ble Hovedavtalen mellom myndighetene og Norges Fiskarlag etablert, og subsidiene til fiskerinæringen vokste. Gjennom EØS-avtalen forpliktet Norge seg til reduksjon av subsidiene til fiskeri, og Hovedavtalen ble sagt opp i 2005. Subsidier over statsbudsjettet som andel av førstehåndsverdien for fiskeflåten, har sunket fra over 30 pst. på 1980-tallet til en svært liten andel i dag. Næringen mottar støtte i form av skatteutgifter, blant annet gjennom det særskilte fiskerfradraget. Fiske og fangst i nære farvann betaler også redusert sats i CO<sub>2</sub>-avgiften på mineralolje, og er fritatt for CO<sub>2</sub>-avgift på naturgass og LPG.
 
-Figur 9.10 Befolkningsvekst i kommunene etter størrelsen fra 1985 til 2015. Sortert etter kommunens
-størrelse i 1985. Prosentvis endring
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
+Fiskeflåten pålegges ulike begrensninger og føringer gjennom kvotereguleringer og deltakerbegrensninger. For at fiskerne skal oppnå stabile og gode inntekter, er det innført reguleringer i førstehåndsomsetningen av fisk, som blant annet gir fiskernes salgslag rett til å fastsette minsteprisene på fisk. For å opprettholde foredlingsindustrien er det innført ytterligere reguleringer, herunder leveringsplikt, bearbeidingsplikt og aktivitetsplikt.
 
-Andel eldre i kommuner etter størrelse
-12
+Fiskeriene er i likhet med landbrukssektoren en næring som har grunnlag for å høste ressursrente. Den potensielle ressursrenten fra fiskeriene er større enn det som i dag realiseres i form av økonomisk overskudd. Det er grunn til å anta at store deler av ressursrenten bindes opp blant annet til å opprettholde en samfunnsøkonomisk lite effektiv fiskeflåte og til føringer om aktivitet på land som reduserer verdiskapingen. Denne måten å disponere ressursrenten på kan likestilles med næringsstøtte, men er ikke synlig over statsbudsjettet. Like fullt utgjør effektiviseringspotensialet en kostnad som fellesskapet bærer. Denne kostnaden er i liten grad kvantifisert. Steinshamn (2005)[^122] har beregnet at fiskeriene i 2002 hadde potensial til å generere en ressursrente på 7 mrd. kroner ved å fjerne overkapasiteten og fornye hele flåten, slik at bare de mest effektive fartøyene ble anvendt. Den realiserte ressursrenten var på det tidspunktet beregnet til å ligge nær null. SSB (2015) har beregnet et avvik mellom optimal og realisert ressursrente på 7 mrd. kroner for 2011. I desember 2016 la utvalget som har vurdert kvotesystemet i fiskeriene fram sin utredning.[^123] Utvalget foreslo å innføre ressursrentebeskatning i fiskerinæringen.
 
-12
-1986
+En viss regulering av fisket er nødvendig for å oppnå god ressursforvaltning og bærekraftige bestander. For mange av reguleringene har det imidlertid vært lagt stor vekt på distriktspolitiske hensyn framfor hensynet til effektiv fangst. Erfaringer fra flere av disse er at de ikke fremmer lønnsomheten i næringen, men i stedet har bidratt til overkapasitet, svekket omstillingsevne og lav lønnsomhet i deler av flåten og foredlingsindustrien.[^124] Hvis lønnsomheten ikke er til stede, er fundamentet for sysselsetting og bosetting svakt. Det er også ressurskrevende å drive administrasjon og kontroll med at reguleringene overholdes. Ved å opprettholde en differensiert flåte med stor geografisk spredning, betales en pris i form av mindre effektiv ressursutnyttelse. Nytten ved å myke opp i fiskerireguleringene, målt ved økt produktivitet og lønnsomhet, må sees i sammenheng med kostnadene en slik oppmykning medfører for enkeltpersoner og lokalsamfunn.
 
-10
+1.  **<u>Samferdsel og transportinfrastruktur</u>**
 
-2016
+En godt utbygd infrastruktur gir grunnlag for verdiskaping i hele landet. God fremkommelighet og lave transportkostnader påvirker lønnsomheten og produktiviteten for bedrifter, og gir befolkningen bedre tilgang på tjenester og mulighet til å pendle til arbeid. Samfunnsøkonomisk nytte er en av flere viktige faktorer i vurderingen av investeringer i infrastruktur, og utbyggingen bør skje effektivt.
 
-10
+Geografien og bosettingsmønsteret i Norge krever omfattende infrastruktur, og det investeres hvert år betydelige midler til vei og jernbane som kommer distriktene til gode. Samferdselsinvesteringer kan være et virkemiddel for å skape regional balanse. Ifølge Bråthen et al (2003)[^125] kan transportinvesteringer bidra til å utjevne press i arbeidsmarkedet, boligmarkedet og trafikk mellom ulike regioner. Det må likevel skilles mellom investeringer som kun gir en omfordeling mellom regioner og investeringer som gir en samlet nasjonal vekst.[^126] Samtidig vil ikke en høy ressursinnsats alene gi effektive og lønnsomme samferdselsinvesteringer som kan bidra til økt verdiskaping i ulike deler av landet. Produktivitetskommisjonen viser at en betydelig andel av veiprosjektene som settes i gang er samfunnsøkonomisk ulønnsomme, dvs. at kostnaden for utbyggingen overstiger nytten av investeringen. Den lave lønnsomheten skyldes at andre hensyn enn lønnsomhet, for eksempel distriktshensyn, tillegges vekt i prioriteringen av prosjekter.
 
-2040
-8
+Lav prioritering av lønnsomme prosjekter kan ifølge Produktivitetskommisjonen skyldes vektlegging av lokale hensyn fremfor en mer helhetlig og lønnsom innretting av prosjektporteføljen.[^127] På en rekke stadier av beslutningsprosessen for samferdselsprosjekter tas det valg som hver for seg kan synes rasjonelle, særlig fra et lokalt perspektiv, men som samlet sett bidrar til samfunnsøkonomisk dårlige løsninger. Minken (2014) skriver for eksempel at lokale aktører kan fremme ulønnsomme prosjekter fordi de i mange tilfeller kun dekker deler av kostnadene, men får mesteparten av nytten fra utbyggingen.[^128]
 
-8
+OECD (2016)[^129] legger stor vekt på at offentlige investeringer i lønnsom infrastruktur kan ha betydelige effekter på tilbudssiden i økonomien og dermed øke et lands vekstevne.
 
-6
+I Nasjonal transportplan 2014–2023 (NTP) er det lagt til grunn at store deler av utbyggingskostnadene skal dekkes gjennom bompengeinnkreving. Bompengefinansiering kan gi høye finansieringskostnader for veiutbyggingen. Veier og annen transportinfrastruktur uten trengsel er dessuten et kollektivt gode. Hvis bompenger benyttes for å finansiere en vei uten køproblemer, og bompengene overstiger drifts- og vedlikeholdskostnadene knyttet til bruken av veien, vil brukerne bli stilt overfor en pris som er høyere enn den samfunnsøkonomiske kostnaden ved bruken. Det gir et velferdstap. Brukerbetaling kan blant annet bety at færre bilister velger å benytte seg av veien, slik at nytten av veiinvesteringene reduseres. På den annen side bidrar bompengefinansiering til at de som har nytte av veien også bidrar til å betale for den. Bompenger bidrar dessuten til at skattefinansieringskostnadene reduseres. Velferdstapet som oppstår ved bompenger må derfor veies opp mot velferdstapet som oppstår ved generell beskatning.
 
-6
+Produktivitetskommisjonen anbefaler blant annet at valg av prosjekter i større grad bør gjøres ut ifra helhetlige samfunnshensyn. Økt effektivitet og lønnsomhet fra samferdselsinvesteringer vil kunne komme hele landet til gode ved at grunnlaget for verdiskaping øker og at transportkostnadene for viktige strekninger reduseres. Økt lønnsomhet krever samtidig endringer i måten investeringene planlegges og gjennomføres. Som Produktivitetskommisjonens første rapport oppsummerer, er urbanisering dels et resultat av økt produktivitet og dels en viktig faktor som kan fremme produktivitetsvekst. Produktivitetskommisjonen viser også at det kan være netto ringvirkninger av samferdselsprosjekter i byområder, som kan gi produktivitetsgevinster utover tidsbesparelse. Samferdselsprosjekter kan også binde sammen arbeidsmarkedsregioner og slik bidra til høyere produktivitet. For infrastrukturen innebærer dette konseptvalg og prioriteringer som støtter opp om tiltak som kan skape og forstørre sammenhengende bo- og arbeidsmarkedsregioner, der dette øker verdiskaping og produktivitet.[^130]
 
-4
+Riksveiene, som staten har ansvar for, utgjør om lag 20 pst. av den samlede lengden på riks- og fylkesveinettet. Riksveiene er hovedårene i transportsystemet og bør derfor planlegges ut ifra overordnede planer og prioriteringer. Det er viktig med godt samarbeid mellom forvaltningsnivåene og en felles forståelse av utfordringene i planarbeidet, slik at utviklingen av transportnettet blir helhetlig og mer lønnsom. Økt bruk av statlig reguleringsplan for samferdselsinvesteringer vil kunne være ett tiltak for rasjonell planlegging og større lønnsomhet i samferdselssektoren.
 
-4
+1.  **<u>Forvaltningens organisering</u>**
 
-2
+Det offentlige, og især kommunesektoren, står for en stor del av sysselsettingen i hele landet. Den statlige forvaltningens geografiske struktur vil derfor henge tett sammen med befolkningsmønsteret. Samtidig vil den kommunale og regionale strukturen i seg selv ha betydning for bosettingen i distriktene. Dersom offentlig sysselsetting i stor grad skal søke å motvirke strukturendringer i de private delene av økonomien, kan det komme i konflikt med målet om en effektiv offentlig sektor. Distriktspolitiske hensyn må veies mot målene om sterke fagmiljøer, en effektiv kommunesektor og en hensiktsmessig kommune- og regionstruktur.
 
-2
+*<u>Ny kommunestruktur</u>*
 
-0
+Det er nå 50 år siden forrige kommunereform. Kommunene har fått betydelig større ansvar for velferdsoppgaver siden den gang. Det har vært en sterk vekst både i omfanget av og i kompleksiteten og innholdet i tjenester kommunene har fått ansvaret for.
 
-0
-under
-1 000
+Kommunestrukturen er langt på vei historisk begrunnet. Avstander var et vesentlig større problem for 50 år siden enn i dag. Bedret infrastruktur og teknologi har økt rekkevidden til innbyggerne. Dagens kommunestruktur ble i stor grad fastsatt på 1960-tallet, før bilen ble allemannseie og mens flyreiser fortsatt var svært dyre og rutetilbudet var mindre utbygd. I dag er landet vesentlig bedre knyttet sammen, både på lokalnivå og i landet som helhet. Utviklingen innen digital infrastruktur gjør også at behovet for fysisk nærhet til en rekke tjenester er redusert.
 
-10001 999
+Befolkningsveksten har kommet i byområdene, mens det har vært en nedgang i bosettingen i mindre distriktskommuner. Samtidig har befolkningen i de mindre distriktskommunene blitt stadig eldre. Dette innebærer at befolkningsgrunnlaget i en del små kommuner har gått ytterligere ned, mens det har økt i andre, hovedsakelig større, kommuner.
 
-20003 999
+Det er tverrpolitisk enighet om at befolkningen bør ha et mest mulig likeverdig offentlig tjenestetilbud i hele landet. Regjeringen legger våren 2017 fram forslag til ny kommunestruktur for Stortinget. Målet for reformen er gode og likeverdige tjenester til innbyggerne, en mer helhetlig og samordnet samfunnsutvikling, bærekraftige og økonomisk robuste kommuner og et styrket lokaldemokrati. Det er blant annet innført differensiering mellom frivillige og ufrivillige smådriftsulemper, og distriktstilskuddene er i større grad målrettet mot kommuner med distriktspolitiske utfordringer. Inntektssystemet er dermed gjort noe mer nøytralt med hensyn til kommunestruktur, ved at kommunene ikke i like stor grad som før kompenseres for å være frivillig små.
 
-4 0007 999
+Mange av dagens kommuner er for små til selv å ha tilstrekkelig store fagmiljøer og kompetanse på oppgavene som de har ansvar for, og det er smådriftsulemper både i administrasjonen og i tjenesteproduksjonen som kompenseres gjennom inntektssystemet for kommunesektoren. Den statlige detaljstyringen av kommunesektoren har økt, og kommunene har de senere årene flyttet flere oppgaver inn i interkommunale samarbeid, for å sikre tilstrekkelig kompetanse og for å motvirke smådriftsulemper. OECD (2016) peker på at selv om intensjonen om å tilby tjenester effektivt gjennom interkommunale samarbeid er god, er antallet avtaler og deres kompleksitet krevende for kommunene å håndtere. I tillegg kan avtalene potensielt utgjøre et demokratisk problem fordi politisk valgte representanter i den enkelte kommune vil kunne få mindre innflytelse over tjenestene.
 
-8 00011 999
+Det er i dag også mange små kommuner i tettbygde strøk, og en del kommuner har vokst sammen i den forstand at de ikke lenger utgjør selvstendige bo- og arbeidsmarkedsregioner. I 2014 jobbet 34 pst. av befolkningen i en annen kommune enn de bodde i. I byregioner har regionsentrene flere arbeidsplasser enn bosatte, slik at det gjerne er høy grad av pendling fra omlandet og inn til regionsenteret. For grunnleggende kommunale tjenester, som barnehage, skole og eldreomsorg, er det viktig med nærhet mellom innbyggerne og tjenestene, slik at reiseavstanden ikke blir for stor.
 
-12 00019 999
+En mer krevende situasjon for offentlige finanser kombinert med en demografisk utvikling med en høyere andel eldre, sterk vekst i kommunenes oppgaver og ansvar, samt behovet for en mer samordnet planlegging, legger press på kommunenes kapasitet og kompetanse. Færre og større kommuner vil bidra til å opprettholde og videreutvikle kommunenes muligheter til å gi gode tjenester til innbyggerne og en god samfunnsutvikling. Utviklingstrekkene peker i retning av og forsterker behovet for at kommunene må bli større for å ivareta sine oppgaver i fremtiden.
 
-20 00039 999
+Produktivitetskommisjonen ga støtte til en ambisjon om en omfattende kommunereform og pekte på at i et samfunnsøkonomisk perspektiv vil en bedre kommunestruktur i byområder gi de største gevinstene, fordi det er her de fleste innbyggerne bor og de fleste ressursene brukes. En fragmentert kommunestruktur innenfor en arbeidsmarkedsregion, kan gjøre at enkeltkommuners ønske om lokal vekst kommer i konflikt med hensynet til et økonomisk og miljømessig bærekraftig utbyggingsmønster og transportsystem for regionen som helhet. Særlig i tettbygde områder vil det derfor være gunstig om kommunestrukturen tilpasses slik at sammenhengende bo- og arbeidsmarkedsregioner samles under felles styringsorganer som gir bedre mulighet for helhetlig planlegging av kollektivtransport, arealutnyttelse, næringsutvikling mv.
 
-40 000- 100 000- 200 000
-99 999 199 999 og over
+*<u>St</u><u>ø</u><u>rre regioner med et tydelig ansvar for samfunnsut</u><u>vikling</u>*
 
-Norge i
-alt
+Produktivitetskommisjonen pekte på at selv om vi får til en mer rasjonell kommunestruktur, bør kommunesammenslåinger i de største arbeidsmarkedsregionene suppleres med sterkere regional samordning. OECD (2016) sluttet seg til Produktivitetskommisjonens vurderinger av behovet for kommunereform og fremhevet blant annet at større kommuner vil kunne danne grunnlag for å gi lokale myndigheter større frihet og utvidede oppgaver.
 
-Figur 9.11 Andelen 80 år og eldre i kommuner etter størrelse. Sortert etter størrelsen på kommunen i
-2016. 1986, 2016 og 2040
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
+Det er bare gjort mindre endringer i fylkesstrukturen de siste 200 årene. Dagens fylkesinndeling har ligget fast siden 1844, med unntak av den besluttede sammenslåingen av Trøndelag i 2018 og innlemmelse av Bergen i Hordaland i 1972. Samtidig har det skjedd store endringer innen blant annet infrastruktur, kommunikasjon og bosetting som kan tilsi at denne strukturen ikke lenger er rasjonell. Regjeringen legger våren 2017 fram forslag til ny fylkesstruktur. Regionreformen tar sikte på en reduksjon fra dagens 18 til om lag ti nye regioner. Den regionale inndelingen bør favne større og mer funksjonelle regioner, som kan få en tydeligere rolle innenfor samfunnsutvikling. Reformen skal legge til rette for utvikling og vekst i alle deler av landet, ut fra regionale muligheter og fortrinn, og for bedre samordning av sektorer og prioriteringer.
 
-mulighet til å utvikle et mer helhetlig tjenestetilbud til innbyggerne.
-Større kommuner vil også kunne gi mulighet
-for en mer effektiv administrasjon og ledelse og
-frigjøre ressurser til å styrke kommunenes velferdstjenester. En mer profesjonell administrasjon
-og ledelse kan gi fornyelse av tjenester og arbeidsformer. Større fagmiljøer kan gi mer stabile
+*<u>Statens regionale struktur</u>*
 
-arbeidsmiljøer, bredde i kompetansen og en bredere tiltaksportefølje. Kommunegrenser som i
-større grad samsvarer med funksjonelle bo- og
-arbeidsmarkedsregioner, vil kunne legge forholdene bedre til rette for et rasjonelt utbyggingsmønster. Særlig i byområdene kan mer helhetlig
-samfunnsplanlegging gi betydelige gevinster.
+I dag er det lite sammenfall mellom fylkesinndelingen og statlige etaters regioninndeling, og ulike etater har ulik regioninndeling. På noen områder kan det være gode grunner til dette. Likevel fremstår enkelte forskjeller i grensedragningene som tilfeldige, for eksempel der hovedårsakene er historiske eller der fylkesstrukturen ikke har vært tatt med i statlige sektorers vurderinger på egne områder. Ved inngangen til 2016 hadde 38 statlige etater valgt 36 ulike regionale inndelinger. Selv etater med nokså likeartede oppgaver rettet mot beredskap, justis og kommunal virksomhet (klage- og tilsynsorganer, annen tjenesteyting mv.) har til dels svært ulike regioninndelinger. Staten har som oftest valgt færre og større regioner enn fylkene, og den vanligste statlige regioninndelingen er en struktur med fem regioner. Flere av de statlige regioninndelingene går på tvers av fylkesgrensene, slik at ulike deler av fylkene tilhører ulike regioner for de berørte statlige etatene.
 
-[Side 184]
+Kommunene rapporterer om at den største utfordringen med å forholde seg til statlige etater, er det store antallet statlige aktører, med ulike interesser, forventninger og rapporteringskrav.[^131] Kommunene kan som hovedregel treffe planvedtak med rettslig bindende virkning, hvis det ikke er konflikt med statlige myndigheter. Berørte statlige og regionale organer, andre berørte kommuner og Sametinget kan fremme innsigelse til forslag til kommuneplanens arealdel og reguleringsplan. Totalt gir dette 22 innsigelsesmyndigheter, i tillegg til nabokommuner. Det er særlig fylkeskommunen og fylkesmannen som kommer med innsigelser til arealplaner. Fylkeskommunene rapporterer om liknende synspunkter og erfaringer som kommunene i samhandling med statlige etater. De opplever at staten ikke er koordinert i sin opptreden, og at styringssystemet i staten ikke legger til rette for regional samhandling på tvers av sektorer. Nilsen og Langset (2015) finner videre at oppgave- og rollefordelingen mellom fylkesmann og fylkeskommune er preget av en viss kompetansestrid. Rapporten konkluderer med at den regionale inndelingen av statlig forvaltning i hovedsak er styrt av sektorspesifikke interesser og hensyn, med liten vekt på koordinering med andre statlige virksomheter eller med fylkeskommuner og kommuner.
 
-184
+Et godt samspill mellom statlig sektoradministrasjon og den kommunale og fylkeskommunale forvaltningen er en forutsetning for effektiv forvaltning. Større og færre regioner vil legge til rette for at statens regionale struktur i større grad kan vurderes samordnet med regiongrensene. Dette vil også kunne legge til rette for bedre samhandling innad i staten. Som del av regionreformen vil regjeringen gjennomgå de statlige regiongrensene i lys av de nye grensene for regionalt folkevalgt nivå, med sikte på å styrke samhandlingen mellom staten og regionalt folkevalgt nivå.[^132]
 
-Meld. St. 29
-Perspektivmeldingen 2017
+*<u>Statlig lokaliseringspolitikk</u>*
 
-Kommunenes finansieringssystem må understøtte en hensiktsmessig kommunestruktur. Inntektssystemet utjevner inntektene mellom kommunene for å skape grunnlag for et likeverdig tjenestetilbud i alle kommuner. Et hovedprinsipp i
-inntektssystemet er at det kun skal kompensere
-for ufrivillige kostnadsulemper. Fram til nå har
-likevel kommunene blitt kompensert fullt ut for
-smådriftsulemper på kommunenivå, til tross for at
-smådriftsulemper knyttet til lavt innbyggertall er
-frivillige i tilfeller der ulempene kan reduseres
-gjennom interkommunalt samarbeid eller kommunesammenslutninger. I hvilken grad smådriftsulempene kan reduseres på denne måten vil
-variere fra kommune til kommune. I inntektssystemet fra 2017 skilles det mellom frivillige og ufrivillige smådriftsulemper, og kommunene kompenseres nå bare delvis for det som defineres som frivillige smådriftsulemper. Det kan bidra til å gi
-bedre insentiver for kommunesammenslåinger.
-Inntektsutjevningen for kommunene omfatter
-ikke konsesjonskraftsinntekter eller eiendomsskatt. Enkelte kraftkommuner sitter derfor igjen
-med svært høye inntekter per innbygger, noe som
-kan være til hinder for at kommunene frivillig skal
-endre kommunegrensene.
-Fylkeskommunestrukturen har ligget fast
-siden begynnelsen av 1970- tallet. Fylkesinndelingen bygger på de tidligere amtsstrukturene, og
-dagens regioninndeling er dermed i all hovedsak
-over 170 år gammel. På samme måte som for kommunegrensene går dagens fylkesgrenser delvis på
-tvers av reisemønstre, bolig- og arbeidsmarkedsregioner og næringsstrukturer, slik at god planlegging av arealer og funksjonelle strukturer vil
-kreve at det geografiske perspektivet er større
-enn dagens fylker.
-God samhandling mellom kommuner, fylkeskommuner og statlige regionale etater er viktig
-for å skape en god ressursutnyttelse. Grensene til
-viktige regionale statlige samarbeidspartnere har
-blitt endret de siste tiårene og sammenfaller ikke
-lenger med de politiske regiongrensene. Det er
-også behov for å vurdere utformingen av statens
-regionale strukturer for å få til best mulig samhandling og samordning på regionalt nivå, se
-omtale i kapittel 10.
+Den statlige lokaliseringspolitikken medvirker også til en fordeling av statlige arbeidsplasser i hele landet. Valg av lokalisering for statlige arbeidsplasser kan bidra til å støtte oppunder lokale kompetansearbeidsplasser og til å utvikle robuste regionale arbeidsmarkeder.
 
-9.4.2
+Lokalisering av statlige virksomheter må legge til rette for at innbyggere, næringsliv og andre aktører får gode statlige tjenester, og at virksomhetene er i stand til å løse sine samfunnsoppdrag. Dette forutsetter at virksomhetene har mulighet til å rekruttere relevant kompetanse lokalt eller regionalt. I tillegg er egnet infrastruktur en forutsetning for vellykket lokalisering av statlige arbeidsplasser.
 
-Styrings- og finansieringsprinsipper
+Statlige arbeidsplasser er gjennomgående godt fordelt utover landet.[^133] På 1960- og 70-tallet var statlig lokaliseringspolitikk knyttet til å redusere pressproblemer i hovedstadsregionen. I 2003 besluttet daværende regjering å flytte en rekke tilsyn, med drøyt 900 statlige arbeidsplasser, ut av Oslo. I 2017 har regjeringen lagt fram en plan for lokalisering av statlige arbeidsplasser.
 
-Politiske budsjettvedtak setter rammene for ressursbruken i offentlig sektor og angir prioriteringer mellom omfanget av og kvaliteten på ulike
-offentlige tjenester. For å oppnå en effektiv drift
-må virksomhetene holdes ansvarlige for sine
+Kommunesektoren er imidlertid en langt større arbeidsgiver og tjenesteleverandør enn staten. Andelen kommunalt ansatte er også større i mindre arbeidsmarkeder, se figur 10.7.
 
-2016–2017
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-resultater, og budsjettene være troverdige som
-styringsdokumenter. Mål- og resultatstyring er et
-sentralt prinsipp i staten og i styringen av underliggende virksomheter. Det handler om å omsette
-politikk og faglige funderte strategier til langsiktige mål og resultatkrav. Deretter skal resultater
-vurderes opp mot målene, og informasjonen brukes til styring, kontroll og læring.
-Kommunesektoren har ansvaret for om lag
-halvparten av den offentlige tjenesteproduksjonen. Kommunesektoren er rammestyrt. Det innebærer at kommunene selv har ansvar for å tilpasse
-aktiviteter, tjenesteyting og ressursbruk til de fastsatte inntektsrammene, innenfor gjeldende lover
-og regelverk. Finansieringen består i hovedsak av
-skatteinntekter, bevilgninger over statsbudsjettet
-og gebyrer (brukerbetaling). Bevilgningene over
-statsbudsjettet gis dels som rammetilskudd og
-dels som øremerkede tilskudd til bestemte formål. Skatteinntektene og rammetilskuddet fra staten utgjør frie midler. De frie inntektene er basisfinansiering av sentrale velferdstjenester som blant
-annet barnehage, skole og eldreomsorg.
-Det finansielle ansvarsprinsippet innebærer at
-den som har beslutningsmyndighet også skal
-bære kostnaden ved beslutningen. Prinsippet
-fremmer kostnadseffektive løsninger. Det gir
-også et oversiktlig ansvarsforhold og reduserer
-rommet for strategiske tilpasninger. Når
-ansvarsprinsippet kombineres med rammestyring, forsterkes insentivene til effektiv ressursbruk siden kommunene eller virksomhetene
-også får beholde eventuelle effektiviseringsgevinster.
-Det finansielle ansvarsprinsippet ligger til
-grunn for finansieringen av kommunesektoren,
-men overholdes ikke fullt ut i dag. Det gjelder
-særlig ordninger der kommunen har vedtakskompetanse, men hvor utgiftene helt eller delvis dekkes av staten. For eksempel dekker staten 80 pst.
-av kommunenes utgifter utover et visst nivå per
-bruker i toppfinansieringsordningene for ressurskrevende omsorgstjenester. Formålet med ordningen er å gi et godt tilbud til alle brukere uten
-for store konsekvenser for den enkelte kommune.
-Det er særlig viktig i små kommuner der en
-enkelt bruker kan gi store utslag i budsjettet. En
-refusjonsgrad på 80 pst. gir svake insentiver til å
-begrense ressursbruken og vurdere om andre
-løsninger kan gi økonomiske besparelser og
-minst like god behandling. Utbetalingene under
-ordningen har økt betydelig siden den ble innført,
-se figur 9.12.
+1.  <u>Andel sysselsatte i prosent etter sektor og arbeidssted 4. kvartal 2015</u>
 
-[Side 185]
+<u>Statistisk sentralbyrå</u>
 
-2016–2017
+1.  **<u>En b</u><u>æ</u><u>rekraftig regional- og distriktspolitikk </u><u>–</u><u> sterke regioner i</u><u> </u><u>hele landet</u>**
 
-Meld. St. 29
-Perspektivmeldingen 2017
+En fremtidsrettet og bærekraftig regional- og distriktspolitikk må ta utgangspunkt i faktorene som påvirker hvor folk bosetter seg og hvor arbeidsplasser lokaliseres. At mange som i utgangspunktet kan bidra, står utenfor arbeidslivet, innebærer et stort tap for samfunnet. Det tilsier at det er behov for en aktiv politikk som støtter opp om at en størst mulig andel av landets menneskelige ressurser og naturressurser blir tatt i bruk. Langsiktig omstillingsevne og et konkurransedyktig næringsliv i distriktene er en forutsetning for dette.
 
-Utviklingen i toppfinansieringsordningen
-10
+Politikken må rettes inn mot hva som er mulig å oppnå og hva som virker. Politikken må derfor utnytte drivkreftene som ligger i teknologisk utvikling og økende utdanningsnivå i befolkningen. Det krever robuste arbeidsmarkeder av en viss størrelse og med et visst mangfold for velfungerende arbeidsmarkedsregioner i hele landet.
 
-10
-Utbetalinger i mrd. kr.
-8
+OECD (2016) anbefaler at både målsetninger og virkemidler for den brede regional- og distriktspolitikken i mindre grad brukes til å opprettholde «status quo» gjennom subsidier til for eksempel landbruket. I stedet bør innsatsen kanaliseres mot tiltak som underbygger langsiktig økonomisk bærekraft, også i mindre sentrale strøk.
 
-Antall mottakere
-i 1 000 personer
+En areal- og transportpolitikk som legger til rette for høy kollektivdekning i byområder, er vesentlig for et kostnadseffektivt transportsystem. Fortetting rundt kollektivknutepunkt i byområdene vil være sentralt. Samtidig kan transport- og infrastrukturinvesteringer bidra til å øke produktiviteten ved kortere reisetider og sammenkoblede arbeidsmarkeder. Bedre teknologi og utbygging av digital infrastruktur kan også bidra til at avstand er mindre viktig enn før. De største gevinstene oppnås dersom de mest lønnsomme prosjektene prioriteres. Det fremmer økonomisk vekst og dermed bærekraftige regioner.
 
-8
+En mer krevende situasjon for offentlige finanser i årene fremover tilsier en vridning i virkemiddelbruken. En bærekraftig politikk bør både legge til rette for å benytte menneskelige ressurser og naturressurser i hele landet og dra nytte av fordelene ved regionalisering og lokale vekstsentra. Lønnsom utbygging av infrastruktur og en fornuftig organisering av offentlig forvaltning kan spille en sentral rolle. Både kommunestrukturen og regionstrukturen samt den regionale inndelingen av ulike statlige etater må bygge opp under bærekraftige bo- og arbeidsmarkeder i hele landet. Motstykket vil være en struktur som vil være svært kostbar, som svekker vekstgrunnlaget i økonomien og som vil gjøre det vanskelig å opprettholde kvaliteten på offentlige tjenester over tid.
 
-6
+1.  **<u>Regjeringens strategi</u>**
 
-6
+En bærekraftig regional- og distriktspolitikk må legge til rette for å utnytte menneskelige ressurser og naturressurser i hele landet. Vi må vektlegge fordelene ved regionalisering og lokale vekstsentra og at bærekraftige byer og sterke distrikter kan dra nytte av hverandre. Regjeringen mener viktige elementer for å møte regional- og distriktspolitiske utfordringer vil være:
 
-4
+- *<u>B</u><u>æ</u><u>rekraftige bo- og arbeidsmarkedsregioner.</u>*<u> Velfungerende arbeidsmarkeder spiller en avgjørende rolle for lokal og regional samfunnsutvikling både i byregioner og i spredtbygde områder. Avstandsulemper kan reduseres ved bruk av bedre teknologi, utbygging av digital infrastruktur og fornuftige investeringer i vei og jernbane.</u>
 
-4
+- *<u>Langsiktig omstillingsevne og konkurransedyktig n</u><u>æ</u><u>ringsliv.</u>*<u> Regional- og distriktspolitikken må både legge til rette for å bruke menneskelige ressurser og naturressurser i hele landet, og dra nytte av fordelene ved regionalisering. Det bør legges vekt på virkemidler som styrker de langsiktige forutsetningene for konkurranseevne og regional vekst. Bedre markedsadgang for norske distriktsnæringer kan styrke lokale næringsgrunnlag og arbeidsmarkeder, blant annet innen fiskeri.</u>
 
-2
+- *<u>Virkemidler som virker. </u>*<u>Det bør skilles tydelig mellom mål og virkemidler i regional- og distriktspolitikken. Virkemidler bør velges ut fra hvor treffsikkert og effektivt de bidrar til måloppnåelse.</u>
 
-2
-
-0
-2004 2006 2008 2010 2012 2014
-
-0
-2016 20171
-
-Figur 9.12 Utviklingen i utbetalinger
-i toppfinansieringsordningen for ressurskrevende
-tjenester og antall mottakere
-1
-
-Anslag i statsbudsjettet for 2017.
-Kilde: Kommunal og moderniseringsdepartementet.
-
-Øremerkede ordninger kan brukes for å styre
-kommunale prioriteringer til bestemte formål,
-men omfattende bruk kan gi uheldige insentiver
-til effektivisering. Kommuner som allerede har et
-godt utbygd tjenestetilbud på områder hvor
-utbygging finansieres med øremerkede tilskudd,
-vil ikke ha behov for statlige tilskudd på det aktuelle området. Samtidig vil det kunne oppleves som
-urettferdig at tilskuddet premierer kommuner
-som ikke har bygd ut det aktuelle tjenestetilbudet.
-Dette kan gi strategiske tilpasninger for senere tildelinger. Øremerkede tilskudd vil dessuten ofte
-medføre et betydelig administrativt merarbeid
-både lokalt og sentralt. I tillegg undergraves den
-makroøkonomiske kontrollen som ligger i et rammefinansieringssystem, og kommunene får dårligere oversikt over den samlede økonomiske rammen ved planlegging og budsjettering.
-Gjennom de siste tiårene er kommunene i
-økende grad blitt tillagt oppgaver gjennom ulike
-særlover, særlig på utdannings-, helse og sosialområdet. Innenfor hjemmesykepleie, praktisk
-bistand og opplæring, hjemmehjelp og avlastningstiltak er det blitt en sterkere rettighetsfesting. Målet er å styrke innbyggernes rettssikkerhet og å gi sterkere føringer for et godt tilbud på
-det enkelte områder. Samtidig medfører slike ordninger betydelig merarbeid og beslaglegger
-
-185
-
-større ressurser i kommunene. Implisitt innebærer de dermed også en nedprioritering av
-andre områder, uten at dette er uttalt.
-Også bemanningsnormer sikter mot å sikre et
-godt og likeverdig tilbud på utvalgte områder, på
-tvers av kommuner. Samtidig låser de kommuner
-eller virksomheter til fastsatte løsninger. Kostnadene kan bli svært høye, og begrense interessen
-for å investere i nye og innovative løsninger som
-kan gi bedre tilbud med lavere bemanning.
-
-9.4.3 Planlegging og beslutningsgrunnlag
-For å kunne prioritere riktig er det viktig at offentlige beslutninger er basert på god kunnskap om
-konsekvenser og kostnader. Ufullstendig eller
-manglende utredning øker risikoen for at det fattes beslutninger som ikke kan gjennomføres, som
-gir uønskede virkninger eller som innebærer sløsing med samfunnets ressurser. I tillegg kan det
-bli nødvendig å måtte prioritere mellom eksisterende ordninger og nye ordninger. Ifølge NOU
-2015: 14 (Bedre beslutningsgrunnlag, bedre styrking) er vesentlige forutsetninger for å sikre et
-godt beslutningsgrunnlag at det gjennomføres tilfredsstillende mål- og problemanalyser, at alternative virkemidler vurderes og at konsekvensene er
-tilfredsstillende utredet før tiltak vedtas.
-Utredningsinstruksen er et sentralt regelverk
-som stiller krav om utredning av konsekvenser
-ved ulike tiltak. Et viktig element er krav om å
-identifisere og involvere de som berøres gjennom
-nytte- og kostnadsanalyser og at det skal redegjøres for når tiltaket vil få vesentlige budsjettmessige virkninger for staten. Konsekvensutredninger skal omfatte konsekvensene for statlig, fylkeskommunal og kommunal forvaltning, i tillegg til
-konsekvenser for næringsliv og personer. Alternative løsninger og alternativkostnader skal som en
-regel også vurderes. Synliggjøring av konsekvenser bidrar til at de mest lønnsomme prosjektene
-kan bli gjennomført og at planer og rammer fastsettes på bakgrunn av en samlet prioritering av
-ulike formål innenfor det til enhver tids gjeldende
-handlingsrom.
-For å vurdere et offentlig tiltak må det fremskaffes systematisk og mest mulig fullstendig og
-sammenliknbar informasjon om ulike nytte- og
-kostnadsvirkninger. Så langt det lar seg gjøre tallfestes alle positive og negative effekter av et tiltak,
-herunder virkninger for miljø, helse og sikkerhet.
-Dersom summen av alle nyttevirkninger av tiltaket er større enn summen av kostnadene, defineres tiltaket som samfunnsøkonomisk lønnsomt
-(NOU 2009: 16 Globale miljøutfordringer – norsk
-
-[Side 186]
-
-186
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-politikk). Nytte- kostnadsanalyser er særlig viktig
-for større investeringsprosjekter.
-Både Produktivitetskommisjonen og Børmerutvalget (NOU 2015: 14) har pekt på at det er et
-problem i flere sektorer at prosjekter endrer
-omfang vesentlig underveis i planleggingsfasen.
-Det kan medføre til dels betydelige kostnadsøkninger. Det er også problematisk dersom det medfører at staten gjennomfører prosjekter som ikke
-ville ha blitt valgt dersom de sanne kostnadene
-var kjent da man foretok konseptvalget.
-
-9.4.4 Reformer
-Politisk initierte tiltak, enten i form av enkelttiltak
-på bestemte områder eller reformer som favner
-bredere, er viktig for å få til en mer effektiv ressursbruk i offentlig sektor. Store og omfattende
-endringer kan være krevende å gjennomføre fordi
-kostnader og ulemper kommer raskt, mens de
-økonomiske gevinstene først kan hentes ut etter
-flere år. Et viktig element for å lykkes med en
-reform er ifølge OECD at den er basert på solid
-forskning og analyser i uavhengige fagmiljøer.
-Gode analyser bidrar til å bedre kvaliteten på
-reformer og til å øke sannsynligheten for at reformer får støtte. Gode analyser bidrar også til at de
-forespeilede gevinstene blir realisert. Flere reformer er blitt til gjennom formaliserte prosesser der
-regjeringer har invitert partene i arbeidslivet til å
-delta. Utsiktene for at en reform blir vellykket
-øker dersom myndighetene har fått et klart mandat fra velgerne.
-Avbyråkratiserings- og effektiviseringsreformen (ABE-reformen) som ble iverksatt i 2015,
-innebærer en forutsigbar årlig reduksjon i inntektsrammene til offentlige virksomheter. Slik
-skal deler av gevinstene fra generell og underliggende produktivitetsvekst tilfalle fellesskapet,
-samtidig som virksomhetene stadig må effektivisere egen virksomhet. ABE-reformen gir insentiver til langsiktig arbeid for en mer effektiv statlig
-drift. Samtidig skapes et handlingsrom i statsbudsjettet til andre prioriterte formål. I løpet av de tre
-årene siden reformen ble satt i verk, har det blitt
-frigjort 6,4 mrd. kroner over statsbudsjettet.
-Andre strukturelle effektiviserings- og omstillingstiltak må komme i tillegg til ABE-reformen.
-Det kan være omorganisering av enheter, roller
-og ansvarsområder og/eller omlegging av
-arbeidsprosesser internt i en virksomhet eller
-mellom virksomheter.
-Flere nylig iverksatte reformer tar sikte på å
-bedre kvaliteten på tjenestene og fremme mer
-effektiv ressursbruk. Blant annet er det lagt opp
-
-2016–2017
-
-til endringer i strukturen i universitets- og høyskolesektoren. Ressursene skal samles på færre,
-men sterkere institusjoner og derigjennom styrke
-kvaliteten på utdanningen og forskningen. Samtidig skal tilgangen til høyere utdanning være god
-over hele landet, og institusjonenes regionale
-rolle skal videreutvikles. Gjennom nærpolitireformen er antall politidistrikter redusert og antall tjenestesteder skal reduseres. Færre politidistrikter,
-etablering av fellestjenester for administrative
-funksjoner og endret lokal tjenestestedsstruktur
-skal bidra til en mer effektiv tjenesteproduksjon i
-politiet.
-Gjennom jernbanereformen og opprettelsen
-av Nye Veier AS er det tilrettelagt for en mer
-effektiv vei- og jernbanesektor. Et viktig grep i
-reformene er mindre politisk detaljstyring og mer
-operasjonell frihet for de ulike virksomhetene.
-Veiselskapet skal legge helhetlig utbygging og
-samfunnsøkonomisk lønnsomhet til grunn for prioriteringene, og har identifisert store muligheter
-for å kunne redusere kostnader og øke nytten av
-prosjektporteføljen. Gjennom jernbanereformen
-gjennomføres det endringer med vekt på sterkere
-kundeorientering og større effektivitet, herunder
-økt vekt på konkurranse og bedre samordning og
-styring av sektoren.
-Det er også innført fritt behandlingsvalg i spesialisthelsetjenesten. Reformen skal redusere ventetidene, øke valgfriheten for pasientene og stimulere de offentlige sykehusene til å bli mer effektive. Fritt behandlingsvalg skal øke mulighetene
-for å ta i bruk ledig kapasitet i sykehusene, og
-samtidig legge til rette for at de offentlige sykehusene kan sammenlikne seg med nye tjenesteytere og forbedre egen virksomhet for å beholde
-fornøyde pasienter.
-I de senere årene er skatte- og avgiftsforvaltningen modernisert og effektivisert. Fra 2017 har
-skatteetaten overtatt alt ansvar for særavgifter og
-merverdiavgift ved innførsel fra tolletaten. Fastsetting, innkreving og kontroll av skatter og avgifter har med dette fått en hensiktsmessig plassering i skatteetaten. Samtidig har skatteetaten fått
-fullmakt til å sette i gang et arbeid for å redusere
-antall kontorenheter. Tolletaten er på sin side styrket og rendyrket til grensekontroll og vareførsel
-for å møte fremtidige utfordringer på grensen.
-Formålet med endringene har vært å legge til
-rette for en mer effektiv oppgaveløsning, redusert
-ressursbruk og forenkling for innbyggerne og
-næringslivet. Det er også et mål å styrke bekjempelsen av svart økonomi og å få en bedre grensekontroll.
-
-[Side 187]
-
-2016–2017
-
-187
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-9.4.5 God bruk av digitale løsninger
-Bruk av ny teknologi er viktig for produktivitetsutviklingen i privat sektor, og kan gi store gevinster
-også i offentlig sektor. I internasjonal sammenheng var norsk forvaltning tidlig ute med å ta i
-bruk digital teknologi. Økt digitalisering i rapportering og saksbehandling har bidratt til mer effektiv ressursanvendelse innenfor flere områder i
-offentlig forvaltning, men potensialet for ytterligere effektivisering er fortsatt betydelig.
-Bruk av IKT skal legge grunnlaget for lavere
-ressursbruk for de som rapporterer eller sender
-søknader til det offentlige. Dermed bedres også
-produktiviteten i næringslivet og tilgangen til
-informasjon for husholdninger og bedrifter. IKT
-kan også gi mulighet til å utvikle nye og bedre tjenester.
-Norske innbyggere og bedrifter er raske til å
-ta i bruk ny og tilgjengelig teknologi. Det gjelder
-også i samhandlingen med det offentlige, se figur
-9.13. Det er dessuten flere eksempler på at offentlig sektor har kommet langt i å ta i bruk mulighetene digitalisering gir. Tall fra OECD viser at innkrevingskostnadene per skattekrone i Norge har
-falt fra 0,7 pst. i 2005 til 0,5 pst. i 2009, mens gjennomsnittet i OECD var på 1,0 pst. Elektronisk selvangivelse er en del av denne effektiviseringen.
-
-Eksempler fra helse- og omsorgssektoren er
-e-reseptordningen og felles kjernejournal, som
-både innebærer besparelse for offentlig sektor og
-mer effektive tjenester for brukerne.
-Statlige virksomheter må arbeide systematisk
-for at investeringer i nye digitale løsninger gir forventede resultater og at gevinster realiseres. Erfaringer fra andre land og fra andre sektorer viser at
-vellykkede digitaliseringsprosjekter krever en
-klar strategi og ledelse og at det etableres planer
-for gevinstrealisering.
-Produktivitetskommisjonen pekte på at det er
-et stort uutnyttet potensial for effektivisering i forvaltningen gjennom bruk av IKT. Kommisjonen
-fremhever behovet for samarbeid mellom kommunene og staten på dette området. Automatiserte tjenester, gode selvbetjeningsløsninger og
-«tjenestekjeder» der relevant informasjon er forhåndsutfylt, forutsetter at forvaltningen gjenbruker informasjon som forvaltningen allerede har.
-Ved å legge til rette for samordning, bruk av felles
-arkitektur og utvikling av felleskomponenter kan
-en dermed oppnå store ressursbesparelser både i
-offentlig sektor, men også i privat sektors samhandling med det offentlige.
-I stortingsmeldingen Digital agenda for Norge
-legges det opp til en mer systematisk samordning
-av statlige og kommunale IKT-løsninger. Statlige
-
-Digitalisering i offentlig sektor
-A. Personer som har kommunisert med offentlige
-myndigheter siste 12 måneder. 2013
-
-B. Foretak som har samhandlet med offentlige
-myndigheter siste 12 måneder. 2013
-
-100
-
-100
-
-100
-
-80
-
-80
-
-80
-
-60
-
-60
-
-60
-
-60
-
-40
-
-40
-
-40
-
-20
-
-20
-
-20
-
-20
-
-0
-
-0
-
-0
-
-0
-
-100
-For å skaffe informasjon
-
-Figur 9.13 Digitalisering i offentlig sektor.
-Kilde: OECD. Government at a Glance 2015.
-
-For å skaffe informasjon
-For å levere skjema
-
-Island
-Finland
-Sverige
-Frankrike
-Danmark
-Irland
-Norge
-Storbritannia
-Østerrike
-Nederland
-OECD
-Polen
-Italia
-Belgia
-Hellas
-Spania
-Tyskland
-
-For å levere skjema
-
-Danmark
-Island
-Sverige
-Norge
-Finland
-Nederland
-Østerrike
-Tyskland
-OECD
-Frankrike
-Spania
-Belgia
-Irland
-Storbritannia
-Hellas
-Polen
-Italia
-
-80
-
-40
-
-[Side 188]
-
-188
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-virksomheter skal være pådrivere og ta en koordinerende rolle i arbeidet med å lage gode digitale
-tjenester på tvers av statlig og kommunal sektor.
-Kommunene må også være involvert i utredning,
-utvikling og forvaltning av nye løsninger. Direktoratet for forvaltning og IKT (Difi) skal produsere
-en oversikt over digitaliseringsinitiativ i statlig
-sektor som påvirker kommunesektoren, inkludert
-oversikt over mulige gevinster og planer for å realisere disse.
-Omsorgstjenester er gjennomgående svært
-arbeidsintensive, og behovet for slike tjenester vil
-øke ettersom befolkningen blir eldre. Det er derfor særlig viktig at det jobbes med å effektivisere
-disse tjenestene, slik at man kan frigjøre arbeidskraftsressurser. Arbeidsintensive tjenester kan
-imidlertid være mer krevende å effektivisere enn
-annen produksjon.
-Innovasjon i Omsorg (NOU 2011: 11) pekte på
-et særlig stort uutnyttet potensial for å ta i bruk tilgjengelig teknologi og for å utvikle ny teknologi i
-omsorgstjenestene. Utprøving av velferdsteknologiske løsninger i kommunale helse- og omsorgstjenester tyder på at det fortsatt er et betydelig
-effektiviseringspotensial.
-Velferdsteknologi kan forstås som all teknologisk assistanse som bidrar til økt trygghet, sikkerhet, sosial deltakelse og mobilitet. Brukt riktig
-kan slik teknologi styrke den enkeltes evne til å
-klare seg selv i hverdagen til tross for sykdom og
-nedsatt funksjonsevne.
-Teknologiske løsninger kan gjøre det mulig
-for brukerne å bli boende hjemme eller i omsorgsboliger lenger enn det som ellers ville vært mulig.
-Eksempler på slike løsninger er komfyrvakter,
-fallsensorer, GPS-sporingssystem, trygghetsalarmer, apper som minner om spisetider og integrerte hjelpemidler for diagnoser som kols,
-hjerte- og karsykdommer, diabetes mv. Velferdsteknologi kan også fungere som teknologisk
-støtte til pårørende og bidra til å forbedre tilgjengelighet, ressursutnyttelse og kvalitet på tjenestetilbudet. Teknisk støtte til kommunikasjon, administrasjon og forvaltning kan frigjøre mer tid til
-direkte brukerkontakt.
-Bruk av ny teknologi har gjort mange offentlige tjenester mer effektive, særlig på helse- og
-omsorgsområdet. Blant annet behandles sykdommer raskere og med bedre resultater. Utviklingen
-skjer fort, og det må legges til rette for at effektiviserende teknologi kan tas i bruk.
-Det er også viktig at det offentlige legger til
-rette for digitalisering og nye tjenester i privat sektor, eksempelvis gjennom tilgjengeliggjøring og
-deling av data. Se nærmere omtale kapittel 6.
-
-2016–2017
-
-9.4.6 Innkjøp og fellestjenester
-Offentlig sektor i Norge kjøper inn varer og tjenester for over 480 mrd. kroner årlig, og offentlig
-sektor er dermed et stort og viktig marked for
-næringslivet. Anbud og konkurranse om oppdragene bidrar til at offentlige innkjøp skjer rimelig
-og effektivt. Virksom konkurranse krever velfungerende markeder og at innkjøper opptrer profesjonelt.
-Regelverket for offentlige anskaffelser inneholder flere bestemmelser som pålegger offentlige innkjøpere å ivareta samfunnshensyn, herunder hensyn til miljø og klima, menneskerettigheter og bekjempelse av arbeidslivskriminalitet.
-Krav om ivaretakelse av slike samfunnshensyn
-har fått større plass i det nye regelverket. Offentlige anskaffelser bidrar på denne måten til å
-påvirke private virksomheters handlingsmønstre.
-Slike krav kan samtidig innebære økte kostnader for både det offentlige og næringslivet. Hensynet til effektiv ressursbruk må veies mot øvrige
-hensyn.
-Offentlige innkjøp gjennomføres i stor grad fra
-den enkelte virksomhet. Samordning av innkjøp
-av standardiserte produkter eller tjenester kan gi
-lavere faste kostnader, høyere innkjøpskompetanse og gunstigere avtaler. Eksempelvis er det
-etablert en egen innkjøpsenhet i Difi for å øke
-bruken av sentrale rammeavtaler. Et samarbeid
-mellom private tilbydere og det offentlige for å
-utvikle nye og mer effektive tjenester kan i tillegg
-bidra til økt produktivitet både i offentlig og privat
-sektor. Felles støttefunksjoner kan spare ressurser gjennom å utnytte stordrifts- og spesialiseringsgevinster.
-9.4.7 Tillit
-OECD peker på at høy grad av tillit til myndighetene kan gjøre det lettere å gjennomføre større
-reformer. En velordnet offentlig sektor er viktig
-for troverdigheten til offentlige myndigheter.
-Befolkningens tillit til myndighetene er samtidig
-en vesentlig forutsetning for effektiv forvaltning. I
-land hvor tilliten er lav, brukes det langt større
-ressurser på kontrolloppgaver. Høy grad av tillit
-gjør samhandling enklere og fremmer dermed
-også verdiskaping i privat sektor.
-Innbyggernes tillit til nasjonale myndigheter
-varierer betydelig mellom land, se figur 9.14. For
-OECD-området sett under ett, svarer under halvparten av befolkningen ja på spørsmålet om de
-har tillit til sine nasjonale myndigheter. Norge
-kommer godt ut med en ja-andel på 66 pst.
-
-[Side 189]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Tillit til myndighetene
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-
-10
-
-10
-
-0
-
-0
-Norge
-Tyskland
-Nederland
-Sverige
-Danmark
-Finland
-Irland
-Belgia
-Storbritannia
-Østerrike
-OECD
-USA
-Hellas
-Frankrike
-Italia
-Spania
-Polen
-
-70
-
-Figur 9.14 Tillit til offentlige myndigheter i OECDland. Andel av befolkningen. 2014
-Kilde: OECD. Government at a Glance. 2015
-
-OECDs analyser viser at innbyggerne gjennomgående har større tillit til og er mer tilfredse med de
-ulike offentlige tjenestene enn til nasjonale
-myndigheter i seg selv. Tryggheten for at skattepengene brukes riktig og at folk ser at de tjenestene man betaler for leveres er sentral for at tilliten til myndighetne ikke forvitrer.
-Også innbyggerundersøkelsene fra Difi viser
-at innbyggerne gjennomgående er fornøyde med
-offentlige tjenester i Norge, og samtidig at de som
-bruker tjenestene er mer fornøyd enn de som
-ikke har benyttet dem. Tillits- og innbyggerundersøkelser kan si noe om hvordan innbyggerne vurderer offentlige tjenester, men er ikke et tilstrekkelig grunnlag for arbeidet med å få mer ut av de
-ressursene som settes inn i produksjonen.
-
-9.5
-
-Regjeringens strategi
-
-Norge har i dag en stor og arbeidsintensiv offentlig sektor. Vår velferdsmodell bygger på at mange
-samfunnsoppgaver organiseres i brede fellesløsninger som kommer hele befolkningen til gode. I
-møte med strammere budsjetter vil en god utvikling i velferdstilbudet og fornuftig bruk av skatte-
-
-189
-
-betalernes penger kreve en betydelig effektivisering av offentlig sektor.
-Regjeringen mener at viktige elementer for en
-bærekraftig offentlig sektor vil være:
-– Strengere prioriteringer. Effektiv ressursbruk
-er både å gjøre tingene riktig og å prioritere de
-riktige tingene. Det offentlige kan ikke gjøre
-alt.
-– God styring. Siden offentlige tjenester ikke
-omsettes i et marked, må vi søke andre måter å
-få informasjon om verdien av det som produseres på. Det må legges press på virksomhetene
-for å bruke ressursene effektivt. Reformer må
-baseres på godt utredningsarbeid og gjennomføres med klare rammer. God ledelse er en viktig forutsetning.
-– Fornuftig fordeling av oppgaver. Arbeidsdelingen mellom offentlig og privat sektor, og mellom det offentlige og innbyggerne, må tilpasses den økonomiske og teknologiske utviklingen. Mer konkurranse blant tilbydere av
-offentlige tjenester kan gi bedre produktivitetsutvikling. God oppgavefordeling mellom stat
-og kommune og en hensiktsmessig organisering er viktig for å oppnå effektiv drift, legge til
-rette for helhetlige og sektorovergripende prioriteringer og gi beslutninger en folkevalgt forankring. Den teknologiske utviklingen legger
-også til rette for at den enkelte i større grad kan
-ta ansvar for eget liv innenfor en trygg ramme.
-– Lære av andre. Både konkurranse med privat
-sektor, konkurranse mellom offentlige virksomheter, resultatmålinger og nettverkssamarbeid kan bidra til å lære av beste praksis både i
-Norge og mellom land.
-– Utnytte digitaliseringens muligheter. Offentlig
-sektor må legge til rette for å utnytte nye verktøy, herunder digitalisering og automatisering
-av oppgaver. Gevinstene må tas ut på en mer
-systematisk måte.
-– Strukturreformer. Det skal legges til rette for
-nødvendige strukturreformer i offentlig sektor. Effekten av større reformer og tiltak skal
-evalueres mer systematisk. Reformer som er
-gjennomført de siste årene, herunder omleggingen av skatteetaten og nærpolitireformen er
-eksempler på reformer som over tid vil kunne
-gi betydelig ressursbesparelser og bedre tjenester til befolkningen.
-
-[Side 190]
-
-190
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-10 En mer bærekraftig regional- og distriktspolitikk
-
-Befolkningen skal ha likeverdige levekår og tilgang på grunnleggende tjenester over hele
-Norge. Et godt fungerende næringsliv er en viktig
-forutsetning for velferd, levekår og livskvalitet i
-alle typer samfunn, både i byregioner og i spredtbygde områder. Samtidig er sammensetningen av
-befolkningen viktig for fremtidig vekst og utvikling. I Norge er inntektsforskjellene mellom ulike
-deler av landet mindre enn i mange andre land.
-Økonomien og samfunnet er i stadig forandring. Nye næringer vokser fram, mens andre går
-tilbake. Arbeidsplasser er grunnlaget for bosetting og for hvilke regioner som har befolkningsvekst. Også familietilknytning, tilgang på kulturog opplevelsestilbud, tilbud av offentlige og private tjenester, boliger og omgivelser betyr mye for
-folks valg av bosted. Økt velstand bidrar til å øke
-befolkningens forventninger til videre velstandsvekst, herunder vekst i både kvalitet og omfang på
-offentlige og private tjenester.
-Muligheten til å leve av egen arbeidsinnsats og
-en meningsfull jobb er grunnleggende for de aller
-fleste. Kompetansearbeidsplassutvalget1 påpeker
-at det ikke vil være mulig å opprettholde et bosettingsmønster som avviker vesentlig fra arbeidsplassenes geografiske plassering. Velfungerende
-arbeidsmarkeder spiller derfor en avgjørende
-rolle for all lokal og regional samfunnsutvikling, i
-byregioner, i regionale sentra og i spredtbygde
-områder. I Norge er de store naturressursene,
-som gir grunnlag for verdiskaping og arbeidsplasser, i stor grad lokalisert i distriktene. Det gir oss
-et godt utgangspunkt for arbeidsplasser og bosetting i hele landet.
-Norge er i internasjonal sammenheng et
-spredt bebygget land med små byer. Målene for
-regional- og distriktspolitikken har siden 60-tallet
-handlet om verdiskaping, sysselsetting og ressursutnyttelse, likeverdige levekår og bosettingsmønster. I starten var det et ønske om å endre
-bosettingsmønsteret for å kunne sikre likeverdige
-
-tilbud og arbeid til befolkningen, blant annet ved
-utbygging av vekstsentra. Fra 1981 ble det et mål
-for regional- og distriktspolitikken å bevare hovedtrekkene i bosettingsmønsteret, etter hvert supplert med mål om reell frihet for alle til å bo der de
-ønsker. Målene om bosetting, levekår og ressursutnyttelse har over tid dels vært formulert
-ulikt og tolkningen har variert noe, men målene
-har i hovedsak ligget fast i 35 år, gjennom skiftende regjeringer og stortingsflertall.
-På tross av mål om å bevare hovedtrekkene i
-bosettingsmønsteret har det de siste tiårene
-skjedd en betydelig urbanisering også i Norge. De
-siste 35 årene har Norges befolkning vokst med
-over 1,1 millioner mennesker, og veksten har vært
-høyest i de områdene der det bodde flest fra før. I
-2016 bor 74 pst. av befolkningen i en storbyregion
-eller i mellomstore byregioner. I 1966 var det tilsvarende tallet 66 pst.
-Samtidig er regionale forskjeller i inntekt og
-helse redusert. Sammenliknet med andre land er
-også sysselsettingsnivået høyt og arbeidsledigheten lav i alle landsdeler.
-I stortingsmeldingen Bærekraftige byer og
-sterke distrikter er hovedmålet for regional- og distriktspolitikken: «Regional balanse gjennom vekstkraft, likeverdige levekår og bærekraftige regioner i
-hele landet. En bærekraftig region har en balansert
-befolkningssammensetning og forvalter menneskelige ressurser og naturressurser for utvikling og verdiskaping nå og i fremtiden. Dette vil legge til rette
-for å opprettholde hovedtrekkene i bosettingsmønsteret.»2
-Det er 50 år siden forrige kommunereform, og
-kommunestrukturen er langt på vei historisk
-begrunnet. Forrige store kommunereform på
-1960-tallet skjedde før bilen ble allemannseie og
-mens flyreiser fortsatt var svært dyre og rutetilbudet mindre utbygd. Det har vært en sterk vekst i
-både omfanget av og kompleksiteten og innholdet
-i tjenester kommunene har fått ansvaret for.
-Det er tverrpolitisk enighet om at befolkningen bør ha et mest mulig likeverdig offentlig tje-
-
-1
-
-2
-
-10.1 Innledning
-
-NOU 2011: 3 Kompetansearbeidsplasser – drivkraft for
-vekst i hele landet.
-
-Meld. St. 18 (2016–2017) Bærekraftige byer og sterke distrikter
-
-[Side 191]
-
-2016–2017
-
-191
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-nestetilbud i hele landet. Regjeringen legger
-våren 2017 fram forslag til ny kommunestruktur
-for Stortinget. Målet for reformen er gode og likeverdige tjenester til innbyggerne, en mer helhetlig og samordnet samfunnsutvikling, bærekraftige
-og økonomisk robuste kommuner og et styrket
-lokaldemokrati. Samtidig legger regjeringen fram
-forslag til ny fylkesstruktur, der nye regioner kan
-få en tydeligere rolle innenfor samfunnsutviklingen.
-Norge bruker store ressurser for å følge opp
-regional- og distriktspolitiske mål. Ordninger som
-begrunnes ut fra regional- og distriktspolitiske
-mål, eller som favoriserer distriktene, defineres
-inn under den brede distriktspolitikken. Den
-brede distriktspolitikken over statsbudsjettet
-utgjør drøyt 40 mrd. kroner i 2017. Her inngår en
-rekke skatteordninger, hvorav den største er regionalt differensiert arbeidsgiveravgift.
-I tillegg til ordninger som inngår i den brede
-distriktspolitikken, kommer enkelte utgifter over
-statsbudsjettet til ordninger innenfor blant annet
-samferdsel, høyere utdanning og forskning,
-arbeidsmarkedstiltak og statlig lokaliseringspolitikk som har betydning for regional- og distriktspolitikken. Disse utgiftene defineres vanligvis ikke som en del av den brede distriktspolitikken fordi det er vanskelig å skille ut distriktspolitiske effekter fra helheten. For å stimulere vekstkraften i næringslivet har regjeringen for
-eksempel styrket satsingen på samferdsel, innovasjon, vekstfremmende skattelettelser og forenklinger i offentlig sektor.
-For noen av virkemidlene utgjør bevilgningene over statsbudsjettet kun en andel av de samlede samfunnsøkonomiske kostnadene. Det gjelder for eksempel støtte til enkeltnæringer, der det
-blant annet kan være tilleggskostnader knyttet til
-reguleringer som påvirker hvordan og hvor effektivt ressursene utnyttes i økonomien. Et eksempel
-er importvernet for landbruket, som innebærer
-en betydelig skjermingsstøtte som ikke inngår i
-statsbudsjettet.
-De regional- og distriktspolitiske målene må
-oppnås med virkemidler som er effektive. En viktig forutsetning er at virkemidlene er mest mulig
-rettet mot det en ønsker å gjøre noe med. For
-eksempel bør ordninger som skal stimulere sysselsettingen i distriktene utformes slik at de er
-treffsikre for å nå dette målet. En bærekraftig
-regional- og distriktspolitikk må legge til rette for
-å utnytte menneskelige ressurser og naturressurser i hele landet. Vi må vektlegge at bærekraftige
-byer og sterke distrikter kan dra nytte av hverandre.
-
-Prosentandel av befolkningen 16 år og
-over med høyere utdanning 1970-2015
-40
-
-40
-Universitets- og høgskolenivå kort
-Universitets- og høgskolenivå lang
-
-30
-
-30
-
-Høyere utdanning totalt
-
-20
-
-20
-
-10
-
-10
-
-0
-
-0
-1970
-
-1980
-
-1990
-
-2000
-
-2010
-
-2014
-
-Figur 10.1 Prosentandel av befolkningen 16 år og
-over med høyere utdanning 1970–2015
-Kilde: SSB
-
-10.2 Bosettingsmønsteret er dynamisk
-Det tjuende århundret er blitt kalt urbaniseringens hundreår. Flertallet av verdens befolkning
-bor i dag i byer og urbane områder. Urbanisering
-kan defineres som at en økende andel av befolkningen bor og arbeider i byer eller større byregioner, mens en stadig mindre andel bor og arbeider
-på landsbygda og i spredbygde strøk. Urbaniseringen både i Norge og i andre land henger
-sammen med omstillingen fra landbruk og fiske
-via industri til tjenesteyting, som vist i figur 6.4 i
-kapittel 6. Økningen i befolkningens utdanningsnivå, som vist i figur 10.1, har også betydning. Som beskrevet i kapittel 6 har omstillingen
-også vært viktig for produktivitets- og inntektsvekst. Der urbaniseringen lenge var drevet av
-innenlandsk flytting fra mindre sentrale strøk, er
-veksten i byene i dag i større grad drevet av et
-stort fødselsoverskudd. Høy innvandring har
-bidratt til vekst i byene, men også til å opprettholde folketallet i mange distriktskommuner.
-Kommunene kan inndeles i bo- og arbeidsmarkedsregioner som igjen inndeles etter sentralitet.
-Figur 10.2 er basert på kategorisering av bo- og
-arbeidsmarkedsregioner etter sentralitet.3
-3
-
-Se Gundersen og Juvkam (2013): Inndelinger i senterstruktur, sentralitet og BA-regioner, NIBR-rapport 2013:1.
-
-[Side 192]
-
-192
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Tettstedsandel Norge og Norden
-
-Bosatte etter sentralitet
-2 500
-
-100
-
-2 500
-Storbyregioner (4)
-Mellomstore byregioner (16)
-
-2 000
-
-80
-
-2 000
-
-Småbyregioner
-
-100
-Danmark
-
-Finland
-
-Sverige
-
-Island
-
-80
-
-Norge
-Periferi
-1 500
-
-1 500
-
-60
-
-60
-
-1 000
-
-1 000
-
-40
-
-40
-
-500
-
-500
-
-20
-
-20
-
-0
-1966
-
-1976
-
-1986
-
-1996
-
-2006
-
-0
-2016
-
-0
-1800
-
-0
-1850
-
-1900
-
-1950
-
-2000
-
-Figur 10.2 Antall bosatte etter sentralitet1
-
-Figur 10.3 Tettstedsandel Norge og Norden1
-
-1
-
-1
-
-Storbyregioner: Senter over 150 000 innbyggere, maks. tilbud av tjenester og offentlige institusjoner, Mellomstore byregioner: Senter mellom 19 000 og 150 000 innbyggere,
-middels til høyt tilbud av tjenester og offentlige institusjoner, Småbyregioner: Senter mellom 3 500 og 25 000 innbyggere, middels tilbud av tjenester og offentlige institusjoner.
-Periferi: Mindre enn 3 500 innbyggere og spredt bygde
-strøk.
-Kilder: SSB og KMD
-
-Nesten hele befolkningsveksten i Norge på
-over 1,3 millioner siden 1966 har kommet i de tjue
-store og mellomstore byregionene, mens det har
-vært en beskjeden økning i småbyregionene og
-en liten nedgang ellers. I dag bor 74 pst. av landets befolkning i store og mellomstore byregioner. Norske byer er likevel små i internasjonal
-sammenheng. Det er gjennomgående lange
-avstander mellom byene, og innenfor hver by kan
-boliger og arbeidsplasser ofte være plassert
-spredt og ikke nødvendigvis i tilknytning til kollektivknutepunkt.4
-Norge har hatt en noe senere urbaniseringsprosess i løpet av 1900-tallet sammenliknet særlig
-med Sverige, Danmark og Island. Urbaniseringen
-gikk spesielt sakte i Norge i mellomkrigstiden.
-Dette gjorde at urbaniseringen i Norge ble utsatt
-med flere tiår sammenliknet med nabolandene.
-Men urbaniseringen skjøt ny fart fra midten av
-forrige tiår, og Norge nærmer seg nå nivået i
-resten av Norden når det gjelder andelen av
-befolkningen som bor i tettsteder. Tettstedsdefini4
-
-Se Asplan Viak (2013) Analyse av arealbruk i byområder –
-arealbruk, arealbehov og potensial for fortetting rundt kollektivknutepunkter i seks norske byområder. Utredning for Kommunal- og moderniseringsdepartementet.
-
-Det eksisterer ikke data for alle år i perioden, og figuren
-inneholder derfor interpolerte tall mellom enkelte datapunkter.
-Kilder: Kommunal- og moderniseringsdepartementet, SSB, Statistics Iceland, Statistiska centralbyrån, Statistikcentralen, FN
-og Panda.
-
-sjonen i figur 10.3 inkluderer alle tettsteder med
-mer enn 200 innbyggere.
-Urbaniseringen i Norge var lenge drevet av
-flytting fra spredtbygde områder til byene og flytting mot Østlandet fra særlig Nord-Norge, Vestlandet og Trøndelag. Samtidig forklarer innenlandsk flytting bare en del av urbaniseringsprosessen i Norge. Siden 1980-tallet har fødselsoverskudd i storbyregionene vært en viktigere driver
-av befolkningsveksten enn innenlandsk flytting.
-De siste fem årene har fødselsoverskuddet stått
-for 40 pst. av veksten i storbyregionene. På 2000tallet har innvandring vært den dominerende
-demografiske faktoren. Innvandringen har trukket befolkningsveksten betydelig opp i alle regioner. Innenlandsk flytting betyr lite sammenliknet
-med den øvrige veksten i store og mellomstore
-byregioner, men slår kraftigere ut i distriktene. En
-stor del av den innenlandske flyttingen er innvandrere, i hovedsak flyktninger som flytter fra sin
-første bosettingskommune. Disse flytter i stor
-grad til fylkene rundt Oslofjorden. Det er inn- og
-utflytting i alle kommuner internt i regionene. En
-stor del av denne flyttingen er videreflytting, og
-særlig i storbyene går det en egen strøm mot
-omlandet.
-Fremover vil gjennomsnittlig levealder øke, og
-eldre vil utgjøre en stadig økende andel av befolk-
-
-[Side 193]
-
-2016–2017
-
-193
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Befolkningssammensetning etter alder og sentralitet
-0,5
-
-0,5
-2016
-
-2030
-
-0,4
-
-0,4
-
-0,3
-
-0,3
-
-0,2
-
-0,2
-
-0,1
-
-0,1
-
-0,0
-
-0,0
-Hovedstadsregionen
-
-Storbyregioner
-
-Mellomstore
-byregioner
-
-Småbyregioner
-
-Småsenterregioner
-
-Spredtbygde
-områder
-
-Totalt
-
-Figur 10.4 Befolkningssammensetning etter alder og sentralitet1
-1
-Antall eldre (67 år og eldre) per person i arbeidsdyktig alder (20–66).
-Kilde: Statistisk sentralbyrå
-
-ningen. Endringene vil være ulikt fordelt mellom
-tett- og spredtbygde strøk. Levealderen øker i
-hele befolkningen, men sentrale strøk rammes
-relativt mildt på grunn av påfyll av unge voksne og
-deres barn. Aldringen av befolkningen er derfor
-særlig utfordrende for distriktene.
-Teknologisk utvikling gir både nye muligheter
-og nye utfordringer for norske regioner. Bedre
-teknologi og utbygging av digital infrastruktur vil
-redusere avstandsulemper og åpne for nye forretningsmodeller der avstand mellom tjenesteleverandør og kunde er mindre viktig enn før. Ny teknologi og automatisering kan gjøre det mulig å
-flytte industriproduksjon hjem til Norge. Samtidig
-søker høyt utdannede seg til arbeidsmarkeder
-med en viss størrelse og mangfold, og de stiller
-høyere krav til offentlig og privat tjenestetilbud.
-Det er regionale forskjeller i befolkningens utdanningstilbøyelighet, og unge med høy utdanning er
-mer mobile enn andre grupper. Sysselsettingsvekst innen kunnskapsintensive næringer er en
-drivkraft bak urbaniseringen.
-Det er en kontinuerlig omstilling i næringslivet. Som vist i kapittel 6 er endringer i næringssammensetningen i stor grad en viktig drivkraft
-bak den økonomiske utviklingen. Nedleggelse av
-virksomheter kan samtidig gi store effekter særlig
-på små steder der én eller få arbeidsgivere dominerer det lokale arbeidsmarkedet.
-Utviklingen har også bidratt til regionale ubalanser ved at det blir færre arbeidsplasser innen-
-
-for næringer som tradisjonelt har vært lokalisert i
-distriktene, slik som landbruk og fiske, mens nye
-kunnskapsintensive arbeidsplasser hovedsakelig
-oppstår i byene. Nedbyggingen av tradisjonelle
-næringer, først og fremst primærnæringene landbruk og fiske, har vært særlig stor i mindre kommuner i innlandet og langs kysten.5 Samtidig har
-flere ressursbaserte næringer, særlig fisk og havbruk, hatt gunstige vilkår det siste tiåret. Rike
-naturressurser og høy kompetanse kan også gi
-oss konkurransefortrinn i overgangen til lavutslippssamfunnet. Norge har rikelig tilgang på fornybare biologiske ressurser både i havet og på
-land, og en industri- og kompetansebase som er
-egnet til å utnytte dette potensialet.
-Rege m.fl. (2009)6 har vist at ansatte i bedrifter
-som nedbemannet mer enn 60 pst. i perioden mellom 1995 og 2000, hadde 24 pst. større sannsynlighet for uføretrygd i 2001 enn sammenliknbare
-arbeidere i bedrifter som ikke hadde nedbemannet. Dette indikerer at omstilling i flere lokalsamfunn har betydd omstilling til passivitet. Personer
-som mister jobben i distriktene, har en økt sannsynlighet for å falle ut av arbeidsstyrken og ende
-opp på uføretrygd eller pensjonere seg tidlig.
-5
-
-6
-
-Karen Helene Ulltveit-Moe (2016): Fremtidsrettet regionalpolitikk, i arbeidsnotat 2017/3 Effektivitet i distrikts- og
-regionalpolitikken, Finansdepartementet.
-Rege, M, K. Telle og M. Votruba (2009): The effect of plan
-downsizing on disability pension utilization, Journal of the
-European Economic Association 7(4), p. 754-785.
-
-[Side 194]
-
-194
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-Andel av befolkningen mellom 18 og 66 år som mottar
-uføretrygd eller arbeidsavklaringspenger eller er registrert
-som helt arbeidsledige hos NAV
-
-Figur 10.5 Andel av befolkningen mellom 18 og 66 år i hver enkelt kommune som enten mottar
-uføretrygd eller arbeidsavklaringspenger eller er registrert som helt arbeidsledige hos NAV. 2016
-Kilder: SSB og NAV. Utregninger og kart: Kommunal- og moderniseringsdepartementet
+- *<u>B</u><u>æ</u><u>rekraftig organisering og struktur.</u>*<u> En god kommune- og regioninndeling legger grunnlag for videreutvikling av fremtidens velferdstjenester og for et likeverdig offentlig tjenestetilbud i hele landet. En hensiktsmessig struktur vil bygge opp under god samfunnsutvikling lokalt og regionalt.</u>
+
+1.  **<u>Utfordringer og muligheter for fremtidens velferdsordninger</u>**
+
+    1.  **<u>Innledning</u>**
+
+Norge har siden årtusenskiftet hatt en velstandsvekst i privat sektor og et handlingsrom i finanspolitikken som få andre land har opplevd. Oljevirksomheten har vært en viktig drivkraft. Økt etterspørsel fra oljenæringen har trukket opp aktiviteten i fastlandsøkonomien og har bidratt til økte inntekter og flere godt betalte jobber. Høye oljepriser har gitt raskere vekst i Statens pensjonsfond utland enn noen forestilte seg. Veksten i produktiviteten var også høy på 1990-tallet og et godt stykke inn på 2000-tallet. Samtidig har utviklingen i befolkningens sammensetning, med en økende andel av befolkningen i arbeidsdyktig alder, vært gunstig for verdiskaping og offentlige finanser.
+
+De neste årene ser disse utviklingstrekkene annerledes ut. Etterspørselen fra oljevirksomheten har blitt redusert de siste årene, og det er ikke lenger utsikter til store, nye olje- og fondsinntekter som kan fases inn i økonomien. Veksten i produktiviteten har falt betydelig, ikke bare i Norge, men også i landene rundt oss. Avkastningen i fondet ventes å bli lavere enn før. Andelen i arbeidsdyktig alder ventes å falle. Det kan legge en demper på den økonomiske veksten og øke presset på offentlige finanser.
+
+Det ligger an til at handlingsrommet i finanspolitikken de neste 10–15 årene blir vesentlig mindre enn vi er blitt vant til. Etter 2030 blir utfordringene enda større siden andelen eldre over 80 år da tiltar, samtidig som bidraget fra fondet gradvis vil finansiere en mindre del av de offentlige utgiftene. Det vil oppstå et økende finansieringsbehov i offentlig forvaltning som betyr at budsjettene må styrkes ved økte inntekter eller reduserte utgifter. En videre utbygging av det offentlige tjenestetilbudet vil øke utfordringene. Finansiering av fremtidens velferdssamfunn vil kreve gode og bevisste valg i årene som kommer.
+
+Gode løsninger vil kreve innsats på flere områder. Økt yrkesdeltakelse – ved at flere står lenger i jobb og at flere deltar – er avgjørende. Økt arbeidstid gjennom mer heltid og mindre sykefravær vil også kunne bidra. Høy sysselsetting i en verden som gjør stadige teknologiske fremskritt, krever at vi satser på utdanning, forskning og innovasjon. Økt arbeidsinnsats er likevel neppe tilstrekkelig. Mer effektive løsninger i offentlig sektor må også til. Det krever god organisering og tydelige prioriteringer. Vi må ta i bruk de mulighetene som ligger i ny velferdsteknologi og digitalisering av forvaltningen. Det kan også legge til rette for bedre tjenester. Hvis vi ikke lykkes godt nok på disse områdene, vil økt privat medfinansiering eller økte skatter også bli nødvendig for å finansiere fremtidens velferdssamfunn. Arbeidsdelingen mellom privat og offentlig sektor må tilpasses befolkningsendringer, velstandsøkning og en ny hverdag for offentlige finanser.
+
+Norsk økonomi har et godt utgangspunkt for å møte fremtidige utfordringer. Vi har et produktivt næringsliv, mange i arbeid og solide statsfinanser. Vi har et velfungerende samfunnsliv med evne til å finne fram til bredt forankrede løsninger. Vår evne til å skape gode arbeidsplasser, øke deltakelsen i arbeidslivet og utvikle og ta i bruk ny teknologi, nye produkter og nye organisasjons- og arbeidsformer vil være avgjørende for veksten i verdiskapingen og det offentlige tjenestetilbudet i årene fremover, og dermed også for hvilket velferdsnivå Norge kan ha.
+
+1.  **<u>Handlingsrommet i budsjettet fram mot 2030</u>**
+
+    1.  **<u>Lavere vekst i skatteinntekter og </u><u>ø</u><u>kte utgifter</u>**
+
+Velferdsstaten innebærer en betydelig omfordeling over livsløpet. Som barn, ungdom og eldre mottar vi mye offentlige tjenester og overføringer, samtidig som vi betaler mindre skatt. Da er vi netto mottakere av overføringer fra statsbudsjettet, se figur 11.1A. I yrkesaktiv alder betaler vi i gjennomsnitt mer i skatter og avgifter enn vi mottar. Da er vi netto bidragsytere. Dette mønsteret betyr at offentlige finanser påvirkes av endringer i alderssammensetningen av befolkningen.
+
+I tiårene fremover vil andelen eldre i befolkningen øke kraftig, se figur 11.1B. Det vil isolert sett trekke opp utgifter til helse- og omsorgstjenester og pensjoner og gi lavere sysselsetting og dermed svekke skattegrunnlagene. Veksten i pensjonsutgifter har allerede skutt fart, mens veksten i utgiftene til pleie- og omsorgstjenester først ventes å tilta etter 2030, når andelen av befolkningen over 80 år tar seg markert opp.
+
+**<u>\[:figur:figX-X.jpg\]</u>**
+
+1.  <u>Aldringsutfordringen: Netto overføringer mellom det offentlige og en gjennomsnittlig innbygger over livsløpet og andelen eldre i befolkningen</u>
+
+<sup><u>1</u></sup><u> Omfatter offentlige utgifter til utdanning, helse, omsorg og overføringer til privatpersoner (herunder alderspensjon, sykepenger og uføretrygd), fratrukket personskatter, merverdiavgift og størsteparten av øvrige avgifter.</u>
+
+<u>Statistisk Sentralbyrå.</u>
+
+Velferdsstaten gir også en betydelig omfordeling mellom ulike grupper i befolkningen gjennom et sikkerhetsnett for innbyggere som ikke kan forsørge seg selv som følge av sykdom, arbeidsledighet eller svak tilknytning til arbeidslivet av andre årsaker. Med bred deltakelse i arbeidslivet fordeles finansieringen på mange.
+
+Offentlige velferdsordninger finansieres i hovedsak av skatter og avgifter fra fastlandsøkonomien. Siden skattereformen i 1992 har skatte- og avgiftssystemet i stor grad bygget på prinsippene om brede skattegrunnlag, lave satser og symmetrisk behandling av inntekter og utgifter. Det bidrar til å holde kostnadene ved beskatning nede og til at skattyterne i stor grad behandles likt.
+
+Norge har godt utbygde velferdsordninger. Det krever et forholdsvis høyt skatte- og avgiftsnivå. Samlede skatter og avgifter fra Fastlands-Norge har de siste årene avtatt noe målt som andel av verdiskapingen. Samlet sett brakte skattesystemet inn om lag 1 200 mrd. kroner i 2016, hvorav om lag 1 150 mrd. kroner fra fastlandsøkonomien.
+
+Flere forhold ventes å føre til noe svakere vekst i skatteinntektene i årene fremover enn i perioden vi har bak oss. Etterspørselen fra petroleumsvirksomheten vil trolig avta over tid, og vil dermed ikke gi de samme sterke vekstimpulsene til norsk økonomi som tidligere. Flere eldre og lavere produktivitetsvekst demper også vekstevnen i økonomien. Tilsvarende vil offentlige finanser svekkes hvis omstillingsevnen er lav og ny næringsvirksomhet ikke vokser fram.
+
+Skattegrunnlagene utfordres også av andre utviklingstrekk, se boks 11.6. Flere skattegrunnlag er blitt mer mobile enn før. Det har bidratt til at både skattenivået og innretningen av skattesystemet nå har større innvirkning på privat atferd enn tidligere. Digitalisering fører med seg nye forretningsmodeller som kan ha konsekvenser for beskatningen. Internasjonalt er det også en klar tendens til at skattesatsen for selskaper reduseres. Det nære økonomiske samkvemmet med andre land setter grenser for hvor mye skattesatsene i Norge kan avvike fra skattesatsene i utlandet.
+
+1.  **<u>Lavere olje- og fondsinntekter</u>**
+
+Oljerikdommen gir Norge muligheter få andre land er forunt, men stiller oss samtidig overfor særskilte utfordringer. Inntektene fra oljevirksomheten er basert på uttapping av en ikke-fornybar naturressurs og vil avta etterhvert som ressursene tømmes. Det finanspolitiske rammeverket sikter mot å skjerme utgiftssiden i statsbudsjettet og fastlandsøkonomien fra svingningene i oljeinntektene, og samtidig fordele oljeformuen over flere generasjoner, se boks 11.1.
+
+1.  **<u>Det finanspolitiske rammeverket</u>**
+
+Statens pensjonsfond utland (SPU) og handlingsregelen har siden 2001 gitt en plan for gradvis økt bruk av olje- og fondsinntekter i norsk økonomi. I lov om Statens pensjonsfond fremgår det at statens netto kontantstrøm fra petroleumsvirksomheten i sin helhet skal tilføres Statens pensjonsfond utland, og at midlene i fondet bare kan anvendes til en beløpsmessig overføring til statsbudsjettet etter vedtak i Stortinget. Siden 2001 er følgende retningslinjer lagt til grunn for uttak fra fondet (handlingsregelen):
+
+- <u>Bruken av fondsinntekter skal over tid følge den forventede realavkastningen av Statens pensjonsfond utland.</u>
+
+- <u>Det må legges stor vekt på å jevne ut svingninger i økonomien for å sikre god kapasitetsutnyttelse og lav arbeidsledighet.</u>
+
+Det ble videre lagt til grunn en forventet realavkastning på 4 pst. i Statens pensjonsfond utland. Med utgangspunkt i analyser fra Thøgersen-utvalget, Mork-utvalget og Norges Bank legges det fra nå av til grunn en forventet realavkastning i fondet på 3 pst.
+
+Det finanspolitiske rammeverket legger til rette for at realverdien av fondet opprettholdes til nytte for fremtidige generasjoner. Samtidig bidrar fondet og handlingsregelen til å skjerme statsbudsjettet fra kortsiktige svingninger i oljeinntektene, og gir oss handlefrihet i finanspolitikken til å motvirke økonomiske tilbakeslag. Ved særskilt store endringer i fondskapitalen eller i faktorer som påvirker det strukturelle, oljekorrigerte underskuddet fra et år til det neste, skal endringen i bruken av oljeinntekter fordeles over flere år, basert på et anslag på størrelsen på realavkastningen av fondet noen år fram i tid.
+
+Høy utvinning av olje og gass på sokkelen og høye olje- og gasspriser har bidratt til rask oppbygging av kapitalen i SPU. Selv om fondet har økt raskere enn forutsatt, har bruken av inntektene målt som andel av verdiskapningen i økonomien vært om lag på linje med det som ble anslått i 2001.
+
+Da Stortinget sluttet seg til retningslinjene i 2001, ble det understreket at økningen i bruken av petroleumsinntekter bør rettes inn mot tiltak som kan øke produktiviteten, og dermed vekstevnen, i resten av økonomien. En enstemmig finanskomité pekte på at skatte- og avgiftspolitikken og satsing på infrastruktur, utdanning og forskning er viktig for å få en mer velfungerende økonomi. Komitéen understreket også viktigheten av effektiv ressursbruk både i privat og offentlig sektor.
+
+Disse formålene må stå sentralt også i årene fremover.
+
+I 2001 ble det videre pekt på at petroleumsformuen og -inntektene ikke må bli en unnskyldning for å la være å foreta nødvendige systemreformer. I årene fremover må vi få mer ut av pengene som brukes i offentlig sektor. Offentlig virksomhet må bli mer effektiv, med større oppmerksomhet om resultater og hva vi får igjen for pengene. Produktivitetsvekst i offentlig sektor betyr at tjenestetilbudet kan forbedres uten utgiftsøkninger, noe som også fremmer konkurransekraft og legger til rette for ny virksomhet i privat sektor.
+
+Selv om det finanspolitiske rammeverket er tilpasset de særlige utfordringene Norge står overfor i håndteringen av en stor petroleumsformue, har handlingsregelen klare paralleller til finanspolitiske regler i andre europeiske land. Handlingsregelen stiller krav til utviklingen i det oljekorrigerte underskuddet på statsbudsjettet, og er slik sett en balanseregel. Regelen sier at utgiftene på statsbudsjettet over tid skal følge summen av statens inntekter fra fastlandsøkonomien og den forventede realavkastningen av fondet. Flere land, herunder alle landene i EU, har regler som setter krav til utviklingen i budsjettbalansen.
+
+**<u>\[Boks slutt\]</u>**
+
+Store avsetninger til Statens pensjonsfond utland og god avkastning i fondet har gjort det mulig å øke bruken av olje- og fondsinntekter markert siden 2001. I 2017 anslås bruken å tilsvare nesten 8 pst. av verdiskapningen i fastlandsøkonomien, opp fra 1½ pst. i 2001. Hver syvende krone som brukes over offentlige budsjetter, vil i år hentes fra Statens pensjonsfond utland. Det svarer til 42 000 kroner per innbygger.
+
+I tråd med det finanspolitiske rammeverket har finanspolitikken det enkelte år vært tilpasset situasjonen i økonomien. I år med lav aktivitet i økonomien har oljepengebruken gjennomgående økt raskere enn i år med høy aktivitet. De siste årene har budsjettene blitt brukt aktivt for å motvirke tilbakeslaget som fulgte av lavere oljepris. Mens andre oljeproduserende land har måttet kutte i offentlige budsjetter som følge av oljeprisfallet, har vi både kunnet øke utgiftene og redusere skattene, for å støtte opp under arbeid, aktivitet og omstilling. Det viser styrken i vårt finanspolitiske rammeverk. Som følge av den kraftige økningen i fondskapitalen fram til i fjor, utgjør bruken av olje- og fondsinntekter i budsjettet for 2017 likevel ikke mer enn 3,0 pst. av kapitalen i fondet ved inngangen til året.
+
+Da handlingsregelen ble etablert i 2001, ble det lagt vekt på at den økte oljepengebruken skulle gå til områder som styrker vekstevnen i økonomien, se boks 11.1. Skatteletter og investeringer i samferdsel, forskning og utdanning har vært prioritert de siste årene, se figur 11.2A. Fornuftige investeringer på blant annet disse områdene er nøkkelen til å komme styrket ut av de krevende omstillingene vi nå står i, med varig lavere vekstbidrag fra oljevirksomheten. De vil heve kompetansen i befolkningen, styrke nyskapingen og redusere næringslivets transportkostnader. Som det fremgår av figur 11.2B, er offentlige investeringer i Norge nå på et høyt nivå, både historisk og sammenliknet med andre land. Lavere bedriftsskatter øker konkurranseevnen for norsk næringsliv og gjør det mer lønnsomt å investere og arbeide i Norge.
+
+**<u>\[:figur:figX-X.jpg\]</u>**
+
+1.  <u>Prioriteringer av samferdsel, kunnskap og skattelette og offentlig forvaltnings bruttoinvesteringer i realkapital</u>
+
+<u>Finansdepartementet, OECD, Eurostat og Statistisk sentralbyrå.</u>

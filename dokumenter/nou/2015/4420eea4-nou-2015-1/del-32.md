@@ -1,955 +1,298 @@
-# NOU 2015: 1, del 32 av 37 (side 367–377)
+# NOU 2015: 1, del 32 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 367]
+Arbeiderpartiet var dermed alene om å mene at det var behov for en betydelig reform. Komitéinnstillingen viste at det var delte meninger og vekslende flertall i spørsmål om de framtidige oppgavene for fylkeskommunene og behovet for reformer i den statlige forvaltningen i regionene. Heller ikke i spørsmålet om behovet for større reformer for Oslo-Akershus-regionen var det enighet om andre tiltak enn videre utredninger. Resultatet var at det skjedde lite med kommunestrukturen de etterfølgende årene.
 
-367
+En erfaring fra dette mislykkede forsøket på kommunereform var at det i tillegg til gode utredninger, må være tilstrekkelig politisk vilje til reform hos de politiske partiene.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+1.  **Rammeverk som har betydning for reformarbeid i Norge**
 
-Kapittel 18
+    1.  **Utredningsinstruksen**
 
-Samfunnsøkonomisk lønnsomhet og budsjettrammer ved valg av mest lønnsomme prosjekter
-Gjennomsnittlig
-lønnsomhet (NNK)
-3,0
-Norge,
-bundet
+Utredninger og reformer skal følge statens utredningsinstruks. I utredningsinstruksen heter det bl.a. at den skal sikre «… god forståelse av og styring med offentlige reformer, regelendringer og andre tiltak. Den skal bidra til å sikre samarbeid og koordinering i saksbehandlingen, god kvalitet på utredningene og en god prosess mellom avsenderinstans og høringsinstansene. … Bestemmelsene tar særlig sikte på at økonomiske, administrative og andre vesentlige konsekvenser av reformer og tiltak blir kartlagt. Dette er viktig for å vurdere hvilke tiltak som gir størst måloppnåelse og å belyse konsekvensene for dem som berøres av tiltaket, for det offentlige og for samfunnet som helhet, og for å kunne forberede gjennomføringen av reformene på en best mulig måte.» Videre heter det at utredningsinstruksen «… har bestemmelser som skal sikre at den instans som har ansvaret for saken, utreder alle relevante og vesentlige konsekvenser, og at berørte instanser og offentligheten trekkes inn i beslutningsprosessen før beslutning fattes.»
 
-2,5
+Utredningsinstruksen retter seg mot departementene og deres underliggende virksomheter. Den omfatter arbeidet med grunnlaget for alle beslutninger om tiltak i statsforvaltningen, som regelendringer, investeringer, utredninger, reformer samt meldinger og proposisjoner til Stortinget.
 
-3,0
-Norge,
-plan
+Difi skriver i sin rapport 2012:8 at utredningsinstruksen på flere områder ikke etterleves. Difi peker bl.a. på at utredningsmandatene i begrenset grad inneholder presise krav om konsekvensvurderinger og utredning av alternative løsninger. De fleste utredninger og proposisjoner har et eget kapittel om økonomiske og administrative konsekvenser, men omtalene er som oftest korte, og i de fleste sakene konkluderes det med at foreslåtte tiltak ikke får vesentlige konsekvenser. Det er ifølge Difi sjelden man ser en full samfunnsøkonomisk analyse, eller at det utredes alternative løsninger. Difi kommer med flere forslag til endringer i utredningsinstruksen for å bidra til at beslutningsgrunnlaget for regjeringen og Stortinget blir best mulig.
 
-Sverige, Sverige,
-plan
-bundet
+Riksrevisjonen har i Dok. 3:10 (2012 – 2013) nokså sammenfallende vurderinger som Difi og konkluderer med at kunnskapsgrunnlaget for offentlige tiltak ikke holder tilfredsstillende kvalitet.
 
-Norge
+I behandlingen av Riksrevisjonens rapport skrev Kontroll- og konstitusjonskomiteen i Innst. 81 S. (2013 – 14) bl.a. «… at konsekvenser i for liten grad blir beskrevet og tallfestet, at samfunnsøkonomiske analyser sjelden blir gjennomført og at alternative virkemidler i liten grad synliggjøres i beslutningsdokumenter. En enstemmig komité viser i likhet med Riksrevisjonen til utredningsinstruksens krav om at konsekvensvurderinger skal omfatte konsekvenser for statlig, fylkeskommunal og kommunal forvaltning og for private. Komitéen deler videre Riksrevisjonens bekymring for at manglende konsekvensutredninger kan gi beslutningstakere manglende oversikt om effekten av tiltak. Komiteen konstaterer at departementet har tatt funnene alvorlig og at det er satt i gang et arbeid med å rette opp manglene på bakgrunn av Riksrevisjonens rapport.»
 
-2,5
+Blant annet på bakgrunn av Riksrevisjonens rapport pågår det et interdepartementalt arbeid under ledelse av Kommunal- og moderniseringsdepartementet for å sikre bedre etterlevelse av instruksens krav om gode konsekvensvurderinger, vurdering av alternative tiltak/virkemidler og involvering av berørte aktører. Arbeidet omfatter også en revisjon av instruksen for å gjøre den lettere forståelig, og å vurdere mekanismer som kan sikre bedre etterlevelse av instruksens krav og dermed sikre gode beslutningsunderlag for offentlige tiltak og reformer.
 
-Sverige
-2,0
+1.  **Evaluering av store, statlige investeringer (KS1 og KS2)**
 
-2,0
+For en rekke store, norske, offentlige investeringsprosjekter har det vært betydelige forskjeller mellom tidlig prisestimat og faktiske kostnader. Kostnadene har i enkelte tilfeller blitt mer en tidoblet fra første estimat til sluttkostnad, og for noen prosjekter har økningen beløpt seg til 5 – 10 mrd. kroner. Underestimering kan skyldes flere forhold. Prosjektet kan ha økt i omfang undervegs i prosessen. Beregningene kan også ha vært utilstrekkelige som følge av for lav kompetanse.
 
-1,5
+Strengt tatt er det ofte ikke snakk om kostnadsoverskridelser, siden kostnadsrammene på det aktuelle tidspunktet ennå ikke er satt av Stortinget. Problemstillingen er likevel viktig, ettersom den politiske forpliktelsen til å gjennomføre prosjektet ofte kommer langt tidligere enn beslutningen formelt blir vedtatt. Det går for eksempel mange år fra planleggingen av et veiprosjekt starter til Stortinget fatter et formelt vedtak om at prosjektet skal settes i verk. Det er imidlertid gjerne i en tidlig fase at prosjekter får sin konseptuelle utforming. Underestimering av kostnadene kan dermed ha alvorlige implikasjoner for bruken av samfunnets ressurser. Derfor er det viktig at den estimerte kostnaden er så realistisk som mulig og at relevant usikkerhet er synliggjort i estimatet.
 
-1,5
+I mange tilfeller kan initiativ til ulike prosjekter komme fra andre enn de som skal betale for dem, som interessegrupper, nærmiljøer mv. Det kan gi insentiver til underestimering, ettersom et lavt prisestimat i første runde kan øke sannsynligheten for at et prosjektforslag kommer i betraktning. Et eksempel kan være dersom tiltakene kommer nedenfra og staten fullfinansierer dem, uten at det innebærer finansielle forpliktelser for mottaker. Både planleggere, beslutningstakere og kvalitetssikrere bør være spesielt oppmerksomme i de tilfellene hvor det er risiko for slike uheldige insentiver.
 
-1,0
+På bakgrunn av en rekke negative erfaringer med kostnadsoverskridelser, forsinkelser og manglende realisering av statlige investeringsprosjekter gikk regjeringen høsten 1997 gjennom beslutningsprosessen for store investeringsprosjekter i staten. Fra og med 2000 ble det innført en ordning med ekstern kvalitetssikring av store statlige prosjekter.
 
-1,0
-
-0,5
-
-0,5
-
-0,0
-
-0,0
-
--0,5
-0
-
-50 000
-
-100 000
-
-150 000
-
-200 000
-
--0,5
-250 000
-
-Totalt budsjett
-
-Figur 18.3 Forholdet mellom gjennomsnittlig lønnsomhet (netto nytte per budsjettkroner – NNK) og
-budsjettrammer ved valg av mest lønnsomme prosjekter
-Kilde: Welde m.fl. (2013).
-
-18.2.2
-
-Utnyttelse av eksisterende
-veiinfrastruktur
-Når beslutningstakere vurderer ulike mulige løsninger på en utfordring i transportsektoren, kan
-det være samfunnsøkonomisk lønnsomt å velge
-løsninger som innebærer å utnytte eksisterende
-infrastruktur på en bedre måte framfor å igangsette store, nye investeringsprosjekter. Køprising
-kan da være et aktuelt virkemiddel. Også vedlikeholdstiltak og mindre tiltak som operativ bruk av
-teknologi, i første rekke informasjons- og kommunikasjonsteknologi (ITS-løsninger), kan bidra til
-bedre ressursutnyttelse uten store nyinvesteringer.
-Bruken av en vei varierer over tid, både over
-døgnet, gjennom uken og i løpet av året. I perioder og områder med kø vil bruken overstige veiens kapasitetsgrense. Dersom den negative
-eksternaliteten som én trafikant påfører de øvrige
-trafikantene og samfunnet for øvrig, prises riktig,
-vil en kunne oppnå en bedre utnyttelse av veien
-enn uten prising. I tråd med dette anbefaler
-Hagen-utvalget i NOU 2012: 16 Samfunnsøkonomiske analyser bl.a. følgende:
-«Dersom det er kø på vegen, vil det derfor være
-optimalt å benytte køprising for å fordele den
-knappe veikapasiteten dersom innkrevingskost-
-
-nadene ikke er for høye. Dette er et eksempel på
-at vi alltid bør benytte skatter som forbedrer ressursallokeringen, før vridende skatter tas i bruk.
-Bruk av køprising for å fordele den knappe veikapasiteten reduserer isolert sett behovet for å
-investere i større veikapasitet. En samfunnsøkonomisk lønnsomhetsanalyse av veiprosjekter i et
-område med køproblemer bør derfor ta utgangspunkt i en situasjon med optimal prising av veikapasitet, i stedet for å legge til grunn at kapasitetsproblemet i sin helhet må løses ved økt veiutbygging.»
-Avsnittet over utelukker selvsagt ikke investeringer i byer. Det peker bare på at investeringer først
-skal gjøres dersom de fremdeles er samfunnsøkonomisk lønnsomme etter at man har innført veiprising med optimale priser.
-Rushtidsavgift/veiprising er hjemlet i vegtrafikkloven § 7 og krever i utgangspunktet tilslutning fra lokale myndigheter. Teorien tilsier at
-bruk av veiprising kan være et fornuftig tiltak for å
-løse trafikale utfordringer og å utsette behovet for
-kostnadskrevende investeringer. Også empirien
-vitner om at virkemiddelet gir positive resultater.
-Aas, Minken og Samstad (2009) viser for eksempel til positive erfaringer fra Stockholm.
-Det er grunn til å forvente at køprising vil
-være et lønnsomt tiltak i norske byer med køpro-
-
-[Side 368]
-
-368
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-blemer, selv om det så langt i liten grad er blitt
-brukt. Et eksempel er Bergen. I rapporten om
-ekstern kvalitetssikring (KS1) for Regionpakke
-Bergen viser nytte-kostnadsanalysen at løsningen
-med alternativ bomring med differensierte bompengesatser vil være samfunnsøkonomisk svært
-lønnsom med en netto nytte på 16,5 mrd. kroner
-og minimale investeringskostnader. Lønnsomheten består i all hovedsak av positive virkninger for
-trafikantene på grunn av mindre kø og bedre
-framkommelighet (Dovre Group, Transportøkonomisk institutt 2012). Det er likevel ikke til nå
-lagt opp til å innføre denne løsningen i Bergen. En
-mulig årsak kan være de potensielt uheldige fordelingsvirkningene en rushtidsavgift vil kunne gi.
-På den annen side er det ikke godt dokumentert
-at køprising har negative fordelingsvirkninger, og
-for næringslivet vil trolig slike avgifter være en
-klar fordel. På grunn av skatt på inntekt vil en
-bedrift prise en time spart høyere enn privatpersoner gjør. Bystyret i Bergen har i januar 2015 signalisert innføring av tidsdifferensierte bompengesatser.
-Den danske produktivitetskommisjonen har
-anbefalt bruk av rushtidsavgifter med samme
-begrunnelse som anført ovenfor, jf. Produktivitetskommissionen (2014).
-En evt. køprising i områder der det allerede er
-bompengeinnkreving, må innrettes slik at den
-samlede betalingen for bruken av veien gir riktig
-pris, i tråd med den eksterne virkningen. Det
-mest naturlige vil antakelig være å avvikle den
-ordinære bompengeordningen og erstatte den
-med en køprising. Ideell plassering av bomstasjoner vil videre kunne være annerledes ved køprising enn ved bompengefinansiering. Bompengefinansiering skal maksimere inntekten fra innkrevingen, og således bør bommene plasseres slik at
-trafikken påvirkes minst mulig til en gitt takst.
-Køprising har derimot som formål nettopp å
-påvirke trafikken, og bommene bør derfor plasseres slik at de påvirker trafikken mest mulig til en
-gitt takst.
-Bedre utnyttelse av transportsystem og -infrastruktur gjennom brukerbetaling kan også være
-aktuelt for kollektivtransport. Her kan billettpriser
-brukes aktivt for å påvirke transportetterspørselen på en måte som bidrar til bedre utnyttelse av
-infrastrukturen og transporttilbudet.
-
-18.3 Kilder til dårlige prioriteringer og
-ineffektiv ressursutnyttelse
-På en rekke stadier av beslutningsprosessen for
-samferdselsprosjekter tas det valg som hver for
-seg kan synes rasjonelle for den enkelte aktør
-som ofte er lokal eller har lokal forankring, men
-som samlet sett bidrar til samfunnsøkonomisk
-dårlige løsninger. Ineffektiviteter kan bl.a. spores
-tilbake til planprosesser, mål- og prioriteringskonflikter, beslutningssystemer med uheldige insentivstrukturer, beslutningsgrunnlag og analyseverktøy. Det er også forhold ved selve gjennomføringen av de valgte investeringsprosjektene som
-kan tenkes å bidra til en mindre effektiv ressursutnyttelse. Disse og andre mulige forklaringer på
-dårlige prioriteringer og ineffektiv ressursutnyttelse i samferdselssektoren gjennomgås nedenfor.
-
-18.3.1 Uavklarte målkonflikter
-En årsak til at samfunnsøkonomisk lønnsomhet
-ikke tillegges større vekt ved valg av samferdselsprosjekter kan være at slike hensyn ikke har
-en særlig framtredende plass i de overordnede
-målene for transportpolitikken. Transportetatene
-har i oppdrag å sette gjeldende politikk ut i praksis. All den tid samfunnsøkonomisk lønnsomhet
-ikke har en fremtredende plass i gjeldende politikk , vil også fagetatenes arbeid preges mindre av
-dette som målsetting.
-I Meld. St. 26 (2012–2023) Nasjonal transportplan 2014–2023 er følgende overordnede mål for
-transportpolitikken presentert: Å tilby et effektivt,
-tilgjengelig, sikkert og miljøvennlig transportsystem
-som dekker samfunnets behov for transport og fremmer regional utvikling. Dette overordnede målet
-er konkretisert i følgende fire hovedmål som
-peker fram mot en ønsket tilstand for transportsektoren, uten å være tid- eller tallfestet:
-– Bedre framkommelighet og reduserte
-avstandskostnader for å styrke konkurransekraften i næringslivet, og for å bidra til å opprettholde hovedtrekkene i bosettingsmønsteret.
-– En visjon om at det ikke skal forekomme ulykker med drepte eller hardt skadde i transportsektoren.
-– Begrense klimagassutslipp, redusere miljøskadelige virkninger av transport, samt bidra til å
-oppfylle nasjonale mål og Norges internasjonale forpliktelser på helse- og miljøområdet.
-– Et transportsystem som er universelt utformet.
-
-[Side 369]
-
-369
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Til hvert av hovedmålene er det så satt etappemål
-som vist i figur 18.4.
-I omtalen av målene i NTP 2014–2023 erkjennes det at målene på enkelte områder kan være
-motstridende. Det er imidlertid ikke angitt noen
-rangering av målene eller mekanismer for å løse
-målkonfliktene, men det vises til at det vil være en
-politisk oppgave å avveie og prioritere mellom de
-ulike målene.
-Disse brede målformuleringene, med til dels
-motstridende mål som ikke er innbyrdes rangert,
-legges til grunn for myndighetenes retningslinjer
-for etatenes utarbeidelse av planforslag til NTP.
-Dette framgår f.eks. eksplisitt av Samferdselsdepartementets oppdragsbrev til transportetatene
-om utarbeidelse av Nasjonal transportplan 2014–
-2023 (Samferdselsdepartementet 2011). Samfunnsøkonomisk lønnsomhet har dermed heller ikke i
-denne sammenhengen noen framtredende rolle.
-Det kreves riktignok at samfunnsøkonomiske analyser skal gjennomføres, men det stilles ingen
-krav til at samfunnsøkonomisk lønnsomhet skal
-tillegges vekt ved prioritering av prosjekter.
-Samtidig med utarbeidelsen av planforslaget
-må etatene, i tillegg til det anbefalte planforslaget,
-som nevnt også utarbeide en alternativ lønnsomhetsstrategi. I lønnsomhetsstrategien er investeringsprosjektene rangert og prioritert etter kriteriet netto nytte per budsjettkrone alene. Strategien begrunnes innledningsvis på følgende måte:
-
-Framkommelighet
-Redusere reisetider i og mellom
-landsdeler
-Redusere avstandskostnader
-mellom regioner
-
-Bedre påliteligheten i
-transportsystemet
-
-Trafikksikkerhet
-
-«For å vurdere prioriteringen innenfor planteknisk ramme, kan det være nyttig å se denne opp
-mot et alternativ der prioriteringen skjer utelukkende på grunnlag av beregnet samfunnsøkonomisk lønnsomhet. I dette notatet presenteres en
-slik alternativ strategi kalt lønnsomhetsstrategi.»
-Lønnsomhetstrategien presenteres imidlertid kun
-som et vedlegg til planforslaget, og det er uklart
-hvilken reell betydning en slik «øvelse» er ment å
-ha. Som påpekt i Welde m.fl. (2013), synes lønnsomhetsstrategien mer å bære preg av å være en
-pliktøvelse enn en del av en reell avveining mellom ulike alternativer. Forskjellen i lønnsomhet
-mellom lønnsomhetsstrategien og etatens planforslag er, som belyst i figur 18.2, svært stor. Denne
-forskjellen kan ses på som en tallfesting av den
-samfunnsøkonomiske kostnaden ved å ha en målstruktur som ikke prioriterer samfunnsøkonomisk lønnsomhet. Det foreligger ingen systematisk drøfting av om disse kostnadene står i forhold
-til det man oppnår.
-Den danske produktivitetskommisjonen har i
-analyserapport nr. 5 Infrastruktur påpekt at produktiviteten kan økes ved å gi høyere prioritet til
-prosjekter som er samfunnsøkonomisk mer lønnsomme. Den danske kommisjonen tilrår at prosjekter ikke bør settes i gang hvis de ikke er samfunnsøkonomisk lønnsomme.
-
-Miljø
-
-Halvere antall drepte og
-hardt skadde i vegtrafikken
-innen 2024
-
-Bidra til å redusere klimagassutslippene i tråd med
-Norges klimamål
-
-Opprettholde og styrke
-det høye sikkerhetsnivået i
-jernbane-, luft- og
-sjøtransport
-
-Bidra til å oppfylle
-nasjonale mål for ren luft
-og støy
-Bidra til å redusere tapet
-av naturmangfold
-
-Bedre transporttilbudet
-Begrense inngrep i
-dyrket jord
-Redusere rushtidsforsinkelser
-for kollektivtransport i de fire
-største byområdene
-Bedre framkommeligheten for
-gående og syklende
-
-Figur 18.4 Målstruktur og etappemål i Nasjonal transportplan 2014–2023
-Kilde: Nasjonal transportplan 2014–2023.
-
-Kapittel 18
-
-Universell utforming
-Bidra til at hele reisekjeder
-blir universelt utformet
-
-[Side 370]
-
-370
-
-NOU 2015: 1
-
-Kapittel 18
-
-18.3.2
-
-Produktivitet – grunnlag for vekst og velferd
-
-Lite samsvar mellom påvirkning og
-kostnadsansvar
-
-Planlegging av store samferdselsprosjekter er en
-omfattende prosess som pågår over mange år. En
-rekke aktører er involvert, både faglige, politiske
-og andre interessenter. I løpet av prosessen tas en
-rekke beslutninger som til sammen har stor innvirkning på det endelige tiltaket, og derigjennom
-lønnsomheten av dette.
-Gjennom stortingsmeldingen om NTP som
-legges fram hvert fjerde år, presenteres langsiktige planer om konkrete tiltak som er tenkt realisert innenfor en gitt økonomisk ramme over ti år.
-I planen legges det mest vekt på de første fire
-årene ettersom planen rulleres hvert fjerde år.
-Føringene i NTP operasjonaliseres gjennom etatenes handlingsprogram som utarbeides for fire år
-om gangen. Første fireårsperiode av de tiårige
-NTPene er i praksis en plan for hvilke investeringer som skal gjennomføres, mens siste seksårsperiode er en plan for hvilke prosjekter man skal
-starte detaljplanlegging av. Prosjekter som prioriteres i første fireårsperiode i NTP, skal som hovedregel være vedtatt i kommuneplan eller kommunedelplan. Store prosjekter på over 750 mill. kroner omfattes av statens kvalitetssikringsregime,
-og som hovedregel må det da for prioritering i
-siste seksårsperiode foreligge en konseptvalgutredning og tilhørende ekstern kvalitetssikring.
-På grunnlag av et prosjektutløsende behov
-utarbeider etatene en konseptvalgutredning
-(KVU) på oppdrag fra Samferdselsdepartementet.
-Denne kvalitetssikres eksternt (KS1) før Regjeringen beslutter hvilket konsept som skal legges til
-grunn for videre planlegging. Dernest utarbeider
-etaten et forslag til kommune(del)plan som vedtas
-av kommunen. Ytterligere detaljering av prosjektet skjer gjennom arbeidet med reguleringsplan.
-Også denne vedtas av kommunen etter forslag fra
-etaten.
-
-I løpet av disse prosessene inviteres en rekke
-parter til å uttale seg, og både lokale, regionale og
-statlige aktører gis anledning til å fremme innsigelser. Ved uenighet vil evt. overføring til statlig
-planmyndighet (Kommunal- og moderniseringsdepartementet) kunne skje dersom forutgående
-mekling ikke fører fram. I enkelte tilfeller benyttes statlig plan, for eksempel i tilfeller hvor det er
-store konflikter mellom lokale, regionale og nasjonale interesser. Grunnerverv kan igangsettes på
-bakgrunn av vedtatt reguleringsplan. Etter forprosjektering gjennomføres KS2, som er en ny runde
-med ekstern kvalitetssikring, før regjeringsbehandling og stortingsframlegg av kostnadsramme
-for prosjektet. Alle bompengeprosjekter må legges fram for Stortinget uavhengig størrelsen på
-prosjektet og hvor stort bompengebidraget skal
-være.
-Et eksempel på typisk tidsbruk for planleggingsprosessen framgår av tabell 18.1.
-Noen av disse prosessene kan pågå parallelt,
-slik at den totale tidsbruken kan være noe mindre
-enn en ren summering av de angitte tidsintervallene. For store vei- og jernbaneprosjekter tar det
-om lag 10 år fra planleggingen starter til byggestart, og for enkelte prosjekter tar det betydelig
-lenger tid enn dette.
-Etatenes prioriteringer er et viktig utgangspunkt for endelige beslutninger om hvilke prosjekter som faktisk realiseres. Forskjellen mellom
-etatenes lønnsomhetsstrategi og deres faktiske
-planforslag til NTP illustrerer at valg som påvirker
-samfunnsøkonomisk lønnsomhet, i realiteten
-skjer lenge før vedtak om realisering av enkeltprosjekter i regjering og Storting.
-For å forstå sammensetningen av porteføljen
-av veiprosjekter som Statens vegvesen planlegger
-og prioriterer, er det interessant å se på hvordan
-et veiprosjekt oppstår. Gjennom bl.a. retningslinjer for NTP legges overordnede føringer for planleggingsaktiviteten i etatene. I praksis er det ifølge
-Welde m.fl. (2013), som viser til Haanes m.fl.
-
-Tabell 18.1 Eksempel på tidsbruk for ulike deler av planleggingsprosessen
-Varighet
-
-Konseptvalgutredning (KVU) og ekstern kvalitetssikring (KS1)
-Kommune(del)plan
-Reguleringsplan
-Ekstern kvalitetssikring av styringsunderlag og kostnadsoverslag (KS2)
-Konkurransegrunnlag og anbudsprosess
-Grunnerverv
-Kilde: Nasjonal transportplan 2014–2023.
-
-1,5–2 år
-3–5 år
-1,5–2 år
-0,5 år
-1 år
-1–2 år
-
-[Side 371]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-(2006) likevel slik at veiprosjekter i liten grad
-planlegges som resultat av overordnede planer og
-prioriteringer, men at de heller oppstår som resultat av en rekke lokale initiativ. I den forbindelse er
-det grunn til å tro at også mulighet for bompengefinansiering spiller en rolle. Bompengefinansiering forutsetter lokal tilslutning og springer således ut av lokale initiativ. Lokale aktører som vil få
-nytte av en gitt veiutbygging, vil kunne ha insentiver til å ta initiativ til bompengefinansiering, og
-derigjennom påvirke hvilke prosjekter som prioriteres. Selv om det for bompengeprosjekter riktignok kreves et visst trafikkgrunnlag for at slik
-finansiering skal være aktuelt, synes det som samfunnsøkonomisk lønnsomhet tillegges liten vekt
-ved valg av hvilke prosjekter man skal arbeide
-videre med.
-Minken (2014a) mener at lokale politiske organer og myndigheter fremmer ulønnsomme prosjekter fordi de kun dekker en del av kostnadene,
-men får mesteparten av nyttesiden. Dette skyldes
-at store deler av kostnadene i riksveiprosjekter og
-bompengeprosjekter bæres av andre, dvs. av staten eller bilister fra andre steder som må betale
-bompenger.
-I bompengeprosjekter står heller ikke staten
-overfor hele kostnaden. Sett fra en rikspolitikers
-ståsted får man «mer vei per budsjettkrone» ved
-bompengefinansiering. Dette kan føre til at bompengeprosjekter prioriteres høyere enn prosjekter
-som er fullfinansiert av staten. Det kan da være
-mer tilfeldig om de bompengeprosjektene som
-igangsettes også er de prosjektene som er samfunnsøkonomisk mest lønnsomme.
-I arbeidet med konseptvalgutredning (KVU)
-samarbeider etatene tett med lokale myndigheter
-og andre interessenter, bl.a. gjennom seminarer
-og workshops. Især i utredninger for byområder,
-hvor aktuelle tiltak ligger under ulike forvaltningsnivåers ansvarsområder, kan det forventes
-at lokale myndigheter vil legge særlige føringer
-for løsningene. For eksempel vil nasjonale mål om
-at vekst i persontransport i de største byene skal
-nås med kollektivtransport, sykkel og gange,
-kunne gå på tvers av lokale ønsker om ny og
-bedre vei. Lokale politikere ønsker seg gjerne
-mer omfattende investeringsløsninger, især når
-betydelige deler av kostnadene bæres av staten
-eller bilistene gjennom bompenger. Anbefalingen
-etaten utarbeider, vil derfor kunne være preget av
-lokalpolitiske innspill.
-Også den videre planleggingsprosessen i etatene er preget av utstrakt dialog med publikum og
-(lokal-)politisk involvering, og skillet mellom fag
-og politikk kan tidvis framstå som uklart. I løpet
-
-371
-
-Kapittel 18
-
-av arbeidet med kommunedelplan og reguleringsplan avklares en rekke forhold som har betydning
-for totalkostnadene av et prosjekt. Berørte parter
-inviteres til å komme med, og vil naturlig nok foreslå, løsninger som tilfredsstiller deres behov.
-Summen av ønsker kan bli relativt omfattende når
-hensynet til aktører med til dels svært ulike
-interesser og perspektiver skal ivaretas. Alt fra
-viltpassasjer, jordvern, ønsker om byutvikling og
-mange kjørefelt vil påvirke den endelige utformingen av prosjektet. Det er i liten grad samsvar mellom muligheten til å påvirke innrettingen av et
-prosjekt og ansvaret for å finansiere den resulterende løsningen. En slik asymmetri gir uheldige
-insentiver som bidrar til fordyrende løsninger
-uten at de veies opp mot nytten for samfunnet.
-Selv om de valg som tas, isolert sett virker fornuftige for den enkelte aktør, kan resultatet for samfunnet bli et lite lønnsomt prosjekt.
-For å få et godt utredet beslutningsgrunnlag
-er det riktignok viktig med involvering av berørte
-parter slik at konsekvenser blir belyst og hensiktsmessige alternativer utvikles. Med en så vidt
-dialogpreget og politisert prosess er det imidlertid en betydelig fare for at prosjektets omfang og
-innhold endres fra et konseptvalg er tatt basert på
-KS1 og fram til kvalitetssikring av styringsunderlag og kostnadsoverslag (KS2). Faren for utvidelse av rammen (såkalt «scope creep») er absolutt til stede underveis i planleggingsprosessen.
-Det er på KS1-stadiet at avveiningen mellom nytte
-og kostnader skjer. Dersom et prosjekt i løpet av
-planleggingsprosessen utvikler seg til å bli noe
-ganske annet og til en betydelig høyere kostnad,
-er det langt fra sikkert at en ender opp med et tiltak som samfunnet egentlig er tjent med at gjennomføres.
-I en tidlig fase i et prosjekt vil kostnadsanslaget være usikkert. Det burde imidlertid være like
-stor sannsynlighet for at prosjektet blir dyrere enn
-anslått som billigere enn anslått. I Statens vegvesens handlingsprogram for årene 2014–2017 som
-ble ferdigstilt i februar 2014, går det fram at det
-har vært kostnadsøkninger sammenlignet med
-det som lå til grunn for stortingsmeldingen om
-NTP 2014–2017 som ble framlagt et knapt år tidligere. Vegvesenet skriver:
-«Kostnadsøkninger på enkelte prosjekter har
-medført at byggingen av noen prosjekter starter
-senere enn opprinnelig planlagt.»
-For gitte økonomiske rammer ser Statens vegvesen altså at de kan oppnå mindre enn lagt til
-grunn i Stortingets behandling, og bindingene for
-
-[Side 372]
-
-372
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-bevilgninger i årene etter perioden 2014–2017
-øker mer enn lagt til grunn. Dette kan indikere at
-kostnadsanslag på tidlig stadium er systematisk
-lavere enn faktisk behov. Man bør finne årsakene
-til dette og sørge for at kostnadsanslagene som
-brukes i NTP blir mest mulig forventningsrette,
-slik at de ligger nært opptil det endelige anslaget
-som legges fram for Stortinget når prosjektet faktisk skal gjennomføres. Det bør ikke være noen
-systematikk i at tidlige kostnadsanslag i gjennomsnitt er for lave. Med urealistisk lave kostnadsanslagene på et tidlig stadium, vil det skapes
-urealistiske forventninger om hva som kan realiseres innenfor angitt økonomisk ramme. Det er
-uheldig og svekker NTP som prioriteringsverktøy.
-Erfaringer med KS2 så langt tyder på at ordningen er et positivt bidrag til ressursutnyttelse i
-samferdselssektoren. En studie har gjennomgått
-alle prosjekter (også prosjekter utenfor samferdselssektoren) som har vært gjenstand for kvalitetssikring (KS2) og som er avsluttet, slik at endelig kostnad kan sammenlignes med de opprinnelige anslagene (Welde 2014). Dette gjelder 51 prosjekter. Resultatene viser at 75 pst. av prosjektene
-realiseres innenfor kostnadsrammen. Kostnadsrammen er grovt sett fastsatt ut fra at det skal
-være 85 pst. sannsynlig at kostnadene er innenfor
-denne. 55 pst. av prosjektene har hatt sluttkostnad
-høyere enn styringsrammen. Styringsrammen er
-fastsatt ut fra at det skal være 50 pst. sannsynlig at
-kostnaden er høyere. Resultatene peker mot at
-det er noe høyere kostnadsvekst i snitt enn man
-har lagt til grunn ved fastsettelse av kostnadsrammene. Utvalget av prosjekter er imidlertid fremdeles lite, noe som kan innebære at slik deskriptiv
-statistikk ikke peker på noen systematisk feil. Det
-framgår i Welde (2014) at studier basert på det
-noe mindre utvalget av prosjekter som var ferdigstilt tidligere (Samset og Volden 2013), viste en
-bedre kostnadskontroll. Han peker imidlertid på
-at det ikke er statistisk signifikant forskjell mellom de nye tallene og tidligere tall. Videre er det
-ikke foretatt noen analyse av mulige årsaker. Selv
-om det er et visst avvik i uheldig retning, peker
-dette i retning av at man nå i stor grad har gode
-anslag på hva prosjektene vil koste når man tar
-beslutning om endelig realisering.
-Disse kostnadstallene er likevel mye høyere
-enn de som forelå da man tok konseptvalget etter
-gjennomført KS1. Gjennom å følge prosjekter som
-har gjennomgått både KS1 og KS2 kan en på en
-systematisk måte gjennomgå omfanget av slike
-mulige prosjektendringer. Samset og Volden
-(2013) peker på at dette er noe Concept-programmet vil arbeide med i tiden framover etter hvert
-
-som flere og flere prosjekter har gjennomgått
-begge kvalitetssikringsfasene.
-Norsk samferdselspolitikk, og ikke minst
-innenfor veisektoren, er tett knyttet til distriktspolitikken. Den geografiske organiseringen av Statens vegvesen bidrar også til at distriktspolitiske
-og regionale hensyn tillegges stor vekt. Etaten er
-inndelt i fem regionveikontorer, i tillegg til det
-sentrale Vegdirektoratet. Planlegging og utredning av prosjekter er således spredt ut i regionene
-i nær tilknytning til aktuelle prosjektområder.
-Detaljert lokalkunnskap er selvsagt nyttig og viktig i planlegging av samferdselsprosjekter. Det
-kan likevel tenkes at lokale hensyn tillegges for
-stor vekt ved utarbeiding av planforslag på bekostning av en mer helhetlig og lønnsom innretting av
-den samlede prosjektporteføljen for Statens vegvesen.
-Kommisjonen mener derfor at det på alle
-nivåer i planprosessene, fra Storting og Regjering
-til de regionale veikontorene, bør legges økt vekt
-på samfunnsøkonomisk lønnsomhet. Statens vegvesen bør bli pålagt i større grad å sile ut ulønnsomme prosjekter på et tidlig stadium. Også bompengeprosjekter må vurderes ut fra samfunnsøkonomiske kriterier.
-Veiprosjekter bør i mindre grad oppstå som
-følge av lokale initiativ og i større grad som følge
-av overordnede føringer. Det bør skapes bedre
-samsvar mellom muligheten til å påvirke innretningen av et prosjekt og ansvaret for å finansiere
-den resulterende løsningen.
-Tendensen til «scope creep», dvs. at prosjektene utvides under planprosessen, bør reduseres
-ved å påse at det er bedre samsvar mellom konseptet som legges til grunn for videre planlegging
-etter gjennomført KS1 og det ferdig planlagte prosjektet som vurderes realisert etter gjennomført
-KS2. Kostnadsanslagene på tidlig stadium må i
-større grad bli forventningsrette.
-
-18.3.3
-
-Politisk beslutningsprosess –
-fragmentering av beslutninger
-Beslutningspunkter for nasjonale, politiske
-myndigheter
-Sentrale politiske myndigheter er involvert på
-flere stadier i beslutningsprosessen for store
-investeringsprosjekter.
-Regjeringen fastsetter overordnede mål og
-andre sentrale transportpolitiske føringer. Videre
-er det Regjeringen som på bakgrunn av etatenes
-og Avinors planforslag fastsetter økonomiske rammer for NTP og prioriterer hvilke tiltak og pro-
-
-[Side 373]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-sjekter som skal inngå. Regjeringen tar også
-beslutninger om enkeltprosjekter, både ved valg
-av konsept for videre planlegging (etter konseptvalgutredning og ekstern kvalitetssikring),
-ved endelige beslutninger om realisering av
-enkeltprosjekter og i de årlige budsjettforslagene.
-Stortinget behandler meldingen om NTP, og
-den økonomiske oppfølgingen skjer gjennom de
-årlige budsjettvedtakene, samt gjennom vedtak
-om enkeltprosjekter med kostnadsrammer over
-500 mill. kroner. Dessuten skal alle prosjekter
-som finansieres med bompenger, behandles av
-Stortinget.
-I tillegg legges føringer mer indirekte gjennom sentrale myndigheters utforming av regelverk som i neste omgang kan utløse «behov» for
-investeringstiltak. Selv om klare føringer legges
-gjennom etatenes planforslag og forslag til utforming av enkeltprosjekter, griper politiske beslutninger inn i disse prosessene på flere måter. Politikerne har således en rekke muligheter til å
-påvirke ressursbruken.
-Overordnede planer forplikter
-Selv om NTP er en stortingsmelding som kun
-angir en plan for samferdselssektoren de neste ti
-årene, er det en klar forventning om at den skal
-følges opp. Dette gjelder både oppfølging av de
-økonomiske rammene gjennom årlige budsjettvedtak og gjennomføring på prosjektnivå gjennom
-løpende vedtak om enkeltprosjekter.
-Dette illustrerer hvor bindende de langsiktige
-planene i praksis er. For at lønnsomme prosjekter
-skal bli realisert, må derfor «de riktige» prosjektene prioriteres i NTP, og innenfor de ulike prosjektene må Regjeringen ta fornuftige konseptvalg
-om lønnsomme løsninger. Selv med et godt utredet beslutningsgrunnlag hvor kvalitetssikrede
-samfunnsøkonomiske analyser foreligger, er det
-likevel en rekke eksempler på at andre hensyn tillegges mer vekt.
-Analyse av prioritering av prosjekter i NTP
-Som beskrevet i avsnitt 18.1, er ikke etatenes planforslag innrettet på en måte som maksimerer samfunnsøkonomisk lønnsomhet. Dette ville vært
-uproblematisk dersom prosjektene ble silt etter
-samfunnsøkonomisk lønnsomhet på et senere
-tidspunkt. Welde m.fl. (2013) hevder at all erfaring tilsier at endelige prosjekter i stor grad følger
-etatenes prioriteringer, og at den politiske
-behandlingen på sentralt nivå (Samferdselsdepartementet, Regjeringen og Stortinget) i realiteten
-
-373
-
-Kapittel 18
-
-begrenser seg til omprioritering mellom de foreslåtte prosjektene eller økning i planrammen for å
-få plass til flere prosjekter. En forklaring på mangel på prioriteringer generelt, og av samfunnsøkonomisk lønnsomhet spesielt, er trolig at distriktspolitiske hensyn veier tungt i norsk samferdselspolitikk, på tvers av politisk farge, og inn i
-fagetatene.
-I Norge planlegges veiprosjekter i liten grad
-som resultat av overordnede planer og prioriteringer, jf. Welde m.fl. (2013). De oppstår i stedet som
-resultat av lokale initiativ fra politiske miljøer som
-fylkesting og kommunestyrer. Senere tas prosjektene videre av Statens vegvesen. Norske veiprosjekter er avhengig av lokal forankring. Dette har
-bl.a. sammenheng med lovgrunnlaget som gir
-kommunene en særskilt beslutningsmyndighet i
-veiplanleggingssaker. Mens Sverige har en planleggingsprosess preget av instrumentell rasjonalitet, jf. boks 18.2, har Norge en kommunikasjonsog medvirkningsorientert prosess der alle berørte
-parter må enes om hvilke prosjekter som bør velges.
-I Sundvolden-erklæringen sier den nye Regjeringen at den vil fremme en sak som presenterer
-ulike løsninger for hvordan Stortinget i framtiden
-skal kunne vedta nasjonale planer med mål, rammer, tiltak og finansiering, og hvordan fagetatene
-kan overta ansvaret for detaljer og gjennomføring.
-Skal dette virke etter hensikten, må det følges av
-klare endringer som gir signaler om at faglige innspill og prioritering av prosjekter skal legge større
-vekt på at man får til samfunnsøkonomisk lønnsomme løsninger. Det hjelper ikke med nye former for dokumenter eller planer hvis ikke de
-underliggende føringene og preferansene er
-endret.
-Bevilgningsnivået til samferdselssektoren bør
-være forholdsvis jevnt over tid. En samtidig gjennomføring av mange lønnsomme prosjekter på en
-gang vil lett redusere lønnsomheten fordi det
-bidrar til kostnadspress. Som pekt på innledningsvis, investerer Norge allerede i dag mye i infrastruktur sammenlignet med mange andre land,
-samtidig som lønnsomheten er dårlig. Dette taler
-for å vri ressursbruken snarere enn å øke de økonomiske planrammene og at samfunnsøkonomisk
-lønnsomhet da bør være det førende grunnlaget
-for prioritering i NTP og ved allokering av bevilgninger til samferdselsformål. Ved utarbeidelse av
-NTP og tilsvarende langsiktig plandokument må
-den samlede investeringsporteføljen i større grad
-enn i dag rangeres etter samfunnsøkonomisk
-lønnsomhet. Som grunnlag for dette må det faglige innspillet også ha dette som utgangspunkt.
-
-[Side 374]
-
-374
-
-NOU 2015: 1
-
-Kapittel 18
-
-Produktivitet – grunnlag for vekst og velferd
-
-Boks 18.2 Beslutningsprosesser om samferdsel i Sverige1
-teringsprogrammet er nå økt til 12 år. Prosessen
-I den svenske planleggingsprosessen er det et
-skjer i to hovedsteg, ved en strategisk del og en
-tydelig skille mellom politikk og gjennomføring.
-prosjektspesifikk del. Første steg består i at
-Regjeringen formulerer politiske målsettinger
-regjeringen gir et direktiv der transportetatene
-som departementer og fagetater skal gjennomfår i oppdrag å analysere strategiske problemføre. Den reelle beslutningsmyndigheten er
-stillinger om transportsystemets utvikling,
-langt på vei lagt til veimyndighetene. Prosjekter
-muligheter og overordnede utfordringer. Resuli Sverige initieres i hovedsak av Trafikverket,
-tatet legges fram som en egen utredning som
-som har ansvaret for langsiktig planlegging av
-benyttes i regjeringens infrastrukturpropositransportsystemet for vei, jernbane, sjøfart og
-sjon.
-luftfart.
-Basert på infrastrukturproposisjonen utvikPlanleggingsprosess er preget av instrumenler transportetatene en handlingsplan, en tolvtell rasjonalitet, noe som bl.a. innebærer at lønnårsplan, der de ulike planlagte tiltakene spesifisomhet er avgjørende for om et prosjekt blir priseres. Regjering og Riksdag godkjenner ikke
-oritert eller ikke. Trafikverket får sin bevilgning
-hvert enkelt prosjekt. De godkjenner handlingsgjennom et rammebudsjett hvor man i sterkere
-planen forutsatt at den følger vedtatte retningsgrad kan avgjøre oppstart og framdrift uavhenlinjer og målsettinger. Budsjettet til Trafikverket
-gig av de årlige bevilgningene. Trafikverket har
-vedtas som et rammebudsjett der det ikke angis
-tradisjonelt hatt en stor grad av frihet i utvelhvilke prosjekter som skal startes opp det komgelse og gjennomføring av prosjekter.
-mende år, og der det legger til grunn at handMens Statens vegvesen er avhengig av lokallingsplanen følges.
-politiske beslutninger for trasévalg, har i Sverige
-Planleggingen av en vei eller jernbane
-Länsstyrelsen, dvs. regjeringens representant i
-begynner med at transportmyndighetene har
-det enkelte län, en større rolle i kompliserte trafunnet en mangel i transportsystemet. Prosessévalg. Länsstyrelsen har som hovedoppgave å
-sen begynner med en analyse av ulike tiltak for å
-påse at nasjonale målsettinger bestemt av Riksavbøte problemet, alt fra små tiltak til større tildagen og regjeringen, blir oppfylt.
-tak. Analysen ses videre i sammenheng med
-Planlegging av transportinfrastruktur i Sveden overordnede transportplanen.
-rige har vært bygget på fireårsplaner innenfor et
-10-årig investeringsprogram. Rammen for inves1
-
-Kilder: Trafikverket (2013) og Welde, M., J. Eliassen, J. Odeck og M. Börjesson (2013).
-
-Dette må gå klart fram av den sentrale bestillingen departementet gir til fagetatene. En måte å
-oppnå dette på kan være at fagetatene innenfor en
-samlet ramme får større frihet til å velge utformingen av prosjekter, og fordele midler mellom investeringer, drift og vedlikehold. Etatene kan så vurderes etter måloppnåelse. Dette forutsetter at etatene gis klare og gode styringssignal på et overordnet nivå, jf. omtale i avsnitt 18.3.1 om uavklarte
-målkonflikter.
-Det vil alltid være visse hensyn man ønsker å
-ta i transportpolitikken, og som ikke sammenfaller med de som gir høyest mulig samfunnsøkonomisk lønnsomhet. I målformuleringene må det gis
-mest mulige tydelige signaler om hvordan slike
-målkonflikter skal løses.
-
-Valg av konsept for videre planlegging
-For prosjekter med anslått kostnad over 750 mill.
-kroner skal det som nevnt gjennomføres en konseptvalgutredning (KVU) av etatene og en
-ekstern kvalitetssikring (KS1). Hensikten er at
-man, uavhengig av hvordan et prosjekt eller
-behov «oppsto», skal kunne få en analyse av hva
-behovet er, hvilket samfunnsmål man har for tiltaket, hvilke ulike konseptuelle måter dette målet
-kan nås på, samt anslag på kostnadene og den
-samfunnsøkonomiske nytten av de ulike alternativene.
-Regjeringens valg av konsept skal deretter
-være førende for videre planlegging i etatene, og
-konseptvalget skal derfor tas før et tiltak har kommet langt i planleggingen. Erfaringen er imidlertid at det også på dette beslutningstidspunktet i
-liten grad legges vesentlig vekt på samfunnsøko-
-
-[Side 375]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-nomien i prosjektene. Det kan være flere årsaker
-til det.
-I samfunnsøkonomiske analyser av aktuelle
-transporttiltak, inkl. slike som inngår i KVU/KS1,
-skal ulike alternative tiltak vurderes opp mot et
-nullalternativ. Nullalternativet skal representere
-en forsvarlig videreføring av dagens situasjon og
-skal således være et reelt alternativ til de øvrige
-alternativene som utredes. Hvis nullalternativets
-levetid er svært kort, utvikles det gjerne også et
-såkalt nullpluss-alternativ. Dette vil spesielt være
-aktuelt dersom en begrenset investering i oppgraderinger kan forlenge levetiden betydelig sammenlignet med et rent nullalternativ. Selv om det
-foreligger slike nøkterne alternativer som er
-anslått å være tilstrekkelige til å ivareta formålet,
-er det ofte en forventning om at en utredning skal
-resultere i et nytt, stort investeringsprosjekt. Nullalternativet eller mer begrensede løsninger synes
-ofte ikke å bli ansett som reelle kandidater når
-konseptvalg skal tas. Kommisjonen vil derfor
-peke på at det ved beslutning om konseptvalg er
-viktig at nullalternativet presenteres som et reelt
-alternativ.
-Konseptvalg kan også bli farget av overordnede politiske føringer, slik at det i realiteten er
-besluttet hvilken løsning som skal velges før en
-har vurdert kostnad og nytte ved de ulike alternativene. Et eksempel er ambisjonen i NTP 2014–
-2023 om ferjefri E39 fra Kristiansand til Trondheim. Selv om en slik ambisjon er en langsiktig
-målsetting som både tidsmessig og økonomisk
-går langt utover NTP 2014–2023 (og som med
-dagens teknologi ikke en gang er mulig å realisere), bidrar slike politiske signaler til å skape
-betydelige forventninger om at ferjeavløsningsprosjekter faktisk skal realiseres på alle fjordkryssingene på strekningen. E39 Kristiansand-Trondheim har blitt delt opp i flere KVU/KS1, og en
-rekke andre alternativer enn broer og tunnel har
-blitt utredet, herunder økt ferjefrekvens. Det er nå
-samlet tatt konseptvalg for nesten hele strekningen. Den siste beslutningen i rekken ble tatt i juni
-2014, da Regjeringen besluttet konseptvalg for
-strekningen mellom Skei og Volda, jf. pressemelding fra Samferdselsdepartementet 10. juni 2014.
-Samferdselsdepartementet har bedt Vegdirektoratet utarbeide en KVU for kryssing av Sognefjorden, som er den siste fjordkryssingen å vurdere
-på strekningen.
-Den danske produktivitetskommisjonen anbefalte et konkret tiltak for å bidra til økt samfunnsøkonomisk lønnsomhet:
-
-375
-
-Kapittel 18
-
-«Politikerne, når de forelægges samfundsøkonomiske analyser af projekter med lavt samfundsøkonomisk afkast, får anvist alternativer med
-højere afkast, som opfylder omtrent samme formål.»
-Regimet med ekstern kvalitetssikring av konseptvalg i Norge utgjør i stor grad et slikt system.
-Når man i mange tilfeller likevel velger bort lønnsomme konsepter til fordel for ulønnsomme, indikerer det at det ikke bare er tilgang på informasjon som begrenser den samlede lønnsomheten i
-sektoren.
-Endelige vedtak om igangsetting av store prosjekter
-Når et prosjekt først er utredet og stortingsframlegg skal vurderes, er det svært sjelden at beslutningen blir noe annet enn at prosjektet faktisk legges fram. Gjennom en langvarig og dialogpreget
-utrednings- og planleggingsprosess er det skapt
-store forventninger om at prosjektet faktisk skal
-realiseres. Det er dermed politisk vanskelig å si
-nei til realisering av prosjektet. At grunnerverv og
-andre forberedende arbeider starter før formelt
-vedtak om at prosjektet skal realiseres, bidrar trolig til at terskelen for å si nei til et prosjekt blir
-enda høyere. Det kan dermed hevdes at reelle
-beslutninger om realisering av et prosjekt tas på
-et langt tidligere tidspunkt enn ved det formelle
-stortingsvedtaket om fullmakt til å gjennomføre
-investeringen. Dessuten vil det alltid være noen
-som har en egeninteresse av at et prosjekt realiseres uansett hvor ulønnsomt det måtte være. Når
-det kommer til endelige vedtak i Stortinget om
-realisering av prosjekter, vil en politiker ha insentiver til å jobbe fram prosjekter i eget fylke. Samtidig vil en ved å gi tilslutning til prosjekter i andre
-geografiske områder opparbeide seg støtte fra
-politikere fra disse områdene når ens eget prosjekt kommer til vurdering. Det kan derfor være
-mye å oppnå ved at oppstart av forberedende
-arbeid, som for eksempel erverv av grunn, ikke
-bør skje før formelt vedtak om at prosjektet skal
-realiseres, er fattet. En tydeligere forståelse om at
-prosjekter som vurderes, ikke nødvendigvis skal
-realiseres, kan også være effektivitetsfremmende.
-Dette gjelder særlig innad i samferdselsetatene
-som står for planlegging og mye kommunikasjon
-og dialog utad knyttet til enkeltprosjekter.
-
-[Side 376]
-
-376
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Romslige budsjettrammer, små oppstartbevilgninger
-og utsettelse av statlig finansieringsbidrag svekker
-insentiver til og behov for gode prioriteringer
-I Welde m.fl. (2013) framsettes ulike hypoteser
-som mulige forklaringer på hvorfor norske prosjekter har lavere gjennomsnittlig lønnsomhet
-enn svenske. En mulig årsak kan være at samlet
-budsjettramme er for høy slik at det er plass til for
-mange ulønnsomme prosjekter. Det er naturligvis
-ikke gitt hva som er «riktig nivå» på investeringsrammen og hvilke kriterier som skulle blitt lagt til
-grunn for å vurdere om budsjettrammen er for
-høy. Men selv uten å ta stilling til hvorvidt nivået
-er «for høyt», vil mer romslige budsjettrammer
-isolert sett redusere behovet for å foreta reelle prioriteringer og derigjennom kunne svekke insentiver til å prioritere de beste prosjektene først.
-Selv om det foreligger budsjettskranker, blir
-det tatt beslutninger som forsøker å tøye disse
-skrankene. For prosjekter som delfinansieres av
-bompenger, er det f.eks. mulig å omgå vanskelige
-prioriteringer i budsjettrundene ved å utsette statlig finansieringsbidrag gjennom tidlig uttak av
-bompenger eller ved å benytte anledningen til å
-forskuttere framtidige statlige bevilgninger som
-Stortinget har gitt gjennom eget vedtak. Det er
-ofte bompengeselskapene som med sine lånefullmakter forskutterer framtidige statlige bevilgninger i tillegg til de lån de tar opp og som skal tilbakebetales med framtidige bompengeinntekter. Alt
-annet likt vil også en slik utsettelse av finansieringsforpliktelser og derigjennom utvidelse av budsjettrammene på kort sikt, redusere behovet for
-strengere prioriteringer.
-En ofte framsatt påstand i offentligheten er at
-årlige budsjettbevilgninger er til hinder for rasjonell framdrift i utbyggingsprosjekter, og at det
-derfor må etableres andre finansieringsløsninger
-som ikke «begrenses» av årlige budsjettvedtak.
-Det bør imidlertid pekes på at det ikke er noe ved
-det norske budsjettsystemet som forhindrer rasjonell gjennomføring av investeringsprosjekter.
-Stortinget gir fullmakt til å gjennomføre store prosjekter over flere år. Slike vedtak har hjemmel i
-Stortingets bevilgningsreglement § 6 og innebærer at forvaltningen får fullmakt til å inngå kontrakter som binder staten juridisk over flere år.
-Ved å fatte vedtaket forplikter Stortinget seg til å
-bevilge tilstrekkelig midler i framtidige år og til å
-honorere statens forpliktelser overfor tredjepart.
-Dette gjøres i praksis i stor skala i de årlige budsjettene, og særlig for bygg og samferdselsprosjekter. Utfordringen er et politisk ønske om å
-sette i gang flere prosjekter enn det samlet sett er
-
-midler til. Kritikken av budsjettsystemet dreier
-seg således ofte mer om et ønske om økte midler
-til veiformål. Uansett hvordan finansieringen organiseres, må det være slik at det samlede nivået på
-bevilgningene til samferdselsformål veies opp mot
-andre formål i statsbudsjettet og er et resultat av
-politisk prioritering.
-Det er ved kongelig resolusjon av 10. oktober
-2014 vedtatt å nedsette et offentlig utvalg som skal
-vurdere flerårige budsjetter på utvalgte områder
-og et tydeligere skille mellom investeringer og
-drift i budsjettet. Spørsmål om budsjettsystemet
-drøftes derfor ikke nærmere her.
-Offentlig privat samarbeid (OPS) trekkes ofte
-fram som en kilde til mer effektiv gjennomføring
-av samferdselsprosjekter. OPS kan gi effektivitetsgevinster gjennom at OPS-selskapet får insentiv til
-å se drift og investeringsperioden i sammenheng.
-Det kan gi en mer helhetlig planlegging og være
-nyttig som benchmarking for prosjekter som realiseres som konvensjonell anskaffelse. Betaling ved
-ferdigstillelse kan dessuten gi insentiv til å fullføre
-anleggsperioden raskt og til avtalt tid. Det er imidlertid mulig å oppnå mange av disse kvalitets- og
-effektivitetsfordelene også med de eksisterende
-fullmaktene i budsjettsystemet og med ordinær
-anskaffelse med påfølgende driftsavtale. Statens
-vegvesen «eier ikke en spade» og innehar i dag
-kun en byggherrefunksjon for utbygginger det
-har ansvaret for. Utbyggingene gjennomføres av
-private aktører etter anbud, og for det enkelte prosjekt tar Statens vegvesen stilling til kontraktstrategi. Ved å utnytte mulighetsrommet Statens vegvesen har i dag, kan rasjonell framdrift oppnås
-gjennom f.eks. dagbøter i kontraktene. Risiko kan
-fordeles mellom staten og leverandøren, f.eks.
-gjennom fastpriskontrakter. Utvalget har ikke
-grunnlag for å vurdere om dette mulighetsrommet utnyttes i tilstrekkelig grad i dag.
-OPS-kontrakter er for øvrig komplekse, bl.a.
-ved at eventualiteter langt fram i tid skal reguleres. Det medfører høye transaksjonskostnader og
-lang planleggingstid. Det medfører også en juridisk prosessrisiko for staten. OPS-leverandøren
-har monopol på drift og vedlikehold i kontraktsperioden. Det medfører en innlåsingseffekt og at
-framtidige endringer kan gi økte kostnader for
-staten. En eventuell OPS-kontrakt må innrettes
-slik at overføringen av risiko er hensiktsmessig
-og gjelder de forhold som OPS-leverandøren faktisk kan påvirke. Risikoavlastning er ikke gratis
-fordi den private parten vil kalkulere en viss premie for å påta seg risiko.
-Det viktigste motivet for å innføre OPS-ordningen ser i mange tilfeller, særlig i enkelte andre
-
-[Side 377]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-land, ut til å ha vært å sikre iverksettelse av prosjekter som en ellers ikke ville fått plass innenfor
-de budsjettrammene som er satt. Ved å forskyve
-offentlig betaling fra investeringsperioden til driftsperioden blir belastningen på statsbudsjettet
-skjøvet ut i tid og fordelt over flere år. I Norge har
-ikke staten behov for å lånefinansiere investeringer, og som motiv for OPS-prosjekter burde derfor ikke finansiering være noe relevant argument.
-Manglende samsvar mellom bevilgning og
-investeringsutgift i budsjettåret svekker mulighetene for å bruke budsjettet som virkemiddel i stabiliseringspolitikken. Det svekker dessuten statsbudsjettet som prioriteringsverktøy, og det åpner
-opp for at OPS-prosjekter ikke blir vurdert ut fra
-samme kriterier som andre formål på statsbudsjettet, noe som er viktig for å sikre en effektiv prioritering av statens samlede ressurser. En slik tilnærming er også i tråd med OECDs anbefalinger
-(OECD 2012).
-Et problem påpekt bl.a. i Minken (2012) er
-oppstart av flest mulig prosjekter innenfor en gitt
-ramme. Dette kan gjøres gjennom små oppstartsbevilgninger på større prosjekter eller ved å dele
-opp større enhetlige prosjekter i små enheter. På
-denne måten vil det skapes forventninger og et
-sterkt press for økte bevilgninger senere år til å
-fullføre igangsatte prosjekter eller til å starte opp
-tilstøtende prosjekter som i realiteten burde vært
-definert som en integrert del av små prosjekter
-som tidligere har vært startet opp. Et eksempel på
-dette er E18 gjennom Vestfold som ble gjennomført som en rekke mindre prosjekter, selv om de i
-realiteten var et større integrert prosjekt. Det bør
-etableres kriterier for hvordan prosjekter skal
-defineres. Prosjekter må ikke være så små at det
-ikke vil oppnå sin samfunnsnytte uten at også
-andre tilgrensende prosjekter realiseres.
-Videre bevilges det ofte penger til videre planlegging av prosjekter som det er konkludert med
-at er ulønnsomme. Også dette skaper forventninger om at prosjektet faktisk vil bli gjennomført. Et
-eksempel er skipstunnelen på Stadt-landet. Tunnelen ligger inne som et prosjekt i andre planperiode i den nåværende NTP, til tross for betydelig
-negativ samfunnsøkonomisk nytte. Prosjektet er
-anslått å koste 2 mrd. kroner, og den samfunnsøkonomiske nytten er beregnet til 400 mill. kroner
-– mao. et samfunnsøkonomisk tap på 1,6 mrd. kroner. Likevel er det bevilget 5 mill. kroner til forundersøkelser knyttet til prosjektet i statsbudsjettet
-for 2014.
-En praksis med små oppstartsbevilgninger,
-oppstykking av større enhetlige prosjekter eller
-videre planlegging av ulønnsomme prosjekter
-
-377
-
-Kapittel 18
-
-snarere enn å legge dem bort kan svekke effektiviteten i samferdselssektoren på minst to måter.
-For det første vil et kortsiktig perspektiv hvor en
-gitt budsjettramme fordeles på relativt mange prosjekter, i realiteten innebære en mindre streng prioritering. Prosjektene vil da i mindre grad siles
-etter f.eks. samfunnsøkonomisk lønnsomhet. Dernest, når mange prosjekter startes opp på samme
-tid, med små bevilgninger til hvert prosjekt, vil
-det kunne oppstå utfordringer knyttet til å opprettholde rasjonell framdrift utover i byggeperioden.
-Oppstart av flere prosjekter enn det som kan
-finansieres innenfor den gitte rammen til samferdselsformål, vil kunne bidra til å forlenge utbyggingstiden. Det bør etableres rutiner som hindrer
-små oppstartsbevilgninger. Dette må imidlertid
-ikke legge begrensninger på det enkelte prosjekt
-til å velge en best mulig kontraktstrategi.
-Denne forklaringen på forsinkede byggeperioder og mindre rasjonell anleggsdrift er illustrert
-med en enkel modell i Minken (2012). Poenget er
-at det er den politiske prosessen som skaper en
-ulikevekt med manglende samsvar mellom antall
-prosjekter og samlet budsjettramme, og som så i
-neste omgang danner grobunn for å vurdere alternative finansieringsformer for å løse utfordringen.
-
-18.3.4 Andre forhold
-Vektlegging av ikke-prissatte forhold – ringvirkninger
-Samfunnsøkonomiske analyser systematiserer
-informasjon og gjør det mulig å sammenligne
-mange forskjellige virkninger av et tiltak. Analysene gjør det mulig å rangere tiltak entydig ut fra
-deres samfunnsøkonomiske lønnsomhet. NOU
-2012: 16 Samfunnsøkonomiske analyser (Hagenutvalget) går gjennom metoden og kommer med
-forslag til visse oppdateringer. Disse anbefalingene er nå fulgt opp gjennom nytt rundskriv om
-samfunnsøkonomiske analyser fra Finansdepartementet, R-109 Prinsipper og krav ved utarbeidelse
-av samfunnsøkonomiske analyser mv.
-Som det også pekes på i Hagen-utvalgets rapport, vil beslutningstakere også legge vekt på
-andre forhold enn samfunnsøkonomisk lønnsomhet. Dette gjelder bl.a. forhold som av ulike grunner ikke er prissatt, samt fordelingsvirkningene av
-et tiltak. I tråd med dette er det i Hagen-utvalget
-lagt til grunn at samfunnsøkonomiske analyser
-skal utgjøre del av et beslutningsgrunnlag, uten
-dermed å representere en beslutningsregel.
-Et eksempel på ikke-prissatte forhold er ringvirkning og mernytte av samferdselstiltak i form
-av eventuelle produktivitetsgevinster ved økt
+Alle statlige investeringsprosjekter med anslått samlet investeringskostnad på over 750 mill. kroner er i dag i utgangspunktet omfattet av kravet om ekstern kvalitetssikring, men med noen unntak[^147]. I praksis er det i hovedsak samferdselsprosjekter (unntatt luftfart som ligger under statsselskapet Avinor), forsvarsprosjekter og statlige byggprosjekter som omfattes av ordningen, i tillegg til større IKT-prosjekter. Ordningen består av to eksterne evalueringsrunder, én tidlig i planleggingsprosessen (KS1) og én før forslag legges fram for Stortinget (KS2). KS1, som ble innført i 2004, er et pålegg om å kvalitetssikre valg av konsept før det besluttes om prosjektet skal videreføres. KS2, som har vært gjeldende fra 2000, inneholder kvalitetssikring av kostnadsoverslag og styringsunderlag før saken legges fram for Stortinget. Etatene som forbereder saker for Stortinget, blir på denne måten systematisk etterprøvd av eksterne, faglige miljøer.
+
+Slike evalueringer bidrar til et bedre beslutningsgrunnlag for store investeringsprosjekter i staten. Et forskningsprogram ved NTNU (Concept-programmet) skal utvikle kunnskap for å sikre bedre konseptvalg, ressursutnytting og effekt av store statlige investeringer.
+
+KS-ordningen har bidratt til bedre kontroll med kostnadene. Erfaringen er imidlertid at kostnadene i flere prosjekter har økt mye også mellom KS1 og KS2. Økningen fra KS1 til KS2 kan ha sammenheng med flere forhold, bl.a. politiske beslutninger som endrer prosjektet, involvering fra brukergrupper og arkitekter. Det kan på denne bakgrunn stilles spørsmål om insentivene til å holde igjen på omfanget og standarden for byggeprosjektene er sterke nok.
+
+Mer oppmerksomhet og mer systematiske beregninger av de første kostnadsestimatene kan bidra til økt ansvarliggjøring av prosjektpådrivere og -eiere. Aktive søk etter referanseprosjekter og bruk av kostnadstall fra sammenlignbare prosjekter bør være normal praksis. Det bør dessuten vurderes økt bruk av eksterne evalueringer av prosjekter også i en tidligfase. Kostnadsøkningene i flere prosjekter kan tilsi at myndighetene bør vurdere kravene til kostnadsanslag av offentlige investeringsprosjekter på nytt for å sikre bedre kontroll med kostnadene i statlige investeringsprosjekter.
+
+1.  **Bruk av forsøksordninger for reformer**
+
+For å unngå å gjøre feilgrep som kan svekke effektiviteten i offentlig forvaltning over lang tid, kan det i noen tilfeller vurderes å gå gradvis fram gjennom forsøksordninger for begrensede grupper, ved såkalte «kontrollerte forsøk». Slike forsøk må utformes for å gi mulighet til læring. På den måten kan man unngå å gjøre feilgrep som kan svekke effektiviteten i offentlig forvaltning over lang tid.
+
+Kontrollerte forsøk kan også bidra til bedre å identifisere virkninger av en reform. Hvis den gjennomføres slik at alle i målgruppen omfattes fra samme tidspunkt, kan det være vanskelig å skille effekten av reformen fra andre faktorer. Gjennom forsøksordninger eller kontrollerte eksperimenter kan man ha en referansegruppe som ikke omfattes av reformen, som de som omfattes av den kan sammenlignes med.
+
+For at sammenligning mellom de to gruppene skal kunne si noe utsagnskraftig om tiltaket, må gruppene være valgt på en måte som omgår det såkalte seleksjonsproblemet. I noen tilfeller kan systematiske forskjeller være en følge av bevisste valg, for eksempel når en velger ut personer som antas å få særlig stort utbytte av tiltaket. I andre tilfeller kan systematiske forskjeller skyldes geografiske eller andre forskjeller mellom individene som ikke har noe med tiltaket å gjøre. For å kunne si noe utsagnskraftig om effekten av et tiltak må individene enten være sortert i de to gruppene tilfeldig og med kjente sannsynligheter – altså gjennom loddtrekning – eller ved en objektiv, ikke-påvirkbar regel – for eksempel ved å gjøre endringer for personer født etter en bestemt dato. Den siste utvelgingsmetoden har vært mest brukt i Norge, men sjelden med tanke på evalueringer.
+
+Et eksempel på en slik analyse er evalueringen av Ny GIV-programmet, dvs. intensivopplæring for 10. klasse-elever med sikte på å øke gjennomføringen i videregående opplæring (Eielsen m. fl., 2013). I dette tilfellet var det mulig å foreta en langt sikrere vurdering av virkningen i Stavanger enn i andre kommuner fordi Stavanger hadde valgt elever til tiltaket utelukkende på basis av rangering av elevenes skoleresultater. Dermed oppsto et skarpt skille mellom elever med nokså like skoleresultater, hvor noen fikk intensivopplæring og andre ikke fikk. Evalueringen tydet på at effekten av tiltaket var relativt liten.
+
+Kontrollerte forsøk er ikke uproblematiske. De hviler på en antakelse om at individer som ikke er med på tiltaket heller ikke påvirkes av dette. Dette trenger ikke alltid være tilfellet. I tillegg kan etiske hensyn og juridiske rettigheter hindre denne type forsøk, selv der forventet effekt er stor. Det kan bli stilt spørsmål ved om det er rettferdig at ikke alle får tilgang til et tiltak. Opplæringsloven og kommuneloven setter grenser for bruk av loddtrekning for å tilordne tiltak.
+
+I Danmark og Sverige er kontrollerte forsøk vanligere enn i Norge, særlig på arbeidsmarkedsområdet. I Danmark er for eksempel lovverket utformet slik at innbyggerne har rett til å motta assistanse for å komme over i arbeid, men uten å si noe om utformingen av tiltaket. Det er dermed enklere å gi ulike individer ulike tilbud.
+
+Med tanke på hvor ressurskrevende det ofte er å innføre reformer og risikoen for utilsiktede virkninger, er det gode grunner til å tenke systematisk på muligheten for eksperimenter og utprøving når nye tiltak innføres. Nye tiltak bør uansett gjennomføres på en måte som gir anledning til å undersøke om de virker. Et minstekrav må være at man på forhånd har tenkt gjennom hvordan man i ettertid skal måle om reformen har hatt effekt.
+
+1.  **Kommisjonens vurderinger**
+
+Sammenlignet med andre land, karakteriserte Johan P. Olsen i 1996 Norge som «en nølende reformator». Reformprosessene har vært «pragmatiske, konsensusorienterte og moderate – i tråd med den norske samarbeidstradisjonen – mer enn ideologiske, konfliktorienterte, radikale og preget av konfrontasjon». Statskonsult (1997) pekte på at tregheter i reformarbeid også kan ha sammenheng med at statsrådenes oppmerksomhet snarere er rettet mot «småsaker av mer pragmatisk karakter, på bekostning av prinsipielle og viktige spørsmål, og at dette er blitt ytterlige forsterket gjennom økt mediepress og stortingsaktivisme». Det er grunn til å tro at mediepresset er økt ytterligere etter denne rapporten ble skrevet fra slutten av 1990-tallet og fram til i dag, i takt med utviklingen av digitale medier som nettaviser mv. Christensen og Lægreid (2002) støtter Statskonsults vurderinger og skriver at statsrådene gjerne er mer opptatt av å sette i gang nye tiltak som kan gi kortsiktige gevinster for egen regjering enn av å iverksette og evaluere tidligere vedtatte tiltak. De skriver samtidig at det også i Norge har skjedd en økt vektlegging av effektivitet, resultater og forretningsmessig frihet, men at «forutsetningen om at statsrådene skal styre mer i stort og mindre i smått, er \[\] vanskelig å leve opp til.» Det klare skillet mellom politikk og administrasjon er med andre ord vanskelig å få til i praksis, noe bl.a. sykehusreformen kan være et eksempel på, jf. omtale over. Ifølge Dahler-Larsen (2014) er det en utfordring at politikeres oppmerksomhet er begrenset og skiftende, og mange beslutninger skjer uten at de er basert på tilstrekkelig kunnskap. Også Hermansen-utvalgets utredning om en bedre organisert stat (NOU 1989: 5) pekte på kjennetegn ved offentlige virksomheter som innebærer særlige styringsutfordringer, som upresise og ofte motstridende mål, utydelig ansvarsforhold og svake insentivordninger, jf. nærmere omtale i kapittel 15.
+
+På den annen side ligger forholdene på flere måter godt til rette for å gjennomføre reformer i Norge. Vårt politiske system er preget av betydelig stabilitet, det norske samfunnet er preget av stor grad av konsensus, og det er gjennomgående godt forankrede og tillitsfulle relasjoner mellom politiske myndigheter og partene i arbeidslivet. Det inntektspolitiske samarbeidet har som et viktig siktemål at partene og myndighetene skal få en felles forståelse av sentrale utfordringer som norsk økonomi står overfor. Det er en lang tradisjon både for grundige utredninger av reformer gjennom arbeid i uavhengige offentlige utvalg og for et trepartssamarbeid i arbeidslivet som har bidratt til å bygge tillit mellom myndigheter og borgere og mellom aktørene i arbeidslivet. Det er større grad av tillit til offentlig administrasjon og til politikere i Norge enn i mange andre land.
+
+Barth og Moene (2014) og Stiglitz (2014) poengterer at måten det norske arbeidsmarkedet fungerer på, kombinert med universelle og ganske sjenerøse velferdsordninger som ikke er knyttet til den enkelte bedrift, reduserer usikkerheten for arbeidstakere som blir berørt av omstillinger. Dette bidrar positivt til omstillings- og innovasjonsevnen og til veksten i produktiviteten, og samtidig til små inntektsforskjeller. Et jevnt inntektsnivå gjør at mange får ta del i produktivitetsbedringer og et høyt utdanningsnivå styrker evnen til å håndtere de omstillinger økonomien må gjennomgå framover.
+
+Sjenerøse velferdsordninger krever samtidig et høyt skattenivå. Ettersom skatter gir effektivitetstap i økonomien, stiller en velfungerende velferdsstat derfor høye krav til utformingen av skattesystemet. Det er videre viktig å la markedet få virke også i lønnsdannelsen, slik at lønnsveksten reflekterer veksten i produktiviteten. Da bør det også være visse lønnsforskjeller. Det gir både insentiv til å arbeide effektivt, og til at arbeidstakere søker seg dit deres innsats kaster mest av seg.
+
+Gode statsfinanser gjør det også enklere enn i andre land å finansiere tiltak for å avbøte for eksempel uønskede fordelingsvirkninger av økonomiske reformer. Men de gode statsfinansene kan også gjøre at presset på å gjennomføre reformer for å bedre vekstevnen er svakere enn i land som tvinges av de økonomiske omstendighetene til å reformere sine økonomier. I tillegg kan risikoen øke for avbøtende tiltak som bryter med innrettingen av reformen og dermed reduserer virkningen av den, eller skaper nye problemer. På sikt kan dette representere en stor utfordring.
+
+Å lykkes med å utforme og gjennomføre reformer på en best mulig måte, er generelt avhengig av at det gjøres et grundig forarbeid. Det bør foretas utredninger der både kostnader, gevinster og byrdefordeling blir nøye vurdert. Antatte konsekvenser på kort og lang sikt må være godt belyst i beslutningsgrunnlaget.
+
+Før det skal fattes en beslutning, bør en ha vurdert alternative løsninger. I noen tilfeller bør det også vurderes å gå gradvis fram gjennom forsøksordninger for begrensede grupper. Slike forsøk må utformes slik at de gir mulighet til læring. På den måten kan man unngå å gjøre feilgrep som kan svekke effektiviteten i offentlig forvaltning over lang tid.
+
+Det trenger ikke være noen motsetning mellom handlekraft på den ene siden og grundige forberedelser og utredninger på den andre. Et godt beslutningsgrunnlag legger til rette for effektiv og målrettet gjennomføring etter at vedtaket er fattet. Uten gode utredninger øker risikoen for at det fattes beslutninger som ikke kan gjennomføres, som gir uønskede virkninger eller som innebærer sløsing med samfunnets ressurser. Ulike tiltak er forskjellige i omfang, kompleksitet og konsekvenser. Kravene til utredning må være tilpasset hvor omfattende og viktig tiltaket er, og hvilke konsekvenser det vil ha.
+
+Det er viktig å søke forståelse hos berørte parter og i det politiske miljø om behovet for tiltakene. Utgangspunktet må være å dokumentere både muligheter og behov for økt produktivitet, og tilhørende tiltak og reformer som kan bidra til å øke produktiviteten. For å lykkes med å få gjennomført reformen må også kommunikasjonen av den være godt planlagt. Ofte bør berørte interesser involveres tidlig nok til at man kan oppnå en omforent problemforståelse og god samordning. Høringsrunder der berørte grupper får anledning til å bringe inn informasjon som det ikke er tatt hensyn til og til å gi uttrykk for sine synspunkter er som regel en viktig forutsetning for å få forankret reformer.
+
+De samfunnsøkonomiske gevinstene ved reformer kan være svært store. Kostnader ved feilslåtte reformer kan være tilsvarende store. Kommisjonene vil understreke at det derfor er viktig at reformer må forberedes grundig, der gevinster, kostnader og byrdefordeling blir tilstrekkelig belyst. Utredninger bør fortrinnsvis gjøre av uavhengige eksperter og fagfolk på det aktuelle området. Formålet med utredningsinstruksen er å framskaffe et godt grunnlag for beslutninger om statlige tiltak. Kommisjonen har merket seg kritikken fra Difi og Riksrevisjonen om manglende etterlevelse av den nåværende utredningsinstruksen. Kommisjonen er kjent med at instruksen er under revisjon, og at en i den forbindelse også vil vurdere tiltak som sørger for bedre etterlevelse av kravene i instruksen.
+
+1.  **\[vedleggsnr resett\]**
+
+**Oversikt over innspill til kommisjonen**
+
+*Innspillene ligger i sin helhet på produktivitetskommisjonens nettsider. Vedlegget gir en oversikt over hovedpunktene i innspill fra organisasjoner i 2014.*
+
+1.  **Innspill til seminaret om produktivitet i privat sektor i mai**
+
+**Landsorganisasjonen i Norge **la i forkant av seminaret (april) fram Samfunnsnotat nr.5 med kommentarer til produktivitetsdiskusjonen. LO finner at forskningen har kommet til at små lønnsforskjeller, gode samarbeidsrelasjoner og selvstendige og kunnskapsrike medarbeidere gir viktige bidrag til et høyt produktivitetsnivå. Høyt utdanningsnivå er også viktig. LO viser til at OECD plasserer Norge på topp i produktivitet målt ved BNP pr timeverk. Evnen til å inkludere også de med lav utdanning i arbeidslivet og læring på jobben står sentralt for å oppnå disse resultatene og LO advarer mot ensidig vekt på PISA-resultater. Selv om mye er bra i Norge mener LO det er utfordringer for å holde et høyt produktivitetsnivå framover. Bruk av billig arbeidskraft fra utlandet, innleie og underleverandører har medvirket til svak produktivitetsutvikling bl.a. i bygg og anlegg. Dette kan svekke arbeidsgivernes investeringer i kompetanse og teknologi. Innvandrere, særlig med kortsiktige kontrakter, vil ofte være mindre kritiske og selvstendige enn nordiske arbeidstakere og ta mindre ansvar for sluttproduktene.
+
+Også **Akademikerne **er i sitt innspill av 21. mai opptatt av å videreføre den norske modell med høy omstillingsevne og få konflikter som viktige forutsetninger for høy produktivitet. At velferdsordningene for selvstendig næringsdrivende er dårligere enn for andre grupper anses som en utfordring for entreprenørskap. Selv om Akademikerne i utgangspunktet mener at utdanningssystemet er godt, finner de at frafallet blant studentene og arbeidsinnsatsen ikke er tilfredsstillende. De peker på økte muligheter for samspill mellom offentlig myndigheter og private, bl.a. gjennom mer innovative innkjøp.
+
+**YS **understreker betydningen av kvalifisert arbeidskraft med riktig utdanning. YS stiller spørsmål ved om det er for mange som tar mastergrader som ikke peker mot et yrke, mens det er mangel på kandidater arbeidslivet trenger. YS spør om finansieringssystemet gir gale insentiver til utdanningsinstitusjonene. YS viser til at gode trygdeordninger er nødvendige for å bevare omstillingsevnen. YS mener at det er mulig å øke produktiviteten i mange tjenesteytende virksomheter med mer aktiv bruk av ny teknologi og ber produktivitetskommisjonen vurdere om noe kan gjøres for å øke investeringsviljen på slike områder. YS er skeptisk til bruk av billig utenlandsk arbeidskraft som alternativ til produktive investeringer.
+
+**NHO** som hovedorganisasjon hadde ikke et skriftlig bidrag til seminaret. Avdelingsdirektør Dag Aarnes sa i sin innledning at et lavere investeringsnivå i fastlandsnæringene etter 2008 har bidratt til lavere produktivitetsvekst. Myndighetenes krav til kapital i bankene kan ha medvirket til strammere kredittgiving og lavere investeringer. Nyinvesteringer som øker kapital pr sysselsatt, kan bidra til økende produktivitet framover. Høy yrkesdeltakelse og omstillinger vil samfunnsøkonomisk være like viktige som produktivitetsvekst. NHO’s medlemmer mener reduserte skjema/oppgavebyrder, større fleksibilitet i regulering av ansettelser og arbeidstid og økt satsing på relevant utdanning er blant tiltak som vil øke produktiviteten. 6 av 10 NHO-bedrifter har udekkede kompetansebehov.
+
+**Fellesforbundet **viser i sitt innspill 30. mai til flere av de samme forhold som LO. Forbundet understreker betydningen av gode trygdeordninger for å opprettholde høy evne og vilje til omstillinger. En høy andel organiserte bedrifter og arbeidstakere bidrar til forutsigbarhet og konfliktløsning. Fagarbeidere som kan og vil si fra om forhold i produksjonen som kan gjøres anderledes og bedre er viktig for produktiviteten. Når det er nødvendig å ta inn arbeidstakere fra utlandet mener Fellesforbundet at disse må få fast tilknytning og integreres, ikke innleies på kort sikt, for å kunne videreføre en arbeidslivskultur der arbeidstakerne tar ansvar for produksjon og produktivitet.
+
+Økt og riktig bruk av IKT er hovedtema i brev av 1. juni fra **Abelia**, NHOs landsforening for kunnskaps- og teknologibedrifter. Abelia viser til at EU har funnet at IKT bidrar til hele 50 pst. av produktivitetsveksten. Abelia ber derfor kommisjonen være opptatt av hva IKT kan gjøre for all virksomhet, privat og offentlig, og ikke bare som en næringsgren. Abelia understreker statens ansvar for å gå foran i digitaliseringen og sørge for god IKT-utdanning i alle deler av utdanningssystemet i tillegg til god profesjonsutdanning. Foreningen ber kommisjonen vurdere treffsikkerheten i dagens virkemidler for innovasjon og har foreslått en ny såkornordning der staten skal matche privatkapitalen i nystartede bedrifter. Abelia mener at de store avreguleringene på 1980–1990-tallet innenfor finans, energi, luftfart, telekommunikasjon og post har spilt en viktig rolle for produktivitetsveksten, og at en bør være på jakt etter nye lignende muligheter. Bedre innkjøpsprosesser i det offentlige vil også kunne bidra til økt produktivitet.
+
+**Virke** mener i brev av 3. juni at en del av den lavere produktivitetsveksten i privat tjenesteyting henger sammen med økt innvandring, befolkningsvekst og mindre kapital pr arbeidstime. I flere av disse næringene har det også vært fallende vekst i totalproduktiviteten, som gjerne knyttes til teknologisk framgang, innovasjon og vekst i den samlede kunnskapskapitalen. Virke oppfordrer kommisjonen til å bringe fram mer kunnskap om hva som påvirker produktivitetsveksten ved å se nøye på tjenestenæringene enkeltvis.
+
+Det kan være en del å lære fra varehandelen, som har hatt høy produktivitetsvekst i lange perioder. Virke peker på at planlovens bestemmelser om kjøpesentre av og til praktiseres av lokale myndigheter slik at det bremser produktivitetsveksten. Svak produktivitetsvekst i bygg og anlegg antas å henge sammen med reguleringer. For tjenestesektoren mener Virke at arbeidsmiljølovens regler om arbeidstid er for firkantede og ikke tar hensyn til at behovet for arbeidskraft varierer mye og ikke er begrenset til dagtid fra mandag til fredag. Dette illustreres med sesongsvingningene for hoteller på Vestlandet der det er stor forskjell på høy- og lavsesong og behovet for arbeidskraft er størst søndagene. For å styrke konkurransen i tjenesteyting vil Virke ha nasjonal håndheving av statsstøtte-regelverket (ikke ESA), at Konkurransetilsynet får et selvstendig ankeorgan (ikke departement) og at anskaffelsesregelverket må bli mer fleksibelt innenfor EU-rammene. Virke foreslår forenklinger når det gjelder innsigelser i plan- og bygningsloven, i tollregelverket og statlig koordinering av IKT-løsninger for kommunene. Virke ønsker mer midler for innovasjon i tjenestesektoren og bedre samarbeid mellom utdanning og næringsliv.
+
+**Finansforbundet** opplyser i brev av 19. juni at verdiskapingen i finansnæringen har økt fra 40 mrd. i 2000 til 140 mrd. i 2013, – fra 2 pst. av BNP til 7 pst. av BNP. Produktiviteten økte med nær 160 pst. fra 1990 til 2011, mot 45 pst. i øvrige næringer på fastlandet. Ny teknologi i betalingsformidlingen og stor omstillingsevne i institusjonene er viktige årsaker til dette. Finansforbundet har sammen med BI tatt initiativ til forsking for å vise handlingsrommet for norsk finansnæring og muligheten for å styrke kapitalmiljøet i Norge. Forbundet ønsker at Næringsdepartementet skal få et næringsansvar for finansnæringen. Finansdepartementet kan beholde reguleringsrollen, men forbundet mener at departementet viser liten interesse for næringsvirksomheten. Forbundet viser til utfordringer knyttet til outsourcing og ønsker at det som alternativ skal legges til rette for omstillinger i Norge. Forbundet påpeker at det har vært press i næringen om å ta tidlig pensjon og ønsker at man i større grad bør ta vare på og omstille arbeidstakere over 55 år uten høyere utdanning til nyttig arbeid. Finansforbundet anmoder kommisjonen om å ha et bredt samfunnsperspektiv og ikke en snever måling når produktiviteten drøftes.
+
+**Unio** ber i brev av 25. juni om at det blir lagt vekt på den positive rolle arbeidslivets parter kan spille for produktivitetsveksten og at arbeidstakernes rettigheter ikke må svekkes. Det vises til at bedre service f.eks. gjennom full barnehagedekning og god eldreomsorg isolert sett kan gi lavere produktivitetsvekst men likevel er samfunnsøkonomisk lønnsomt fordi det bidrar til høy yrkesdeltakelse. Unio finner ikke grunnlag for påstander om at arbeidstakerne er «overutdannet» og mener både næringsliv og offentlig virksomhet har behov for arbeidstakere med høy utdanning. Forbundet mener fortsatt satsing på utdanning i det lange løp også vil gi positive virkninger for produktiviteten. Det bør utvikles et tettere samarbeid mellom arbeidsliv og utdanning. Unio mener den offentlige FoU-støtten bør økes både gjennom tilskuddsordninger, Skattefunn og andre ordninger. Norge trenger bedre koblinger mellom innovasjon og kompetanse for å sikre verdiskapingen understreker Unio og ønsker tettere samarbeid mellom undervisning og forvaltningen av FOU-ordninger.
+
+Flere organisasjoner og enkeltpersoner ga innspill til det spesielle tema som var en del av seminaret i mai, produktivitetsutviklingen i **byggevirksomheten**. Innspillene ligger på nettsiden og er vurdert i utformingen av kapitel 11 om reguleringer av byggenæringen.
+
+1.  **Innspill til seminaret om produktivitet i offentlig sektor i august**
+
+**Akademikerne **trekker** **i sitt innspill av 19. august fram tre forhold av særlig betydning for å styrke produktiviteten i offentlig sektor. Bedre reell ledelse av virksomhetene innenfor mer fleksible rammer der aktørene på sentralt nivå angir overordnede mål og rammer men overlater flere beslutninger om gjennomføring til ledere i virksomhetene. Strukturen i offentlig forvaltning bør forenkles med færre departementer og færre kommuner. Større fullmakter til det operasjonelle nivå både for innkjøp og lønnsfastsettelse. Akademikerne viser til at det har vært større vekst i forvaltning enn i det utøvende ledd i helsesektoren og til rapporten fra SØF (nr. 02/14) om behovet for å utvikle bedre bo- og arbeids-markedsregioner omkring de største 20 byene. Når det gjelder innkjøp vises det til rapporter fra Menon som angir innsparingsmuligheter på 10 – 15 pst. ved forbedrede metoder.
+
+Arbeidsgiverforeningen **Spekter **mener (notat 21. august til seminaret) det er viktig at produktivitetskommisjonen bidrar til fakta om de store utfordringer Norge står overfor slik at arbeidslivets organisasjoner og folk flest blir forberedt på endringer som er nødvendige for å opprettholde et høyt velferdsnivå. Spekter viser til Perspektivmeldingen og behov for økende arbeidsinnsats og mener arbeidsmiljølovens arbeidstidsbestemmelser hindrer produktivitetsøkninger, bl.a. i helsesektoren. Spekter mener kommisjonen bør følge opp Holden-utvalgets anbefaling om dempet lønnsvekst for å sikre konkurranseevnen og at det bør bli bedre sammenheng mellom lønnsvekst og produktivitetsvekst i offentlig sektor. Foreningen viser til rapporten «Fra vesen til virksomhet» av Kåre Hagen om de vellykkede omstillinger av virksomheter som ble skilt ut fra ordinær statlig forvaltning og ble selvstendige foretak eller selskap. Spekter ber kommisjonen gjennomgå offentlig tjenesteproduksjon for å finne nye virksomheter som kan skilles ut. Foreningen mener at pensjonsreformen også må gjennomføres i offentlig sektor for å gi større forutsigbarhet i utgiftene og øke arbeidsdeltakelsen. Spekter retter en generell advarsel mot den økte mengden offentlige kontroll- og tilsynsorganer, og mener at slik aktivitet lett skaper fokus på å unngå feil framfor samarbeid og ledelse med sikte på økt produktivitet. Spekter foreslår en generell gjennomgang av kontroll- og tilsynsfunksjonene for å se om en kan finne negative virkninger på innovasjon, risikovilje og nytenking.
+
+**KS**, kommunenes arbeidsgivere og interesseorganisasjon, ga innspill i form av et notat av 13. august fra sjeføkonom Per Richard Johansen. Han påpeker at det er viktigere med økt produktivitet i offentlig sektor enn i privat, fordi privat produktivitets- og lønnsøkning smitter over på offentlig virksomhet og gir økte utgifter. Bare økt produktivitet i offentlig sektor, og ikke minst i kommunene, kan løse de utfordringer som henger sammen med en aldrende befolkning. Han viser til vanskeligheter med å måle verdien av offentlig tjenesteproduksjon, drøfter ulike produktivitetsbegreper og finner at det er mye mer komplisert å øke produktiviteten i kommunene enn i private bedrifter. Selv om det kan stilles spørsmål ved mulige tapte skatteinntekter fra personer som må bruke tid, vil ulike former for selvbetjening bidra til økt produktivitet for offentlige tjenester, slik en har sett det for bank- og andre private tjenester. Blant virkemidler for økt produktivitet i kommunesektoren nevner han organisatoriske tiltak, økt bruk av teknologi, strukturgrep for å få stordriftsfordeler, outsourcing og konkurranseeksponering. Statlig medvirkning er nødvendig for å få mer fleksible arbeidstidsordninger og en bedre struktur i kommunesektoren. Han advarer mot statlig øremerking fordi det ofte gir økte kostnader og lavere effektivitet over tid. Også statlig rettighetsfesting kan ha slike effekter. Mindre øremerking de siste år er avløst av statlig styring gjennom forskrifter og retningslinjer. Slike og andre ordninger har medvirket til sterk øking av rapportering fra kommuner til staten. Generelt mener han omfattende statlig styring svekker mulighetene for at kommunene selv kan drive mer produktivt. Han foreslår forenklinger i plan-prosesser, økt trykk på gjennomføring i videregående skole og å erstatte rettighetsfesting med plikt for kommunene til å yte tjenester.
+
+**Rådmannen i Bærum **kom med innspill 5. august og finner at flere av observasjonene fra den danske kommisjonen om kommunene i Danmark også er relevante i Norge, bl.a. når det gjelder kommunereform og forholdet mellom politisk ledelse og administrasjon. Også for utdanning er de danske forslag for å redusere frafall og styrke kvaliteten av interesse. Han mener det er stort potensiale i bruk av elektronisk post og bedre samordning av IKT-bruken. KS gjør et nyttig arbeid gjennom KommIT, men en bør vurdere sterkere samordning både internt i kommunesektoren og ved at staten har sterkere styring med sikte på samordning for hele den offentlige sektor. Han er positiv til kommunereform, og mener felles drift av grunnskole og videregående skole kan gi reduserte kostnader. Generelt vil det være gevinster i kommunesektoren dersom en kan redusere den statlig detaljstyring og ha mindre tilsyn og kontroll.
+
+**Forskningsrådet** påpeker i sitt innspill av 21. august at den innovasjonsvirksomhet som foregår i offentlig sektor ofte er dårlig dokumentert slik at det vanskeliggjør læring og spredning innen sektoren. Forskning kan bidra til økt kunnskap og til at flere kan gjøre bruk av positive erfaringer. Forskningsrådet mener det bør utvikles et helhetlig innovasjonssystem for offentlig sektor koblet til forskning og innovasjons-systemet for næringslivet. Mer innovative anskaffelsesprosesser bør koble offentlige behov og privat sektor. Nasjonale behov må identifiseres for å sike koordinert innsats, kritisk masse i kunnskaps-utviklingen og målrettet finansiering. IKT- og samferdsel nevnes som eksempler på sektorer der en bør kunne få større nytte av innsatsen.
+
+Også **Unio** påpeker i bev av 19. september at en overdreven kontrollkultur kan svekke innovasjon og produktivitetsvekst. Unio mener kommunene har for lavt utdanningsnivå i flere av sine tjenester, herunder barnehager og helsetjenester. Forbundet ønsker at samarbeidet mellom ulike deler av helsetjenesten må styrkes, ikke minst ved hjelp av bedre og mere samordnede IKT-tjenester. Unio advarer mot krav om at utdanningen skal rettes ensidig mot arbeidslivets behov på kort sikt. Utdanning har også en egenverdi og Unio ser ingen fare for at det skal bli for mye utdanning. Forbundet understreker betydning av mer forskning rettet mot offentlig sektor. Brevet poengterer til slutt viktigheten av tre-parts-samarbeid og den norske modell også når det gjelder den offentlige sektor.
+
+**NTL** oversendte 24. september et innspill der forbundet advarer mot forenklede sammenligninger av produktivitet i offentlig og privat sektor og legger vekt på at kvaliteten i offentlig virksomhet ofte kan være vanskelig å måle. NTL advarer mot privatisering og konkurranseutsetting, virkemidler som legger press på de ansattes lønns- og arbeidsvilkår. Forbundet mener det er behov for kritisk gjennomgang av mål- og resultatstyringen i forvaltningen med sikte på færre mål og at rapporteringen må fokusere på det mest vesentlige. NTL ønsker mer samarbeid på tvers av sektorgrenser, både på departements- og etatsnivå. Forbundet ønsker sterkere samordning av IKT-utviklingen for å unngå ulike systemer for løsning av likartede oppgaver. NTL viser til Skatteetaten som eksempel på vellykket IKT-utvikling. Betydningen av gode evalueringer for å lære av endringsprosesser understrekes. NTL ønsker en videre-utvikling av tre-partsmodellen der en i større grad gjør bruk av ansattes og tillitsvalgtes erfaringer i utviklingen av den offentlige virksomhet. Forbundet mener lønnssystemet har bidratt til relativt små forskjeller som igjen bidrar til økt produktivitet.
+
+1.  **Innspill til seminar om urbanisering og produktivitet i oktober**
+
+**Akademikerne **støtter i uttalelse av 23. oktober en kommunereform som kan gi bedre tjenester og sterkere fagmiljøer og viser igjen til SØF-rapport 02/14 med fokus på bedre bo- og arbeidsmarkeds-regioner omkring de 20 største byene. Sterkere fagmiljøer vil underlette kommunenes rekruttering av høyt utdannet arbeidskraft. De viser også til Menon-rapporten om hvordan bedre organiserte innkjøp i offentlig sektor kan bidra til økt produktivitet også i offentlig sektor.
+
+**Innovasjon Norge **la i notat av 24. oktober hovedvekten på den rolle de større byene kan spille som sentrale «huber» for nasjonale næringsklynger, vertskap for forskning og kunnskapsintensive bedrifter, tjenesteytere overfor industrien og knutepunkter i sine regioner. Innovasjon Norge peker på betydningen av god infrastruktur og gode utdannings- og kulturtilbud, velferd og sikkerhet. Innovasjon Norge har kontorer bl.a. i Oslo, Bergen, Trondheim, Stavanger og Drammen og notatet gir disse kontorenes vurdering av hvordan de respektive byregioner står i forhold til viktige innovasjonsdrivere for et lokalsamfunn som tetthet, mangfold, nærhet og relasjoner.
+
+**Referanser**
+
+Aagaard, K., Bloch, C., Schneider, J.W., Henriksen, D., Kjeldager Ryan, T. og Lauridsen, P.S. (2014): *Evaluering af den norske publiceringsindikator*. Dansk Center for Forskningsanalyse, Aarhus Universitet.
+
+Aakvik, A., Salvanes K. G. og Vaage K. (2010): *Measuring heterogeneity in the returns to education in Norway using educational reforms*. European Economic Review Vol. 54(4).
+
+Aamodt, P. O. Hovdhaugen, E. og Prøitz T. S. (2014): *Utdanningskvalitet i høyere utdanning: noen empiriske eksempler*. Resultater fra en undersøkelse blant faglig ansatte våren 2013. Rapport 6/2014 NIFU.
+
+Aamodt, P. O. og Hovdhaugen, E. (2011): *Kvalitetsreformen har hatt liten effekt på studiefrafall*. Forskningspolitikk 4/2011.
+
+Aanesen, T. (2010): *Lønnsutvikling for ansatte i skoleverket 1959 – 2008. *Samfunnsøkonomen nr. 1 2010.
+
+Aas, H., Minken, H. og Samstad, H. (2009): *Myter og fakta om køprising*. TØI-rapport 1010/2009.
+
+Abel, J. R., Dey, I. og Gabe, T. M. (2011): *Productivity and the density of human capital*. Federal reserve bank of New York staff report, nr 440.
+
+Acemoglou, D. (2002): *Directed Technical Change*. The Review of Economic Studies, Vol. 69(4).
+
+Acemoglu, D. og Zilibotti, F. (2001): *Productivity Differences*, Quarterly Journal of Economics, 116.
+
+Acemoglu, D., Aghion, P. og Zilibotti, F. (2006): *Distance to frontier, selection and economic growth*. Journal of the European Economic Association .
+
+Acemoglu, D., Autor, D., Dorn, D., Hanson, G. H. og Price, B. (2014a): *Import Competition and the Great U.S. Employment Sag of the 2000s*. NBER Working Paper No. 20395.
+
+Acemoglu, D., Autor, D., Dorn, D., Hanson, G. H. og Price, B (2014b): *Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing*. NBER Working Paper No. 19837.
+
+Acemoglu, D. og Robinson, J. (2012): *Why Nations Fail*, Crown Business.
+
+Acemoglu, D., Robinson og J.A., Verdier, T. (2014): *Asymmetric Growth and Institutions in an Interdependent World*.
+
+Acharya, R. C. og Keller, W. (2009): *Technology transfer through imports*. Canadian Journal of Economics Vol. 42(4). Canadian Economics Association.
+
+Aftenposten (2011): *De ansatte må ned i lønn*. Aftenposten, 12. oktober 2011.
+
+Aftenposten (2013): *Roboter flytter produksjon hjem igjen*, Aftenposten 6. august 2013.
+
+Aghion, P., Bloom, N., Blundell, R., Griffith og R., Howitt, P. (2005): *Competition and Innovation: an Inverted-U Relationship*. The Quarterly Journal of Economics 120(2).
+
+Aghion, P., Blundell, R., Griffith, R., Howitt, P og Prantl, S. (2009): *The Effects of Entry on Incumbent Innovation and Productivity*.The Review of Economics and Statistics, MIT Press, vol. 91(1).
+
+Aghion, P., Howitt, P.W. (2009): *The Economics of Growth*, MIT Press.
+
+Akerman, A., Gaarder, I. og Mogstad, M. (2013): The Skill Complementarity of Broadband Internet. Working paper.
+
+Alesina, A., Ardagna, S., Trebbi, S. (2006): *Who Adjust and When? The Political Economy of Reforms*, IMF Staff Papers Vol. 53 Special Issue.
+
+Alesina, A., Spolaore, E. og Wacziarg, R. (2005): *Trade, Growth and the Size of Countries*. Kap. 23 i Handbook of Economic Growth, Volume 1, Part B.
+
+Alslev Christensen, T., Frosch, H., Boysen-Jensen, D., Mark, D. og Boye Knudsen, A. (2014): *Economic Impacts of Business Investments in R&D in the Nordic Countries -A microeconomic analysis*. Danish Agency of Science, Technology and Innovation.
+
+Amdam J., Halvorsen L.J. og Bakke G. (2014*), Alternativer for regionalt folkevalgt nivå*, Møreforskning rapport nr 58.
+
+Amdam, J., Barstad, J. ,Halvorsen L. J. og Tangen G. (2003): *Kommunestruktur og regional samfunnsutvikling, Forskningsrapport nr. 52*, Møreforskning.
+
+Andersen, R. K., Eldring, L. og Steen, J. R. (2014): *Privatmarkedet i byggenæringen,* Fafo-rapport 2014:14.
+
+Andersen, R. K. (2012): *Effekten av fastpris på bøker. En teoretisk tilnærming*. Arbeidsnotat 22/12. Samfunns- og næringslivsforskning AS.
+
+Andersson, M., Klaesson, J., Larsson og J.P. (2013): *The sources of the urban wage premium by worker skills: Spatial sorting or agglomaration economies?* Papers in Regional Science Vol. 93(4).
+
+Arbeidstilsynet (2013): *Tilstandsanalyse i bygg og anlegg*. Kompass Tema nr. 4.
+
+Arnesen, C. Å., Støren, L.A. ogWiers-Jenssen, J. (2012): *Arbeidsmarkedssituasjon og tilfredshet med utdanningen blant ulike grupper av nyutdannede*. NIFU-rapport 39/2012.
+
+Arnesen, C. Å., Støren, L.A.,Wiers-Jenssen og J. (2013): *Tre år etter mastergraden – arbeidsmarkedssituasjon og tilfredshet med jobb og utdanning. Kandidatundersøkelse av mastergradskandidater og psykologer fra universitetene*. NIFU-rapport 41/2013.
+
+Arnesen, C.B., ogHagen, K. (2008): *Fra vesen til virksomhet: Et tilbakeblikk på erfaringene med fristilte statlige virksomheter. *BI rapport nr. 3 – 2008.
+
+Arnold, J., Nicoletti, G. og Scarpetta, S. (2008): *Regulation, Allocative Efficiency and Productivity in OECD Countries: Industry and Firm-Level Evidence, OECD Economics Department Working Papers*, 616, OECD Publishing.
+
+Arnold, J., Nicoletti, G. og Scarpetta, S.: (2011): *Regulation, Resource Reallocation and Productivity Growth*, EIB Papers Vol 16(1), European Investment Bank.
+
+Arrow, K. J. (1969): *Classifactory Notes on the Production and Transmission of Technological Knowledge*. The American Economic Review Vol. 59(2).
+
+Askim, J., Eltun, R. og Fremstad E. (2014): *Mål og resultatstyring, riktig oppskrift for styring av statsforvaltningen? *Artikkel i «Det norske demokratiet i det 21. århundre» Harald Baldersheim og Øyvind Østerud (red.) Fagbokforlaget 2014.
+
+Asplan Viak (2013): *Analyse av arealbruk i byområder – arealbruk, arealbehov og potensial for fortetting rundt kollektivknutepunkter i seks norske byområder.* Utredning for Kommunal- og moderniseringsdepartementet.
+
+Asplan Viak og Agenda (2012): *Innsigelsesinstituttets påvirkning på lokalt selvstyre.*
+
+Aukrust, O. og Bjerke, J. (1958): *Realkapital og økonomisk vekst 1900 – 1956*, Artikler fra Statistisk sentralbyrå, nr. 4.
+
+Autor, D. H., Price, B.M. (2013): *The Changing Task Composition of the US Labor Market: An Update of Autor, Levy, and Murnane (2003)*. MIT Mimeograph, June 2013.
+
+Avinor (2014a): *Årsrapport 2013. Avinor.*
+
+Avinor (2014b): *Finansiell delårsrapport. 2. kvartal 2014. Avinor.*
+
+Baaij, M.G., Van den Bosch, F.A.J., Volberda, H.W. (2004): *The International Relocation of Corporate Centres*: Are Corporate Centres Sticky? European Management Journal Vol. 22(2).
+
+Baaij, M. G., Mom, T. J. M., Van den Bosch, F. A. J. og Volberda, H. W. (2014): *Why Do Multinational Corporations Relocate Core Parts of Their Corporate Headquarters Abroad?* Long Range Planning Vol. 48(1).
+
+Bacolod, M., Blum, B.S. og Strange, W.C. (2009): *Skills in the city.* Journal of Urban Economics 65(2009)*.*
+
+Balsvik, R., Haller, S., A. (2009): *Foreign Firms and Host-Country Productivity: Does the Mode of Entry Matter?* Oxford Economic Paperd, 2011 63 (1): 158 – 186.
+
+Balsvik, R., Jensen S. og Salvanes, K. G. (2014): *Made in China, Sold in Norway: Local Labor Market Effects of an Import Shock.* Kommer i Journal of Public Economics.
+
+Balsvik, R. (2011): *Is labor mobility a channel for spillovers from multinationals? Evidence from Norwegian manufacturing*. Review of Economics and Statistics, 2011, 93(1).
+
+Bank for International Settlements (2014): *Statistics – Credit to the private sector*.
+
+Barlindhaug, R. (2002): *Boligbygging i Oslo-regionen*, Byggforsk, Prosjektrapport 329.
+
+Barlindhaug, R., Børrud, E., Langset, B. og Nordahl, B. (2012): *Nye boliger i storbyene. *NIBR-rapport 2012:31.
+
+Barlindhaug, R. Nordahl, B. (2011): *Boligbyggingens prisrespons. For mange hensyn eller for lite tilrettelegging? *NIBR-rapport 2011:31.
+
+Barone, G. og Cingano, F. (2011): *Service Regulation and Growth: Evidence from OECD Countries*, The Economic Journal Vol. 121(555).
+
+Bartelsman, E., Haltiwanger, J. og Scarpetta, S. (2013): *Cross-Country Differences in Productivity: The Role of Allocation and Selection*. American Economic Review, 103(1).
+
+Barth, E. og Moene, K.O. (2014): *Innovasjon, kunnskap og omstillinger – reell versus ideell konkurranse*. Notat skrevet for Produktivitetskommisjonen.
+
+Barth E., Guldbrandsen T. og Schøne P. (2002): *Familieeierskap og produktivitet*. Søkelys på arbeidsmarkedet 19(2002).
+
+Baumol, W. og Bowen, W. (1966): *Performing Arts – The Economic Dilemma. *The MIT Press.
+
+Baumol, W. (1967): *Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis,* American Economic Review 57(3).
+
+Baumol, W. (2012): *The Cost Crisis*. New Haven: Yale University Press.
+
+Beaudry, C. og Schiffauerova, A. (2008): *Who’s right, Marshall or Jacobs? The localization versus urbanization debate*. Research Policy 38 (2009)*.*
+
+Bekken, J.T., Norheim, B. og Longva, F. (2003): *Markedsstrategi for offensiv satsing på trikk og T-bane i Oslo? Erfaringer fra sammenliknbare byer i Europa*. TØI-rapport 685/2003*.*
+
+Bendiksen, B.I. (2009): *Prisindeks og gjennomsnittspriser for torsk.* Nofima.
+
+Benito, G. og Greve, H.R. (2007): *Progress in International Business Research.*Vol. 1 (2007, Elsevier).
+
+Benner, M. og Öquist, G. (2014): *Room for increased ambitions? Governing breakthrough research in Norway 1990 – 2013*. Norges Forskningsråd.
+
+Berg m.fl. (2014): *Pensjonsreformen – hva har skjedd?* Rapport fra Pensjonspolitisk arbeidsgruppe, undergruppe til Arbeids- og pensjonspolitisk råd.
+
+Bergeaud, A.,Cette, G., Lecat, R. (2014): *Productivity Trends From 1890 To 2012 In Advanced Countries*, Working paper, Bank of France.
+
+Bergem, B., Bræin, L. og Hervik, A. (2013): *Resultatmåling av brukerstyrt forskning 2011*. Rapport nr. 1301, Møreforsking Molde AS.
+
+Bhuller, M., Mogstad, M., Salvanes, K.G. (2013): *Life Cycle Earnings, Education Premiums and Internal Rates of Return*. NBER Working Papers 20250.
+
+Bjorvatn, A. og Ma, A. (2011): *Patient mobility and public hospital waiting time*. Referert i NHH Bulletin nr 1/2014.
+
+Bjørndalen, J., Hope, E., Tandberg, E. og Tennbakk, B. (1989):* Markedsbasert kraftomsetning i Norge. *SAF-Rapport nr. 7(89).
+
+Bjørnland H. C. og Thorsrud, L.A. (2013): *Ringvirkninger. Norsk økonomi og olje*, Working Paper Series 7/13, BI.
+
+Bjørnland, H. C. og Thorsrud, L. A. (2014) *Bloom or Gloom: Examining the Dutch disease in a two-speed economy*. Camp Working Paper Series No. 6/2014, BI.
+
+Blandford, D., Gaasland, I. og Vårdal, E. (2014): *Is Greenhouse Gas Abatement in Agriculture in Conflict with Food Security? *EuroChoice forthcoming in 14(1).
+
+Bloom, N., Lemos, R., Sadun, R., Scur, D. og Van Reenen, J. (2014).* The new empirical economics of management.* NBER Working paper 20102.
+
+Bloom, N., Lemos, R., Sadun, R., Scur, D. og Van Reenen, J. (2014): *Does Management Matter in Schools?* NBER Working Paper No. 20667.
+
+Bloom, N., Sadun, R. ogVan Reenen, J. (2013): *Management as a Technology?* Arbeidsnotat MiT.
+
+Bloom, N., Schankerman, M., Van Reenen, J. (2013): *Identifying technology spillovers and product market rivalry».* Econometrica, Vol. 81(4).
+
+Boge, K. (2006): *Votes Count but the Number of Seats Decide. A comparative historical case study of 20th century Danish, Swedish and Norwegian road policy*. PhD avhandling. Handelshøyskolen BI Oslo.
+
+Boligprodusentenes Forening m. fl. (2011). *Tiltak for økt boligbygging i Norge.*

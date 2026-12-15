@@ -1,930 +1,208 @@
-# Meld. St. 14 (2020–2021), del 20 av 27 (side 227–236)
+# Meld. St. 14 (2020–2021), del 20 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 227]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-tanse. Punkt 9.2 omhandler strategier for å kvalifisere flere, fra barnehage og skole til læring i
-arbeidslivet og påfyll av kompetanse underveis.
-Punkt 9.3 drøfter strategier for å inkludere flere i
-arbeidslivet og punkt 9.4 synliggjør viktigheten av
-å bevare og videreutvikle pensjonsreformen.
-Punkt 9.5 oppsummerer regjeringens strategier
-for inkludering i arbeidslivet.
-
-9.2
-
-Strategier for å kvalifisere flere
-
-9.2.1 Prioritere kunnskap
-Utdanning og kompetanse er regjeringens viktigste svar på sysselsettings- og inkluderingsutfordringene. Gode oppvekstsvilkår, med gode barnehager
-og skoler, er det viktigste vi kan gi det enkelte men-
-
-225
-
-neske, og er også avgjørende for et samfunn med
-fortsatt høy tillit, små forskjeller, sosial mobilitet og
-mindre ulikhet. Kunnskap er grunnlaget for demokrati, verdiskaping og velferd. Barnehagen og skolen skal gi barn trygge rammer og grunnleggende
-ferdigheter for å fungere godt i samfunnet. En
-skole som gir kunnskap til alle, gir muligheter til
-alle. Regjeringen vil prioritere tidlig innsats i barnehagen og skolen for å sikre hjelp til elever som sliter, og mener at hver enkelt elev må gis kunnskap
-og ferdigheter til å gripe de muligheter fremtidens
-samfunnsliv og arbeidsliv byr på.
-Regjeringen har siden den tiltrådte gjennomført flere reformer på utdannings- og kompetansefeltet for å fremme utvikling og læring fra barnehagen og skolen til høyere utdanning og voksenog videreutdanning, se boks 9.1. Kunnskap og
-
-Boks 9.1 Regjeringens arbeid for kompetanse- og kvalitetsheving
-Regjeringen har prioritert kompetanse og kvalitet i
-barnehagen gjennom en satsing på videreutdanning- og kompetansetiltak, og krav til bemanning
-og kompetanse hos ansatte. Det er innført moderasjonsordninger for foreldrebetaling som trolig har
-bidratt til økt barnehagedeltakelse. I skolen gjennomføres fagfornyelsen, hvor alle læreplaner for
-fag i grunnskolen og videregående opplæring har
-blitt revidert. Elever som tar yrkesfag, skal spesialisere seg tidligere. Yrkesretting gjennom mer opplæring i faget de faktisk skal jobbe med, skal gjøre
-elevene mer attraktive for arbeidslivet og øke elevenes motivasjon for å fullføre opplæringen.
-Regjeringen gjennomfører også en bred satsing
-på kvalitet og kompetanse i skolen gjennom lærerløftet. Den fireårige grunnskolelærerutdanningen
-er utvidet til femårige masterprogram, det er innført karakterkrav for opptak til lærerutdanning, og
-det gjennomføres en bred satsing på videreutdanning og nye faglige karriereveier for lærere gjennom lærerspesialistordningen. Regjeringen har
-også innført en lærernorm som reduserer antall
-elever per lærer, særlig for de yngste elevene. Selv
-om bemanningsnormer i noen grad reduserer skolenes og kommunenes handlingsrom og mulighet
-til selv å styre ressursbruken, bidrar bemanningskravene til at elevene kan følges tettere opp. Overgangen i voksentetthet fra barnehage til skole blir
-mindre og elever som trenger det kan få mer støtte
-og veiledning i starten, både faglig og sosialt.
-Regjeringen jobber også systematisk mot frafall
-i videregående opplæring gjennom tettere oppfølging av den enkelte elev, og har innført en fraværsgrense som har gitt reduksjon i fraværet i skolen.
-Satsingen på lærlinger er styrket. Gjennom kompetansereformen «Lære hele livet» vil det legges til
-rette for at ingen skal gå ut på dato på grunn av
-
-manglende kompetanse og at det skal være mulig å
-fylle på med nødvendig kompetanse underveis.
-Regjeringen vil også legge frem en stortingsmelding om videregående opplæring i et livslangt
-læringsperspektiv våren 2021.
-Regjeringen arbeider for at flere skal fullføre
-høyere utdanning, og for å heve kvaliteten både i
-høyere utdanning og i forskning. Regjeringen støtter opp om bredden av forsknings- og utdanningsinstitusjoner og vil stimulere til økt samspill og samarbeid mellom offentlige og private forskningsaktører. Langtidsplanen for forskning og høyere utdanning gir mål og prioriteringer for denne innsatsen.
-Regjeringen arbeider for å fremme forskningsog innovasjonsaktiviteter i arbeidslivet. Blant annet
-skal ordningene med offentlig sektor-ph.d. og
-nærings-ph.d bidra til mer kunnskapsproduksjon i
-virksomhetene og økt samarbeid mellom arbeidslivet og forskningsinstitusjonene. Regjeringen har
-en ambisjon om at Norge skal være et av de mest
-innovative landene i Europa. For å få til dette må vi
-legge til rette for at offentlige og private virksomheter blir enda mer kunnskaps- og forskningsintensive enn i dag.
-Internasjonalt forskningssamarbeid kan også
-være viktig for å løse globale utfordringer. I tråd
-med Granavolden-plattformen har regjeringen arbeidet for økt internasjonalisering av forskning, blant
-annet gjennom deltakelse i EUs rammeprogrammer. Dette arbeidet fortsetter. Fremover er det viktig at flere norske fagmiljøer samarbeider og konkurrerer på internasjonale arenaer. Dette skjerper
-vår egenutvikling, og gir nettverks- og læringseffekter vi ikke kan gjenskape med nasjonale virkemidler
-alene. Slik heves også kvaliteten på norsk forskning
-og høyere utdanning. Regjeringen vil derfor satse
-mer på internasjonale forskningssamarbeid.
-
-[Side 228]
-
-226
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-kompetanse er også avgjørende for økonomiens
-vekstevne. Regjeringen vil legge til rette for vekst
-og nye lønnsomme arbeidsplasser, og omstille
-norsk økonomi.
-
-9.2.2 God oppvekst og tidlig innsats
-Våre muligheter til å lykkes som voksne påvirkes
-av hvilken start vi får i livet. I tidlig barndom er
-trygghet, omsorg og samspill med foreldre og
-barnehageansatte avgjørende for utvikling og
-læring. Grunnlaget for selvfølelse, empati og
-sosial og kognitiv utvikling legges i småbarnsalderen. Jo tidligere man setter inn innsatsen, desto
-bedre blir utbyttet senere.1
-Allerede i seksårsalderen kan man i stor grad
-forutsi forskjeller i skoleresultater 12 år senere.2
-For eksempel er det en klar sammenheng mellom
-barns ordforråd og matematiske forståelse ved
-skolestart, og deres senere prestasjoner i lesing
-og matematikk. I de første leveårene legges
-grunnlaget for matematiske og verbale ferdigheter mest effektivt gjennom uformelt samspill
-med voksne. Dette samspillet kan typisk skje ved
-at en forelder leser for barnet, peker på bilder og
-oppfordrer barnet til å respondere. Empiriske studier viser at barn som opplever at foreldrene jevnlig spiser middag med dem, eller som ofte leser
-med dem, gjør det bedre senere i livet. For familier med lav inntekt kan også økt inntekt bidra til å
-bedre barnas ferdigheter, særlig hvis inntektsøkningen skjer i barnas tidligste leveår, trolig fordi
-dette kan bidra til mindre stress. Studier viser
-også at barns utvikling påvirkes positivt av å vokse
-opp med begge foreldrene.3,4
-Regjeringen prioriterer barns oppvekst i alt fra
-helsestasjoner, foreldrestøtte og inntektsstøtte til
-barnehage og skole. Regjeringen har økt barnetrygden for de yngste barna og engangsstønaden
-for foreldre uten rett på foreldrepenger, for å gi
-familiene økt økonomisk trygghet og bedre
-muligheter for godt foreldreskap. Regjeringen har
-økt bevilgningene til helsestasjonene og familievernet, for å gi støtte og veiledning til foreldre og
-for å motvirke vold, overgrep og andre forhold
-som er skadelige for barn.
-1
-2
-3
-4
-
-Heckman, J. & F. Cunha (2007). The technology of skill formation. American Economic Review. 97(2): 31–47.
-Heckman, J. (2013). Giving Kids a Fair Chance. Cambridge, MA: The MIT Press.
-Putnam, R.D. (2016). Our Kids: The American Dream in
-Crisis. New York: Simon and Schuster.
-Elstad, J.I. & K. Stefansen (2014). Social variations in perceived parenting styles among Norwegian adolescents.
-Child Indicators Research. 7(2014): 649–670.
-
-2020–2021
-
-I barnehage og skole betyr tidlig innsats både
-et godt pedagogisk tilbud fra tidlig småbarnsalder
-for flest mulig, at barnehager og skoler arbeider
-for å forebygge problemer, og at tiltak settes inn
-når utfordringer avdekkes, enten det er i barnehagen eller i skolen. Tidlig innsats bidrar til å gi alle
-mest mulig like og reelle muligheter. Det er særlig viktig å nå barna som kommer fra de minst ressurssterke hjemmene. Tidlig innsats gir stor
-avkastning i form av bedre skoleresultater senere
-og ved at flere deltar i yrkeslivet.
-Barnehagen er en viktig arena for læring av
-sosial og emosjonell kompetanse. Disse ferdighetene har vist seg å være viktige for å kunne
-mestre skolen. Å gå i barnehage styrker barns
-språk og generelle utvikling og bidrar til en god
-overgang til skolen. Barnehagen er også en viktig
-pedagogisk arena. Et godt pedagogisk tilbud før
-skolestart virker positivt inn på læring og utvikling senere i skoleløpet, særlig for vanskeligstilte
-barn.5 Jo lengre tid barn går i barnehage fra 1 ½
-års alder, desto bedre leseferdigheter oppnår de,
-noe blant annet resultatene fra PISA-testen viser.6
-I Norge går det store flertallet av barn i barnehage. Hele 84,4 pst. av 1–2-åringene og 97,1 pst.
-av 3–5-åringene gikk i barnehage i 2019.7 Noen
-grupper er likevel underrepresentert. Ofte er det
-barn som ville ha hatt størst utbytte av å gå i barnehage, for eksempel barn av foreldre med kort
-utdanning og barn med innvandrerbakgrunn, som
-ikke går i barnehage.8,9
-For å øke barnehagedeltakelsen er det innført
-moderasjonsordninger i form av redusert foreldrebetaling og gratis kjernetid for barn i alderen to til
-fem år fra familier med lav inntekt. Tiltakene har
-en tydelig sosial profil ved å redusere økonomiske
-og sosiale hindre for at barn kan gå i barnehage.
-For å legge til rette for utdanning og økt sysselsetting er det viktig å fortsette å arbeide for økt barnehagedeltakelse, særlig blant familier med lav
-inntekt og innvandrerbakgrunn. Forskjellen i barnehagedeltakelse mellom barn med innvandrerbakgrunn og andre barn er blitt betydelig redusert
-de senere årene grunnet målrettede tiltak.
-5
-
-6
-
-7
-8
-9
-
-Melhuish, E. et al. (2015). A review of research on the effects of Early Childhood Education and Care (ECEC) upon
-child development. CARE Project. University of Oxford.
-Pekkarinen, T. (2019). Education efforts for immigrants.
-Integrating Immigrants into the Nordic Labour Markets.
-Nordisk Ministerråd. Rapport.
-Utdanningsdirektoratet (2020). Fakta om barnehager. Udir.
-Rapport.
-Bjørkli, S.E. (2018). Andel barn i barnehage øker fortsatt.
-Barnehager. SSB.
-Kitteråd, R.H. & K.H. Bringedal (2012). De fleste små barn
-går i barnehage. Samfunnsspeilet. Nr. 1/2012. SSB.
-
-[Side 229]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-De fleste elever opplever mestring og faglige
-utfordringer. Mange elever som har behov for
-særskilt tilrettelegging, får imidlertid ikke hjelpen
-de trenger, eller de får den for sent, se boks 9.2.10
-Gutter er overrepresentert i statistikken over spesialpedagogiske tiltak, har i gjennomsnitt lavere
-grunnskolepoeng enn jenter, og flere gutter fullfører ikke videregående skole.11
-Forebyggende innsats rettet mot barn og unge
-og en god utdanningspolitikk skal legge grunnlaget for at morgendagens arbeidsstyrke har den
-kompetansen de trenger, og bidra til at flere unge
-kommer inn i arbeidslivet og færrest mulig faller
-ut senere.
-Perioder med ingen eller redusert fysisk deltakelse i skole og barnehage i løpet av 2020 har
-vært utfordrende for mange, og kan ha gitt vedvarende problemer for noen. Gode oppvekstsvilkår,
-høy barnehagedeltakelse og tidlig innsats vil dermed være viktig også fremover for å legge til rette
-for gode liv ved å inkludere flere og gi økt sysselsetting.
-
-9.2.3
-
-Videregående opplæring – økt
-fullføring
-
-Fullført videregående opplæring er blitt viktigere
-for varig tilknytning til arbeidsmarkedet. Sysselsettingsgapet mellom de som har videregående
-og de som ikke har det, har økt over tid.12
-Fullføring kan redusere utenforskap. En analyse over perioden 1992–2010 finner at sannsynligheten for å ikke være i arbeid eller under utdanning ved fylte 28 år ble redusert med 12 prosentenheter for de med fullført videregående utdanning, sammenlignet med de som ikke hadde fullført. Erfaringen fra de andre nordiske landene
-viser også at fullført videregående utdanning
-reduserer risikoen for utenforskap.13 Blant unge
-som ikke har fullført videregående opplæring, har
-andelen utenfor arbeid og utdanning økt. Innføringen av arbeidsavklaringspenger (AAP) i 2010 kan
-ha bidratt til at flere unge i dag mottar helserelaterte ytelser. Samtidig kan situasjonen i arbeidsmarkedet ha blitt vanskeligere for denne gruppen.
-De fleste som ikke fullfører videregående i ung
-alder, klarer seg likevel bra på arbeidsmarkedet
-når de blir eldre. Mange av de som ikke fullfører i
-12
-
-10
-
-Nordahl, T. et al. (2018). Inkluderende fellesskap for barn og
-unge. Oslo: Fagbokforlaget.
-11
-NOU 2019: 3 Nye sjanser – bedre læring. Kjønnsforskjeller
-i skoleprestasjoner og utdanningsløp.
-
-227
-
-13
-
-Se figur 3.6–3.8 i NOU 2018: 13 Voksne i grunnskole- og
-videregående opplæring.
-Albæk, K. et al. (2020). Bedre sent enn aldri? Hvordan sen
-fullføring av videregående skole påvirker tidlig karriere.
-Søkelys på arbeidslivet. 37(1–2): 124–141.
-
-Boks 9.2 Tidlig innsats og inkluderende fellesskap i barnehage, skole og SFO
-kommunene og fylkeskommunene skal jobbe
-I Meld. St. 6 (2019–2020) Tett på – tidlig innsats
-mer forebyggende og være mer tilstede i barneog inkluderende fellesskap i barnehage, skole og
-hager og skoler, vurdere å utvide bestemmelsen
-SFO presenterer regjeringen over 60 tiltak som
-om intensiv opplæring i lesing, skriving og regskal bidra til et mer inkluderende og tilpasset
-ning som i dag er for 1.–4. trinn til flere trinn,
-pedagogisk tilbud til alle barn og elever. Et senvurdere å innføre en oppfølgingsplikt for skotralt tiltak er det nye kompetanseløftet i spesiallene til å følge opp elever med høyt fravær i
-pedagogikk og inkluderende praksis for komgrunnskolen. I tillegg skal det tverrfaglige sammuner og fylkeskommuner. Kompetanseløftet
-arbeidet mellom tjenestene styrkes, blant annet
-må ses i sammenheng med at Statpeds mandat
-ved å harmonisere og styrke samarbeidsbestemskal tydeliggjøres og avgrenses til å gi tjenester
-melser og lovfeste en tydelig plikt for kommuinnenfor små og spesialiserte fagområder eller i
-nen til å samordne tjenestetilbudet.
-svært komplekse saker.
-Meldingen inneholder også flere tiltak for å
-Meldingen presenterer flere regelverkforbedre kunnskapen på feltet. Det skal blant
-sendringer og presiseringer som blant annet
-annet etableres et senter for forskning på spesivurderes i arbeidet med ny opplæringslov, blant
-alpedagogikk og inkludering i løpet av høsten
-annet: å presisere og stramme inn regelverket
-2021 (senteret er utlyst i Forskningsrådet), og
-for å sikre at fagpersoner med rett kompetanse
-Utdanningsdirektoratet har satt i gang noen
-gir spesialpedagogisk hjelp og spesialundervispiloter og forskningsoppdrag.
-ning, presisere i regelverket at PP-tjenesten i
-
-[Side 230]
-
-228
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-løpet av fem/seks år, tar videregående opplæring
-og videre utdanning senere.14 Utenforskap rammer heller ikke bare de som ikke har fullført videregående. 44 pst. av unge i Norge som er utenfor
-utdanning og arbeid, har gjennomført videregående utdanning.
-Stadig flere fullfører videregående opplæring,
-men for yrkesfag ligger Norge lavere enn OECDgjennomsnittet. Kun 46 pst. av elever som startet
-yrkesfaglig videregående opplæring i Norge høsten 2012 fullførte på normert tid, mens i gjennomsnitt fullfører 62 pst. i OECD-landene på normert
-tid.15 Det må sees i sammenheng med at en høy
-andel starter videregående opplæring i Norge, se
-også omtale i kapittel 4. Dermed kan andelen som
-faller fra, også bli høyere enn i land der det er vanskeligere å komme inn i videregående opplæring i
-utgangspunktet. Ifølge SSB fullførte om lag 78 pst.
-i perioden 2013–2019 videregående opplæring
-innen fem år for studieforberedende og seks år for
-yrkesfag fra de først starter. Dette er 6,1 prosentenheter høyere enn for perioden 2006–2012.
-Andelen mellom 16 og 25 år som ikke er i eller
-ikke har fullført videregående opplæring, har gått
-gradvis ned siden 2010, og ligger nå på knapt 14
-pst. Av disse er omtrent halvparten i arbeid og
-halvparten ikke i arbeid.16
-Det vil være mye å hente både for den enkelte
-og samfunnet dersom fullføringen i videregående
-opplæring øker ytterligere. Økt fullføring kan føre
-til en reduksjon i antall unge uføre og er viktig for
-at flere kan ta del i utdanning og yrkesliv. Økt fullføring, særlig på yrkesfag, kan dermed bidra til
-økt velferd og verdiskaping, reduserte offentlige
-utgifter og økte inntekter på sikt. Den kompetansen fag- og yrkesutdanning gir, er etterspurt i
-arbeidslivet, og for mange slike utdanninger vil
-etterspørselen trolig øke i årene som kommer.
-Fremskrivinger fra SSB viser at etterspørselen
-vokser klart sterkere enn arbeidsstyrken for
-arbeidskraft med videregående fagutdanning rettet inn mot industri, bygg og anlegg og håndverk,
-og for helsefagarbeidere og sykepleiere.17 Politik14
-
-Vogt, K.C., T. Lorentzen & H. Hansen (2020). Are low-skilled young people increasingly useless, and are men the
-losers among them? Journal of Education and Work. 33(5–
-6): 392–409.
-15
-Tallene som danner grunnlag for gjennomføringsstatistikken i Education at Glance 2020 er basert på en ad hoc leveranse, levert av SSB til OECD januar 2020, og i tråd med
-internasjonale retningslinjer for leveransen. Det er visse
-definisjonsmessige forskjeller sammenlignet den norske
-statistikken, se under avsnittet «Om statistikken» i SSBs
-statistikk for Gjennomføring i videregående opplæring.
-16
-Utdanningsdirektoratet (2020). Gjennomføring av videregående opplæring. Udir.
-
-2020–2021
-
-ken bør innrettes både mot å redusere frafall fra
-normert gjennomføring og å øke mulighetene for
-senere fullføring for unge voksne som fortsatt
-ikke har oppnådd videregående kompetanse. I forbindelse med skolebesøk på videregående skoler
-fikk finansministeren innspill fra elevene om hvordan regjeringen kan få flere til å fullføre videregående, se boks 9.3.
-Det er fortsatt for mange unge utenfor utdanning og arbeid, og det er store forskjeller mellom
-fylkene. I dag har alle rett til å starte i videregående opplæring. Mange starter imidlertid i videregående uten grunnskolekompetansen som er nødvendig for å mestre videregående opplæring.18
-Forsterket opplæring slik at disse elevene får nødvendig grunnskolekompetanse, kan legge til rette
-for at flere fullfører videregående opplæring.
-Mange kan også oppleve overgangen fra ungdomstrinnet til videregående skole som krevende. En
-god rådgivnings- og veiledningstjeneste er viktig,
-og kan bidra til å øke fullføringen. Mange kommuner og fylkeskommuner har et systematisk samarbeid ved overgangen mellom ungdomstrinn og
-videregående opplæring, men i flere tilfeller bør
-samarbeidet bli tettere og bedre.
-Regjeringen har startet opp arbeidet med en
-fullføringsreform der målet er at ni av ti elever
-skal fullføre og bestå videregående opplæring
-innen 2030. Mange elever mangler bare noen få
-fag for å fullføre og bestå videregående utdanning.
-Hvert år mister om lag 5 500 elever retten til videregående opplæring selv om de ikke har oppnådd
-studie- eller yrkeskompetanse. Av elever som er
-plassert i kategorien «ikke fullført», mangler
-mange bare ett eller to fag. Regjeringen vil vurdere forslag fra blant annet Lied-utvalget om å
-utvide rettighetene til videregående opplæring, og
-vil legge frem en stortingsmelding om videregående opplæring i et livslangt læringsperspektiv
-våren 2021.
-Pandemien har forsterket behovet for økt innsats overfor unge voksne, særlig personer uten
-fullført videregående opplæring. Denne gruppen
-vil ha dårligere forutsetninger for å komme i
-arbeid, og har ikke mulighet til å gå videre til høyere utdanning. Gevinstene ved å fortsette i videregående opplæring og oppnå sluttkompetanse vil
-kunne være betydelige, både for den enkelte og
-for samfunnet. Det vil kunne motvirke utenforskap og gi redusert ulikhet.
-17
-
-18
-
-Cappelen, Å., B. Dapi & H.M. Gjefsen (2020). Framskrivinger av arbeidsstyrken og sysselsettingen etter utdanning
-mot 2040. SSB rapporter 2020/41.
-NOU 2019: 25 Med rett til å mestre. Liedutvalget.
-
-[Side 231]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-229
-
-Boks 9.3 Fullføring av videregående – innspill fra elever
-skal føle mestring, men samtidig litt utforI forbindelse med arbeidet med Perspektivdring.»
-meldingen gjennomførte finansministeren skole- Elevene ved Vennesla vgs.
-besøk for å snakke med elever om utfordringene
-Norge står overfor. Under temaet hvordan få
-flere til å fullføre videregående skole ga elevene
-«Det er viktig at flere fullfører videregående
-blant annet disse innspillene:
-fordi det øker mulighetene til arbeid blant
-unge, som resulterer i færre arbeidsledige.»
-- Elevene ved Nydalen vgs.
-«Det er viktig å fullføre videregående skole
-fordi utdanning har veldig mye å si for tilværelsen senere i livet, i forbindelse med helse, jobb,
-«Det viktigste vi bør gjøre for å få ungdommer
-inntekt, og generelt alle levevilkår. Utdanning
-til å fullføre videregående skole er å frambidrar også med et sosialt nettverk, og fører til
-snakke yrkesfag. Her bør foreldre og foresatte få
-flere goder.»
-god informasjon om hva yrkesfag er, og hva det
-- Elevene ved Vest-Telemark vgs.
-innebærer. Det er også viktig å øke antall lærlingeplasser. Denne køen må vi jobbe for å
-redusere.»
-«For at flere skal fullføre videregående skole er
-- Elevene ved Vadsø vgs.
-det viktig at læreren legger til rette for at man
-
-I statsbudsjettet for 2020 og 2021 har regjeringen gjennomført en rekke tiltak for å møte disse
-utfordringene. Gjennom Utdanningsløftet 2020 er
-det innført tiltak for at permitterte og ledige kan
-bruke tiden de er ledige på utdanning og kompetanseheving og for at flere kan fullføre videregående opplæring. Dette inkluderer både studieforberedende og yrkesfaglige utdanningsprogram.
-
-9.2.4 Kompetansepolitikk – lære hele livet
-Kompetanseutvikling kan skje både uformelt på
-arbeidsplassen og ved hjelp av formell etter- og
-videreutdanning. Det er generelt stor deltakelse i
-læringsaktiviteter i Norge sammenlignet med
-andre OECD-land. Tall fra PIAAC viser at rundt
-60 pst. deltok i utdanning, kurs eller opplæring i
-arbeidslivet i 2012. OECD-gjennomsnittet lå i 2012
-på rundt 50 pst.19 Det er vanskelig å si noe sikkert om hvordan deltakelsen i etter- og videreutdanning har utviklet seg de siste årene, siden
-statistikkgrunnlaget på dette området er usikkert
-og svakt.20 Et generelt funn er imidlertid at de
-som trenger etter- og videreutdanning mest, er de
-som deltar minst i slike aktiviteter.21 Tall fra SSB
-19
-
-NOU 2020: 2 Fremtidige kompetansebehov III – Læring og
-kompetanse i alle ledd.
-20
-NOU 2019: 12 Lærekraftig utvikling? Livslang læring for
-omstilling og konkurranseevne.
-21
-OECD (2019). OECD Employment Outlook 2019: The
-Future of Work. Paris: OECD Publishing.
-
-viser at en betydelig andel av dem som tar etterog videreutdanning på universitets- og høyskolenivå, betaler for dette selv, mens videreutdanning på grunnskole- og videregående nivå oftest
-er gratis.
-Fremover kan omstilling langs flere dimensjoner stille andre krav til kompetanse enn tidligere.
-Tilstrekkelig og riktig kompetanse er avgjørende.
-Etter- og videreutdanningsutvalget, NOU 2019: 12
-Lærekraftig utvikling – Livslang læring for omstilling og konkurranseevne, peker på at sosiale ferdigheter, evne til kreativ problemløsning, digitale
-ferdigheter og tverrgående ferdigheter vil bli stadig viktigere. Utvalget pekte også på at i lys av
-store, ventede omstillinger i arbeidslivet er det
-ikke tilstrekkelig å legge til rette for at arbeidstakere får relevant kompetanse før de begynner å
-jobbe. Mange må også få mulighet til å fylle på
-med nødvendig kompetanse underveis, og mange
-må omskolere seg.
-Kompetansebehovsutvalget skal finne ut mer
-om hva slags kompetanse norsk arbeidsliv vil trenge
-i fremtiden. Utvalget har levert tre rapporter, og
-er en del av Nasjonal strategi for kompetansepolitikk 2017–2021. Utvalget har pekt på betydelige
-ubalanser mellom kapasiteten i enkelte utdanninger, antallet søkere og behovene i arbeidsmarkedet. Det er lange køer og økende opptakskrav for
-å komme inn på flere studier, samtidig som det
-vedvarende mangler kvalifisert arbeidskraft innen
-samme yrker. I dag er det særlig mangel på
-arbeidskraft i helse- og omsorgssektoren og i
-
-[Side 232]
-
-230
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-grunnskolen. Det er også mangler innenfor IKT
-og for fagarbeidere til bygg og anlegg. Utvalget
-trekker frem at økt digitalisering vil bidra til økt
-etterspørsel etter høyt utdannet arbeidskraft og
-peker på sosiale og emosjonelle ferdigheter som
-stadig viktigere. Utvalget viser også at det er betydelige forskjeller i kompetansebehov mellom regioner.
-Produktivitetskommisjonen, NOU 2016: 3 Ved
-et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi, mente at utdanningssystemet i for liten
-grad legger opp til å frembringe riktig kompetanse, og pekte på at høy produktivitet avhenger
-av at vi klarer å ta i bruk ny teknologi. Det krever
-at arbeidskraften har kompetanse til å ta teknologien i bruk. Kommisjonen så det som et problem
-at kapasiteten i rimeligere utdanninger blir bygget
-ut fremfor kapasiteten i naturvitenskapelige og
-tekniske fag. Kommisjonen pekte også på forventet sterkere etterspørsel etter arbeidere med
-håndverksfag, ingeniørfag og tekniske fag. I tillegg kommer den ventede veksten i behovet for
-arbeidskraft innenfor helse og omsorg.
-Fremover vil det være viktig å sørge for at færrest mulig forlater arbeidsstyrken på grunn av
-manglende kompetanse. Det må legges til rette
-for at flest mulig kan fornye og supplere sin kompetanse slik at flere kan stå lenger i arbeid. Det vil
-være viktig at arbeidsstyrken har den kompetansen arbeidslivet trenger. Ved at flest mulig har
-oppdatert kompetanse som er tilpasset det
-arbeidslivet etterspør, vil andelen sysselsatte
-kunne opprettholdes eller øke, samtidig som
-befolkningen eldes.
-Kompetanseutvikling i arbeidslivet er i hovedsak den enkeltes og virksomhetenes ansvar.
-Arbeidsgiver har ansvar for å gi ansatte nødvendig
-opplæring for å kunne utføre arbeidet under de
-krav og forutsetninger som gjelder til enhver tid.
-Arbeidsgiver har et ansvar for å investere i kompetanse som er nødvendig for virksomheten, og
-hver enkelt arbeidstaker har et ansvar for å skaffe
-seg kunnskap og ferdigheter som det er behov for
-i arbeidslivet. Staten kan legge til rette for et
-læringsintensivt arbeidsliv med god tilgang på
-kompetanseutvikling gjennom rammebetingelser
-som fremmer læring, men skal ikke ta over ansvaret som arbeidstakere og offentlige og private
-virksomheter har.
-Fellesskapet tar et stort ansvar for utdanning,
-men systemet er i stor grad rettet mot å gi unge
-mennesker en utdanning. Fremover vil det være
-behov for en sterkere kobling mellom bedrifter og
-virksomheter og utdanningsinstitusjonene, og for
-
-2020–2021
-
-å i større grad innrette tilbudet i utdanningssystemet slik at det også passer til arbeidslivets og
-sysselsattes behov. Dette kan blant annet skje ved
-at det offentlige legger til rette for at arbeidslivet
-får bedre tilgang til fleksible utdanningstilbud
-som kan kombineres med jobb. Det vil også være
-viktig at utdanningssystemet blir mer tilpasset
-voksne som har behov for grunnskoleopplæring,
-fag- og yrkesopplæring, opplæring i grunnleggende ferdigheter eller norskopplæring.
-Det er ikke bare de med lite utdanning som
-har behov for å heve eller utvide sin kompetanse.
-Omstillingshastigheten i arbeidslivet er høy, og
-det er behov for kontinuerlig fornyelse av kompetanse. De med fagbrev, høyere yrkesfaglig utdanning og høyere utdanning har også behov for å
-lære hele livet. Den faglige utviklingen går raskt,
-og fagskoler, universiteter og høyskoler er de best
-egnede leverandørene av oppdaterte tilbud rettet
-mot faglærte og høyt utdannede. Dette kan oppnås ved å legge til rette for at enkeltpersoner og
-virksomheter investerer i kompetanse, ved å
-legge til rette for bedre samsvar mellom utdanningstilbudene som utvikles og det som etterspørres av arbeidslivet. For at høyere utdanning skal
-være tilpasset et arbeidsliv i omstilling, er det nødvendig med et tettere samspill mellom utdanningsinstitusjonene og arbeidslivet. Arbeidet med
-å legge til rette for å kvalifisere flere og kompetanseheving også i voksen alder, er påbegynt gjennom kompetansereformen «Lære hele livet». Det
-er iverksatt tiltak for bedre samsvar mellom
-arbeidslivets behov for kompetanse og den kompetansen arbeidstakerne har. Dette inkluderer tiltak for å stimulere etterspørselen etter kompetanseutvikling, å tilrettelegge utdanningssystemet for
-livslang læring blant annet gjennom tilpasninger i
-utdanningsstøtten, og tiltak for å bedre koble tilbud om og etterspørsel etter kompetanseutvikling.
-Utdanningssektoren har spilt en viktig rolle i
-tidligere kriser ved at unge i større grad går inn i
-høyere utdanning og tar lengre utdanning når
-arbeidsmarkedet er svakt. Også denne gangen
-har antall søknader til høyere utdanning økt. I
-2020 har over 150 000 søkt seg til universiteter og
-høyskoler gjennom Samordna Opptak. Det er
-rundt 12 000 flere enn i 2019. I tillegg har over
-9 400 søkt seg til fagskolene. For å møte den økte
-etterspørselen foreslo regjeringen å øke antall studieplasser i 2020, som en del av Utdanningsløftet
-2020. Den økte kapasiteten er videreført i 2021,
-slik at et nytt kull kan tas opp høsten 2021.
-
-[Side 233]
-
-2020–2021
-
-9.2.5
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Tiltak for tidligere inntreden
-i arbeidslivet
-
-Det er et mål å ha god gjennomstrømming i utdanning. Det innebærer at flere elever fullfører og
-består videregående opplæring, og at flere fullfører høyere utdanning uten å bruke unødig lang
-tid. Raskere start og progresjon i utdanning gir
-flere år i arbeidslivet som ferdig utdannet, med
-høyere inntekt og kompetanse. Det er en fordel
-både for den enkelte og for samfunnet. I tillegg frigjøres ressurser i utdanningssektoren. God utdannings- og karriereveiledning kan bidra til gode
-studievalg, og hindre unødvendige forsinkelser i
-utdannningsløpet.
-I Norge er det en større del av befolkningen
-som begynner på høyere utdanning enn i OECDlandene. Gjennomstrømmingen i høyere utdanning er også relativt høy i Norge, og den har økt
-betydelig ifølge tall fra SSB. Likevel er det variasjoner som tilsier at den kan bli bedre.
-Som drøftet i punkt 9.2.3, er fullføringen på
-yrkesfag i videregående utdanning svak sammenlignet med andre land. Én av fire lærlinger er ikke
-i jobb første år etter fagprøven.22 Halvparten av
-bachelorstudenter fullfører heller ikke studiet på
-normert tid. Dette medfører senere inntreden og
-kortere tid i arbeidslivet.
-Sen inngang i arbeidsmarkedet som ferdigutdannet kan skyldes sen oppstart i utdanning eller
-langsom utdanningsprogresjon. Forsinkelser kan
-henge sammen med at de unge arbeider før eller
-underveis i utdanningen, noe som isolert sett er
-bra. Men noe av årsaken kan også være at unge er
-utenfor både arbeid og utdanning, eller tar opp
-fag.
-I dag får elever og studenter støtte til livsopphold under studietiden gjennom stipend og lån fra
-Statens lånekasse for utdanning. Studielån gis
-også til å forbedre resultater fra videregående
-opplæring ved private skoler. På den ene siden er
-det en fordel at de som ikke har fullført videregående opplæring eller har for svake resultater til å
-komme inn på sitt utdanningsvalg, får en ny
-sjanse. Men på den andre siden kan systemet føre
-til at det går «inflasjon» i karakterer, og at for
-mange ressurser brukes på å forbedre resultater
-fra videregående opplæring og høyere utdanning.
-Det er også viktig at kapasiteten i utdanningssystemet tilpasses behovene i arbeidsmarkedet, slik
-at det ikke oppstår køer av kvalifiserte søkere til
-
-22
-
-Både lærlinger og praksiskandidater inngår i denne gruppen.
-
-231
-
-utdanninger hvor det er mangel på kvalifisert
-arbeidskraft i arbeidsmarkedet.
-I dag kan det gis inntil åtte såkalte alderspoeng ved opptak til høyere utdanning. Halvparten
-av studieplassene gjennom Samordna opptak er
-imidlertid avsatt til kvoten for førstegangsvitnemål der alderspoeng ikke teller. Ordningen med
-alderspoeng bidrar til at det blir enklere å komme
-inn på ønsket studium ettersom man blir eldre, og
-at terskelen for å komme inn på ønsket studium
-blir høyere for yngre søkere som ikke når opp i
-kvoten for førstegangsvitnemål. Til sammenligning vil det å forbedre snittkarakteren fra videregående fra fire til fem gi ti poeng. Kunnskapsdepartementet er i gang med å se på regelverket for
-rangering av søkere til høyere utdanning.
-Innretningen av studiestøtten kan også endres
-for å i større grad gi insentiver som er gunstige
-for samfunnet. I forbindelse med statsbudsjettet
-for 2019 ble det vedtatt at konverteringsordningen
-skal endres for å gi studenter insentiv til å gjennomføre hele grader. Fra studieåret 2019–2020
-skal 15 pst. av basisstøtten kunne omgjøres til stipend på bakgrunn av oppnådd grad, mens 25 pst.
-omgjøres på bakgrunn av avlagte studiepoeng.
-Regjeringen har også innført 11 måneder studiestøtte, som skal legge til rette for at studentene
-kan prioritere studier fremfor arbeid.
-
-9.3
-9.3.1
-
-Strategier for å inkludere flere
-i arbeidslivet
-
-Inntektssikringsordningene skal gi
-trygghet og støtte opp under høy
-sysselsetting
-Norge har gode inntektssikringsordninger, som i
-all hovedsak er skattefinansierte. Ordningene har
-vist sin styrke under pandemien, ved at personer
-som for en periode ikke har kunnet stå i jobb
-enten pga. permittering, arbeidsledighet, sykdom
-eller omsorg for barn, har fått hoveddelen av
-inntektsbortfallet kompensert av folketrygden.
-Inntektssikringsordningene har flere formål,
-som i noen grad kan være i konflikt med hverandre. Generelt skal de sikre inntekt og trygghet
-ved bortfall av arbeidsinntekt som følge av sykdom og arbeidsledighet, og de skal bidra til omfordeling av inntekt mellom grupper. Gode inntektssikringsordninger bidro til å dempe utslagene av
-pandemien for økonomien og husholdningene.
-Samtidig må inntektssikring for de som står utenfor arbeidslivet, veies mot målet om at ytelsene
-skal bidra til å gjøre mottakerne selvforsørget, og
-gi gode insentiver til arbeid. På samfunnsnivå kan
-
-[Side 234]
-
-232
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-gode inntektssikringsordninger bidra til både
-risikovilje og omstillingsevne ved at de tilbyr et
-sikkerhetsnett som i utgangspunktet gjelder alle.
-Mens dagpengeordningen sikrer inntekten til personer som mister jobben, bidrar en aktiv arbeidsmarkedspolitikk til at arbeidsledige raskere finner
-seg ny jobb. Både permitterings- og dagpengeordningen har imidlertid begrenset varighet, og
-kompensasjonsgraden er lavere enn ordinær lønn,
-slik at de ledige og permitterte skal stimuleres til
-å søke nytt arbeid.
-Den vanskelige balansen mellom inntektssikring og behovet for et velfungerende arbeidsmarked har blitt satt på spissen under koronapandemien. Under pandemien ble det innført en rekke
-midlertidige endringer i inntektssikringsordningene, herunder økt kompensasjonsgrad i dagpengeordningen og utvidet permitteringsperiode. Den
-økte kompensasjonsgraden ble innført i en situasjon der inngripende smitteverntiltak, mange permitteringer og lav etterspørsel etter arbeidskraft
-betydde at det var få jobbmuligheter og stort
-behov for inntektssikring. Etter hvert som den
-økonomiske aktiviteten gradvis tar seg opp igjen,
-blir det viktigere at arbeidsledige har økonomiske
-insentiver til å være aktive arbeidssøkere. Den
-utvidede permitteringsperioden gjør det på sin
-side mulig å unngå oppsigelser for de mange
-bedriftene som opplever midlertidig svikt i etterspørselen. Det bidrar til at aktiviteten kan ta seg
-raskt opp igjen når smittetrykket avtar og smitteverntiltakene kan reverseres. Muligheten for
-langvarig permittering er samtidig uegnet for
-bedrifter som vil oppleve redusert aktivitet i lang
-tid eller som ikke er levedyktige, siden dette kan
-låse fast arbeidskraft og hindre nødvendig omstilling i arbeidsmarkedet. For å begrense de uheldige sidene av en utvidet permitteringsperiode er
-det derfor nødvendig at utvidelsen er midlertidig
-og reverseres når smittesituasjonen gjør det
-mulig.
-
-9.3.2
-
-Arbeid, helse og kompetanse må ses
-i sammenheng
-Mange mottar helserelaterte ytelser
-Et særtrekk ved det norske systemet er den høye
-andelen mottakere av helserelaterte ytelser. Som
-vist i kapittel 4 har Norge det høyeste sykefraværet og den høyeste andelen mottakere av helserelaterte trygdeordninger blant OECD-land. Samtidig er andelen som mottar dagpenger og sosialhjelp, lavere enn i mange andre land. Arbeidsuførhet er den viktigste grunnen til at personer i
-
-2020–2021
-
-arbeidsfør alder står utenfor arbeidslivet. Samtidig
-er det ingenting som tyder på at helsetilstanden i
-den norske befolkningen er dårligere enn i andre
-land. Forventet levealder er høy i Norge, noe som
-burde være et tegn på generelt god helsetilstand.
-Når andelen på helserelaterte ytelser er så høy
-sammenlignet med andre land, har det trolig sammenheng med institusjonelle forhold, herunder
-utformingen av stønadsordningene.
-Dersom helserelaterte ytelser fungerer som et
-alternativ til dagpenger ved langvarig arbeidsledighet, kan omstillinger i økonomien bidra til at
-personer faller varig utenfor arbeidslivet. Utbruddet av koronaviruset har gitt store utslag i arbeidsmarkedet fra våren 2020. Dersom mange forblir
-ledige over en lang periode, er det fare for at en
-del ikke kommer tilbake igjen i arbeid. En studie
-fra 2013 viser at tap av arbeid mer enn dobler
-sannsynligheten for uførhet blant menn, og at
-uførhet etter arbeidsledighet forklarer en betydelig andel av omfanget av uføre i Norge.23 Selv om
-en del kombinerer uføretrygd med noe arbeid, er
-det svært få som slutter å motta uføretrygd og går
-over i jobb. De fleste mottar uføretrygd helt frem
-til de blir alderspensjonister.
-OECD peker i sin siste landrapport om Norge
-på at vi er relativt sett svake på å inkludere personer med helseproblemer i arbeidslivet.24 OECD
-har flere ganger anbefalt Norge å gjennomføre
-reformer i trygdeordningene, herunder redusert
-kompensasjonsgrad i sykepengeordningen og
-skjerpet kontroll ved innvilgelse av sykepenger og
-uføretrygd. OECD har også gitt råd om at arbeidsgivere bør finansiere mer av sykepengeutgiftene,
-slik at bedriftene gis økte insentiver til å forebygge sykefravær. IMF har også uttrykt bekymring for den høye andelen på helserelaterte
-ytelser i Norge, spesielt blant unge.25 Det gir et
-stort tap for samfunnet når unge mennesker varig
-blir stående utenfor arbeidslivet. Det samfunnsøkonomiske tapet av at én ungdom aldri kommer i
-jobb, har blitt anslått til om lag 16 mill. kroner.26
-Regjeringen har nedsatt et utvalg som har analysert utviklingen i sysselsettingen i Norge. Sysselsettingsutvalget hadde som mandat å foreslå til23
-
-24
-25
-26
-
-Bratsberg, B., F. Fevang & K. Røed (2013). Job loss and
-disability insurance. Labour Economics. 24 (Oktober): 137150.
-OECD (2019) OECD Economic Survey – Norway 2019.
-Paris: OECD Publishing.
-IMF (2019). Norway: Staff Concluding Statement of the
-2019 Article IV Mission. May 6, 2019.
-Rasmussen, I. et al. (2010). Samfunnsøkonomiske konsekvenser av marginalisering blant ungdom. Vista Analyse
-rapport. Nr. 07/2010. [Omregnet til 2021-kroner.]
-
-[Side 235]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-tak som kan bidra til at flere kommer i arbeid, at
-flere får utnyttet sin restarbeidsevne, samt å
-unngå at personer faller ut av arbeidsmarkedet på
-permanent basis.
-Sysselsettingsutvalgets ekspertgruppe, NOU
-2019: 7 Arbeid og inntektssikring: Tiltak for økt sysselsetting, kom i mars 2019 med en rekke anbefalinger. Ekspertgruppen foreslo blant annet et mer
-arbeidsorientert trygdesystem, og understreker
-at det må kombineres med bedre oppfølging av
-brukerne, økt bruk av arbeidsmarkedstiltak og tiltak for å øke etterspørselen etter personer med
-helseutfordringer. Dette er basert på en erkjennelse av at konkurransen om jobbene er hard, og
-at personer med svak kompetanse og/eller helseproblemer ofte vil kunne ha problemer med å
-vinne frem i konkurransen.
-Tiltakene fra ekspertgruppen ble drøftet
-videre av Sysselsettingsutvalgets fase to, der
-representanter fra partene i arbeidslivet deltok.
-Sysselsettingsutvalgets fase to leverte sin innstilling i februar 2021. Utvalgets rapport forelå ikke i
-tide til å bli omtalt i denne meldingen. Regjeringen vil sende rapporten på høring og deretter vurdere hvordan anbefalingene skal følges opp.
-Det er potensial for økt sysselsetting blant personer
-med nedsatt arbeidsevne
-En rekke studier finner at det er betydelig gjenværende arbeidsevne blant mange av mottakerne av
-helserelaterte ytelser. Andersen, Markussen og
-Røed (2019) finner at økt etterspørsel etter
-arbeidskraft både reduserer antallet dagpengemottakere og antallet som mottar arbeidsavklaringspenger.27 Blant mottakerne av arbeidsavklaringspenger er effekten størst for unge. Annen
-forskning viser at mange som mottar uføretrygd,
-øker arbeidstilbudet når insentivene til arbeid i
-ordningen øker.28 Til tross for at dette viser at
-mange uføretrygdede trolig har en gjenværende
-arbeidsevne, er det bare ¼ av nye mottakere av
-uføretrygd som får en gradert ytelse, dvs. at de
-blir delvis uføretrygdet. Andelen uføre som er i
-jobb, er noe høyere i Norge enn gjennomsnittet
-blant europeiske OECD-land, men lavere enn i
-andre land med høy andel uføretrygdede.
-For regjeringen er det viktig å stimulere til økt
-bruk av gradert uføretrygd. Med uførereformen
-
-fra 1. januar 2015 ble det lagt bedre til rette for å
-kombinere arbeid og trygd. Uførereformen førte
-til at de uføre som allerede arbeidet noe, økte
-antallet arbeidstimer.29 Effekten var størst for de
-unge. Likevel viser Riksrevisjonen i en rapport fra
-2018 at andelen uføre som kombinerer trygd med
-arbeid, ikke har økt etter uførereformen.30 Riksrevisjonen peker blant annet på at flertallet av de
-uføretrygdede fortsatt får lav økonomisk uttelling
-ved å utnytte restarbeidsevnen sin. Riksrevisjonen
-peker også på at en forutsetning for å nå målet om
-at flere uføre skal kombinere arbeid og trygd, er
-at det finnes arbeidsmuligheter for uføre som
-ønsker arbeid. Forslaget fra Sysselsettingsutvalgets ekspertgruppe om en arbeidsorientert uføretrygd er utformet slik at det skal bli mer lønnsomt
-for arbeidsgivere å ansette personer med varige
-helseproblemer.
-Tiltak må settes inn tidlig i løpet
-En person som får innvilget full uføretrygd, vil
-som oftest ha stått flere år utenfor arbeidslivet.
-Siden svak tilknytning til arbeidslivet over tid i seg
-selv kan bidra til å svekke en persons inntektsevne, vil trolig tiltak tidlig i løpet være mest effektivt for å forhindre langvarig utenforskap. Som
-figur 9.1 viser, kommer i underkant av 80 pst. av
-de som får innvilget uføretrygd, fra arbeidsavklaringspenger, mens over 50 pst. av nye mottakere
-av arbeidsavklaringspenger kommer fra sykepenger.31 Ser man på unge mottakere av arbeidsavklaringspenger, kommer imidlertid nærmere 80 pst.
-fra status som arbeidsledig eller nedsatt arbeidsevne uten rett til sykepenger. Tiltak for å redusere
-sykefraværet og tiltak for å redusere antall unge
-som kommer inn på arbeidsavklaringspenger, vil
-dermed etter alt å dømme være effektivt for å
-redusere antall personer som ender opp med
-varig uføretrygd.
-Redusert sykefravær vil bidra til å redusere frafallet fra
-arbeidslivet
-Norge har en sykepengeordning som sikrer full
-inntektssikring for alle arbeidstakere ved sykdom.32 Det er bred politisk enighet om å opprett29
-
-27
-
-Andersen, A.G., S. Markussen & K. Røed (2019). Local
-labor demand and participation in social insurance programs. Labour Economics. 61(Desember): 101757.
-28 Kostøl, A.R. & M. Mogstad (2014). How financial incentives
-induce disability insurance recipients to return to work.
-American Economic Review. 104(2): 624–655.
-
-233
-
-30
-31
-
-Alne, R. (2018). Uføretrygd og arbeid: Jobber de uføre mer
-etter reformen i 2015? Arbeid og velferd. NAV-rapport. Nr.
-3/2018.
-Riksrevisjonen (2018). Revisjonsrapport for 2017 om uførereformen. Dokument 1.
-Dersom vi ser bort fra personer som har mottatt arbeidsavklaringspenger tidligere, er andelen nye mottakere som
-kommer fra sykepenger om lag 70 pst.
-
-[Side 236]
-
-234
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Forløpet i de helserelaterte ytelsene, 2019
-
-2 443
-
-5 773
-
-Uføretrygd
-
-28 469
-
-30 689
-
-Arbeidsavklaringspenger
-
-26 236
-
-Arbeidssøker/Nedsatt
-Arbeidsevne/ukjent
-
-Sykepenger
-Figur 9.1 Forløpet i de helserelaterte ytelsene, 20191
-1
-
-Nye mottakere, status to måneder før tilgang. De røde pilene viser hvor mange av de nye mottakerne av arbeidsavklaringspenger som kommer fra hhv. sykepenger og arbeidssøker/nedsatt arbeidsevne/ukjent, mens de lyseblå pilene viser hvor mange av
-de nye mottakerne av uføretrygd som kommer fra hhv. arbeidsavklaringspenger, sykepenger og arbeidssøker/nedsatt arbeidsevne/ukjent.
-Kilde: Arbeids- og velferdsetaten.
-
-holde en sjenerøs og universell sykepengeordning. Høyt sykefravær er likevel svært kostbart
-for samfunnet, arbeidsgiver og for den enkelte
-arbeidstaker. Langtidssykemelding kan være første skritt i en prosess som fører til vedvarende
-yrkespassivitet og marginalisering i arbeidslivet.
-Det er godt dokumentert at antallet som bruker
-opp sykepengerettighetene sine og går over til
-arbeidsavklaringspenger går ned når sykefraværet
-reduseres.33 Tiltak for å redusere sykefraværet
-spiller en viktig rolle i å forhindre frafall fra
-arbeidslivet.
-Sykefravær kan blant annet forebygges ved et
-godt tilrettelagt fysisk arbeidsmiljø og støttende
-og motiverende arbeidsforhold på arbeidsplassen.
-Avtalen mellom staten og partene i arbeidslivet
-om et inkluderende arbeidsliv (IA-avtalen) har
-hatt en sentral rolle i arbeidet med forebygging og
-bekjempelse av sykefravær siden 2001. Partene i
-arbeidslivet har gjennomført flere tiltak for å nå
-32
-
-Folketrygden dekker inntekt opp til 6 G (Grunnbeløpet (G)
-i folketrygden tilsvarer 101 351 kroner per 1.5 2020), mens
-mange arbeidsgivere dekker inntekt utover dette.
-33
-Kann, I.C., O. Thune & A.M. Galaasen (2013). Gir lavere
-sykefravær færre på langtidsytelser? Arbeid og velferd.
-NAV-rapport. Nr. 3/2013.
-
-målene i avtalen, og staten har bidratt med betydelige ressurser gjennom Arbeidslivssentrene og
-ulike tiltak. Målet i IA-avtalene om redusert sykefravær har imidlertid ikke blitt nådd.34
-Det er inngått en ny IA-avtale for perioden
-2019–2022. Den nye IA-avtalen skal gjelde for
-hele arbeidslivet, ikke bare for utvalgte virksomheter. I den nye avtalen er partene enige om følgende nasjonale mål: Sykefraværet skal reduseres
-med 10 pst. sammenlignet med årsgjennomsnittet
-for 2018, og frafallet fra arbeidslivet skal reduseres. Den nye IA-avtalen har videre større vektlegging av det forebyggende arbeidsmiljøet enn tidligere, og retter seg i større grad inn mot bransjer
-og sektorer med særlig store utfordringer med
-sykefraværet. IA-avtalen setter arbeidsplassen i
-sentrum og legger stor vekt på partenes felles innsats.35
-Graderte ytelser bidrar til å hindre at personer
-mister kontakten med arbeidslivet, og gir langt
-sterkere insentiver til å utnytte restarbeidsevnen.
-Det er dokumentert at gradering reduserer varig34
-35
-
-Faggruppen for IA-avtalen.
-Intensjonsavtale om et mer inkluderende arbeidsliv: Et
-arbeidsliv med plass for alle: 1. januar 2019–31. desember
-2022.
+## Et vekstfremmende skattesystem
+
+Skattesystemets hovedoppgave er å finansiere offentlige utgifter. I Norge har vi omfattende offentlig finansierte velferdsgoder. Det gjør det nødvendig å opprettholde et forholdsvis høyt skatte- og avgiftsnivå. Inntektene fra skatter og avgifter tilsvarer til sammen om lag 40 pst. av BNP, se figur 8.7. Skatte- og avgiftssystemet bør innrettes slik at de nødvendige inntektene hentes inn med minst mulig skadevirkninger på norsk økonomi. Enkelte skatter og avgifter ivaretar andre hensyn utover å skaffe staten inntekter. Dette gjelder i hovedsak ønsket om å omfordele inntekt og medvirke til bedre helse og miljø.
+
+Påløpte skatter og avgifter i prosent av BNP.<sup>1</sup> 2000–2019
+
+<sup>1</sup> Inntektene fra SDØE, hvor staten deltar finansielt direkte i lisenser, inngår ikke i figuren, men utgjør likevel en viktig del av statens inntekter fra sokkelen. SDØE har samme egenskaper som en feltvis kontantstrømskatt, ved at staten løpende dekker sin andel av investeringer og driftskostnader og får den samme andelen av inntektene. For en historisk oversikt over inntektene fra SDØE vises det til figur 2.11 i Prop. 1 LS (2020–2021) *Skatter, avgifter og toll 2021*.
+
+Finansdepartementet og Statistisk sentralbyrå.
+
+Skattlegging påvirker arbeidstilbud, forbruk, sparing og investering. Vridende skatter på kapital vil bidra til at færre investeringsprosjekter blir lønnsomme, mens skatt på lønnsinntekter vil redusere gevinsten ved å arbeide. Atferdskorrigerende skatter som miljøavgifter og tobakksavgifter gjør at vi tar hensyn til kostnadene som atferden påfører samfunnet. Skattesystemet brukes også til å påvirke fordelingen av de økonomiske ressursene. Kapittel 5 gir en nærmere omtale av skattesystemets bidrag til omfordeling.
+
+Skattesystemet bør i størst mulig grad legge til rette for at ressursene i samfunnet utnyttes effektivt. Det innebærer blant annet at ressursene tilflyter de sektorene hvor de kaster mest av seg og bidrar til størst mulig verdiskaping. For å holde kostnadene ved beskatning nede og gjøre minst mulig skade på økonomiens vekstevne må skattesystemet utformes med utgangspunkt i noen grunnleggende prinsipper. Siden skattereformen i 1992 har prinsippene om brede skattegrunnlag, lave satser og likebehandling av ulike investeringer, næringer, virksomhetsformer og finansieringsmåter vært bærebjelkene. Videre tilsier internasjonale anbefalinger fra blant annet OECD at skattebyrden bør forskyves fra selskapsskatt, skatt på sparing og skatt på arbeid til blant annet skatt på forbruk og eiendom. Internasjonale anbefalinger legger i tillegg vekt på grønn skatteveksling, der en øker miljøbegrunnede skatter og avgifter både for at forurenser skal betale og for å redusere andre mer vridende skatter.
+
+Skattesystemet kan påvirke hvor raskt økonomien vender tilbake til en tilstand med høy sysselsetting og god ressursutnyttelse etter pandemien. Erfaringene viser at skattesystemet, sammen med inntektssikringssystemet, bidrar til å dempe tilbakeslag i økonomien. Når omsetning og inntekter har sviktet, er også skatter og avgifter redusert og skattenes inndragende effekt dempet. Omvendt vil skattesystemet trekke inn større inntekter når økonomien igjen bedres. På den måten oppnås en høy grad av automatisk stabilisering av økonomien. Automatisk stabilisering forutsetter at skattegrunnlagene samsvarer godt med faktiske inntekter.
+
+### Skatt på arbeidsinntekt
+
+Økt sysselsetting er en av regjeringens viktigste strategier for å balansere offentlige finanser. Tiltak for økt arbeidstilbud og effektiv utnyttelse av arbeidskraft vil være avgjørende for å finansiere velferdsordninger i fremtiden, se scenarioanalysen i punkt 8.3. Insentivene til yrkesdeltakelse påvirkes gjennom skatte- og trygdesystemet. Regjeringen vil gjøre det mer lønnsomt å jobbe, spesielt for personer med lave inntekter, blant annet ved å senke skatten på arbeidsinntekt.
+
+Skattesystemet bør så langt som mulig bidra til gode beslutninger om arbeidsdeltakelse, utdanning og yrkesvalg. Skatt på arbeidsinntekt fører til at gevinsten ved å arbeide blir mindre, noe som kan svekke arbeidstilbudet. Over halvparten av de samlede skatte- og avgiftsinntektene fra fastlandsøkonomien kommer fra skatt på arbeidsinntekt.
+
+Marginalskatt på lønn er den skattesatsen som gjelder for den siste kronen personen mottar i lønn. Marginalskatten er med på å påvirke hvor mye hver enkelt av oss ønsker å arbeide. Høy marginalskatt kan svekke motivasjonen til å øke arbeidsinnsatsen. Jo høyere skattesatsene er, desto større blir de negative virkningene på arbeidstilbudet.
+
+Redusert skattesats på alminnelig inntekt for personer, kombinert med en omlegging fra toppskatt til trinnskatt, har redusert marginalskattesatsen på arbeidsinntekt siden 2013. Samlet marginalskattesats på arbeid er i denne perioden redusert med mellom 1,4 og 3,9 prosentenheter for de som betaler trinnskatt. For personer som betaler skatt på alminnelig inntekt, men har lavere arbeidsinntekt enn trinnskattegrensen, er marginalskatten redusert med 4,5 prosentenheter i samme periode.
+
+Reduksjonen i skattesatsene for arbeidsinntekt har ført til at det har blitt mer lønnsomt å arbeide. Over tid vil flere arbeide mer, og skatte- og avgiftsinntektene vil igjen øke noe. På denne måten kan skattelettelser ha en viss grad av selvfinansiering.
+
+Tiltak for å stimulere til å arbeide mer må ta hensyn til at skattesystemet og trygdesystemet sammen påvirker arbeidsinsentivene. Det er en utfordring å balansere hensynet til inntektssikring mot hensynet til arbeidsinsentiver. For noen trygdemottakere kan den kortsiktige økonomiske gevinsten ved å gå fra trygd til arbeid være lav – eller til og med negativ. For å motvirke vedvarende lavinntekt blant utsatte husholdninger bør det legges vekt på tiltak som stimulerer til deltakelse i yrkeslivet.
+
+### Skatt på pensjon
+
+Etter hvert som befolkningen blir eldre, er det avgjørende for bærekraften til velferdsordningene at eldre i større grad deltar i yrkeslivet. Pensjonsreformen fra 2011 legger til rette for økt yrkesdeltakelse blant eldre og gjør det lettere å kombinere arbeid og pensjon. Etter at reformen ble innført, har man også sett økt yrkesaktivitet hos personer over 60 år.
+
+Lav skatt på pensjon reduserer samtidig kostnaden ved å ta ut pensjon fremfor å jobbe, og kan dermed bidra til å motvirke insentivene til å jobbe lenger. Tidlig pensjonsuttak innebærer at man får pensjonsskattefradrag i flere år og høyere fradrag per år. Figur 8.8 viser at skattefordelen er størst for pensjonister med lave inntekter, men pensjonister betaler lavere skatt enn lønnstakere på alle inntektsnivåer.
+
+Andel skatt på ulike brutto inntektsnivå for lønnstakere og AFP- og alderspensjonister med 2020-regler.<sup>1</sup> Prosent
+
+<sup>1</sup> Det er forutsatt at skattyterne kun har henholdsvis lønn og pensjon og ikke har fradrag utover standard fradrag.
+
+Finansdepartementet.
+
+Det blir færre yrkesaktive per pensjonist i årene fremover. Det trekker i retning av økt press på offentlige budsjetter over tid. Når andelen pensjonister øker, vil gjennomsnittlig inntektsskatteprosent bli redusert, alt annet likt. De viktigste årsakene til at provenyet reduseres, er reglene om lavere trygdeavgift og et særskilt skattefradrag i pensjonsinntekt. For 2020 er de samlede skattefordelene for pensjonister (skatteutgiften) anslått til om lag 25,5 mrd. kroner. Økningen i antall pensjonister relativt til resten av befolkningen tilsier isolert sett at skatteutgiften om lag vil dobles frem mot 2060.
+
+### Selskapsskatt
+
+Et godt utformet skattesystem tilpasset internasjonale rammebetingelser støtter opp under verdiskaping i privat sektor. I statsbudsjettene for 2014 til 2021 er det blitt gitt om lag 6,3 mrd. kroner (2021-kroner) i samlede netto lettelser i næringsbeskatningen. Det viktigste tiltaket har vært redusert sats i selskapsskatten fra 28 til 22 pst. Lavere selskapsskattesatser gjør flere investeringsprosjekter lønnsomme, og fører dermed til at det investeres mer. Som Skatteutvalget påpekte i NOU 2014: 13 *Kapitalbeskatning i en internasjonal økonomi* bidrar økte investeringer til økt produktivitet hos arbeidskraften, noe som igjen kan gi høyere reallønninger.
+
+Høy kapitalmobilitet over landegrensene innebærer at det er krevende å holde den ordinære selskapsskatten på et vesentlig høyere nivå enn andre land. En høyere skattesats på selskapsoverskudd i Norge kan føre til at vi mister investeringer til andre land med lavere skattenivå. Høy skattesats sammenlignet med andre land gjør det også mer lønnsomt for multinasjonale selskap å plassere fradrag i Norge og trekke overskudd ut av Norge, slik at skatteinntektene reduseres. Slik overskuddsflytting kan gi flernasjonale selskap en konkurransefordel sammenlignet med nasjonale selskap som ikke har slike tilpasningsmuligheter.
+
+Mange land utnytter mobiliteten i skattegrunnlagene ved å senke skattene for å tiltrekke seg investeringer og overskudd. Denne formen for skattekonkurranse bidrar til å presse selskapsskattesatsene ned. I tillegg har globaliseringen og fremveksten av multinasjonale konsern med nye forretningsmodeller, ledet til skattetilpasninger som gjør det mer krevende å skattlegge selskapenes overskudd. Figur 8.9 viser en langvarig, internasjonal trend med fallende selskapsskattesatser. Den norske skattesatsen på 22 pst. er litt lavere enn gjennomsnittet blant OECD-landene. Skattesatsen er lik som i Danmark, og litt høyere enn satsene i de øvrige nordiske landene og Storbritannia.
+
+Utviklingen i selskapsskattesatser i perioden 1981–2020.<sup>1</sup> Prosent
+
+<sup>1</sup> Uveide gjennomsnitt for Sverige, Danmark og Finland og for OECD.
+
+OECD og Finansdepartementet.
+
+Om den internasjonale trenden med fallende selskapsskattesatser fortsetter, kan det bli nødvendig å redusere den norske satsen videre. Eventuelle reduksjoner i selskapsskattesatsen bør hovedsakelig finansieres med skatter og avgifter som er mindre skadelige for økonomisk vekst enn selskapsskatten.
+
+Skattetilpasning og skattekonkurranse har i stor grad sitt opphav i forskjeller i skattesystemene mellom land. I arbeidet med å demme opp for internasjonal skattetilpasning er enkeltlandenes handlingsrom begrenset. Internasjonal enighet om felles løsninger vil gi bedre resultater enn om hvert land innfører særegne tiltak. Internasjonalt samarbeid om skattespørsmål kan imidlertid være krevende, blant annet fordi hvert enkelt land vil kunne ha insentiver til å avvike fra løsninger som gir de beste resultatene globalt. Norge støtter aktivt opp om det internasjonale skattesamarbeidet. Vi har allerede innført flere tiltak mot internasjonal skattetilpasning. Tiltakene omfatter blant annet rentebegrensningsregler og kildeskatt på renter, royalty og leiebetalinger for visse fysiske eiendeler.
+
+Beskatning av selskap med digitaliserte forretningsmodeller har fått særlig oppmerksomhet de siste årene. Internasjonale selskapsskatteregler er i dag basert på et prinsipp om at inntekter skal skattlegges der de oppstår eller der merverdier skapes. I en global verdikjede innenfor et konsern vil det i praksis ofte være vanskelig å fastslå hvor store verdier som skapes i hvert enkelt land. Digitalisering av økonomien forsterker denne utfordringen.
+
+Digitalisering medfører også at globale selskap i økende grad kan selge sine varer og tjenester i et land uten å ha etablert fysiske utsalgssteder, salgsorganisasjoner eller produksjonsfasiliteter. Etter gjeldende internasjonale skatteregler er slik fysisk tilstedeværelse sentral for å avgjøre hvilke land som kan skattlegge et utenlandsk selskap med aktivitet i flere land. Det betyr at hvis et utenlandsk selskap selger varer og tjenester til forbrukere i Norge uten at selskapet er fysisk etablert her, vil selskapet normalt ikke være skattepliktig til Norge.
+
+OECD anslår at skattetilpasninger av multinasjonale selskaper utgjør så mye som 240 mrd. USD, eller opptil 10 pst. av samlede selskapsskatteinntekter. I Norge utgjør selskapsskatten utenom kraft og petroleum rundt 80 mrd. kroner. Hvorvidt skattetilpasningene i Norge er som for gjennomsnittet i OECD, er usikkert. Også vi vil trolig få en uthuling av grunnlaget for selskapsskatten om ikke mulighetene for skattetilpasninger begrenses. Konsekvensene av skattetilpasninger og skadelig skattekonkurranse er både reduserte samlede skatteinntekter fra multinasjonale selskaper, men også uheldige økonomiske effekter ved at det påvirker konkurranseforholdene i den globale økonomien. Det er også fare for at investeringer plasseres der det er skattemessig mest gunstig, men ikke nødvendigvis samfunnsøkonomisk best. Regjeringens primære mål er å bidra til å finne gode omforente løsninger for et felles internasjonalt regelverk slik at multinasjonale selskaper beskattes effektivt og muligheten for uheldige tilpasninger reduseres.
+
+Gjennom OECD/G20s *Inclusive Framework on BEPS* har 137 land arbeidet frem en skisse til nye prinsipper for internasjonale skatteregler. Arbeidet foregår parallelt på to områder. For det første legges det opp til å etablere nye prinsipper for hvordan beskatningsrett fordeles mellom land (pilar 1). Med nye prinsipper kan selskap uten fysisk tilstedeværelse likevel bli skattepliktige for en andel av sitt overskudd. For det andre arbeides det med nye prinsipper for hvordan inntekt som er lavt beskattet i andre land, skal håndteres når de tilfaller eiere i normalskatteland (pilar 2). Det er enighet i Inclusive Framework om to såkalte «blueprints» som skisserer ordningene. Skissene skal behandles på politisk nivå i OECD og etter planen fremmes som OECDs forslag til løsning til G20 i løpet av 2021. De to pilarene anslås å gi et økt skatteproveny på inntil 50–80 mrd. USD. I tillegg anslås det at nye prinsipper for fordeling av beskatningsrett vil gi en omallokering av skatteinntekter mellom land på opptil 100 mrd. USD.
+
+Figur 8.10 viser anslag på hvor mye skatteinntektene kan øke i prosent av selskapsskatteinntektene for ulike grupper av land for de to pilarene. Figuren viser at land med lav og middels inntekt trolig i større grad vil tjene på pilar 1 enn land med høy inntekt, som i noen tilfeller vil risikere å tape skatteinntekter på pilar 1. Når det gjelder pilar 2, vil alle land øke sine skatteinntekter, men høyinntektsland trolig i større grad enn øvrige.
+
+Økning i provenyet for ulike grupper av land som følge av nye prinsipper for internasjonale skatteregler
+
+OECD (2020). Tax Challenges Arising from Digitalisation – Economic Impact Assessment: Inclusive Framework on BEPS.
+
+Forslagene kan påvirke investeringer og økonomisk aktivitet på flere måter. Økt effektiv beskatning vil ha som direkte effekt at avkastningen etter skatt reduseres slik at færre investeringsprosjekter blir lønnsomme. Denne effekten er imidlertid anslått som relativt liten, om lag 0,1 pst. av globalt BNP på noe sikt. Den negative effekten motsvares av positive effekter som bedre forutsigbarhet og en bedre allokering av internasjonale produksjonsressurser. De økonomiske effektene er svært avhengige av at det oppnås konsensus om forslagene og at man unngår bruk av unilaterale tiltak som digitale omsetningsskatter.
+
+Flere europeiske land har likevel ensidig innført nasjonale omsetningsavgifter på digitale tjenester, som er en form for bruttoskatt. Det gir ikke et positivt bidrag til det internasjonale samarbeidet på skatteområdet. Bruttoskatter kan i tillegg ha større negativ effekt på handel, vekst og investering enn en skatt på selskapsoverskudd. Samlet taler disse forholdene mot en omsetningsavgift på digitale tjenester i Norge. Dersom det viser seg at det ikke oppnås internasjonal enighet i det pågående arbeidet med varige løsninger, kan slike tiltak likevel vurderes.
+
+### Skatt på formue
+
+Skattesystemet bør bidra til gode rammebetingelser for privat eierskap og stimulere til nyskaping og investeringer i Norge. Formuesskatten ilegges beholdningen av kapital, mens inntektsskatt ilegges lønn, kapitalinntekter og skattepliktige ytelser ol. som skattytere har mottatt i inntektsåret. Formuesskatten har flere svakheter, som både Skatteutvalget og Kapitaltilgangsutvalget peker på i sine utredninger. Sammen med inntektsskatt kan formuesskatt gi en svært høy effektiv marginal skattesats på sparing, noe som svekker insentivene til å spare. Den skjeve verdsettingen av ulike formuesobjekter vrir investeringene og reduserer den samlede avkastningen på sparingen. Regjeringen har innført en egen verdsettelsesrabatt på næringskapital og jevnet ut noe av forskjellene i verdsetting av formuesobjekter (utenom primærbolig), gjennom å øke verdsettelsen av sekundærbolig og næringseiendom. Figur 8.11 viser utviklingen i de effektive formuesskattesatsene fra 2013 til 2021.
+
+Utviklingen i effektiv formuesskattesats for ulike formuesobjekter.<sup>1</sup> Prosent
+
+<sup>1</sup> I figuren vises verdsettelsen av gjelden som tilordnes de ulike formuesobjektene som andel av markedsverdien.
+
+Finansdepartementet.
+
+Norske eiere må betale formuesskatt av verdiene i virksomheten selv om de ikke har gitt avkastning eller overskudd det aktuelle året. Endringene under denne regjeringen av formuesskatten på arbeidende kapital, som omfatter aksjer og driftsmidler, inkludert næringseiendom, bidrar til å dempe de negative effektene av formuesskatten.
+
+### Skatt på forbruk
+
+Merverdiavgiften er en generell avgift på innenlands forbruk av varer og tjenester, og har som formål å skaffe inntekter til staten.
+
+Selv om dagens merverdiavgift i utgangspunktet er en generell avgift på forbruk, er det flere unntak, fritak og reduserte satser. I Norge er matvarer omfattet av redusert sats på 15 pst., mens flere tjenester er omfattet av lav sats på 12 pst. Den lave satsen er som følge av pandemien midlertidig redusert til 6 pst. frem til 1. juli 2021. Enkelte varer og tjenester har fritak ved såkalt nullsats, som innebærer full fradragsrett for merverdiavgift på vare- og tjenesteinnsats, samtidig som det ikke beregnes merverdiavgift av omsetningen. Flere tjenester er unntatt fra merverdiavgiftssystemet, blant annet finansielle tjenester, helsetjenester og undervisning. Virksomheter som står utenfor merverdiavgiftssystemet, får ikke fradrag for merverdiavgift på varer og tjenester som de anskaffer.
+
+Bruk av reduserte satser, fritak og unntak medfører at en fjerner seg fra et enkelt, generelt system med én sats på alt forbruk av varer og tjenester. Dermed vil merverdiavgiften påvirke sammensetningen av forbruk og produksjon og valget mellom egenproduksjon og eksternleveranser i sektorer som er unntatt fra avgiftsplikten. I tillegg blir de administrative kostnadene høyere.
+
+Et ekspertutvalg anbefalte i NOU 2019: 11 *Enklere merverdiavgift med én sats* at merverdiavgiften utformes med én sats. Da blir merverdiavgiften nøytral og enkel å praktisere. Utvalget foreslo derfor å avvikle lave satser og fritak i merverdiavgiftssystemet. Utvalget mente også at merverdiavgiftssystemet er lite egnet til å ivareta andre hensyn, som fordeling, miljø og folkehelse og at andre virkemidler er mer målrettet.
+
+### Adferdskorrigerende skatter
+
+Adferdskorrigerende skatter brukes som virkemiddel for å redusere omfanget av for eksempel helse- og miljøskadelige aktiviteter i samfunnet. Personer og bedrifter kan ikke forventes å ha oversikt over og ta hensyn til de samlede konsekvensene for samfunnet når de tar sine beslutninger. Prisene i markedet gir heller ikke slik informasjon når vi har å gjøre med såkalte eksterne kostnader. Dette er kostnader som aktiviteter påfører samfunnet, uten at den som er ansvarlig for aktiviteten må betale for ulempen andre påføres. Adferdskorrigerende skatter fører til at konsumentprisene i større grad inkluderer samfunnets kostnader ved skadelige aktiviteter. Adferdskorrigerende skatter hjelper oss til å ta bedre valg, ved å styre oss vekk fra helse- og miljøskadelige produkter og aktiviteter.
+
+Mens de fleste skatter fører til mindre effektiv ressursutnyttelse, vil adferdskorrigerende skatter, som helse- og miljørelaterte avgifter, bidra til bedre ressursbruk. Uten noen form for betaling for skaden, vil det for eksempel produseres og forbrukes for mye av produkter som skader miljøet. Ved å inkludere en kostnad for miljøskade og sørge for at forurenser betaler, bidrar miljøavgifter til at den miljøskadelige aktiviteten reduseres, og det samlede resultatet blir bedre for samfunnet. Samtidig gir adferdskorrigerende skatter insentiv til å utvikle ny teknologi. Avgifter på miljøskadelige utslipp skaper for eksempel et marked for null- og lavutslippsteknologi som ellers ikke hadde eksistert. Adferdskorrigerende skatter som gjør at markedsprisene reflekterer samfunnets kostnader ved aktiviteten, bør benyttes der det er praktisk mulig. Regjeringen vil fortsatt legge prinsippet om at forurenser betaler til grunn i skattepolitikken.
+
+Hensikten med adferdskorrigerende skatter er å begrense den skadelige aktiviteten. Over tid kan derfor skattegrunnlaget og provenyet bli redusert, og i noen tilfeller forsvinne helt. Hvor store disse effektene er, avhenger blant annet av nivået på skatten og hvor enkelt det er å endre adferd.
+
+Teknologiutvikling kan gi nye muligheter til å påvirke adferd i fremtiden, og det kan føre til at adferdskorrigerende skatter får større effekt. Et eksempel på samspillet mellom teknologiutvikling og adferdskorrigerende skatter er utviklingen i utslipp fra nye biler. CO<sub>2</sub>-komponenten i engangsavgiften, som ble innført i 2007, har påvirket bilkjøpernes valg og ført til at bilene på norske veier slipper ut mindre CO<sub>2</sub>. Som følge av lavere batterikostnader og nye og forbedrede modeller med økt batterikapasitet, er elbiler blitt et reelt alternativ til konvensjonelle biler. De gunstige skattereglene ved kjøp av elbil gir dermed et betydelig større provenytap i dag enn de gjorde da de ble innført. Utviklingen i statens inntekter fra bilavgifter er nærmere beskrevet i boks 8.2.
+
+Inntektene fra bilrelaterte avgifter faller sterkt
+
+Avgifter på kjøp, eie og bruk av bil har tradisjonelt vært en viktig inntektskilde for staten. I toppåret 2007 utgjorde bilrelaterte særavgifter nær 76 mrd. 2021-kroner, se figur 8.13. Transportsektoren står for en stor del av CO<sub>2</sub>-utslippene i ikke-kvotepliktig sektor. For å redusere disse utslippene brukes sterke virkemidler for å fase inn kjøretøy som har lave eller ingen utslipp. Engangsavgiften er differensiert etter CO<sub>2</sub>- og NO<sub>X</sub>-utslipp. I tillegg er elbiler ikke ilagt engangsavgift, merverdiavgift, trafikkforsikringsavgift, omregistreringsavgift eller veibruksavgift. Virkemidler i klimapolitikken er beskrevet nærmere i kapittel 6.
+
+Verdi av avgiftsfritak for elbil.<sup>1</sup> 1 000 kroner
+
+<sup>1</sup> Beregnet avgiftsbesparelse i 2021 for en elbil med vekt 1 600 kg og pris 300 000 kroner, en elbil med vekt 2 000 kg og pris 600 000 kroner og en elbil med vekt 2 500 kg og pris 1 000 000 kroner med avgiftsfritak sammenlignet med avgift etter generelle regler i merverdiavgiften og engangsavgiften.
+
+Finansdepartementet.
+
+Verdien av avgiftsfritakene på kjøpstidspunktet er forskjellig for ulike elbiler. Mens mange små elbiler ikke ville hatt engangsavgift selv uten fritak og en relativt begrenset merverdiavgiftsbelastning, utgjør begge fritakene betydelige avgiftsbortfall for store elbiler som har høy vekt og pris. Figur 8.12 viser forskjellen i avgiftsbesparelse mellom en liten elbil med vekt på 1 600 kg og pris på 300 000 kroner og en stor elbil med vekt på 2 500 kg og pris på 1 000 000 kroner.
+
+Bruken av bilavgiftene som virkemiddel for å stimulere til overgang til null- og lavutslippsbiler gir resultater. Miljødifferensierte avgifter og fritak for elbiler er en viktig årsak til at slike biler utgjør en økende andel av nybilparken. Samtidig har statens inntekter fra de bilrelaterte særavgiftene gått ned de siste årene, med i gjennomsnitt nær 3 mrd. kroner årlig, se figur 8.13A. Salget av elbiler har økt særlig mye de siste årene, og i 2020 utgjorde elbiler 54 pst. av nybilsalget, mens biler med hybriddrift utgjorde 29 pst. Høyt salg av elbiler reduserer inntektene fra engangsavgift og merverdiavgift. I takt med at andelen elbiler i bilparken øker, får vi også lavere inntekter fra trafikkforsikringsavgift, omregistreringsavgift og drivstoffavgifter. Økt salg og bruk av biler med lavere drivstofforbruk, blant annet hybridbiler, har også bidratt til lavere inntekter fra drivstoffavgifter og lavere engangsavgift. Den store omsetningen av biodrivstoff utover omsetningskravet har også vært en viktig forklaring på at det har vært en nedgang i inntekter fra veibruksavgiften, da biodrivstoff er unntatt en slik avgift.
+
+I statsbudsjettet for 2021 er inntektene fra bilrelaterte særavgifter anslått å være 24 mrd. kroner lavere enn i 2013. Inntektsbortfall som følge av fritak for merverdiavgift for elbiler kommer i tillegg. Verdien av merverdiavgiftsfritakene for elbil er økt fra om lag 600 mill. kroner i 2013 til 8,5 mrd. kroner i 2020 i faste 2020-kroner, dvs. en økning på vel 1 mrd. kroner i gjennomsnitt per år, se figur 8.13B. Samlet kan politikken for å redusere utslipp fra veitransport ha ført til at årlige avgiftsinntekter har gått ned med mellom 3 og 4 mrd. kroner per år i perioden 2013–2021.
+
+I kapittel 6 er det lagt til grunn at nullutslippsbiler utgjør 90 pst. og 95 pst. av nybilsalget i henholdsvis 2025 og 2030. Om dagens avgiftsfordeler for elbiler videreføres, anslås videre årlig nedgang i avgiftene å fortsette i samme takt som i dag frem til 2026, dvs. med 3–4 mrd. kroner årlig. Deretter anslås nedgangen i de bilrelaterte særavgiftene til rundt 1 mrd. kroner årlig frem mot 2030.
+
+Inntekter fra bilrelaterte særavgifter og verdi av elbilers fritak for merverdiavgift. Mrd. kroner
+
+<sup>1</sup> Avgifter på kjøp av bil er engangsavgift og omregistreringsavgift. Avgifter på eie av bil er trafikkforsikringsavgift (tidligere årsavgift) og vektårsavgift. Inntektene fra elavgiften for biler anslås til 0,2 mrd. kroner i 2021 og er derfor knapt synlige i figuren. Inntektstallene er deflatert med statsbudsjettets utgiftsdeflator og gir dermed uttrykk for bidraget til statens kjøpekraft.
+
+<sup>2</sup> Skatteutgiften for 2020 er oppdatert per januar 2021.
+
+Finansdepartementet.
+
+Dagens bilavgiftssystem er ikke bærekraftig verken med hensyn til proveny eller miljø. Inntektene fra bilavgiftene faller kraftig og eksterne kostnader ved bruk av kjøretøy, utenom utslipp av CO<sub>2</sub>, er enten ikke priset eller er priset på en lite treffsikker måte. I de kommende årene vil det derfor være nødvendig med betydelige endringer i bilavgiftene, dersom bilavgiftene skal være bærekraftige. I Nasjonalbudsjettet 2021 la regjeringen derfor frem noen prinsipper for hvordan et slikt fremtidig bilavgiftssystem skal utformes. Et bærekraftig bilavgiftssystem gjeldende fra 2025 skal:
+
+- prise de eksterne kostnadene bruk av kjøretøy medfører. Dette gjøres gjennom avgifter på bruk av alle kjøretøy.
+
+- inneholde avgifter på kjøp og eie av kjøretøy. Disse avgiftene brukes for å oppnå både ønsket proveny og klima- og miljømål.
+
+- baseres på stabile avgiftsgrunnlag, slik at avgiftsgrunnlagene ikke forvitrer ved endringer i kjøretøyparken.
+
+- utformes mest mulig teknologinøytralt, slik at teknologispesifikke særregler avvikles.
+
+- utformes på en måte som ivaretar fordelingshensyn.
+
+Prinsippene for et fremtidig bærekraftig bilavgiftssystem sier noe om hvordan bilavgiftssystemet bør være utformet fra 2025. I de kommende årene bør bilavgiftene gradvis endres i retning av disse prinsippene. Regjeringen har et mål om at salget av nye biler nesten bare består av nullutslippsbiler i 2025. I en overgangsfase, frem til overgangen til nullutslippsbiler er fullført, må bilavgiftene derfor balansere hensynene til et bærekraftig bilavgiftssystem og hensynet til å nå måltallene for nullutslippskjøretøy. Konkrete forslag til endringer i avgiftene vil presenteres i de årlige budsjettene.
+
+\[Boks slutt\]
+
+Mulighetene for å ta i bruk mer miljøvennlige alternativer avhenger av dagens og fremtidens teknologi. Grunnlaget for dagens adferdskorrigerende skatter vil derfor trolig reduseres over tid. Samtidig vil ny teknologi, og forskning på hvilke konsekvenser ulik økonomisk aktivitet har for samfunnet, danne grunnlag for nye adferdskorrigerende skatter.
+
+### Skatt på ikke-mobile skattegrunnlag
+
+Mobile skattegrunnlag og en åpen økonomi begrenser norsk handlingsrom på skatteområdet. Men ikke alle skattegrunnlag er like mobile. Et eksempel på immobile skattegrunnlag er selskapsoverskudd opptjent gjennom utnyttelse av naturressurser. Utnyttelse av begrensede naturressurser kan gi opphav til ekstraordinær høy avkastning, såkalt grunnrente. Størrelsen på grunnrenten kan avhenge av etterspørsel, pris, kostnaden ved utvinning eller høsting og naturgitte forhold som ressursens kvalitet og tilgjengelighet.
+
+Norge er rikt på naturressurser, og skattlegging av grunnrente har gitt et betydelig bidrag til finansieringen av våre velferdstjenester. Naturressursene tilhører fellesskapet, og fellesskapet bør ta en stor del av overskuddet ved utnyttelse av naturressursen. I Granavolden-plattformen understreker regjeringspartiene at naturressurser bør beskattes slik at overskuddet tilfaller fellesskapet, samtidig som selskapene kan utvinne lønnsomme ressurser. Selskapsskattesatsen i Norge er redusert fra 28 pst. i 2013 til 22 pst. fra og med 2019. I samme periode ble grunnrenteskattene for petroleum og vannkraft økt for å opprettholde provenyet fra disse næringene.
+
+Overskudd i grunnrentenæringer kan hentes inn gjennom beskatning, auksjoner og andre virkemidler. Når grunnrenteskatten er nøytralt utformet, vil den ikke påvirke skattyterens adferd. Prosjekter som er lønnsomme før grunnrenteskatt, vil også være lønnsomme for selskapene etter skatt. Inntekter fra nøytrale skatter på grunnrente reduserer behovet for vridende skatter.
+
+### Grunnlagsutvidelser
+
+Et vekstfremmende skattesystem er kjennetegnet av brede grunnlag og lave skattesatser. Effektivitetstapet ved beskatning øker mer enn proporsjonalt med skattesatsen. Brede grunnlag gjør det mulig å holde lave skattesatser og dermed begrense de samfunnsøkonomiske kostnadene ved beskatning. Brede grunnlag er også nødvendig for at progressiviteten i skattesystemet skal virke etter hensikten, og er en forutsetning for at skattesystemet skal fungere godt som automatisk stabilisator.
+
+Ulike unntak og særordninger som avviker fra de generelle reglene, gjør skattesystemet mindre effektivt og mer komplisert. For å kunne finansiere et gitt nivå på offentlige utgifter må andre skatter økes for å opprettholde de samlede skatteinntektene. Unntak og særordninger i skattesystemet krever derfor en god begrunnelse, og det må vurderes om formålet nås mer effektivt ved bruk av andre virkemidler.
+
+Det er ressurssterke skattytere som er best i stand til å utnytte særregler, noe som bidrar til å undergrave omfordelingen gjennom skattesystemet. Dersom det er ønskelig å støtte en bestemt aktivitet eller gruppe i samfunnet, er tiltak finansiert over statsbudsjettets utgiftsside ofte både mindre kostbare og mer treffsikre. Inntektene fra ulike skatter og avgifter bør som hovedregel ikke øremerkes bestemte utgiftsformål. Slike bindinger hindrer effektiv prioritering av offentlige utgifter.
+
+### Forenkling av skatter og avgifter
+
+Et effektivt skatte- og avgiftssystem forutsetter et oppdatert og lett forståelig regelverk som er utformet slik at man så langt som mulig slipper manuelle prosesser i fastsettelse og innkreving. Reglene bør være så enkle som mulig slik at de som driver næringsvirksomhet i større grad kan prioritere verdiskaping og produksjon fremfor administrasjon knyttet til etterlevelse, rapportering og innbetaling av skatter og avgifter. Også for personlig skattytere og skatte- og avgiftsmyndighetene er det en målsetting at reglene er så enkle som mulig. Et enklere system vil blant annet bidra til å redusere etterlevelseskostnadene og øke rettssikkerheten.
+
+For å kunne møte brukernes behov og forventninger, og for å opprettholde det offentliges skatteinntekter, er det også viktig at regelverket er digitaliseringsvennlig og at skattemyndighetene benytter moderne teknologiske løsninger. Skatteetaten har over flere år modernisert og utviklet etatens IT-systemer. Det har bidratt til enklere rapportering for næringslivet og en mer effektiv skatteadministrasjon. Gode digitale løsninger bidrar også til at det er enklere for næringslivet å betale riktig skatt.
+
+Skatteetaten samler også inn opplysninger til skatte- og avgiftsformål. Mange av disse opplysningene har et potensial for gjenbruk. Gjenbruk av slike opplysninger kan gi forenklinger for næringslivet og mer effektive offentlige tjenester ved at data som allerede er samlet inn, gjenbrukes under visse forutsetninger til andre formål.
+
+Over lengre tid har det også pågått et systematisk arbeid med å modernisere regelverket for skatt og avgift. Dette har gitt store forenklinger både for næringslivet, personlig skattytere og myndighetene. Et felles forenklingsprosjekt mellom Finansdepartementet og Skatteetaten har vurdert flere forenklingstiltak som ble presentert i Prop. 1 LS (2019–2020). Det pågår stadig arbeid med å identifisere, utrede og innføre nye moderniserings- og forenklingstiltak på skatte- og avgiftsområdet. Det er viktig at dette arbeidet fortsetter i årene fremover for å sikre at reglene og de teknologiske løsningene er fremtidsrettede og tilpasset samfunnsutviklingen.
+
+Skattesystemet inneholder imidlertid en rekke særordninger som er administrativt krevende for næringslivet, personlig skattytere og Skatteetaten. Særordninger øker kompleksiteten i skatte- og avgiftssystemet. Selv om hensikten med den enkelte særordningen kan være god, gir summen av kompliserende ordninger et uoversiktlig, mindre effektivt og administrativt krevende skattesystem som blir vanskeligere å digitalisere.
+
+### Retningslinjer for et vekstfremmende skattesystem
+
+Det er behov for stabile og brede skattegrunnlag som kan finansiere fremtidens velferdstjenester, med minst mulig negative konsekvenser for arbeidstilbud og investeringer og med utjevnende effekt. Skattesystemet skal være vekstvennlig, og det skal lønne seg å arbeide. Det vil bidra til at økonomien kan vende tilbake til en tilstand med høy sysselsetting og god ressursutnyttelse etter en lavkonjunktur, for eksempel etter koronapandemien. Regjeringen vil fortsatt prioritere arbeidet med å forenkle skatte- og avgiftssystemet.
+
+Regjeringens skattepolitikk har gitt reduserte skattesatser på selskapsoverskudd, lønn, investeringer og sparing. De siste årene har det vært en klar dreining i retning av mer skatt på forbruk og miljøbegrunnede avgifter, og flere skatte- og avgiftsgrunnlag har blitt utvidet. Det bidrar til å gjøre økonomien mer vekstkraftig. Skatteomleggingene er i tråd med anbefalinger fra IMF, OECD og Skatteutvalget (NOU 2014: 13).
+
+Skattesystemet må fornyes og tilpasses endrede rammebetingelser og nye utviklingstrekk. Sammensetningen og innretningen av skatter og avgifter vil bli viktig for hvor godt Norge vil lykkes i å stimulere bedrifter og husholdninger til å ta valg som er til det beste både for den enkelte og for samfunnet. Regjeringen vil arbeide for nødvendige tilpasninger og forbedringer i skatte- og avgiftssystemet slik at kostnadene ved beskatning blir så lav som mulig. Prinsippene om brede skattegrunnlag, lave skattesatser, skattemessig likebehandling og symmetrisk behandling av inntekter og utgifter ligger fast.
+
+Noen utviklingstrekk gjør det uunngåelig eller svært krevende å forhindre at skattegrunnlagene svekkes. Det samlede skattegrunnlaget av lønn og pensjon kan svekkes som følge av aldringen av befolkningen, og selskapsskattegrunnlaget er under press. Regjeringen har iverksatt tiltak mot overskuddsflytting, men ytterligere tiltak må gjennomføres for å møte utfordringene med den digitaliserte økonomien.
+
+En gjennomgang av særlige skatte- og avgiftsordninger utgjør en viktig del av regjeringens arbeid med å forenkle og avbyråkratisere.
+
+Regjeringen legger vekt på å styrke arbeidslinjen. Inntektssikringsordninger som faller helt eller delvis bort når en begynner å arbeide, kan virke som en ekstra skatt på arbeid og kommer på toppen av betalt skatt. Effektive marginalskatter på arbeid må ikke bli for høye. En vellykket politikk på dette området vil også hjelpe vanskeligstilte husholdninger ut av såkalte lavinntektsfeller, det vil si fra en situasjon med vedvarende lavinntekt og til et bedre liv og økt velferd. Å stimulere til høy arbeidsdeltakelse og føre en økonomisk politikk som bidrar til lav arbeidsledighet vil motvirke ulikhet og utenforskap.
+
+Et effektivt skattesystem innebærer at vi må ta vare på og utnytte store skattegrunnlag med lave samfunnsøkonomiske kostnader. Merverdiavgiften bør være en generell avgift på forbruk, med få unntak, fritak og reduserte satser. Regjeringen vil videreføre grunnrenteskatt for petroleumsvirksomhet og vannkraftverk, slik at en stor del av avkastningen fra utnyttelse av naturressursene tilfaller fellesskapet. Mål og forpliktelser om å bidra til å begrense klimaendringer og motvirke miljø- og helseskader bør gjennomføres kostnadseffektivt og i tråd med prinsippet om at forurenser betaler. Ved å korrigere adferd gjennom sektorovergripende miljøavgifter, vil alle forurensere bli stilt overfor samme kostnad ved å forurense. Internasjonale anbefalinger tilsier også at vi bør gjennomføre grønne skattevekslinger, der en øker miljøbegrunnede skatter og avgifter for å redusere andre, mer vridende skatter. Regjeringen har lagt stor vekt på grønn skatteveksling. Under denne regjeringen er de miljørelaterte avgiftene økt med 6,7 mrd. kroner, samtidig som de samlede skattene er redusert med 34,1 mrd. kroner.

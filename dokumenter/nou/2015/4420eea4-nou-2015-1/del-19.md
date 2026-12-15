@@ -1,1599 +1,231 @@
-# NOU 2015: 1, del 19 av 37 (side 220–232)
+# NOU 2015: 1, del 19 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 220]
-
-220
-
-Kapittel 12
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-arbeidstakergrupper ser også ut til å ha ulike preferanser når det gjelder arbeidstid.
-Som gjennomgangen i dette kapitlet viser, er
-ulike typer avtaler om alternative arbeidstidsordninger utbredt. På den ene siden sikrer dette fleksibilitet og at det tas hensyn til lokale forhold. På
-den andre siden er mengden søknader om unntak
-til både fagforeningene og tilsynene stor, og innvilgede unntak må fornyes jevnlig. Systemet er derfor forholdsvis byråkratisk. Kommisjonen har
-ikke gått nærmere inn i spørsmålet om hva som er
-et hensiktsmessig system for å sikre tilstrekkelig
-fleksibilitet, men registrerer at Regjeringens forslag i Prop. 48 L (2014–2015) Endringer i arbeidsmiljøloven og allmenngjøringsloven med bl.a. økte
-rammer for overtid og gjennomsnittsberegning
-og økt adgang til å søke dispensasjon fra Arbeidstilsynet/Petroleumstilsynet, vil gi større fleksibilitet.
-Større fleksibilitet til å møte variasjoner i etterspørselen eller for å kunne forlenge driftstiden
-over større deler av døgnet og i helger, vil i mange
-tilfeller gi høyere produktivitet. I deler av offentlig
-sektor er det en fare for at bemanningen utenom
-ordinær dagtid blir lavere enn det som er optimalt,
-fordi konsekvensene av dette ikke rammer virksomheten som sådan, men snarere brukerne av
-offentlige tjenester. Produktivitetskommisjonen
-støtter derfor anbefalingene fra 22. juli-kommisjonen (NOU 2012: 14) og Politianalysen (NOU 2013:
-9) om at bemanningen i politiet i større grad må
-tilpasses til behovet. Kommisjonen støtter også
-Helse- og omsorgsdepartementets initiativ til utvidet driftstid for planlagt virksomhet på syke-
-
-husene og mener en bør fortsette å jobbe for ytterligere utvidelser. Også i skolen har tariffavtalte
-arbeidstidsreguleringer betydning for lærernes
-tidsbruk og skoleledelsens styringsrett over
-arbeidstiden, jf. omtale i kapittel 17.
-Kommisjonen ser at den høye deltidsbruken i
-helse- og omsorgssektoren gir produktivitetsutfordringer. Kommisjonen ser derfor positivt på at
-det arbeides med ulike tiltak for å øke andelen
-fulltidsstillinger i helse- og omsorgssektoren.
-Arbeidstidsordninger i petroleumssektoren
-gir høyere kostnader i norsk oljevirksomhet enn
-for eksempel på britisk sokkel, og dermed svakere konkurranseevne for norsk oljenæring.
-Dette kan bidra til å redusere andelen av norske
-petroleumsressurser som blir utvunnet. Kommisjonen støtter Riggutvalgets anbefaling om at partene i norsk arbeidsliv gjennomgår arbeidstidsordningene for offshore personell på norsk sokkel, med sikte på å redusere det særnorske kostnadsnivået. Kommisjonen er videre enig med
-Riggutvalget i at det kan gi store gevinster, både
-for selskapene og for samfunnet, å få bore- og
-brønnkostnadene på norsk sokkel ned på britisk
-nivå.
-Kommisjonen mener det er nødvendig å se
-nærmere på behovet for fleksibilitet, variasjoner i
-behovet for regulering mellom ulike deler av
-arbeidsmarkedet og muligheter for å regulere
-unntak fra arbeidsmiljøloven på en enklere måte.
-Det er oppnevnt et eget arbeidstidsutvalg, som vil
-komme inn på enkelte av problemstillingene.
-
-[Side 221]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-221
-
-Kapittel 13
-
-Kapittel 13
-
-Offentlige støtteordninger
-Offentlige støtteordninger til privat næringsliv kan
-fremme bedre effektivitet i økonomien og produktivitetsvekst. Offentlige tiltak som gir en bedrift eller en
-gruppe av bedrifter særskilte økonomiske fordeler,
-kan defineres som næringsstøtte. Ideelt sett skal
-næringsstøtten motvirke en eller annen form for
-markedssvikt eller bidra til å oppnå mål knyttet til
-fordeling. Næringsstøtten kan ha mange former, fra
-rene tilskudd til skjerming fra utenlandsk konkurranse. Støtteordninger overfor næringslivet kan ha
-forskjellige mål. Næringsstøtte som ikke korrigerer
-markedssvikt, fører til et samfunnsøkonomisk tap
-ved at ressursene ikke benyttes der de kaster mest av
-seg for samfunnet. Dette tapet forsterkes av at slik
-støtte må finansieres ved skatter.
-Om lag to tredeler av den budsjettmessige
-næringsstøtten går til landbruket (jordbruk, skogbruk og reindrift), det meste til jordbruket. I tillegg
-kommer skatteutgifter og skjermingsstøtte, samt at
-jordbruket er unntatt fra kvoteplikt og avgifter på
-klimagassutslipp. Ifølge OECD utgjorde den samlede støtten til jordbruket 21,5 mrd. kroner i 2013.
-Det tilsvarer om lag 450 000 kroner per årsverk.
-Effektivitetstapet som følge av landbrukspolitikken kan være så høyt som 40 mrd. kroner årlig.
-Dette er en kostnad som må avveies mot nytten av
-landbrukets rolle for bosettingsmønster, miljøgoder
-og matvareberedskap. Et særlig problem er at virkningene av importvernet og andre reguleringer på
-konkurranse, og på effektiviteten i næringsmiddelindustrien og dagligvarehandelen, i liten grad er
-kjent. Jordbruksavtalesystemet er trolig bedre egnet
-til å sikre bøndene en ønsket inntektsutvikling enn
-til å korrigere markedssvikt til nytte for samfunnet.
-Kommisjonen mener at dagens landbrukspolitikk i for liten grad veier kostnadene ved budsjettstøtte, skjerming, unntak fra klimamål og særskilt
-skattebegunstigelse opp mot nytten av de målene
-man ønsker å oppnå. Kommisjonen mener at et mål
-om høyest mulig selvforsyning av jordbruksvarer gir
-lite mening, især dersom man ikke ser Norges matforsyningsevne i sammenheng med produksjonen av
-sjømat. Dersom det politiske hovedmålet likevel er å
-opprettholde selvforsyningen med jordbruksvarer,
-
-kan det trolig oppnås med langt lavere kostnader
-enn i dag. Samtidig mener kommisjonen at det vil
-være mulig å redusere klimagassutslippene fra jordbruket vesentlig ved omlegging av støtteordningene
-og ved ikke å unnta landbruket fra kvotesystemet
-eller fra klimaavgifter.
-Landbrukspolitikken er preget av en sammensatt og diffus målstruktur og et komplekst virkemiddelsystem som i praksis har vært utformet ut fra
-andre hensyn og prinsipper enn å korrigere markedssvikt med lavest mulige kostnader. Politikken
-innebærer trolig et betydelig tap av økonomisk effektivitet, selv når det tas hensyn til at markedssvikt
-forekommer og at kompenserende tiltak kan være
-relevant. Dette forsterkes av at de samfunnsøkonomiske konsekvensene av landbrukspolitiske hensyn
-på andre politikkområder/sektorer i liten grad er
-erkjent eller tatt tilstrekkelig hensyn til i politiske
-beslutningsprosesser. Det er uheldig at hensynet til
-skjermingen av landbruket og næringsmiddelindustrien (samt resten av matverdikjeden) kan svekke
-mulighetene for markedsadgang for norske sjømatprodukter som er mye viktigere for verdiskapingen i
-Norge. Norges generelt gode økonomi og sterke statsfinanser har trolig medvirket til at det har vært politisk mulig å holde landbruksstøtten på et høyt nivå.
-Kystfisket har tradisjonelt vært en viktig del av
-inntektsgrunnlaget og kulturen langs kysten. Fisk og
-fiskeprodukter utgjør betydelige eksportverdier og er
-viktig for sysselsettingen i mange lokalsamfunn. Til
-tross for at fiskeriene er en næring som høster ressursrente, har foredlingsindustrien og deler av kystflåten svak lønnsomhet. Fiskerinæringen står overfor strukturelle utfordringer som forsterkes og delvis
-også forårsakes av reguleringer som demper produktivitetsvekst og innovasjon. Reguleringene av fiskerinæringen reduserer lønnsomheten og svekker insentivene til nødvendig omstilling. Reguleringer som
-hindrer realisering av ressursrenten bør mykes opp.
-Energi- og klimapolitikk
-Klimaproblemene er globale og kan bare løses hvis
-alle store utslippsland innfører tilstrekkelige virke-
-
-[Side 222]
-
-222
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-midler. Det har ingen betydning for klimaet om
-utslippene stammer fra kullkraftverk i Kina, avskoging i Brasil eller fra biltrafikk i Norge. Det tilsier at
-utslippene bør reduseres i de land og sektorer der det
-koster minst. En slik kostnadseffektiv tilnærming
-oppnås enklest ved at det koster omtrent det samme
-å slippe ut klimagasser overalt i verden. Vi er langt
-derfra i dag. Bare vel 10 pst. av verdens utslipp er
-pålagt en pris gjennom avgift eller kvoteplikt, mens
-en tilsvarende del av de globale utslippene er subsidiert. Globale klimagassutslipp har tiltatt de siste tiår.
-Norge fører en ambisiøs klimapolitikk. Sektorovergripende virkemidler, avgifter og deltakelse i det
-europeiske kvotesystemet, er hovedvirkemidlene i
-norsk klimapolitikk. Over 80 pst. av klimagassutslippene i Norge er underlagt økonomiske virkemidler. Som et tillegg til kvoter og avgifter brukes
-direkte regulering, standarder, avtaler og subsidier
-til utslippsreduserende tiltak. Satsing på forskning
-og utvikling er også viktig. Norge er blant de landene som har høyest karboneffektivitet, dvs. lavest
-utslipp per BNP-enhet.
-Om lag halvparten av norske klimagassutslipp
-(petroleumssektoren og store deler av industrien)
-omfattes av det europeiske kvotesystem. Det er den
-samlede kvotemengden som har betydning for samlede utslipp. Ytterligere tiltak overfor norske bedrifter som deltar i kvotesystemet reduserer norske
-utslipp, men fører til at utslippene i andre land øker
-tilsvarende.
-Gjennomsnittlig pris på utslipp i Norge er om
-lag 220 kroner per tonn CO2-ekvivalenter, men det
-er store variasjoner mellom utslippskildene, fra null
-i landbruket til om lag 470 kroner per tonn CO2ekvivalent i petroleumssektoren. Flere utslippskilder/sektorer er også pålagt andre klimabegrunnede
-virkemidler. For eksempel innebærer avgiftsfritak
-ved kjøp av elbiler, ifølge Statistisk sentralbyrå, en
-gjennomsnittlig kostnad for samfunnet på mer enn
-4 500 kroner per tonn sparte CO2-utslipp.
-
-Samfunnsøkonomisk effektivitet tilsier at det
-ikke bør være for store forskjeller i karbonpris mellom ulike sektorer eller mellom land.
-Klimapolitikken bør være sektorovergripende og
-kostnadseffektiv. Mål om innenlandske utslippsreduksjoner og sektormål kan føre klimapolitikken
-langt bort fra kostnadseffektivitet og bør derfor
-utformes med tilstrekkelig grad av fleksibilitet. Et
-nasjonalt mål bør uansett ikke omfatte kvotepliktig
-sektor.
-Grønn skattekommisjon, som ble satt ned sommeren 2014, skal bl.a. vurdere hvordan en grønn
-skatteomlegging kan bidra til bedre ressursutnyttelse
-og til å oppfylle målene i klimaforliket.
-Det er ofte knyttet positive eksterne effekter til
-utvikling av teknologi. Tilstrekkelig teknologiutvikling med positive eksterne effekter krever offentlige
-bidrag. Samtidig er det klart at om ny utslippsreduserende teknologi skal bli tatt i bruk må utslipp av
-klimagasser prises.
+Utslipp av klimagasser har samme virkning på den globale temperaturen uavhengig av hvor de slippes ut. En samfunnsøkonomisk effektiv klimapolitikk krever derfor at verdien av utslippsreduksjoner er mest mulig lik uansett hvor utslippene skjer. En effektiv klimapolitikk kan defineres som den sammensetningen av tiltak som gir *en bestemt samlet utslippsreduksjon til en lavest mulig samlet kostnad*. Hvor stor del av utslippsreduksjonen som tas i det enkelte land og den enkelte sektor, avhenger av hva kostnaden ved klimatiltak er i ulike land og sektorer. En slik kostnadseffektiv global klimapolitikk fordrer i praksis mulighet for handel med utslippsreduserende tiltak.
 
-13.1 Budsjettmessig næringsstøtte
-Finansdepartementet gjennomfører årlige beregninger av budsjettmessig næringsstøtte. Beregningene omfatter støtteordninger som finansieres
-over statsbudsjettets utgiftsside, dvs. tilskudd, lån
-eller garantier gitt på gunstige vilkår, samt manglende krav til avkastning på statlig aksjekapital. I
-Nasjonalbudsjettet 2015 framgår det at den budsjettmessige næringsstøtten i 2013 i alt utgjorde
-22,3 mrd. kroner, hvorav 18 mrd. kroner var
-næringsrettet, jf. tabell 13.2. Over de siste syv
-årene har det vært en viss vekst i realverdien av
-støtten etter at den budsjettmessige støtten viste
-nedgang i flere år. Siden 2005 er den statlige budsjettmessige næringsstøtten økt med om lag
-1,3 mrd. kroner i realverdi. I 2013 var næringsstøttens andel av BNP 0,74 pst.
+Ny teknologi er sentral for å møte den globale klimautfordringen. Pris på utslipp er avgjørende både for utvikling av ny teknologi og for at denne skal bli tatt i bruk. Verdenssamfunnets nytte av ny teknologi er imidlertid normalt større enn den gevinsten som tilfaller de som utvikler teknologien. For å korrigere for denne positive eksternaliteten vil det, i tillegg til prising av utslipp, være behov for særlig støtte til utvikling av klimateknologi.
 
-Tabell 13.1 Samlet oversikt over statlig, budsjettmessig støtte, skatteutgifter og -sanksjoner rettet mot
-næringslivet og annen næringsstøtte i 2013 fordelt på næringer. Mrd. 2013-kroner
-Budsjettmessig
-støtte
+Kyotoavtalen er den eneste internasjonale klimaavtalen som har juridisk bindende, tallfestede forpliktelser om utslippsreduksjoner. I den andre forpliktelsesperioden (2013 – 2020) er det kun EU, Sveits, Australia, Norge og noen få andre land som har påtatt seg forpliktelser. Avtalen dekker om lag 10 pst. av globale utslipp. For å innfri forpliktelsen kan partene gjennomføre tiltak i andre land. Norges forpliktelse i den inneværende Kyotoperioden (2013 – 2020) innebærer at de gjennomsnittlige årlige utslippene av klimagasser skal begrenses til 84 pst. av egne utslipp i 1990. I regi av FN pågår internasjonale forhandlinger med sikte på å oppnå en internasjonal klimaavtale i desember 2015. Målet er at avtalen skal omfatte alle land og sektorer og gjelde fra 2020. Det er usikkert hvor omfattende en ny avtale blir.
 
-Skatteutgifter
-og -sanksjoner
+1.  **EUs kvotesystems betydning for Norge**
 
-Annen
-næringsstøtte
+Norge deltar i EUs kvotesystem som omfatter utslipp i industri, kraftforsyning og luftfart. Utslipp i en periode fastlegges på forhånd, men det er adgang til å spare kvoter til framtidige perioder. Adgangen til å spare kvoter gjør at terminmarkedet for kvoter binder sammen forventede priser i ulike avtaleperioder slik at prisen forventes å stige om lag i takt med aktørenes avkastningskrav.
 
-Sum
+Prisene på utslippskvoter har det siste året ligget rundt 50 kroner per tonn mot 150 – 200 kroner i 2008, jf. figur 13.14. Fallet i kvoteprisen må ses i sammenheng med at finanskrisen bidro til svakere økonomisk vekst og energietterspørsel. Betydelig utbygging av sterkt subsidiert fornybar energi, særlig i Tyskland og Storbritannia, har også bidratt til kvoteoverskuddet. Lavere kvotepris har også gjort det mer attraktivt å kjøpe kvoter for å spare dem til framtidige perioder. Uten mulighet for slik sparing ville fallet i kvoteprisen vært enda større.
 
-Landbruk
+**\[:figur:figX-X.jpg\]**
 
-14,8
+1.  EUs kvotepris. Kroner per tonn CO<sub>2</sub>
 
-1,3
+Macrobond.
 
-7,6
+1.  **Norsk klimapolitikk**
 
-23,7
+Norge legger i klimapolitikken hovedvekten på bruk av generelle økonomiske virkemidler som kvoteplikt og avgifter for å sikre kostnadseffektivitet. Norge innførte en CO<sub>2</sub>-avgift allerede i 1991. I dag er over 80 pst. av norske klimagassutslipp priset i form av avgifter og/eller kvoteplikt. De viktigste sektorene som ikke står overfor avgift/kvoteplikt, er landbruk og avfallsdeponi. I tillegg brukes andre virkemidler som direkte regulering, standarder, avtaler og subsidier av utslippsreduserende tiltak. For eksempel setter EUs direktiver en rekke krav til produkter som bidrar til å redusere energibruk. Dette gjelder alt fra nye biler til elektriske apparater. Andre eksempler er forbud mot fakling på sokkelen, mot deponering av visse typer avfall og mot bruk av oljefyr etter 2020. Disse tiltakene bidrar til redusert energibruk og i noen tilfeller til reduserte utslipp. Implisitt kan det ligge høye utslippspriser i slike krav. Satsing på forskning og utvikling er også viktig. Det er anslått at gjennomførte tiltak har bidratt til å redusere utslippene i 2010 med 13 – 15 mill. tonn CO<sub>2</sub>-ekvivalenter sammenlignet med et forløp uten disse tiltakene. I 2020 er effekten anslått til 17 – 20 mill. tonn CO<sub>2</sub>-ekvivalener, jf. figur 13.15.
 
-Fiske og havbruk
+**\[:figur:figX-X.jpg\]**
 
-0,1
+1.  Utslipp av klimagasser i Norge. Mill. tonn CO<sub>2</sub>-ekvivalenter
 
-0,6
+Norges 6. kommunikasjon til FNs klimapanel.
 
-0,7
+1.  **Klimaforlikene i Stortinget**
 
-Sjøfart og skipsbygging
+I klimaforliket fra 2008 ble det beskrevet hva som kunne være realistisk av utslippsreduksjoner i Norge fram til 2020. Basert på Statens forurensningstilsyns (nå Klima- og forurensningsdirektoratet) tiltaksanalyse, de sektorvise klimahandlingsplanene, samt eksisterende virkemiddelbruk, ble det anslått som realistisk å ha et mål om å redusere utslippene i Norge med 15 – 17 mill. tonn CO<sub>2</sub>-ekvivalenter i forhold til referansebanen slik den er presentert i Nasjonalbudsjettet for 2007, når skog er inkludert. Dette innebærer i tilfelle at om lag halvparten og opp mot to tredjedeler av Norges totale utslippsreduksjoner tas nasjonalt.
 
-1,8
+Siden klimaforliket 2008 har anslag for norske utslipp i 2020 blitt lite redusert til tross for at de fleste tiltakene i forliket fra 2008 er gjennomført. Flere sentrale forhold har utviklet seg annerledes enn lagt til grunn: Lavere priser på utslippsreduksjoner internasjonalt kombinert med vesentlig oppjusterte kostnader ved tiltak i Norge. Finanskrisen og det påfølgende tilbakeslaget i internasjonale økonomi har bidratt til at kvoteprisen i EU er betydelig lavere enn i 2008. Prisen på kvoter fra utviklingsland har nærmet seg null. Samtidig har det vist seg at kostnadene ved klimatiltak i Norge blir vesentlig høyere enn det som ble lagt til grunn for Klimaforliket. Videre har Norge hatt sterkere økonomisk vekst og høyere befolkningsvekst enn man så for seg i 2008. Anslaget på befolkningen i 2020 er oppjustert med 500 000 personer og BNP i fastlandsøkonomien ble i Nasjonalbudsjettet 2011 anslått 10 pst. høyere i 2020 enn i Nasjonalbudsjettet 2007. Utslippene fra petroleumsproduksjon er også blitt høyere enn tidligere antatt. Dessuten har man fått mindre effekt av klimavennlig teknologi enn forutsatt, bl.a. fordi utslippsanslagene var basert på fullskala rensing på Mongstad.
 
-2,8
+Disse utviklingstrekkene var kjent da klimaforliket 2012 ble inngått og var også en viktig grunn til følgende formulering i forliket: «Flertallet har merket seg at regjeringen i stortingsmeldingen fastslår at mindre framgang enn forventet i utvikling av klimavennlig teknologi, høyere kostnader ved klimatiltak innenlands, høyere innvandring og sterkere økonomisk vekst og større utslipp fra oljesektoren vil ha betydning for når klimamålene blir nådd, men at disse forholdene ikke endrer ambisjonen om å redusere de nasjonale utslippene.»
 
-4,6
+Norge oppfyller sine internasjonale forpliktelser iht. Kyotoavtalen ved en kombinasjon av innenlandske tiltak og kjøp av FN-godkjente klimakvoter i utviklingsland. I tillegg til dette har Norge i perioden 2008 – 2014 bevilget i alt 14,6 mrd. kroner til klima- og skogsatsingen. Gjennom klimaforliket har partene forpliktet seg til å videreføre klima- og skogsatsingen på minst dagens bevilgningsnivå på om lag 3 mrd. kroner årlig til 2020. Norges internasjonale forpliktelser er ikke knyttet til om reduksjonene skjer innenlands eller i andre land.
 
-Industri og tjenester
+I internasjonal sammenheng har Norge en utstrakt bruk av økonomiske virkemidler i klimapolitikken, og de ligger på et høyt nivå. Prisen på utslipp av klimagasser, jf. figur 13.16, varierer imidlertid mye mellom sektorer, fra null i landbruket til om lag 470 kroner per tonn CO<sub>2</sub>-ekvivalent i petroleumssektoren.
 
-1,3
+**\[:figur:figX-X.jpg\]**
 
-21,9
+1.  Pris på utslipp av klimagasser i Norge
 
-Horisontale ordninger
+Statistisk sentralbyrå, Miljødirektoratet og Finansdepartementet.
 
-4,3
+Petroleumsproduksjon og innenlands transport er de to sektorene som står overfor de høyeste karbonprisene i Norge. CO<sub>2</sub>-avgiften på bensin svarer til om lag 400 kroner per tonn CO<sub>2</sub>, mens den tilsvarende avgiften for diesel er noe lavere. I tillegg er bensin og diesel pålagt høye veibruksavgifter. Samlet avgift på bensin og diesel kommer dermed opp i om lag 2 500 kroner per tonn CO<sub>2</sub>. Veibruksavgifter skal imidlertid også ivareta andre eksterne effekter enn utslipp av CO<sub>2</sub>, bl.a. veislitasje, ulykker, støv, støy og trengselskostnader.
 
-10,7
+Petroleumsproduksjon, som står for om lag 27 pst. av norske utslipp, er i tillegg til å være pålagt kvoteplikt i EUs kvotemarked, også pålagt en høy ekstraavgift på sine utslipp. Det betyr at sektoren står overfor en utslippspris på om lag 470 kroner per tonn CO<sub>2</sub>. Dette er om lag ti ganger høyere enn kvoteprisen i EU. Denne dobbeltreguleringen medfører et samfunnsøkonomisk tap. For hvert tonn CO<sub>2</sub> petroleumssektoren reduserer sine utslipp med ville det alternativt vært mulig med en tilsvarende utslippsreduksjon i en annen kvotepliktig bedrift for om lag en tidel av kostnaden. Konsekvensen er at man betaler en høy kostnad for å flytte utslipp fra Norge til EU.
 
-Kilde: Nasjonalbudsjettet 2015.
+Gjennomsnittspris på utslipp i Norge er om lag 220 kroner per tonn CO<sub>2</sub>-ekvivalent. Dette er om lag på linje med en global pris som IEA anslår er i tråd med togradersmålet. I denne beregningen av gjennomsnittlig karbonpris er det ikke tatt hensyn til at det på noen områder er innført tilleggsvirkemidler som gir en særlig høy implisitt pris på utslipp i Norge. Dette gjelder bl.a. svært høy karbonpris knyttet til elbilpolitikken og elektrifisering av feltene på Utsirahøyden. Nedenfor gis en kort omtale av noen av disse tiltakene.
 
-0,7
+Avgiftsfritak ved kjøp av elbiler vil, ifølge beregninger utført av Statistisk sentralbyrå, medføre en gjennomsnittlig kostnad for samfunnet 4 500 – 4 800 kroner per tonn sparte CO<sub>2</sub>-utslipp. I tillegg til fritak for kjøpsavgifter og mva. er elbiler gitt en lang rekke andre fordeler. Det gjelder fritak for veibruksavgift på drivstoff, gratis passering gjennom veibommer, gratis fergetransport innenlands og gratis parkering på offentlige parkeringsplasser, gratis ladestrøm ved mange offentlige parkeringsplasser og rett til å kjøre i kollektivfelt. I en analyse hvor en også tar hensyn til verdien av alle disse insentivene har Econ anslått kostnaden til hele 25 000 – 30 000 kroner per tonn redusert utslipp. Andre har pekt på typeeksempler med enda høyere kostnader. Nybilsalget i Norge utgjør om lag 0,2 pst. av nybilsalget globalt. Slik sett er det norske markedet ikke stort nok til å drive teknologiutviklingen av personbiler, herunder elbiler, i særlig grad. Teknologiutviklingen internasjonalt vil i hovedsak være basert på at teknologien skal kunne bli konkurransedyktig på verdensmarkedet i framtiden, uten en slik omfattende indirekte subsidiering som det gis i Norge.
 
-23,9
-15,0
+Stortinget har nylig vedtatt å stille krav til elektrifisering av alle petroleumsfeltene på Utsirahøyden. Det betyr at planlagte gasskraftverk på Johan Sverdrup, Ivar Aasen, Edvard Grieg og Gina Krog vil måtte erstattes av kraft tilført i kabler fra land. Petroleumsproduksjonen for det største feltet, Sverdrup, er antatt å starte rundt 2019, mens produksjonen for de øvrige feltene ventes igangsatt 3 – 5 år senere. Ifølge Statoil vil tiltaket samlet redusere utslippene fra området med mellom 16,4 og 24,4 mill. tonn CO<sub>2</sub> over levetiden, avhengig av kraftbruken. Tiltakskostnaden er av Statoil anslått til 1 300 – 2 300 kroner per tonn CO<sub>2</sub>. Ekstrakostnader knyttet til denne elektrifiseringen vil innebære reduserte petroleumsinntekter i framtiden og dermed reduserte framtidige innskudd i Statens pensjonsfond.
 
-[Side 223]
+Det gis støtte til en rekke tiltak i Norge for utvikling og installering av ny, energibesparende teknologi ofte begrunnet med miljøhensyn. Mange av disse bidragene kommer fra bruk av avkastningen fra Fondet for klima, fornybar energi og energiomlegging. De siste årene er det bevilget betydelige tilskudd til fondet, og med budsjettet for 2015 er fondet kommet opp i 53,5 mrd. kroner. Fordi en stor del av disse tiltakene blir gjennomført i kvotepliktig sektor er klimaeffekten liten eller fraværende.
 
-223
+Krav til isolasjon av nye bygg innebærer også en relativt høy implisitt karbonpris. Det samme gjelder forbud mot bruk av oljefyr etter 2020. Disse tiltakene er nærmere omtalt i kapittel 11 om regulering av byggevirksomheten.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+Norge har gjennom flere år satset betydelige ressurser på utvikling av teknologi for fangst og lagring av CO<sub>2</sub>. Det kan være gode grunner til å støtte forskning og utvikling på dette feltet, men krav om at tiltakene skal gjøres i Norge har bidratt til svært høye kostnader.
 
-Kapittel 13
+*Nærmere om støtten til fornybar energi*
 
-Tabell 13.2 Statlig budsjettmessig næringsstøtte etter formål i 2013. Nettokostnader. Mrd. 2013-kroner1
-Formål
+Støtten til miljø- og energitiltak har økt betydelig siden 2007, jf. tabell 13.1. Hoveddelen er støtte til energiomlegging og utvikling av energi- og klimateknologi gjennom Enova. Støtten gjennom pliktige elsertifikater står imidlertid for en stor del av subsidieringen av miljø- og energiformål. Denne støtten inngår ikke i den årlige behandlingen av statsbudsjettet og dermed heller ikke i oversikten i tabell 13.1.
 
-2003
+Formålet med pliktige elsertifikater er å bidra til økt fornybar elektrisitetsproduksjon i Sverige og Norge tilsvarende 26,4 TWh innen 2020. Norge og Sverige har forpliktet seg til å finansiere halvparten av utbyggingsmålet hver. Elsertifikatene er det viktigste norske tiltaket for å oppfylle fornybarmålet på 67,5 pst. i EUs fornybardirektiv.
 
-2008
+Forbrukere av elektrisk kraft er pliktige til å kjøpe elsertifikater tilsvarende en lovbestemt andel av elforbruket. Denne andelen var på 3 pst. i 2012 og vil etter gjeldende elsertifikatlov øke gradvis til 18,3 pst. i 2020, før andelen reduseres mot 2035, og ordningen avsluttes i 2036. Regjeringen har nylig hatt på høring et forslag om å heve andelene for å kunne inkludere flere kraftverk i den såkalte overgangsordningen. Som følge av den myndighetspålagte sertifikatplikten oppstår det en etterspørsel etter elsertifikater. Utbyggere av ny fornybar kraft får utstedt elsertifikater ut fra sitt produksjonsvolum, og får en tilleggsinntekt ved salg av disse til elforbrukerne. Elsertifikatordningen kan sammenlignes med en forbruksavgift på elektrisitet og en driftssubsidie til ny fornybar elektrisitetsproduksjon. Denne næringsstøtten finansieres imidlertid ikke over statsbudsjettet, men overføres direkte fra forbrukere av elektrisitet til produsentene.
 
-2012
+Elsertifikatmarkedet likestiller fornybarprosjekter basert på vann-, vind-, bio-, sol- og bølgekraft. Dessuten likestilles investeringer i anlegg i Sverige og Norge slik at prosjektene med lavest støttebehov kan bygges ut. Utbyggingsmålet på 26,4 TWh påvirkes med andre ord ikke av om utbyggingen skjer i Sverige eller i Norge. Prisen på elsertifikater dannes på bakgrunn av tilbud og etterspørsel etter sertifikater i markedet. Svensk Kraftmäklings notering av spotpriser ga en gjennomsnittlig pris på om lag 17,8 øre per kWh i 2013. Dersom denne prisen legges til grunn, kan samlet støtte fra norske forbrukere til produsenter av fornybar elektrisitet i Norge og Sverige i 2013 anslås til om lag 700 mill. kroner. For 2014 ble samlet støtte i Nasjonalbudsjettet for 2015 anslått til i størrelsesorden 910 mill. kroner. Denne økningen skyldes den gradvise opptrappingen av elsertifikatforpliktelsen fram mot 2020. Kostnaden for samfunnet i hele perioden ble anslått til i størrelsesorden 25 – 30 mrd. kroner i nåverdi.[^115] I tillegg kommer kostnader ved landskapsinngrep, tap av naturmangfold, endrede rammer for friluftsliv og andre lokale miljøulemper.
 
-2013
+Fellestrekket ved de fornybare energikildene er at elproduksjonen ikke gir økte utslipp av klimagasser. Elsertifikater er imidlertid ikke et kostnadseffektivt virkemiddel for å redusere klimagassutslippene. Det viktigste og mest effektive virkemiddelet for å redusere utslipp av klimagasser er prising av utslipp, gjennom EUs kvotesystem og CO<sub>2</sub>-avgift. Tilleggsvirkemidler som elsertifikatordningen vil bare øke kostnadene ved å nå det samme målet.
 
-Anslag 2014
+Økt produksjon av elektrisitet fra fornybare kilder som følge av elsertifikatmarkedet, kan erstatte produksjon av elektrisitet fra fossile kilder i Norge eller i utlandet. Det samlede kvotetaket for utslipp av CO<sub>2</sub> er imidlertid gitt i denne perioden. Økt eksport av fornybar elektrisitet fra Norge vil dermed bare føre til at CO<sub>2</sub>-kvotene som eventuelt blir frigjort benyttes i andre sektorer i stedet. Økt eksport av elektrisitet basert på fornybare kilder i Norge vil dermed ikke redusere samlede utslipp innenfor kvotesystemet i Europa.
 
-Horisontal støtte
+I den offentlige debatten har det blitt hevdet at kvoteoverskuddet i EUs kvotesystem (EU-ETS) innebærer at reduserte utslipp i kvotepliktig sektor i Norge ikke vil motsvares av økte utslipp andre steder i kvotesystemet. Overskuddet av kvoter i EU-ETS er stort, bl.a. som følge av betydelig utbygging av subsidiert fornybar energi, særlig i Tyskland og Storbritannia. Med et kvoteoverskudd vil reduserte utslipp i deler av kvotesystemet i for eksempel inneværende år, redusere de samlede utslippene i kvotesystemet i inneværende år. Bedriftene kan imidlertid overføre kvoter til bruk i senere perioder. Siden kvoter i 2014 omsettes for om lag 5 euro, innebærer det at deltakerne i kvotesystemet forventer at kvotetaket vil være bindende over tid – hvis ikke ville kvotene vært verdiløse. Med et kvotetak som er bindende over tid, vil lavere utslipp ved en kvotepliktig installasjon redusere de samlede utslippene på kort sikt, men øke de samlede utslippene tilsvarende senere. Siden problemet er samlet akkumulasjon av klimagasser i atmosfæren, vil fordeling av klimagassutslippene mellom enkeltår være uten betydning.
 
-3,4
+Dersom det vurderes som politisk ønskelig å støtte fornybar energi, finnes det andre mer kostnadseffektive virkemidler enn elsertifikatordningen. Støtteordningen gjennom Enova, som bl.a. støtter investeringer i ny teknologi og utvikling av nye energimarkeder, er et eksempel på dette. Ved investeringsstøtte kan man i prinsippet målrette og differensiere støtten til prosjektene som trenger støtte for å bygges ut. Elsertifikatsystemet gir derimot i første rekke støtte til moden fornybar elproduksjon som vann-, vind-, og biokraft som kan være lønnsom uten offentlig støtte.
 
-3,7
+Et høyt utbyggingsmål i elsertifikatordningen overstyrer signalene markedet ville ha gitt om behovet for ny utbygging gjennom kraftprisene. Dette fører til høyere elproduksjon enn det reelt sett er betalingsvilje for. Videre er kraftkrevende industri fritatt fra elsertifikatplikt og står dermed overfor langt lavere elkostnad enn øvrige forbrukere. Samlet kan dette føre til ineffektiv ressursbruk både gjennom for høy kraftproduksjon og ved vridninger i elforbruket mellom næringer.
 
-5,2
+Den sterke veksten i kraftproduksjon fører til en vesentlig reduksjon i kraftprisen og svekker insentivene til energisparing, slik at kraftforbruket øker. Elsertifikatene er dermed i konflikt med andre tiltak for økt energieffektivitet, bl.a. Enovas støtte til energiomlegging og energieffektivisering. Samtidig fører reduksjonen i kraftprisen til reduserte inntekter for gammel fornybar elproduksjon, selv om den har de samme positive klimaeffektene som ny fornybar elproduksjon. Økt utbygging av fornybare energikilder vil også føre til økte lokale miljøulemper.
 
-4,3
+1.  **Hensiktsmessig klimapolitikk for et lite land som Norge**
 
-5,0
+Uansett hvilken klimapolitikk som føres internasjonalt, er det ikke forenlig med samfunnsøkonomisk effektivt å ha store forskjeller i karbonpris mellom ulike sektorer i Norge eller mellom Norge og utlandet. Det vil for eksempel kunne oppnås betydelige effektivitetsgevinster ved å få til en mer enhetlig karbonpris på utslipp innenlands. I sektorer med stor fare for karbonlekkasje[^116] kan effektivitetshensyn tilsi at karbonprisen settes noe lavere enn gjennomsnittet innenlands.
 
-FoU
+Siden gjennomsnittsprisen på utslipp av klimagasser i Norge er på høyde med en pris som anslås å være i tråd med togradersmålet, gir det liten mening ytterligere å øke prisnivået i Norge. Norge vil kunne bidra med tiltak i andre land som har betydelig lavere kostnad enn gjennomsnittlig karbonpris innenlands.
 
-0,7
+Gjennom FN forhandler verdenssamfunnet med sikte på å komme fram til en bindende internasjonal klimaavtale som skal gjelde fra 2020. Landene, herunder Norge, skal i løpet av 1. kvartal 2015 levere indikative bidrag til FN. Avtalen skal undertegnes i slutten av 2015.
 
-1,2
+En hensiktsmessig klimapolitikk for Norge bør ta hensyn til følgende:
 
-1,2
+1.  Klimapolitikken bør være sektorovergripende og kostnadseffektiv.
 
-1,3
+<!-- -->
 
-1,3
+1.  Mål om innenlandske utslippsreduksjoner og sektormål kan føre klimapolitikken langt bort fra kostnadseffektivitet og bør derfor utformes med tilstrekkelig grad av fleksibilitet. Et nasjonalt mål må uansett ikke omfatte kvotepliktig sektor.
 
-Regional
+2.  Teknologiutvikling må støttes. Hvis verden på sikt skal kunne redusere utslippene av klimagasser slik at togradersmålet kan nås, kreves omfattende teknologiske nyvinninger som blir tatt i bruk i alle de store utslippslandene. Det er ofte knyttet positive eksterne effekter til utvikling av teknologi. Tilstrekkelig teknologiutvikling med positive eksterne effekter krever offentlige bidrag. Samtidig er det klart at for at ny utslippsreduserende teknologi skal bli tatt i bruk må utslipp av klimagasser prises.
 
-1,5
+    1.  **Reguleringer av fiskerinæringen**
 
-1,5
+Tradisjonelt fiske, dvs. fiske og fangst av ville bestander, samt mottak og foredling, har historisk vært en viktig del av inntektsgrunnlaget og kulturen langs kysten. Fisk og fiskeprodukter utgjør fortsatt betydelige eksportverdier, selv om oppdrettsnæringen etter hvert har blitt viktigere for verdiskapingen enn tradisjonelt fiske. I 2014 ble det eksportert sjømatprodukter for om lag 69 mrd. kroner, herav 23 mrd. kroner fra villfanget fisk og 46 mrd. kroner fra oppdrettsnæringen. Oppdrettsnæringen vurderes ikke nærmere her. Oppdrett er i større grad enn fiskerinæringen regulert ut fra miljøhensyn, og det er uklart om de offentlige reguleringene av oppdrettsnæringen medfører et betydelig effektivitetstap.
 
-1,4
+Tradisjonelt fiske er viktig for sysselsettingen i mange lokalsamfunn. Ved utgangen av 2013 var det i Fiskeridirektoratets manntallregister 11 600 fiskere (heltid og deltid) og 6 100 fiskefartøy. Fiskeindustrien sysselsatte i 2012 rundt 10 000 personer, inkludert foredling av oppdrettsfisk (NOU 2012: 2). Antall årsverk i hvitfiskindustrien var på samme tid ca. 3 300 (Meld. St. 22 (2012 – 2013). Til tross for at fiskeri er en næring som høster ressursrente, har foredlingsindustrien og deler av kystflåten svak lønnsomhet. Fiskerinæringen står overfor strukturelle utfordringer som forsterkes og delvis også forårsakes av reguleringer som demper produktivitetsvekst og innovasjon. En hovedutfordring er avveiingen mellom distriktspolitiske hensyn og hensynet til en effektiv organisering av fisket.
 
-1,4
+1.  **Ressursrenten**
 
-1,2
+Fiskeressursene utgjør store verdier og gir opphav til *ressursrente*, dvs. avkastning på arbeid og kapital utover hva som er normalt i andre næringer, basert på utnyttelse av en begrenset naturressurs. For petroleumsvirksomheten og kraftsektoren er det utviklet særskilte skatteregler for å trekke inn deler av ressursrenten til fordel for fellesskapet. I fiskerinæringen er det ingen slike mekanismer, og bare en begrenset del av den potensielle ressursrenten realiseres i form av økonomisk overskudd.
 
-SMB
+Behovet for å kvoteregulere fisket for å sikre biologisk og økonomisk bærekraftige bestander, er lite omstridt. Ved fordeling av totalkvotene mellom fartøygrupper og internt i gruppene, har det imidlertid vært lagt stor vekt på distriktspolitiske hensyn på bekostning av hensynet til effektiv fangst. Ressursrenten har derfor i liten grad blitt realisert. De direkte subsidiene til fiskerinæringen som på begynnelsen av 1990-tallet var på over 1 mrd. kroner i datidens pengeverdi har i hovedsak blitt avviklet, men fremdeles subsidieres sektoren i form av gunstige skatteregler knyttet til fiskerfradraget.
 
-0,4
+Uavhengig av fordelingen av ressursrenten mellom næringsaktørene og staten, utgjør avviket mellom den faktiske og den potensielle ressursrenten et samfunnsøkonomisk effektivitetstap. Dette betyr at arbeidskraft og kapital ikke nyttes til det beste for samfunnet som helhet, noe som svekker produktivitetsevnen i økonomien. Eller sagt på en annen måte; fiskekvotene kunne vært tatt opp med en vesentlig mindre ressursinnsats. Det illustrerer motsetningene mellom hensynet til å maksimere ressursrenten og andre politiske hensyn, spesielt distriktshensyn. I norsk fiskeripolitikk har det vært lagt vekt på å opprettholde en differensiert fiskeflåte med mange små fartøy og en stabil geografisk fordeling av aktiviteten. Reguleringer for å ivareta distriktspolitiske hensyn har bidratt til overkapasitet, svekket omstillingsevne og lav lønnsomhet i deler av flåten. Denne måten å disponere ressursrenten på kan likestilles med næringsstøtte. Støtten er imidlertid ikke synlig over statsbudsjettet og den er derfor mer skjermet fra politisk debatt og prioritering enn subsidier som må konkurrere mot andre formål. Like fullt utgjør det urealiserte effektiviseringspotensialet en kostnad som fellesskapet bærer.
 
-0,4
+Det er gjort få studier av forholdet mellom den faktiske ressursrenten i dagens fiskerier og den potensielle ressursrenten dersom fisket var organisert på en mest mulig effekt måte. En mest mulig effektiv organisering fisket ville i så fall være å auksjonere ut fiskekvoter uten noen som helst restriksjoner på type båt, krav til hvor fangsten skal leveres eller krav til hvor fiskeren skal være bosatt. Det innebærer m.a.o. at fartøysreguleringer, leveringsplikt mv. endres eller fjernes. Det er i seg selv et problem at kostnadene ved fiskerireguleringene i liten grad er kjent. I Perspektivmeldingen fra 2013 er det anslått at fiske og fangst genererte en ressursrente som var svakt negativ i 2010, og at inntektene fra ressursrenten har vært negative siden 1970-tallet. Steinshamn (2005) har beregnet at fiskeriene i 2002 hadde et potensial for å generere en ressursrente på 7 mrd. kroner, ved å fjerne overkapasiteten og fornye hele flåten slik at bare de mest effektive fartøyene ble anvendt. Den realiserte ressursrenten på det tidspunktet var beregnet til å ligge nær 0, men med store variasjoner mellom fartøygrupper. Resultatene tyder på at det gjennom endringer i de institusjonelle rammebetingelsene kan realiseres en betydelig ressursrente fra de norske fiskeriene, også med en fortsatt differensiert flåte.
 
-0,5
+1.  **Reguleringene av næringen**
 
-0,5
+Det har skjedd en betydelig strukturering av fiskerinæringen de siste 10 årene, med overgang til mer effektiv fangst, jf. figur 13.17. Flere lovbestemmelser og ordninger tilpasset det tradisjonelle fangstregimet er imidlertid opprettholdt, og mange holder fast ved tradisjonelle tilpasninger. Dagens rammevilkår for fiskerisektoren er i stor grad utformet som et kompromiss mellom distriktshensyn og lønnsomhetshensyn. Reguleringene omfatter fangstteknologi, fartøystørrelse og geografisk fordeling av fiskeressursene for de ulike fiskeslagene. Distriktshensynet har spesielt påvirket reguleringen av hvitfisksektoren (torsk, hyse, sei), hvor opprettholdelsen av kystflåten har vært et viktig politisk mål. Konflikten er ikke like sterk i pelagisk sektor (sild, makrell, lodde), der det lenge har blitt brukt mer kapitalintensive og fangsteffektive metoder. For industri og eksport er det i rammevilkårene lagt stor vekt på ordinære lønnsomhets- og konkurransebetingelser, men disse påvirkes indirekte gjennom måten råvareleveransene reguleres på.
 
-0,4
+**\[:figur:figX-X.jpg\]**
 
-Miljø og energi
+1.  Utvikling i total fangst, fangst per fisker og antall fiskere. 1945 – 2010
 
-0,4
+Meld. St. 22 (2012 – 2013).
 
-0,5
+Fiskeflåten er pålagt ulike begrensninger og føringer gjennom kvotereguleringer og deltakerbegrensninger. Det er lovfestet at fiskeflåten skal eies og drives av aktive fiskere. Deltakerloven skal sørge for at en desentralisert kystflåte forblir under kontroll av selveiende fiskere bosatt i kyst-Norge. Det kan gis dispensasjon fra noen av kravene i deltakerloven, dersom det anses som nødvendig for å ivareta en geografisk fordeling av tillatelser og for å opprettholde en spredt bosetting. De industrieide torsketrålerne drives med utgangspunkt i slike dispensasjoner, ved at filetindustrien i sin tid fikk anledning til å anskaffe trålere. Foruten eierskaps- og deltakelsesbegrensninger, er det innført redskapsbegrensninger og nasjonalitetskrav.
 
-1,8
+Kvotereguleringer reguleres av havressursloven. Den har som hovedformål å hindre over- eller feilbeskatning av fiskeriressursene, men har også som målsetning å bidra til sysselsetting og bosetting i kystsamfunn. Loven regulerer fangstkvoter av ulike slag.
 
-1,0
+Fiskesalgslagsloven skal sørge for at fiskeriene har stabile og gode inntekter, og påbyr at omsetningen skjer gjennom godkjente salgslag. Gjennom minsteprissystemet gir loven salgslagene rett til ensidig å fastsette minstepriser på råstoffet de selv selger. Fiskernes salgslag har med andre ord monopol på omsetningen av fisk. Dette medfører en rigid prissetting som skyver all prisrisiko ensidig over på fiskekjøperne, og gir fiskerne incentiver til å fastsette kunstig høye priser. Ordningen har medført at næringen ikke har tatt tilstrekkelig hensyn til endringer i verdensmarkedsprisene. Dette var særlig tydelig vintersesongen 2008/2009, da verdensmarkedsprisene på torsk falt med ca. 30 pst.(Bendiksen, 2009) uten en tilsvarende regulering av den norske prisen. Det ble da innført statlige garantier for å opprettholde omsetningen. Systemet vanskeliggjør også bruk av prisdifferensiering som incentiv for å levere råstoff av god kvalitet.
 
-1,7
+Deltakerloven og fiskesalgslagsloven har fra fiskernes side vært betraktet som bærebjelker i fiskeripolitikken. Lovene har lagt grunnlaget for at den totale fiskekvoten fordeles på mange små fartøy langs kysten. Fiskeridirektoratets lønnsomhetsundersøkelser viser at lønnsomheten i den minste fartøygruppen under 11 meter er svak, spesielt i torskesektoren. Det er også den fartøygruppen med flest båter, og der det er mest variasjon i lønnsomheten, noe som tyder på at mange av aktørene innenfor denne gruppen ikke driver økonomisk optimalt (Meld. St. 22 (2012 – 2013)). Tabell 13.7 viser driftsresultat og ordinært resultat før skatt fordelt mellom ulike fiskerier og fartøystørrelser.
 
-Næringsrettet støtte
+1.  Driftsresultat og ordinært resultat før skatt fordelt etter fiskeri og størrelse. Gjennomsnitt per fartøy
 
-20,2
+|                                 |                             |                             |                            |                                      |        |        |        |       |
+|---------------------------------|-----------------------------|-----------------------------|----------------------------|--------------------------------------|--------|--------|--------|-------|
+|                                 | Driftsinntekter 1000 kroner | Driftskostnader 1000 kroner | Driftsresultat 1000 kroner | Ord. resultat før skatt 1000. kroner |        |        |        |       |
+|                                 |                             |                             |                            |                                      |        |        |        |       |
+|                                 | 2011                        | 2012                        | 2011                       | 2012                                 | 2011   | 2012   | 2011   | 2012  |
+|                                 |                             |                             |                            |                                      |        |        |        |       |
+| Totale fiskerier                | 9 762                       | 8 283                       | 7 640                      | 7 108                                | 2 122  | 1 174  | 1 489  | 686   |
+|  Kystfiskefartøy                | 3 608                       | 3 660                       | 3 165                      | 3 285                                | 443    | 375    | 167    | 131   |
+|  Havfiskefartøy                 | 54 337                      | 48 320                      | 40 051                     | 40 218                               | 14 286 | 8 101  | 11 069 | 5 489 |
+| Bunnfiskerier<sup>1</sup>       | 6 084                       | 5 459                       | 5 286                      | 5 001                                | 799    | 458    | 410    | 160   |
+|  Kystfiskefartøy                | 2 575                       | 2 582                       | 2 389                      | 2 405                                | 186    | 176    | 30     | 25    |
+|  Havfiskefartøy                 | 57 464                      | 55 822                      | 47 697                     | 50 428                               | 9 766  | 5 394  | 5 970  | 2 530 |
+| Pelagiske fiskerier<sup>2</sup> | 24 472                      | 19 852                      | 17 058                     | 15 743                               | 7 414  | 4 109  | 5 808  | 2 839 |
+|  Kystfiskefartøy                | 9 565                       | 9 683                       | 7 644                      | 8 201                                | 1 920  | 1 482  | 956    | 725   |
+|  Havfiskefartøy                 | 52 057                      | 42 893                      | 34 477                     | 32 832                               | 17 580 | 10 060 | 14 787 | 7 630 |
+| Fartøy i størrelsen:            |                             |                             |                            |                                      |        |        |        |       |
+|  Under 11 m største lengde      | 1 095                       | 1 049                       | 1 006                      | 994                                  | 89     | 55     | 66     | 22    |
+|  11 – 27,9 m største lengde     | 4 732                       | 4 284                       | 4 212                      | 3 815                                | 520    | 469    | 203    | 223   |
+|  28 m største lengde og over    | 45 075                      | 39 235                      | 33 639                     | 33 045                               | 11 437 | 6 190  | 8 415  | 3 776 |
+|                                 |                             |                             |                            |                                      |        |        |        |       |
 
-18,3
+<sup>1</sup> Fiske etter hvitfisk (torsk, hyse, sei mv.), reke, krabbe, hummer mv.
 
-18,1
+<sup>2</sup> Fiske etter makrell, sild, kolmule, lodde mv.
 
-18,0
+Fiskeridirektoratets lønnsomhetsundersøkelse 2012.
 
-18,0
+I tillegg til at reguleringene opprettholder en geografisk spredning av fiskeflåten, er det lagt til rette for en desentralisert mottaksstruktur for å bedre leveringsmulighetene for den mindre mobile kystflåten. I statsbudsjettet for 2015 bevilges det over 20 mill. kroner til føringstilskudd. Ordningen støtter transport av fisk ut av overskuddsområder og det gis bl.a. tilskudd til transport av fangster mellom fiskemottak og foredlingsanlegg. Det er i tillegg flere ordninger som legger geografiske begrensninger på anvendelsen av råstoffet, og har som mål å støtte opp under bestemte kystsamfunn. Å skape «lokale ringvirkninger» ved reguleringer har en samfunnsøkonomisk kostnad. Detaljreguleringer kommer lett i konflikt med løpende markedsforhold og bedriftenes behov.
 
-Landbruk
+Minsteprissystemet, et høyt norsk kostnadsnivå, sterk internasjonal konkurranse, en ineffektiv produksjonsstruktur og overkapasitet i fangstleddet og på land setter begrensninger for neste ledd i kjeden og bidrar til at foredlingsindustrien preges av lav lønnsomhet. Konsekvensene av politikken som føres er at fiskeflåten skjermes mot markedssignaler, og det blir desto vanskeligere for foredlingsindustrien å drive lønnsomt og konkurransedyktig. Deler av industrien ser på deltakerloven, spesielt at retten til å eie majoritetsinteresser i fiskefartøy forbeholdes aktive fiskere, som uheldig. Det hindrer utvikling av flere vertikalt integrerte selskaper og mer forutsigbarhet i råstofftilgangen for foredlingsbedriftene. Det er vanskelig å tjene penger på bearbeiding av torsk i Norge.
 
-16,8
+Som følge av den lave lønnsomheten har det blitt innført reguleringer som har som formål å opprettholde foredlingsindustrien og redusere sesongsvingningene i råstoffleveransene. Ved tildeling av tillatelser til torsketrålere, som er effektive og lønnsomme fartøy, er det stilt visse leverings- og aktivitetsvilkår. Eieren av tillatelsen blir pålagt å levere all fangst eller deler av fangsten til en bedrift, kommune, region eller fylke. Enkelte bedrifter har bearbeidingsplikt for råstoff kjøpt fra disse trålerne. Bakgrunnen var ønsket om å gi fiskeindustrien i Nord-Norge stabil tilgang på råstoff fra en flåte som kan fiske hele året, uavhengig av værforhold og fiskens sesongvandringer. For trålerne ville det imidlertid vært mer lønnsomt å fryse fangsten ombord og frakte den direkte til utlandet. Videre er arbeidstakere i fiskeforedlingsbedrifter unntatt fra lov om lønnsplikt ved permittering. Det vil si at det er staten og ikke industrien selv som dekker kostnadene ved permittering fra første dag. Bakgrunnen er hensynet til fiskeindustriens økonomi og stabil sysselsetting (Holm og Henriksen, 2014).
 
-14,4
+1.  **Alternative reguleringsmodeller**
 
-14,8
+I 2013 ble det nedsatt et offentlig utvalg for å gjennomgå sjømatindustriens rammevilkår. Utvalget ble særlig bedt om å gjennomgå mulighetene for en konkurransedyktig sjømatindustri som kan bidra til høyest mulig verdiskaping gjennom hele verdikjeden. Rapporten «Mot en ny samfunnskontrakt» av Holm og Henriksen er en av fire rapporter som inngikk i utvalgets arbeid. Utvalget leverte sin rapport 16. desember 2014 (NOU 2014: 16). NFD har varslet at NOU-en skal følges opp med en stortingsmelding høsten 2015.
 
-14,8
+Holm og Henriksen (2014) drøfter i hvilken grad de sektorspesifikke rammevilkårene påvirker sjømatindustriens muligheter til å være lønnsom og konkurransedyktig. De peker på to hovedalternativer til status quo. Det ene alternativet innebærer en todelt løsning der det tradisjonelle kystfisket reguleres omtrent som i dag, mens resten av næringen liberaliseres. Dette alternativet skal ivareta distriktshensynet, samtidig som det for deler av næringen skal legges mer vekt på lønnsomhet.
 
-14,9
+Det andre alternativet, «Markedsbasert industri», er en modell der hensynet primært ligger på økonomisk lønnsomhet, konkurransekraft og innovasjonsevne. I modellen endres fiskesalgslagsloven slik at omsetningsmonopolet og minsteprisordningen opphører. Alle som oppfyller visse bostedskrav kan eie fiskefartøy. Kvotene gjøres fritt omsettelige. I tillegg innføres det en ressursrenteskatt med sikte på at ressursrenten i hovedsak tilfaller statskassen. Ifølge forfatterne vil overgangen til en slik modell innebære en sterk strukturrasjonalisering på sjø og land, med færre og større aktører enn i dag. Det forventes å medføre bedre koordinering i verdikjedene, særlig mellom flåte og industri. Fri prisdannelse gir mulighet til å dempe sesongpreget og differensiere prisen på råstoffet etter kvalitet. Ulønnsomme bedrifter blir avviklet, og arbeidskraft og kapital blir tilgjengelig for mer lønnsom anvendelse. Ikke minst pekes det på en gjennomgående sterk vekst i produktivitet, lønnsomhet og konkurransekraft.
 
-Fiske og havbruk
+I NOU-en framhever utvalget at myndighetenes reguleringer har stor effekt på konkurranse- og innovasjonsevnen til sjømatnæringen, og det foreslås å myke opp en rekke reguleringer som setter begrensninger for aktørenes handlingsrom. Utvalgets flertall påpeker at dagens kvoteordning begrenser flåteleddets innovasjonsevne, samt muligheter for effektiv kapasitetsutnyttelse og høyere lønnsomhet. Det hindrer realisering av ressursrenten. Det foreslås derfor at dagens begrensninger i kvotetak per fartøy oppheves, og at det ev. innføres en form for ressursrentebeskatning for å ivareta fordelingshensyn. Det foreslås også økt fleksibilitet i valg av fartøy- og fangstteknologier, samt å myke opp de geografiske og regionale bindingene til fiskekvotene. Ut fra hensynet til konkurranseevne og lønnsomhet foreslår utvalgets flertall at sjømatindustrien gis mulighet til å inneha tillatelser til fartøy og kvoter ved å endre aktivitetskravet i deltakerloven. Dette vil gi flere koordineringsmuligheter mellom flåten og landindustrien. Det settes som premiss at reguleringene fortsatt sikrer norsk eierskap til fiskeressursene, og at det settes grenser hvor store kvoter en aktør kan eie. Utvalget anbefaler at leverings- og bearbeidingsplikten avvikles, og flertallet anbefaler i tillegg at også aktivitetsplikten avvikles. Det begrunnes med at denne plikten ikke har fungert etter intensjonen, og at en avvikling vil tillate bedriftene å utnytte ressursene mest mulig effektivt og dermed forbedre lønnsomheten. I førstehåndsomsetningen av villfisk vil utvalget opprettholde bestemmelsene om obligatorisk omsetning. Et flertall vil at omsetningen skal skje gjennom en nøytral markedsplass for å oppnå velfungerende markeder.
 
-0,2
+1.  **Kommisjonens vurderinger**
 
-0,2
+Det er trolig et stort potensial for økt lønnsomhet i fiskerinæringen gjennom konsolidering og effektivisering. Framfor å vektlegge støtteordninger og nye reguleringer, bør gjennomføres endringer i regelverk og andre rammebetingelser som kan bidra til økt lønnsomhet og fleksibilitet. Flere av de eksisterende reguleringene svekker incentivene til helt nødvendige omstillinger i næringen.
 
-0,1
+Det er vanskelig å finne økonomiske argumenter for at salgslagene skal ha enerett på prisfastsettelsen i førstehåndsmarkedet for fisk, eller for prinsippet om at flåten kun skal eies av aktive fiskere. For de største fartøyene, og i regioner der det er reell konkurranse mellom kjøperne, er det grunn til å anta at en fri prisdannelse i førstehåndsmarkedet for fisk vil være samfunnsøkonomisk lønnsomt. Prisen med dagens system blir lite følsom for endringer, og kan forsterke de allerede sterke sesongsvingningene, framfor å reflektere tilbud og etterspørsel. Det kan også antas at en fri prisdannelse ville ført til mer differensiering av pris etter kvalitet.
 
-0,1
+Antakelig er det potensial for å realisere en betydelig ressursrente ved å legge større vekt på markedstilpasning og lønnsomhet i fiskerireguleringene. Reguleringer som innebærer at den potensielle ressursrenten i fiskeriene ikke realiseres, bør være begrunnet i at reguleringene bidrar til velferdsforbedring ved å korrigere markedssvikt. Uavhengig av hvilke formål reguleringene har, er det en nødvendig betingelse for effektiv ressursforvaltning at størrelsen på den potensielle ressursrenten og de samfunnsøkonomiske kostnadene ved de ulike formål som ressursrenten i realiteten finansierer, er kjent. I dag er dette ikke tilfelle.
 
-0,1
+Fiskeressursene er i utgangspunktet fellesskapets eiendom. Allerede i dag har fiskekvotene i enkelte fartøygrupper en betydelig verdi som reflekteres i at prisen ved omsetning av fartøy med kvoter er langt høyere enn verdien av fartøyene i seg selv. Fra en samfunnsøkonomisk synsvinkel har det antakelig liten betydning om kvotene overdras vederlagsfritt til fiskerne/rederne eller ikke, så lenge kvotene er omsettelige. Både «rettferdighetshensyn«[^117] og hensynet til et effektivt skattesystem kan imidlertid tilsi at ressursrenten bør trekkes inn til fordel for statskassen, enten i form en ressursrenteskatt eller en ordning med vederlag for kvoter.
 
-Skipsbygging
+1.  **Kommisjonens vurderinger**
 
-1,1
+- Næringsstøtte bør begrunnes med markedssvikt.
 
-0,3
+- Landbrukspolitikken medfører store samfunnsøkonomiske kostnader. Dersom hovedmålet er å opprettholde eller øke produksjonsnivået i jordbruket, bør støtte og reguleringer som hemmer effektive tilpasninger i næringen reduseres eller avvikles.
 
-0,2
+- Kunnskap om hvordan importvernet og andre reguleringer påvirker konkurranse og effektivitet i næringsmiddelindustri og dagligvarehandel, bør styrkes.
 
-0,1
+- Det bør etableres verdsettingsregler for vern av matjord som bidrar til en samfunnsøkonomisk konsistent og realistisk avveiing av nytte og kostnader i samferdselsprosjekter og andre prosjekter der nedbygging av matjord er aktuelt.
 
-0,1
+- En effektiv klimapolitikk tilsier at landbruket så langt som praktisk mulig omfattes av tiltak/sanksjoner på linje med andre sektorer. Klimahensyn bør i større grad være en integrert del av landbrukspolitikken.
 
-Sjøfart
+- De særskilte skatteordningene for sjøfolk bør avskaffes.
 
-0,9
+- Klimapolitikken bør være sektorovergripende og kostnadseffektiv. Mål om innenlandske utslippsreduksjoner og sektormål bør unngås. Teknologiutvikling må støttes.
 
-2,1
+- Norsk finansieringsforpliktelse knyttet til elsertifikatordningen bør ikke økes ut over den eksisterende traktatsforpliktelsen på 13,2 TWh til 2020.
 
-1,7
+- Reguleringer som hindrer realisering av ressursrenten i fiskerisektoren bør mykes opp.
 
-1,7
+1.  **Offentlig eierskap**
 
-1,7
+*Det offentlige, direkte eierskapet i norske selskaper er omfattende. Det er derfor naturlig å drøfte effekten av eierskapet for produktiviteten i økonomien. Den vanligste faglige begrunnelsen for offentlig eierskap i selskaper er markedssvikt i produksjonen av fellesgoder og forvaltning av naturlige monopoler. Det offentliges direkte eierskap går imidlertid langt utover selskaper i disse to gruppene. Det offentlige eierskapet er i stor grad historisk begrunnet og bl.a. en følge av industrielle og sektorpolitiske målsettinger, forvaltning av naturressurser, beredskaps- og sikkerhetshensyn, utskillelse av virksomhet fra staten og statlig inngripen ved bankkrisen på 1990-tallet.*
 
-23,7
+*Rammeverket for forvaltningen av det statlige eierskapet i Norge synes faglig godt og i tråd med generelt aksepterte prinsipper for god eierstyring. Offentlig eierskap kan likevel ha utilsiktede virkninger på produktiviteten, som følge av politisk styring av selskapene og ved at eierskapet kan påvirke samfunnets kapitalallokering og konkurransen i markedene der selskapene opererer. Eierstyringen er bl.a. viktig for å disiplinere selskapene til kostnadskontroll, og til økt verdiskaping og produktivitet. Samtidig kan politisk styring i enkeltsaker medføre utydelige ansvarsforhold og uklare insentiver for selskapene. Utfordringen med å sikre tilstrekkelig forutsigbarhet ligger ikke i den formelle eierstyringen, men at politikere uttrykker forventninger om at foretakenes ledelse skal innrette seg etter uformelle styringssignaler. Globalisering, raske teknologiskift og økt konkurranse stiller dessuten også økte krav til eierskapsforvaltningen. Som følge av dette har eierskapet internasjonalt blitt mer differensiert, mens eirskapsmangfoldet i Norge fortsatt er vesentlig mer begrenset. Dette kan skyldes det store statlige eierskapet, men også at skattesystemet i stor grad favoriserer privat investering i fast eiendom og et pensjonssystem som i større grad er basert på offentlige løpende skattefinansierte ordninger, enn på fondsbaserte ordninger, slik de har i andre land. I alle tilfelle kan begrenset eierskapsmangfold påvirke næringslivets evne til innovasjon, globalisering og omstilling over tid.*
 
-22,0
+*Riktig kapitalallokering, både mellom selskaper og innad i selskaper, er viktig for produktiviteten i økonomien. Dersom det statlige eierskapet medfører at det investeres mer i mindre lønnsomme prosjekter eller bransjer enn man ellers ville gjort, er det negativt for den samlede produktivitetsutviklingen og verdiskapingen. Konkurranse er viktig for produktiviteten i økonomien. Statlig eierskap vil kunne dempe konkurransen i de markeder der statsselskapene opererer.*
 
-23,4
+*De potensielle, negative virkningene av statlig eierskap tilsier grundige vurderinger av hvilke mål som oppnås med det statlige eierskapet, hvor stort det bør være og hvordan det utøves. Kommisjonen mener at det kan utløses produktivitetsgevinster om statlig eierskap konsentreres til områder med stor markedssvikt og naturlige monopoler der privat eierskap er uegnet, eller der staten ikke kan oppnå sine mål med eierskapet på andre måter. Man bør i utgangspunktet ikke organisere statlig virksomhet som selskap når det ikke kan etableres et marked med konkurranse. Selskaper som likevel opererer i markeder der det ikke er etablert eller kan etableres konkurranse, bør eies av staten. Dette gjelder for mange av de sektorpolitiske selskapene.*
 
-22,3
-
-23,1
-
-Herav:
-
-Herav:
-
-Sum
-1
-
-Deflatert med årlig prisendring for bruttonasjonalproduktet for Fastlands-Norge.
-Kilde: Nasjonalbudsjettet 2015.
-
-Støtten til landbruket utgjorde om lag to tredeler av den samlede næringsstøtten over budsjettets utgiftsside i 2013. Det alt vesentlige av landbruksstøtten er rettet mot jordbruket.
-
-13.2 Skatteutgifter
-Skatte- og avgiftssystemet benyttes av og til som
-virkemiddel for å nå andre politiske mål enn å
-finansiere offentlige utgifter. Det kan gi utslag i
-unntak og særordninger som innebærer en støtte
-til enkelte grupper og aktiviteter og reduserer inntektene til staten. Eksempler er særordninger for
-næringsdrivende i jordbruket og industrien. Den
-beregnede støtten kalles skattesubsidier eller
-skatteutgifter.
-
-I motsetning til tilsvarende tiltak over budsjettets utgiftsside vedtar ikke Stortinget nivået på
-skatteutgifter og -sanksjoner i de årlige budsjettene. Tabell 13.3 illustrerer beregnede skatteutgifter direkte knyttet til næringsvirksomhetens
-skatte- og avgiftsinnbetaling innenfor ulike områder og sektorer.
-Næringsstøtten gjennom skattesystemet er
-størst for skipsfart og industri, når petroleumssektoren holdes utenom. For skipsfart er det en
-rekke ulike ordninger, herunder særlige skatteregler for rederier, fritak for miljøavgifter mv. I
-industrien er hovedvekten av subsidien knyttet til
-fritak for elavgift for kraftkrevende industri
-(4 100 mill. kroner i 2014). Fiskerinæringen får
-også betydelig støtte i form av skatteutgifter, bl.a.
-gjennom det særskilte fiskerfradraget. Jordbruks-
-
-Tabell 13.3 Skatteutgifter for næringslivet. Mill. kroner, løpende priser
-Formål
-
-2013
-
-2014
-
-FoU
-
-1 570
-
-2 170
-
-Skipsfart
-
-2 799
-
-3 073
-
-633
-
-640
-
-Landbruk
-
-1 266
-
-1 258
-
-Industri
-
-5 035
-
-5 490
-
-Transport vei
-
--340
-
--280
-
-17 266
-
-16 925
-
-Fiske
-
-Petroleumssektoren og tilknyttede tjenester
-Kilde: Nasjonalbudsjettet 2015.
-
-[Side 224]
-
-224
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-fradraget, som er det særskilte inntektsfradraget
-ved beskatning av næringsinntekt fra jord og
-hagebruk utgjør den klart største andelen av skattesubsidieringen av landbruket. For transport på
-vei er størstedelen av skatteutgiften knyttet til den
-lave veibruksavgiften på autodiesel. Skatteutgiften
-for FoU gjelder Skattefunnordningen som gir et
-særskilt fradrag for kostnader til FoU.
-I petroleumsvirksomheten er det en betydelig
-grunnrente. I tillegg til ordinær selskapsskatt er
-det derfor en særskatt på 51 pst. ved utvinning av
-ressursen. En godt utformet (nøytral) grunnrenteskatt kan sikre staten en betydelig del av grunnrenten uten å svekke investeringsinsentivene for
-selskapene og uten å skape effektivitetstap i økonomien. Et ekspertutvalg utredet petroleumsskattesystemet og påpekte i NOU 2000: 18 at de investeringsbaserte fradragene (avskriving samt friinntekt og rentefradrag i særskatt) er for sjenerøse.
-Disse vurderingene er gjentatt i Revidert Nasjonalbudsjett 2004 og Revidert Nasjonalbudsjett
-2013 der det påpekes at selskapene får høyere
-investeringsfradrag enn de ville i en nøytral petroleumsskatt. I Nasjonalbudsjettet for 2015 er den
-årlige skatteutgiften ved for høye investeringsfradrag i petroleumsvirksomheten i 2014 anslått til
-20,8 mrd. kroner.
-I en nøytral grunnrenteskatt skal inntekter og
-kostnader ha like skattevilkår. Investeringskostnader får i dag et effektivt fradrag på 88 pst, jf. Prop.
-150 LS (2012–2013). Etter skatt vil dermed selskapene bare dekke om lag 12 pst. av investeringskostnaden, mens de i en nøytral petroleumsskatt skulle dekket 25 pst. av investeringskostnaden etter skatt1. Selskapenes lave investeringsandel etter skatt skaper sterke vridninger som kan
-gi seg utslag på flere måter. Samfunnsøkonomisk
-ulønnsomme investeringer kan være lønnsomme
-for selskapene etter skatt. Selskapene kan da ta
-umodne investeringsbeslutninger og gjennomføre
-prosjekter med høy investeringsrisiko samtidig
-som det reduserer selskapenes insentiver til kontroll med investeringskostnadene.
-Petroleumsinvesteringene utgjør en vesentlig
-del av investeringene i Norge. De sterke vridningene i petroleumsskattesystemet medfører dermed en klar risiko for effektivitetstap i økonomien.
-1
-
-Petroleumsskattesystemet bør bygge på den samme ordinære selskapsskatten som for landvirksomhet, der den
-nominelle investeringskostnaden avskrives i takt med økonomisk verdifall. Fradragsverdien for investering i ordinær
-skatt vil da være noe lavere enn den ordinære skattesatsen,
-og selskapenes samlede investeringsandel på 25 pst. er noe
-høyere enn etter-skatt andelen for inntekter på 22 pst.
-
-13.3 Horisontale ordninger
-Næringsstøtte som gis på tvers av næringer for å
-oppnå spesifikke politiske mål, såkalt horisontale
-ordninger, utgjorde i sum den nest største andelen av næringsstøtten over budsjettet utgiftsside
-etter støtten til landbruket. Denne formen for
-støtte er i hovedsak begrunnet med forskjellige
-former for markedssvikt. Staten bør så langt som
-mulig unngå ordninger der politikere og byråkrater «plukker vinnere». Brede, næringsnøytrale virkemidler vil normalt gi færre uheldige virkninger
-enn ordninger rettet inn mot enkeltnæringer eller
-bedrifter. Et eksempel på dette er ordningen med
-differensiert arbeidsgiveravgift.
-Ofte er det likevel uklart om markedssvikten
-som brukes som begrunnelse for en støtteordning er reell. Selv i tilfeller der det er påvist markedssvikt bør det utvises tilbakeholdenhet med å
-tildele næringsstøtte, fordi det er vanskelig å
-unngå uønskede markedsvridninger som følge av
-like ordninger.
-Næringsstøtte begrunnet av miljø- eller energihensyn utgjør en betydelig del av den horisontale næringsstøtten. Eksempler på denne typen
-næringsstøtte er Miljøteknologiordningen under
-Innovasjon Norge, ordninger under Enova, CO2kompensasjonsordningen under Klima- og miljødepartementet, utbetalinger fra NOx-fondet og elsertifikatordningen. Noen av disse ordningene,
-herunder NOx-fondet og el-sertifikatordningen,
-inngår ikke i statsbudsjettet, og framkommer derfor ikke av oversikten i tabellene 13.1 og 13.2. Miljøproblemer som skyldes at markedsaktørene
-ikke priser inn de eksterne virkningene av at produksjon og forbruk gir utslipp, er klassiske
-eksempler på markedssvikt. Prising av utslipp
-gjennom avgifter eller kvotesystem gir imidlertid
-insentiver til kostnadseffektive utslippsreduksjoner. I Norge er i overkant av 80 pst. av utslipp av
-klimagasser priset. Næringsstøtte er en lite kostnadseffektiv måte å adressere denne formen for
-markedssvikt på, og innebærer en uheldig dobbeltregulering der utslipp allerede er priset.
-En annen omfattende form for næringsstøtte
-er støtte som skal bedre tilgangen på kapital, særlig for små- og mellomstore bedrifter eller bedrifter i oppstartsfasen. Ordninger av denne typen er
-støtte som gis av Innovasjon Norge og SIVA,
-såkornfond, statlige selskaper som Investinor og
-Argentum, og eksportfinansiering i regi av
-Eksportkreditt Norge og GIEK. Det er i liten grad
-påvist markedssvikt som grunnlag for ordningene. Manglende tilgang på kapital for små bedrifter og bedrifter kan i stor grad forklares med lav
-
-[Side 225]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-forventet avkastning og høy risiko. Det må antas
-at det norske kapitalmarkedet er rimelig velfungerende, og at lønnsomme prosjekter i Norge vanligvis blir finansiert. Sammenlignet med andre land
-synes også tilgangen på kreditt for norske bedrifter god. OECD (2013f) refererer til en undersøkelse som rangerer Norge på en tredjeplass blant
-144 land. Dersom staten gir støtte til bedrifter
-med lav forventet avkastning binder det opp samfunnets ressurser i lite produktiv virksomhet. I
-flere ordninger gir staten også risikoavlastning til
-private investorer. Dette gjelder bl.a. såkornfond.
-Dersom de private investeringene utløses av statens risikoavlastning innebærer det at staten i verste fall bidrar til at også privat kapital blir rettet
-mot ulønnsomme investeringer. Eksportfinansiering innebærer en subsidiering av visse typer
-eksport, særlig produksjon av skip og petroleumsinstallasjoner. Det begrunnes med at andre land
-har tilsvarende ordninger. Denne formen for subsidier vrir næringssammensetningen i retning av
-de næringene som subsidieres, og kan i verste fall
-motvirke innovasjon og omstilling i økonomien.
-Forskning og utvikling gis støtte gjennom ordninger som Skattefunn og gjennom Innovasjon
-Norge og Norges forskningsråd. Kunnskap fra
-forskningsresultater er et offentlig gode, i betydningen at nytten ikke begrenses til dem som betaler for forskningen og hvor en aktørs bruk av
-kunnskapen ikke går ut over andre aktørers bruk.
-Det kan gi en for lav forskings- og utviklingsinnsats blant privat aktører. Dette er et eksempel på
-markedssvikt. Kommersialisering av forskningsresultater eller utvikling av teknologi som er spesifikk for en bedrift, gir imidlertid i hovedsak
-gevinster til bedriftene selv. I slike tilfeller er det
-ikke behov for særskilt støtte fra staten. Patentsystemet er også et virkemiddel som skal sørge for at
-gevinsten fra innovasjon internaliseres av bedriftene og som dermed reduserer behovet for offentlig støtte til FoU. Generelt kan det sies at desto
-nærmere FoU’en er rettet mot et kommersielt
-produkt, og i desto større grad gevinstene fra
-FoU’en tilfaller en enkeltbedrift, desto mindre
-grunn er det til å gi statlig støtte.
-Differensiert arbeidsgiveravgift
-Arbeidsgiveravgiften betales av arbeidsgiver som
-en andel av arbeidstakers lønn. Differensiert
-arbeidsgiveravgift innebærer at satsene varierer
-etter hvor virksomheten er lokalisert. Satsene er
-lavere i distriktene enn i sentrale strøk. Landet er
-delt inn i sju ulike arbeidsgiveravgiftssoner (sone
-1, 1a, 2, 3, 4, 4a og 5). Satsene varierer fra 14,1 pst.
-
-225
-
-Kapittel 13
-
-i sentrale strøk (sone 1) til 0 pst. i Finnmark og
-Nord-Troms (sone 5).
-Den differensierte arbeidsgiveravgiften er det
-mest omfattende distriktspolitiske virkemiddelet i
-Norge. I 2013 var det beregnet en avgiftslettelse
-på om lag 13 mrd. kroner for hele ordningen
-(sone 1a-5). Dette beløpet omfatter også støtte til
-offentlig forvaltning.
-Differensiert arbeidsgiveravgift virker ved at
-den reduserer kostnaden ved å ansette personer i
-distriktene direkte. Ordningen er forutsigbar
-fordi den er automatisk tilgjengelig for alle bedrifter i distriktene, med unntak av visse sektorer. Differensiert arbeidsgiveravgift virker ved å favorisere bruk av arbeidskraft framfor andre innsatsfaktorer som f.eks. maskiner og transporttjenester, og ved å favorisere bruk av arbeidskraft i distriktene framfor i sentrale strøk. I den grad
-avgiftslettelsen ikke i sin helhet tilfaller bedriften,
-men veltes over i høyere lønn, kan subsidien fungere som en direkte bosettingsstøtte (høyere
-livsinntekt ved å arbeide og bo i distriktene).
-Ordningen med differensiert arbeidsgiveravgift fører til at ressurser blir kanalisert til regioner
-med en lavere avkastning før skatt. Det innebærer
-at ordningen bidrar til å redusere den samlede
-produktiviteten i Norge, men den øker konkurransekraften til de bedriftene som nyter godt av ordningen. Kostnaden med å avvikle ordningen er at
-færre mennesker vil være bosatt i distriktene.
-
-13.4 Landbruk og næringsmiddelindustri
-Tabell 13.1 gir en oversikt over samlet støtte fordelt på næringer, men tabellen fanger ikke opp
-skjermingsstøtte til næringsmiddelindustri og
-dagligvarehandel som følge av importvernet for
-landbruksprodukter. På 1990-tallet beregnet Statistisk sentralbyrå såkalte effektive støtterater for
-konkurranseutsatte næringer i Norge (Fæhn m.fl.
-2001). Beregningene fanget opp virkningen av en
-rekke offentlige tiltak utover direkte budsjettstøtte på primærfaktoravlønningen i næringene.
-Også målt på denne måten utgjorde støtten til
-landbrukssektoren en betydelig andel av den samlede næringsstøtten (om lag 2/3 av i alt 37 mrd.
-kroner i 1998). Beregningene viste dessuten at
-ikke bare jordbruket, men også den landbruksbaserte næringsmiddelindustrien mottok betydelig støtte i form av skjerming fra importkonkurranse. Støtten til næringsmiddelindustrien ble den
-gangen anslått til om lag 1/3 av støttenivået til primærnæringene.
-
-[Side 226]
-
-226
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Ut over den tradisjonelle landbrukspolitikken
-spiller landbrukspolitiske hensyn en rolle som
-kan medføre vesentlige kostnader også på andre
-politikkområder:
-– Klima- og miljøpolitikken. Jordbrukets eksterne kostnader i form av avrenning og klimagassutslipp er i stor grad unntatt fra sanksjoner i
-form av avgifter eller kvoter. Utslipp fra jordbruket representer 8,5 pst. av Norges samlede
-klimagassutslipp.2 Andelen er vel 12 pst. dersom utslipp fra jord regnes med (Grønlund og
-Harstad, 2014).
-– Et restriktivt jordvern, uten klare regler for
-avveining av nytte og kostnader, kan medføre
-betydelig effektivitetstap i samferdselsprosjekter og ved arealdisponering i byområder.
-– Lav momssats på matvarer. Da merverdiavgiften på matvarer ble redusert i 2001, var en del
-av begrunnelsen at det skulle bidra til redusert
-grensehandel og økt avsetningsgrunnlag for
-norskproduserte matvarer. Avgiftslettelsen ble
-introdusert på et tidspunkt med betydelig overproduksjon i jordbruket. I 2014 er den reduserte satsen for næringsmidler 15 pst., mens
-alminnelig sats i merverdiavgiften er 25 pst.
-Skatteutgiften ved redusert sats for matvarer
-og alkoholfrie drikkevarer anslås til om lag 14
-mrd. kroner i 2014, dvs. om lag samme beløp
-som budsjettstøtten til jordbruket. I et frikonkurransemarked virker redusert momssats på
-samme måte som en produksjonssubsidie.
-Overveltningen i produsentpriser og omsetningsvolumer er ikke kjent,3 men virkningen
-for jordbruket fanges opp f.eks. i OECDs støtteberegninger.
-– Norges restriktive handelspolitikk på landbruksområdet kan skade andre handelspolitiske interesser. Ikke minst gjelder dette fiskerisektoren der mange land forsvarer en proteksjonistisk politikk med de samme hensyn som
-Norge legger vekt på i sin landbrukspolitikk.
-2
-
-3
-
-Motsetningene mellom landbrukspolitikken og klimahensyn kan illustreres ved at produksjon basert på drøvtyggere (sau, storfe, geit) både er de mest støtteintensive og
-de mest utslippsintensive produksjonene i norsk landbruk.
-I sauekjøttproduksjonen utgjør budsjettstøtten i størrelsesorden 110 kroner per kilo kjøtt , mens klimagassutslippene
-utgjør 26 kg CO2-ekvivalenter per kilo kjøtt. Dette er 12
-ganger høyere enn tilsvarende for kylling. Samlet utslipp
-fra produksjon av rødt kjøtt kan anslås til vel 2 mill. tonn
-CO2-ekvivalenter, jf Grønlund (2013).
-Umiddelbart etter innføringen av lav momssats falt matvareprisene om lag like mye som satsreduksjonen skulle tilsi.
-Det foreligger ikke studier som analyserer overveltningseffektene over tid.
-
-Nominelle støttebeløp sier i utgangspunktet lite
-om støttens virkninger på ressursallokeringen og
-effektiviteten i økonomien. Gaasland (2009) har
-ved hjelp av en generell likevektsmodell for norsk
-økonomi beregnet det samlede økonomiske velferdstapet som følge av landbruksstøtten og handelshindringer for norsk sjømateksport til mellom
-1,2 og 2,7 pst. av BNP i 2004, tilsvarende mellom
-21 og 47 mrd. kroner dette året.4 Det alt vesentlige av tapet skyldes landbrukspolitikken som gir
-opphav til ressursinnsats med liten eller ingen
-avkastning, tilskudd finansiert ved vridende skatter og tapt konsumentvelferd som følge av høye
-matpriser. Velferdstap som følge av et begrenset
-vareutvalg kommer på toppen av dette. I Perspektivmeldingen (2013) er det anslått at jordbruket
-genererte en negativ grunnrente på om lag 8000
-kroner per innbygger i 2010. Det tilsvarer om lag
-40 mrd. kroner.
-I tillegg til de økonomiske virkemidlene (tilskuddsordninger, importvernet og skatte- og
-avgiftsordninger) omfatter landbrukspolitikken
-en rekke juridiske virkemidler som påvirker
-næringsstruktur, eierforhold og konkurranse.
-Sektorlovgivningen på landbruksområdet består
-av omsetningsloven, konsesjonsloven, husdyrkonsesjonsloven, odelsloven og jordloven.5 I tillegg
-har samvirkeloven og primærnæringsunntaket i
-konkurranseloven konsekvenser for konkurransen i matvaremarkedet. Primærnæringsunntaket i
-konkurranseloven er en forutsetning for omsetningsloven og markedsordningene som gir samvirkeorganisasjonene Tine, Nortura og Felleskjøpet myndighet og midler til å regulere prisdannelsen/markedsbalansen i førstehåndsomsetningen
-av melk, kjøtt og korn. Markedsordningene forutsetter at markedsregulatorene har evne til å utøve
-markedsmakt i de aktuelle markedene. Trolig kan
-liberalisering av sektorlovgivningen på landbruksområdet i seg selv innebære vesentlige samfunnsøkonomiske gevinster, men dette er ikke vurdert
-nærmere her.
-4
-
-5
-
-Bredden på intervallet skyldes ulike forutsetninger om fordeling av redusert skattebyrde som følge av bortfall av budsjettstøtten til jordbruket og substitusjonsforholdet mellom
-importert og innenlandsk produserte varer i etterspørselen
-etter mat.
-Omsetningsloven er grunnlaget for markedsreguleringen i
-sektoren. Konsesjonsloven hjemler bl.a priskontroll,
-boplikt og andre konsesjonsvilkår, herunder begrensninger på foretakenes organisering. Husdyrkonsesjonsloven
-gir regler for maksimal besetningsstørrelse i kraftfôrbasert
-husdyrhold. Jordloven har bestemmelser om fradeling og
-driveplikt. Odelsloven skal sikre eiendomsoverdragelser
-innen familien.
-
-[Side 227]
-
-227
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-13.4.1 Utviklingstrekk
-Sysselsetting, produksjon og produktivitet
-I 2012 var det 44 800 jordbruksbedrifter i Norge
-(Budsjettnemnda for jordbruket, 2014). Det samlede arbeidsforbruket er anslått til 49 200 årsverk,
-tilsvarende knapt 2 pst. av den samlede sysselsettingen i landet. I perioden 2000–2012 ble antall
-jordbruksbedrifter redusert med i gjennomsnitt
-3,5 pst. per år, mens antall årsverk ble redusert
-med knapt 4 pst. per år. I løpet av de siste 50 årene
-har antall årsverk i jordbruket blitt redusert med
-nesten 80 pst., mens produksjonen har økt med
-nesten 70 pst., jf. figur 13.1. Produksjonen per
-foretak var i 2010 om lag 8 ganger høyere enn i
-1961. Antall årsverk per foretak er likevel lavere i
-dag enn for 50 år siden. Produksjonsveksten har
-de senere årene avtatt. Flere dårlige avlingsår i
-kornproduksjonen er blant årsakene til dette.
-Figur 13.2 viser at kraftfôrkrevende husdyrproduksjon (fjørfe, egg, gris) har økt til dels betydelig siden 2005, mens melkeproduksjonen har
-vært konstant (innenfor en tilnærmet konstant
-totalkvote) og annen produksjon er redusert.
-I tiårsperioden 2003–2013 økte arbeidsproduktiviteten med 4,6 pst. per år i gjennomsnitt,
-mens kapitalproduktiviteten økte med 0,6 pst., jf.
-figur 13.3. Fra 2009 har imidlertid produktivitetsveksten avtatt målt ved alle produktivitetsmål. Det
-framgår for øvrig at TFP-veksten er langt lavere
-enn veksten i arbeidsproduktivitet i norsk jordbruk. Dette skyldes at økt arbeidsproduktivitet
-bl.a. kan forklares med økt kapitalinnsats og sub-
-
-Kapittel 13
-
-stitusjon. TFP-vekst måler produktivitetsvekst
-som ikke skyldes økt arbeids- eller kapitalinnsats.
-Figur 13.4 sammenligner produktivitetsutviklingen i perioden 1991–2010 (målt ved TFP) i
-utvalgte land. Figuren viser at TFP-veksten i
-norsk jordbruk har vært relativt moderat sammenlignet med utviklingen i mange andre industrialiserte land.
-
-Produksjon og sysselsetting
-180
-
-180
-
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-Produksjon
-
-100
-
-80
-
-Årsverk
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-
-0
-1961
-
-1970
-
-1980
-
-1990
-
-0
-2010
-
-2000
-
-Figur 13.1 Produksjon og sysselsetting i jordbruket. 1961–2010. Volumindekser 1961 = 100
-Kilder: Budsjettnemnda for jordbruket og Statistisk sentralbyrå.
-
-Endring i produksjonsvolum
-
-Figur 13.2 Endring i produksjonsvolum i jordbruket. 2005–2014. Prosent
-Kilde: Budsjettnemnda for jordbruket.
-
-Pelsdyr
-
-Egg
-
--40
-Fjørfe
-
--20
-
--40
-Gris
-
--20
-Sau/lam
-
-0
-
-Storfe
-
-20
-
-0
-
-Geitmelk
-
-40
-
-20
-
-Kumelk
-
-40
-
-Blomster
-
-60
-
-Bær
-
-80
-
-60
-
-Frukt
-
-100
-
-80
-
-Grønnsaker
-
-100
-
-Poteter
-
-120
-
-Korn, erter og oljefrø
-
-120
-
-[Side 228]
-
-228
-
-NOU 2015: 1
-
-Kapittel 13
-
-Produktivitet – grunnlag for vekst og velferd
-
-Produktivitetsutvikling
-180
-
-180
-
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-100
-Arbeidsproduktivitet
-
-80
-
-80
-
-Kapitalproduktivitet
-Total faktorproduktivitet (TFP)
-2003
-
-2005
-
-2007
-
-2009
-
-2011
-
-2013
-
-Figur 13.3 Produktivitetsutvikling i jordbruket
-2003–2013. Indeks 2003 = 100
-Kilde: Budsjettnemnda for jordbruket.
-
-Nedgangen i sysselsettingen innebærer at
-grunnlaget for rent distriktspolitiske hensyn i
-landbrukspolitikken har endret seg. Bare i løpet
-av perioden 2000–2012 ble antall kommuner der
-sysselsetting i jordbruk, skogbruk og fiske utgjør
-mer enn 20 pst. av total sysselsetting, redusert fra
-41 til 10 (Statistisk sentralbyrå 2014). Til sammen
-var 1 250 personer sysselsatt i primærnæringene i
-
-disse kommunene i 2012. Når det tas hensyn til at
-flere av kommunene først og fremst er fiskerikommuner, er det trolig mindre enn 1000 personer
-som er sysselsatt i jordbruket i kommuner der
-jordbruket fremdeles er en dominerende yrkesvei
-og inntektskilde basert på definisjon ovenfor.
-Næringsmiddelindustri om omsetning
-Landbrukspolitikken og importvernet påvirker
-ikke bare primærproduksjonen, men også konkurranse, struktur og effektivitet i resten av verdikjeden. Et lite og skjermet norsk marked begrenser mulighetene for å utnytte stordriftsfordeler i
-næringsmiddelindustrien og for etablering av
-utenlandske konkurrenter i både foredling og
-detaljhandel. Effektivitetstap som følge av skjerming av verdikjeden utover primærjordbruket, er
-imidlertid lite kartlagt.
-I 2012 sysselsatte norsk næringsmiddelindustri 48 600 årsverk. Om lag 35 000 var sysselsatt i
-virksomheter hovedsakelig basert på norske landbruksråvarer, herav knapt 1/3 i samvirkebedriftene Tine og Nortura og vel 1/3 i den såkalte
-RÅK-industrien som er omfattet av protokoll 3 til
-EØS-avtalen.6 Både antall sysselsatte og antall
-næringsmiddelbedrifter var om lag på samme nivå
-i 2012 som i 1990 (Norsk institutt for landbruksøkonomisk forskning 2013). Det generelle fallet i
-industrisysselsettingen har bidratt til at næringsmiddelindustriens andel av industrisysselsettin-
-
-Utvikling i total faktorproduktivitet
-4
-
-3
-
-3
-
-2
-
-2
-
-1
-
-1
-
-0
-
-0
-
--1
-
--1
-ALB
-ROM
-PRT
-Polen
-Island
-Sveits
-BGR
-ARG
-Storbritannia
-AUS
-Norge
-IND
-CAN
-Irland
-JPN
-Sør-Afrika
-USA
-Italia
-Hellas
-CHL
-Kina
-Belgia og Luxemburg
-Framkrike
-FIN
-NZL
-Ungarn
-Tyskland
-Brasil
-Østerrike
-Nederland
-MLT
-Sverige
-Danmark
-Kypros
-Korea
-Spania
-
-4
-
-Figur 13.4 Utvikling i total faktorproduktivitet i jordbruket i utvalgte land. Gjennomsnittlig årlig endring 1991–2010. Prosent
-Kilde: United States Department of Agriculture.
-
-[Side 229]
-
-229
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-100
-
-100
-
-80
-
-80
-
-Matindustri
-Øvrig industri
-1996
-
-2000
-
-2004
-
-2008
-
-2013
-
-Figur 13.5 Utvikling i arbeidsproduktivitet i
-matindustrien og annen industri 1996–2013.
-Indeks gjennomsnitt 1996–1998 = 100
-Kilde: Rålm (2014).
-
-gen økte fra 18 pst. i 1990 til 21 pst. i 2012. Andelen er om lag dobbelt så høy som i Sverige. Den
-norske matindustriens relative størrelse reflekteres også ved at industriens bruttoprodukt per innbygger i Norge er 70 pst. høyere enn i Sverige og
-nesten 40 pst. høyere enn i Danmark (Pettersen,
-2013). Matindustriens produktivitetsutvikling har
-vært svak sammenlignet med annen industri etter
-2005, jf. figur 13.5. Ifølge Rålm (2014) var arbeidsproduktiviteten i matindustrien 6 pst. lavere i 2013
-enn i 2005. I samme periode økte arbeidsproduktiviteten i annen industri med 18 pst.
-Pettersen og Kjus (2011) har analysert årsaker
-til at norske matvarepriser er betydelig høyere
-enn i resten av Europa. Her framkommer det at
-norske matvarepriser i 2010 var 64 pst. høyere
-enn gjennomsnittet i EU og 21 og 36 pst. høyere
-enn henholdsvis i Danmark og Sverige. Det anslås
-6
-
-Protokoll 3 regulerer handelen mellom Norge og EU med
-industrielt bearbeidede landbruksvarer, såkalte RÅK-varer.
-Intensjonen er å legge til rette for konkurranse på bearbeidingsleddet, samtidig som innenlandsk landbruk skal
-beskyttes. Tollsatser for RÅK-varer beregnes ut fra produktets innhold av visse jordbruksråvarer, med utgangspunkt i
-prisdifferansen mellom Norge og EU i 1994. Disse varene
-får derfor en lavere tollsats enn basis landbruksvarer, og er
-dermed i større grad utsatt for importkonkurranse enn
-andre landbruksvarer. Råvareprisforskjellene mellom
-Norge og EU har gjennomgående økt siden 1994. Den norske RÅK-industrien kompenseres for prisforskjeller utover
-de fastsatte tollsatsene med prisnedskriving på råvarer. I tillegg gis det eksportsubsidier ved eksport av bearbeidede
-produkter.
-
-Årsaker til høyere matvarepriser enn i
-naboland
-150
-
-150
-9,1
-
-125
-
-13,1
-100,7
-
-100
-
-8,0
-
-131,9
-
-4,2
-
-125
-
-3,2
-
-100
-
-75
-
-75
-
-50
-
-50
-
-25
-
-25
-
-0
-
-0
-Matutgift, norske priser
-
-120
-
-Uforklart
-
-120
-
-Mva. på ekstrakostnader
-
-140
-
-Skjerming av jordbruket
-
-140
-
-Høyere kostnadsnivå
-
-160
-
-Lavere mva-sats
-
-160
-
-at norske forbrukere i 2010 måtte betale vel 30
-mrd. kroner mer for maten i norske butikker enn
-om den hadde vært kjøpt til et gjennomsnittlig
-dansk/svensk prisnivå, jf. figur 13.6. Om lag en
-firedel av prisforskjellen tilskrives skjermingsstøtten til jordbruket. Avgifter og «naturlige merkostnader» i distribusjon og omsetning (som ikke
-skyldes skjerming) utgjør 45 pst., mens en «uforklart rest» på 9 mrd. kroner tolkes som et uttrykk
-for effekten av skjerming av næringsmiddelindustri og dagligvarehandel. Selv om usikkerheten er
-stor, er skjermingen av næringsmiddelindustri og
-omsetning vel så høy som skjermingsstøtten til
-jordbruket i denne beregningen. For forbrukerne
-og samfunnet er det de samlede virkninger gjennom verdikjeden som bidrar til at maten i Norge
-er dyrere enn i andre land og at vi på disse områdene har en lite effektiv bruk av samfunnets ressurser.
-Ifølge Statistisk sentralbyrå (2013) hadde prisforskjellene sammenlignet med EU, Danmark og
-Sverge økt til henholdsvis 84, 32 og 48 pst. i 2012.
-Norske forbrukere betalte dermed i størrelsesorden 45 mrd. kroner mer for maten enn om den
-hadde vært kjøpt i Sverige dette året. Det tilsvarer
-om lag 9 000 kroner per innbygger.
-Ut over virkningen på pris- og kostnadsnivå i
-hele distribusjonskjeden, bidrar importvernet til å
-begrense vareutvalget i norske dagligvarebutik-
-
-Svensk/dansk prisnivå
-
-Arbeidsproduktivitet
-
-Kapittel 13
-
-Figur 13.6 Årsaker til høyere matvarepriser enn i
-våre naboland 2010. Mrd. 2010-kroner
-Kilde: Pettersen og Kjuus (2011).
-
-[Side 230]
-
-230
-
-NOU 2015: 1
-
-Kapittel 13
-
-Produktivitet – grunnlag for vekst og velferd
-
-ker. Matkjedeutvalget (2011) fant at vareutvalget i
-svenske butikker var om lag dobbelt så stort som i
-sammenlignbare norske butikker, men gjorde
-ingen nærmere vurdering av importvernets
-betydning for denne forskjellen. Gaasland (2011)
-legger vekt på at importvernet innebærer at utenlandske produkter stenges ute og at produksjon
-for et begrenset norsk marked innebærer småskala- og diversifiseringsulemper for innenlandsk
-næringsmiddelindustri. I tillegg virker markedsreguleringssystemet standardiserende og begrensende på produktvariasjonen.
-Jordbruksstøtten
-Ifølge OECD (2014c) har Norge de senere årene
-hatt verdens høyeste jordbrukssubsidier per produsert enhet. Det høye støttenivået må ses i sammenheng med produktivitetsulemper som følge
-av klimatiske og topografiske forhold (lave avlinger, små, spredte og bratte teiger, høye krav til
-kvalitet på husdyrbygg og maskinutstyr, store
-transportavstander), høye priser på innsatsfaktorer (herunder pris og krav til avkastning på
-arbeid) og struktur- og lokaliseringsulemper som
-følge av politiske mål og virkemidler.
-Figur 13.7 viser utviklingen i støtteintensitet
-målt ved PSE7 i utvalgte OECD-land siden 1986.
-PSE er «producer subsidy equivalent», dvs. støttens andel av brutto produksjonsverdi i sektoren,
-målt i prosent. I gjennomsnitt for alle OECD-land
-har PSE falt fra knapt 40 pst. i 1986 til knapt 20 pst.
-i 2013. Også i Norge har støtteintensiteten falt,
-
-men mindre enn gjennomsnittet i OECD. Fallet
-etter tusenårsskiftet henger i stor grad sammen
-med økte verdensmarkedspriser som isolert sett
-har bidratt til redusert skjermingsstøtte. De relativt lave nivåene på støtten i 2007 og 2013 kan
-knyttes til ekstraordinært høye verdensmarkedspriser disse årene. Fluktuasjoner i valutakurser
-påvirker også skjermingsstøtten.
-Dersom norsk støttenivå skulle vært redusert
-til gjennomsnittlig nivå i OECD (eller EU) i 2013,
-ville det innebære en støttereduksjon på 17 mrd.
-kroner, eller om lag 80 pst. ved uendret produksjonssammensetning og -omfang. Bruttoinntektene i sektoren hadde i så fall blitt redusert med
-40 pst.
-Ifølge OECD utgjorde den samlede støtten til
-jordbruket i Norge 21,5 mrd. kroner i 2013 (herav
-skjermingsstøtte 7,6 mrd. kroner, budsjettstøtte
-12,98 mrd. kroner og skattesubsidier/jordbruksfradraget 1 mrd. kroner). Dette tilsvarer 450 000
-kroner per årsverk og 53 pst. av brutto inntekter i
-sektoren (prosent PSE). Bevilgningen til jordbruksavtalen på statsbudsjettet for 2015 er på 14,3
-mrd. kroner, eller om lag 310 000 kroner per
-
-7
-
-8
-
-OECDs årlige PSE-beregninger omfatter i prinsippet all
-støtte direkte til primærprodusentene. Jordbruksfradraget
-er inkludert, men ikke andre skatteutgifter. Vel 2 mrd. kroner av bevilgningen til jordbruksavtalen regnes ikke som
-direkte til primærprodusentene.
-OECDs anslag for budsjettstøtte avviker fra budsjettstøtten
-i tabell 13.1 fra bevilgningen til jordbruksavtalen på grunn
-av ulike sektoravgrensninger.
-
-Støtte som andel av bruttoproduksjonsverdi
-100
-
-100
-OECD
-
-Australia
-
-EU
-
-Japan
-
-Norge
-
-Sveits
-
-USA
-
-New Zealand
-
-80
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-
-0
-
-0
-1986
-
-1988
-
-1990
-
-1992
-
-1994
-
-1996
-
-1998
-
-2000
-
-2002
-
-2004
-
-2006
-
-2008
-
-2010
-
-2012
-
-Figur 13.7 Jordbruksstøtte i OECD 1986–2013. Støtte som andel av bruttoproduksjonsverdi. Prosent
-Kilde: OECD.
-
-[Side 231]
-
-231
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Jordbruksstøtte per årsverk
-600
-
-Inntektsutvikling og lønnsvekst
-600
-
-Skjermingsstøtte
-500
-
-Jordbruksfradraget
-
-225
-
-225
-
-200
-
-200
-
-175
-
-175
-
-150
-
-150
-
-125
-
-125
-
-100
-
-100
-
-75
-
-75
-
-500
-
-Budsjettstøtte
-400
-
-400
-
-300
-
-300
-
-200
-
-200
-
-100
-
-100
-
-50
-
-Lønnstakere reelt
-
-25
-0
-1986 1990 1994 1998 2002 2006
-
-Kapittel 13
-
-0
-2013
-
-Figur 13.8 Norsk jordbruksstøtte per årsverk.
-1986–2013. Tusen 2013-kroner
-Kilde: OECD.
-
-årsverk. Bevilgningen har de senere årene vært
-høyere enn den samlede avkastningen på arbeid
-og kapital i sektoren. På toppen av dette kommer
-skjermingsstøtte og skattesubsidier.
-Figur 13.8 viser utviklingen i norske jordbrukssubsidier per årsverk i perioden 1986–2013,
-målt i faste 2013-kroner. Målt på denne måten var
-støttenivået relativt stabilt fram til 2007. Etter 2007
-har støttenivået økt med 35 pst.
-Inntektsutvikling
-Figur 13.9 viser inntektsutviklingen i jordbruket
-(jordbruksavtalens viktigste resultatmål; vederlag til arbeid og egenkapital pluss verdien av jordbruksfradraget) sammenlignet med lønnsveksten
-(gjennomsnittet av alle lønnstakere) siden 1970.
-Inntektsutvikling og inntektsfordeling er dominerende tema i jordbruksoppgjøret.
-Etter Stortingets «opptrappingsvedtak» i 1975
-økte subsidiene og årsverksinntektene i jordbruket kraftig noen år. Fra begynnelsen av 1980-tallet
-bidro det høye investeringsnivået til overproduksjon og fallende inntekter. Jordbruket hadde deretter gjennomgående en svak inntektsutvikling
-sammenlignet med lønnsveksten fram til 2006.
-Etter 2006 har jordbruksinntektene økt vesentlig
-sterkere enn lønnsveksten. Dette må bl.a. ses i
-sammenheng med opptrappingen av subsidiene i
-denne perioden.
-
-0
-1970
-
-Jordbruket reelt
-1980
-
-1990
-
-2000
-
-50
-25
-0
-2014
-
-Figur 13.9 Inntektsutvikling i jordbruket (vederlag til arbeid og egenkapital per årsverk) og
-lønnsvekst (lønn per normalårsverk). Indeks 1975
-= 100
-Kilder: Budsjettnemnda for jordbruket og Statistisk sentralbyrå.
-
-Nær 90 pst. av realinntektsveksten i sektoren i
-perioden 1975–2013 skjedde i «opptrappingsperioden» fram til 1981 og i årene fra 2006. Det er
-samtidig verdt å merke seg at den kraftige inntektsveksten de senere årene (så langt) ikke er
-korrelert med produksjonsvekst eller redusert
-bruksnedleggelse.
-En stor og økende andel av bøndene har sitt
-hovedyrke utenfor jordbruket. Nær halvparten av
-jordbrukshusholdningene hentet mindre enn
-10 pst. av husholdningsinntektene fra jordbruket i
-2012, jf. figur 13.10. Bare 1/5 av jordbrukshusholdningene hadde jordbruk som hovedinntektskilde. Jordbruksinntektenes andel av husholdningsinntektene er størst i melkeproduksjonen og
-lavest i kornproduksjon og sauehold.
-Jordbrukshusholdninger der næringsinntekten utgjør mindre enn 10 pst. av brutto husholdningsinntekt mottar om lag ¼ av totale produksjonstilskudd. Generelt er støtteintensiteten (budsjettstøtte per produsert enhet) avtakende med
-produksjonsomfanget. Støttesystemet favoriserer
-derfor bønder med lav produktivitet som i liten
-grad har jordbruk som inntektskilde. Summen av
-budsjett-, skjermingsstøtte og skattesubsidier per
-årsverk vil likevel gjennomgående øke med
-bruksstørrelsen.
-
-[Side 232]
-
-232
-
-NOU 2015: 1
-
-Kapittel 13
-
-Produktivitet – grunnlag for vekst og velferd
-
-Jordbruksbedrifter fordelt etter næringsinntekt fra jordbruket
-35
-
-35
-30
-
-1999
-
-2012
-
-30
-
-25
-
-25
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-0
-
-0
-0
-
-<10
-
-10–49
-
-50–89
-
->90
-
-Figur 13.10 Jordbruksbedrifter fordelt etter næringsinntekt fra jordbruket som andel av brutto husholdningsinntekt. Prosent
-Kilde: Budsjettnemnda for jordbruket.
-
-Forvaltningsmessige kostnader
-Landbruks- og matdepartementet (LMD) har
-anslått den samlede sysselsettingen i landbruksforvaltningen til om lag 2 000 årsverk. Disse er
-fordelt på LMD (150), Mattilsynet, Statens landbruksforvaltning (SLF, nå Landbruksdirektoratet)
-og Reindriftsforvaltningen (630), Fylkesmannen
-(330), Innovasjon Norge (100) og den kommunale
-landbruksforvaltningen (780). Disse tallene innebærer at det er om lag én «landbruksbyråkrat»
-per 30 bønder, skogbrukere og reineiere. Tollmyndighetenes kostnader ved forvaltning av
-importvernet kommer i tillegg til dette.
-Det er vanskelig å finne sammenlignbare tall
-for andre land. SLF har anslått at forvaltning og
-kontroll av tilskudd til jordbruket utgjør 460
-årsverk i Norge og 700 årsverk i Sverige.
-Selvforsyning, arealutvikling og jordvern
-Hensynet til matvareberedskap, produksjon og
-selvforsyning står sentralt i landbrukspolitikken,
-og kanskje mer sentralt etter hvert som rene distriktspolitiske hensyn er blitt mindre relevante.
-Tabell 13.4 viser utviklingen i det mest brukte
-målet på selvforsyning; den norskproduserte
-andelen av matvareforbruket målt på kaloribasis.
-Denne andelen har ligget stabilt omkring 50 pst.
-over mange tiår, med noen unntak som i hovedsak
-skyldes varierende kornavlinger. Sukker og matkorn er de viktigste kalorikildene som i stor grad
-
-importeres. Husdyrproduksjonen, og især den
-ensidig kraftfôrbaserte produksjonen (egg, kylling og gris), er avhengig av import av proteinråvarer og vil antakelig raskt bli redusert uten tilgang på slik import. Dette er reflektert i forskjellen mellom andre og tredje linje i tabellen.
-Hjemmemarkedsandelen på kaloribasis sier
-svært lite om matvareberedskap og forsyningsevne i en krisesituasjon, bl.a. fordi dette målet
-ikke tar hensyn til muligheten for omlegging av
-produksjon og kosthold, og fordi det ikke tar hensyn til at Norge er en betydelig netto eksportør av
-matvarer når sjømat inkluderes. Volumet av norsk
-sjømatproduksjon er mer enn 8 ganger høyere
-enn den samlede kjøttproduksjonen, og i størrelsesorden én million tonn fisk står til enhver tid i
-norske merder som en «forsyningsreserve». I
-2013 var eksportverdien av sjømat 60 mrd. kroner,
-mens den samlede importen av mat hadde en
-verdi på om lag 35 mrd. kroner. Norge er dermed
-blant verdens største netto eksportører av mat
-målt per innbygger. Tallene i tabellen fanger bare
-opp den delen av sjømatproduksjonen som konsumeres i Norge. Under 2 pst. av kaloriforbruket
-kommer fra sjømat.
-Jordbruksarealet i Norge nådde sitt høyeste
-nivå i moderne tid rundt årtusenskiftet. Siden har
-arealet blitt redusert med om lag 5 pst., hvorav
-om lag 3 pst. kan tilskrives forbedret registrering
-som følge av innføring av digitale kart over en
-periode på noen år etter 2005.
+*De største verdiene ligger i selskaper der begrunnelsen for det statlige eierskapet er å beholde hovedkontor i Norge. Denne gruppen omfatter meget ulike selskaper med ulik begrunnelse for dagens eierskap. Statlig eierskap med mål om forankring av hovedkontor kan være begrensende for eierkonstellasjoner som kan fremme produktivitet, bl.a. gjennom teknologispredning og synergier. Verdien av å beholde hovedkontor i Norge bør vurderes grundig for det enkelte selskap i denne gruppen. I de tilfeller man finner at samfunnet er tjent med et statlig eierskap for å beholde hovedkontor i Norge, bør eierskapet i de fleste tilfeller kunne reduseres til 34 pst. Nedsalg mot dette nivået vil kunne øke mangfold og dynamikk i eierkompetansen uten at statlig innflytelse på vesentlige eierspørsmål, som f.eks. plassering av hovedkontor, reduseres.*

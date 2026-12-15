@@ -1,966 +1,166 @@
-# NOU 2019: 7, del 9 av 24 (side 121–130)
+# NOU 2019: 7, del 9 av 23
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2019/0b4d62bb-nou-2019-7.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2019-7/id2637967/
 - Original-PDF: https://www.regjeringen.no/contentassets/b9ac9f756f21467f8a3230e9a8cdafa4/no/pdfs/nou201920190007000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 19 tabeller, 99 figurer, 240 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 121]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-trygd. En av årsakene er som nevnt at det har
-vært en økning i andelen som blir uføretrygdede
-som 18-åringer, blant annet fordi flere barn med
-alvorlige helseproblemer når voksen alder. Blant
-de som har fått innvilget uføretrygd før fylte 20 år,
-er psykisk utviklingshemming, medfødte misdannelser og kromosomavvik de viktigste medisinske
-årsakene. Disse diagnosene utgjorde 57 prosent i
-2015. Som det framgår av forrige avsnitt forklarer
-imidlertid dette bare en mindre del av økningen i
-andelen av 29-åringene som mottar arbeidsavklaringspenger eller uføretrygd.
-Ut over dette er det ikke grunn til å anta at
-økningen skyldes at helsetilstanden i befolkningen generelt har blitt dårligere de seneste tiårene.
-Det er derimot indikasjoner på det motsatte, for
-eksempel økt levealder. Mange sykdommer kan
-også behandles mer effektivt og med bedre resultat.
-Blant mottakere av arbeidsavklaringspenger i
-aldersgruppen 18–29 år hadde 70 prosent en psykisk lidelse i 2018. For uføre er siste diagnoseoversikt fra 2015. Da hadde 63 prosent av de uføre i
-aldersgruppen 18–29 år en psykisk lidelse. Andelene er høyere enn i eldre aldersgrupper, og andelene har økt i likhet med andelene for hele befolkningen.
-I Sintefs evaluering av arbeidsavklaringspenger fra 2015 (Mandal m.fl. 2015) pekes det på at
-innføringen av arbeidsavklaringspenger medførte
-at nye grupper oppfyller vilkårene sammenlignet
-med de tre forutgående ordningene (dvs. attføringspenger, rehabiliteringspenger og tidsbegrenset uførestønad). Blant annet gjelder dette unge
-mennesker uten opptjent inntektsgrunnlag, og
-uten forutgående sykepengerettigheter, som kan
-komme inn på ordningen uten karenstid. Andre
-analyser underbygger at dette har funnet sted (for
-eksempel Kann og Kristoffersen 2015 og Kann
-m.fl. 2016a). Sintef peker på at unge som mottar
-arbeidsavklaringspenger ofte har en diffus eller
-sammensatt problematikk som er vanskelig å
-diagnostisere, og at de unge i mange tilfeller får
-en psykisk diagnose. Sintef mener det ofte handler om psykiske symptomer, mestringsproblemer, sosiale problemer og dårlig selvtillit. Langeland m.fl. (2016) peker på at statistikkgrupperingen lettere psykiske lidelser ofte er rent symptombaserte diagnoser, og at det er en gråsone for hva
-som kan anses som nedsatt arbeidsevne med
-«sykdom, skade eller lyte» som vesentlig medvirkende årsak, og hva som er nedsatt arbeidsevne
-av andre, ikke-medisinske grunner.
-Folkehelseinstituttet (2016) finner at det har
-vært en vekst i psykiske plager blant unge. Ifølge
-
-119
-
-Kapittel 6
-
-Folkehelseinstituttet er det uklart om utviklingen
-speiler at ungdom er blitt sykere generelt, eller
-om det også skyldes en økt tendens til å diagnostisere mer generelle mestringsproblemer knyttet til
-forhold som frafall fra skole, sosial mistilpasning
-og rus.
-Det er isolert sett bra at helseplager diagnostiseres, og at riktig medisinsk behandling dermed
-kan gis. Problemet er at det i mange tilfeller kan
-føre til fokus på helsemessige begrensninger
-framfor muligheter med tanke på arbeid. En stor
-del av de som i dag mottar midlertidige ytelser
-som sykepenger og arbeidsavklaringspenger, har
-lidelser som best kan behandles kombinert med
-arbeid. Arbeid kan i mange tilfeller være helsefremmende.
-Selv om inngangskriteriet til arbeidsavklaringspenger nylig ble presisert til å gjelde personer der helseproblemer er en vesentlig medvirkende årsak til den nedsatte arbeidsevnen, er det
-grunn til å tro at dagens ordning også rommer
-mange unge som primært har andre utfordringer.
-Det er flere faktorer som bidrar til medikalisering, der unge med svak tilknytning til arbeidslivet kommer inn på en helserelatert ytelse, først og
-fremst arbeidsavklaringspenger. En årsak er at
-mangel på arbeid i seg selv kan være sykeliggjørende, slik at noe som kan begynne som en ledighetssituasjon, utvikler seg til et helseproblem. En
-annen årsak er at arbeidsavklaringspenger gjerne
-gir høyere inntekt enn andre mulige ytelser for
-unge, eller at det kan være det eneste alternativet
-utenom økonomisk sosialhjelp.
-Medikalisering knyttet til mottak av inntektssikring
-Det er mange ulike medisinske problemer som er
-forenlige med å være i arbeid. Ettersom det er et
-krav om sykmelding eller legeerklæring for å få
-en helserelatert ytelse, har mottakerne av disse
-ytelsene per definisjon et dokumentert helseproblem. Helseproblemer utelukker imidlertid ikke
-muligheten til helt eller delvis å være i arbeid.
-Legeerklæringen skal derfor også inneholde en
-medisinsk vurdering av arbeids- og funksjonsevnen. Denne vurderingen inngår som en del av
-arbeidsevnevurderingen, som er obligatorisk for å
-få innvilget arbeidsavklaringspenger.
-Ved innføringen av arbeidsavklaringspenger i
-2010 økte andelen nye mottakere som ikke kom
-fra sykepenger betydelig, og den har økt ytterligere de påfølgende årene. Andelen var om lag 30
-prosent ved utgangen av 2009 og 43 prosent ved
-utgangen av 2018. Blant unge under 30 år var det
-78 prosent som ikke kom fra sykepenger ved
-
-[Side 122]
-
-120
-
-Kapittel 6
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-utgangen av 2018, en økning fra 67 prosent i 2011.
-Se også omtale under avsnitt 6.4.
-I de tilfeller der 100 prosent uføretrygd innvilges for en 18-åring, er det sjelden at arbeidsevnen
-bedres slik at den uføretrygdede etter hvert kan
-forsørge seg selv ved eget arbeid i et ordinært
-arbeidsliv. Også blant unge som kommer over på
-uføretrygd etter først å ha mottatt arbeidsavklaringspenger, er det erfaringsmessig få som kommer tilbake til arbeid. Økt andel uføre i yngre
-aldersgrupper vil derfor over tid forplante seg
-oppover i aldersfordelingen, og isolert sett trekke
-i retning av en høyere andel uføre i befolkningen.
-Fevang m.fl. (2016) finner at det har skjedd en
-utvikling i retning av at personer som tidligere
-ville fått dagpenger eller økonomisk sosialhjelp, i
-større grad får arbeidsavklaringspenger (eller en
-av forløperne før 2010). Ifølge forfatterne foreligger det en uforklart økning i andelen av nye
-ytelsesmottakere som starter på arbeidsavklaringspenger, og en uforklart reduksjon i andelen
-av nye ytelsesmottakere som starter på dagpenger, i perioden fra 1993 til 2007. Med forbehold
-om at det kan ha skjedd en forverring av helsetilstand på individnivå, tolker Fevang m.fl. disse
-uforklarte endringene som en vridning i ytelsestildeling fra dagpenger og økonomisk sosialhjelp til
-arbeidsavklaringspenger over perioden. Noe av
-vridingen fra dagpenger til arbeidsavklaringspenger kan ha vært drevet av endrede konjunkturforhold. Når det kontrolleres for dette, finner de fortsatt en vridning mellom ytelsene, men noe svakere.
-Arbeids- og velferdsdirektoratet (2017) har
-også påpekt at arbeidsavklaringspenger i noen
-grad erstatter sosialhjelp og kvalifiseringsprogrammet som fattigdomsreduserende tiltak og
-økonomisk sikkerhetsnett.
-Utformingen av inntektssikringsordningene kan bidra
-til medikalisering
-Utformingen av inntektssikringsordningene kan i
-flere sammenhenger trekke i retning av medikalisering.
-Mistrivsel, samarbeidsproblemer og konflikter
-på arbeidsplassen kan være belastende, og kan
-over tid utvikle seg til et helseproblem. Det kan i
-slike situasjoner være nærliggende å benytte
-muligheten til sykmelding, selv om helsetilstanden i seg selv ikke nødvendigvis er uforenlig med
-å være i arbeid. I mange tilfeller vil dette på kort
-sikt være kostnadsfritt for den enkelte. Et lengre
-sykefravær kan imidlertid ha negative virkninger
-for deltakelsen i arbeidslivet, som arbeidstakeren
-
-for sent tar innover seg. Tilsvarende kan utformingen av sykepengeordningen bidra til at arbeidsgivere legger for liten vekt på forebyggende
-arbeidsmiljøtiltak. Sykepengeordningen drøftes
-nærmere i kapittel 7.
-For unge som ikke finner jobb, vil arbeidsavklaringspenger gjerne være det økonomisk gunstigste alternativet. Det gir noe høyere og mer
-varig inntekt enn dagpenger. For personer uten
-rett til dagpenger, vil det i mange tilfeller være det
-eneste alternativet utenom økonomisk sosialhjelp.
-For saksbehandleren i NAV kan mangelen på like
-gode alternative ytelser gjøre det vanskelig å ikke
-innvilge en helserelatert ytelse. For kommunen
-gir det besparelser dersom marginale grupper
-mottar arbeidsavklaringspenger finansiert av staten framfor en kommunal ytelse.
-Enkelte typer tiltak er mer tilgjengelig for personer med nedsatt arbeidsevne, herunder mottakere av arbeidsavklaringspenger, enn for ordinære arbeidssøkere. Utdanning som tiltak er for
-eksempel lettere å få for de med nedsatt arbeidsevne, se kapittel 10. Det kan også bidra til at for
-mange søker seg mot en helserelatert ytelse.
-Arbeidsevnevurderingene i NAV har en sentral plass i beslutningsgrunnlaget for vedtak om
-arbeidsavklaringspenger og uføretrygd. Disse
-vurderingene er mer helhetlige og relasjonelle
-enn legeerklæringene, i den forstand at brukerens arbeidsevne blir vurdert mot mulighetene i
-arbeidsmarkedet. I en slik prosess kan det blant
-annet avdekkes om personen primært har et
-helse- eller et kompetanseproblem. I mange tilfeller er det likevel vanskelig å skille mellom slike
-årsaksforhold, særlig for personer som mangler
-arbeidserfaring eller har vært lenge ute av
-arbeidslivet. Mye tyder på at arbeidsevnevurderingene i praksis har fått et for stort fokus på helsemessige begrensninger, og at de er for lite
-arbeidsrettet. Kapittel 11 omtaler arbeidsevnevurderingene nærmere.
-Uheldige konsekvenser av medikalisering for tilknytning til arbeidslivet
-Studier tyder på at å motta en helserelatert ytelse
-kan svekke mulighetene for senere tilknytning til
-arbeidslivet, sammenlignet med å motta en annen
-ytelse: «Å sette en diagnose kan gi en form for innlåsing i trygdesystemet på noe som i realiteten er
-et inntekts- eller arbeidsledighetsproblem» (Kann
-m.fl. 2016a).
-Schreiner (2016) undersøker effekten på tilknytningen til arbeidsmarkedet av at unge personer får arbeidsavklaringspenger i stedet for dag-
-
-[Side 123]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-penger eller økonomisk sosialhjelp. Studien utnytter at tilbøyeligheten til å tildele arbeidsavklaringspenger (og de tidligere ytelsene) har økt
-over tid, og at denne utviklingen har vært sterkere
-i noen kommuner enn i andre. Resultatene antyder at inntektssikringssystemet gjennom de siste
-to tiårene har bidratt til en medikalisering av unge
-personer til arbeidsavklaringspenger. Ifølge studien har dette bidratt til en reduksjon i senere deltakelse i arbeidsmarkedet, og økt sannsynlighet
-for å bli uføretrygdet. Det samsvarer med evalueringer fra Danmark som tyder på at å få innvilget
-en helserelatert ytelse istedenfor andre ytelser
-reduserer den senere tilknytningen til arbeidslivet
-og utdanningssystemet (Philip m.fl. 2016).
-Problemstillinger knyttet til inntektssikring for unge
-under 30 år
-Unge under 30 år har potensielt et langt arbeidsliv
-foran seg. Tapet er derfor stort både for den
-enkelte og for samfunnet, dersom personer allerede fra ung alder blir stående varig utenfor
-arbeidslivet.
-Regelverket for ulike inntektssikringsordninger er i hovedsak det samme for alle voksne mellom 18 og 67 år, uavhengig av alder. Det er noen
-unntak der unge kan få lavere minsteytelser, eller
-at størrelsen på minsteytelsen er høyere for de
-som blir syke i ung alder. Hovedbildet er likevel at
-regelverket er det samme uavhengig av alder. De
-fleste unge har lav eller ingen arbeidsinntekt. På
-grunn av minsteytelser i trygdeordningene, kan
-ytelsene bli høye sammenlignet med tidligere inntekt.
-Figur 6.2 viser at i aldersgruppen 18–24 år er
-inntektsnivået betydelig høyere for personer som
-mottar trygd hele året enn for de som ikke mottar
-trygd. Medianinntekten for trygdemottakere i
-denne aldersgruppen er rundt 30 prosent høyere
-enn medianinntekten for de uten trygd. Dette gjelder selv om vi her bruker et utvidet inntektsbegrep som inkluderer studielån i tillegg til trygdeytelser, sosialhjelp og andre inntekter, for i størst
-mulig grad inkludere alle midler som er til disposisjon.
-Det høye inntektsnivået for unge helårsmottakere av trygd sammenlignet med unge som ikke
-mottar trygd, står i kontrast til situasjonen i de
-øvrige aldersgruppene, der medianinntekten for
-trygdemottakere typisk ligger 30–40 prosent
-under medianinntekten for personer uten trygd i
-samme aldersgruppe.
-Figuren viser også inntekt i 3. desil for personer som ikke mottar trygd. 3. desil er gjennom-
-
-121
-
-Kapittel 6
-
-snittsinntekten av de 20 til 30 prosent laveste inntektene. Inntekt i 3. desil er et egnet referansepunkt for trygdeytelsene, fordi dette inntektsnivået tilsvarer medianinntekten for helårsmottakere av trygd, dersom vi ser på hele befolkningen
-i aldersgruppen 18–66 år. Figur 6.2 viser at det er
-store forskjeller mellom ulike aldersgrupper. For
-aldersgruppene over 30 år ligger medianinntekten
-for helårsmottakere av trygd typisk 10–20 prosent
-lavere enn inntekten for ikke-mottakere av trygd i
-3. desil. For aldersgruppen 18–24 år ligger derimot medianinntekten for trygdemottakere nærmere tre ganger så høyt som inntekten for ikkemottakere av trygd i 3. desil i samme aldergruppe.
-I figur 6.3 er tallene brutt ned på ettårig alder.
-Det framgår at for unge under 22 år har helårs
-trygdemottakere i gjennomsnitt høyere inntekt
-enn de som ikke mottar trygd. For alle ettårsgruppene under 28 år er medianinntekten for trygdemottakere høyere enn inntekten i 3. desil for ikkemottakere av trygd.
-En sentral årsak til at unge trygdemottakere
-har høye inntekter sammenlignet med andre i
-samme aldersgruppe, er nivået på minsteytelsen i
-inntektssikringsordningene. For unge under 30,
-og særlig under 25 år, er minsteytelsen høy sammenlignet med medianinntekten. En person på 21
-år som mottar uføretrygd på minstenivå, vil dermed ha langt høyere inntekt enn medianinntekten
-for 21-åringer. For voksne over 30 år er trygdeytelsene lave i forhold til medianinntekten.
-Det er flere grunner til at trygdeytelsene for
-unge bør ses i sammenheng med inntektsnivået
-for andre personer i samme aldersgruppe. En viktig grunn er økonomiske insentiver. Inntektsnivået for andre personer i samme aldersgruppe gir
-et bilde av hva en trygdemottaker kan regne med
-å disponere dersom han eller hun ikke mottar
-trygd. Figur 6.2–6.3 tyder dermed på at unge
-trygdemottakere gjennomgående vil komme betydelig bedre ut økonomisk på kort sikt ved å være
-trygdet enn dersom de ikke mottok trygd. Det gir
-en uheldig insentivvirkning som trolig bidrar til at
-flere blir trygdet. Samtidig er det på lang sikt betydelige gevinster ved å være i arbeid framfor å
-motta trygd, se avsnitt 5.5.
-En annen viktig grunn til å sammenligne trygdeytelsene med inntektsnivået for andre i samme
-aldersgruppe er at fattigdom i et rikt land som
-Norge i stor grad er et relativt begrep. I en slik
-sammenheng er det rimelig å sammenligne inntektsnivået med andre i samme aldersgruppe,
-både fordi dette ofte vil være den sosiale
-omgangskretsen, og fordi personer på samme
-alder er et naturlig referansepunkt. For unge kan
-
-[Side 124]
-
-122
-
-NOU 2019: 7
-
-Kapittel 6
-
-Arbeid og inntektssikring
-
-450
-
-450
-
-400
-
-400
-
-350
-
-350
-
-300
-
-300
-
-250
-
-250
-
-200
-
-200
-
-150
-
-150
-
-100
-
-100
+## Reformer og utvikling i andre land
 
-50
+I Sverige og Nederland har det vært en betydelig nedgang i sykefraværet og i tilgangen til uføretrygd, mens Danmark har hatt et stabilt lavt nivå i bruken av helserelaterte ytelser, se kapittel 4. Landene har gjennomført betydelige reformer i inntektssikringsordningene de siste tiårene. Mens Sverige har gjennomført flere innstramminger i inntektssikringsordningene, har Nederland flyttet mye av ansvaret for helserelaterte ytelser over på arbeidsgivere. Danmark har de senere årene gjort flere endringer for å gjøre inntektssikringsordningene mer arbeidsrettede, og har blant annet gjort det vanskeligere å få innvilget varig uføretrygd.
 
-50
-0
-
-0
-18-66 år
+### Sverige
 
-18-24 år
+Figur 5.11 viser utviklingen i bruk av enkelte inntektssikringsordninger i Sverige. Uføreandelen steg fra slutten av 1990-tallet til en topp i 2003, men har deretter falt betydelig. Sykefraværet har variert over tid, med en nedgang i første del av 1990-tallet, og deretter en økning fram til 2002–2003. Sykefraværet falt så fram til 2010, og det har deretter økt svakt igjen. Andelen mottakere av dagpenger fra a-kassene har falt de siste ti årene, noe som er blitt delvis motsvart av en økning i antall arbeidsledige som mottar aktivitetsstøtte (tiltakspenger).
 
-25-29 år
+\[:figur:figX-X.jpg\]
 
-De som mottar trygd hele året (median)
+Mottakere av inntektssikringsytelser i Sverige i prosent av befolkningen
 
-30-39 år
+Figuren viser antall uføretrygdede i prosent av befolkningen 20–64 år, sykefravær i prosent av alle ansatte og mottakere av dagpenger i prosent av befolkningen 15–64 år.
 
-40-49 år
+Eurostat, Försäkringskassan og Inspektionen för arbetslöshetsförsäkringen (IAF)
 
-50-59 år
+Sterke svingninger i sykefraværet
 
-60-66 år
+Det svenske sykefraværet har svingt betydelig de siste tiårene, samtidig som det har blitt iverksatt mange og samtidige endringer i sykepengeordningen. Dette gjør det krevende å identifisere kausale sammenhenger bak endringer i sykefraværet.
 
-De som ikke mottar trygd (3. desil)
+Sykefraværet økte på 1980-tallet før det begynte å falle kraftig i første halvdel av 1990-tallet. Forskningen gir ikke noe entydig svar på årsakene til fallet. Henrekson og Persson (2004) finner at den kraftige økningen i arbeidsledigheten fra 1991 bidro til å redusere sykefraværet.
 
-De som ikke mottar trygd (median)
+Det ble gjennomført flere innstramminger, ved at kompensasjonsgraden på kort- og langvarig sykefravær ble redusert i 1991, 1992 og i 1993. En arbeidsgiverperiode på 14 dager ble innført i 1992 og karensdag ble innført i 1993 (OECD 2010). Henrekson og Persson (2004) finner at reduksjonen i kompensasjonsgrad i 1991 bidro til å redusere sykefraværet, selv om resultatene kompliseres av den kraftige økningen i arbeidsledighet som skjedde samtidig. Johansson og Palme (2002) finner at endringen i 1991 førte til både færre sykefraværstilfeller og kortere fraværsperioder. Innføring av karensdag hadde imidlertid ikke en positiv effekt, siden færre sykefraværstilfeller ble oppveid av lengre fravær per sykmeldt (Johansson og Palme 2005).
 
-Figur 6.2 Inntekt for personer som mottar trygd gjennom hele året vs. de som ikke mottar trygd, etter
-alder. 18–66 år. Inntekt i tusen kroner. 2016
-Personer som mottar trygd hele året omfatter de som mottar minst en av ytelsene uføretrygd, arbeidsavklaringspenger, dagpenger,
-tiltakspenger, overgangsstønad, kvalifiseringsstønad eller introduksjonsstønad i alle månedene i året. Inntekt er her definert som
-personlig inntekt etter skatt, tillagt utbetalt studielån. Personlig inntekt etter skatt omfatter yrkesinntekter, kapitalinntekter, skattepliktige overføringer (trygd mv.) og skattefrie overføringer (barnetrygd, økonomisk sosialhjelp mv.), der utliknet skatt og negative
-overføringer er trukket fra. Alder er ved utgangen av året. Statistikken gjelder for hele inntektsåret 2016. 3. desil er gjennomsnittsinntekten av de 20 til 30 prosent laveste inntektene.
-Kilde: Statistisk sentralbyrå
-
-400
-
-400
-
-350
-
-350
-
-300
-
-300
-
-250
-
-250
-
-200
-
-200
-
-150
-
-150
-
-100
-
-100
-
-50
-
-50
-
-0
-
-18 år
-
-19 år
-
-20 år
-
-21 år
-
-22 år
-
-De som mottar trygd hele året (median)
-
-23 år
-
-24 år
-
-25 år
-
-De som ikke mottar trygd (median)
+Mellom 1998 og 2003 økte sykefraværet, før det igjen begynte å falle. Årsaken til økningen i sykefraværet er usikker. Økningen sammenfalt med en reduksjon i arbeidsledigheten, noe som kan ha bidratt til økt sykefravær. Lidwall (2010) finner en sammenheng mellom økningen i sykefraværet og forverring av arbeidsmiljøet på svenske arbeidsplasser, samt en sammenheng mellom økt sykefravær og livsstilsfaktorer som alkoholforbruk og overvekt. OECD (2010) peker på flere økninger i kompensasjonsgradene i sykepengeordningen på slutten av 1990-tallet, blant annet i 1998, som en mulig forklaring på økningen i sykefraværet. Flere studier finner at økningen i kompensasjonsgraden i 1998 førte til en økning i sykefraværet (Henrekson og Persson 2004; Hesselius og Persson 2007), men det er usikkert hvor stor del av økningen i sykefraværet som kan tilskrives dette.
 
-26 år
+Det er også uklart hva som forårsaket nedgangen i sykefraværet mellom 2003 og 2010. I denne perioden ble oppfølgingen av de sykmeldte håndtert mer enhetlig, strengt og systematisk, blant annet gjennom sammenslåingen av de svenske trygdeetatene i 2005. Innføringen av beslutningsstøtte, tidsbegrensninger i sykepengeordningen og rehabiliteringskjeden (se boks 11.2) i 2007–2008 kan ikke forklare fallet i 2003, men kan ha bidratt til å forlenge fallet i sykefraværet. Holdningsendringer blant leger og arbeidstakere er også blitt pekt på som en mulig bidragsfaktor (Arbeidsdepartementet 2010). Økningen i sykefraværet siden 2010 skyldes både flere nye sykefraværstilfeller og økt varighet per tilfelle. Økningen kan blant annet skyldes at den tidsbegrensede uføretrygden ble avviklet i 2008, noe som førte til at flere ble værende på forlengede sykepenger.[^6]
 
-27 år
+Siden 2015 har utviklingen snudd på nytt og sykefraværet har blitt noe redusert.
 
-28 år
+Innstramming i inngangsvilkårene til uføretrygd
 
-29 år
+Figur 5.12 viser utviklingen i tilstrømmingen til uføreytelser i Norge og Sverige siden 2003. Antall nye mottakere i Sverige har falt kraftig siden 2004, med et særlig stort fall i årene 2005–2010. Mens det i 2004 ble innvilget uføretrygd til i underkant av 70 000 personer i 2004, ble det kun innvilget uføretrygd til om lag 8 000 personer i 2010. Det har særlig vært en sterk nedgang i uføreandelene blant eldre. Ifølge Forslund (2019) kan strengere inngangsvilkår for uføretrygd ha vært det viktigste tiltaket bak økningen i yrkesaktive eldre siden midten av 1990-tallet.
 
-0
+\[:figur:figX-X.jpg\]
 
-De som ikke mottar trygd (3. desil)
+Antallet nye uføremottakere i prosent av befolkningen 20–64 år
 
-Figur 6.3 Inntekt for personer som mottar trygd gjennom hele året vs. de som ikke mottar trygd, etter
-alder. 18–29 år. Inntekt i tusen kroner. 2016
-Se merknad til figur 6.2. Siden man først kan motta trygdeytelsene fra fylte 18 år, innebærer det at 18-åringene i gjennomsnitt kan
-ha mottatt trygd i om lag et halvt år.
-Kilde: Statistisk sentralbyrå
+Figuren viser andelen nye mottakere av varig uføretrygd (sjukersättning), tidsbegrenset uføretrygd og aktivitetserstatning i Sverige og andelen nye mottakere av uføretrygd i Norge
 
-en sammenligning av inntekt mellom trygdemottakere og andre gi inntrykk av at trygdeytelsene
-er sjenerøse og gunstige sett i forhold til alternativet. Selv om de fleste nok vet at realitetene for noe
+Arbeids- og velferdsdirektoratet og Försäkringskassan
 
-eldre aldersgrupper er en annen, som vist i figur
-6.2, kan en slik sammenligning likevel bidra til at
-flere mottar trygd.
+Nedgangen i sykefraværet har trolig bidratt til redusert overgang til uføretrygd. Det har i tillegg blitt gjennomført flere endringer i både regelverk og praksis som har gjort det vanskeligere å få innvilget uføretrygd. I 1997 ble inngangsvilkårene for eldre strammet inn, med økt krav til nedsatt helse som grunnlag for innvilgelse. I 2005 ble inngangsvilkårene praktisert strengere som følge av sammenslåingen av de svenske trygdeetatene, noe som kan forklare en stor del av fallet i perioden 2005–2008 (Johansson m.fl. 2014).
 
-[Side 125]
+I 2008 ble inngangsvilkårene til ordningen formelt strammet inn, samtidig som den tidsbegrensede uføretrygden ble avviklet. De nye kravene for uføretrygd innebærer at arbeidsevnen skal være varig og irreversibelt nedsatt, og vurderes opp mot alle typer arbeid, også lønnstilskudd og arbeid som ikke er umiddelbart tilgjengelig for søkeren. I tillegg skal alle rehabiliteringsmuligheter være uttømt (Riksrevisionen 2018). Ifølge Försäkringskassan (2017a) er det særlig avviklingen av tidsbegrenset uføretrygd som er hovedårsaken til reduksjonen i uføreandelen.
 
-123
+Innstramminger regelverket for arbeidsledighetstrygd
 
-NOU 2019: 7
-Arbeid og inntektssikring
+Den svenske dagpengeordningen har over tid blitt mindre sjenerøs ved at inntektstaket ved beregning av dagpenger i mange år ikke ble oppjustert i tråd med den alminnelige inntektsutviklingen i Sverige (Pedersen m.fl. 2019).
 
-Disse argumentene taler for at minstenivået i
-inntektssikringsordningene bør reduseres for
-unge mottakere, slik at man i større grad unngår
-at unge personer får høyere inntekt gjennom
-trygd enn de ville fått dersom de ikke hadde de
-helseproblemene som gir rett til trygd. Innsparingene ved reduserte trygdeytelser bør først og
-fremst brukes for å bedre oppfølging og tiltak for
-unge som står i fare for å bli trygdet, med sikte på
-å redusere antall unge trygdemottakere.
-I Danmark mottar sosialhjelpsmottakere
-under 30 år uten fagbrev eller høyere utdanning
-en lavere sats enn andre sosialhjelpsmottakere, se
-kapittel 5. Satsen tilsvarer ordinær utdanningsstøtte, og formålet er å stimulere unge til å studere og tilegne seg en kompetanse som vil gjøre
-dem mer attraktive i arbeidsmarkedet.
-Figur 6.4 viser studiestøtte og minsteytelser i
-ulike inntektssikringsordninger for en enslig person uten barn, og figuren bekrefter bildet om at
-trygdeordningene gir høye ytelser sammenlignet
-med studiestøtten.
-Studiestøtten fra Lånekassen er relativt lav
-sammenlignet med de ulike minsteytelsene. Likevel viser statistikk fra Statistisk sentralbyrå at studenter og trygdemottakere for alle aldersgrupper
-under 30 år har om lag like høye inntekter, inklu-
-
-Kapittel 6
-
-dert studiestøtte.1 Dette skyldes at studenter ofte
-jobber ved siden av studiene. En betydelig del av
-det som angis som inntekt for studentene i denne
-sammenheng, er imidlertid studielån som skal tilbakebetales.
-De medisinske inngangsvilkårene
-De medisinske inngangskravene i de helserelaterte ytelsene (sykepenger, arbeidsavklaringspenger og uføretrygd) kan ha motstridende effekter
-for sysselsettingen. Medisinske inngangsvilkår
-begrenser adgangen til disse ordningene, og det
-kan bidra til flere av de som har mulighet, orienterer seg mot arbeid framfor mottak av ytelser. På
-den annen side er det også en problemstilling at
-ytelsene som kan være lettest tilgjengelig for en
-del unge uten arbeidserfaring, og som har de høyeste utbetalingene og lengst varighet, også har
-helsemessige inngangsvilkår. Det kan bidra til
-sykeliggjøring og fokus på begrensninger framfor
-muligheter.
-Problemer knyttet til sykeliggjøring og fokus
-på helsemessige begrensninger kunne reduseres
-1
-
-Det er sett på studenter som studerer hele året sammenlignet med de som mottar trygd hele året.
-
-300
-
-300
-
-250
-
-250
-
-200
-
-200
-
-150
-
-150
-
-100
-
-100
-
-50
-
-50
-
-0
-
-0
-Før skatt (uten bostøtte)
-
-Etter skatt uten bostøtte
-
-Uføretrygd m ung ufør-tillegg
-AAP/KVP/Intro
-Sosialhjelp liten kommune
-
-Etter skatt inkl. bostøtte
-(Oslo)
-
-Uføretrygd
-KVP/Intro under 25 år
-Maks. stipend fra Lånekassen
-
-Etter skatt inkl. bostøtte
-(liten kommune)
-AAP m ung ufør-tillegg
-Sosialhjelp Oslo
-Støtte fra Lånekassen
-
-Figur 6.4 Studiestøtte og minsteytelser i ulike inntektssikringsordninger for en enslig person uten barn.
-Tusen kroner
-Basert på regelverk og satser for 2019. For stolpene som viser sosialhjelp, er veiledende sosialhjelpssatser for Oslo kommune og
-Rollag kommune i Numedal (liten kommune) lagt til grunn. Sosialhjelpssatser inkluderer ikke støtte til utgifter til bolig og strøm.
-Et konservativt anslag for disse utgiftene er lagt til sosialhjelpssatsene (750 kr i månedlige strømutgifter. Månedlige utgifter til
-bolig som er lagt til grunn er 8 000 kroner i Oslo og 4 000 kroner i Rollag). I beregningene med bostøtte er boutgiftene satt så høyt
-at de tilsvarer maksimalt godkjente boutgifter. Utbetalt bostøtte er avhengig av hvor i landet du bor siden boutgiftene varierer med
-bosted. Kategorien «Etter skatt inkl. bostøtte (Oslo)» betyr at mottaker bor i Oslo. Kategorien «Etter skatt inkl. bostøtte (liten kommune)» betyr at bostøtte er beregnet som om mottaker bor i en liten eller mellomstor kommune. «AAP» er arbeidsavklaringspenger, «KVP» er kvalifiseringsstønad og «Intro» er introduksjonsstønad.
-
-[Side 126]
-
-124
-
-Kapittel 6
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-ved å gjøre andre ordninger, som ikke krever en
-medisinsk diagnose, mer sjenerøse eller lettere
-tilgjengelige. Faren er imidlertid at selv om slike
-mer sjenerøse ordninger isolert sett løser noen
-utfordringer knyttet til medikalisering, kan det
-skape nye utfordringer. Spesielt er det en fare for
-at flere unge samlet sett vil motta en ytelse fra
-NAV. Unge utenfor arbeid eller utdanning er en
-sammensatt gruppe, som spenner fra arbeidsledige som står relativt nær arbeidsmarkedet, men
-som mangler annen inntektssikring mens de
-søker jobb, til personer med vesentlig nedsatt
-arbeidsevne. Dersom det gis mer sjenerøse
-ytelser i ordninger med mindre strenge inngangsvilkår, kan det medføre at unge som i dag kommer
-relativt raskt i arbeid, i stedet blir værende lenger
-på ulike ordninger i NAV.
-Etter ekspertgruppens vurdering er det betydelig risiko knyttet til å åpne opp for bedre inntektssikring med ingen eller lave krav til aktiv deltakelse for grupper som ikke fyller inngangsvilkårene for arbeidsavklaringspenger. Det er fortsatt
-hensiktsmessig med egne ordninger med medisinske inngangskrav.
-Behov for endringer i arbeidsavklaringspenger og
-uføretrygd for unge
-Mange som får innvilget arbeidsavklaringspenger
-i ung alder, sliter med lettere psykiske lidelser, diffuse plager og andre sammensatte problemer. For
-denne gruppen bør både oppfølgingen og krav til
-aktivitet være arbeidsrettet. Selv om oppfølgingen
-av brukere i utgangspunktet skal være uavhengig
-av ytelsen, er det i praksis stor forskjell på oppfølgingen og aktivitetskravene i de ulike ytelsene. At
-arbeidsavklaringspenger er rettet mot personer
-med helseproblemer påvirker trolig oppfølgingsregimet og aktivitetskravene i ordningen. Ekspertgruppen mener at de kommunale ytelsene økonomisk sosialhjelp og kvalifiseringsstønad, i tillegg
-til tiltakspenger, med tilhørende aktivitet er mer
-egnet for en stor gruppe unge som i dag mottar
-arbeidsavklaringspenger.
-Etter ekspertgruppens mening er det for
-mange unge som kommer inn på arbeidsavklaringspenger, og det svekker denne gruppens
-muligheter i arbeidsmarkedet. Vi foreslår derfor
-endringer i regelverket for arbeidsavklaringspenger som vil gjøre denne ordningen mindre attraktiv for unge mennesker, se avsnitt 6.3 og 6.4. Det
-er grunn til å forvente at disse endringene vil
-bidra til å begrense antallet unge mottakere. Dette
-vil trolig motsvares av at noen flere vil kunne
-motta tiltakspenger, kvalifiseringsstønad eller
-
-økonomisk sosialhjelp. Sterkere økonomiske
-insentiver vil også kunne bidra til at flere kommer
-raskere i ordinær utdanning eller arbeid.
-At noen flere unge ledes i retning av kvalifiseringsprogrammet eller deltakelse på arbeidsmarkedstiltak med tiltakspenger framfor arbeidsavklaringspenger, vil være en ønsket utvikling. Det
-fordrer økte ressurser til oppfølging og tiltak, se
-kapittel 10. Flere unge kan da få en inntektssikring mens de får ulike former for bistand fra NAV,
-uten å gå veien om en medisinsk diagnose.
-Hovedstrategien for at færre unge skal
-komme inn i en helserelatert ytelse og bli stående
-varig utenfor arbeidsmarkedet er å kombinere
-innstrammingene i arbeidsavklaringspengeordningen som foreslås i avsnitt 6.3–6.5 nedenfor
-med økte ressurser til tiltak og oppfølging for målgruppen. Bedre økonomiske insentiver og bedre
-oppfølging vil føre til at flere unge kan komme raskere i arbeid eller utdanning.
-
-6.3
-
-Minsteytelsene i arbeidsavklaringspenger
-
-Mange unge sliter med å lykkes i arbeidsmarkedet. Konkurransen om jobbene kan være stor, og
-for unge med lav kompetanse eller helseproblemer vil det være vanskelig å nå fram. For unge
-personer med helseproblemer vil arbeidsavklaringspenger kunne framstå som et attraktivt alternativ. Det vil ofte innebære få krav, og gir en minsteytelse som er god i forhold til alternative inntektsmuligheter. For de yngste aldersgruppene vil
-arbeidsavklaringspenger gi klart høyere inntekt
-enn de fleste andre i samme aldersgruppe får.
-Som drøftet over kan mottak av arbeidsavklaringspenger redusere sannsynligheten for at en
-person kommer i arbeid. Det er derfor viktig å
-gjøre bruken av arbeidsavklaringspenger mindre
-attraktiv for unge personer, slik at færre blir ledet
-inn i en ordning som i mange tilfeller svekker
-deres muligheter i arbeidsmarkedet. Det vil også
-kunne føre til at flere kommer inn på kvalifiseringsprogrammet, og det vil være en ønsket utvikling, se avsnitt 6.6.
-Etter ekspertgruppens vurdering bør det ved
-fastsettelse av minsteytelsen legges vekt på hvilken inntekt andre i samme aldersgrupper har.
-Kvalifiseringsstønaden og introduksjonsstønaden
-er allerede lavere for personer under 25 år. Som
-det framgår av avsnitt 5.6 har også Sverige og
-Danmark lavere ytelser for unge i flere av sine inntektssikringsordninger. I Danmark vil i tillegg
-unge hjemmeboende i flere ordninger ha betyde-
-
-[Side 127]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-lig lavere ytelse enn unge borteboende. I Sverige
-blir svært lave minsteytelser i de helserelaterte
-ytelsene supplert med bostøtte for uføre med
-dokumenterte boutgifter.
-En del grupper, særlig ungdom uten tidligere
-tilknytning til arbeidslivet, har fått lettere tilgang
-til arbeidsavklaringspenger enn til de gamle ordningene. Betydningen av dette forsterkes av de
-klare økonomiske insentivene til å komme på
-arbeidsavklaringspenger for de som ikke har eller
-kommer i jobb. Spesielt for de som ikke har utgifter til husleie, for eksempel fordi de bor hjemme
-hos foreldre, kan en minsteytelse på 2 G (194 000
-kroner) være gunstig økonomisk sett.
-I dag mottar 76 prosent av mottakerne av
-arbeidsavklaringspenger som er under 30 år, minsteytelsen på 2 G. I tillegg har 9 prosent minsteytelsen med ung ufør-tillegget (se omtale nedenfor). Til sammen mottar altså 85 prosent av de
-under 30 år en minsteytelse. Til sammenligning er
-det 27 prosent av de over 30 år som mottar en minsteytelse.
-Aldersdifferensiert minsteytelse
-En reduksjon i minsteytelsen på arbeidsavklaringspenger for personer under en bestemt alder
-til 2/3 av 2 G, tilsvarende nivået for kvalifiseringsstønaden og introduksjonsstønaden for de under
-25 år, vil gi en ytelse på nær 130 000 kroner. Dette
-er 65 000 kroner mindre enn i dag, og gir en ytelse
-etter skatt og uten bostøtte som er på nivå med
-summen av lån og stipend fra Lånekassen (se
-figur 6.4).
-En reduksjon i minsteytelsen for arbeidsavklaringspenger vil innebære en harmonisering med
-introduksjonsstønaden og kvalifiseringsstønaden.
-Det kan bidra til at flere kommer inn i kvalifiseringsprogrammet framfor å motta arbeidsavklaringspenger, i tilfeller der det ikke primært er helseproblemer som er årsaken til mangelen på
-arbeid. Dette vil som nevnt være en ønsket utvikling.
-Lavere minsteytelse vil kunne føre til mer
-bruk av andre ordninger, særlig for mottakere
-som ikke bor hjemme sammen med sine foreldre,
-og som dermed gjerne har høyere utgifter. Drøyt
-halvparten av mottakerne av arbeidsavklaringspenger under 25 år, 56 prosent, har en annen
-adresse enn mor og far. Unge mottakere som ikke
-bor hjemme, vil kunne få rett på mer statlig
-bostøtte fra Husbanken. For en enslig mottaker
-uten barn som ikke bor hjemme, ville den statlige
-støtten fra Husbanken økt med 16 000 kroner der-
-
-125
-
-Kapittel 6
-
-som minsteytelsen ble redusert fra 2 G til 2/3 av 2
-G, se søylene for «KVP/Intro 2/3 G» i figur 6.4.
-Lavere minsteytelse vil også kunne føre til at
-flere får behov for supplerende sosialhjelp. Sosialhjelp er en behovsprøvd ytelse, hvor arbeidsinntekt avkortes krone for krone. Insentivene til å
-øke deltakelsen i inntektsgivende arbeid er dermed i utgangspunktet svake. En god praktisering
-av plikten til å stille vilkår om aktivitet for sosialhjelpsmottakere under 30 år kan imidlertid
-begrense dette problemet.
-I dag mottar 14 prosent av mottakere av
-arbeidsavklaringspenger under 25 år også økonomisk sosialhjelp. Dette er trolig personer som
-ikke bor hjemme hos sine foreldre, siden hjemmeboende normalt ikke vil ha krav på sosialhjelp i tillegg til minsteytelsen på 2 G.
-Borteboende har høyere utgifter enn de som
-bor hjemme med sine foreldre, og det taler for å gi
-høyere ytelser for borteboende. Høyere ytelser
-for borteboende enn hjemmeboende vil gi et økonomisk insentiv til å flytte hjemmefra. Det kan
-være en fordel i tilfeller der det er utfordringer i
-hjemmesituasjonen som bidrar til å svekke mulighetene for deltakelse i arbeidslivet. Det å flytte
-hjemmefra kan også bidra til en personlig utvikling og modning, og en sterkere forståelse av viktigheten av å skaffe seg egen inntekt gjennom
-arbeid.
-Et motargument er at en ytelse på for eksempel 2 G vil være høy sammenlignet med inntektene til jevnaldrende som ikke mottar inntektssikringsytelser, og som ikke får noen ekstra inntekt dersom de flytter hjemmefra. Det er ikke opplagt at merkostnadene ved å flytte hjemmefra bør
-kompenseres gjennom inntektssikringsordningene. En ytelse på 2 G vil også kunne være problematisk i forhold til borteboende studenter, som
-må ha betydelige arbeidsinntekter ved siden av et
-fulltidsstudium for å komme opp på et tilsvarende
-inntektsnivå.
-For unge som bor hjemme med sine foreldre,
-vil en reduksjon i minsteytelsen til 2/3 av 2 G, som
-gir i underkant av 11 000 kroner i måneden, neppe
-medføre vesentlig økning i antall mottakere som
-får økonomisk sosialhjelp i tillegg til arbeidsavklaringspenger. Veiledende statlige retningslinjer for
-utmåling av økonomisk sosialhjelp for enslige er
-6 150 kroner per måned, og dette skal dekke utgifter til helt grunnleggende behov.
-For borteboende kan en lavere minsteytelse
-føre til økt behov for sosialhjelp. For kvalifiseringsstønaden gjelder en lavere sats på 2/3 av 2 G
-for alle under 25 år, og i 2017 var det 23 prosent av
-deltakerne på kvalifiseringsprogrammet under 25
-
-[Side 128]
-
-126
-
-Kapittel 6
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-år som mottok økonomisk sosialhjelp i tillegg til
-kvalifiseringsstønaden.
-En ulempe med et system som skiller mellom
-hjemme- og borteboende, er at ordningen blir
-mer komplisert. Det vil også være nødvendig å
-kontrollere om mottakeren er hjemmeboende
-eller ikke, på lignende måte som det er for studiestøtte i dag.
-Lavere minsteytelser for unge kan eventuelt
-utformes som en trappetrinnsmodell. I Sverige
-brukes en trappetrinnsmodell for mottakere av
-midlertidig og varig uføretrygd mellom 18–30 år,
-der minsteytelsen for de som er 18 år, er 12 prosent lavere enn for de som er minst 30 år. En trappetrinnsmodell vil gi et mer detaljert regelverk,
-med flere satser. Men forskjeller i ytelser som
-avhenger av alder vil være oversiktlig og bør være
-enkelt å forholde seg til. Samtidig gir det mulighet
-til å oppnå et bedre samsvar mellom trygdeytelser
-og inntektsnivået for andre i samme aldersgruppe.
-Ekspertgruppen foreslår at minsteytelsen i
-arbeidsavklaringspenger reduseres for personer
-under 25 år, med sikte på at trygdemottakere i
-denne aldersgruppen ikke skal få høyere inntekter enn andre i samme aldersgruppe. Dette vil
-styrke arbeidsinsentivene og bidra til at færre
-kommer inn i denne ordningen. En harmonisering med kvalifiseringsstønaden vil kunne bidra til
-at mottakere med mindre alvorlige helseproblemer i større grad kommer på kvalifiseringsprogrammet, og det vil i så fall være en gunstig effekt.
-Minsteytelsen bør differensieres innenfor
-aldersgruppen 18–24 år, slik at den er lavest for
-de yngste, i tråd med inntektsnivået for de som
-ikke er trygdet. For de aller yngste er inntektsnivået for de som ikke mottar trygd, mye lavere enn
-for de som mottar den nåværende minsteytelsen
-på 2 G. Det taler for en betydelig reduksjon for
-denne gruppen.
-Borteboende har høyere utgifter enn hjemmeboende, og det taler for å differensiere ytelsen.
-Men også for borteboende er det uheldig om
-arbeidsavklaringspenger er økonomisk gunstigere enn andre alternativer. Behovet for å flytte
-hjemmefra vil i de fleste tilfeller øke med alderen.
-Det taler for at et skille mellom hjemmeboende og
-borteboende bare skal gjelde for de eldste i
-aldersgruppen.
-Kvalifiseringsstønaden og introduksjonsstønaden bør være lik minsteytelsen i arbeidsavklaringspenger. Avhengig av den konkrete utformingen av forslaget om aldersdifferensiering av
-arbeidsavklaringspenger, kan dette tilsi justeringer av de to andre ytelsene.
-
-En egnet ordning kan være at:
-– Unge under 20 år får en minsteytelse på 3/4 G,
-som på årsbasis om lag tilsvarer statlige veiledende retningslinjer for utmåling av økonomisk sosialhjelp til grunnleggende behov
-(6 150 kroner per måned). Sammenlignet med
-de som ikke har trygdeinntekter, gir dette en
-inntekt som er godt over medianinntekten for
-18-åringer og under medianinntekten for 19åringer.
-– Unge i alderen 20–22 år gis en minsteytelse på
-2/3 av 2 G, dvs. lik dagens kvalifiseringsstønad
-og introduksjonsstønad for de under 25 år. Det
-gir en årlig inntekt som ligger nær inntekten i
-3. desil for 21-åringer som ikke har trygdeinntekter.
-– For personer i alderen 23–24 år får hjemmeboende en minsteytelse på 2/3 av 2 G, og borteboende får minsteytelse etter samme regler
-som øvrige eldre mottakere, dvs. 2 G.
-Endringene skal kun gjelde nye tilfeller. De som
-får ytelse basert på tidligere inntekt som overstiger minsteytelsen, vil ikke påvirkes av forslaget.
-Lavere minsteytelse vil kunne føre til at flere i
-denne gruppen mottar supplerende økonomisk
-sosialhjelp og at bostøtteutbetalingene fra Husbanken øker.
-Innsparingen ved en redusert minsteytelse for
-unge mottakere av arbeidsavklaringspenger bør i
-første rekke benyttes til økt oppfølging av denne
-gruppen. Som drøftet i kapittel 10 og 11 vil tettere
-oppfølging styrke mulighetene til å komme i jobb
-for personer som står langt unna arbeidsmarkedet.
-Ekspertgruppen har vurdert om minsteytelsene bør reduseres også for unge mottakere av
-uføretrygd. Selv om unge med uføretrygd i hovedsak har betydelige helseproblemer, vil det i noen
-tilfeller være en gråsone mot arbeidsavklaringspenger. De fleste står likevel langt fra arbeidslivet.
-Det er derfor en gruppe hvor det trolig er begrenset uutnyttet restarbeidsevne, slik at økonomiske
-insentiver har liten betydning. For mange i denne
-gruppen kan uføretrygden samtidig være en viktig støtte til familier i en krevende situasjon.
-Vi har etter en samlet vurdering kommet til at
-det ikke er ønskelig å foreslå reduksjoner i minsteytelsene i uføretrygd.
-Endring i ung ufør-tillegget for mottakere av arbeidsavklaringspenger
-Dersom arbeidsevnen er nedsatt før fylte 26 år på
-grunn av en alvorlig og varig sykdom, skade eller
-
-[Side 129]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-lyte som er klart dokumentert, har mottakere av
-arbeidsavklaringspenger fra de er 20 år rett på en
-høyere minsteytelse (2,44 G eller 236 000 kroner).
-«Ung ufør-tillegget» er differansen mellom denne
-minsteytelsen og den generelle minsteytelsen på
-2 G, og utgjør 0,44 G (43 000 kroner).
-Ved utgangen av 2016 mottok nesten 4 000
-mottakere av arbeidsavklaringspenger ung uførtillegget. Av disse var nesten alle under 30 år. I
-aldersgruppen 20–24 år mottok 12 prosent tillegget, mens andelen i aldersgruppen 25–29 år var 9
-prosent.
-Ung ufør-tillegget innebærer at mottakere av
-arbeidsavklaringspenger får høye ytelser i forhold
-til andre i samme aldersgruppe. En trygd på
-236 000 kroner gir en inntekt etter skatt som er
-langt høyere enn medianinntekten for de som
-ikke mottar trygd for aldersgruppen 18–24 år på
-om lag 150 000 kroner, se figur 6.2. Trygden er
-også god i forhold til aldersgruppen 25–29 år, der
-gjennomsnittlig inntekt i 3. desil for de som ikke
-mottar trygd er drøyt 200 000 kroner.
-Et viktig argument for å ha ung ufør-tillegget
-for arbeidsavklaringspenger har vært å unngå et
-press mot uføreordningen for å få utløst en høyere
-minsteytelse. I dag får imidlertid mange tidligere
-mottakere av arbeidsavklaringspenger ung uførtillegget først når de på et senere tidspunkt mottar
-uføretrygd. Rundt halvparten av de som får ung
-ufør-tillegget for arbeidsavklaringspenger, får
-denne fordelen først etter at perioden på arbeidsavklaringspenger er over, og får dermed dette
-etterbetalt. Det svekker argumentet om å unngå
-press på uføreordningen.
-Regelverket for ung ufør-tillegget i ordningen
-for arbeidsavklaringspenger er vanskelig å praktisere for NAV. Bestemmelsen slår fast at det må
-vurderes om en mottaker har varig sykdom som
-påvirker arbeidsevnen, men samtidig skal mottakeren fylle inngangsvilkåret til en ytelse som i
-utgangspunktet er en korttidsytelse. Ofte er dette
-forholdet noe som vil bli avklart i perioden mottakeren får arbeidsavklaringspenger. Videre er
-arbeidet som må gjøres i hver enkelt sak i forbindelse med vurderingen av ung ufør-bestemmelsen
-ofte ressurskrevende. En oppheving av ung uførtillegget ville derfor innebære en vesentlig forenkling av NAVs saksbehandling, samtidig som
-regelverket blir mer konsistent og enklere å praktisere.
-Mottakere av arbeidsavklaringspenger har en
-uavklart arbeidsevne, og primærmålet for denne
-gruppen er aktivitet, og å finne veier inn i utdanning eller arbeid. Med ung ufør-tillegget gir
-arbeidsavklaringspenger for mange av motta-
-
-127
-
-Kapittel 6
-
-kerne klart høyere inntekt enn de ville fått ved
-andre alternativer som kunne vært bedre for dem
-på lengre sikt. Hensynet til å styrke insentivene til
-utdanning og arbeid taler derfor for å avvikle ung
-ufør-tillegget for mottakere av arbeidsavklaringspenger.
-Ekspertgruppen foreslår å oppheve minsteytelsen som ung ufør for mottakere av arbeidsavklaringspenger.
-Det er en tilsvarende ordning for de som blir
-uføre i ung alder. For mottakere av uføretrygd er
-tillegget avhengig av sivilstand, og utgjør rundt
-40 000 kroner, se tabell 5.1. Det er imidlertid sterkere begrunnelse for dette tillegget for uføretrygdede enn for mottakere av arbeidsavklaringspenger. For de som mottar varig uføretrygd er det
-fastslått og dokumentert at inntektsevnen er varig
-nedsatt. De som blir uføre i ung alder har ikke fått
-anledning til å etablere seg i arbeidsmarkedet
-med en inntekt som gir grunnlag for en god inntektssikring gjennom ordinær uføretrygd. Dette
-er et argument for at denne gruppen gis en høyere minsteytelse som kompenserer for varig inntektsbortfall.
-Det kan likevel stilles spørsmål ved om den
-høyere minsteytelsen bør gis allerede fra 20 år,
-slik det gjøres i dag. En trygdeytelse på 258 000
-kroner for gifte/samboende eller 282 000 kroner
-for enslige gir en inntekt etter skatt som er langt
-høyere enn medianinntekten for de som ikke mottar trygd for aldersgruppen 18–24 år på om lag
-150 000 kroner, se figur 6.2. Selv om unge uføre
-ikke har hatt anledning til å tjene opp egen inntekt, er det ikke opplagt at de skal få en trygdeytelse som er klart over det andre i samme aldersgruppe kan disponere.
-På den annen side er unge uføre en svak
-gruppe med begrenset mulighet til å kompensere
-for en lavere ytelse gjennom arbeidsinntekt. De
-som blir uføre i ung alder har i mange tilfeller en
-alvorlig sykdom, og de og deres familier kan ha
-spesielle behov som begrunner en høyere minsteytelse. I prinsippet kunne slike behov være dekket
-gjennom mer målrettede ordninger, og ikke gjennom generelle ytelser til alle. Dette har vi imidlertid ikke vurdert nærmere.
-Ekspertgruppen vil derfor ikke foreslå noen
-endringer i regelverket for «ung ufør-tillegget» i
-uføretrygdordningen.
-Avvikling av ung ufør-tillegget i arbeidsavklaringspenger innebærer økt forskjell mellom minsteytelsene i arbeidsavklaringspenger og uføretrygd for de som i dag fyller vilkårene for ung
-ufør-tillegg. Dette kan gi økte insentiver til en raskere overgang fra arbeidsavklaringspenger til ufø-
-
-[Side 130]
-
-128
-
-NOU 2019: 7
-
-Kapittel 6
-
-Arbeid og inntektssikring
-
-retrygd. Det er på den bakgrunn viktig med en
-streng praktisering av inngangsvilkårene til uføretrygd, herunder de særskilte vilkårene for å få
-ytelsen som ung ufør. Arbeids- og sosialdepartementet har foreslått en språklig presisering, som
-skal tydeliggjøre kravene for å få en høyere minsteytelse som ung ufør på arbeidsavklaringspenger og uføretrygd. Formålet er å sikre en praktisering av bestemmelsen i tråd med lovgivers intensjon. Forslaget er på høring fram til 22. april 2019.
-Det vises også til ekspertgruppens forslag i kapittel 8 om en arbeidsorientert uføretrygd, som vil
-kunne innebære at unge uføre i større grad er delvis i arbeid.
-
-6.4
-
-Avgrense inngangen til
-arbeidsavklaringspenger
-
-En av utfordringene med medikalisering knytter
-seg til unge med svak tilknytning til arbeidslivet, i
-hovedsak nye mottakere av arbeidsavklaringspenger som ikke kommer fra sykepenger. Dette er en
-gruppe som har hatt lite arbeidsinntekt før de ble
-syke, og som har sterke insentiver for å komme
-inn på arbeidsavklaringspenger med en minsteytelse.
-Kann og Kristoffersen (2015) finner at innføringen av arbeidsavklaringspenger i 2010 medførte en betydelig økning i antallet som kommer
-inn på en midlertidig helserelatert ytelse uten å ha
-vært i jobb, se omtale under 6.2. Økningen var
-særlig markant blant mottakere under 30 år. Kann
-og Kristoffersen peker på at en mulig årsak til
-denne utviklingen er at det ved innføring av
-arbeidsavklaringspenger ikke lenger ble stilt krav
-om en forutgående periode med arbeidsuførhet
-dersom vedkommende ikke har rett på sykepenger. Dette var en endring sammenlignet med
-rehabiliteringspenger, som først kunne gis etter at
-retten til sykepenger var oppbrukt, eller etter en
-periode på 52 uker som minst 50 prosent arbeidsufør dersom vedkommende ikke hadde rett på
-sykepenger.
-Resultatene i Schreiner (2016) taler for at mottak av arbeidsavklaringspenger kan redusere
-mulighetene til å få jobb for personer med svak tilknytning til arbeidslivet. Antall unge som kommer
-inn på arbeidsavklaringspenger kan reduseres
-ved å innføre en form for venteperiode. Det kan
-for eksempel, for de som ikke kommer fra sykepenger, kreves nedsatt arbeidsevne av helsemessige årsaker i en viss periode før arbeidsavklaringspenger kan innvilges. En slik venteperiode
-kunne avgrenses til personer under 30 år, fordi
-
-hensynet til å unngå medikalisering veier særlig
-tungt for unge. Det skyldes både at det er større
-fare for medikalisering blant unge, på grunn av
-minsteytelsens størrelse, og fordi konsekvensene
-er større når det skjer, fordi de har flere potensielt
-gjenstående år igjen i arbeidslivet.
-For de som ikke har rett på sykepenger, ville
-en slik venteperiode kunne innebære at man
-måtte satse på privat forsørgelse, sosialhjelp, kvalifiseringsstønad eller tiltakspenger. Et viktig prinsipp i NAV-reformen var at den oppfølgingen brukerne får skal være tilpasset den enkeltes behov
-uavhengig av ytelse, herunder av om denne er
-statlig eller kommunal. Det legges til grunn at de
-som ikke kommer inn på arbeidsavklaringspenger
-som følge av en slik avgrensning, får et minst like
-godt tilbud fra NAV tilpasset sine behov.
-En venteperiode vil i mange tilfeller kunne
-føre til et ekstra år med kommunal oppfølging. Et
-slikt forslag vil dermed blant annet støtte opp
-under økt bruk av kvalifiseringsprogrammet, slik
-vi argumenterer for i avsnitt 6.6. Det vil forutsette
-at det legges til rette for at kvalifiseringsprogrammet blir mer brukt for denne målgruppen, og at
-det settes av ressurser til dette. Kommunene kan
-eventuelt kompenseres for økte utgifter til ytelser
-for unge.
-Det kan også være aktuelt å vurdere enda lengre ventetid, for eksempel tilsvarende maksimal
-varighet på kvalifiseringsprogrammet, dvs. to år.
-I dag kan det gis arbeidsavklaringspenger til
-personer som har blitt syke, men som ikke har
-rett på sykepenger som følge av at de har vært
-uten arbeidsforhold i mer enn en måned. Det
-fremstår som rimelig at de som har hatt en viss
-inntekt før de ble syke fortsatt kan få arbeidsavklaringspenger, selv om de av ulike grunner kan
-ha hatt kortere fravær fra arbeidslivet. Det taler
-for at det kan gis unntak for en eventuell venteperiode for de som har hatt en viss inntekt. Et unntak for de som har et beregningsgrunnlag for
-arbeidsavklaringspenger på minst 1,5 G vil
-omfatte mer enn halvparten av de under 30 år som
-i dag kommer inn på arbeidsavklaringspenger
-uten å komme fra sykepenger.
-De som mottar arbeidsavklaringspenger har
-mulighet for å ha inntektsgivende arbeid opp til en
-viss grense, med avkorting av ytelsen. Tilsvarende mulighet vil foreligge under den foreslåtte
-venteperioden for de som blir berørt av den, med
-avkorting etter gjeldende regler for de andre
-ytelsene de eventuelt mottar. Ved en eventuell
-søknad om arbeidsavklaringspenger etter venteperioden vil det på vanlig måte bli vurdert om
-søkeren oppfyller inngangsvilkårene, herunder
+Regelverket for inntektsforsikring ble i tillegg strammet inn i 2007. Det ble innført differensierte medlemsavgifter til arbeidsledighetskassene (a-kassene), som økte avgiftene for mange arbeidstakere. Maksimalt antall erstatningsdager ble redusert til 300 dager for ikke-forsørgere, muligheten for å få erstatning som deltidsarbeidsledig ble redusert, og muligheten for studenter til å kvalifisere seg for arbeidsledighetsforsikringen ble tatt bort. Samlet sett førte dette til en betydelig reduksjon i antallet forsikrede (Arbetsförmedlingen 2012). I 2007 ble også jobbgarantien for unge innført. Garantien innebærer at arbeidsledige under 25 år må delta på arbeidsmarkedstiltak og motta aktivitetsstøtte etter 90 dagers ledighet, selv om de oppfyller vilkårene til å få støtte fra a-kassene. Sammen med en økning i antall arbeidsledige med svak tilknytning til arbeidslivet bidro dette til en reduksjon i andelen arbeidsledige med dagpenger fra a-kassene (Arbetsmarknadsdepartementet 2018).
+
+Figur 5.13 viser utviklingen i mottakere av ytelser til arbeidsledige. Andelen ledige som mottok støtte fra a-kassene, falt fra 80 prosent i 2005 til 25 prosent i 2016. En stor del av nedgangen skyldes at færre oppfyller vilkårene for støtte fra a-kassene. Samtidig viser figuren at nedgangen har blitt delvis oppveid av at en større andel ledige mottar aktivitetsstøtte (tiltakspenger). Om lag 60 prosent av mottakerne av aktivitetsstøtte oppfyller vilkårene for å motta støtte fra a-kassene. Deler av nedgangen kan dermed forklares av at stønadssystemet for arbeidsledige har blitt mer aktivitetsbasert. For unge under 25 år har nedgangen i arbeidsledighetsforsikring vært særlig sterk, men nedgangen har nesten i sin helhet blitt oppveid av en økning i antall unge på som mottar aktivitetsstøtte (Dahlén 2012).
+
+\[:figur:figX-X.jpg\]
+
+Antallet mottakere av ledighetsytelser i prosent av arbeidsledige i Sverige
+
+Figuren viser andelen mottakere av ledighetsytelser som prosent av arbeidsledige (AKU-ledige) per desember hvert år. Dagpenger fra a-kassene viser andelen mottakere av grunnforsikring og inntektserstatning. Aktivitetsstøtte mv. inkluderer utviklingserstatning, som er aktivitetsstøtte for personer under 25 år uten rett til dagpenger fra a-kassene. Summen av antall mottakere av dagpenger fra a-kassene og aktivitetsstøtte utgjør mer enn 100 prosent i 2005 og 2006. Dette kan skyldes at en del av mottakerne ikke oppfyller kravene for å bli registrert som arbeidsledige i AKU-undersøkelsen, som krever at man ikke har noe betalt arbeid, er umiddelbart tilgjengelig for arbeid og at man er aktiv arbeidssøker.
+
+Försäkringskassan og Inspektionen för arbetslöshetsförsäkringen (IAF)
+
+### Danmark
+
+Figur 5.14 viser utviklingen i bruk av ulike ytelser i Danmark siden 2007. Som vist i kapittel 4 har sykefraværet vært relativt stabilt de siste 20 årene, og er nå på nivå med sykefraværet i Nederland, men lavere enn i Sverige. Siden 2009 har sykefraværet falt noe. Andelen uføre var stabil fram mot 2013, men har siden blitt redusert. En del av nedgangen i uføreandelen har blitt motvirket av en økning i andelen i fleksjobb, og som nå utgjør over 2 prosent av befolkningen i alderen 18–64 år. Andelen sosialhjelpsmottakere er høyere i 2017 enn i 2007, men andelen har falt siden 2015. Andelen dagpengemottakere økte kraftig under finanskrisen, men har siden falt til nivået før 2008.
+
+\[:figur:figX-X.jpg\]
+
+Mottakere av inntektssikringsytelser i Danmark i prosent av befolkningen
+
+Fulltidsmottakere av offentlige trygdeordninger i Danmark. Prosent av befolkningen 18–64 år. Fleksjobb inkluderer både mottakere i fleksjobb og mottakere av ledighetsytelse. Midlertidige uføreytelser inkluderer ressursforløpsytelsen og revalideringsytelsen. Sykefravær viser gjennomsnittlig prosent av de sysselsatte som hadde fravær i hele uken grunnet sykdom.
+
+Danmarks Statistik og Eurostat
+
+Reform av sykepengeordningen
+
+I 2014 ble det iverksatt en omfattende reform av sykepengeordningen. Reformen innebar både innstramminger og utvidelser. På den ene siden ble den ordinære kommunale sykepengeperioden redusert fra 52 uker til 22 uker. Samtidig ble det gjennom innføring av jobbavklaringsforløpet sikret at ingen syke skulle stå uten inntektssikring. Eksisterende muligheter til å forlenge sykepengeperioden ble videreført, samtidig som tidsbegrensninger for personer med alvorlig livstruende sykdom ble fjernet. Reformen innebærer også mer fokus på tidlig innsats og oppfølging. Arbeidsgiver eller den sykmeldte kan også anmode om en såkalt Fast-track-løsning innen fem uker fra første sykedag, og hvor kommunen må avholde en oppfølgingssamtale innen to uker etter anmodningen, se boks 11.2.
+
+En effektevaluering av Rosholm m.fl. (2018) finner at overgangen til arbeid økte betydelig rundt revurderingen etter 22 uker, mens overgangen til arbeid etter 52 uker er redusert. Samlet sett finner forskerne at overgangen til arbeid har økt som følge av reformen. Videre har personer som kommer tidligere tilbake til arbeid en mer stabil arbeidstilknytning. Som forventet har reformen ført til færre personer med sykepengeforløp over 22 uker og flere med sykepengeforløp over 52 uker. Samlet har varigheten gått noe ned.
+
+Reform av førtidspensjon og fleksjobbordningen
+
+I januar 2013 ble en stor reform av førtidspensjon (varig uføretrygd) og fleksjobbordningen iverksatt. Som følge av reformen skulle personer under 40 år som hovedregel ikke lenger få førtidspensjon, men i stedet delta på et individuelt tilrettelagt ressursforløp. Ressursforløpet ble innført som ny ordning for å sikre en tidligere, tverrfaglig og sammenhengende innsats for å utvikle den enkeltes arbeidsevne. Det ble etablert et tverrfaglig rehabiliteringsteam i alle kommuner. Personer over 40 år skal som hovedregel gå gjennom et ressursforløp før de eventuelt får innvilget førtidspensjon. Personer under 40 år som allerede har fått tilkjent førtidspensjon fikk også rett på et ressursforløp uten at ytelsen ble endret.
+
+Det ble også gjort to endringer i fleksjobbordningen. For å oppmuntre til overgang til ordinært arbeid ble det besluttet at personer under 40 år kun skulle få tilbud om deltakelse i fleksjobbordningen med varighet på inntil fem år om gangen før behovet for videre fleksjobb blir revurdert. Samtidig ble tilskuddsordningen lagt om. Tidligere betalte arbeidsgiver full lønn til den ansatte, og fikk refundert 1/2 eller 2/3 av lønnen fra kommunen. Etter reformen skal arbeidsgivere kun betale lønn for den faktiske arbeidsinnsatsen som fleksjobbmottakeren yter, uansett om det gjelder kortere arbeidstimer eller lavere produktivitet, mens kommunen supplerer med et tilskudd, se boks 5.1. Fleksjobbtilskuddet ble omgjort slik at økt arbeidsinnsats i motsetning til tidligere skulle gi økt inntekt. Mottakeren skulle dermed få sterkere insentiver til å forbedre arbeidsevnen sin (Beskæftigelsesministeriet 2012a og 2012b).
+
+Evalueringer viser at antall stønadsmottakere totalt sett[^7] har stabilisert seg siden iverksettingen av reformen, mot en økning i årene før. Antall mottakere av ytelsene som ble berørt av reformen har vært lavere enn forventet, noe som skyldes færre antall mottakere av ressursforløpet og førtidspensjon enn ventet. På den andre siden har antall fleksjobbmottakere vært høyere enn forventet. Det har dermed vært en forskyving fra passive ytelser til stønader med en viss tilknytning til arbeidslivet. Om lag halvparten av deltakere i ressursforløpet under 40 år går over til en arbeidsrettet aktivitet, men hoveddelen av denne overgangen til arbeidslivet skjer gjennom fleksjobbordningen. Det er fortsatt for tidlig å vurdere hvordan reformen har påvirket overgangen til ordinært arbeid (Deloitte 2018).
+
+Det er opprettet langt flere fleksjobber med lav arbeidstid enn forventet, noe som kan tyde på at flere med lav arbeidsevne bruker fleksjobb framfor førtidspensjon. Det har imidlertid vært få fleksjobbmottakere som har økt antall arbeidstimer over tid, noe som var ett av formålene med reformen. Både andelen ledige og varigheten på ledigheten i fleksjobbordningen har falt etter iverksettingen av reformen.
+
+Reformen gjorde det vanskeligere for personer under 40 år å få innvilget uføretrygd. Philip m.fl. (2016) undersøker effekten av reformen på unge langtidsledige sosialhjelpsmottakere som i fravær av reformen ville ha fått innvilget uføretrygd, og finner at reformen har økt denne gruppens tilknytning til det ordinære arbeidslivet og utdanningssystemet betraktelig.
+
+Mottakerne av førtidspensjon og fleksjobb er i stor grad fornøyde med ordningene. Tilfredsheten blant deltakere i ressursforløpet er lavere, noe som kan ha sammenheng med høy ventetid på aktivitetsrettede tilbud. Unge og personer med psykiske lidelser er imidlertid mer fornøyd med ressursforløpet enn eldre (Deloitte 2018). En utfordring med reformen har vært at for mange over 40 år har fått innvilget ressursforløp selv om førtidspensjon trolig ville vært en mer passende ytelse. Som følge av dette vedtok Folketinget å gjøre det enklere for kommuner å innvilge førtidspensjon til personer som ikke har gått gjennom et ressursforløp (Folketinget 2018).
+
+Flere endringer i regelverket for sosialhjelp og dagpenger
+
+Kontanthjelpreformen ble iverksatt 1. januar 2014. Reformen gjaldt alle mottakere av kontanthjelp (dvs. sosialhjelp), men de største endringene omfattet aldersgruppen 25–29 år. Mottakere i denne aldersgruppen uten fagkompetanse eller høyere utdanning ble pålagt et utdanningskrav som tidligere kun omfattet mottakere under 25 år. Samtidig ble ytelsen til denne gruppen redusert til nivået på ordinær studiestøtte og omdøpt til utdanningshjelp med varighet fram til studiestart. Under studiene mottar mottakerne ordinær studiestøtte. Kommunen skiller mellom unge som trenger langsiktig hjelp for å gjennomføre en målrettet utdanning, og unge som kan påbegynne en utdanning snarlig. Den sistnevnte gruppen har plikt til å søke på en utdanning og starte den så raskt som mulig. Kommunen følger opp fram til studiestart eller dersom man står i fare for å falle fra studiene.
+
+Beskæftigelsesministeriet (2016) har gjennomført en effektanalyse og finner at overgangen til jobb eller utdanning økte med 20 prosent for unge mottakere mellom 25 og 29 år som følge av reformen. Effektene er størst rett etter iverksettelse av reformen, men det er også en positiv effekt i måneden før reformen iverksettes, noe som tolkes som en reaksjon på utsiktene til lavere ytelse. De positive effektene gjelder uavhengig av varigheten på ledigheten forut for reformen.
+
+Fra 1. oktober 2016 ble det såkalte kontanthjelptaket og 225-timersregelen gjeninnført i kontanthjelpen[^8]. For arbeidsføre mottakere ble det innført krav om minimum 225 timers ordinært arbeid i løpet av det siste året for å unngå avkorting av ytelsen. Samtidig ble det innført et nytt tak på den samlede offentlige støtten kontanthjelpmottakere kunne motta. Ekspertgruppen er ikke kjent med noen effektevaluering av innstrammingene i 2016.
+
+Dagpengeregelverket ble strammet inn på begynnelsen av 2010-tallet. I 2010 ble maksimal varighet på dagpenger redusert fra fire til to år. I 2012 ble kravet om gjenopptjening av rett til dagpenger økt fra seks til tolv måneder. En effektevaluering fra Beskæftigelsesministeriet (2015) finner at den reduserte varigheten førte til økt overgang til arbeid. Evalueringen finner videre positiv effekt av reformen på overgangen til arbeid allerede etter et halvt års ledighet. Effekten på overgang til arbeid er størst for unge arbeidsledige.
+
+I 2018 vedtok Folketinget et nytt botidskrav i dagpengeregelverket, som krever at den ledige må ha hatt lovlig opphold i Danmark eller EU/EØS minst sju av de siste tolv årene for å ha rett til dagpenger. Botidskravet skal etter planen være fullt innfaset i 2021.
+
+### Nederland
+
+Utvikling i antall mottakere
+
+Figur 5.15 viser at Nederland hadde en høy andel mottakere av uføretrygd på begynnelsen av 1990-tallet. Andelen uføre svingte på 1990-tallet før andelen begynte å falle noe på midten av 2000-tallet. Sykefraværet svingte på 1990-tallet, men falt betydelig på begynnelsen av 2000-tallet, slik at nivået på sykefraværet er langt lavere i dag enn på 1990-tallet. Tilstrømningen til uføretrygd falt fra rundt 100 000 i 2001 til 35 000 i 2009. Nederland har gjennomført mange reformer de siste tiårene, særlig i begynnelsen av 1990-tallet og begynnelsen av 2000-tallet som svar på en økende andel av befolkningen på sykepenger og uføretrygd (Einerhand og Swart 2010). Antall mottakere av dagpenger og økonomisk sosialhjelp økte betydelig i forbindelse med finanskrisen, og er fortsatt på et høyere nivå enn i 2008.
+
+\[:figur:figX-X.jpg\]
+
+Mottakere av inntektssikringsytelser i Nederland i prosent av befolkningen
+
+Sykefravær viser prosent av alle sysselsatte. Andre ytelser viser prosent av befolkningen 15–64 år.
+
+Eurostat, OECD og Centraal Bureau voor de Statistiek
+
+Betydelig økning i arbeidsgivers ansvar for helserelaterte ytelser
+
+De mest omfattende endringene har vært å øke arbeidsgivers ansvar ved sykdom og uførhet. Dette har skjedd i flere omganger. I 1994 ble arbeidsgivers finansieringsansvar for sykepenger utvidet til de første seks ukene i sykefraværet. I 1996 ble arbeidsgiverens finansieringsansvar for sykepenger økt til ett år, før perioden ble økt til to år i 2004. I 1998 ble det innført en forsikringspremie for virksomheter hvor størrelsen på premien var basert på den historiske tilstrømmingen til uføretrygd fra virksomheten.
+
+Samtidig er det vedtatt flere lovendringer for å øke arbeidsgivers tilretteleggingsansvar. I 1994 fikk arbeidsgiver hovedansvaret for å reintegrere arbeidstakeren i arbeidslivet ved å finne passende arbeid i virksomheten. I 2002 ble arbeidsgivers rolle i oppfølgingsarbeidet ytterligere forsterket. Den såkalte portvokterprotokollen innebærer blant annet krav om at arbeidsgiver og arbeidstaker skal utarbeide en aktivitetsplan for tilbakevending til arbeid senest innen åtte uker i sykefraværsperioden. Dersom arbeidstakeren søker om uføretrygd etter to år, kan myndighetene kreve at arbeidsgiver betaler sykepenger i noen måneder lenger dersom aktivitetsplanen ikke er fulgt opp tilstrekkelig. Arbeidstakere kan på sin side miste jobben dersom de ikke samarbeider om aktivitetsplanen. I 2003 fikk arbeidsgivere ansvaret for å hjelpe sykmeldte ansatte med å finne arbeid på en annen arbeidsplass dersom det ikke finnes passende jobber i virksomheten (de Jong 2015).
+
+Private forsikringsselskaper blir i stor grad brukt av bedrifter for å håndtere risikoen ved det økte finansierings- og oppfølgingsansvaret. De fleste nederlandske bedrifter har tegnet forsikringsavtaler for å håndtere svingninger i uførepremien, og en stor andel overlater også oppfølgingen av de sykmeldte til forsikringsselskapene.
+
+Tiltakene som ble iverksatt på slutten av 1990-tallet og begynnelsen av 2000-tallet hadde stor effekt på tilstrømmingen til uføretrygd. Mens antallet nye mottakere av uføretrygd var rundt 1,2 prosent av befolkningen 20–64 år i 2001, var andelen nye mottakere 0,2 prosent i 2009.
+
+Portvokterprotokollen regnes som det mest effektive tiltaket for å redusere antall mottakere av uføretrygd, og noen studier anslår at tiltaket har redusert tilstrømmingen til uføretrygd med 40 prosent (Koning og Lindeboom 2015).
+
+Studier tyder også på at økning av arbeidsgivers finansieringsansvar har hatt effekt. Koning (2009) og Van Sonsbeek og Gradus (2013) finner at bruk av uførepremier reduserte tilstrømmingen til uføretrygd med 15 prosent. De Groot og Koning (2016) viser at et midlertidig unntak fra uførepremien for små virksomheter mellom 2003 og 2008 førte til en økning i tilstrømming fra små virksomheter til uføretrygd med 7 prosent, og en reduksjon i avgang fra uføretrygd med 12 prosent.
+
+Det er samtidig stor bekymring for at økt arbeidsgiveransvar skal gjøre det mindre attraktivt å ansette personer med dårlig helse. Koning og Lindeboom (2015) finner imidlertid at sysselsettingsandelen for personer med dårlig helse økte mellom 2002 og 2010. Økningen skyldes trolig at færre med dårlig helse går over på uføretrygd, og studien kan ikke utelukke at arbeidsgivere har blitt mer skeptiske til å ansette personer med helseproblemer.
+
+I tillegg til økt ansvar til arbeidsgiver har Nederland gjennomført andre innstramminger i uføreordningen. Det har blitt strengere krav til tap av arbeidsevne, beregning av inntektstap og hvilke type jobber en person med nedsatt arbeidsevne kan utføre. Mens det tidligere var mulig å få uføretrygd etter ett år, ble det i 2003 bestemt at innvilgelse av uføretrygd først kunne skje etter to år. Uførereformen i 2006 innførte et skille i uføreytelsen mellom personer med fullstendig og delvis nedsatt arbeidsevne, som gjorde at personer med restarbeidsevne fikk sterkere insentiver til arbeid.
+
+I perioden 2004–2009 fikk alle uføre født etter 1959 sin uføregrad revurdert etter de nye strengere reglene. 20 prosent av mottakerne som ble revurdert mistet retten til uføretrygd. I tillegg ble uføregraden satt ned for 12 prosent av de vurderte uføre, mens den ble satt opp for 6 prosent av uføremottakerne (Einerhand og Swart 2010). Om lag 60 prosent av gruppen som mistet retten til uføretrygd eller fikk nedjustert uføregraden sin var sysselsatt tre år senere (De Jong 2015).
+
+## Oppsummering
+
+Det norske velferdssystemet har en rekke ulike ordninger som har som hovedformål å sikre inntekt når evnen til selvforsørging er bortfalt eller redusert. Ordningene skiller seg fra hverandre gjennom ulikheter i inngangsvilkår, ytelsesnivåer, varighet, regler for avkorting mot arbeidsinntekt mv.
+
+De helserelaterte ytelsene, det vil si sykepenger, arbeidsavklaringspenger og uføretrygd, er samlet sett mer sjenerøse enn ytelser uten medisinske inngangsvilkår. Det samme hovedbildet framkommer når de helserelaterte ytelsene i Norge sammenlignes med tilsvarende ordninger i andre land. Det kan gjenspeile at hensynet til inntektssikring, fordeling og andre sosiale hensyn er sterkere vektlagt i de helserelaterte ytelsene i Norge, mens hensynet til arbeidsinsentiver er vektlagt svakere i disse ordningene, både sett i forhold til andre ytelser i Norge og tilsvarende ordninger i andre land.
+
+Sammenlignet med mange andre land legger de norske inntektssikringsordningene mer vekt på standardsikring, i den forstand at ytelsene beregnes ut fra tidligere inntekt. Dette innebærer bedre forsikring også høyere opp i inntektsfordelingen, men gir samlet sett dyrere ytelser enn ordninger som er mer målrettet mot minstesikring og fattigdomsbekjempelse.
+
+I Norge gir de helserelaterte ordningene høyest ytelse i starten av forløpet, i form av sykepenger. Det tilsier at hensynet til å gi tid til tilpasning til et lavere inntektsnivå er vektlagt mer enn hensynet til å synliggjøre langsiktige konsekvenser av å bli stående utenfor arbeidslivet.
+
+Det er godt dokumentert at økonomiske insentiver kan påvirke overganger mellom arbeid og trygd også for personer med helseproblemer. Enkelte medisinske tilstander er uforenlig med arbeid, men i mange tilfeller er helseproblemer forenlig med større eller mindre grad av arbeid eller aktivitet.
+
+Flere land har gjennomført betydelige reformer i inntektssikringsordningene de siste tiårene. Sverige har gjennomført flere innstramminger i inntektssikringsordningene, mens Nederland har flyttet mye av ansvaret for helserelaterte ytelser over på arbeidsgivere. Danmark har de senere årene gjort flere endringer for å gjøre inntektssikringsordningene mer arbeidsrettet og gjort det vanskeligere å få innvilget varig uføretrygd.
+
+Del III
+
+Inntektssikring gjennom deltakelse

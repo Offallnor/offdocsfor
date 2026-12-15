@@ -1,1968 +1,270 @@
-# NOU 2016: 3, del 6 av 20 (side 69–83)
+# NOU 2016: 3, del 6 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 69]
+Et grunnleggende krav til god forskning er at den framskaffer ny kunnskap.[^7] Forskning som holder lav vitenskapelig kvalitet kjennetegnes av at den resulterer i liten eller ingen ny kunnskap. Forskning som ikke resulterer i ny kunnskap vil heller ikke kunne ha noen betydning for produktivitetsveksten i økonomien. Forskning som er basert på sviktende data og metoder, og dermed trekker feilaktige konklusjoner, kan skade produktivitetsveksten dersom resultatene tas i bruk.
 
-69
+I tillegg til det absolutte kravet om å generere ny kunnskap, er originalitet, soliditet, faglig relevans (svarer på eksisterende spørsmål innenfor fagfeltet<sup> </sup>) og samfunnsmessig relevans eller nytteverdi kvalitetskriterier som gjerne brukes for å vurdere kvaliteten på forskning. Disse kriteriene legges i ulik grad til grunn for beslutninger om offentlig finansiering av forskning.
 
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+Det kan være et motsetningsforhold mellom de ulike kvalitetskriteriene. Original forskning kan bli vurdert som irrelevant fra etablerte fagfeller, og det finnes for eksempel forskere som har fått sine arbeider refusert, for senere å ha mottatt nobelpris (Heinze 2008). Kravet om samfunnsnytte kan stå i veien for forskning som ikke er begrunnet ut fra en spesifikk anvendelse, men som likevel kan ha store nytteeffeter. For eksempel bygger bare en liten del av kunnskapen bak miljøteknologi på resultater fra forskning som har som eksplisitt formål å løse miljøproblemer. Figur 5.2 illustrerer at patenter innenfor miljøvennlig teknologi er basert på forskning fra en rekke områder.
 
-Kapittel 4
+**\[:figur:figX-X.jpg\]**
 
-Tabell 4.3 Realøkonomisk utvikling i referansebanen. Gjennomsnittlige årlige volumvekstrater. Prosent
-2014–2060
+1.  Koblingen mellom forskning og innovasjon i «grønn teknologi». Prosent av forskningsreferanser i patentsøknader etter fagfelt
 
-2014–2025
+OECD (2010).
 
-2025–2060
+OECDs anbefaling om en balansert forskningspolititikk som ivaretar behovet for grunnforskning, må ses i lys av at føringer for den umiddelbare anvendbarheten av forskning har en kostnadsside. Alternativkostnaden er urealisert forskning som kunne ha gitt større bidrag til den internasjonale kunnskapsfronten og større samfunnsnytte på sikt. Det er altså ikke åpenbart at vektlegging av samfunnsnytte i fordeling av forskningsmidler faktisk fører til størst samfunnsnytte.
 
-Sysselsatte timeverk
+Det finnes likevel en rekke situasjoner der det vil fremme både samfunnsøkonomisk lønnomhet og produktivitetsvekst dersom det legges tematiske føringer på fordeling av offentlige forskningsmidler. Spesielt gjelder dette når forskningsmiljøene selv ikke initierer forskning som er nødvendig for å løse store samfunnsproblemer. Eksempler på dette er når medisinsk forskning favoriserer sykdommer som rammer middelaldrende menn i rike land; når forskningsmiljøene blir innelåst i gamle teknologier og ikke bygger opp kompetanse på nye områder (for eksempel for mye forskning i kjernefysikk på bekostning av forskning i IKT-sikkerhet); eller når forskningssystemet er faglig feildimensjonert for samfunnets endrede behov (for eksempel at det forskes for mye i samfunnsvitenskap på bekostning av realfaglig forskning). Dersom denne type øremerking av forskningsmidler etter tema faktisk skal bidra til å løse samfunnsproblemer, er det likevel avgjørende at det stilles høye krav til den vitenskapelige kvaliteten.
 
-0,6
+Figur 5.3 viser at omfanget av tematisk styring av forskningsmidler er sterkere i Norge enn i de landene som skårer bedre på målinger av vitenskapelig kvalitet. Det kan være flere grunner til å tro at denne sammenhengen er kausal. Ved å styre ressursene etter tema, øker risikoen for å gi romslig finansiering til områder der Norge ikke har spesielt gode forskningsmiljøer. Dette trekker ned gjennomsnittskvaliteten i forskningssektoren. Figuren antyder at den vitenskapelige kvaliteten i Norge ville vært høyere dersom myndighetene hadde tilstrebet en bedre *balanse* mellom finansiering rettet mot bred samfunnsnytte, og finansiering rettet mot å heve vitenskapelig kvalitet. Det må tas forbehold om at statistikken ikke er helt sammenlignbar mellom land. Spesielt gjelder dette forskning og utvikling utført ved universitetssykehusene som rapporteres som tematisk styrt hvis den finansieres gjennom helsemyndighetene, og som ubundet hvis den finansieres over universitetenes grunnbevilgning.
 
-1,0
+**\[:figur:figX-X.jpg\]**
 
-0,4
+1.  Tematisk styring av forskningsmidler og vitenskapelig kvalitet i forskningen
 
-Markedsrettet
+Produktivitetskommisjonen basert på tall fra OECD og Indikatorrapporten 2015.
 
--0,1
+1.  **5.2.2 Vitenskapelig kvalitet i norsk forskning**
 
-0,6
+Indikatorer som brukes for å måle vitenskapelig kvalitet omfatter antall vitenskapelige publikasjoner i anerkjente publikasjonskanaler, fagfellers siteringer av disse vitenskapelige publikasjonene og resultater fra eksterne evalueringer av forskningsmiljøer. Hvor ofte en vitenskapelig publikasjon siteres av andre forskere, er et sentralt mål på forskningens gjennomslagskraft, selv om det ikke er et perfekt mål. Felles for alle indikatorene er at det hovedsakelig er fagfeller som står for evalueringen av forskningskvaliteten. Fagfellevurdering har svakheter, men det er foreløpig ikke etablert noen bedre metode for å vurdere forskningskvalitet. Når det gjelder publikasjons- og siteringsdata må disse bearbeides for å ta høyde for ulik praksis i ulike fag, og helst bør de analyseres separat for hvert fagfelt. Usikkerheten forbundet med å vurdere forskningskvalitet, svakheter ved fagfellevurdering, begrenset datatilfang og metodiske utfordringer, tilsier at mål på forskningskvalitet må tolkes med en viss varsomhet.
 
--0,3
+Basert på en analyse av siteringsdata for forskning i en rekke land, konkluderer Benner og Öquist (2014) med at norsk forskning siden 1990 har endret seg fra lite omfang og en relativt isolert tilværelse, til et respektabelt nivå. Forskningen i Norge kjennetegnes i dag av rimelig god gjennomsnittskvalitet, men likevel med få miljøer som klarer å hevde seg på den internasjonale forskningsfronten.
 
-Offentlig forvaltning
+Til tross for denne bedringen skårer Norge svakere enn ledende nasjoner som Danmark, Nederland og Sveits på alle siteringsindikatorer: Gjennomsnittlig siteringsindeks (indikator for gjennomsnittskvalitet, se figur 5.1), andel mest siterte artikler (indikator for verdensledende forskning) og andelen artikler som ikke siteres (indikator for lav synlighet).
 
-1,7
+Norge har heller ingen universiteter blant de beste i Europa, i henhold til Leiden-rangeringen som er basert på siteringsdata. Storbritannia, Sveits og Nederland har universiteter i Europa-toppen innenfor de fleste fagområder. Danmark og Sverige har også enkelte toppinstitusjoner. Tabell 5.1 viser utvalgte lands beste plassering. Fordi resultatene er sterkt avhengige av de mest siterte artiklene – som er få – vil resultatene for enkeltinstitusjoner kunne variere en del fra år til år. Det kan også være institusjoner med relativt få publikasjoner som av den grunn kommer veldig godt ut (jfr. Karolinska institutet innenfor miljø). Bildet av Norge som et stykke bak de ledende landene er imidlertid konsistent over tid.
 
-1,8
+1.  Landets beste plassering blant europeiske universiteter: gjennomsnittlig siteringsrate innenfor hvert fagområde (justert for ulike disipliner innenfor fagfeltet)
 
-1,7
+|                         |           |              |             |            |             |             |          |
+|-------------------------|-----------|--------------|-------------|------------|-------------|-------------|----------|
+|                         | UK        | Sveits       | Nederland   | Danmark    | Sverige     | Finland     | Norge    |
+|                         |           |              |             |            |             |             |          |
+| Kognitive vitenskaper   | 1 Oxford  | 11 EPF Laus. | 20 Maastr.  | 23 Aarhus  | 32 Karolin. | 26 Aalto    | 98 UiB   |
+| Geofag og miljø         | 2 Bristol | 5 U Laus.    | 6 Twente    | 42 DTU     | 1 Karolin.  | 84 U E Finl | 69 UiB   |
+| Biologi                 | 2 York    | 1 EPF Laus.  | 14 Utrecht  | 42 DTU     | 48 Uppsala  | 81 Helsinki | 70 UiT   |
+| Matem., IKT, ing.       | 3 Brunel  | 31 ETH Zur.  | 2 Leiden    | 45 Aalborg | 28 Stockh.  | 18 Helsinki | 112 UiO  |
+| Medisin                 | 1 Oxford  | 8 EPF Laus.  | 15 Amsterd. | 38 Københ. | 50 Stockh.  | 84 Helsinki | 103 UiT  |
+| Natur-vitenskap         | 4 Cambr.  | 3 EPF Laus.  | 1 Utrecht   | 8 Aarhus   | 28 Stockh.  | 78 Helsinki | 119 NTNU |
+| Samfunns-vitenskap      | 4 Durham  | 1 Geneve     | 2 Leiden    | 8 DTU      | 15 Stockh.  | 38 Turku    | 25 NTNU  |
+|                         |           |              |             |            |             |             |          |
+| Snitt, beste plassering | 3         | 10           | 10          | 34         | 34          | 68          | 99       |
+|                         |           |              |             |            |             |             |          |
 
-BNP
+Leiden 2014*.*
 
-0,9
+Karakteristikken av Norge som en middels god forskningsnasjon avspeiles i figur 5.4, som gjengir resultatene i fagevalueringer i regi av Norges forskningsråd siden 2006. Dette er evalueringer av forskningsmiljøer innenfor et fagfelt, gjennomført av internasjonale ekspertpaneler. Mange små miljøer ved høyskoler og forskningsinstitutter deltar ikke i evalueringene. Figuren inkluderer kun evalueringer der det er satt karakter på den vitenskapelige kvaliteten ved enkeltmiljøer (grupper eller institutter), og utelukker dermed alle evalueringer innenfor humaniora og samfunnsvitenskap, med unntak av økonomifaget, samt en del andre fag.[^8] Til sammen inngår 727 evaluerte miljøer i figuren.
 
-1,7
+**\[:figur:figX-X.jpg\]**
 
-0,7
+1.  Evaluering av den vitenskapelige kvaliteten ved norske forskningsmiljøer. Antall miljøer etter karakter og sektor
 
-Privat konsum
+Produktivitetskommisjonen, basert på Forskningsrådets fagevalueringer.
 
-0,9
+Hovedtyngden (40 pst.) av forskningsmiljøene er vurdert til å ha en standard man normalt må forvente av et forskningsmiljø (rundt karakteren 3), og det gjelder både for universitetene og instituttsektoren. Ifølge evalueringen av medisinsk forskning tilsier et slikt nivå at kunnskapsutviklingen går relativt sakte. Miljøer på nivå 3 er i liten grad internasjonalt synlige og dermed ikke attraktive for samarbeid med de beste miljøene internasjonalt – en faktor som er viktig for å få tilgang til den globale forskningsfronten. Under 10 pst. av miljøene hevder seg helt i verdenstoppen (karakter 5). Dette er nesten utelukkende universitetsmiljøer, med unntak av sterke faggrupper ved institutter som Simula og Folkehelseinstituttet. Det er likevel mange miljøer som holder et svært høyt nivå (karakter 4), og som har potensial til å bli verdensledende. Hvert fjerde forskningsmiljø er vurdert til et nivå under det man må kunne forvente av et forskningsmiljø (karakter 1 eller 2). Enkelte av disse skårer relativt høyt på relevans for nærings- og samfunnsliv, men det er forskningsmiljøene med høy vitenskapelig kvalitet som generelt også skårer høyest på samfunnsmessig relevans.
 
-3,3
+Det ser ut til å være store forskjeller mellom fag. I fag som matematikk og økonomi holder hovedvekten av miljøene et svært høyt nivå (karakter 4 eller 5), selv om det finnes lavtpresterende miljøer også i disse fagene. Innenfor deler av medisinsk forskning, psykologi og psykiatri er bildet omvendt. Her ligger hovedtyngden under karakter 3, altså under forventet nivå, selv om det også finnes verdensledende og svært gode miljøer. I fag som kjemi og ingeniørfag ligger hovedtyngden av miljøene på karakteren 3. Det må tas forbehold om at karaktersettingen kan variere mellom fag, selv om kriteriene for å sette karakter er tilnærmet likelydende i alle evalueringene.
 
-0,2
+Ifølge Benner og Öquist (2014) har Norge ikke klart å utnytte den sterke veksten i ressursbruk på forskning de siste 20 årene – på over 50 pst. – til omstilling fra den mer gjennomsnittlige forskningen til den grensesprengende forskningen som er med på å flytte den globale kunnskapsfronten.
 
-Befolkning
+Både siteringsdataene og fagevalueringene viser likevel at kvaliteten på norsk forskning har økt betraktelig de siste 10–20 årene. Evalueringen av teknologifaglig forskning konkluderer med at det publiseres mer nå enn ved forrige evaluering for ti år siden, men at det fortsatt er rom for forbedring, og spesielt når det gjelder publisering i topp-tidsskriftene. Innenfor enkelte sentrale fagfelt for norsk økonomi, som energisystemer og olje- og gassteknologi, finner evalueringen verken fremragende miljøer eller synlig forbedring siden forrige evaluering. Evalueringen finner også en vedvarende mangel på grunnleggende og nysgjerrighetsdrevet forskning i teknologifagene.
 
-0,6
+Evalueringen av biologisk, medisinsk og helsefaglig forskning fra 2011 konkluderer med at kvaliteten har økt, både i form av publikasjoner og siteringer, og nå ligger godt over verdensgjennomsnittet. Anbefalingene fra tidligere evalueringer har i høy grad blitt fulgt opp lokalt av forskningsinstitusjonene, men det er likevel mange svakheter som består ti år etter forrige evaluering (mer om svakhetene nedenfor). Sentrale myndigheter – departementer og Forskningsrådet – har i liten grad fulgt opp anbefalingene på sine områder, ifølge evalueringspanelene.
 
-1,0
+1.  **5.2.3 Barrierer mot høy vitenskapelig kvalitet i norsk forskning**
 
-0,5
+Hvilke barrierer hindrer norsk forskning i å nå et høyere nivå? Svarene på dette bør ideelt sett baseres på kunnskap om hvilke forhold som fremmer forskning med høy grad av originalitet og gjennomslagskraft, og i hvilken grad disse forholdene er til stede i Norge. Når det gjelder hvilke faktorer som fremmer god forskning, er gjennomgangen nedenfor i basert på Benner (2015) og Aghion m.fl. (2010). Vurderingen av hvorvidt disse forholdene er til stede i Norge og hva som eventuelt bør gjøres, er hovedsakelig basert på Benner og Öquist (2014), fagevalueringene av norske forskningsmiljøer nevnt ovenfor, ulike offentlige utredninger og i noen grad den siste evalueringen av Forskningsrådet (Arnold and Mahieu 2012). Kommisjonen har også forsøkt å trekke lærdom av de europeiske landene som skårer høyt på målinger av vitenskapelig kvalitet.
 
-Sysselsatte timeverk
+Forhold som ser ut til å være viktige forutsetninger for høy vitenskapelig kvalitet i forskningen kan gruppes i tre hovedområder:
 
--0,1
+1.  Forskningspolitisk styring som prioriterer vitenskapelig kvalitet.
 
-0,0
+<!-- -->
 
--0,1
+1.  Forskningsinstitusjoner som har mye autonomi og som samtidig deltar i hard konkurranse om forskningsmidler.
 
-BNP
+2.  Ledelse ved forskningsinstitusjonene som har legitimitet (meritterte forskere), stort handlingsrom og entydig oppdrag.
 
-0,3
+Nedenfor følger en vurdering av utvalgte deler av det norske forskningssystemet opp mot disse kriteriene. Systemets omfang og struktur målt i kroner, etter finansierende og utførende sektor, er illustrert i figur 5.5.
 
-0,7
+**\[:figur:figX-X.jpg\]**
 
-0,2
+1.  Totale FoU-utgifter fordelt etter finansierende og utførende sektor (prosent, 2013)
 
-Privat konsum
+Indikatorrapporten 2015.
 
-0,3
+*Forskningspolitisk styring som prioriterer vitenskapelig kvalitet*
 
-2,3
+Myndighetenes sterkeste virkemiddel i forskningspolitikken er finansieringen. Figur 5.5 viser at hver femte forskningskrone (21 pst.) i Norge – nesten halvparten av de offentlige forskningsmidlene – er direkte tilskudd fra myndighetene til universitets- og høyskolesektoren (UH-sektoren).[^9] Produktivitetskommisjonen var i sin første rapport kritisk til det norske finansieringssystemet for UH-sektoren, som premierer kvantitet framfor kvalitet. Kommisjonen påpekte også at distriktspolitiske og andre hensyn ofte ser ut til å gå foran hensynet til kvalitet i styringen av UH-sektoren. Styringen av universiteter og høyskoler drøftes nærmere i eget avsnitt nedenfor.[^10]
 
--0,3
+Den nest største finansieringsstrømmen for offentlige forskningsmidler går via Norges forskningsråd. Denne kanalen utgjør 10 pst. av de totale og drøye 20 pst. av de offentlige FoU-midlene. Det er enighet i alle kildene nevnt over om at vitenskapelig kvalitet vektlegges for lite når midlene fra Forskningsrådet fordeles.
 
-Per innbygger
+Det kan være flere årsaker til at vitenskapelig kvalitet vektlegges for lite i tildeling av midler fra Forskningsrådet. For det første er den norske forskningsrådsmodellen med kun ett forskningsråd unik i internasjonal sammenheng. Begrunnelsene for dette er koordineringsbehovet som følger av sektorprinsippet (se nedenfor), økt vektlegging av tverrfaglighet i forskningspolitikken og det nære forholdet mellom grunnforskning og anvendt forskning. Organiseringen medfører at Forskningsrådets vedtekter omfatter mange oppgaver, og at de ulike styrene er satt sammen av representanter fra mange deler av samfunnet. I andre land er det en klar arbeidsdeling mellom råd som finansierer nysgjerrighetsdrevet forskning etter strenge vitenskapelige kvalitetskrav – der de styrende organene består av velrennomerte forskere – og råd som finansierer forskning med spesifikke samfunnsnyttige formål (anvendte, strategiske satsinger, innovasjon mv.), der de styrende organene også inkluderer representanter fra samfunns- og næringsliv, herunder departementer og interesseorganisasjoner. Den norske rådsmodellen kan ha ført til en ubalanse i disfavør av forskning som holder høy vitenskapelig kvalitet, på grunn av de mange andre hensyn som spiller inn i fordeling av forskningsmidler.
 
-Kilde: Holmøy og Strøm (2016).
+Det kan også tenkes at den sterke maktkonsentrasjonen ett forskningsråd innebærer, kombinert med iboende vanskeligheter med å måle virksomhetens resultater og effekter, fører til et system med for lite disiplin i måloppnåelse, og for stort spillerom for interessegrupper. At departementer og interesseorganisasjoner deltar i søknadsbehandlingen som representanter for brukere, bidrar også til å dreie oppmerksomheten vekk fra vitenskapelig kvalitet i tildelingene. Selv om medlemmene i ulike bevilgende organer i utgangspunktet skal pekes ut på bakgrunn av faglig kompetanse, er det i praksis også andre hensyn som spiller inn.
 
-eldreomsorg vil øke relativt markert fra rundt
-2025, fordi befolkningsandelen som er 80 år og
-eldre da vil øke relativt sterkt. Det meste av denne
-produksjonen skattefinansieres, og stat og kom­
-muner dominerer også som produsenter. Sam­
-menlignet med markedsrettet produksjon vokser
-produktiviteten per forutsetning saktere i produk­
-sjonen av helse- og omsorgstjenester og andre tje­
-nester som offentlig forvaltning har et hovedan­
-svar for. Overføringen av ressurser fra privat sek­
-tor til helse- og omsorgssektoren bidrar derfor til
-å redusere den gjennomsnittlige produktivitets­
+En annen årsak til at vitenskapelig kvalitet vektlegges for lite, er at Forskningsrådet styres gjennom separate tildelingsbrev fra hvert enkelt departement, med til sammen om lag 500 mål og budsjettføringer for å ivareta departementenes behov.[^11] Dette er en konsekvens av kombinasjonen av sektorprinsippet for forskning, budsjettprosessen og statsrådsansvaret. Forskningspolitikken i Norge er basert på et prinsipp om at hvert enkelt departement har ansvar for utvikling og bruk av forskning for og om sin egen forvaltningssektor, ofte knyttet til viktige samfunnsproblemer. Dette kan brytes ned i det smale sektoransvaret, som er departementenes behov for politikkrelevant kunnskap, og det brede sektoransvaret, som for eksempel helsesektorens behov for kunnskap for å kunne gi god behandling.
 
-veksten for hele økonomien. Overføringen skjer
-relativt raskt i referansebanen når standarden på
-alle sivile offentlige tjenester heves med 1 pst. per
-år. Offentlig sektors sysselsettingsandel øker da
-fra 27 pst. i 2014 til 45 pst. i 2060, se figur 4.4. Vek­
-sten i offentlig konsum er enda noe sterkere.
-Hovedgrunnen til dette er at helse- og omsorgs­
-sektoren øker sin andel av offentlig produksjon,
-og denne sektoren kjøper flere varer og tjenester
-fra privat sektor per produsert enhet enn resten
-av den sivile offentlige sektoren.
+Praktiseringen av sektorprinsippet for forskning må forstås i lys av den sterke sektoriseringen i norsk forvaltning, som skyldes både praktiseringen av statsrådsansvaret – der statsråden har et fullstendig ansvar på sitt oppgaveområde overfor Stortinget – og måten budsjettprosessen i regjeringen er lagt opp på. Budsjettprosessen er preget av et sterkt finansdepartement som styrer på budsjettramme for det enkelte departement, og i liten grad av overordnede prioriteringer mellom ulike formål der flere departementer har et ansvar. Dette fører til en kamp om ressurser mellom de ulike statsrådene, der ingen statsråd har interesse av å arbeide for bevilgninger som de ikke selv kontrollerer (Clemet 2007, Difi 2014). Regjeringen har dermed opp mot 16 «forskningsministre» som i liten grad har interesse av å samordne sine forskningsbevilgninger slik at samfunnets totale forskningsbehov ivaretas best mulig. Når alle disse statsrådene i tillegg oppfattes å være ansvarlige overfor Stortinget for at bevilgningen brukes i henhold til Stortingets vedtak, vil alle departementene ha et stort behov for stram styring av midlene som kanaliseres gjennom Forskningsrådet, for å unngå at statsråden stilles i forlegenhet overfor Stortinget. Det ser også ut til å være ulik praksis mellom ulike departementer i hvor detaljerte føringer de legger i budsjettforslagene. Dette kan være avhengig av personer og tradisjoner i de ulike departementene.
 
-Forholdet mellom privat og offentlig sektor
-60
+Evalueringen av Forskningsrådet (Arnold og Mahieu 2012) peker på at i og med at ingen statsminister har tatt det overordnede ansvaret for forskningspolitikken, har det ikke vært noen – og er fortsatt ingen – «dommer» på toppen av styringshierarkiet. Kunnskapsdepartementet (KD) har ansvar for å koordinere forskningspolitikken, men denne koordineringen er svak, uten myndighet til budsjettmessig overprøving. Slik myndighet forventes å bli møtt med at øvrige departementer trekker sine forskningsmidler ut. Dette kan skje i form av reduserte forskningsbevilgninger, eller at bevilgningene vris i retning av mer direkte oppdragsforskning. KDs suksess i koordineringen av forskningspolitikken måles hovedsakelig i størrelsen på regjeringens samlede bevilgning til forskning. Koordineringsbehovene som følger av sektorprinsippet er en av de viktigste begrunnelsene for å ha kun ett forskningsråd i Norge, med de svakhetene dette medfører (se omtalen ovenfor).
 
-60
+Ifølge evalueringen av Forskningsrådet bidrar også Forskningsrådet selv til den sterke oppsplittingen av midlene. Dette skyldes Forskningsrådets dobbeltrolle som bevilgende og rådgivende organ. For å øke forskningsbevilgningene fra departementene, er det i rådets interesse å få detaljerte føringer som forplikter departementene. At både KD og Forskningsrådets mål i stor grad handler om å maksimere de offentlige forskningsbevilgningene – samtidig som dette innebærer at de må akseptere sterke føringer fra øvrige departementer – fører til et stort antall mål og føringer i styringen av Forskningsrådet. Størrelsen på pengebruken kan på denne måten bli viktigere mål på virksomheten enn resultatene.
 
-50
+Begrunnelsen for sektorprinsippet for forskning er bl.a. at det skal gjøre forvaltningen og sektoren mer kunnskapsbasert. En uheldig side ved denne måten å organisere forskningspolitikken på – i tillegg til det store omfanget av føringer det medfører – er at forskningsbehov på tvers av departementsgrensene (for eksempel IKT) blir underfinansiert, og at departementenes egne kunnskapsbehov vektlegges sterkere enn sektorens behov. Ifølge evalueringen av Forskningsrådet prioriterer de fleste departementene det smale sektoransvaret (forskning med relevans for politikkutvikling), og ikke den langsiktige kunnskapsoppbyggingen for sektoren.[^12]
 
-50
+Figur 5.6 viser fordelingen av den konkurransebaserte tildelingen av forskningsmidler i Norge og Danmark. Norge skiller seg fra Danmark spesielt ved det store omfanget av tematisk bundet finansiering og innovasjonsprogrammer, og få private alternativer til statlig finansiering.
 
-40
+**\[:figur:figX-X.jpg\]**
 
-40
+1.  Forskningsfinansiering i Norge og Danmark gjennom nasjonale konkurransearenaer (offentlige forskningsråd og private fond) etter virkemiddeltype. Mrd. norske kroner 2013
 
-30
+Produktivitetskommisjonen, basert på statistikk fra Styrelsen for forskning og innovasjon, Danmarks Statistik, Forskningsrådet og NIFU.
 
-30
+Den politiske overstyringen begrenser Forskningsrådets handlingsrom til å kanalisere midlene til den kvalitativt beste forskningen.[^13] Evaluering av Forskningsrådets programmer er en mulig kilde til informasjon om hva som kjennetegner styringen av programmer som har fungert godt og mindre godt når det gjelder å fremme vitenskapelig kvalitet i norsk forskning. En svakhet er at få programmer er evaluert – noe også evalueringen av Forskningsrådet har påpekt – og at evalueringene ikke er gjennomført på en standardisert måte som muliggjør sammenligning av funnene i de ulike evalueringene. Evalueringene skal bedømme programmenes resultater opp mot programmenes målsettinger. I de tilfellene målsettingene er tallrike og vage, blir evalueringene tilsvarende utydelige. Flere av evalueringene omtaler i liten grad den vitenskapelige kvaliteten i forskningen som er kommet ut av programmene.
 
-Offentlig sysselsettingsandel
+Av faktorer som hindrer programmene i å nå sine mål, spesielt om høy vitenskapelig kvalitet, nevnes: manglende vilje fra departementene til å legge sin finansiering i felles satsinger; detaljert sektorstyring i form av sterke og skiftende føringer fra departementene; detaljerte tematiske føringer fra fagmiljøene som deltar i utarbeidelsen av programplanene; føringer om samarbeid med internasjonale miljøer; utilstrekkelig fagkompetanse i programstyrer og fagpaneler; og små bevilgninger. Faktorer som ifølge evalueringene har fremmet den vitenskapelige kvaliteten er klare forskningspolitiske visjoner for programmene kombinert med langsiktighet. Fri prosjektstøtte, dvs. uten tematiske eller andre føringer utover vitenskapelig kvalitet, vurderes som vellykket mht. oppnådd vitenskapelig kvalitet, men realisering av gode prosjekter begrenses av de økonomiske rammene.
 
-20
+En illustrasjon av kostnaden som følger av politisk overstyring er antallet fremragende prosjekter som ikke får støtte fra Forskningsrådet, men som kunne fått støtte dersom midler ble flyttet fra innvilgede prosjekter med lavere anslått kvalitet. I løpet av 2013 og 2014 fikk søknader om til sammen 215 mill. kroner avslag på tross av at de ble vurdert som fremragende av internasjonale eksperter (tabell 5.2). Samtidig ble det innvilget over 700 mill. kroner til prosjekter av mer middels kvalitet, og da hovedsakelig i de handlingsrettede programmene, som er gjenstand for mest politisk styring.
 
-20
+Tabellen må ses på som en illustrasjon av et poeng, heller enn et fasitsvar i kroner og øre. Til det er det for mye uklarheter med hensyn til om karaktersettingen er sammenlignbar mellom de ulike programtypene. For eksempel er det rimelig å anta at karaktersettingen er mindre ambisiøs innenfor fag der kvaliteten gjennomgående er lavere (såkalt «gaussing»). Det kan også forekomme strategiske tilpasninger i valg av fageksperter, eller at fagekspertene selv ser seg tjent med å inflatere karakterene, men dette er ikke dokumentert.
 
-Offentlig konsum, pst. av BNP i løpende priser
-10
+1.  Søknader om forskerprosjekter etter programtype og utfall, alle utlysninger fra Forskningsrådet i 2013 og 2014. Mill. kroner
 
-10
+|                  |           |                    |                             |                  |                                     |                        |
+|------------------|-----------|--------------------|-----------------------------|------------------|-------------------------------------|------------------------|
+|                  |           | Fri prosjektstøtte | Handlingsrettede programmer | Store programmer | Brukerstyrte innovasjons-programmer | Alle forskerprosjekter |
+|                  |           |                    |                             |                  |                                     |                        |
+| Karakter 7       | Innvilget | 503                | 346                         | 262              | 0                                   | 1111                   |
+|                  | Avslått   | 196                | 10                          | 9                | 0                                   | 215                    |
+| Karakter 6       | Innvilget | 486                | 967                         | 793              | 436                                 | 2682                   |
+|                  | Avslått   | 2231               | 887                         | 800              | 117                                 | 4034                   |
+| Under karakter 6 | Innvilget | 0                  | 548                         | 30               | 140                                 | 718                    |
+|                  |           |                    |                             |                  |                                     |                        |
 
-Privat konsum, pst. av BNP i løpende priser
+Produktivitetskommisjonen basert på beregninger fra Forskningsrådet.
 
-0
+Som en konsekvens av at mange gode prosjekter gis avslag har myndighetene trappet opp finansieringen av fri prosjektstøtte. Et mer kostnadseffektivt alternativ for å oppnå det samme kunne være å gi Forskningsrådet bredere fullmakter til å flytte ressurser mellom programmer.
 
-0
-2015
+Etter at svak koordinering av forskningspolitikken har vært kritisert i eksterne evalueringer og av Riksrevisjonen, har regjeringen iverksatt tre tiltak:
 
-2025
+- Langtidsplan for forskning: Denne angir en opptrapping av forskningsressurser og prioritering av tema og teknologier for en fireårsperiode. Langtidsplanen har virket i to år, og har ført til et positivt skift for de fleste opptrappingsmålene. Når det gjelder de tematiske og teknologiske prioriteringene, er disse ikke konkretisert på et nivå som gjør det enkelt å måle regjeringens faktiske prioritering av disse fremfor andre temaer og teknologier.
 
-2035
+- Årlig toppmøte om forskning ledet av statsministeren, som har som formål å få innspill til forskningspolitikken fra akademia og det øvrige samfunns- og næringsliv.
 
-2045
+- Forbedring av mål- og resultatstyringen av Forskningsrådet: En prosess har pågått i flere år. Framdriften hemmes av at departementene ikke har en felles forståelse av hvor grensen går mellom god og for detaljert styring, og har ulikt syn på hva bedre styring av Forskningsrådet betyr (Difi 2015).
 
-2055
+*Autonomi og konkurranse i UH-sektor*
 
-Figur 4.4 Offentlig sysselsettingsandel og verdiandeler av BNP for privat og offentlig konsum. Prosent
-Kilde: Holmøy og Strøm (2016).
+I en analyse av universiteter i Europa og USA, finner Aghion m.fl. (2010) at det er en sammenheng mellom autonomi og konkurranse på den ene siden, og universitetenes kvalitet og produktivitet på den andre. Konkurranse i seg selv har liten betydning hvis universitetet ikke har handlingsrom til å respondere på konkurransen. Selvstyre uten konkurranse medfører en fare for målforskyvning vekk fra samfunnets interesser. Kombinasjonen autonomi og konkurranse antas å være overlegen direkte styring, fordi myndighetene har lite informasjon om hvordan undervisning og forskning ved et universitet bør drives.
 
-[Side 70]
+Norske universiteter har mye autonomi når det gjelder dimensjonering (som f.eks. studenttall), fagtilbud og faglig innhold, men lite autonomi på sentrale områder som personalforvaltning og økonomi (se figur 5.7). Dette henger sammen med at universitetene i Norge er statlige forvaltningsorganer[^14], og er underlagt reguleringer som tjenestemannslov, forvaltningslov og forbud mot låneopptak. Reguleringene begrenser universitetenes muligheter til å etablere attraktive karriereveier og til å foreta investeringer. De fører også til tilpasninger der institusjonene skiller ut aktivitet i egne virksomheter for å unngå reguleringen (slik som randsoneinstitutter).
 
-70
+**\[:figur:figX-X.jpg\]**
 
-NOU 2016: 3
+1.  Universitetsautonomi i Norge og utvalgte europeiske land. Landene er rangert fra høy til lav autonomi (plassering i parentes)
 
-Kapittel 4
+Eastermann m.fl. (2011).
 
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+To utvalg (Mjøs-utvalget og Ryssdal-utvalget) har tidligere utredet universitetenes tilknytningsform, og i begge tilfeller konkluderte flertallet med at universitetene bør fristilles. Anbefalingen er ikke fulgt opp av myndighetene. Fristilling av universiteter har vært en internasjonal trend siden 1980-tallet. Norge er et av få land der universitetene fortsatt er forvaltningsorganer direkte underlagt departementet. Argumentene mot fristilling som kom fram i høringsrundene, er hovedsakelig at fristilling vil svekke arbeidstakernes rettigheter og det overordnete politiske og nasjonale ansvaret for høyere utdanning, at sektoren blir mer avhengig av markedet, og at ledelsen ved institusjonene ikke er i stand til å håndtere et så stort ansvar.
 
-4.3.2
-Offentlige finanser
-Utviklingen i offentlige finanser kan oppsumme­
-res med forskjellen mellom det skatteprovenyet
-offentlig forvaltning får inn med dagens skattesat­
-ser og det provenyet som er nødvendig for å opp­
-fylle handlingsregelen. I framskrivningene dek­
-kes denne forskjellen hvert år med en hypotetisk
-kontantoverføring av en såkalt rundsumtype som
-kan være positiv eller negativ. For å lette tolknin­
-gen av den nødvendige skattebyrden framover, er
+Hard konkurranse om eksterne forskningsmidler bidrar til å utløse og forsterke en kvalitetskultur ved institusjonene. Norske universiteter henter inn lite inntekter i konkurranse med andre, både nasjonalt gjennom Forskningsrådet og internasjonalt gjennom EU og andre fond. Dette er forsøkt fremstilt i figur 5.8, som også tar hensyn til at ressursnivået i høyere utdanning varierer mellom landene. Nasjonal statistikk viser at det bare er NTNU og NMBU som er i nærheten av å nå opp mot de andre landene når det gjelder andelen inntekter som hentes fra konkurransearenaer for forskning.
 
-Skattesats på husholdningsinntekt
-70
+**\[:figur:figX-X.jpg\]**
 
-70
+1.  Inntektskilder for UH-sektoren i utvalgte land, målt i kjøpekraftjusterte USD per student 2011
 
-60
+Beregnet av Produktivitetskommisjonen, basert på statistikk over ressursnivå fra OECD Education at a Glance (2014) og inntektskilder fra Aghion m.fl. (2010) for andre land enn Norge, og Tilstandsrapporten 2014 for Norge. Aghion m.fl. er basert på spørreskjemadata som kan ha en del feilkilder sammenlignet med de norske administrative dataene. For eksempel har ikke finske universiteter rapportert tall for oppdragsinntekter.
 
-60
+En årsak kan være en relativt sjenerøs basisfinansiering som reduserer nødvendigheten av eksterne midler, selv om den ikke er mer generøs enn i Danmark og Sveits, som henter inn mer fra konkurransearenaen. En annen årsak kan være at en stor andel av Forskningsrådets midler er bundet opp i tematiske satsinger som ekskluderer mye av den nysgjerrighetsdrevne forskningen ved universitetene. Figur 5.9 viser at instituttsektoren henter ut større bevilgninger fra Forskningsrådet enn UH-sektoren, med unntak av Fri prosjektstøtte.[^15] Norge har heller ikke samme nivå på private forskningsfond som en del andre land. I Danmark bidrar private fond med store beløp til å finansiere grunnforskning ved universitetene (jfr. Figur 5.6 ovenfor).
 
-50
+**\[:figur:figX-X.jpg\]**
 
-50
+1.  Fordeling av programmidler fra Forskningsrådet etter programtype og sektor
 
-40
+Forskningsrådet i tall 2014.
 
-40
+Figur 5.8 viser at finske og svenske universiteter er i en særstilling når det gjelder å hente inn ressurser fra konkurransearenaene. Benner og Öquist advarer mot å la utviklingen gå så langt, og viser til at svenske og finske universiteter hvor forskningsprosjektene (og ikke forskningsgruppene) er blitt den organiserende enheten i forskningen ved universitetene, og hvor universitetene er redusert til «forskningshoteller» uten lederskap og kvalitetskontroll. I landene som skårer høyest på forskningskvalitet utgjør konkurranseinntektene om lag 20 pst. av ressursene i UH-sektoren, sammenlignet med 7 pst. i Norge og rundt 30 pst. i Sverige og Finland. Figuren illustrerer også at studieavgifter utgjør en langt større del av UH-sektorens inntekter i Storbritannia enn i de øvrige landene i Europa.
 
-30
+Konkurranse om UH-sektorens største inntektskilde – statstilskuddet – brukes i økende grad som et virkemiddel for å fremme vitenskapelig kvalitet i forskningen. I Norge utgjør den resultatbaserte omfordelingen (forskningsinsentivene) knappe fem pst. av UH-sektorens samlede statstilskudd, mens utdanningsinsentivene utgjør hele 24 pst. Den resultatbaserte omfordelingen er også i liten grad basert på kvalitet i forskningen. Det skilles mellom to kvalitetsnivåer på vitenskapelige publikasjoner, men dagens utforming av systemet stimulerer og belønner kvantitet og lav kvalitet. Produktivitetskommisjonen var i sin første rapport kritisk til det norske finansieringssystemets premiering av kvantitet fremfor kvalitet, og mente dette systemet setter vitenskapelig kvalitet under press.
 
-30
+Den konkurranseutsatte delen av det norske finansieringssystemet er rent formelbasert, mens land som Storbritannia har et større innslag av skjønn i form av fagfellevurdering av institusjonenes resultater. Mens formelbaserte systemer innebærer en høy risiko for målforskyvning for å skåre høyt på indikatorene som premieres, anklages mer skjønnsbaserte systemer for å fremme nepotisme.
 
-20
+Delvis basert på anbefalingene fra en ekspertgruppe (Hægelandgruppen) har myndighetene nylig vedtatt å endre finansieringssystemet for universiteter og høyskoler. Det legges i hovedsak opp til en justering av det eksisterende systemet, men to nye resultatkomponenter innføres:
 
-20
+- Institusjonene premieres for kandidatproduksjon (i tillegg til studiepoeng), for å stimulere til økt gjennomføring (Produktivitetskommisjonen advarte mot dette i sin første rapport).
 
-10
+- Oppdrags- og bidragsinntekter blir en ny resultatindikator som omfordeler ressurser mellom institusjonen, for å stimulere til økt samarbeid med bl.a. næringslivet.
 
-10
+Myndighetene vil også igangsette arbeid med «flerårige utviklingsavtaler» mellom Kunnskapsdepartementet og den enkelte UH-institusjon. Det er uklart om slike avtaler skal knyttes til finansieringssystemet, i form av omfordeling av dagens basisfinansiering, slik Hægeland-gruppen foreslo.
 
-0
-2015
+Myndighetene har valgt å ikke følge opp Hægelandgruppens forslag om kvalitetsfremmende bonus for stipender fra Det europeiske forskningsrådet (ERC). I stedet vil myndighetene utrede innføring av siteringer av vitenskapelig publikasjoner som resultatkomponent i finansieringssystemet, for å fremme vitenskapelig kvalitet.
 
-0
-2025
+*Ledelse i UH-sektor*
 
-2035
+Ut fra det relativt høye nivået på basisfinansieringen, burde den norske UH-sektoren kunne hevde seg bedre internasjonalt. En av Benner og Öquists hovedforklaringer på manglende gjennombruddsforskning i Norge er at ressursene i for liten grad brukes aktivt for å fremme kvalitet. Universitetene mangler akademisk lederskap og dermed kultur for akademisk eksellens. Sjenerøs basisfinansiering oppfattes som bundet opp, og fordeles på mange, altfor små forskningsmiljøer uten kraft og ambisjoner. Det tas for lett på rekruttering, og kun unntaksvis har universitetene ambisjoner om å rekruttere blant de beste internasjonalt. Det er for lett å bli professor, mangel på finansiering og karriereløp for lovende forskere, og lav mobilitet.
 
-2045
+Fagerberg-utvalget var bekymret over at mange forskere produserer svært lite eller ingenting, og at dyktige forskere mange steder mangler driftsmidler. Utvalget pekte på ledelsesansvaret, bl.a. for systematisk rekruttering av produktive medarbeidere og tilleggelegging for velfungerende forskningsgrupper.
 
-2055
+For svak ledelse – personalmessig og strategisk – er også gjennomgangstema i fagevalueringene av norsk forskning. Evalueringen av teknologiforskningen fra 2015 peker på at det finnes svake enkeltgrupper innenfor alle felt, på grunn av mangel på ledelse og/eller lite fordelaktig atmosfære for å drive forskning på internasjonalt nivå. Evalueringen peker også på at rekruttering har vært og fortsetter å være den viktigste flaskehalsen.
 
-Figur 4.5 Gjennomsnittlig skattesats på hus­
-holdningenes inntekter. Prosent
-Kilde: Holmøy og Strøm (2016).
+Evalueringen av medisinsk forskning viser til at forbedringene som er oppnådd de siste 10 årene antakelig skyldes at det er etablert større forskningsgrupper med bedre ledelse. Mange flaskehalser består imidlertid. Panelet som evaluerte mikrobiologisk forskning karakteriserer den norske basisfinansieringen som relativt høy, men veldig lite fleksibel sammenlignet med andre land. Dette er spesielt knyttet til at det er tilnærmet umulig å flytte på eller si opp ansatte, eller legge ned forskningsaktivitet som ikke holder mål. Konsekvensen er at det blir vanskelig å bygge opp kritisk masse innenfor nye forskningsfelt med stort potensial. Panelet kobler denne mangelen på fleksibilitet direkte til Norges lave skår på målinger av vitenskapelig kvalitet: «All countries have oddities in their research funding schemes, but Norway seems to have far too many constraints, which are unreasonable and limit performance».
 
-denne rundsumoverføringen inkludert i en hypo­
-tetisk gjennomsnittlig skattesats på husholdninge­
-nes inntekter. Disse inntektene omfatter lønn
-inklusive arbeidsgiveravgift, ulike kapitalinntek­
-ter, pensjoner og andre kontantoverføringer, alle
-beløp regnet før skatt. Arbeidsgiveravgiften inn­
-går fordi den antas å bli veltet fullt ut over på utbe­
-talt lønn. Skattene betalt av husholdningene
-omfatter direkte skatt på alle personinntekter,
-trygde- og pensjonspremier betalt av både perso­
-ner og bedrifter, samt rundsumoverføringen. I
-utgangspunktet, dvs. 2014, er denne hypotetiske
-skattesatsen 37 pst.
-Figur 4.5 viser at fram til rundt 2020 er det rom
-for å senke denne husholdningsskattesatsen med
-3 prosentpoeng fra det beregnede 2015-nivået på
-37 pst. Deretter må skattesatsen økes i alle år. I
-2060 passeres 64 pst. Selv om man godt før 2060
-kommer opp i skattesatser som neppe vil bli ved­
-tatt, har det interesse å utdype hvorfor den nød­
-vendige skattebyrden vokser så raskt etter 2020.
-For det første øker forholdet mellom antall eldre
-og yrkesaktive. Betydningen av denne aldringen
-forsterkes etter 2025 på grunn av forsterket vekst
-i antallet som er 80 år og eldre, som er de tyngste
-brukerne av helse- og omsorgstjenester. For det
-andre bidrar standardhevingen til eksponensiell
-vekst i utgiftene til offentlig tjenesteyting som får
-sterk virkning når framskrivningene går fram til
-2060. En tredje viktig effekt er at økningen i
-offentlig sysselsetting fortrenger privat sysselset­
-ting, og dermed grunnlagene for merverdiavgif­
-ten og andre indirekte skatter, arbeidsgiveravgif­
+Danmark, Nederland og særlig Sveits nevnes av Benner og Öquist som land med god ledelse av UH-institusjonene, mens ledelsen av de norske institusjonene er svak. Årsakene til mangel på ledelse og strategisk bruk av ressursene i norsk forskning ligger i forhold som dels er påført utenfra og dels er selvpåførte. Begrensningene utenfra inkluderer forhold nevnt ovenfor, bl.a. restriksjonene som følger av at UH-sektoren er statlige forvaltningsorganer direkte underlagt departementet (tjenestemannslov, forbud mot låneopptak mv.). Det generelt høye ansattvernet i Norge spiller også inn.
 
-Offentlige finanser. Prosent av BNP for Fastlands-Norge
-90
+Den særnorske opprykksordningen hjemlet i universitets- og høyskoleloven har bidratt til lav mobilitet og svekket institusjonenes muligheter til å holde en høy faglig standard. Institusjonene har måttet gi opprykk til egne ansatte som er blitt tilkjent kompetanse ved søknad på utlyst stilling ved andre institusjoner. Dette har ført til mange fiktive søknader på stillinger ved institusjoner som setter lave krav. En forskriftsendring fra 2015 gjør det mulig for institusjonene å sette en stopper for denne praksisen. Institusjonene tillates nå sette høyere kompetansekrav for ulike stillingstyper enn de nasjonale minstekravene, og institusjonen trenger ikke godkjenne opprykksvurderinger gjort ved andre institusjoner. Det gjenstår å se om institusjonene vil benytte seg av denne muligheten.
 
-90
+Finansieringen bidrar til å redusere rommet for ledelse gjennom høy grad av tematisk binding av midlene fra Forskningsrådet, og ved at friske midler gjerne kommer med aktivitetskrav i form av øremerkede rekrutteringsstillinger eller studieplasser. Alle slike eksternt påførte satsinger trekker med seg midler fra basisbevilgningen, fordi insentivene videreføres nedover på fakultets- og instituttnivå (se Langfelt m.fl. (2014) for en analyse av myndighetenes satsing på matematikk, naturvitenskap og teknologi).
 
-80
+Av selvpålagte forhold kan nevnes at forestillingen om at 50 pst. av vitenskapelig ansattes arbeidstid skal gå til forskning står sterkt, og av mange oppfattes som en rettighet knyttet til prinsippet om akademisk frihet. Det ser også ut å være tradisjoner knyttet til at alle ansatte skal ha like vilkår. At mange institusjoner velger å opprettholde ordningen med valgt ledelse, kan også bidra til mindre endringsvilje og lavere ledelseskompetanse, for eksempel når det gjelder personalforvaltning. Et forhold som gjelder alle offentlige virksomheter er at kostnaden knyttet til oppsigelser ofte anses som for høy, slik at ressurser bindes opp i uproduktiv arbeidskraft.
 
-80
+*Instituttsektor og vitenskapelig kvalitet*
 
-70
+Norge har en stor instituttsektor sammenlignet med andre land.[^16] Dette må ses i sammenheng med at offentlig finansiering av forskning i Norge i større grad kanaliseres til anvendt forskning, og at næringslivet i større grad kjøper FoU enn å utføre det selv, enn hva som er tilfelle i øvrige nordiske land og f. eks. i Nederland. Norge har således et relativt stort anvendt FoU-marked, som har skapt rom for en stor instituttsektor (Solberg m.fl. 2012).
 
-70
+Instituttsektoren er svært konkurranseutsatt, og de fleste har relativt små grunnbevilgninger sammenlignet med UH-sektoren. Instituttsektoren lykkes relativt godt med å hente inn støtte fra Forskningsrådet og EU, men mange institutter er avhengig av kortsiktige oppdrag og konsulentvirksomhet som gir lite rom for å produsere forskning på høyt internasjonalt nivå. Med få unntak er derfor den vitenskapelige produksjonen i form av fagfellevurderte artikler lavere i instituttsektoren enn i UH-sektoren. Siteringsdata tyder på at de artiklene instituttsektoren produserer har like høy vitenskapelig kvalitet som artiklene fra UH-sektoren.
 
-60
+Mange institutter har opprinnelig mottatt grunnbevilgning fra ulike departementer for å utføre forskning og annet arbeid innenfor departementets sektor. Dette gjelder institutter som i sin tid ble opprettet av departementene, men også institutter opprettet av UH-sektoren og andre. Forskningsrådet har i økende grad fått ansvar for å fordele grunnbevilgningene basert på et sett indikatorer som både tar hensyn til vitenskapelig kvalitet og samfunnsnytte. Et sentralt formål med dette har vært å gi instituttene insentiver til å forbedre kvalitet og relevans. Evalueringen av Forskningsrådet advarte mot et slikt rent formelbasert system, fordi det erfaringsmessig har uintenderte konsekvenser.
 
-60
+I praksis har omleggingen ført til relativt lite omfordeling av midler – kun 60 av 900 mill. basis-kroner i 2011 (Damvad 2012) – fordi departementene som har ansvar for bevilgningene på de ulike fordelingsarenaene bestemmer hvor stor andel som skal omfordeles, og velger å sette denne lavt. Forskningsrådet har fastsatt kriterier for å komme inn under ordningen for basisbevilgning, men har ikke mandat til å fjerne institutter fra ordningen. Dette avgjøres av departementene. Instituttsektoren er nærmere omtalt i kapittel 5.3.4.
 
-50
+1.  **5.2.4 Høytpresterende forskningsnasjoner**
 
-50
+Ifølge Benner (2015b) karakteriseres nasjoner som skårer høyt på internasjonale målinger av forskningskvalitet, som Sveits, Nederland og Danmark, av at de har en forholdsvis bred vitenskapelig elite, at de har universiteter med stort vitenskapelig gjennomslag innenfor omtrent alle fagfelt, og at de har utviklet mekanismer for å sikre at den vitenskapelig produksjonen ligger over – eller høyt over – verdensgjennomsnittet.
 
-40
+I sin gjennomgang av det svenske forskningssystemet identifiserte Öquist og Benner (2012) en rekke kjennetegn ved ledende forskningsnasjoner, som Danmark, Sveits og Nederland til forskjell fra Sverige og Finland med gjennomgående lavere forskningskvalitet.
 
-40
+Öquist og Benner hevder at politikken i de ledende landene vektlegger undervisning og forskning i UH-sektor foran samspill med samfunn og næringsliv. I Finland og Sverige har myndighetene gått langt i vektlegging av samspill, samfunnsnytte og innovasjon.
 
-30
+I de ledende landene er institusjonene sikret høy basisfinansiering. Svenske og finske universiteter er mer avhengige av ekstern finansiering.
 
-30
+I de ledende landene er institusjonene selv i stand til å styre ressursene mot høy kvalitet. Universitetene bruker egne kvalitetskontroller som grunnlag for fordeling av forskningsressurser mellom fakultetene.
 
-20
+Universitetsledelsen i de ledende landene prioriterer rekruttering for å heve kvalitet i forskning og undervisning. Det er utviklet attraktive karriereveier.
 
-20
+Basert på fremstillingen foran er det rimelig å si at Norge skiller seg fra de ledende landene ved at forskningspolitikken i mindre grad vektlegger vitenskapelig kvalitet, og har til felles med Sverige og Finland at samfunnsnytte gjennomgående verdsettes høyere. Norge skiller seg også fra de ledende landene når det gjelder ledelse og karriereveier. Det Norge har felles med de ledende landene er hovedsakelig høy basisfinansiering (målt per student), selv om denne er betydelig høyere i Sveits og også noe høyere i Danmark enn i Norge.
 
-10
+Kommisjonen har sett på styringen av forskningsråd og universiteter i Nederland, Sveits, Danmark og Storbritannia. Norge er i en særstilling ved at ett forskningsråd skal koordinere de forskningspolitiske målsettingene for mange departementer. I Nederland, Sverige og Finland er den tradisjonelle strukturen beholdt, der næringsdepartementet har ansvar for innovasjonsrådet, og forskningsdepartementet har ansvar for forskningsråd (evt. et landbruksdepartement har ansvar for landbruksforskningsråd mv.). I Storbritannia, Sveits og Danmark har man valgt å slå sammen departementene for å koordinere politikken, slik at ett departement har ansvar for vitenskap og innovasjon, men likevel er arbeidsdeling mellom de bevilgende rådene beholdt.
 
-10
-0
+Norge er i en særstilling ved at både bevilgende og rådgivende myndighet er samlet i Forskningsrådet. Alle de øvrige landene har egne organer med ansvar for å gi myndighetene, enten det ansvarlige departement eller regjeringen, råd om forskningspolitikken. I noen land har enkelte forskningsråd også denne oppgaven, men da ikke alene. Erfaringene med slike råd er blandet. Figur 5.10 illustrerer organiseringen av forskningsrådsfunksjonen i de ulike landene.
 
-0
-2015
+**\[:figur:figX-X.jpg\]**
 
-2025
+1.  Forskningspolitisk organisering i utvalgte land
 
-2035
+Norge skiller seg også fra de ledende landene i styringen av universitetene, både når det gjelder tilknytningsform til staten og ledelse. Ingen av de ledende landene ser ut til å styre universitetene direkte fra departementet på den måten Norge gjør.
 
-2045
+1.  **5.2.5 Kommisjonens vurderinger og anbefalinger**
 
-Offentlige primærinntekter
+*Et utdannings- og forskningssystem som ikke holder tritt med den internasjonale kunnskapsfronten, vil heller ikke kunne bidra tilstrekkelig til næringslivets innovasjons- og adopsjonsevne. Kommisjonen viser til sin første rapport for vurderinger og anbefalinger med sikte på å heve kvaliteten i utdanningssystemet. I dette kapitlet har kommisjonen sett spesielt på grunnforskning og vitenskapelig kvalitet, som har stor betydning for landets kunnskapsbeholdning og dermed evne til å adoptere den globale teknologifronten og bidra til å flytte fronten gjennom innovasjon.*
 
-Offentlige primærutgifter
+*Norsk forskning ligger på et middels godt nivå internasjonalt. Både omfang og kvalitet har økt de siste tiårene, bl.a. som følge av økte ressurser, økt autonomi for institusjonene, og at Norges Forskningsråd har satset sterkere på kvalitetsfremmende virkemidler som FRIPRO og Sentre for fremragende forskning. Det er likevel fortsatt et godt stykke opp til Europas ledende forskningsnasjoner som Sveits, Danmark, Nederland og Storbritannia. Ledende forskningsnasjoner kjennetegnes av tydelig politisk prioritering av vitenskapelig kvalitet, forskningsinstitusjoner med høy grad av autonomi, som deltar i sterk konkurranse om forskningsmidler, og som ledes av anerkjente forskere med stor handlingsevne. Målt opp mot disse kriteriene har kommisjonen identifisert flere svakheter i det norske systemet.*
 
-Offentlig konsum
-
-Overføringer til husholdninger
-
-2055
-
-Figur 4.6 Offentlige primærinntekter og primærutgifter som andel av BNP for Fastlands-Norge. Prosent
-Kilde: Holmøy og Strøm (2016).
-
-[Side 71]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ten og andre skatter betalt av bedrifter på over­
-skudd og faktorinnsats. For det fjerde faller sta­
-tens petroleumsinntekter etter 2025. Det gir sva­
-kere vekst i oljefondets kapital, og dermed
-svakere vekst i beløpet bak de 3,5 prosentene som
-årlig kan brukes til å dekke offentlige utgifter. For
-det femte motsvares ikke veksten i timelønn (3
-pst. per år) av produktivitetsvekst som reduserer
-bruken av innsatsfaktorer i offentlig produksjon.
-Dette fører til at enhetskostnadene for offentlige
-tjenester øker i forhold til andre priser, såkalt Bau­
-mols kostnadssyke. Lønnsveksten er tilnærmet 3
-pst. per år som et resultat av 1 pst. AP-vekst i kon­
-kurranseutsatt sektor og 2 pst. internasjonal pris­
-vekst.
-Figur 4.6 viser at offentlig forvaltnings primæ­
-rinntekter (inntekter utenom rente- og andre for­
-muesinntekter) faller i forhold til BNP for Fastlands-Norge gjennom hele framskrivningsperio­
-den. Dette skyldes hovedsakelig at flyttingen av
-ressurser og produksjon fra privat til offentlig sek­
-tor reduserer skattegrunnlagene for indirekte og
-bedriftsbetalte skatter. Utgiftenes andel av BNP
-for Fastlands-Norge var vel 50 pst. i 2014, men
-passerer i denne framskrivningen hele 77 pst. i
-2060. Her er det først og fremst utgiftene til offent­
-lig konsum som vokser langt raskere enn Fast­
-lands-Norges BNP.
-
-4.3.3
-Oppsummering om referansebanen
-Utviklingen i referansebanen er et godt eksempel
-på at partielle vurderinger av hva som er en realis­
-tisk utvikling for enkeltstørrelser i økonomien,
-fører til en klart urealistisk utvikling når de ses i
-sammenheng innenfor en konsistent og helhetlig
-beskrivelse av norsk økonomi. Trendveksten i
-sysselsetting, produksjon og inntekt er i seg selv
-ikke urealistisk, selv om grunnlaget for den gjen­
-nomsnittlige levestandarden som ikke knytter seg
-til bruken av skattefinansierte tjenester, slutter å
-vokse litt etter 2025. Den lave veksten er en logisk
-konsekvens av at den gjennomsnittlige produktivi­
-tetsveksten forblir på det lave nivået man har sett i
-flere år etter 2005.
-Det er større grunn til å tvile på at standardhe­
-vingen på offentlige tjenester vil fortsette med
-uforminsket styrke mens privat forbruk per inn­
-bygger faller markert. Man kan imidlertid ikke
-utelukke at befolkningen vil ønske å forsake en
-del av det som vil være forbruksvekst utover
-dagens nivå til fordel for bedre utdanning og
-helse- og omsorgstjenester. Referansebanen inne­
-bærer en betydelig omfordeling av ressurser fra
-yrkesaktive til yrkespassive, spesielt alderspensjo­
-
-71
-
-Kapittel 4
-
-nistene. Det skyldes både at pensjonistenes
-befolkningsandel øker, og standardhevingen, uten
-økte brukerbetalinger, på helse- og omsorgstje­
-nestene som de eldre bruker mest av.
-Derimot virker det urealistisk at demokratisk
-valgte myndigheter får politisk aksept for en så
-høy skattebyrde som etter hvert blir nødvendig
-med forlengelse av dagens andel for skattefinansi­
-eringen av flere og bedre offentlige tjenester. En
-stadig tøffere konkurranse om ressurser og skat­
-tekroner vil trolig i seg selv svekke den økono­
-miske veksten. Selv om utviklingen modifiseres
-eller snus før man kommer opp i en husholdnings­
-skattesats på over 50 pst., kan det være betydelige
-kostnader forbundet med store skatteskjerpelser
-fra dagens nivå, i form av økt omfang av skatte­
-motiverte tilpasninger. Det påfører Norge et sam­
-funnsøkonomisk tap, ved at ressursene i mindre
-grad kanaliseres til formål der de kaster mest av
-seg for samfunnet.
-Beregningene i dette kapitlet tar ikke hensyn
-til at økt skattebyrde i seg selv trolig vil redusere
-sysselsettingen og dermed skattegrunnlagene.
-Majoriteten av studier finner at en skatteøkning
-som senker reallønn etter skatt med 1 pst. reduse­
-rer arbeidstilbudet med 0,1 pst., se Holmøy og
-Thoresen (2013). Det kan tolkes som at negative
-tilbudseffekten av at det koster mindre å ta fri, er
-noe sterkere enn den positive effekten av at
-arbeidstilbyderne får lavere inntekt når skattene
-øker. Den positive inntektseffekten svekkes imid­
-lertid av at en betydelig del av skatteinntektene
-finansierer overføringer og tjenester som før eller
-senere kommer arbeidstilbyderne til gode. Det er
-derfor grunn til å tro at den negative effekten blir
-sterkere enn det ovennevnte anslaget når skatte­
-satsene blir betydelig høyere enn det man har
-erfaringer med, spesielt hvis skatteøkningen
-finansierer goder som de fleste husholdningene
-er villige til å betale for.
-
-4.4
-
-Betydningen av høyere
-produktivitetsvekst
-
-I hvilken grad vil høyere produktivitetsvekst for­
-bedre den langsiktige veksten og velferdsstatens
-økonomiske fundament? Dette belyses ved å vari­
-ere veksten i arbeidsproduktiviteten (AP) i mar­
-kedsrettede og/eller offentlige tjenesteyting i forhold til referansebanen, mens alle andre forutset­
-ninger beholdes. I referansebanen er den årlige
-AP-veksten «generelt lav» i alle år, henholdsvis 1
-pst. i alle private næringer og 0 arbeidsbespa­
-rende AP-vekst for gitt produksjon i offentlig tje­
-
-[Side 72]
-
-72
-
-NOU 2016: 3
-
-Kapittel 4
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-nesteyting. 2 pst. i alle år omtales i det følgende
-som «høy» AP-vekst i alle markedsrettede nærin­
-ger. Arbeidsbesparende AP-vekst på 0,5 pst. i alle
-år omtales som «høy» AP-vekst i offentlig sektor,
-da denne kommer i tillegg til den produksjonsøkende TFP-veksten som ligger inne i referansebanen.
-
-4.4.1
-
-Sterkere AP-vekst i markedsrettede
-næringer
-Figur 4.7 og tabell 4.4 viser at en isolert dobling av
-AP-veksten i private næringer forsterker den gjen­
-nomsnittlige årlige volumveksten for BNP per inn­
-bygger i perioden 2014–2060 fra 0,3 til 1 pst. De
-relative volumutslagene på privat forbruk per inn­
-bygger er sterkere enn BNP-virkningene, se figur
-4.8. Målt i 2010-kroner, har BNP per innbygger i
-2060 økt fra 608 000 til 863 000, dvs. med 42 pst.
-
-BNP per innbygger for ulik produktivitetsvekst
-1 200
-
-1 200
-
-1 000
-
-1 000
-
-800
-
-800
-
-600
-
-600
-
-400
-
-200
-
-400
-
-Høy AP privat, lav AP offentlig
-
-Lav AP privat, høy AP offentlig
-
-Høy AP privat, høy AP offentlig
-
-Lav AP privat, lav AP offentlig (referansebane)
-
-200
-
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.7 BNP i faste 2010-kroner per innbygger under ulike forutsetninger om vekst i arbeidsproduk­
-tivitet (AP). 1 pst. årlig standardvekst for offentlig velferd. 1 000 2010-kroner
-Kilde: Holmøy og Strøm (2016).
-
-Privat konsum per innbygger for ulik produktivitetsvekst
-600
-
-600
-
-500
-
-500
-
-400
-
-400
-
-300
-
-300
-Høy AP privat, lav AP offentlig
-
-200
-
-200
-
-Lav AP privat, høy AP offentlig
-Høy AP privat, høy AP offentlig
-
-100
-
-100
-
-Lav AP privat, lav AP offentlig (referansebane)
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.8 Privat konsum i faste 2010-kroner per innbygger under ulike forutsetninger om vekst
-i arbeidsproduktivitet (AP). 1 pst. årlig standardvekst for offentlig velferd. 1 000 2010-kroner
-Kilde: Holmøy og Strøm (2016).
-
-[Side 73]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-73
-
-Kapittel 4
-
-Tabell 4.4 Økonomisk vekst og skattebyrde under ulike forutsetninger om AP-vekst. 1 pst. årlig heving av
-standarden på offentlige tjenester. Prosent
-Gjennomsnittlig årlig vekst i BNP per innbygger 2014–2060
-AP-vekst: 1 pst. privat, 0 pst. offentlig (referansebane)
-
-0,3
-
-AP-vekst: 2 pst. privat, 0 pst. offentlig
-
-1,0
-
-AP-vekst: 1 pst. privat, 0,5 pst. offentlig
-
-0,5
-
-Skattesats husholdningsinntekt i 2060 (37 pst. i 2014)
-AP-vekst: 1 pst. privat, 0 pst. offentlig (referansebane)
-
-64
-
-AP-vekst: 2 pst. privat, 0 pst. offentlig
-
-59
-
-AP-vekst: 1 pst. privat, 0,5 pst. offentlig
-
-54
-
-Offentlig sysselsettingsandel i 2060 (26 pst. i 2014)
-AP-vekst: 1 pst. privat, 0 pst. offentlig (referansebane)
-
-45
-
-AP-vekst: 2 pst. privat, 0 pst. offentlig
-
-45
-
-AP-vekst: 1 pst. privat, 0,5 pst. offentlig
-
-35
-
-Kilde: Holmøy og Strøm (2016).
-
-En gjennomsnittlig realvekst i BNP per innbygger
-på 1 pst. er imidlertid fortsatt lavt sammenlignet
-med den historiske veksten.
-En viktig grunn til at økningen i AP-veksten i
-markedsrettede næringer ikke gir sterkere utslag,
-er at den virker på stadig færre årsverk. Kombina­
-sjonen av tilnærmet 0-vekst i totalt arbeidstilbud
-og vekst i offentlig sysselsetting som følge av flere
-eldre og høyere standard, fører til at den private
-sysselsettingen faller med 2,6 pst. fra 2015 til 2060.
-Siden produktivitetsveksten i offentlig tjeneste­
-produksjon er den samme som i referansebanen,
-øker den offentlige sysselsettingsandelen som vist
-i figur 4.4, dvs. fra 26 pst. i 2015 til 45 pst. i 2060. I
-perioden 1975–2005 varierte AP-veksten rundt vel
-2 pst. per år. Framskrivningene viser at AP-vek­
-sten framover må ligge klart høyere enn dette for
-å videreføre de siste tiårenes vekst i levestandar­
-den, målt med nasjonalinntekt eller BNP. En årlig
-AP-vekst på 2 pst. er fortsatt langt lavere enn det
-man opplevde i de fleste etterkrigsårene fram til
-midten av 1970-tallet.
-Figur 4.9 og tabell 4.4 viser at skattebyrden,
-målt ved en skattesats på husholdningsinntekter,
-reduseres noe når AP-veksten forsterkes i mar­
-kedsrettet produksjon, jf. forskjellen mellom den
-øverste og nest øverste kurven i figuren. Effekten
-har samme retning dersom man sammenligner
-forholdet mellom det udekkede offentlige finan­
-sieringsbehovet og BNP Fastlands-Norge. Ned­
-gangen i målet på skattebyrden er et resultat av
-motstridende effekter, og styrkeforholdet mellom
-disse avhenger av forutsetningene i referanse­
-banen. På den ene siden fører den sterkere AP­
-
-veksten til at det udekkede offentlige finansier­
-ingsbehovet øker når det måles i løpende milliar­
-der kroner. På den andre siden øker skattegrunn­
-laget, det vil si husholdningenes inntekter relativt
-mer enn det udekkede finansieringsbehovet. Dermed faller skattesatsen. Dette fallet avhenger
-imidlertid av hvilket skattegrunnlag man velger å
-sammenligne det udekkede finansieringsbehovet
-med.
-Også økningen i den løpende verdien av det
-udekkede finansieringsbehovet er et resultat av
-motstridende effekter. På den ene siden fører ster­
-kere AP-vekst til høyere produksjon, inntekter, og
-dermed skattegrunnlag i Fastlands-Norge. I mot­
-satt retning virker likevektseffekter som er bredt
-aksepterte når perspektivet er langsiktig. For det
-første innebærer konkurransen i privat sektor at
-produktivitetsveksten på lang sikt ikke tilfaller
-kapitaleierne i form av ekstra kapitalavkastning,
-men arbeidstakerne. Timelønnsveksten i konkur­
-ranseutsatte næringer øker fra 3 til 4 pst. når AP­
-veksten øker med 1 prosentpoeng. For det andre
-innebærer konkurransen om arbeidskraften at
-timelønnsveksten spres til alle sysselsatte, også
-offentlig ansatte, selv om arbeidskraften her ikke
-har blitt mer produktiv. For det tredje innebærer
-norske regler at lønnsveksten også spres til dem
-som forsørges av trygder i stedet for eget arbeid,
-fordi de fleste pensjoner og andre offentlige kon­
-tantstønader reguleres med lønnsveksten. Via
-disse lønnseffektene på de fleste offentlige utgif­
-ter, gir en isolert AP-vekst sterkere økning i
-offentlige utgifter enn i offentlige inntekter.
-Denne nettoeffekten avhenger imidlertid av de
-
-[Side 74]
-
-74
-
-NOU 2016: 3
-
-Kapittel 4
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Skattebyrde for ulik produktivitetsvekst
-70
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-Lav AP privat, lav AP offentlig (referansebane)
-
-Høy AP privat, lav AP offentlig
-
-Lav AP privat, høy AP offentlig
-
-Høy AP privat, høy AP offentlig
-
-20
-10
-
-10
-
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.9 Gjennomsnittlig skattesats på husholdningenes inntekter under ulike forutsetninger om
-vekst i arbeidsproduktivitet (AP). 1 pst. årlig standardvekst for offentlig velferd. Prosent
-Kilde: Holmøy og Strøm (2016).
-
-konkrete forutsetningene som bestemmer det
-direkte og indirekte lønnsinnholdet i skattegrunnlagene og offentlige utgifter. Figur 4.10 viser at
-effektene tilnærmet oppveier hverandre fram til
-rundt 2025. Deretter fører forsterket AP-vekst til
-at utgiftsveksten blir sterkere enn inntekts-
-
-veksten. Resonnementet forutsetter at AP-veksten
-i markedsrettede næringer ikke øker produktivite­
-ten i offentlig tjenesteproduksjon. Dette vil være
-en urimelig forutsetning i den grad AP-veksten
-skyldes generelle teknologisk framgang, f.eks.
-anvendelser av IKT.
-
-Udekket offentlig finansieringsbehov for ulik produktivitetsvekst.
-4 500
-
-4 500
-
-4 000
-
-Lav AP privat, lav AP offentlig (referansebane)
-
-4 000
-
-3 500
-
-Høy AP privat, lav AP offentlig
-
-3 500
-
-Høy AP privat, høy AP offentlig
-
-3 000
-
-3 000
-
-Lav AP privat, høy AP offentlig
-2 500
-
-2 500
-
-2 000
-
-2 000
-
-1 500
-
-1 500
-
-1 000
-
-1 000
-
-500
-
-500
-
-0
-
-0
-
--500
-
--500
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.10 Udekket årlig offentlig finansieringsbehov under ulike forutsetninger om vekst i arbeids­
-produktivitet (AP). 1 pst. årlig standardvekst for offentlig velferd. Løpende milliarder kroner
-Kilde: Holmøy og Strøm (2016).
-
-[Side 75]
-
-75
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-4.4.2
-
-Sterkere produktivitetsvekst
-i offentlig tjenesteproduksjon
-Før man ser på de kvantitative virkningene av
-sterkere AP-vekst i offentlig forvaltning, er det
-nyttig å klargjøre de kvalitative mekanismene.
-Gjennomsnittlig inntekt øker enten AP øker i mar­
-kedsrettede næringer eller i offentlig forvaltning.
-Styrken på denne inntektseffekten bestemmes av
-antall arbeidstimer som AP-veksten virker på. I
-referansebanen øker den offentlige sysselsettings­
-andelen jevnt fra 27 pst. i 2014 til 45 pst. i 2060. Da
-får også den ekstra arbeidsbesparende produktivi­
-tetsveksten i forvaltningen jevnt voksende effekt.
-Det motsatte er tilfellet med den gitte AP-veksten i
-markedsrettede næringer.
-Produktivitetsvekst i offentlig forvaltning
-påvirker offentlige finanser på en kvalitativt annen
-måte enn produktivitetsvekst i markedsrettede
-næringer. En AP-vekst som høstes ved at en gitt
-offentlig tjenesteyting utføres av færre offentlig
-ansatte, styrker offentlige finanser direkte gjen­
-nom lavere lønnskostnader. En mindre opplagt
-effekt er økte inntekter fra indirekte beskatning,
-arbeidsgiveravgift og andre bedriftsbetalte skat­
-ter. Denne inntektsøkningen forutsetter at de som
-ikke blir sysselsatt i offentlig tjenesteproduksjon,
-får jobb i markedsrettet produksjon. Dette skjer
-umiddelbart i DEMEC-beregningene, siden de
-kun beskriver langsiktige virkninger. Skatteøknin­
-gen skyldes at det er den markedsrettede produk­
-sjonen som er grunnlaget for merverdiavgift og
-
-Kapittel 4
-
-andre indirekte skatter, og det er lønnssummen i
-privat sektor som gir et netto inntektsbidrag til
-staten. I tillegg vil også grunnlaget for andre
-bedriftsbetalte skatter (overskudd og avgifter på
-faktorinnsats) øke når produksjonen og faktorinn­
-satsen øker.
-I beregningene i dette avsnittet forutsettes det
-at man hvert år oppnår 0,5 pst. arbeidsbesparende
-produktivitetsvekst i sivil offentlig tjenesteproduk­
-sjon. Denne AP-veksten kommer på toppen av at
-produksjonen årlig øker med 0,5 pst. for gitt fak­
-torinnsats, slik den også gjør i alle de andre fram­
-skrivningene i dette kapitlet. Beregningen forut­
-setter at produksjonen av offentlige tjenester
-(målt ved offentlig konsum) er den samme som i
-referansebanen, men at denne produksjonen i
-hvert år krever 0,5 pst. færre arbeidstimer enn i
-foregående år. Størrelsesordenen på denne ekstra
-AP-veksten er en sjablong som kun er ment å illus­
-trere betydningen av et gitt skift. Den kan ikke tol­
-kes som en sannsynlig produktivitetseffekt av
-bestemte effektiviseringstiltak, herunder de som
-omtales i kapittel 7.
-Siden den samlede sysselsettingen per forut­
-setning ikke endres av produktivitetsendringene,
-stiger den offentlige sysselsettingsandelen sva­
-kere i framskrivningene der AP vokser i offentlig
-tjenesteproduksjon. Figur 4.11 viser at denne
-andelen passerer 36 pst. i 2060 med 0,5 pst. årlig
-AP-vekst i offentlig sektor, mot 45 pst. uten slik
-AP-vekst.
-
-Offentlig sysselsettingsandel for ulik produktivitetsvekst
-50
-
-50
-
-45
-
-45
-
-40
-
-40
-
-35
-
-35
-
-30
-
-30
-
-25
-
-25
-Lav AP privat, lav AP offentlig (referansebane)
-
-20
-
-20
-
-Høy AP privat, lav AP offentlig
-
-15
-
-15
-
-Lav AP privat, høy AP offentlig
-10
-
-10
-
-Høy AP privat, høy AP offentlig
-
-5
-
-5
-
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.11 Offentlig sysselsettingsandel under ulike forutsetninger om vekst i arbeidsproduktivitet (AP).
-1 pst. årlig standardvekst for offentlig velferd. Prosent
-Kilde: Holmøy og Strøm (2016).
-
-[Side 76]
-
-76
-
-NOU 2016: 3
-
-Kapittel 4
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Når AP-skiftet i denne beregningen er mindre
-enn AP-skiftet i markedsrettede næringer som ble
-gjennomgått foran (0,5 mot 1 prosentpoeng),
-reflekterer det bl.a. at det i en del former for tje­
-nesteproduksjon har vært, og trolig vil være, van­
-skeligere å oppnå en like høy vedvarende produk­
-tivitetsvekst som gjennomsnittet i markedsrettet
-produksjon. Dette mønsteret omtales ofte som
-Baumol-effekten eller Baumols kostnadssyke. Bau­
-mol (2012) gir en oppdatert diskusjon av realis­
-men, relevansen og implikasjonene av innholdet i
-dette begrepet. Spesielt gjelder Baumols hypotese
-om relativt lav produktivitetsvekst i tjenester hvor
-det offentlige tar et hovedansvar for å produksjon
-og finansiering. Viktige eksempler er omsorg for
-eldre og utviklingshemmede, barnehager og sko­
-lefritidsordning, helsetjenester, utdanning og kul­
-tur. Figur 4.12 illustrerer Baumol-effekten ved å
-vise prisutviklingen for noen utvalgte produkter.
-Prisene er eksklusive avgifter og avanse, slik at
-figuren med god tilnærmelse viser enhetskost­
-nadsutviklingen. Relativt høy prisvekst reflekterer
-derfor relativt lav produktivitetsvekst, og motsatt.
-For tjenester som produseres av det offentlige, er
-prisene beregnet med utgangspunkt i enhetskost­
-nader. Varehandel og IKT er blant de produktene
-som har hatt sterkest produktivitetsvekst og
-lavest prisvekst i perioden 1970–2014. Det mot­
-satte gjelder tjenestene knyttet til overnatting/ser­
-vering, post og distribusjon, samt utdanning,
-helse og omsorg, der offentlig sektor har et
-hovedansvar også som produsent. For disse fire
-
-tjenestegruppene har pris-/kostnadsveksten vært
-vel 3 ganger sterkere enn i varehandel og IKT, og
-rundt dobbelt så sterk som for industriprodukter.
-De mest påfallende fellestrekkene ved disse tje­
-nestegruppene er høy arbeidsintensitet og høy
-grad av personlig service – ikke andelen som pro­
-duseres av offentlig sektor.
-Den nest nederste kurven i figur 4.7 og tabell
-4.4 viser utviklingen i BNP per innbygger når man
-kombinerer forutsetningene i referansebanen
-med at man hvert år oppnår 0,5 pst. arbeidsbespa­
-rende produktivitetsvekst i sivil offentlig tjeneste­
-produksjon. Dette løfter selvsagt BNP-veksten per
-innbygger sammenlignet med referansebanen,
-spesielt etter 2025 da veksten i offentlig sysselset­
-ting akselererer. Imidlertid kommer ikke den
-gjennomsnittlige årlige vekstraten for BNP per
-innbygger i årene 2025–2060 opp i mer enn 0,4
-pst., mot 0,2 pst. i referansebanen. Nedgangen
-etter 2035 i privat konsum per innbygger blir selv­
-sagt også svakere, se figur 4.8. I 2060 har den
-ekstra AP-veksten i offentlig sektor skapt rom for
-at dette nivået ligger 21 pst. høyere enn i referan­
-sebanen.
-Som forklart, styrkes offentlige finanser enty­
-dig av en AP-vekst i offentlig sektor som høstes i
-form av færre ansatte framfor høyere produksjon.
-Av de alternativene som er med i figur 4.10, er det
-alternativet med lav AP-vekst i privat sektor og
-høy AP-vekst i offentlig forvaltning som gir lavest
-vekst i det udekkede offentlige finansieringsbeho­
-vet framover. Figur 4.9 viser at også den gjennom­
-
-Prisindekser på produksjon 1970-2014
-16
-14
-
-16
-Industri
-
-14
-
-Post og distribusjon
-12
-10
-
-12
-
-Overnatting/servering
-IKT
-
-10
-
-Undervisning
-8
-6
-
-8
-
-Helse- og omsorgstjenester
-Varehandel
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-1970
-
-0
-1980
-
-1990
-
-2000
-
-2010
-
-Figur 4.12 Prisindekser på produksjon 1970–2014. Basispriser (priser eksklusive avgifter og avanse).
-1970=1
-Kilde: Statistisk sentralbyrå.
-
-[Side 77]
-
-77
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-snittlige skattesatsen på husholdningsinntekt vok­
-ser klart saktere i dette alternativet enn i begge
-alternativene der det ikke er arbeidsbesparende
-produktivitetsvekst i offentlig forvaltning. Likevel
-passerer den 54 pst. i 2060.
-
-4.5
-
-Betydningen av svakere
-standardheving av offentlige
-tjenester
-
-I referansebanen og de andre framskrivningene i
-foregående avsnitt er det forutsatt 1 pst. årlig stan­
-dardheving, definert som faktorinnsats per bru­
-ker i all sivil tjenesteproduksjon. I dette avsnittet
-defineres «lav» årlig standardheving som 0,5 pst. i
-helse- og omsorgssektoren og ingen heving i
-andre sivile offentlige sektorer. Denne forskjellen
-reflekterer de særlige grunnene til standardforbe­
-dring av helse- og omsorgstjenester som ble
-påpekt foran.
-Sammenlignet med referansebanen vil min­
-dre standardheving på offentlige tjenester redu­
-sere bemanningsbehovet i offentlig sektor, og
-offentlige finanser styrkes. Når lav standardhe­
-ving kombineres med nullvekst i arbeidsbespa­
-rende AP i offentlig tjenesteproduksjon, øker den
-offentlige sysselsettingsandelen fra 26 i 2015 til 33
-pst i 2060, se figur 4.15. Denne andelen passerer
-45 pst. når den samme produktivitetsforutsetnin­
-gen kombineres med 1 pst. årlig standardheving,
-
-Kapittel 4
-
-se figur 4.11. Figur 4.15 viser at den offentlige sys­
-selsettingsandelen holder seg tilnærmet konstant
-på vel 25 pst. når den lave standardhevingen kom­
-bineres med 0,5 pst. arbeidsbesparende AP-vekst
-hvert år i offentlig tjenesteproduksjon.
-Mens kombinasjonen av høy standardvekst og
-lav produktivitetsvekst fører til at den gjennom­
-snittlige skattesatsen på husholdningenes inntekt
-passerer 64 pst. i 2060 (figur 4.9), vil denne skatte­
-satsen passere 41 pst. i 2060 ved lav standardhe­
-ving, se figur 4.132 og tabell 4.5. Like opplagt er
-det at svakere vekst i offentlig sysselsetting øker
-rommet for privat forbruk, se figur 4.12. Trolig vil
-imidlertid en del av denne økningen kompensere
-for liten eller ingen vekst i standarden på offent­
-lige tjenester. I den grad markedsrettet produk­
-sjon av denne typen tjenester fritas for merver­
-diavgift, blir økningen i skatteinntektene mindre
-enn i beregningen.
-Også BNP-veksten øker desto flere som sys­
-selsettes i markedsrettet framfor offentlig sektor.
-Dette reflekterer forutsetningene om at næringer
-med relativt svake muligheter for produktivitets­
-vekst vil utgjøre en økende andel av offentlig pro­
-duksjon. BNP-effekten forutsetter derfor at lavere
-standardvekst fører til en annen sammensetning
-2
-
-Kurvene for skattesatsen starter ikke i samme punkt i
-2015, fordi framskrivningene starter i 2010. Det har der­
-med gått fem år med behov for høyere skatteinntekter i
-alternativet med 1 pst. årlig standardheving sammenlignet
-med alternativet med lav standardheving.
-
-BNP og privat konsum ved ulik standard på offentlige tjenester
-800
-
-800
-
-700
-
-700
-
-600
-
-600
-
-500
-
-500
-
-400
-
-400
-
-300
-
-300
-BNP, 1 % årlig standardheving (referansebane)
-
-200
-
-200
-
-BNP, lav standardheving
-Privat konsum, lav standardheving
-
-100
-
-100
-
-Privat konsum, 1 % årlig standardheving (referansebane)
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.13 BNP og privat konsum per innbygger ved lav versus 1 pst. årlig standardheving av offentlige
-tjenester (referansebane). Lav standardheving: 0,5 pst. per år i helse- og omsorgssektoren og ingen
-heving i andre offentlige sektorer. Lav AP-vekst i privat og offentlig sektor. 1000 2010-kroner
-Kilde: Holmøy og Strøm (2016).
-
-[Side 78]
-
-78
-
-NOU 2016: 3
-
-Kapittel 4
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-av økonomiens totale produksjon – ikke bare en
-annen organisering av den samme virksomheten.
-BNP-effekten kan heller ikke tolkes som en velferdseffekt. I stedet reflekterer den at det ikke
-betales indirekte skatter og avgifter på offentlige
-tjenester, og at beregningene følger nasjonalregn-
-
-skapets praksis som ikke inkluderer avkastning til
-kapitaleiere utover kapitalslit i produksjonsver­
-dien i offentlig sektor.
-Hovedhensikten med dette avsnittet er imid­
-lertid ikke å vise virkningene av varierende stan­
-dard på offentlige tjenester, men å illustrere hvor­
-
-Skattebyrde ved ulik standard på offentlige tjenester
-70
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-1 pst. årlig standardheving (referansebane)
-
-Lav standardheving
-
-10
-
-10
-
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.14 Gjennomsnittlig skattesats på husholdningsinntekt ved lav versus 1 pst. årlig standardheving
-av offentlige tjenester (referansebane). Lav standardheving: 0,5 pst. per år i helse- og omsorgssektoren
-og ingen heving i andre offentlige sektorer. Lav AP-vekst i privat og offentlig sektor. Prosent
-Kilde: Holmøy og Strøm (2016).
-
-Offentlig sysselsettingsandel
-35
-
-35
-
-30
-
-30
-
-25
-
-25
-
-20
-
-20
-
-15
-
-15
-Lav AP privat, lav AP offentlig
-
-10
-
-Høy AP privat, lav AP offentlig
-10
-
-Lav AP privat, høy AP offentlig
-
-5
-
-5
-
-0
-
-0
-2015
-
-2025
-
-2035
-
-2045
-
-2055
-
-Figur 4.15 Offentlig sysselsettingsandel under ulike forutsetninger om vekst i arbeidsproduktivitet (AP).
-Lav standardheving: 0,5 pst. per år i helse- og omsorgssektoren og ingen heving i andre offentlige sek­
-torer. Lav AP-vekst i privat og offentlig sektor. Prosent
-Kilde: Holmøy og Strøm (2016).
-
-[Side 79]
-
-79
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-dan standardforutsetningene påvirker de makro­
-økonomiske og statsfinansielle virkningene av
-sterkere AP-vekst. Tabell 4.5 viser i hvilken grad
-BNP-effekten av sterkere AP-vekst blir sterkere
-desto større andel av sysselsettingen som blir mer
-produktiv. Økningen i den årlige AP-veksten i pri­
-vate næringer fra 1 til 2 pst. forsterker den gjen­
-nomsnittlige årlige BNP-veksten per innbygger i
-perioden 2014–2060 med 0,8 prosentpoeng (fra
-0,5 til 1,3 pst.) når standardhevingen er lav. Ved 1
-pst. årlig standardheving faller denne vekstrateef­
-fekten til 0,7 prosentpoeng (fra 0,3 til 1 pst.). Til­
-svarende vil sterkere AP-vekst i offentlig sektor
-forsterke veksten i BNP per innbygger mer desto
-
-Kapittel 4
-
-høyere standardveksten er. En ekstra arbeidsbe­
-sparende AP-vekst i offentlig sektor på 0,5 pst. i
-alle år øker den gjennomsnittlige BNP-veksten
-per innbygger med 0,1 prosentpoeng (fra 0,5 til
-0,6 pst.) når standardveksten er lav, og med 0,2
-prosentpoeng (fra 0,3 til 0,5 pst.) når standarden
-heves med 1 pst. per år.
-Sterkere AP-vekst i markedsrettet virksomhet
-gir en klart mindre reduksjon i skattebyrden, målt
-ved skattesatsen på husholdningsinntekt, når
-standardveksten er lav versus 1 pst. per år. Også
-når den ekstra AP-veksten kommer i kun offentlig
-sektor blir den mulige skattesatsreduksjonen
-størst i tilfellet med høy standardvekst.
-
-Tabell 4.5 Økonomisk vekst og skattebyrde under ulike forutsetninger om AP-vekst og standardheving
-av offentlige tjenester. Lav standardheving: 0,5 prosent per år i helse- og omsorgssektoren og ingen
-heving i andre offentlige sektorer. Prosent
-Lav
-standardheving
-
-1 pst. årlig
-standardheving
-
-AP-vekst: 1 pst. privat, 0 pst. offentlig
-
-0,5
-
-0,3
-
-AP-vekst: 2 pst. privat, 0 pst. offentlig
-
-1,3
-
-1,0
-
-AP-vekst: 1 pst. privat, 0,5 pst. offentlig
-
-0,6
-
-0,5
-
-AP-vekst: 1 pst. privat, 0 pst. offentlig
-
-41
-
-64
-
-AP-vekst: 2 pst. privat, 0 pst. offentlig
-
-39
-
-59
-
-AP-vekst: 1 pst. privat, 0,5 pst. offentlig
-
-34
-
-54
-
-Gjennomsnittlig årlig vekst i BNP per innbygger 2014–2060
-
-Skattesats husholdningsinntekt i 2060 (37 pst. i 2014)
-
-Kilde: Holmøy og Strøm (2016).
-
-[Side 80]
-
-80
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Forskning, innovasjon og adopsjon
-5.1
-
-Bakgrunn
-
-Kapittel 6 i Produktivitetskommisjonens første
-rapport, NOU 2015: 1 Produktivitet – grunnlag for
-vekst og velferd, er en gjennomgang av fore­
-liggende internasjonal forskning om drivkreftene
-for produktivitetsveksten i økonomien. Hovedbud­
-skapet er at det er den internasjonale teknolo­
-gifronten som på sikt bestemmer produktivitets­
-veksten i alle land, og at et lands evne til å ta innpå
-denne fronten gjennom teknologiadopsjon er
-avgjørende for landets produktivitet.
-OECDs produktivitetsanalyser (OECD 2015a)
-bygger på en liknende tilnærming. De empiriske
-analysene tyder på at verdens mest produktive
-bedrifter er fire til fem ganger så produktive som
-øvrige bedrifter. De mest produktive bedriftene
-kjennetegnes ved at de er store, internasjonale og
-innovative. Innenfor tjenestesektorene og IKT­
-sektoren er frontbedriftene også relativt unge. Få
-bedrifter klarer å holde seg i front over lang tid.
-Nedgangen i produktivitetsvekst i OECD­
-området ser ikke ut til å skyldes at teknologifron­
-ten flytter seg saktere fremover. Tvert om er pro­
-duktivitetsveksten i verdens mest produktive
-bedrifter vedvarende høy. Nedgangen i produkti­
-vitetsvekst ser ut til å skyldes at det store flertallet
-av bedriftene får stadig større problemer med å ta
-innpå fronten. Opphentingen ser ut til å foregå i to
-steg: bedrifter i den nasjonale teknologifronten er
-først ute med å ta i bruk teknologi fra den interna­
-sjonale fronten. Når disse har tilpasset teknolo­
-gien til nasjonale forhold, begynner de mindre
-produktive bedriftene å ta den i bruk.
-Oppsummert av OECD (2015a) avhenger
-spredning av teknologi av fire nøkkelfaktorer:
-1. Åpenhet mot omverdenen i form av handel,
-utenlandsinvesteringer og mobilitet av kompe­
-tent arbeidskraft.
-2. At bedrifter – og spesielt de nyetablerte –
-eksperimenterer med nye ideer, ny teknologi
-og forretningsmodeller.
-3. Overflytting av ressurser som gir innovative
-bedrifter rom for å vokse.
-
-4. Investeringer i forskning, utdanning og kompe­
-tanse som fremmer økonomiens evne til å
-absorbere, adoptere og dra nytte av ny tekno­
-logi.
-Myndighetene kan dermed fremme produktivi­
-tetsvekst gjennom å:
-– Stimulere til forskning og teknologiutvikling
-som bidrar til den globale kunnskapen og flyt­
-ter den internasjonale teknologifronten frem­
-over
-– Sørge for at bedriftene har rammevilkår og
-insentiver som gjør det lønnsomt og mulig å ta
-innpå den internasjonale fronten gjennom å
-utnytte den globale kunnskapen
-– Sørge for at utdannings- og forskningssys­
-temet hjelper bedriftene til å utnytte den glo­
-bale kunnskapen
-Produktivitetskommisjonens første rapport (kapit­
-tel 5 og 17) dokumenterte at norsk økonomi skå­
-rer relativt svakt på internasjonale målinger som
-gjelder innovasjon og kunnskapsproduksjon. Med
-forbehold om at alle målinger av kunnskapspro­
-duksjon og innovasjon er beheftet med svakheter,
-illustrerer figur 5.1 at Norge befinner seg i mel­
-lomsjiktet blant sammenlignbare land. Norge har
-en relativt svak posisjon sammenlignet med de
-helt ledende europeiske landene, målt ved to sen­
-trale indikatorer for innovasjon (EUs innovasjons­
-indeks) og kunnskapsproduksjon (forskningskva­
-litet målt ved siteringsindeks1).
-Kommisjonens vurdering i første rapport er at
-denne posisjonen antakelig er uforenlig med høy
-produktivitetsvekst og et fortsatt høyt inntekts­
-nivå på sikt. Uten forbedring av innovasjon og
-kunnskapsproduksjon i Norge er det sannsynlig
-at inntektsnivået på sikt vil falle ned mot et mer
-gjennomsnittlig nivå i OECD-området. Vurderin­
-gen må ses i sammenheng med kommisjonens
-antakelse om at Norge må ligge helt i det interna­
-1
-
-Bruk av siteringsindeks som mål på vitenskapelig kvalitet
-er drøftet nærmere i avsnitt 5.2.2.
-
-[Side 81]
-
-81
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-innenfor temaet kunnskap-teknologi-innovasjon
-som er sentrale for produktivitetsvekst:2
-– Finansiering og organisering av forskning
-– Samarbeid mellom akademia og næringsliv
-– Innovasjon og næringsdynamikk
-
-sjonale toppsjiktet når det gjelder å produsere, for­
-dele og ta i bruk kunnskap, dersom det norske
-produktivitets- og inntektsnivået også i fremtiden
-skal ligge i verdenstoppen. Den relevante måle­
-stokken er derfor de ledende landene i verden.
-Figur 5.1 illustrerer at Norge kan ha noe å lære av
-en rekke europeiske land – og spesielt Sveits og
-Danmark – når det gjelder å lykkes både med
-vitenskapelig kvalitet i forskningen og innovasjon
-i økonomien.
-Kommisjonen har ikke kapasitet til å gå inn i
-hele bredden av forsknings- og innovasjonsfeltet,
-men har valgt å konsentrere seg om områder som
-både er viktige for produktivitetsvekst og som
-ikke ser ut til å fungere godt nok i dag. I den første
-rapporten konsentrerte kommisjonen seg om å
-vurdere utdanningssystemet, og kom med en
-rekke anbefalinger for å heve kvaliteten og effekti­
-viteten i norsk utdanning. Dette kapitlet i kommi­
-sjonens siste rapport retter seg mot øvrige forhold
-
-5.2
-
-Finansiering og organisering av
-norsk forskning
-
-5.2.1
-
-Betydningen av grunnforskning og
-vitenskapelig kvalitet
-Grunnforskning – eller nysgjerrighetsdrevet
-forskning – er motivert av et ønske om å fram­
-bringe ny kunnskap, men uten sikte på spesifikk
-anvendelse eller nytte. Anvendt forskning er
-2
-
-OECD vektlegger i tillegg viktigheten av å unngå markeds­
-reguleringer som hindrer innovative og høyproduktive
-bedrifter i å vokse, og «skills mismatch». Sistnevnte er
-omtalt i kapittel 6 om arbeidsmarkedet.
-
-Innovasjon og vitenskapelig kvalitet
-0,850
-
-0,850
-Sveits
-
-0,800
-
-0,800
-
-Innovasjon
-IUS innovasjonsindeks 2014
-
-0,750
-
-0,750
-Danmark
-
-Sverige
-0,700
-
-0,700
-Tyskland
-
-Finland
-
-0,650
-
-0,650
-
-Nederland
-
-Storbritannia
-
-Irland
-
-Belgia
-Norge
-
-0,600
-Frankrike
-
-0,600
-
-Østerrike
-
-0,550
-
-0,500
-100
-
-0,550
-
-0,500
-110
-
-120
-
-130
-
-140
-
-150
-
-160
-
-170
-
-Vitenskapelig kvalitet
-Gjennomsnittlig siteringsindeks, vitenskapelige publikasjoner 2010-2013, fagjustert
-
-Figur 5.1 Mål på innovasjon og vitenskapelig kvalitet i utvalgte europeiske land
-Note: Danmark, Sveits og Nederland har kombinerte innovasjonsundersøkelser som antakelig bidrar til underrapportering av inn­
-ovasjon. Øvrige land har separate innovasjonsundersøkelser. For Norge er indikatoren justert for å fange opp økt innovasjon i den
-separate innovasjonsundersøkelsen.
-Kilde: Indikatorrapporten 2015.
-
-[Side 82]
-
-82
-
-NOU 2016: 3
-
-Kapittel 5
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-hovedsakelig rettet mot å frambringe kunnskap
-som skal anvendes til et spesifikt formål.3 Ifølge
-oppsummeringen fra OECD (2015a) er grunn­
-forskning viktig for den langsiktige produktivitets­
-veksten, fordi den er forbundet med større
-eksterne effekter (knowledge spillovers) enn
-anvendt forskning, og fordi den bidrar til å øke
-produktiviteten av anvendte innovasjoner. Grunn­
-forskning fremmer økonomiens evne til å lære av
-nye innovasjoner på den globale teknologifronten.
-Ikke minst bidrar forskningen ved de høyere
-utdanningsinstitusjonene til produktivitetsvekst i
-økonomien gjennom å koble fremtidig arbeids­
-kraft (studenter) opp mot den internasjonale tek­
-nologifronten.
-I og med at grunnforskning i stor grad er et
-ikke-rivaliserende gode, vil slik forskning bli
-underfinansiert i en markedsløsning. Grunnfors­
-kning er derfor i stor grad en offentlig oppgave.
-Det er myndighetenes oppgave å sørge for en god
-balanse mellom grunnforskningen og den
-anvendte forskningen, som det lønner seg for
-næringslivet å finansiere selv.
-Et grunnleggende krav til god forskning er at
-den framskaffer ny kunnskap.4 Forskning som
-holder lav vitenskapelig kvalitet kjennetegnes av
-at den resulterer i liten eller ingen ny kunnskap.
-Forskning som ikke resulterer i ny kunnskap vil
-heller ikke kunne ha noen betydning for produkti­
-vitetsveksten i økonomien. Forskning som er
-basert på sviktende data og metoder, og dermed
-trekker feilaktige konklusjoner, kan skade pro­
-duktivitetsveksten dersom resultatene tas i bruk.
-I tillegg til det absolutte kravet om å generere
-ny kunnskap, er originalitet, soliditet, faglig rele­
-vans (svarer på eksisterende spørsmål innenfor
-fagfeltet ) og samfunnsmessig relevans eller nytte­
-verdi kvalitetskriterier som gjerne brukes for å
-vurdere kvaliteten på forskning. Disse kriteriene
-legges i ulik grad til grunn for beslutninger om
-offentlig finansiering av forskning.
-Det kan være et motsetningsforhold mellom
-de ulike kvalitetskriteriene. Original forskning
-kan bli vurdert som irrelevant fra etablerte fagfel­
-ler, og det finnes for eksempel forskere som har
-fått sine arbeider refusert, for senere å ha mottatt
-nobelpris (Heinze 2008). Kravet om samfunns­
-
-nytte kan stå i veien for forskning som ikke er
-begrunnet ut fra en spesifikk anvendelse, men
-som likevel kan ha store nytteeffeter. For eksem­
-pel bygger bare en liten del av kunnskapen bak
-miljøteknologi på resultater fra forskning som har
-som eksplisitt formål å løse miljøproblemer. Figur
-5.2 illustrerer at patenter innenfor miljøvennlig
-teknologi er basert på forskning fra en rekke
-områder.
-OECDs anbefaling om en balansert forsk­
-ningspolititikk som ivaretar behovet for grunnforsk­
-ning, må ses i lys av at føringer for den umiddelbare
-anvendbarheten av forskning har en kostnadsside.
-Alternativkostnaden er urealisert forskning som
-kunne ha gitt større bidrag til den internasjonale
-kunnskapsfronten og større samfunnsnytte på sikt.
-Det er altså ikke åpenbart at vektlegging av sam­
-funnsnytte i fordeling av forskningsmidler faktisk
-fører til størst samfunnsnytte.
-Det finnes likevel en rekke situasjoner der det
-vil fremme både samfunnsøkonomisk lønnomhet
-og produktivitetsvekst dersom det legges tema­
-tiske føringer på fordeling av offentlige
-forskningsmidler. Spesielt gjelder dette når
-forskningsmiljøene selv ikke initierer forskning
-som er nødvendig for å løse store samfunnspro­
-blemer. Eksempler på dette er når medisinsk
-forskning favoriserer sykdommer som rammer
-middelaldrende menn i rike land; når forsknings­
-miljøene blir innelåst i gamle teknologier og ikke
-bygger opp kompetanse på nye områder (for
-eksempel for mye forskning i kjernefysikk på
-
-Energy
-
-Physics
-
-Environmental
-science
-Earth and planetary
-sciences
-
-Chemistry
-
-Agricultural, biological
-sciences
-
-green technology
-Biochemistry, genetics,
-molecular biology
-Immunology and
-microbiology
-Material science
-Engineering
-Checmial engineering
-
-3
-
-4
-
-Definisjonene av grunnforskning og anvendt forskning er
-basert på Frascati-manualen. OECD (2015a) bruker
-forskning utført i offentlige forskningsinstitusjoner som
-mål på landets grunnforskning.
-For mer detaljert beskrivelse av forskningskvalitet vises
-det til kapittel 2.1.1 i Meld. St. 18 (2014–2015) Konsentra­
-sjon for kvalitet – Strukturreform i universitets- og høyskole­
-sektoren.
-
-Figur 5.2 Koblingen mellom forskning og inno­
-vasjon i «grønn teknologi». Prosent av forsknings­
-referanser i patentsøknader etter fagfelt
-Kilde: OECD (2010).
-
-[Side 83]
-
-83
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 5
-
-Tematisk styring
-170
-
-170
-Sveits
-
-Gjennomsnittlig siteringsrate (2010-2013)
-
-165
-
-165
-
-160
-
-160
-
-Nederland
-Danmark
-
-155
-
-155
-150
-
-150
-145
-
-145
-
-Sverige
-
-140
-
-140
-
-Norge
-
-Storbritannia
-
-Finland
-135
-
-135
-
-130
-
-130
-
-125
-
-125
-120
-
-120
-0
-
-10
-
-20
-
-30
-
-40
-
-50
-
-60
-
-70
-
-80
-
-Andel av offentlig forskningsfinansiering som er øremerket sosio-økonomiske målsettinger
-(gj.snitt 1986-2010)
-
-Figur 5.3 Tematisk styring av forskningsmidler og vitenskapelig kvalitet i forskningen
-Kilde: Produktivitetskommisjonen basert på tall fra OECD og Indikatorrapporten 2015.
-
-bekostning av forskning i IKT-sikkerhet); eller
-når forskningssystemet er faglig feildimensjonert
-for samfunnets endrede behov (for eksempel at
-det forskes for mye i samfunnsvitenskap på
-bekostning av realfaglig forskning). Dersom
-denne type øremerking av forskningsmidler etter
-tema faktisk skal bidra til å løse samfunnsproble­
-mer, er det likevel avgjørende at det stilles høye
-krav til den vitenskapelige kvaliteten.
-Figur 5.3 viser at omfanget av tematisk styring
-av forskningsmidler er sterkere i Norge enn i de
-landene som skårer bedre på målinger av viten­
-skapelig kvalitet. Det kan være flere grunner til å
-tro at denne sammenhengen er kausal. Ved å
-styre ressursene etter tema, øker risikoen for å gi
-romslig finansiering til områder der Norge ikke
-har spesielt gode forskningsmiljøer. Dette trekker
-ned gjennomsnittskvaliteten i forskningssektoren.
-Figuren antyder at den vitenskapelige kvaliteten i
-Norge ville vært høyere dersom myndighetene
-hadde tilstrebet en bedre balanse mellom finansi­
-ering rettet mot bred samfunnsnytte, og finansier­
-ing rettet mot å heve vitenskapelig kvalitet. Det
-må tas forbehold om at statistikken ikke er helt
-sammenlignbar mellom land. Spesielt gjelder
-dette forskning og utvikling utført ved universi­
-
-tetssykehusene som rapporteres som tematisk
-styrt hvis den finansieres gjennom helsemyndig­
-hetene, og som ubundet hvis den finansieres over
-universitetenes grunnbevilgning.
-
-5.2.2
-
-Vitenskapelig kvalitet i norsk
-forskning
-
-Indikatorer som brukes for å måle vitenskapelig
-kvalitet omfatter antall vitenskapelige publikasjo­
-ner i anerkjente publikasjonskanaler, fagfellers
-siteringer av disse vitenskapelige publikasjonene
-og resultater fra eksterne evalueringer av forsk­
-ningsmiljøer. Hvor ofte en vitenskapelig publika­
-sjon siteres av andre forskere, er et sentralt mål på
-forskningens gjennomslagskraft, selv om det ikke
-er et perfekt mål. Felles for alle indikatorene er at
-det hovedsakelig er fagfeller som står for evalue­
-ringen av forskningskvaliteten. Fagfellevurdering
-har svakheter, men det er foreløpig ikke etablert
-noen bedre metode for å vurdere forskningskvali­
-tet. Når det gjelder publikasjons- og siteringsdata
-må disse bearbeides for å ta høyde for ulik praksis
-i ulike fag, og helst bør de analyseres separat for
-hvert fagfelt. Usikkerheten forbundet med å vur­
-dere forskningskvalitet, svakheter ved fagfellevur­
+*I stedet for å fastholde vitenskapelig kvalitet som en grunnleggende forskningspolitisk målsetting, er norsk forskningspolitikk kjennetegnet ved mange gode intensjoner konkretisert som øremerking av de offentlige forskningsbudsjettene til tematiske satsingsområder. Kommisjonens vurdering er at norsk forskningspolitikk i for stor grad vektlegger andre forhold enn vitenskapelig kvalitet, og at denne vektleggingen må endres. Høy vitenskapelig kvalitet bør være et grunnleggende krav til all offentlig finansiert forskning.*

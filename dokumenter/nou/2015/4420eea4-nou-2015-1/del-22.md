@@ -1,1282 +1,252 @@
-# NOU 2015: 1, del 22 av 37 (side 256–266)
+# NOU 2015: 1, del 22 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 256]
+Rammeverket for forvaltningen av det statlige eierskapet i Norge vurderes som faglig godt og i tråd med generelt aksepterte prinsipper for eierstyring. Eierskapet kan likevel ha utilsiktede virkninger på produktiviteten, som følge av politisk styring av selskapene og begrensninger på mangfoldet av eierskapsmiljøer, og ved at det kan påvirke samfunnets kapitalallokering og konkurransen i markedene der selskapene opererer. Problemene statlig eierskap kan medføre, taler for grundige vurderinger av hvilke mål som oppnås med det statlige eierskapet og den faglige begrunnelsen for statlig eierskap i hvert enkelt selskap.
 
-256
+*Begrunnelser for statlig eierskap*
 
-Kapittel 14
+Problemer med markedssvikt i produksjon av fellesgoder og forvaltning av naturlige monopoler er den vanligste faglige begrunnelsen for statlig eierskap. Markedssvikt kan forekomme i markeder med etableringshindre, stordriftsfordeler, eksterne virkninger eller asymmetrisk informasjon. Selskapsorganisering er i utgangspunktet ikke egnet når det ikke kan etableres et marked med konkurranse. Selskaper som likevel opererer i markeder der det ikke er etablert eller kan etableres konkurranse, bør eies av staten. Dette gjelder for mange av de sektorpolitiske selskapene.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+Historisk har staten skilt ut monopolvirksomheter som ledd i å etablere markedsplasser, for eksempel for produksjon av infrastruktur. Konkurranseforholdene i slike markeder kan endre seg ettersom nye konkurrenter etablerer seg, med nye reguleringer eller som følge av ny teknologi. Også begrunnelsen for det sektorpolitiske eierskapet bør derfor vurderes fra tid til annen. En hel- eller delprivatisering av selskaper forutsetter imidlertid at rammevilkårene i markedet ligger til rette for konkurranse. En overgang fra statlige til private monopoler bør unngås. Dette gjelder både for selskaper med sektorspesifikke mål og for selskaper der staten utelukkende har avkastning som mål, men der selskapene opererer i markeder som ikke er fullt ut deregulert eller der konkurransen er mangelfull. Et eksempel på dette er Flytoget.
 
-gen av øvrige selskap er fordelt på sektordepartementene. Tabell 14.1 viser selskaper der staten
-har direkte eierskap fordelt på de ovennevnte
+En annen begrunnelse for statlig eierskap som ofte trekkes fram, er at staten normalt har et mer langsiktig perspektiv enn mange private eiere. Staten antas også i større grad enn andre eiere å kunne investere motsyklisk, dvs. investere i dårlige tider hvor privat kapital ikke er like tilgjengelig. Disse egenskapene ved staten som eier kan for eksempel begrunne statlig eierskap i selskaper som forvalter fornybare ressurser hvor det kreves spesielt langsiktige investeringer.
 
-kategorier, samt opplysninger om eierandel og
-departement som forvalter statens eierskap.
+Statlig eierskap er i flere tilfeller også begrunnet med ønsket om å sikre fellesskapet en stor andel av verdiskapingen knyttet til utvinning av felles naturressurser (grunnrente). Dette kan også ivaretas, helt eller delvis, gjennom skattesystemet. Statens holdning har så langt vært at skattlegging som inndrar hele ressursrenten ikke er mulig/ønskelig i alle tilfeller, og staten har derfor beholdt eierskapet i enkelte selskaper.
 
-Tabell 14.1 Statens direkte eierskap
-Eierandel
-(mill. kroner)1
+*Eierskap begrunnet med å beholde hovedkontor i Norge*
 
-Eierandel
-(i pst.)
+Statlig deleierskap i flere store norske selskaper er begrunnet med ønsket om å bevare hovedkontor i Norge (selskaper i kategori 2). Gruppen omfatter meget ulike selskaper med ulik begrunnelse for statlig eierskap. Eierskapet forklares imidlertid i hovedsak med at virksomheten forventes å ha eksterne positive virkninger på resten av økonomien. For noen selskaper gjelder dette hensynet til å sikre kontroll med produksjon med betydning for nasjonal sikkerhet, leveringssikkerhet eller ivaretakelse av nasjonal suverenitet (Meld. St. 27 (2013 – 2014)).
 
-Departement
-som forvalter
-eierskapet
+De fleste av disse selskapene er børsnoterte, og de utgjør den absolutt største delen av det statlige eierskapet.[^122] For flere av selskapene er det uklart hva de positive eksterne virkningene ved norsk hovedkontor består av, og det er ikke dokumentert at de forventede positive virkningene på økonomien faktisk oppstår. Mange av selskapene driver virksomhet som er internasjonal av natur, og det er ikke gitt at et formelt hovedkontor i Norge bidrar til at en større del av virksomheten legges hit.
 
-101
+Argumentet om nasjonal forankring bør vurderes opp mot studier som viser hvordan direkteinvesteringer på tvers av landegrenser (FDI) bidrar til teknologispredning, og at selskaper med utenlandske eiere ofte er mer produktive enn andre selskaper, jf. nærmere beskrivelse i kapittel 6. Et statlig mål om å sitte med negativ kontroll over et selskap, og et eksplisitt mål om å holde hovedkontoret i Norge, kan gjøre selskapet mindre attraktivt for utenlandske investorer. Selv om flere av selskapene ligger langt framme på sine områder, er det grunn til å tro at det er rom for ytterligere produktivitetsvekst gjennom teknologioverføring og annen organisering av virksomheten. Dersom et delvis statlig eierskap står i veien for en eierkonstellasjon som kunne styrket tilgangen til ny teknologi og videreutvikle organiseringen av selskapet, vil det være produktivitetshemmende.
 
-100
+En statlig eierandel som innebærer negativ kontroll, kan også gjøre at selskapene ikke oppfattes som aktuelle kandidater i en eventuell bransjekonsolidering. Dette kan gjøre at selskapet går glipp av produktivitetsvekst gjennom skalafordeler og andre synergier som en eventuell sammenslåing kunne bidratt til. Spørsmålet om nasjonal forankring av hovedkontor ble aktualisert høsten 2014, da det ble offentlig kjent at Yara var i fusjonssamtaler med det amerikanske selskapet CF Industries. En fusjon ville medført om lag en halvering av statens eierandel fra dagens 36 pst. Dette skapte betydelig debatt og flere, herunder stortingspolitikere, mente at det ikke burde være aktuelt for staten å gi slipp på negativ kontroll. Samtalene mellom selskapene ble avsluttet før dette ble satt på spissen. Også andre selskaper hvor staten har negativ kontroll, opererer i bransjer hvor det er skalafordeler, og hvor det skjer internasjonal konsolidering. Dette gjelder blant andre Statoil, Norsk Hydro og DNB.
 
-SD
+Det synes å være bred politisk oppslutning om at effekten av å beholde hovedkontor i Norge er viktig for norsk økonomi, men den faglige forståelsen av slike effekter er mangelfull. De eventuelle positive effektene av norsk hovedkontor må ses opp mot eventuelle produktivitetstap.
 
-Entra ASA
+*Konklusjon*
 
-6 875
+De potensielle, negative virkningene av statlig eierskap som er beskrevet i dette kapittelet tilsier grundige vurderinger av hvilke mål som oppnås med det statlige eierskapet og hvor stort det bør være. Kommisjonen mener at det kan utløses produktivitetsgevinster om statlig eierskap konsentreres til områder med stor markedssvikt og naturlige monopoler der privat eierskap er uegnet, eller der staten ikke kan oppnå sine mål med eierskapet på andre måter. Det er vanskelig å se noen god begrunnelse for at staten skal være en langsiktig eier av selskaper der staten kun har forretningsmessige mål og der selskapene opererer i velfungerende markeder. Gruppen av selskaper der eierskapet er begrunnet med hensynet til å ha hovedkontoret i Norge spenner over meget ulike selskap der begrunnelsen for dagens eierskap vil variere. Omfanget av eierskapet i disse selskapene bør regelmessig vurderes redusert. Særlig kan det være aktuelt å redusere eierskap dersom en samtidig kan bringe inn aktører som bidrar til videre utvikling av virksomheten. I de tilfeller man finner at samfunnet er tjent med et statlig eierskap for å beholde hovedkontor i Norge, bør eierskapet i de fleste tilfeller kunne reduseres til 34 pst. Nedsalg mot dette nivået vil kunne øke mangfold og dynamikk i eierkompetansen uten at statlig innflytelse på vesentlige eierspørsmål, som f.eks. plassering av hovedkontor, reduseres.
 
-49,9
+I Meld. St. 27 (2013 – 2014) Et *mangfoldig og verdiskapende eierskap* gir Solberg-regjeringen uttrykk for at det statlige eierskapet bør reduseres eller avvikles dersom det ikke er gode faglige begrunnelser for statlig eierskap. I samme melding er eierskapet i en rekke selskaper (kategori 2) begrunnet med mål om hovedkontor i Norge. Regjeringen-Solberg har for disse selskapene åpnet for å redusere eierskapet i enkelte selskaper til 34 pst. Kommisjonen ser positivt på signaler om at staten vil redusere omfanget av eierskapet.
 
-NFD
+1.  **Forvaltning av eierskapet**
 
-Flytoget AS
+Statlig eide selskaper bør konkurrere på grunnlag av markedsmessige vilkår, noe som forutsetter at staten opptrer som en hvilken som helst annen eier ville gjort. Dette er spesielt viktig for selskaper som opererer i konkurranse med privateide selskaper. For eksempel bør staten ved fastsettelse av avkastningskrav stille krav til kapitalavkastning som er i tråd med resten av markedet. Videre bør staten som eier legge til rette for at selskapene utsettes for en reell trussel om nedleggelse eller restrukturering gjennom oppkjøp eller konkurs. Både dette og reell konkurranse vil kunne påvirke effektiviteten i økonomien ettersom det er nettopp disse mekanismene som bidrar mest til innovasjon, effektivitet og dynamikk.
 
-968
+Det kan framstå som lite troverdig at staten kun vil svare for innskutt kapital i et eventuelt konkursscenario, særlig for selskaper med sektorpolitiske mål. En oppfatning om statsgaranti vil gi selskapene tilgang til billigere kreditt som kan gi dem konkurransefordeler, og til at finanskapital allokeres til prosjekter med dårlig lønnsomhet. Det bør vurderes begrensning av låneadgangen i statlige selskaper for å hindre lite lønnsom ekspansjon. Selskaper som har begrensede egne inntekter og som i stor grad er avhengig av tilskudd eller statlig kjøp, bør som hovedregel heller ikke ha låneadgang.
 
-100
+Ved forvaltning av grunnrente, for eksempel innen petroleum eller vannkraft, oppnår selskapene særlig god lønnsomhet. Selskapenes muligheter for nye investeringer innen kjernevirksomheten er samtidig begrenset, som illustrert i kapittel 14.3.2 om kraftsektoren. Det kan dermed oppstå ønske om å investere utenfor kjernevirksomheten, herunder i utlandet. Å vurdere slike investeringer stiller nye krav til kompetansen i selskapene og hos eierne, og investeringene kan vise seg å være langt mer risikofylt enn eksisterende aktivitet. I en slik fase vil det være viktig med en eier som stiller klare krav til selskapet og har en klar oppfatning om virksomhetsområdet til selskapet. Staten bør generelt søke å hindre at grunnrenteinntektene anvendes til ekspansjon utover kjernevirksomheten.
 
-NFD
+For å unngå usikkerhet for potensielle konkurrenter i markeder som er sterkt regulert av staten, bør eier- og regulatorrollen skilles i størst mulig grad. Dette kan gjøres ved å skille regulatoransvaret og eierskapsforvaltningen i to ulike departementer. For selskaper med sektorpolitiske mål er skillet mellom statens roller mindre klart, og faren for sammenblanding av rollene større.
 
-Mesta AS
+Dersom eierskap til virksomheten vurderes som den beste måten å ivareta sektorpolitiske mål på, bør det etableres skille mellom denne virksomheten og virksomhet av kommersiell karakter. Dette kan for eksempel oppnås ved å skille ut den kommersielle delen som en egen virksomhet. Dersom det ikke er mulig eller ønskelig, bør det som et minimum etableres tydelig, separat rapportering for de ulike segmentene. Slike selskaper bør også ha et klart definert virksomhetsområde med tydelige mål.
 
-897
+1.  **Kommisjonens vurderinger**
 
-100
+Det bør gjøres grundige vurderinger av på hvilke områder statlig eierskap skal opprettholdes. Statlig eierskap bør konsentreres til områder med stor markedssvikt og naturlige monopoler der privat eierskap er uegnet eller områder der staten ikke kan oppnå sine mål med eierskapet på andre måter. Det er spesielt viktig å vurdere reduksjon i det statlige eierskapet i bransjer der statlig eierskap kan tenkes å begrense konkurransen i markedet.
 
-NFD
+Verdien av å beholde hovedkontoret i Norge bør vurderes grundig for det enkelte selskap i kategori 2. Dersom det konkluderes med at effekten er liten, bør det statlige eierskapet revurderes. I de tilfeller man finner at samfunnet er tjent med et statlig eierskap for å beholde hovedkontor i Norge, bør eierskapet i de fleste tilfeller kunne reduseres til 34 pst.
 
-Ambita AS (tidligere Norsk Eiendomsinformasjon)
+Statlige selskaper med forretningsmessige mål bør stilles overfor like rammevilkår som andre aktører i markedene. Staten bør etterstrebe en riktig prising av egenkapitalen og ikke sende signaler som kan oppfattes som en statsgaranti. Når selskaper har grunnrenteinntekter, bør eier søke å begrense selskapenes muligheter til ekspansjon utover denne kjernevirksomheten.
 
-78
+Dersom eierskap til virksomheten vurderes som den beste måten å ivareta sektorpolitiske mål, bør det etableres skille mellom denne virksomheten og eventuell virksomhet av kommersiell karakter. I den grad det er mulig og ønskelig bør den kommersielle delen skilles ut som egen virksomhet. Som et minimum bør det etableres tydelig rapportering for de ulike segmentene.
 
-100
+1.  **Effektivisering av offentlig sektor**
 
-NFD
+*Offentlig sektors rolle i økonomien er å ivareta kollektive goder for alle innbyggerne og korrigere for markedssvikt. Kollektive goder som politi, rettsvesen, forsvar og offentlig administrasjon, kan ikke ivaretas av et privat marked og blir i alle land organisert som en del av offentlig sektor.*
 
-SAS AB
+*Offentlig sektor har også oppgaver knyttet til sosial utjevning og trygghet, regulering og forvaltning av næringsliv og naturressurser, og organisering av tjenestetilbud innen bl.a. helse, omsorg og utdanning. Arbeidsdelingen og samarbeidet mellom offentlig sektor og privat næringsliv på disse områdene varierer mye mellom land, og er en del av den politiske diskusjonen også i Norge.*
 
-733
+*Det er særtrekk ved offentlig virksomhet som skaper styringsutfordringer. Målene for virksomhetene er komplekse, konkurransen er begrenset, og tjenestene omsettes ikke i et fritt marked. Også organisatoriske forhold, arbeidstidsavtaler og lønnssystemer kan utfordre styringen. På flere områder har de ulike profesjonene (politi, lærere, sykepleiere, leger mv.) stor innflytelse på utviklingen og styringen av tjenestene. Disse gruppenes fagkompetanse er viktig for å videreutvikle offentlige tjenester. Samtidig kan profesjonsmakten også komme i konflikt med brede samfunnsmessige hensyn, som behovet for omstilling. Disse særtrekkene bidrar til å komplisere styringen av tjenesteproduksjonen.*
 
-14
+*Komplekse og til dels motstridende mål for offentlige virksomheter krever avveiinger og kompromisser, og motiverer omfattende kontrollordninger. Det er i mange tilfeller en motsetning mellom hensynet til kontroll på den ene siden, og effektiv drift på den andre. Mindre kontroll og detaljstyring kan gi mer tid til kjerneoppgavene, og fremme mer effektiv ressursbruk og innovasjon.*
 
-NFD
+*Mål- og resultatstyring ble introdusert som overordnet styringsprinsipp i staten fra midten av 1980-tallet, for å gjøre styringssystemet mer resultatorientert og mindre aktivitetsstyrt. Fristilling av offentlige virksomheter som selvstendige foretak har på flere områder bidratt til en mer effektiv oppgaveløsning til beste for brukerne. Bak dette har det ligget en antagelse om at underliggende virksomheter har best informasjon om hvordan målene nås mest effektivt. Politiske myndigheter skal klargjøre målene og sørge for at underliggende virksomheter har tilfredsstillende rammebetingelser. Forutsetningen om at politiske myndigheter skal styre mer i stort og mindre i smått, har imidlertid vist seg vanskelig å leve opp til i praksis, og det klare skillet mellom politikk og forvaltning er ikke så enkelt å få til. Dette gjelder til dels også for offentlige oppgaver som er lagt til selskap, noe bl.a. sykehusreformen er et eksempel på. En klar rolleforståelse i det politiske systemet er en viktig forutsetning for at delegering og desentralisering skal føre til mer effektiv oppgaveløsning. Rammeverket som etableres bør, så langt det er mulig, søke å skjerme virksomhetene fra unødvendig og detaljert innblanding. Samtidig er det viktig at ledere utnytter sitt handlingsrom, og gjennomfører nødvendige omstillinger.*
 
-Veterinærmedisinsk Oppdragssenter AS
+*Kommisjonen mener at det generelt er behov for en tydeligere prioritering av mål, kombinert med klare krav om resultater for innbyggerne. Ledere må holdes ansvarlig for resultatene. Dette kan bidra til at målet om effektiv tjenesteproduksjon får tilstrekkelig gjennomslag. Utformingen av rammeverket må så langt det er mulig bidra til dette, bl.a. gjennom færre mål og bedre insentiver. Mulighetsorienteringen må øke på bekostning av detaljstyring og kontroll.*
 
-26
+*Effektiv ressursbruk innebærer både at det er de riktige tjenestene som tilbys og at disse tjenestene produseres på en effektiv måte. Samfunnsøkonomisk analyse bør i større grad enn i dag ligge til grunn for politiske beslutninger, og det må bli større oppmerksomhet om å realisere de forventede gevinstene av tiltak. I arbeidet med å bedre effektiviteten i offentlig sektor må man først identifisere områder der effektiviteten er lav. I en slik kartlegging er det behov for bedre og mer omfattende data om ressursbruk og resultater i sykehus, skoler og andre institusjoner enn i dag. Den informasjonen som er tilgjengelig må utnyttes mer systematisk. Undersøkelser viser at det er store forskjeller i effektivitet mellom sammenlignbare enheter i offentlig sektor. For eksempel varierer utnyttelsesgraden i operasjonsstuene på dagtid i norske sykehus fra 40 til 70 pst. Det ser også ut til å være stor forskjell i produktiviteten mellom norske og finske sykehus. Positive erfaringer fra de beste enhetene bør overføres til de som er mindre gode. Stordriftsfordeler og synergier bør utnyttes der det ligger til rette for det.*
 
-34
+*Der det er hensiktsmessig, bør konkurranse benyttes for å øke effektiviteten i offentlig sektor. Hvorvidt dette er hensiktsmessig, avhenger bl.a. av om det er mulig å kontrollere at vedtatte mål for ønsket innhold og kvalitet oppfylles. Bruk av private for å nå politiske mål innebærer at private aktører mottar offentlig finansiering og eventuell egenbetaling fra brukerne. Det er derfor viktig å ha oppmerksomhet på at private aktører bruker midlene til å utvikle gode tjenester og ikke til ekstraordinær fortjeneste for eierne.*
 
-LMD
+*Potensialet som ligger i bruk av IKT og digital kommunikasjon må utnyttes bedre, bl.a. i helse- og omsorgssektoren. Samarbeid mellom kommunene og mellom kommunene og staten er nødvendig for å få effektive systemer for alle deler av kommunesektoren.*
 
-Kategori 1 Selskaper med forretningsmessige mål
-Baneservice AS
+*Offentlig forvaltning foretar årlig innkjøp for over 300 mrd. kroner – et beløp som tilsvarer om lag 15 pst. av BNP for Fastlands-Norge. I tillegg kommer innkjøp fra statlig, kommunal og fylkeskommunal forretningsdrift på nesten 90 mrd. kroner. Både det samlede omfanget og størrelsen på enkeltanskaffelser innebærer at anskaffelsesprosessene påvirker privat sektor i betydelig grad. Det bør være et stort potensial for produktivitetsforbedring i både offentlig og privat sektor ved å styrke anskaffelsesprosessene. Gjort på riktig måte kan anskaffelsene være en kilde til overføring av kunnskap fra privat til offentlig sektor. Slik kan anskaffelser bidra til innovasjon og effektivisering i offentlig sektor. Dette kan også være med på å styrke næringslivets produktivitetsutvikling og konkurransedyktighet.*
 
-Kategori 2 Selskaper med forretningsmessige mål og nasjonal forankring av hovedkontor
-Aker Kværner Holding AS
+1.  **Innledning**
 
-3 969
+Offentlig sektor ivaretar et stort mangfold av oppgaver. Offentlig sektor skal sørge for samfunnets behov for kollektive goder for innbyggerne, som politi, rettsvesen, forsvar og forvaltningen under de folkevalgte organer. Offentlig sektor har dessuten en betydelig rolle i fordelingspolitikken, gjennom omfattende overføringer, en stor tjenesteproduksjon og gjennom skattesystemet. I Norge er organiseringen av tjenestetilbud innen helse, omsorg og utdanning i hovedsak en del av offentlig sektor. Offentlig sektor forvalter naturresurser og korrigerer for markedssvikt gjennom reguleringer og tilsyn. Offentlige virksomheter virker i et samspill med hverandre og med private aktører.
 
-30
+Det offentlige påvirker produktiviteten for hele økonomien, både direkte og indirekte. En effektiv og kvalitetsbevisst drift innen utdanning og samferdsel bidrar for eksempel til økt produktivitet også i de sektorer som kan dra nytte av en bedre kvalifisert arbeidsstyrke og høyere standard på veier og jernbane mv. I tillegg er utformingen av reguleringer, skattesystem, overføringer mv. viktig for en effektiv ressursutnyttelse i økonomien. I dette kapitlet er det produktiviteten eller effektiviteten *i* offentlig sektor som er tema. Betydningen av konkurranselovgivning og offentlige reguleringer er omtalt i kapittel 10, mens utdanning og samferdsel er omtalt i kapittel 17 og 18. Problemstillinger som er spesifikke for kommunesektoren drøftes i kapittel 16.
 
-NFD
+Den tradisjonelle (normative) begrunnelsen for offentlig sektor er at den skal løse oppgaver som husholdninger og bedrifter ikke løser godt selv. Hva som faktisk er organisert som offentlig virksomhet er imidlertid delvis også et resultat av historiske valg, og lar seg ikke nødvendigvis bare begrunne med markedssvikt eller fordelingspolitiske mål.
 
-DNB ASA
+At en tjeneste vurderes som et offentlig ansvar, betyr ikke nødvendigvis at det offentlige selv må produsere tjenestene. Mange tjenester kan produseres av private, selv om det offentlige tar ansvar for å finansiere tjenesten og for å bestemme hva tjenesten skal inneholde.
 
-60 086
+Offentlig sektor produserer fellesgoder som forsvar, politi, rettsvesen og offentlig administrasjon i alle moderne økonomier. Det samme gjelder infrastrukturtjenester knyttet til samferdsel, arealdisponering, fysisk miljø mv. Også individrettede tjenester som utdanning, helse og omsorg produseres i stor grad i offentlig regi i OECD-landene, men innslaget av private produsenter er større innen disse områdene. I Norge er det i hovedsak det offentlige som står for produksjonen av denne typen tjenester, men med et betydelig innslag av private aktører innenfor for eksempel barnehager, barnevern, fagskoler og mange helserelaterte tjenester. Når det offentlige benytter private leverandører på områder med klare politiske mål, vil det offentlige likevel regulere og i hovedsak finansiere disse tjenestene.
 
-34
+Fellesgoder er ofte myndighetsutøvelse, og de har i de fleste tilfeller så store positive eksterne effekter at private markeder vil tilby for lite av dem. Også individuelle tjenester kan ha betydelige positive eksterne effekter, men for disse tjenestene har offentlig produksjon og finansiering i stor grad sammenheng med fordelingshensyn eller andre politiske mål. Mange offentlige velferdsordninger har dessuten karakter av forsikringsordninger, som gratis sykehustjenester, ambulansetjenester, arbeidsledighetstrygd, uføretrygd mv. Her kan både utfordringer knyttet til seleksjon og administrasjonskostnader tale for brede fellesfinansierte ordninger. Staten produserer i stor grad de kollektive tjenestene, mens kommunene har ansvaret for størstedelen av de individuelle tjenestene, med spesialisthelsetjenesten som det viktigste unntaket.
 
-NFD
+For mange tjenester som produseres i offentlig sektor eksisterer det ikke et marked der prisen bestemmes av tilbud og etterspørsel. Offentlige virksomheter skal oppfylle politisk fastsatte velferds- og samfunnsmål for innbyggerne. Tjenestene er skattefinansierte og ofte gratis eller til en lav pris, langt lavere enn kostnadene. Prisene fungerer derfor ikke som informasjonsbærere av nytte og kostnader, slik de gjør i privat sektor.
 
-Kongsberg Gruppen ASA
+Resultater i offentlig sektors tjenesteproduksjon er derfor ofte vanskelig å måle. Særlig gjelder dette kvaliteten på tjenestene, jf. boks 15.1.
 
-7 650
+1.  **Måling av produktivitet i offentlig sektor**
 
-50
+Produktivitet defineres som forholdet mellom produksjon og bruk av innsatsfaktorer, som arbeid og kapital. Gjennom regnskaper har man normalt gode tall for ressursbruken, eller bruken av innsatsfaktorer. Men siden tjenestene som produseres i offentlig sektor normalt ikke omsettes i et marked til en pris som brukeren betaler fullt ut, får tjenesteprodusentene ingen direkte tilbakemelding om hvordan brukerne verdsetter tjenestene. Dermed er informasjonen om produktiviteten eller effektiviteten i offentlig tjenesteproduksjon mangelfull.
 
-NFD
+*Offentlig statistikk*
 
-918
+Nasjonalregnskapet har tall for produktivitetsutviklingen i offentlig sektor. Disse tallene er imidlertid i hovedsak fastlagt sjablongmessig, basert på antakelser om produktivitetsvekst. Dette skyldes at produksjonen i offentlig sektor ikke måles siden den ikke omsettes i markeder, se boks 4.2 i kapittel 4.
 
-50
+Statistisk sentralbyrå har derfor utviklet egne systemer, i samarbeid med kommunene og staten, for å gi supplerende informasjon om ressursbruk og resultater i offentlig sektor. KOSTRA (KOmmune-STat-RApportering) har slik informasjon fra kommunene, mens StatRes (Statlig Ressursbruk og Resultater) har tilsvarende informasjon om statsforvaltningen.
 
-NFD
+KOSTRA, der rapporteringen fra kommunene og fylkeskommunene har vært obligatorisk siden 2001, har som overordnet mål å frambringe relevant, pålitelig, aktuell og sammenlignbar styringsinformasjon om kommunal virksomhet. Som verktøy for resultatrapportering skal KOSTRA sammenstille grunnlagsinformasjon til nøkkeltall om bl.a. prioriteringer, produktivitet og dekningsgrader (for eksempel legeårsverk per 1 000 innbyggere eller andel barn med barnehageplass). Hensikten er å få tall som kan sammenlignes mellom kommuner og kommunegrupper, som kommunene selv kan benytte til læring og forbedring av egne tjenester. Eksempler på nøkkeltall er andel beboere som har enerom på sykehjem, barnehagedekning og saksbehandlingstider. Basert på KOSTRA beregnes en produksjonsindeks for kommunene. Indeksen er et samlemål for kommunenes tjenestetilbud basert på produksjonsindikatorer for utvalgte sektorer.
 
-Norsk Hydro ASA
+StatRes kom i stand som et prosjekt i 2005. Prosjektet hadde noen felles formål med KOSTRA, som utnytting av eksisterende styringsdata, for å gi bedre statistikk over ressursbruk og resultater. Det lages statistikk for statsforvaltningen som helhet, men også for utvalgte områder som universiteter og høgskoler og kriminalomsorgen. Her kan man finne tall (for perioden 2005 til 2013) for enhetskostnader, som for eksempel medgåtte ressurser per publikasjonspoeng ved universitetene og høyskolene, og antall fengselsdøgn. En nylig gjennomført intervjurunde i forvaltningen viser at StatRes er lite kjent og lite brukt, og at etatene til nå ikke har brukt statistikken mye.
 
-19 189
+Måleproblemene er særlig store for tjenester som ikke har klart definerte produkter, som kollektive tjenester og forebyggende innsats som forsvar, politi, forebyggende helsearbeid og barnevern mv.
 
-34
+Siden tjenestene normalt er gratis for brukerne vil de ønske høyest mulig kvalitet, og i liten grad være opptatt av kostnadene. For utdanningstjenester er faglig standard viktig, og for behandlinger av søknader på et område, f.eks. en byggesak el., er raske avgjørelser viktige for brukerne.
 
-NFD
+Effektiv ressursbruk er like viktig i offentlig som privat virksomhet. Begrenset konkurranse, komplekse mål og det at tjenestene ikke omsettes i et fritt marked innebærer imidlertid at viktige drivere for økt produktivitet er fraværende. Også organisatoriske forhold, arbeidstidsavtaler og lønnssystemer kan ha betydning for mulighetene til å produsere tjenestene mest mulig ressurseffektivt.
 
-Statoil ASA
+Budsjettrammer ved politiske vedtak setter skranker for ressursbruken i offentlig sektor. Innenfor disse må det foretas prioritering bl.a. mellom omfanget av tjenesteproduksjonen og kvaliteten på tjenestene. Slik prioritering skjer både på politisk nivå og på virksomhetsnivå. Det er i utgangspunktet virksomhetene selv som har ansvar for å sikre at politiske mål og forutsetninger oppnås med effektiv ressursbruk. De enkelte virksomhetenes evne til å øke produksjonen og/eller kvaliteten innenfor de økonomiske rammene som er stilt til disposisjon, er et viktig bidrag til økt produktivitet i offentlig sektor. Det stiller krav til både virksomhetene selv og til politikerne som bestemmer rammevilkårene virksomhetene opererer under. For å oppnå en effektiv drift er det nødvendig med en tydelig ansvarliggjøring av virksomhetene og at budsjettene er troverdige som styringsdokumenter. Med dette følger også at virksomhetene må få frihet til å prioritere uten unødig innblanding fra politikere. Erfaringer så langt tyder på at denne grensegangen er vanskelig å overholde i det politiske systemet.
 
-314 050
+Offentlige utgifter utgjør en relativt høy andel av verdiskapingen i Norge og de andre nordiske landene. Målt som andel av Fastlands-BNP utgjorde offentlige utgifter litt over 58 pst. i Norge i 2013 mot 41 pst. som gjennomsnitt i OECD og 49 pst. i euroområdet, jf. figur 15.1. Som i mange andre land økte utgiftsandelen etter 2008.
 
-67
+**\[:figur:figX-X.jpg\]**
 
-OED
+1.  Utgifter i offentlig forvaltning. Prosent av BNP. 1985 – 2015
 
-Telenor ASA
+OECD, Statistisk Sentralbyrå og Finansdepartementet.
 
-118 348
+Siden tidlig på 1990-tallet har offentlig sektors andel av sysselsettingen, målt som antall sysselsatte, ligget nokså stabilt på rundt 30 pst. av arbeidsstyrken, jf. figur 15.2. Også dette er høyest i OECD-området, sammen med Danmark. Gjennomsnittet i OECD er 16 pst.
 
-54
+**\[:figur:figX-X.jpg\]**
 
-NFD
+1.  Offentlig sysselsatte som andel av arbeidsstyrken. 2001 og 2011
 
-Yara International ASA
+OECD.
 
-26 322
+Offentlig sektor har en større del av den samlede sysselsettingen i Norge enn i noe annet OECD-land, med unntak av Danmark. Sysselsettingsandelen i offentlig sektor ventes å øke også i årene framover, særlig i helse og omsorgssektoren, jf. figur 15.3A. I figuren viser kurvene for helse og omsorg og undervisning ansatte i både private og offentlige virksomheter.
 
-36
+De områdene innenfor offentlig sektor der flest arbeider er helse og omsorg, undervisning og offentlig administrasjon. Sysselsettingen i offentlig sektor økte fra rundt 600 000 årsverk i 2006 til nesten 700 000 i 2013, jf. figur 15.3B. Veksten skjedde i hovedsak innenfor omsorgssektoren og offentlig administrasjon. Når nesten hver tredje arbeidstime utføres i offentlig sektor, understreker det hvor viktig det er med en effektiv ressursbruk i sektoren. Dersom en lykkes med å effektivisere bruken av ressurser i offentlig forvaltning med en halv pst. årlig, og halvparten illustrasjonsmessig tas ut i form av reduserte utgifter og resten i økt kvalitet, kan bruken av arbeidskraft og andre innsatsfaktorer reduseres med 13 pst. fram mot 2060, ifølge Perspektivmeldingen 2013.
 
-NFD
+**\[:figur:figX-X.jpg\]**
 
-342
+1.  Offentlig sysselsetting etter virksomhetsområde i prosent av samlet sysselsetting<sup>1</sup> og i 1000 årsverk
 
-100
+<sup>1</sup> I del A viser kurvene for helse og omsorg og undervisning ansatte i både private og offentlige virksomheter.
 
-FD
+Statistisk sentralbyrå og Finansdepartementet.
 
-Argentum Fondsinvesteringer AS
+1.  **Styring av offentlige virksomheter**
 
-7 279
+    1.  **Fra styring av innsatsfaktorer til styring etter mål**
 
-100
+I utgangspunktet er mange av utfordringene man står overfor ved styring av offentlige virksomheter sammenfallende med de utfordringene eiere og ledelse i private virksomheter står overfor. Enkelte styringsutfordringer kan imidlertid være større i en offentlig virksomhet, som påpekt i Hermansen-utvalgets utredning om en bedre organisert stat (NOU 1989: 5):
 
-NFD
+- Konkurrerende, ofte motstridende, upresise, flertydige og ustabile mål
 
-Eksportfinans ASA
+- Vanskeligheter med å beskrive konkrete resultatmål og få tilgang til god resultatinformasjon
 
-1 811
+- Allianser mellom sektorforvaltning, sektorpolitikere, organiserte brukerinteresser og profesjonsinteresser som gjør at sektorstyringen ikke blir optimal i et samfunnsperspektiv
 
-15
+- Regelverk og administrative normer som kan sette trange grenser for den enkelte virksomhets innretning ut fra faglige og effektivitetsmessige hensyn
 
-NFD
+- Utydelig lederansvar og arbeidsgiverfunksjon, herunder styringsrett og resultatansvar
 
-15
+- Uforholdsmessig stor vektlegging av prosess- og prosedyrehensyn sammenlignet med reell resultatoppnåelse
 
-100
+- Mangelfulle mekanismer for tilbakeføring av informasjon til de ansvarlige beslutningstakere om virkningene av tiltak og tjenesteyting
 
-NFD
+- Få eller svake insentiver til effektivitet og resultatorientering – både for ledere og medarbeidere
 
-Investinor AS
+Dagens forvaltning bygger i utgangspunktet på *den tradisjonelle forvaltningsmodellen* med en over hundre år gammel tradisjon som kan føres tilbake til Max Weber og hans teori om det rasjonelle byråkrati. Sentrale aspekter ved denne modellen er arbeidsdeling og spesialisering. Styringen skjer gjennom hierarkiske beslutningsstrukturer, fra toppen gjennom instruksjon og budsjettildelinger. Medarbeiderne blir ansatt på grunnlag av faglige kvalifikasjoner, og profesjonene står sterkt. Likebehandling gjennom upartisk saksbehandling basert på forutsigbare regler er en grunnleggende norm i byråkratiet.
 
-2 052
+Den norske forvaltningens grunnpreg kommer bl.a. til uttrykk gjennom de gjeldende forvaltningsverdiene slik disse er gjengitt i St.meld. nr. 19 (2008 – 2009) Ei forvaltning for demokrati og fellesskap:
 
-100
+- Demokrati – dvs. lojalitet til politiske beslutninger
 
-NFD
+- Rettsikkerhet (og likebehandling)
 
-Kommunalbanken AS
+- Faglig integritet
 
-8 216
+- Effektivitet
 
-100
+Etter hvert som offentlig sektor har vokst i størrelse og forventningene til det offentlige tjenestetilbudet har økt, har det de siste tiårene imidlertid også blitt mer oppmerksomhet om svakheter ved den tradisjonelle forvaltningsmodellen. Spesielt har det vært framhevet at hensynet til brukerne ikke prioriteres høyt nok. Dette kan handle om styrkeforholdet mellom innbyggerne og forvaltningen, men først og fremst handler det om svake insentiver til kvalitet og effektivitet, som medfører at tjenestetilbudet ikke nødvendigvis svarer til innbyggernes ønsker og behov. Det kan ta tid før endringer i brukerbehov fanges opp, siden tjenestene ikke er underlagt løpende markedssignaler. Tregheter i de politiske prosessene og motstand mot endringer i forvaltningen, kan også bidra til at det tar lang tid før nye muligheter og brukerbehov fører til endringer i tjenestene.
 
-KMD
+De siste tiårene har det vært en bevegelse fra nasjonal styring til desentralisering – bl.a. motivert av ønsker om styrket lokaldemokrati og nærhet mellom de som yter og de som mottar velferdstjenester. Parallelt med denne desentraliseringen har det vært gjennomført flere statlige reformer for å effektivisere tjenesteytingen, forenkle forvaltningen, dempe utgiftsveksten og skape lønnsomhet i statlig næringsvirksomhet. Virkemidlene har særlig vært fristilling, markedsretting, konkurranse, privatisering og brukerbetaling, men også nye styrings- og finansieringssystemer. Denne reformbølgen startet rundt 1980, og omtales ofte som New Public Management (NPM). Organisasjons- og ledelsesformer i det private næringsliv skulle her bli forbilde for reformer i offentlig sektor, der mer entydig mål- og resultatstyring i kombinasjon med bruk av markedsprinsipper er viktige elementer. Dette er en utvikling man har sett over hele den vestlige verden. NPM er ikke en entydig eller sammenhengende reformpakke, men det finnes likevel en del felles trekk som kan sies å representere et felles underliggende tankegods. NPM innebærer at den direkte politiske styringen av virksomhetene nedtones og at politisk styring i hovedsak skjer gjennom formulering av mål for de ulike offentlige aktivitetene, gjennom bevilgning av rammebudsjetter og til en viss grad gjennom styrerepresentasjon. Det forutsettes at virksomhetene på sin side tar målene og budsjettene som gitt, og at de tilpasser sin ressursbruk og organisering slik de selv mener er mest hensiktsmessig for å nå målene. Kontroll av ressursbruk og måloppnåelse i virksomhetene er en del av den politiske styringen, og dette skjer som regel gjennom rapporter, uavhengige revisjoner og evalueringer.
 
-NSB AS
+I Norge har de offentlige reformene i stor grad vært konsentrert om budsjett- og styringsreformer og brukerorientering.[^123] Fristilling og privatisering har også vært brukt som virkemiddel, men da på områder der tjenestene har blitt deregulert og underlagt mer markedsmessige betingelser. Siktemålet for den fristillingen som har vært gjennomført i Norge har vært å effektivisere tjenesteproduksjonen både ved å skille ut tjenesteproduksjon i egne rettssubjekter, men også i større grad innføre markedspriser, slik som for Posten, NSB og Telenor, som alle tidligere var organisert som en del av statsforvaltningen.
 
-7 676
+Fristilling av offentlige virksomheter som selvstendige foretak eller selskap i perioden fra begynnelsen av 1990-tallet har bidratt til vesentlig økt produksjon og/eller lavere kostnader på områder som kraft, tele, post og samferdsel, jf. Arnesen og Hagen (2008). Dette var virksomheter som egnet seg for fristilling ved at de hadde enkle produkter og mål og at tjenestene skulle leveres i markeder med konkurranse også fra andre.
 
-100
+Også sykehusreformen i 2002 var inspirert av dette tankesettet, men her har modellens idealer vist seg mer krevende å leve opp til i det politiske systemet, jf. nærmere omtale i kapittel 19.
 
-SD
+Fristillingene ble i utgangspunktet møtt med skepsis fra fagbevegelsen og deler av det politiske miljøet. Etter hvert ble det bredere politisk enighet og gode samarbeidsforhold også med fagbevegelsen. De fristilte statlige virksomhetene ble organisert i en selvstendig arbeidsgiverorganisasjon, NAVO, nå Spekter.[^124]
 
-Posten Norge AS
+Ifølge Pollitt og Dan (2011) foreligger det lite kunnskap om virkninger på produksjon og resultat av NPM-reformer i Europa. Bare en liten andel av studiene hadde data om slike virkninger, og disse viste store variasjoner.
 
-6 051
+NPM kan innebære at behovet for kontroll øker, bl.a. knyttet til kontroll av resultater og evaluering av offentlige aktiviteter (økt vekt på forvaltningsrevisjon og krav om evalueringer av aktivitetene). NPM kan dermed føre til økt behov for byråkrati og administrasjon. Utviklingen i andelen ansatte i administrasjonen i UH-sektoren kan være et uttrykk for dette (se kapittel 17 om utdanning).
 
-100
+1.  **Mål- og resultatstyring**
 
-SD
+Mål- og resultatstyring (MRS) ble introdusert som overordnet styringsprinsipp i staten fra midten av 1980-tallet for å gjøre styringssystemet mer resultatorientert og mindre aktivitetsstyrt. Systemet legger opp til at departementene definerer mål og resultatkrav for underliggende virksomheter, som følges opp gjennom kontroll- og rapportering i etatsstyringen.
 
-Statkraft SF
+Innenfor en resultatkjedetankegang kan det skilles mellom finansiell styring, aktivitets- og ressursstyring og mål- og resultatstyring, jf. figur 15.4. Finansiell styring handler om at virksomheten ikke pådrar seg forpliktelser utover budsjettrammene og det eventuelle andre inntektskilder gir grunnlag for. Aktivitets- og ressursstyringen handler om hvilke tiltak, prosesser, kompetanse og kapasitet en skal benytte i tjenesteproduksjonen. Mål- og resultatstyring handler om hvilke tjenester og effekter som skal oppnås for innbyggerne og samfunnet.
 
-62 849
+**\[:figur:figX-X.jpg\]**
 
-100
+1.  Resultatkjeden
 
-NFD
+Mål- og resultatstyring er et system for å delegere og gi frihetsgrader til virksomhetenes gjennomføring. Bak dette ligger en antagelse om at underliggende virksomheter har best informasjon om hvilke virkemidler som mest effektivt kan brukes for å nå målene. Overordnet virksomhet skal klargjøre målene og sørge for at underliggende virksomhet har tilfredsstillende rammebetingelser. Gjennom økt kunnskap om ressursbruk og resultater innebærer metoden også at det etableres en arena for læring om «best practice». Offentlighet om ressursbruk og måloppnåelse vil også virke disiplinerende.
 
-Store Norske Spitsbergen Kulkompani AS
+Mål- og resultatstyring som styringsverktøy og -metode nevnes ofte i sammenheng med NPM, og utbredelsen av MRS som styringsverktøy skjedde i samme periode som andre NPM-inspirerte tiltak. MRS har imidlertid relevans også utenfor en streng NPM-kontekst som styringsverktøy og virkemiddel for å fremme effektiv bruk av ressurser i offentlig sektor. Velfungerende mål- og resultatstyring kan være krevende å få til i praksis. En særskilt utfordring er at det kan være vanskelig å finne gode indikatorer for når et samfunnsmål er nådd. Det er for eksempel lettere å vurdere om det har blitt flere nye sykehjemsplasser enn om kvaliteten i eldreomsorgen har økt. Dette kan føre til at innsatsen blir konsentrert om å nå de målene som lettest kan måles, noe som kan gi uønskede vridninger. Vanskelighetene med å definere god måloppnåelse kan også føre til at virksomhetene i større grad blir pålagt flere krav til selve prosessen om hvordan virkemidlene skal anvendes. Problemet er da at den enkelte virksomhet ikke selv får bestemme hvordan arbeidet skal utføres, og sørge for effektiv drift. For mye detaljert styring fra politisk nivå vil innebære at de mulighetene som mål- og resultatstyring gir til å utnytte kompetansen i forvaltningen for å finne de beste løsningene ikke kommer til sin rett.
 
-1 492
+Erfaringene så langt er at mål- og resultatstyring er preget av at det på et overordnet nivå styres gjennom mange mål og oppgaver, til dels svært detaljerte. Også omfanget av rapportering er i mange tilfeller stort. Etter 22. juli-kommisjonens (NOU 2012: 14) rapport har det vært en erkjennelse om at dette svekker forvaltningens evne til å gjennomføre vedtatt politikk og praktiseringen av mål- og resultatstyring i offentlig sektor. Det har vært trukket fram eksempler på at det har gått inflasjon i antall mål som skal nås, og at målene i for stor grad er knyttet til ressurs- og virkemiddelbruken. Blant annet har det vært vist til at Justisdepartementets styringsmål for politietaten har vært for detaljerte, for mange, manglet prioriteringer og at de gir virksomhetsledere for liten frihet i oppgaveløsningen. Politianalysen (NOU 2013: 9) peker på at for politiet i dag fremstår den strategiske styringen og rammesettingen for politiet som fragmentert, hendelsesstyrt og kortsiktig, og at etaten må gis større handlingsrom til å organisere, styre og lede virksomheten mot et bedre og mer effektivt politi. Rapporteringskravene til sykehusene og NAV er andre eksempler på det samme. Ved siden av å legge beslag på ressurser til rapportering hindrer en detaljstyring virksomheten i å utnytte interne effektiviseringspotensial. Ifølge Askim m.fl. (2014) er antall mål i virksomhetenes tildelingsbrev i gjennomsnitt mer enn doblet fra 2004 til 2012, fra ni til 21 mål.
 
-99,9
+Ifølge Hermansenutvalget (NOU 1989: 5) og Askim m.fl. (2014) kan MRS også bidra til å forsterke sektortenking og dermed gjøre samordning vanskeligere. Askim peker også på at det kan være vanskelig å individualisere ansvaret ved politiske tiltak som er avhengig av flere sektorer for at den enkelte statsråd skal kunne stilles til ansvar i Stortinget. Clemet (2007) og Solhjell (2011) reiser spørsmål ved om budsjettprosessene er lagt opp på en måte som sikrer god allokering mellom ulike formål, spesielt på tvers av sektorer, eller om statsrådene tenderer mer mot å være sektorforsvarere enn å sikre gode allokeringer på tvers.
 
-NFD
+Erfaringer viser at insentivene i det politiske systemet gjør det vanskelig å overlate driften til virksomhetene. Den politiske dagsorden er ofte styrt av hendelser i media, og innblanding i enkeltsaker er derfor ikke uvanlig. En undersøkelse gjennomført av Deloitte (2013) viser at ledere opplever at det er for mye vekt på ettårige mål og for lite på strategisk utvikling i styringen. Denne situasjonen forsterkes der departementet fortløpende ber virksomheten om å legge vekt på enkeltspørsmål /problemer som dukker opp i media mv.
 
-Nammo AS
+Den danske produktivitetskommisjonen foretok en kritisk gjennomgang av bruk av lederkontrakter i Danmark. Den fant at det har vært en tendens til at kontraktene har for mange mål, og at disse målene ofte ikke er direkte knyttet til kjerneoppgavene. Den mente derfor at det må formuleres få og tydelige mål knyttet til kjerneoppgavene, og at det må få konsekvenser dersom disse målene ikke nås. Den danske kommisjonen var generelt opptatt av større vektlegging av resultater i styringen av offentlige virksomheter. For å oppnå dette må de målene som formuleres for offentlig virksomhet legges tett opp til det som har størst nytte for innbyggerne («resultater for borgerne»).
 
-Kategori 3 Selskaper med forretningsmessige mål og andre spesifikt definerte mål
-Aerospace Industrial Maintenance Norway SF
+Mange og komplekse mål
 
-Electronic Chart Centre AS
+Samfunnsmålet med virksomheten er ofte vanskelig å måle kvantitativt. Det er en fare for at man måler det som er lett å måle (f.eks. aktiviteter og ressursbruk) framfor det som er viktig å måle (f.eks. tjenestekvalitet, brukertilfredshet og samfunnseffekt). Mange og komplekse mål i kombinasjon med måleproblemer, kan føre til at det er vanskelig å styre på en måte som bidrar til høyest mulig produktivitet. Erfaring viser også at nye mål og prioriteringer legges på toppen av de eksisterende, uten at eksisterende mål tas bort eller tones ned.
 
-Sum kategori 1–3
+Hvert år sender departementene ut et «tildelingsbrev» til underliggende etater. Der definerer de mål og resultatkrav for virksomheten. I 2011 fikk Politidirektoratet instruks fra Justisdepartementet om å oppfylle fem hovedmål, ti delmål, 20 resultatkrav og 39 konkrete tiltak. I tillegg ble det gitt elleve andre mål og seks fellesføringer, til sammen 91 punkter. I 2012, et halvt år etter terrorkatastrofen i regjeringskvartalet og på Utøya, var antall årlige instrukser økt til 152. I tillegg til konkrete tiltak som «å styrke voldtektsgruppen på Kripos med fire årsverk», hadde departementet tatt inn 42 nye konkrete føringer. Disse var uten rapporteringsplikt og dreide seg for eksempel om alt fra å prioritere IKT til å redusere antall ubehandlede utlendingssaker. (Politiets fellesforbund 2013)
 
-664 906
+Konsekvensen av dette er at det skjer løpende tilpasninger og omprioriteringer nede i virksomhetene fordi summen av ressurser ikke nødvendigvis øker med nye mål.
 
-[Side 257]
+Likebehandling er grunnleggende i den offentlige tjenesteproduksjonen. Det fastsettes derfor omfattende krav til prosesser, prosedyrer og kontrolltiltak. Offentlighetsprinsippet, med rett til innsyn, gjør at dette skal kunne etterprøves, og krever dermed dokumentasjon. Dette koster. Det er en krevende avveining hvor mye ressurser som skal benyttes for å ivareta dette grunnprinsippet på bekostning av å benytte ressursene til selve tjenesteproduksjonen. Det er videre en tendens til økt rettighetsfesting av tjenester, noe som ofte vil kreve ytterligere tiltak og ressurser for eksempel i form av egne, uavhengige tilsynsorganer eller ombudsordninger.
 
-257
+Målkonflikter kan forsterkes av sterke særinteresser. Profesjonsstyrt monopol på tjenester preger ofte tjenesteutforming, bl.a. gjennom forhandlingsavtaler. Dette kan bidra til svakere omstillingsevne, liten fleksibilitet og innovasjon.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+En ytterligere utfordring for offentlig sektor er at komplekse, og til dels motstridende mål og samvirke mellom ulike sektorer, krever utstrakt samarbeid og koordinering for best mulig måloppnåelse. Mangelen på markedsinformasjon krever bevisst helhetstenking, der mange små beslutninger ideelt bør ses i sammenheng. Beslutningsstrukturene er imidlertid sektorpreget, og de økonomiske virkningene for den enkelte enheten tar sjelden hensyn til de fulle samfunnsøkonomiske effektene.
 
-Kapittel 14
+Et særlig aspekt ved offentlig sektor er at mange virksomheter, som ikke primært har distriktspolitikk som mål, likevel skal bidra i distriktspolitikken. Regionale og distriktspolitiske hensyn står politisk meget sterkt og får ofte større vekt enn hensynet til en effektiv tjenesteproduksjon. Det gjelder bl.a. for hvordan kommunestrukturen ser ut, og vi ser det ved lokalisering av høgskoler, universiteter, sykehus, politi og NAV mv. Når den geografiske inndelingen dessuten er forskjellig for ulike tjenesteområder, blir samordning enda mer krevende.
 
-Driftsinntekter
-(mill. kroner)
+I et demokrati skal politiske hensyn styre prioriteringene. Beslutninger skal baseres på god kunnskap om konsekvenser og kostnader, og alternative løsninger bør være vurdert. I statlig sektor skal Utredningsinstruksen bidra til et godt beslutningsgrunnlag. Både Riksrevisjonen (2013b) og Difi (2012a) har pekt på at Utredningsinstruksen ikke følges, jf. nærmere omtale i kapittel 19. Konsekvensen kan bli politikkvalg som gir lav måloppnåelse og ineffektiv bruk av ressurser.
 
-Eierandel
-(pst.)
+1.  **Styring gjennom god virksomhetsledelse**
 
-Departement
-som forvalter
-eierskapet
+Virksomhetsledernes evne til å skape resultater gjennom å ta strategiske og operative beslutninger, motivere medarbeiderne samt legge til rette for gode prosesser og ressursdisponering er vesentlig for produktiviteten i offentlig sektor.
 
-94
+Ledelse som kilde til økt produktivitet i offentlige virksomheter avhenger av i hvilken grad det er insentiver til stede som fremmer effektivitet og produktivitetsforbedringer, og virksomhetsledelsens handlingsrom og gjennomføringskraft*.* I tillegg er man avhengig av gode styrings- og rapporteringssystemer.
 
-90
+Insentiver
 
-NFD
+Virksomhetens ledelse må ha insentiver til å tilpasse seg på en slik måte at potensialet for produktivitets- og effektivitetsforbedringer blir realisert. Økonomiske insentiver kan være viktig, men er ikke det eneste som motiverer innsats. Oppmerksomhet fra både politikere og offentligheten om resultater og produktivitet kan være et viktig insentiv til å effektivisere arbeidet. Samtidig må det være tilstrekkelig handlingsrom for virksomhetsleder til å oppfylle de mål som er satt på en effektiv måte.
 
-Avinor AS 73
-
-9 978
-
-100
-
-SD
-
-Bjørnøen AS
-
-0
-
-100
-
-NFD
-
-Eksportkreditt Norge AS
-
-99
-
-100
-
-NFD
-
-Enova SF
-
-88
-
-100
-
-OED
-
-Gassco AS
-
-0
-
-100
-
-OED
-
-Gassnova SF
-
-88
-
-100
-
-OED
-
-1 276
-
-51
-
-NFD
-
-Kings Bay AS
-
-60
-
-100
-
-NFD
-
-Nofima AS
-
-505
-
-57
-
-NFD
-
-Norfund
-
-165
-
-100
-
-UD
-
-Norges sjømatråd AS
-
-468
-
-100
-
-NHD
-
-Norsk Helsenett SF
-
-271
-
-100
-
-HOD
-
-5 356
-
-100
-
-KUD
-
-54
-
-100
-
-KD
-
-21 668
-
-100
-
-KUD
-
-Petoro AS
-
-268
-
-100
-
-OED
-
-Simula Research Laboratory AS
-
-135
-
-100
-
-KD
-
-SIVA – Selskapet for industrivekst SF
-
-343
-
-100
-
-NFD
-
-Space Norway AS
-
-28
-
-100
-
-NFD
-
-Statnett SF
-
-4 561
-
-100
-
-OED
-
-Statskog SF
-
-339
-
-100
-
-NFD
-
-UNINETT AS
-
-294
-
-100
-
-KD
-
-Universitetssenteret på Svalbard AS
-
-134
-
-100
-
-KD
-
-12 307
-
-100
-
-HOD
-
-Kategori 4 Selskaper med sektorpolitiske mål2
-Andøya Space Center AS
-
-Innovasjon Norge
-
-Norsk rikskringkasting AS
-Norsk samfunnsvitenskapelig datatjeneste AS
-Norsk Tipping AS
-
-AS Vinmonopolet
-
-1 Eierandel i børsnoterte selskaper er per 31.desember 2013, som oppgitt i Statens eierberetning 2013. For Entra er det beregnet
-verdi per 1. desember 2014.
-2
-En del selskaper med sektorpolitiske mål er ikke tatt med, slik som Den Norske Opera og Ballett og Carte Blanche.
-Kilde: Statens eierberetning 2013, justert for salg av statens aksjer i Cermaq og delprivatisering av Entra.
-
-Dagens statlige, direkte eierskap er i stor grad
-historisk betinget. Samtidig har formål med eierskapet endret seg over tid, bl.a. på grunn av
-endringer i markedene, politiske skifter, forbedret
-kunnskapsgrunnlag og den økonomiske utviklingen. Utvalget av selskaper og omfanget av eierskap følger av politiske vurderinger og beslutnin-
-
-ger på ulike tidspunkt, ut fra et ønske om å ivareta
-ulike samfunnsmessige interesser. Nedenfor følger noen hovedtrekk i utviklingen i det statlige
-eierskap.
-I årene etter andre verdenskrig ble det opprettet flere statsaksjeselskaper i industrisektoren.
-Kapitalmarkedet i Norge var begrenset, samtidig
-
-[Side 258]
-
-258
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-som det var et politisk ønske om industribygging.
-Dette medvirket til at staten bidro med langsiktig
-kapital til industriutvikling. Statens rolle i selskaper som Årdal og Sunndal Verk (1947), Norsk
-Jernverk (1955) og Norsk Koksverk (1960) må
-ses i lys av dette.
-Ønsket om et sterkere eierskap i utvinning av
-naturressurser var begrunnelsen for statens eierskap i Statoil og et økt eierskap i Norsk Hydro på
-1970-tallet. Dette oppstod samtidig med at utvinning av olje og gass på norsk sokkel startet. Eierskapet gjorde også at store inntekter fra verdiskapingen knyttet til utvinning av felles naturressurser (grunnrenten) tilfalt fellesskapet.
-Et politisk ønske om å ta vare på virksomheter
-som ble ansett som strategisk viktige for sikkerhet og beredskap, har vært begrunnelse for statlig
-eierskap i flere tilfeller. Dette gjelder statens engasjement i Raufoss Ammunisjonsfabrikker (senere
-Raufoss ASA, og i 1998 ble ammunisjonsvirksomheten skilt ut i Nammo), Kongsberg Våpenfabrikk
-(avviklet 1987, men selskapets forsvarsvirksomhet er videreført og inngår nå i Kongsberg Gruppen) og Horten Verft (akkord i 1987).
-Bankkrisen på 1990-tallet kan forklare statens
-eierskap innenfor banksektoren. Staten overtok
-aksjene i flere norske banker for å avverge en mer
-alvorlig bankkrise med uoversiktlige og potensielt
-store negative realøkonomiske konsekvenser.
-Bankene ble senere privatisert gjennom flere
-aksjesalg, mens staten har beholdt en eierandel på
-34 pst. i DNB. Nedsalgene førte til at den nest
-største banken, Kredittkassen (nå Nordea), ble
-overtatt av svenske eiere og styrt fra Stockholm.
-Den tredje største forretningsbanken, Fokus, ble
-etter hvert filial av Danske Bank og styrt fra
-København. Motivet for å beholde 34 pst. i DNB
-har vært ønsket om å ha hovedkontor for landets
-største bank i Norge.
-Flere av selskapene som eies av staten, er et
-resultat av omfattende regulatoriske reformer, der
-virksomhet som tidligere var organisert som en
-del av staten, har blitt skilt ut i selskaper. Eksempler på dette er Statkraft og Statnett (tidligere Statkraftverkene, utskilt i 1992) og Telenor (tidligere
-Televerket, utskilt i 1994).
-På 2000-tallet har det vært en reorganisering
-av eierskapet. Forvaltningen av statens forretningsmessige eierskap er i stor grad sentralisert
-og noen selskaper har blitt privatisert. Eksempler
-på privatisering er Arcus (2001/2003), BaneTele
-(2006/2009), Secora (2012) og Cermaq (2014).
-Videre er statens eierandel i flere selskaper redusert ved børsnotering, i Telenor (2000), Statoil
-(2001) og Entra (2014). I samme periode er flere
-
-sektorpolitiske selskaper etablert ved utskillelse
-av virksomhet som tidligere var innenfor forvaltningen, ved sammenslåinger eller ved nyetableringer. Enova (opprettet i 2001), Innovasjon
-Norge (2004), Gassnova (2007) og Eksportkreditt
-Norge (2012) er eksempler på selskaper som er
-etablert for å forvalte økonomiske virkemidler for
-staten. Andre eksempler på selskaper som er opprettet for å ivareta sektorpolitiske hensyn er
-Simula Research Laboratory (2001), Universitetssenteret på Svalbard (2002), Nofima (2008) og
-Norsk Helsenett (2009). Petoro ble opprettet i
-2001 for å forvalte Statens direkte økonomiske
-engasjement (SDØE) i petroleumsvirksomheten
-på norsk sokkel. Gassco ble opprettet samtidig tid
-for å være operatør for gassrørledninger og transportrelaterte gassbehandlingsanlegg (Meld. St.
-27 (2013–2014)).
-
-14.1.2 Prinsipper for eierskapsforvaltning
-Forvaltningen av statens eierskap har utviklet seg
-over tid. På slutten av 1970-tallet og begynnelsen
-av 1980-tallet ble det stilt kritiske spørsmål om statens involvering i flere større industriprosjekter,
-bl.a. Tandberg Radio, Emden og Tofte. Det var
-særlig spørsmål rundt statens ansvar for selskapene i tilfeller der driften gikk dårlig og der politiske vurderinger kunne antas å ha påvirket de
-økonomiske beslutningene selskapene gjorde.
-Første gang staten ikke dekket alle utestående
-fordringer for et statlig heleid selskap som gikk
-konkurs, var i 1984 ved den første akkorden ved
-Horten Verft AS. Prinsippet om at staten ikke hefter for mer enn innskutt kapital, ble gjentatt i 1986
-ved Kongsberg Våpenfabrikk AS. I denne saken
-gikk flere fordringshavere til rettssak mot staten
-og tapte. Hovedspørsmålet var i hvilke tilfeller staten ble rammet av gjennomskjæringsretten i
-aksjelovgivningen. Det ble fastslått at staten ikke
-med viten og vilje kunne drive for kreditorenes
-regning, men at staten heller ikke var ansvarlig for
-usikkerhet knyttet til ordinær forretningsdrift.
-Med bakgrunn i dette dekket staten alle forpliktelser til kreditorer ved restruktureringen av Norsk
-Jernverk AS, hvor det var åpenbart at driften ikke
-var basert på normale forretningsmessige vurderinger.
-Disse hendelsene viste behovet for en tydelig
-rolledeling mellom styre og eier. Det ble også en
-større forståelse for at måten staten opptrer på
-som eier, kan ha konsekvenser for offentlighetens
-og investorers tillit til det norske kapitalmarkedet.
-Det har derfor blitt et overordnet prinsipp for statens eierskapsutøvelse at statsråden og departe-
-
-[Side 259]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-mentet ikke blander seg inn i, og heller ikke er
-økonomisk ansvarlig for, styrets forretningsmessige beslutninger. Et slikt skille innebærer at staten må utøve sin eierrolle gjennom generalforsamlingen, med respekt for den rolledelingen
-mellom eier, styre og daglig ledelse som selskapslovgivningen bygger på. Samtidig har det vært en
-utvikling i retning av at sektorpolitiske mål i
-større grad skilles fra selve eierutøvelsen.
-Hovedprinsippet om utøvelse av statens eierrolle og rolledelingen med styre og daglig ledelse
-kan sies å ha bred politisk tilslutning. I St.meld.
-nr. 22 (2001–2002) Et mindre og bedre statlig
-eierskap etablerte staten for første gang egne
-prinsipper for god eierstyring. Regjeringens prinsipper for god eierstyring er senest presentert i
-Meld. St. 27 (2013–2014) Et mangfoldig og verdiskapende eierskap, som ble lagt fram våren 2014.
-Prinsippene omhandler bl.a. likebehandling av
-aksjonærer, åpenhet, uavhengighet, styresammensetting og styrets rolle. Prinsippene innebærer en ytterligere klargjøring av roller og
-bidrar til ryddighet i beslutningsprosessene. Prinsippene underbygger at statens økonomiske
-ansvar som eier begrenser seg til innskutt kapital,
-på linje med andre eiere.
-Det statlige eierskapet anses derfor som mindre problematisk nå enn på 1970- og 1980-tallet.
-IMF (2014) har vurdert rammeverket for forvaltningen av det statlige eierskapet i Norge, og anser
-dette som faglig godt og godt etablert. IMF framhever bl.a. at regjeringen med jevne mellomrom
-setter mål for statens eierskap og at statlig eierskap i stor grad forvaltes av en sentral enhet. Sistnevnte bidrar til profesjonell forvaltning. Videre
-
-259
-
-Kapittel 14
-
-framheves det at staten utøver sitt eierskap i generalforsamling, med respekt for rolledelingen mellom eier, styre og daglig ledelse. IMF viser også til
-at statens prinsipper for god eierstyring er på linje
-med generelt aksepterte prinsipper for eierstyring
-fra Norsk utvalg for eierstyring og selskapsledelse
-(NUES) og OECD.
-
-14.2 Produktivitet og statlig eierskap
-Selv om forvaltningen av det statlige eierskapet er
-basert på veletablerte og anerkjente prinsipper, er
-det flere årsaker til at det store statlige eierskapet
-kan ha negative virkninger på produktiviteten og
-verdiskapingen i økonomien. Slike negative virkninger drøftes nærmere i det følgende.
-
-14.2.1
-
-Forvaltning av eierskapet
-
-Dagens statlige eierskap synes i all hovedsak å bli
-forvaltet i tråd med veletablerte og anerkjente
-prinsipper. Profesjonell forvaltning begrenser produktivitetsproblemene som kan følge av at staten
-er eier. Eierstyringen er bl.a. viktig for å disiplinere selskapet, som igjen vil bidra til å holde kostnader nede, samt øke verdiskaping og produktivitet i selskapene. Bøhren (2011) påpeker at en
-aktiv og disiplinerende eier er spesielt viktig for
-selskaper som opererer i markeder der det er
-svak eller ingen konkurranse. Flere av de statlige
-selskapene opererer i slike markeder. Nedenfor
-pekes det på noen sider ved forvaltningen av det
-statlige eierskapet som kan føre til at eierskapet
-ikke utøves på en tilstrekkelig effektiv måte.
-
-Boks 14.1 Prinsipper for god eierstyring
-6. Styresammensetningen skal være kjennetegFølgende prinsipper for god eierstyring følger
-net av kompetanse, kapasitet og mangfold ut
-av Meld. St. 27 (2013–2014) Et mangfoldig og
-fra det enkelte selskaps egenart.
-verdiskapende eierskap:
-7. Styret har det overordnede ansvaret for for1. Aksjeeiere skal likebehandles.
-valtningen av selskapet og skal herunder iva2. Det skal være åpenhet knyttet til statens
-reta en uavhengig kontrollfunksjon overfor
-eierskapsutøvelse og selskapets virksomhet.
-selskapets ledelse på vegne av eierne.
-3. Eierbeslutninger og vedtak skal foregå på
-8. Styret bør ha en plan for eget arbeid, arbeide
-generalforsamling.
-aktivt med egen kompetanseutvikling og eva4. Styret er ansvarlig for å utarbeide klare mål
-luere sin virksomhet.
-og strategier for selskapet innenfor rammen
-9. Lønns- og insentivordninger bør utformes
-av vedtektene, staten stiller forventninger til
-slik at de fremmer verdiskapingen i selskapet
-selskapets resultater.
-og fremstår som rimelige.
-5. Kapitalstrukturen i selskapet skal være til10. Selskapet skal arbeide målrettet for å ivareta
-passet selskapets formål og situasjon.
-sitt samfunnsansvar.
-
-[Side 260]
-
-260
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Den tradisjonelle eierskapslitteraturen inneholder teorier om problemer ved delegering av
-myndighet fra eiere til styret og ledelsen. Teorien
-bygger på det såkalte prinsipal-agent-problemet.
-Problemet oppstår når en agent (styret eller ledelsen) tar beslutninger på vegne av en prinsipal
-(eieren), men de to aktørenes målsetninger ikke
-sammenfaller og agenten sitter på relevant informasjon som prinsipalen ikke har. Bøhren (2011)
-peker på at statlig eierskap er et særskilt krevende
-tilfelle av delegert kontroll. Norges innbyggere er
-eiere, mens eierutøvelsen er delegert til ansvarlig
-statsråd.
-Ifølge Sørensen (2010) er det en hovedtese i
-faglitteraturen at offentlige eiere vil ha svakere
-insentiver enn private eiere til å drive effektiv
-overvåkning og kontroll med selskapsledelsen for
-å skape økt lønnsomhet og effektivitet. Politikere
-og embetsmenn har ingen personlige rettigheter
-til kontantstrømmen slik private investorer har.
-Dersom sannsynligheten for gjenvalg påvirkes av
-hvor god utøvelsen av det statlige eierskapet er, vil
-det kunne gi sittende regjering politiske insentiver til godt eierskap. Ifølge Sørensen er imidlertid
-en slik årsakssammenheng antakelig ikke særlig
-sterk. Ettersom velgerne heller ikke mottar
-direkte avkastning, gir ikke denne mekanismen et
-sterkt insentiv til å følge opp selskapene like nøye
-som private investorer har insentiver til.
-Passivt eierskap kan gi administrasjonsstyrte
-selskaper som prioriterer andre hensyn enn
-avkastning. Et eksempel på dette fra Bøhren
-(2011) er at ledelsen vil kunne ønske å unngå personlige belastninger ved nedbemanning. Samtidig
-vil det være mer spennende både privatøkonomisk og sosialt å lede et stort og synlig selskap,
-enn å lede en mindre og mer usynlig virksomhet.
-En konsekvens av passivt eierskap kombinert
-med en ledelse som er opptatt av egne interesser
-framfor eiers, vil kunne være uønsket høy vekst.
-Bøhren peker på at investeringene ofte kommer i
-nye produktområder som selskapet hittil ikke har
-drevet med, og ikke nødvendigvis er basert på selskapets sterke sider. Dette kan være relevant for
-forståelsen av ekspansjonen som man kan observere i enkelte kraftselskaper, jf. kapittel 14.3.2.
-Aktiv styring basert på politiske føringer som
-ikke fremmer effektivitet, kan imidlertid være et
-like stort problem som passivitet. Colbjørnsen
-(2014a) har sett på konsernsjefers handlingsrom
-og gjennomføringskraft i statlig eide sektorselskaper. Han peker på at politikernes hverdag preges
-av skiftende mediesaker og dagsaktuelle spørsmål. Styring basert på slike politiske føringer kan
-innebære utydelige signaler og uklare insentiver
-
-for selskapet, noe som kan påvirke selskapets prioriteringer. Dette kan føre til feilallokering av ressurser i selskapene, ineffektiv drift og svekket
-konkurranse. Selskapene har behov for langsiktig
-planlegging.
-Selskapslovgivningen skal skjerme selskapene
-fra politisk styring i enkeltsaker ved at eierstyringen må skje gjennom generalforsamling. Utfordringen med å sikre tilstrekkelig forutsigbarhet
-ligger imidlertid ikke i den formelle eierstyringen,
-men i politikernes vane med å uttrykke forventninger om at foretakenes ledelse skal innrette seg
-etter uformelle styringssignaler. Som eksempel på
-dette peker Colbjørnsen (2014a) på diskusjonen
-om hvorvidt daværende næringsminister Trond
-Giske forsøkte å presse Telenors daværende styreleder Harald Norvik til å, gjennom Telenors
-eierskap i A-pressen, hindre salg av A-pressens
-TV2-aksjer til Egmont. Colbjørnsen (2014b) peker
-i innlegg i Dagens Næringsliv på at statlige foretak ofte kommer under press fra politikere som
-involverer seg i den daglige driften. I Colbjørnsens innlegg pekes det på eksempler der representanter i Stortingets spørretime bl.a. har stilt
-spørsmål om hvorfor Vinmonopolet er utsolgt for
-israelsk vin, hvorfor en bestemt passasjer ble
-«kastet av» toget av NSB og om Postens plassering av folks postkasser.
-Kombinasjonen av viktige samfunnsoppdrag
-og statlig eierskap gjør at foretakene får stor politisk oppmerksomhet. Ovennevnte problemer med
-aktiv styring gjør seg derfor særlig gjeldende for
-selskaper med sektorpolitiske oppgaver. Colbjørnsen (2014b) forklarer den politiske oppmerksomheten om disse selskapene bl.a. med at foretakene
-produserer tjenester som griper sterkt inn i velgernes hverdag, og at feil og mangler ved slike
-foretak er egnet som politisk profilering. Videre
-kan interesseorganisasjoner og tillitsvalgte bruke
-politiske forbindelser til å forsøke å overstyre,
-eller ta omkamp med, selskapets ledelse.
-Colbjørnsen (2014a) peker på at demokratiske
-hensyn tvinger statlige selskaper inn i omstendelige og langsomme beslutningsprosesser. Et
-eksempel på dette er Posten, som har utviklet seg
-til å bli et internasjonalt logistikkselskap. Selskapets planer legges fram i en egen stortingsmelding basert på selskapets såkalte § 10-plan.1 Stortingets behandling kan ta lang tid, noe som kan
-være en ulempe for Posten sammenlignet med
-internasjonale konkurrenter.
-1
-
-Det følger av § 10 i Postens vedtekter at selskapet annet
-hvert år skal legge fram en skriftlig orientering om de overordnede planer for konsernets virksomhet.
-
-[Side 261]
-
-261
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 14
-
-Egenkapitalmarkedet i Norge
-B. Privat unotert (estimat)2
-
-A. Privat notert1
-1 196
-
-2 227
-
-Andre
-Husholdninger
-Institusjonell
-
-68
-71
-169
-
-Andre
-
-263
-
-Institusjonell
-
-263
-
-Industriell
-
-206
-
-Utenlandsk
-
-383
-
-Husholdninger
-
-479
-
-Industriell
-
-838
-
-Utenlandsk
-
-682
-
-2 227
-
-C. Offentlig notert1
-Offentlig
-kontrollerte
-foretak
-Offentlig
-forvaltning
-
-1196
-
-646
-5
-
-1 062
-
-B. Offentlig unotert (estimat)3
-1 062
-
-646
-
-641
-
-Offentlig
-forvaltning4
-
-1062
-
-Figur 14.2 Egenkapitalmarkedet i Norge. Mrd. kroner
-¹ Basert på markedsverdi for alle børsnoterte aksjer registrert i VPS ved inngangen til 2014.
-² Kalkulert som bokført egenkapital til alle aksjeselskaper i Norge ved inngangen til 2012, fratrukket egenkapital til noterte aksjeselskaper og egenkapitalen til offentlige unoterte foretak. Fordelingen mellom eiertyper er estimert.
-³ Kalkulert som bokført egenkapital til alle offentlige eide foretak ved inngangen til 2012 (ekskludert egenkapital til offentlige forvaltningsenheter), fratrukket egenkapital til noterte offentlige foretak.
-4
-Offentlig forvaltning regnes her som all unotert offentlig egenkapital, i fravær av kilder.
-Kilde: Meld. St. 27 (2013–2014).
-
-Difi (2011) finner store variasjoner i hvor aktiv
-eierstyringen av de sektorpolitiske selskapene er
-og rapporterer om et visst inntrykk av passivitet
-eller nøling. Difi finner at selskapene i kartleggingen ga uttrykk for at eierdepartementene var mer
-opptatt av de sektorpolitiske hensynene enn av
-den forretningsmessige siden. Dette kan være
-negativt for effektiviteten i utøvelsen av oppgavene. Difi konkluderer bl.a. med at det er en
-krevende balansegang mellom sektorpolitiske og
-økonomiske mål. Styringsutfordringene var knyttet til uklare og motstridende mål, og/eller manglende fleksibilitet når det kom til bruken av disponible ressurser.
-Rattsø og Sørensen (2011) finner at de statlige
-selskapenes handlefrihet og ansvar er begrenset
-av aktiv statlig styring utover formell eierstyring.
-
-Egenvurdert handlefrihet var størst i de forretningsorienterte selskapene i undersøkelsen,
-mens selskaper som i stor grad er avhengig av
-bevilgninger over statsbudsjettet opplevde mer
-intensiv eierstyring og mindre handlefrihet. Generelt forventet ikke styremedlemmene å bli kastet,
-og en betydelig andel svarte at styret i realiteten
-«aldri vil bli holdt ansvarlig». I likhet med Difi
-(2011) finner Rattsø og Sørensen at selskaper med
-sektorpolitiske mål må gjøre egne avveininger,
-fordi sektormålene er kompliserte eller motstridende og ikke frikoblet fra det politiske systemet.
-Målavveininger og politisk konflikt har ifølge forfatterne konsekvenser for vektlegging av kostnadsforhold, effektivitet og vurdert måloppnåelse.
-Utbytter fra statlige selskaper inngår som inntekter på statsbudsjettet. Sørensen (2010) peker
-
-[Side 262]
-
-262
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-på at statlig utbyttepolitikk dermed kan være
-motivert ut fra hensynet til kortsiktig saldering av
-statsbudsjettet, og for å hindre etterfølgende
-regjeringer i å anvende de samme ressursene. Det
-er ikke uvanlig at både stat og kommuner beskyldes for å saldere sine budsjetter med utbytter fra
-kraftselskapene.
-Globalisering, raske teknologiskift og økt konkurranse gjør at betydningen av virksomheters
-evne til omstilling og innovasjon øker. Dette stiller
-også økte krav til eierskapsforvaltningen. Som
-følge av den økte endringstakten ser man som en
-generell trend i internasjonale eiermarkeder et
-økt omfang og mangfold av eieraktørgrupperinger, som spiller viktige og komplementerende roller i eiermarkeder; herunder børsnoterte og private investeringsselskaper, PE-fond, aktivist-investorer, statlige eierenheter, statlige investeringsfond og institusjonelle investorer. I tillegg utgjør
-familieeide bedrifter en stor andel av økonomien i
-de fleste vestlige land. Graden av operasjonell
-involvering varierer betydelig mellom de ulike eieraktørene.
-Figur 14.2 illustrerer egenkapitalmarkedet i
-Norge. Eierskapsmangfoldet i Norge er vesentlig
-mer begrenset enn det man ser internasjonalt.
-Dette kan bl.a. skyldes det omfattende offentlige
-eierskapet, men også at skattesystemet i stor grad
-favoriserer privat investering i eiendom og et pensjonssystem som i større grad er basert på offentlige løpende skattefinansierte ordninger, enn på
-fondsbaserte ordninger, slik de har i andre land.
-Eierskap har betydning for hvordan selskaper
-styres og drives. Eiere kan involvere seg i selskaper på ulike måter og i ulik grad, avhengig av
-eierskapsmodell. Et mer begrenset eierskapsmangfold kan påvirke næringslivets evne til innovasjon og omstilling over tid. Kompetente eiere,
-som evner å forstå markeder og et selskaps situasjon og muligheter, er av betydning for å kunne
-realisere selskapets verdiskapingspotensial, jf.
-Meld. St. 27 (2013–2014).
-
-14.2.2 Kapitalallokering
-Høy produktivitet krever effektiv utnyttelse av
-innsatsfaktorene i samfunnet; arbeid og kapital. I
-et velfungerende kapitalmarked vil prisene gi verdifull informasjon om selskapenes forventede
-framtidsutsikter, fordi prisene avspeiler markedsaktørenes forventninger til selskapets framtidige resultater. Hvis all tilgjengelig informasjon er
-reflektert i prisene, sies markedet å være effisient.
-Effisiente priser bidrar til at kapitalen kanaliseres
-til de prosjekter som har den beste avkastnings-
-
-og risikoprofilen (NOU 1999: 3). Dersom statlige
-selskaper står overfor lavere priser på kapital enn
-avkastnings- og risikoprofilen skulle tilsi, vil det
-innebære en konkurransefordel og en risiko for at
-disse selskapenes investeringer gjennomføres på
-bekostning av bedre prosjekter.
-Kapitalverdimodellen (CAPM) er en matematisk modell som brukes for å vurdere en kapitalplassering ved å se på sammenhengen mellom
-risiko og forventet avkastning, og angi et passende avkastningskrav.
-Bruk av kapitalverdimodellen for å vurdere
-kapitalplasseringer i statlige selskaper forutsetter
-at det er mulig å fastsette en pris på egenkapitalen
-som reflekterer den risikoen staten tar. For selskaper som opererer i et velfungerende marked
-med privateide konkurrenter, slik som de børsnoterte, er dette som regel ikke et problem, fordi
-markedsprisen på egenkapital kan observeres.
-For de sektorpolitiske selskapene er det derimot
-krevende å fastsette prisen på egenkapitalen, fordi
-den underliggende risikoen kan være vanskelig å
-observere. For disse selskapene er staten også
-opptatt av annen avkastning. Dette gjør det vanskelig å fastsette et avkastningsmål for egenkapitalen som balanserer forventet økonomisk avkastning med den risikoen staten som eier er villig til
-å ta. Konsekvensen er at det ikke blir noen tydelig
-kostnad på egenkapitalen. Dette er spesielt vanskelig for de selskapene som har flere mål, og
-aller mest for selskaper som har sektorpolitiske
-mål og samtidig kommersiell virksomhet.
-I børsnoterte selskaper er aksjonærenes
-avkastning summen av direkteavkastning
-(utbytte) og verdistigning på selskapet (aksjekursen). For statlig heleide selskaper er sistnevnte
-ikke en enkel observerbar størrelse. Det er heller
-ikke en meningsfull størrelse for en del av de sektorpolitiske selskapene. Dette kompliserer vurdering av oppnådd avkastning i forhold til et fastsatt
-mål. Eierdepartementene har etablert avkastningsmål for flere av de statlig heleide selskapene,
-men det er vanskelig å si om dette i realiteten
-bidrar til effektivitet. Det er en risiko for at det settes romslige krav, ettersom selskapene selv i stor
-grad må bidra med informasjon til å fastsette kravene og til å vurdere avkastning. En relatert problemstilling er formulering av utbyttepolitikk. For
-mange av selskapene er det fastsatt utbyttemål
-som er formulert som en andel av årsresultat,
-uten at det etableres noen sammenheng mellom
-utbytte og kapitalkostnad.
-Også for gjeldsfinansiering er det utfordringer
-knyttet til statlig eierskap. Statens økonomiske
-ansvar i aksjeselskaper, statsforetak og særlovsel-
-
-[Side 263]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-skaper begrenser seg til innskutt egenkapital, tilsvarende som for andre eiere. Til tross for dette er
-det flere indikasjoner i kapitalmarkedene på at
-aktørene vurderer sannsynligheten for konkurs
-som lavere når staten er eier. Det statlige eierskapet oppfattes da som en implisitt garanti. Det har
-heller ikke vært noen tilfeller av konkurs i statlig
-eide selskaper siden Kongsberg-konkursen i
-1987.
-En eventuell oppfatning om at selskaper hvor
-staten er (med)eier kan forvente mer støtte fra sin
-eier enn andre selskaper, er uheldig fordi det
-påvirker den oppfattede risikoen knyttet til selskapet. Det er fare for at långivere ikke gjør tilstrekkelig grundige vurderinger av disse selskapene,
-og selskapene kan få en lavere lånekostnad enn
-den underliggende risikoen tilsier.
-Manglende eller feilaktig prising av egenkapitalen i kombinasjon med en lavere lånekostnad på
-grunn av en oppfattet statsgaranti, kan gjøre at
-selskapenes totale finansieringskostnad blir
-lavere enn for et tilsvarende privat selskap. Ettersom finansieringskostnaden er viktig for selskapers lønnsomhetsvurdering av investeringer, vil
-den påvirke hvilke investeringer som gjennomføres. En lavere finansieringskostnad for statlig eide
-selskaper vil kunne føre til at prosjekter som ikke
-ville blitt vurdert som lønnsomme med de finansieringskostnader et privat selskap ville stå overfor,
-likevel gjennomføres. Statlige selskaper vil således kunne ekspandere sin virksomhet uten at
-dette er lønnsomt for samfunnet som helhet.
-Feil prising av kapital er spesielt problematisk
-der statlige eide selskaper er i konkurranse med
-private selskaper. I slike tilfeller vil de statlige selskapene ha en konkurransefordel overfor private
-aktører, og konkurransen i markedet svekkes.
-Slike fordeler kan gi seg utslag både i produktmarkedet, ved at bedriftenes adferd endres, samt i
-kapitalmarkedet, ved at private selskaper kan oppleve en vanskeligere kredittilgang. Konkurransefordeler i produktmarkedet beskrives nærmere i
-kapittel 10. OECD (2012a) har anbefalt at en bør
-søke å unngå finansieringsfordeler som følge av
-det statlige eierskapet. OECD viser bl.a. til Australia, hvor det er innført en skatt på statlige selskapers opplåning som skal søke å utligne den fordelen disse selskapene oppnår.
-Oppfatning om statsgaranti kan ses i sammenheng med spørsmål om ulovlig statsstøtte. For å
-avgjøre om statlige midler som tilføres et foretak
-innebærer ulovlig statsstøtte, anvendes det
-såkalte markedsinvestorprinsippet. Dersom det
-offentlige tilfører kapital på andre vilkår enn hva
-en sammenlignbar privat investor antas å ville ha
-
-263
-
-Kapittel 14
-
-stilt, foreligger i utgangspunktet offentlig støtte.
-Prinsippet innebærer at staten må kreve normal
-markedsmessig avkastning på kapital som er innskutt i et foretak som opererer i konkurranse med
-andre. Det er imidlertid i mange tilfeller vanskelig
-å vurdere hvordan en privat eier ville opptrådt i et
-gitt tilfelle.
-Det er få tilfeller hvor det statlige eierskapet er
-blitt formelt vurdert av EFTA Surveillance Authority (ESA). ESA fattet i 2009 vedtak om at elementer i åpningsbalansen til Mesta ved utskillelsen fra
-Statens Vegvesen i 2003 innebar ulovlig statsstøtte. Mesta måtte som følge vedtaket tilbakebetale 129 mill. kroner inklusiv renter til staten
-(Prop. 125 S (2009–2010)). En annen sak hvor det
-er stilt spørsmål ved om staten opptrådte slik en
-privat eier ville gjort, var ved salget av Secora i
-2012. Begrunnelsen for salget var at staten som
-eier hadde begrensede muligheter til å tilføre selskapet den industrielle kompetansen det hadde
-behov for (Prop. 83 S (2010–2011)). Staten solgte
-selskapet for 1 krone, samtidig som det ble gitt et
-statlig lån til selskapet på 50 mill. kroner begrunnet med en vanskelig økonomisk situasjon (Innst.
-118 S (2012–2013)). Staten måtte i 2014 ta et tap
-på 20 mill. kroner på lånet (Prop. 93 S (2013–
-2014)). Til tross for at det ble stilt spørsmål ved
-mulig statsstøtte i næringskomiteens innstilling
-ved behandlingen av lånet, ble dette aldri formelt
-vurdert av ESA.
-SAS er et annet selskap hvor det har blitt stilt
-spørsmål om mulig statsstøtte. Eksempelet kan
-også illustrere problemer med politisk styring
-som er beskrevet i kapittel 14.2.1. SAS er et børsnotert selskap hvor den svenske, danske og norske stat til sammen eier 50 pst. Dereguleringen av
-det europeiske luftmarkedet og lavprisselskapenes sterke vekst etter årtusenskiftet endret konkurransen betraktelig, og selskapets økonomiske
-resultater ble sterkt svekket. I perioden fra 2008
-til 2012 gikk konsernet med store årlige underskudd. Dersom SAS skulle konkurrere på pris
-med lavkostselskapene ville selskapet måtte kutte
-i lønns- og pensjonsvilkår som var kommet på
-plass i en tid hvor markedet var regulert og selskapet var i en monopolsituasjon. I 2009 lanserte
-SAS et program for kostnadsreduksjoner. Disse
-måtte til dels framforhandles med 39 ulike fagforeninger. Samtidig gjennomførte selskapet i 2009 og
-i 2010 kapitalutvidelser som til sammen summerte
-seg til 11 mrd. svenske kroner, hvorav de tre eierstatene stilte opp med sine forholdsmessige andeler. De finansielle problemene var imidlertid ikke
-løst, og i 2012 lanserte selskapet en ny plan for
-innsparinger gjennom endrete lønns- og pensjons-
-
-[Side 264]
-
-264
-
-NOU 2015: 1
-
-Kapittel 14
-
-Produktivitet – grunnlag for vekst og velferd
-
-vilkår. I pressen ble dette referert til som et være
-eller ikke være for SAS. Også for planen som ble
-lansert i 2012 var det en forutsetning at eierne,
-denne gangen kun de statlige og den største private aksjonæren, bidro med finansiering. Eierne
-inngikk i en kredittfasilitet sammen med selskapets bankforbindelser.
-Professor Frode Steen ved Norges Handelshøyskole er en av mange som har påpekt at det
-statlige eierskapet ser ut til å ha vært en ulempe
-for selskapets restruktureringsprosess. I 2010
-uttalte han følgende til Aftenposten om kapitaltilførselen:
-«Jeg kan ikke se at SAS vil klare å restrukturere
-seg nok. Det er for liten vilje blant de ansatte til
-å gjøre noe med kostnadsnivået. Hvis ikke SAS
-får orden på det så er de ikke levedyktige. SAS
-har en utfordrende struktur i selskapet med fagforeningsdrevne kostnader som er svært høye.»
-Eiernes vilje til stadig å skyte inn ny kapital ble
-forstått som et ønske om å beskytte arbeidsplasser, noe som ga fagforeningene svake insentiver
-til samarbeid seg imellom og med ledelsen.
-«De bør spørre seg hvilke arbeidsplasser det er
-riktig å holde i live? Hvis de går inn og vurderer
-driften til SAS og ser at de bare driver dyrere enn
-konkurrentene, er det da riktig å subsidiere
-dem?»
-sa Steen i samme intervju (Aftenposten 2011).
-Finansieringen i 2012 ble gjenstand for en formell
-vurdering av EU-Kommisjonen og ESA. Det ble
-konkludert med at statenes bidrag ikke innebar
-ulovlig støtte (EFTA Surveillance Authority 2014).
-Historien om SAS illustrer imidlertid at stater kan
-ha andre hensyn enn private eiere og at det er vanskelig å vurdere hvilke hensyn som eventuelt
-vektlegges utover de rent forretningsmessige.
-
-14.2.3
-
-Konkurransen i markeder der statlige
-selskaper opererer
-Konkurranse fremmer produktivitet. Mekanismene bak dette forklares i kapittel 6. I den grad
-statlig eierskap svekker eller ødelegger konkurransen i et marked, vil det føre til redusert produktivitet. Betydningen av det offentlige eierskapet for konkurranse belyses også i kapittel 10.
-Som beskrevet ovenfor, vil statlige selskaper
-kunne bli stilt overfor lavere finansieringskostnader enn private selskaper. Dette kan være en konkurransefordel overfor private aktører. En slik
-
-konkurransefordel vil kunne innebære at statlige
-selskaper opprettholder eller oppnår en dominerende stilling. Fordelen kan også redusere andre
-aktørers investeringsvilje i markeder der statlige
-selskaper konkurrerer som følge av en lavere
-sannsynlighet for å lykkes. Lavere kapitalkostnad
-kan også spille en rolle i tilfeller der statlige selskaper ønsker å kjøpe annen virksomhet i konkurranse med private budgivere.
-Tilsvarende vil kryssfinansiering i selskaper
-med både kommersiell og annen virksomhet
-kunne bidra til at den kommersielle virksomheten
-ikke drives på markedsmessige vilkår. For eksempel vil selskaper som forvalter naturressurser
-eller har ekstraordinært lønnsom monopolomsetning kunne subsidiere mindre lønnsom virksomhet som er i konkurranse med andre aktører.
-Dette kan også redusere andre aktørers investeringsvilje i markeder der disse selskapene konkurrerer.
-I markeder som er sterkt regulert av staten, vil
-også statlig eierskap kunne forstyrre konkurransen. Ved utøvelse av myndighets- og tilsynsfunksjoner skal staten ikke ta hensyn til egne eierinteresser. Potensielle konkurrenter som vurderer å
-investere, trenger trygghet for at statsselskapene
-ikke vil bli favorisert. Denne problematikken er
-særlig relevant i bransjer med stort innslag av
-statlig regulering og hvor det gjøres store langsiktige investeringer. Eksempler på dette er infrastruktur og kraftproduksjon. Uklar rolledeling
-mellom regulator, tilsynsmyndighet og eier vil
-kunne påvirke konkurranseforhold og gi de aktuelle selskapene uklare insentiver og mål. Begge
-deler vil kunne virke produktivitetshemmende.
-Statlig heleide selskaper med uklare mål eller
-andre mål enn kommersielle kan skape uforutsigbarhet i markedet de opererer i som gjør det lite
-attraktivt for private aktører å etablere seg. Dette
-kan svekke konkurransen og derigjennom produktiviteten.
-
-14.3 Kommisjonens vurdering av
-eierskapet i utvalgte sektorer
-Kommisjonen har konsentrert sine vurderinger
-om de tre sektorene bank og finans, kraftproduksjon og -distribusjon, og samferdsel. Dette er sektorer der det offentlige eierskapet er stort, og der
-det samtidig finnes en stor grad av offentlig regulering og annen offentlig involvering. Viktig infrastruktur for samfunnet forvaltes også av selskaper
-i disse sektorene. Derfor er dette sektorer hvor
-risikoen for problemer knyttet til eierskapet er
-
-[Side 265]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-ekstra stor. Nedenfor pekes det på områder der
-kommisjonen mener det kan være produktivitetsproblemer innenfor disse sektorene.
-
-14.3.1
-
-Bank- og finanssektoren
-
-Det direkte statlige eierskapet i bank- og finanssektoren omfatter en eierandel på 34 pst. i DNB
-og 100 pst. i Kommunalbanken. I tillegg forvalter
-de helstatlige selskapene Eksportkreditt Norge
-og Innovasjon Norge statlige låneordninger. Det
-statlige engasjementet i sektoren omfatter dessuten statsbankene Husbanken og Lånekassen,
-samt boliglånsordningen under Statens pensjonskasse (SPK).
-Statlige utlån gjennom Innovasjon Norge,
-Eksportkreditt Norge, Husbanken, Lånekassen
-og SPK utgjorde til sammen 412 mrd. kroner ved
-utgangen av 2013 (Meld. St. 3 (2013–2014)). Kommunalbanken hadde utestående 241 mrd. kroner i
-utlån (Kommunalbanken 2014) og DNBs utlånsmasse var 1 341 mrd. kroner (DNB 2014). Til
-sammenligning var publikums samlede innenlandske bruttogjeld (K2) på samme tidspunkt
-4 369 mrd. kroner. Det statlige direkte og indirekte engasjementet utgjør dermed en betydelig
-andel av den samlede gjelden i husholdningene, i
-kommunene og hos bedriftene.
-Kommunalbanken har høyeste mulige kredittrating fra både Moody’s og Standard&Poors, og
-begge vektlegger det statlige eierskapet og tilknytningen til offentlig sektor for øvrig (Moody’s
-2013 og Standard & Poor’s 2014). Sistnevnte
-uttrykker følgende i sin ratingrapport:
-«...there is an «extremely high» likelihood that
-Kommunalbanken’s owner, the Kingdom of Norway (AAA/Stable/A-1+) would provide timely
-and sufficient extraordinary support to Kommunalbanken in the event of financial distress.»
-Begge byråene framhever også at Kommunal- og
-moderniseringsdepartementet, som forvalter statens eierinteresse i selskapet, i gjentatte brev har
-uttrykt støtte til selskapet og at staten vil sørge for
-at Kommunalbanken vil møte sine forpliktelser til
-enhver tid.
-Også for DNB innebærer det statlige eierskapet en bedre kredittrating. Moody’s skriver følgende i sin siste rapport (Moody’s 2014):
-«The rating uplift reflects our assessments of a
-very high probability of systemic (government)
-support for the bank in the event of need, in light
-
-265
-
-Kapittel 14
-
-of the Norwegian government’s 34 % ownership
-of DNB.»
-God kredittrating gjenspeiles normalt i bedre innlånsbetingelser. Dette er spesielt viktig i banksektoren, hvor marginen mellom innlån og utlån langt
-på vei bestemmer resultatet. Bedre innlånsbetingelser innebærer at en bank kan operere med
-lavere utlånsbetingelser for en gitt risiko og dermed ta større markedsandeler. For Kommunalbanken er det liten tvil om at dette har resultert i
-en dominerende markedsposisjon i markedet for
-lån til kommunesektoren. Gode innlånsbetingelser kan også føre til at bankene øker sin opplåning (gearing) og dermed tar større risiko enn
-hva som er ønskelig.
-IMF (2014) har påpekt at statens eierskap i
-DNB kan medføre problemer i form av moralsk
-risiko («moral hazard») eller en forventning om
-statlig støtte ved finansielle problemer. Ifølge IMF
-er kredittvurderingen av DNB et eksempel på en
-utilsiktet effekt av statlig eierskap, ved at långivere vurderer risikoen som lavere som følge av
-det statlige eierskapet. IMF trekker også fram
-Kommunalbanken, men påpeker at konsekvensene er mindre ettersom markedet er begrenset
-til kommuner og kommunale foretak. I sine anbefalinger trekker IMF fram banksektoren som en
-sektor hvor privatisering kan være en måte å
-oppnå like gjeldsvilkår og sikre like konkurransevilkår på.
-Det store statlige engasjementet reduserer
-størrelsen på det øvrige norske markedet. Statsbankenes (Husbanken, Lånekassen og SPK) vilkår er typisk så gunstige at det er vanskelig for
-private banker å konkurrere med dem. Med det
-store statlige engasjementet i utlånsmarkedet blir
-andelen av markedet som er åpent for privat konkurranse tilsvarende redusert. Statens eierskap i
-Kommunalbanken og DNB gir også disse institusjonene en konkurransefordel. Det er videre en
-fare for at potensielle utenlandske konkurrenter
-overvurderer betydningen av det statlige eierskapet, og at dette derfor fungerer som en inngangsbarriere. I den grad det statlige eierskapet svekker incentivene til nyetableringer vil det gi redusert konkurranse i finansmarkedet, noe som kan
-være negativt for produktiviteten.
-Det kan argumenteres for at nasjonal forankring av den største finansinstitusjonen bidrar
-positivt for norsk økonomi. Nasjonal tilhørighet
-gir norske myndigheter større anledning til å
-regulere og føre tilsyn med bransjen. Under
-finanskrisen i 2008–09 kunne det observeres at
-de utenlandske bankene som opererte i Norge
-
-[Side 266]
-
-266
-
-Kapittel 14
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-reduserte sitt engasjement samtidig som de norske økte sitt. Dette kan nok delvis forklares med
-nasjonal tilhørighet. Samtidig var dette en internasjonal krise som påvirket de norske bankene mindre enn banker i mange andre land, dels fordi
-norsk økonomi ellers gikk bra og dels fordi norske banker hadde strengere kapitalkrav og tilsyn
-enn det som var vanlig internasjonalt. Det var derfor naturlig å forvente at de norske bankene
-kunne øke sin markedsposisjon.
-At enkelte banker er så store at de oppfattes
-som systemviktige reiser problemer både i form
-av «moral hazard» og for konkurransen i bankmarkedet. Temaet har derfor spilt en viktig rolle i
-diskusjonen om nye internasjonale bankregler.
-De nye reglene, med ekstra kapitalkrav for systemviktige banker, reduserer de fordeler som ligger i å ha forventninger om statlig støtte ved finansielle problemer. Det skyldes dels at sannsynligheten for behov for slik støtte blir redusert som
-følge av de ekstra kapitalkravene og dels at kostnadene ved å holde tilstrekkelig kapital øker noe.
-I Norge vil DNB, Nordea og Kommunalbanken
-måtte holde 1 prosentenhet ekstra kjernekapital
-fra 1. juli 2015 og 2 prosentenhet fra 1. juli 2016.
-I vurderingen av det statlige eierengasjementet i DNB må man være oppmerksom på at det
-ikke finnes private norske eierinteresser i DNB av
-betydning utenom de om lag 10 pst. som Sparebankstiftelsen innehar. Et salg av hele den statlige
-eierandelen kan i praksis bety salg av banken til
-utlandet, hvorpå man også gir fra seg muligheten
-til særnorske reguleringer. En må også regne
-med politiske motforestillinger mot utenlandsk
-eierskap. Det er uansett viktig at Konkurransetilsynet og andre myndigheter følger nøye med på at
-DNB ikke benytter sine fordeler i finansieringsmarkedet på en måte som presser marginene nedover og svekker grunnlaget for konkurrerende
-bankvirksomhet. For Kommunalbanken bør det
-statlige eierskapet vurderes nærmere. Her kan
-også kapasiteten til videre vekst begrenses. Praksisen med å uttrykke statens støtte til Kommunalbanken i form av brev som gjøres tilgjengelig for
-kredittvurderingsbyråene, bør i alle tilfeller opphøre.
-For å fremme effektiv konkurranse bør statlige låneordninger begrenses til der hvor det kan
-påvises markedssvikt. Hevingen av normrenten
-som har funnet sted har resultert i økte utlånsrenter for boliglånsordningen i SPK. Ytterligere tiltak
-for å begrense subsidieelementet og omfanget av
-slike ordninger bør vurderes.
-
-14.3.2 Kraftsektoren
-Vannkraften er en verdifull ressurs som har gitt
-grunnlag for rimelig energiforsyning og industriutvikling i Norge. Sikker kraftforsyning er en viktig del av samfunnets infrastruktur. I utgangspunktet var kraftsektoren preget av regionale
-infrastrukturselskaper, og kraftprisen skulle
-dekke nødvendige kostnader ved utbygging og
-drift. Det var derfor naturlig at offentlige selskaper fikk en viktig rolle i kraftforsyningen sammen
-med kraftkrevende industri, som bygget egne
-kraftverk. Over tid er det utviklet et godt integrert
-kraftsystem i Norge og Norden der kraftprisen
-fastsettes i markedet.
-Antall kraftselskap i Norge ble halvert i perioden 1960–1990. Etableringen av større kraftkonsern som BKK, Agder Energi, Lyse Energi, Eidsiva Energi, Hafslund og Skagerak Energi på 1990tallet var et resultat av frivillige strukturelle prosesser for å etablere robuste, offentlig eide enheter i nærmere bestemte regioner. Utviklingen
-med oppkjøp og omstruktureringer har imidlertid
-bremset opp etter 2002–2003. Industrikonsesjonslovens bestemmelser om offentlig eierskap (konsolideringsmodellen) har lagt sterke restriksjoner
-på mulighetene for å selge kraftproduksjon til
-andre enn offentlige eiere. Ifølge Reiten-utvalget
-(Reiten, Sørgård og Bjella 2014) påvirker dette
-indirekte også mulighetene til å omstrukturere i
-nettet så lenge kraftproduksjon og nett er integrert i samme selskaper. I dag er det om lag 180
-selskaper med kraftproduksjon og 150 selskaper
-med nettvirksomhet, herav om lag 110 integrerte
-selskaper. Det er om lag 250 selskaper som driver
-kraftomsetning enten ved salg av egen produksjon, eller med kraft kjøpt for videresalg.
-Investering og drift av nettselskaper er preget
-av stordriftsfordeler og naturlige monopol. Nettselskaper har monopol på nettvirksomhet i sitt
-område. Norges vassdrags- og energidirektorat
-(NVE) fastsetter årlig inntektsrammer for det
-enkelte nettselskap, som dekker kostnader og en
-rimelig avkastning. Det er i dag et stort antall
-nettselskaper, der mange dekker et relativt lite
-område. Stordriftsfordeler tilsier økt samarbeid
-eller fusjoner mellom små aktører, for å øke effektiviteten både i investerings- og driftsfasen.
-I vannkraftproduksjon er det lave løpende
-driftskostnader. Etter at kraftverkene er bygget ut,
-vil driften dermed generere en betydelig løpende
-kontantstrøm. Kraftverkskommuner får inntekter
-gjennom eiendomsskatt, konsesjonskraft og
-naturressursskatt. Staten får deler av inntektene
-gjennom skattesystemet og konsesjonsavgifter.
+Statens lederlønnssystem ble etablert i 1991 med sikte på å gi ledere tydeligere insentiver gjennom å koble statlige lederes lønn tettere opp mot resultater. Omtrent 300 av topplederne er tilknyttet systemet, bl.a. departementsråder og ekspedisjonssjefer i departementene, og toppledere i større etater og institusjoner, samt fylkesmenn og politimestere. Mange kommuner og fylkeskommuner har tatt i bruk egne lederavtaler som redskap for å styre og utvikle kommunen eller fylkeskommunen. I noen grad brukes også lederavtaler i forbindelse med lønnsfastsettelse for lederne.

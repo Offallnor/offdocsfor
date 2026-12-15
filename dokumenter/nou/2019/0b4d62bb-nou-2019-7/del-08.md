@@ -1,1463 +1,567 @@
-# NOU 2019: 7, del 8 av 24 (side 107–120)
+# NOU 2019: 7, del 8 av 23
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2019/0b4d62bb-nou-2019-7.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2019-7/id2637967/
 - Original-PDF: https://www.regjeringen.no/contentassets/b9ac9f756f21467f8a3230e9a8cdafa4/no/pdfs/nou201920190007000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 19 tabeller, 99 figurer, 240 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 107]
+## Inntektssikringsordninger i andre land
+
+Denne delen gir en oversikt over inntektssikringsordningene i Sverige, Danmark og Nederland, og sammenligner med ordningene i Norge.[^4] Sverige og Danmark er valgt fordi det er nære naboland, og fordi inntektssikringsordningene har mange likhetstrekk med ordningene i Norge. Samtidig er det vesentlige forskjeller som kan ha innvirkning på bruken av ordningene. Nederland er valgt fordi landet har gjennomført flere store regelverksendringer som har bidratt til å redusere både sykefraværet og andelen på uføretrygd, se avsnitt 5.7.3.
+
+Det er både likheter og forskjeller i utformingen av inntektssikringsordningene i de ulike landene. I Norge og Sverige er det i hovedsak staten som har finansieringsansvaret for de helserelaterte ytelsene. I Danmark har kommunen størsteparten av finansieringsansvaret[^5], mens i Nederland har arbeidsgiver et betydelig finansieringsansvar for de helserelaterte ytelsene.
+
+Med kombinasjon av høy universell minstesikring og høy standardsikring for personer med opptjening, er de helserelaterte ytelsene i Norge mer sjenerøse enn i de andre landene i oversikten. Norge er det eneste landet der den generelle sykepengeordningen gir full lønnskompensasjon i hele perioden. De fleste arbeidstakere i de andre landene får imidlertid høyere sykepenger enn det som følger av de generelle ordningene gjennom tariffavtaler. Slike tariffavtaler øker som regel arbeidsgivers finansieringsansvar i sykepengeperioden. I Sverige og Danmark er de generelle kompensasjonsgradene for de fleste ytelsene betydelig lavere enn i Norge for personer med høy inntekt. Det skyldes lave tak på inntekt som inngår i beregningsgrunnlaget i Sverige og Danmark, samt flate satser i flere ytelser i Danmark. For personer med liten eller ingen tidligere inntekt er ytelsene til arbeidsledige og varig uføre imidlertid mer sjenerøse i Danmark enn i Norge.
+
+Stønader til arbeidsledige
+
+Tabell 5.2 gir en overordnet oversikt over dagpenger til arbeidsledige. I motsetning til i Norge og Nederland er dagpengeretten i Sverige og Danmark knyttet til at man har forsikret seg mot arbeidsledighet gjennom arbeidsledighetskasser (a-kasser). I Sverige finnes det også en grunnforsikring for arbeidsledige som ikke har vært medlem av en a-kasse i minst ett år.
+
+Hovedtrekk ved ytelser til arbeidsledige i Norge, Sverige, Danmark og Nederland
+
+05J1xx2
+
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Norge</th>
+<th>Sverige</th>
+<th>Danmark</th>
+<th>Nederland</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Type stønader</td>
+<td>Dagpenger</td>
+<td><p>Grunnforsikring</p>
+<p>Inntektsforsikring</p>
+<p>Aktivitetsstøtte</p></td>
+<td>Dagpenger</td>
+<td>Dagpenger</td>
+</tr>
+<tr class="even">
+<td>Vilkår</td>
+<td><p>Minst 50 pst. redusert arbeidstid.</p>
+<p>Arbeidsinntekt 1,5 G i sist avsluttede kalenderår eller 3 G i løpet av tre siste avsluttede kalenderår.</p></td>
+<td><p><em>Grunnforsikring</em></p>
+<p>Må ha jobbet minst 80 timer per måned de siste 6 månedene.</p>
+<p><em>Inntektsforsikring</em></p>
+<p>Må ha jobbet minst 80 timer per måned de siste 6 månedene. Må ha vært sammenhengende medlem i en a-kasse i minst 12 måneder.</p>
+<p><em>Aktivitetsstøtte</em> Delta på arbeidsmarkedstiltak.</p></td>
+<td><p>Betalende medlem i en a-kasse i minst ett år og minst 1 924 timers arbeid eller arbeidsinntekt på minst 228 348 DKK i løpet av siste tre år (fulltidsforsikrede).</p>
+<p>Nyutdannede kan også ha rett på dagpenger.</p></td>
+<td><p>Sysselsatt 26 av siste 36 uker før ledigheten inntreffer.</p>
+<p>Tap av arbeidstid er ufrivillig.</p>
+<p>Tapt arbeidstid er minst 5 timer i uken.</p></td>
+</tr>
+<tr class="odd">
+<td>Erstatningsnivå</td>
+<td><p>62,4 pst. av beregningsgrunnlaget.</p>
+<p>Maksimalt beregningsgrunnlag er 6 G (581 298 NOK).</p></td>
+<td><p><em>Grunnforsikring</em></p>
+<p>Maksimalt 365 SEK per dag avhengig av tidligere arbeidstid.</p>
+<p><em>Inntektsforsikring</em></p>
+<p>80 pst. av tidligere inntekt for 200 dager inntil 910 SEK per dag. Deretter</p>
+<p>70 pst. i maks 100 dager. Inntil 760 SEK per dag.</p>
+<p><em>Aktivitetsstøtte</em></p>
+<p>Tiltaksdeltakere som oppfyller vilkårene til å få dagpenger fra a-kassene mottar aktivitetsstøtte på nivå med støtten fra a-kassene. For deltakere under 25 år er støtten noe lavere etter 100 dagers arbeidsledighet.</p>
+<p>Kompensasjonsgraden reduseres til 65 pst. av tidligere inntekt når erstatningsdagene fra a-kassa er brukt opp.</p></td>
+<td>90 pst. av tidligere lønn. Maksimal utbetaling er 223 596 DKK per år.</td>
+<td><p>75 pst. av tidligere inntekt de første to månedene, deretter 70 pst. av tidligere inntekt.</p>
+<p>Maksimalt beregningsgrunnlag er 211 euro per dag, eller om lag 530 000 NOK årlig.</p></td>
+</tr>
+<tr class="even">
+<td>Maksimal varighet</td>
+<td><p>To år.</p>
+<p>Ett år hvis inntekten (jf. inngangskravet) er under 2 G.</p></td>
+<td><p><em>Grunnforsikring/ inntektsforsikring</em></p>
+<p>300 erstatningsdager.</p>
+<p>450 erstatningsdager for forsørgere med barn under 18 år.</p>
+<p><em>Aktivitetsstøtte</em></p>
+<p>Ledige som oppfylte vilkårene for støtte fra a-kassene kan motta aktivitetsstøtte så lenge de deltar på tiltak, men kompensasjonsgraden reduseres etter 300/450 erstatningsdager.</p></td>
+<td><p>To år.</p>
+<p>Arbeid under dagpengeperioden gir rett til forlenget dagpengeperiode.</p></td>
+<td>Mellom 3 og 36 mnd. avhengig av tidligere arbeidshistorikk. Dagpengeperioden forlenges med en måned for hvert år den arbeidsledige har vært sysselsatt.</td>
+</tr>
+<tr class="odd">
+<td>Aktivitetskrav</td>
+<td>Aktiv arbeidssøking og deltakelse i arbeidsmarkedstiltak ved tilbud. Brudd sanksjoneres.</td>
+<td>Aktiv arbeidssøking og deltakelse i arbeidsmarkedstiltak ved tilbud. Brudd sanksjoneres. Gjennom jobbgarantien må unge delta på arbeidsmarkedstiltak innen 3 mnd. som arbeidssøker på heltid.</td>
+<td>Aktiv arbeidssøking. Obligatorisk aktivering fra 6 mnd. ledighet. For arbeidsledige under 30 år er aktiveringskravet etter 3 mnd. Brudd sanksjoneres.</td>
+<td>Aktiv arbeidssøking. Brudd sanksjoneres. Etter 6 mnd. må den ledige akseptere hvilken som helst jobb uavhengig av arbeidsoppgaver og lønn.</td>
+</tr>
+</tbody>
+</table>
+
+Tabellen gir en oversikt over opptjente ytelser til arbeidsledige. Krav om opptjening innebærer at behovsprøvd økonomisk sosialhjelp eller ytelser til arbeidsledige uten opptjening på arbeidsmarkedstiltak ikke er inkludert. Eventuelle supplerende utbetalinger gjennom private forsikringsordninger er ikke inkludert i tabellen. Deltakere i jobb- og utviklingsgarantien i Sverige som hadde rett til dagpenger fra a-kassene kan motta aktivitetsstøtte på ubegrenset tid. Andre langtidsledige kan miste rett til støtten etter 450 dager.
+
+Et særtrekk ved Sverige er at mange arbeidsledige mottar aktivitetsstøtte som innvilges på bakgrunn av deltakelse på arbeidsmarkedstiltak. Selv om varigheten på dagpenger er kortere i Sverige enn i de andre landene, har arbeidsledige som har brukt opp dagpengerettighetene rett på aktivitetsstøtte med lavere kompensasjonsgrad gjennom jobb- og utviklingsgarantien. Aktivitetsstøtte kan mottas så lenge den ledige deltar på tiltak.
+
+Figur 5.5 gir oversikt over kompensasjonsgraden for arbeidsledige i Norge, Sverige, Danmark og Nederland etter tidligere inntekt. I disse landene er kompensasjonsgraden i dagpengeordningen høyere enn i Norge, slik at kompensasjonsgraden for arbeidsledige med lav tidligere inntekt blir høyere enn i Norge. Derimot er maksimal inntekt som inngår i beregningsgrunnlaget betydelig lavere i Sverige og Danmark enn i Norge, slik at kompensasjonsgraden er betydelig høyere i Norge for arbeidsledige med høy tidligere inntekt. Mens den norske dagpengeordningen i større grad fungerer som en forsikring for tapt arbeidsinntekt, gir de danske og svenske ordningene i større grad en minstesikring for medlemmene i a-kassene.
 
-105
+\[:figur:figX-X.jpg\]
 
-NOU 2019: 7
-Arbeid og inntektssikring
+Kompensasjonsgrad før skatt i dagpengeordningen. Prosent av tidligere inntekt
 
-Kapittel 5
+Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Figuren viser kompensasjonsgrad for arbeidsledige med rett til dagpenger. Ytelsene er konvertert til norske kroner. I motsetning til figur 5.1 inkluderer ikke figuren eventuelle tilleggsstønader som barnetillegg eller bostøtte.
 
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-100
-
-80
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-0
-
-0
-2G
-
-3G
-
-4G
-
-5G
-
-6G
-
-7G
-
-8G
-
-193 766 kr
-
-290 649 kr
-
-387 532 kr
-
-484 415 kr
-
-581 298 kr
-
-678 181 kr
-
-775 064 kr
-
-Norge
-
-Sverige
-
-Danmark
-
-Nederland
-
-Figur 5.9 Kompensasjonsgrad før skatt for varig uføretrygd. Prosent av tidligere inntekt
-Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Figuren viser nivå før
-skatt for en enslig mottaker av varig uføretrygd. Figuren inkluderer ikke bostøtte eller ung ufør-tillegg. Ytelsene er konvertert til
-norske kroner.
-Kilder: Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
-
-blitt strammet inn flere ganger siden midten av
-1990-tallet, se avsnitt 5.7.1.
-I Danmark er vilkåret for å få innvilget varig
-uføretrygd (førtidspensjon) at man ikke vil kunne
-ha mulighet til å arbeide i verken ordinær stilling
-eller i en fleksjobb. For personer med restarbeidsevne kan dermed fleksjobb fungere som en varig
-uføreytelse. Danmark skiller seg videre ut fra de
-øvrige landene ved at det som hovedregel er kommunen som har ansvaret for å sette i gang prosessen som kan lede fram til innvilgelse av uføretrygd. Loven spesifiserer dermed ikke lenger en
-individuell rett til å få uføretrygd hvis visse vilkår
-er oppfylt, men overlater i stedet til kommunen å
-vurdere når bestrebelsene på rehabilitering og
-arbeidsmarkedsintegrasjon skal avsluttes (Pedersen m.fl. 2019).
-Figur 5.9 viser nivået på de varige uføreytelsene i Norge, Sverige, Danmark og Nederland
-sammenlignet med tidligere inntekt. Figur 5.10
-viser nivået på minsteytelsen i Norge, Sverige og
-Danmark som prosent sammenlignet med gjennomsnittslønnen i landet. For den svenske uføretrygden er erstatningsnivåene de samme som for
-aktivitetserstatning, dvs. betydelig lavere enn i
-Norge. Men som i Norge har mange arbeidstakere i Sverige og Danmark tariffavtaler eller forsikringer som gir en høyere kompensasjonsgrad
-enn figuren viser.
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-
-10
-
-10
-0
-
-0
-Uten bostøtte
-Norge (ordinær)
-Sverige
-
-Med bostøtte
-Norge (ung ufør)
-Danmark
-
-Figur 5.10 Nivå på minsteytelse i prosent av
-gjennomsnittslønn
-Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Figuren viser minsteytelsen før skatt for en enslig mottaker av varig uføretrygd som
-prosent av gjennomsnittlig fulltidslønn for alle lønnstakere i hhv.
-Norge, Sverige og Danmark. Figuren inkluderer maksimal bostøtte for uføre med boutgifter. Minsteytelsene for enslige uføre i
-Norge er for høye til å kvalifisere for bostøtte..
-Kilder: Arbeids- og velferdsdirektoratet, Försäkringskassan,
-borger.dk, Europakommisjonen og egne beregninger
-
-[Side 108]
-
-106
-
-NOU 2019: 7
-
-Kapittel 5
-
-Arbeid og inntektssikring
-
-I Danmark gis førtidspensjon med et fast
-beløp uavhengig av tidligere inntekt. Satsene er
-høyere enn satsen for ressursforløpsytelse. Sammenlignet med Norge er kompensasjonsgraden
-betydelig lavere for mottakere med tidligere høy
-inntekt. For personer med lav tidligere inntekt er
-imidlertid kompensasjonsgraden høyere i Danmark.
-I Nederland gis varig uføretrygd kun til personer som har minst 80 prosent nedsatt arbeidsevne, og ikke har mulighet til å forbedre arbeidsevnen. Kompensasjonsgraden for varig uføretrygd i Nederland er noe høyere enn i Norge, men
-det er ingen minsteytelse i den nederlandske uføretrygden, med unntak av i Wajong, uføreytelsen
-for personer som blir uføre i ung alder.
-
-Jobbskattefradrag
-Sverige, Danmark og Nederland har jobbskattefradrag, som Norge ikke har. Jobbskattefradrag er
-et fradrag i skatten eller i inntekten som inngår i
-skattegrunnlaget, som bare gis til sysselsatte.
-Hovedformålene med jobbskattefradrag er å forbedre insentivene til arbeid og øke inntekten til
-lavlønnsgrupper.
-I 2007 innførte Sverige jobbskatteavdraget
-(JSA) som et fradrag i skatt som betales på lønn
-og aktiv næringsvirksomhet. Ordningen ble gradvis utvidet fram til 2011. Skattefradraget er større
-for personer over 65 år, som følge av et ønske om
-å stimulere arbeidstilbudet til eldre arbeidstakere.
-JSA innebærer at gjennomsnittsskatten er lavere
-for alle som mottar fradraget, mens marginalskat-
-
-Tabell 5.6 Hovedtrekk ved jobbskattefradrag
-
-Type fradrag
-
-Innfasing
-
-Maksimal
-reduksjon i inntektsskatten
-Utfasing
-
-27 190 SEK1
-Fases ut med 3
-pst. for inntekter
-30 00 SEK for
-arbeidstakere som mellom 616 000 og
-1 500 000 SEK.
-har fylt 65 år.
-Fases ut med 3
-pst. for inntekter
-over 600 000 for
-arbeidstakere som
-har fylt 65 år.
-
-Sverige – «jobbskatteavdraget»
-
-Fradrag i skatten Størrelsen på skattefradraget
-avhenger av kommunal skattefor alle arbeidssats. Fases inn fram mot inntakere
-tekt på 367 640 SEK, men den
-Fradraget er
-større for arbeids- prosentvise skattereduksjonen
-takere som har fylt er størst for lavere inntektsnivåer.
-65 år.
-For personer over 65 år fases
-fradraget inn med 20 pst. fram
-til 100 000 SEK og med 5 pst.
-for inntekt mellom 100 000 og
-300 000 SEK.
-
-Danmark –
-«beskjeftigelsesfradrag» + fradrag
-for enslige forsørgere
-
-Fradrag i skattbar
-inntekt for alle
-arbeidstakere + et
-ekstra fradrag for
-arbeidende enslige forsørgere.
-
-11 100 DKK2
-Fases inn med en sats på 9,5
-Ingen utfasing
-pst. fram til 350 000 DKK.
-7 070 DKK for ensDet ekstra fradraget for enslige lige forsørgere.3
-forsørgere fases inn med en
-sats på 6 pst.
-
-Nederland –
-«arbeidskorting»
-
-Fradrag i inntekt
-for alle arbeidstakere.
-
-3 223 euro
-Fases inn med en sats på 1,7
-pst. for inntekter opp til 9 309
-euro og en sats på 28,3 pst. for
-inntekter mellom 9 309 og
-20 108 euro.
-
-Nederland – «forsørgerfradrag»
-
-2 778 euro
-Fradrag i skatten Skattefradrag på 1 043 euro
-dersom arbeidsinntekt er
-for to grupper i
-arbeid: 1) enslige minst 4 895 euro.
-forsørgere; 2) for- Fradraget fases deretter inn
-sørger nummer to med en sats på 6,2 pst. for inni husholdningen. tekter mellom 4 895 og 30 803
-euro.
-
-Regelverk fra 2018
-1
-Forutsetter gjennomsnittlig kommunalskatt.
-2
-Maksimalt fradrag er 33 300 DKK. Legger til grunn en gjennomsnittskatt på 33,33 pst.
-3 Maksimalt fradrag er 55 500 DKK. Legger til grunn en gjennomsnittskatt på 33,33 pst.
-Kilde: Laun (2019)
-
-Fases ut med 3,6
-pst. for inntekter
-over 32 444 euro.
-Ingen utfasing
-
-[Side 109]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-ten reduseres for inntekter under 367 640 SEK.
-Marginalskatten øker imidlertid med tre prosent
-for inntekter mellom 616 000 og 1 500 000 SEK,
-som er inntektsintervallet der fradraget i skatten
-fases ut.
-Danmark innførte en fradragsordning for
-lønnsinntekt i beregningen av kommunalskatten i
-2004 (Beskæftigelsesfradrag). I 2012 ble det besluttet å trappe opp inntektsfradraget til 10,65 prosent
-i perioden fram til 2022. Samtidig ble det innført et
-ekstra fradrag i lønnsinntekten for enslige forsørgere som vil utgjøre 6,25 prosent i 2019, begrunnet med at særlig enslige forsørgere blir rammet
-av høy avkortning av trygdeytelser. Den danske
-ordningen har ikke noen utfasing av fradraget ved
-høyere lønnsinntekter.
-I 2018 innførte den danske regjeringen et nytt
-Jobfradrag på lønnsinntekt som ikke er vist i tabellen. Fradraget utgjør 4,5 prosent av bruttolønnen
-mellom 187 500 og 243 000 DKK. Maksimalt vil
-Jobfradraget utgjøre 2 500 kroner årlig fra 2020,
-noe som gir en skattereduksjon på 650 kroner
-årlig i gjennomsnitt.
-I Nederland ble flere ulike typer jobbskattefradrag innført i forbindelse med en stor skattereform i 2001. Nederland har et jobbskattefradrag
-rettet mot alle arbeidstakere, samt et eget jobbskattefradrag rettet mot enslige forsørgere og forsørger nummer to i husholdningen. Begrunnelsen for et målrettet fradrag for enslige forsørgere
-og ektefeller er at disse gruppene ofte står overfor
-svært høye direkte og indirekte skattesatser. Verdien av skattefradragene i Nederland er høy, samtidig som det generelle jobbskattefradraget fases
-ut fra et langt lavere nivå enn i Sverige.
-Jobbskattefradrag er nærmere omtalt i eget
-digitalt vedlegg, se Laun (2019).
-
-5.6.1 Forskjeller og likheter på systemnivå
-Institutt for samfunnsforskning (ISF) har sammenlignet inntektssikringssystemene i de nordiske landene, Nederland, Tyskland og Storbritannia, se Pedersen m.fl. (2019).
-Studien finner at de norske helserelaterte
-ytelsene er mer sjenerøse enn ordningene i de
-andre landene ISF har undersøkt, med en kombinasjon av høy universell minstesikring og høy
-standardsikring for personer med opptjening.
-Norge er det eneste landet i undersøkelsen med
-en offentlig sykepengeordning som gir 100 prosent lønnskompensasjon i ett år. Arbeidsgivere i
-Norge og Finland har også mindre direkte finansieringsansvar for de ansattes sykepengerettigheter
-enn de andre landene i undersøkelsen.
-
-107
-
-Kapittel 5
-
-Pedersen m.fl. (2019) finner at den norske
-arbeidsledighetstrygden skiller seg i liten grad fra
-de andre landene i studien når det kommer til sjenerøsitet og andre vilkår. Unntaket er Storbritannia som har en lite sjenerøs arbeidsledighetstrygd. Den norske sosialhjelpen er heller ikke
-spesielt sjenerøs sammenlignet med de andre landene når man ser på de statlige veiledende satsene for stønad til livsopphold, og ordningen i
-Norge har et sterkere residualt og mindre rettighetsorientert preg enn ordningene i enkelte andre
-land. Et sentralt særtrekk ved det norske
-systemet er derfor at de helserelaterte ytelsene er
-klart høyere og mer tilgjengelige enn de ikke-helserelaterte ytelsene for befolkningen i yrkesaktiv
-alder (Pedersen m.fl. 2019).
-
-5.7
-
-Reformer og utvikling i andre land
-
-I Sverige og Nederland har det vært en betydelig
-nedgang i sykefraværet og i tilgangen til uføretrygd, mens Danmark har hatt et stabilt lavt nivå i
-bruken av helserelaterte ytelser, se kapittel 4. Landene har gjennomført betydelige reformer i inntektssikringsordningene de siste tiårene. Mens
-Sverige har gjennomført flere innstramminger i
-inntektssikringsordningene, har Nederland flyttet
-mye av ansvaret for helserelaterte ytelser over på
-arbeidsgivere. Danmark har de senere årene gjort
-flere endringer for å gjøre inntektssikringsordningene mer arbeidsrettede, og har blant annet gjort
-det vanskeligere å få innvilget varig uføretrygd.
-
-5.7.1 Sverige
-Figur 5.11 viser utviklingen i bruk av enkelte inntektssikringsordninger i Sverige. Uføreandelen
-steg fra slutten av 1990-tallet til en topp i 2003,
-men har deretter falt betydelig. Sykefraværet har
-variert over tid, med en nedgang i første del av
-1990-tallet, og deretter en økning fram til 2002–
-2003. Sykefraværet falt så fram til 2010, og det har
-deretter økt svakt igjen. Andelen mottakere av
-dagpenger fra a-kassene har falt de siste ti årene,
-noe som er blitt delvis motsvart av en økning i
-antall arbeidsledige som mottar aktivitetsstøtte
-(tiltakspenger).
-Sterke svingninger i sykefraværet
-Det svenske sykefraværet har svingt betydelig de
-siste tiårene, samtidig som det har blitt iverksatt
-mange og samtidige endringer i sykepengeord-
-
-[Side 110]
-
-108
-
-NOU 2019: 7
-
-Kapittel 5
-
-Arbeid og inntektssikring
-
-2016
-2018
-
-0
-2014
-
-0
-2012
-
-2
-
-2010
-
-2
-
-2008
-
-4
-
-2006
-
-4
-
-2004
-
-6
-
-2002
-
-6
-
-2000
-
-8
-
-1998
-
-8
-
-1996
-
-10
-
-1994
-
-10
-
-1992
-
-12
-
-1990
-
-12
-
-Sykefravær
-Uføretrygd
-Dagpenger fra a-kassene
-
-Figur 5.11 Mottakere av inntektssikringsytelser
-i Sverige i prosent av befolkningen
-Figuren viser antall uføretrygdede i prosent av befolkningen
-20–64 år, sykefravær i prosent av alle ansatte og mottakere av
-dagpenger i prosent av befolkningen 15–64 år.
-Kilder: Eurostat, Försäkringskassan og Inspektionen för arbetslöshetsförsäkringen (IAF)
-
-ningen. Dette gjør det krevende å identifisere
-kausale sammenhenger bak endringer i sykefraværet.
-Sykefraværet økte på 1980-tallet før det
-begynte å falle kraftig i første halvdel av 1990-tallet. Forskningen gir ikke noe entydig svar på årsakene til fallet. Henrekson og Persson (2004) finner at den kraftige økningen i arbeidsledigheten
-fra 1991 bidro til å redusere sykefraværet.
-Det ble gjennomført flere innstramminger, ved
-at kompensasjonsgraden på kort- og langvarig
-sykefravær ble redusert i 1991, 1992 og i 1993. En
-arbeidsgiverperiode på 14 dager ble innført i 1992
-og karensdag ble innført i 1993 (OECD 2010).
-Henrekson og Persson (2004) finner at reduksjonen i kompensasjonsgrad i 1991 bidro til å redusere sykefraværet, selv om resultatene kompliseres av den kraftige økningen i arbeidsledighet
-som skjedde samtidig. Johansson og Palme
-(2002) finner at endringen i 1991 førte til både
-færre sykefraværstilfeller og kortere fraværsperioder. Innføring av karensdag hadde imidlertid
-ikke en positiv effekt, siden færre sykefraværstilfeller ble oppveid av lengre fravær per sykmeldt
-(Johansson og Palme 2005).
-Mellom 1998 og 2003 økte sykefraværet, før
-det igjen begynte å falle. Årsaken til økningen i
-sykefraværet er usikker. Økningen sammenfalt
-med en reduksjon i arbeidsledigheten, noe som
-
-kan ha bidratt til økt sykefravær. Lidwall (2010)
-finner en sammenheng mellom økningen i sykefraværet og forverring av arbeidsmiljøet på svenske arbeidsplasser, samt en sammenheng mellom
-økt sykefravær og livsstilsfaktorer som alkoholforbruk og overvekt. OECD (2010) peker på flere
-økninger i kompensasjonsgradene i sykepengeordningen på slutten av 1990-tallet, blant annet i
-1998, som en mulig forklaring på økningen i sykefraværet. Flere studier finner at økningen i kompensasjonsgraden i 1998 førte til en økning i sykefraværet (Henrekson og Persson 2004; Hesselius
-og Persson 2007), men det er usikkert hvor stor
-del av økningen i sykefraværet som kan tilskrives
-dette.
-Det er også uklart hva som forårsaket nedgangen i sykefraværet mellom 2003 og 2010. I denne
-perioden ble oppfølgingen av de sykmeldte håndtert mer enhetlig, strengt og systematisk, blant
-annet gjennom sammenslåingen av de svenske
-trygdeetatene i 2005. Innføringen av beslutningsstøtte, tidsbegrensninger i sykepengeordningen
-og rehabiliteringskjeden (se boks 11.2) i 2007–
-2008 kan ikke forklare fallet i 2003, men kan ha
-bidratt til å forlenge fallet i sykefraværet.
-Holdningsendringer blant leger og arbeidstakere
-er også blitt pekt på som en mulig bidragsfaktor
-(Arbeidsdepartementet 2010). Økningen i sykefraværet siden 2010 skyldes både flere nye sykefraværstilfeller og økt varighet per tilfelle. Økningen kan blant annet skyldes at den tidsbegrensede uføretrygden ble avviklet i 2008, noe som
-førte til at flere ble værende på forlengede sykepenger.5 Siden 2015 har utviklingen snudd på nytt
-og sykefraværet har blitt noe redusert.
-Innstramming i inngangsvilkårene til uføretrygd
-Figur 5.12 viser utviklingen i tilstrømmingen til
-uføreytelser i Norge og Sverige siden 2003. Antall
-nye mottakere i Sverige har falt kraftig siden 2004,
-med et særlig stort fall i årene 2005–2010. Mens
-det i 2004 ble innvilget uføretrygd til i underkant
-av 70 000 personer i 2004, ble det kun innvilget
-uføretrygd til om lag 8 000 personer i 2010. Det
-har særlig vært en sterk nedgang i uføreandelene
-blant eldre. Ifølge Forslund (2019) kan strengere
-inngangsvilkår for uføretrygd ha vært det viktigste tiltaket bak økningen i yrkesaktive eldre siden
-midten av 1990-tallet.
-5
-
-Tidsbegrenset uføretrygd (tidsbegrenset sjukersättning)
-var en annen ordning enn aktivitetserstatning (aktivitetsersättning) som er en midlertidig ytelse som er rettet mot
-personer under 30 år.
-
-[Side 111]
-
-109
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-1,6
-
-1,6
-
-1,4
-
-1,4
-
-1,2
-
-1,2
-
-1,0
-
-1,0
-
-0,8
-
-0,8
-
-0,6
-
-0,6
-
-0,4
-
-0,4
-
-0,2
-
-0,2
-0,0
-
-0,0
-
-0
-20
-
-3
-
-0
-20
-
-5
-
-0
-20
-
-7
-
-0
-20
-
-9
-
-Norge
-
-1
-20
-
-1
-
-1
-20
-
-3
-
-1
-20
-
-5
-
-1
-20
-
-7
-
-Sverige
-
-Figur 5.12 Antallet nye uføremottakere i prosent
-av befolkningen 20–64 år
-Figuren viser andelen nye mottakere av varig uføretrygd (sjukersättning), tidsbegrenset uføretrygd og aktivitetserstatning i
-Sverige og andelen nye mottakere av uføretrygd i Norge
-Kilder: Arbeids- og velferdsdirektoratet og Försäkringskassan
-
-Nedgangen i sykefraværet har trolig bidratt til
-redusert overgang til uføretrygd. Det har i tillegg
-blitt gjennomført flere endringer i både regelverk
-og praksis som har gjort det vanskeligere å få innvilget uføretrygd. I 1997 ble inngangsvilkårene for
-eldre strammet inn, med økt krav til nedsatt helse
-som grunnlag for innvilgelse. I 2005 ble inngangsvilkårene praktisert strengere som følge av sammenslåingen av de svenske trygdeetatene, noe
-som kan forklare en stor del av fallet i perioden
-2005–2008 (Johansson m.fl. 2014).
-I 2008 ble inngangsvilkårene til ordningen formelt strammet inn, samtidig som den tidsbegrensede uføretrygden ble avviklet. De nye kravene
-for uføretrygd innebærer at arbeidsevnen skal
-være varig og irreversibelt nedsatt, og vurderes
-opp mot alle typer arbeid, også lønnstilskudd og
-arbeid som ikke er umiddelbart tilgjengelig for
-søkeren. I tillegg skal alle rehabiliteringsmuligheter være uttømt (Riksrevisionen 2018). Ifølge
-Försäkringskassan (2017a) er det særlig avviklingen av tidsbegrenset uføretrygd som er hovedårsaken til reduksjonen i uføreandelen.
-Innstramminger regelverket for arbeidsledighetstrygd
-Den svenske dagpengeordningen har over tid blitt
-mindre sjenerøs ved at inntektstaket ved beregning av dagpenger i mange år ikke ble oppjustert i
-
-Kapittel 5
-
-tråd med den alminnelige inntektsutviklingen i
-Sverige (Pedersen m.fl. 2019).
-Regelverket for inntektsforsikring ble i tillegg
-strammet inn i 2007. Det ble innført differensierte
-medlemsavgifter til arbeidsledighetskassene (akassene), som økte avgiftene for mange arbeidstakere. Maksimalt antall erstatningsdager ble redusert til 300 dager for ikke-forsørgere, muligheten
-for å få erstatning som deltidsarbeidsledig ble
-redusert, og muligheten for studenter til å kvalifisere seg for arbeidsledighetsforsikringen ble tatt
-bort. Samlet sett førte dette til en betydelig reduksjon i antallet forsikrede (Arbetsförmedlingen
-2012). I 2007 ble også jobbgarantien for unge innført. Garantien innebærer at arbeidsledige under
-25 år må delta på arbeidsmarkedstiltak og motta
-aktivitetsstøtte etter 90 dagers ledighet, selv om
-de oppfyller vilkårene til å få støtte fra a-kassene.
-Sammen med en økning i antall arbeidsledige
-med svak tilknytning til arbeidslivet bidro dette til
-en reduksjon i andelen arbeidsledige med dagpenger fra a-kassene (Arbetsmarknadsdepartementet 2018).
-90
-
-90
-
-80
-
-80
-
-70
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-
-10
-
-10
-
-0
-
-0
-
-20
-
-05
-
-20
-
-09
-11
-20
-20
-Dagpenger
-fra a-kassene
-
-07
-
-20
-
-15
-17
-20
-20
-Aktivitetsstøtte mv.
-
-13
-
-Figur 5.13 Antallet mottakere av ledighetsytelser
-i prosent av arbeidsledige i Sverige
-Figuren viser andelen mottakere av ledighetsytelser som prosent av arbeidsledige (AKU-ledige) per desember hvert år.
-Dagpenger fra a-kassene viser andelen mottakere av grunnforsikring og inntektserstatning. Aktivitetsstøtte mv. inkluderer
-utviklingserstatning, som er aktivitetsstøtte for personer under
-25 år uten rett til dagpenger fra a-kassene. Summen av antall
-mottakere av dagpenger fra a-kassene og aktivitetsstøtte utgjør
-mer enn 100 prosent i 2005 og 2006. Dette kan skyldes at en del
-av mottakerne ikke oppfyller kravene for å bli registrert som
-arbeidsledige i AKU-undersøkelsen, som krever at man ikke
-har noe betalt arbeid, er umiddelbart tilgjengelig for arbeid og
-at man er aktiv arbeidssøker.
-Kilder: Försäkringskassan og Inspektionen för arbetslöshetsförsäkringen (IAF)
-
-[Side 112]
-
-110
-
-NOU 2019: 7
-
-Kapittel 5
-
-Arbeid og inntektssikring
-
-Figur 5.13 viser utviklingen i mottakere av
-ytelser til arbeidsledige. Andelen ledige som mottok støtte fra a-kassene, falt fra 80 prosent i 2005 til
-25 prosent i 2016. En stor del av nedgangen skyldes at færre oppfyller vilkårene for støtte fra a-kassene. Samtidig viser figuren at nedgangen har
-blitt delvis oppveid av at en større andel ledige
-mottar aktivitetsstøtte (tiltakspenger). Om lag 60
-prosent av mottakerne av aktivitetsstøtte oppfyller
-vilkårene for å motta støtte fra a-kassene. Deler av
-nedgangen kan dermed forklares av at stønadssystemet for arbeidsledige har blitt mer aktivitetsbasert. For unge under 25 år har nedgangen i
-arbeidsledighetsforsikring vært særlig sterk, men
-nedgangen har nesten i sin helhet blitt oppveid av
-en økning i antall unge på som mottar aktivitetsstøtte (Dahlén 2012).
-
-5.7.2
-
-Danmark
-
-Figur 5.14 viser utviklingen i bruk av ulike ytelser
-i Danmark siden 2007. Som vist i kapittel 4 har
-sykefraværet vært relativt stabilt de siste 20 årene,
-og er nå på nivå med sykefraværet i Nederland,
-men lavere enn i Sverige. Siden 2009 har sykefraværet falt noe. Andelen uføre var stabil fram mot
-2013, men har siden blitt redusert. En del av nedgangen i uføreandelen har blitt motvirket av en
-
-8
-
-8
-
-7
-
-7
-
-6
-
-6
-
-5
-
-5
-
-4
-
-4
-
-3
-
-3
-
-2
-
-2
-
-1
-
-1
-0
-
-0
-2007
-
-2009
-
-2011
-
-Uføretrygd
-Sykefravær
-Dagpenger
-
-2013
-
-2015
-
-2017
-
-Midlertidige uføreytelser
-Fleksjobb
-Sosialhjelp
-
-Figur 5.14 Mottakere av inntektssikringsytelser
-i Danmark i prosent av befolkningen
-Fulltidsmottakere av offentlige trygdeordninger i Danmark.
-Prosent av befolkningen 18–64 år. Fleksjobb inkluderer både
-mottakere i fleksjobb og mottakere av ledighetsytelse. Midlertidige uføreytelser inkluderer ressursforløpsytelsen og revalideringsytelsen. Sykefravær viser gjennomsnittlig prosent av de
-sysselsatte som hadde fravær i hele uken grunnet sykdom.
-Kilder: Danmarks Statistik og Eurostat
-
-økning i andelen i fleksjobb, og som nå utgjør over
-2 prosent av befolkningen i alderen 18–64 år.
-Andelen sosialhjelpsmottakere er høyere i 2017
-enn i 2007, men andelen har falt siden 2015. Andelen dagpengemottakere økte kraftig under finanskrisen, men har siden falt til nivået før 2008.
-Reform av sykepengeordningen
-I 2014 ble det iverksatt en omfattende reform av
-sykepengeordningen. Reformen innebar både innstramminger og utvidelser. På den ene siden ble
-den ordinære kommunale sykepengeperioden
-redusert fra 52 uker til 22 uker. Samtidig ble det
-gjennom innføring av jobbavklaringsforløpet sikret at ingen syke skulle stå uten inntektssikring.
-Eksisterende muligheter til å forlenge sykepengeperioden ble videreført, samtidig som tidsbegrensninger for personer med alvorlig livstruende
-sykdom ble fjernet. Reformen innebærer også
-mer fokus på tidlig innsats og oppfølging. Arbeidsgiver eller den sykmeldte kan også anmode om en
-såkalt Fast-track-løsning innen fem uker fra første
-sykedag, og hvor kommunen må avholde en oppfølgingssamtale innen to uker etter anmodningen,
-se boks 11.2.
-En effektevaluering av Rosholm m.fl. (2018)
-finner at overgangen til arbeid økte betydelig
-rundt revurderingen etter 22 uker, mens overgangen til arbeid etter 52 uker er redusert. Samlet
-sett finner forskerne at overgangen til arbeid har
-økt som følge av reformen. Videre har personer
-som kommer tidligere tilbake til arbeid en mer
-stabil arbeidstilknytning. Som forventet har reformen ført til færre personer med sykepengeforløp
-over 22 uker og flere med sykepengeforløp over
-52 uker. Samlet har varigheten gått noe ned.
-Reform av førtidspensjon og fleksjobbordningen
-I januar 2013 ble en stor reform av førtidspensjon
-(varig uføretrygd) og fleksjobbordningen iverksatt. Som følge av reformen skulle personer under
-40 år som hovedregel ikke lenger få førtidspensjon, men i stedet delta på et individuelt tilrettelagt
-ressursforløp. Ressursforløpet ble innført som ny
-ordning for å sikre en tidligere, tverrfaglig og
-sammenhengende innsats for å utvikle den enkeltes arbeidsevne. Det ble etablert et tverrfaglig
-rehabiliteringsteam i alle kommuner. Personer
-over 40 år skal som hovedregel gå gjennom et ressursforløp før de eventuelt får innvilget førtidspensjon. Personer under 40 år som allerede har fått
-tilkjent førtidspensjon fikk også rett på et ressursforløp uten at ytelsen ble endret.
-
-[Side 113]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-Det ble også gjort to endringer i fleksjobbordningen. For å oppmuntre til overgang til ordinært
-arbeid ble det besluttet at personer under 40 år
-kun skulle få tilbud om deltakelse i fleksjobbordningen med varighet på inntil fem år om gangen
-før behovet for videre fleksjobb blir revurdert.
-Samtidig ble tilskuddsordningen lagt om. Tidligere betalte arbeidsgiver full lønn til den ansatte,
-og fikk refundert 1/2 eller 2/3 av lønnen fra kommunen. Etter reformen skal arbeidsgivere kun
-betale lønn for den faktiske arbeidsinnsatsen som
-fleksjobbmottakeren yter, uansett om det gjelder
-kortere arbeidstimer eller lavere produktivitet,
-mens kommunen supplerer med et tilskudd, se
-boks 5.1. Fleksjobbtilskuddet ble omgjort slik at
-økt arbeidsinnsats i motsetning til tidligere skulle
-gi økt inntekt. Mottakeren skulle dermed få sterkere insentiver til å forbedre arbeidsevnen sin
-(Beskæftigelsesministeriet 2012a og 2012b).
-Evalueringer viser at antall stønadsmottakere
-totalt sett6 har stabilisert seg siden iverksettingen
-av reformen, mot en økning i årene før. Antall mottakere av ytelsene som ble berørt av reformen har
-vært lavere enn forventet, noe som skyldes færre
-antall mottakere av ressursforløpet og førtidspensjon enn ventet. På den andre siden har antall fleksjobbmottakere vært høyere enn forventet. Det
-har dermed vært en forskyving fra passive ytelser
-til stønader med en viss tilknytning til arbeidslivet.
-Om lag halvparten av deltakere i ressursforløpet
-under 40 år går over til en arbeidsrettet aktivitet,
-men hoveddelen av denne overgangen til arbeidslivet skjer gjennom fleksjobbordningen. Det er
-fortsatt for tidlig å vurdere hvordan reformen har
-påvirket overgangen til ordinært arbeid (Deloitte
-2018).
-Det er opprettet langt flere fleksjobber med lav
-arbeidstid enn forventet, noe som kan tyde på at
-flere med lav arbeidsevne bruker fleksjobb framfor førtidspensjon. Det har imidlertid vært få fleksjobbmottakere som har økt antall arbeidstimer
-over tid, noe som var ett av formålene med reformen. Både andelen ledige og varigheten på ledigheten i fleksjobbordningen har falt etter iverksettingen av reformen.
-Reformen gjorde det vanskeligere for personer under 40 år å få innvilget uføretrygd. Philip
-m.fl. (2016) undersøker effekten av reformen på
-unge langtidsledige sosialhjelpsmottakere som i
-fravær av reformen ville ha fått innvilget uføretrygd, og finner at reformen har økt denne grup-
-
-6
-
-Sykepenger, ressursforløpsytelse, revalideringsytelse,
-fleksjobb, ledighetsytelse og førtidspensjon.
-
-111
-
-Kapittel 5
-
-pens tilknytning til det ordinære arbeidslivet og
-utdanningssystemet betraktelig.
-Mottakerne av førtidspensjon og fleksjobb er i
-stor grad fornøyde med ordningene. Tilfredsheten blant deltakere i ressursforløpet er lavere, noe
-som kan ha sammenheng med høy ventetid på
-aktivitetsrettede tilbud. Unge og personer med
-psykiske lidelser er imidlertid mer fornøyd med
-ressursforløpet enn eldre (Deloitte 2018). En
-utfordring med reformen har vært at for mange
-over 40 år har fått innvilget ressursforløp selv om
-førtidspensjon trolig ville vært en mer passende
-ytelse. Som følge av dette vedtok Folketinget å
-gjøre det enklere for kommuner å innvilge førtidspensjon til personer som ikke har gått gjennom et
-ressursforløp (Folketinget 2018).
-Flere endringer i regelverket for sosialhjelp og
-dagpenger
-Kontanthjelpreformen ble iverksatt 1. januar 2014.
-Reformen gjaldt alle mottakere av kontanthjelp
-(dvs. sosialhjelp), men de største endringene
-omfattet aldersgruppen 25–29 år. Mottakere i
-denne aldersgruppen uten fagkompetanse eller
-høyere utdanning ble pålagt et utdanningskrav
-som tidligere kun omfattet mottakere under 25 år.
-Samtidig ble ytelsen til denne gruppen redusert til
-nivået på ordinær studiestøtte og omdøpt til utdanningshjelp med varighet fram til studiestart.
-Under studiene mottar mottakerne ordinær studiestøtte. Kommunen skiller mellom unge som trenger langsiktig hjelp for å gjennomføre en målrettet
-utdanning, og unge som kan påbegynne en utdanning snarlig. Den sistnevnte gruppen har plikt til å
-søke på en utdanning og starte den så raskt som
-mulig. Kommunen følger opp fram til studiestart
-eller dersom man står i fare for å falle fra studiene.
-Beskæftigelsesministeriet (2016) har gjennomført en effektanalyse og finner at overgangen
-til jobb eller utdanning økte med 20 prosent for
-unge mottakere mellom 25 og 29 år som følge av
-reformen. Effektene er størst rett etter iverksettelse av reformen, men det er også en positiv
-effekt i måneden før reformen iverksettes, noe
-som tolkes som en reaksjon på utsiktene til lavere
-ytelse. De positive effektene gjelder uavhengig av
-varigheten på ledigheten forut for reformen.
-Fra 1. oktober 2016 ble det såkalte kontanthjelptaket og 225-timersregelen gjeninnført i kontanthjelpen7. For arbeidsføre mottakere ble det
-innført krav om minimum 225 timers ordinært
-arbeid i løpet av det siste året for å unngå avkorting av ytelsen. Samtidig ble det innført et nytt tak
-på den samlede offentlige støtten kontanthjelp-
-
-[Side 114]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-7
-
-225-timersregelen og kontanthjelptaket ble avviklet i 2012.
-Regjeringen begrunnet gjeninnføringen av reglene blant
-annet med at antallet langtidsmottakere av kontanthjelp
-hadde økt betydelig siden avviklingen i 2012.
-
-4
-
-4
-
-3
-
-3
-
-2
-
-2
-
-1
-
-1
-
-0
-
-0
-
-Sykefravær
-Sosialhjelp
-
-2016
-
-5
-
-2014
-
-6
-
-5
-
-2012
-
-6
-
-2010
-
-7
-
-2008
-
-8
-
-7
-
-2006
-
-8
-
-2004
-
-9
-
-2002
-
-De mest omfattende endringene har vært å øke
-arbeidsgivers ansvar ved sykdom og uførhet.
-Dette har skjedd i flere omganger. I 1994 ble
-arbeidsgivers finansieringsansvar for sykepenger
-
-10
-
-9
-
-2000
-
-Betydelig økning i arbeidsgivers ansvar for helserelaterte ytelser
-
-10
-
-1998
-
-Figur 5.15 viser at Nederland hadde en høy andel
-mottakere av uføretrygd på begynnelsen av 1990tallet. Andelen uføre svingte på 1990-tallet før
-andelen begynte å falle noe på midten av 2000-tallet. Sykefraværet svingte på 1990-tallet, men falt
-betydelig på begynnelsen av 2000-tallet, slik at
-nivået på sykefraværet er langt lavere i dag enn på
-1990-tallet. Tilstrømningen til uføretrygd falt fra
-rundt 100 000 i 2001 til 35 000 i 2009. Nederland
-har gjennomført mange reformer de siste tiårene,
-særlig i begynnelsen av 1990-tallet og begynnelsen av 2000-tallet som svar på en økende andel av
-befolkningen på sykepenger og uføretrygd
-(Einerhand og Swart 2010). Antall mottakere av
-dagpenger og økonomisk sosialhjelp økte betydelig i forbindelse med finanskrisen, og er fortsatt
-på et høyere nivå enn i 2008.
-
-1996
-
-5.7.3 Nederland
-Utvikling i antall mottakere
-
-utvidet til de første seks ukene i sykefraværet. I
-1996 ble arbeidsgiverens finansieringsansvar for
-sykepenger økt til ett år, før perioden ble økt til to
-år i 2004. I 1998 ble det innført en forsikringspremie for virksomheter hvor størrelsen på premien
-var basert på den historiske tilstrømmingen til
-uføretrygd fra virksomheten.
-Samtidig er det vedtatt flere lovendringer for å
-øke arbeidsgivers tilretteleggingsansvar. I 1994
-fikk arbeidsgiver hovedansvaret for å reintegrere
-arbeidstakeren i arbeidslivet ved å finne passende
-arbeid i virksomheten. I 2002 ble arbeidsgivers
-rolle i oppfølgingsarbeidet ytterligere forsterket.
-Den såkalte portvokterprotokollen innebærer blant
-annet krav om at arbeidsgiver og arbeidstaker skal
-utarbeide en aktivitetsplan for tilbakevending til
-arbeid senest innen åtte uker i sykefraværsperioden. Dersom arbeidstakeren søker om uføretrygd etter to år, kan myndighetene kreve at
-arbeidsgiver betaler sykepenger i noen måneder
-lenger dersom aktivitetsplanen ikke er fulgt opp tilstrekkelig. Arbeidstakere kan på sin side miste jobben dersom de ikke samarbeider om aktivitetsplanen. I 2003 fikk arbeidsgivere ansvaret for å
-hjelpe sykmeldte ansatte med å finne arbeid på en
-annen arbeidsplass dersom det ikke finnes passende jobber i virksomheten (de Jong 2015).
-Private forsikringsselskaper blir i stor grad
-brukt av bedrifter for å håndtere risikoen ved det
-økte finansierings- og oppfølgingsansvaret. De
-fleste nederlandske bedrifter har tegnet forsikringsavtaler for å håndtere svingninger i uføre-
-
-1994
-
-mottakere kunne motta. Ekspertgruppen er ikke
-kjent med noen effektevaluering av innstrammingene i 2016.
-Dagpengeregelverket ble strammet inn på
-begynnelsen av 2010-tallet. I 2010 ble maksimal
-varighet på dagpenger redusert fra fire til to år. I
-2012 ble kravet om gjenopptjening av rett til dagpenger økt fra seks til tolv måneder. En effektevaluering fra Beskæftigelsesministeriet (2015) finner at den reduserte varigheten førte til økt overgang til arbeid. Evalueringen finner videre positiv
-effekt av reformen på overgangen til arbeid allerede etter et halvt års ledighet. Effekten på overgang til arbeid er størst for unge arbeidsledige.
-I 2018 vedtok Folketinget et nytt botidskrav i
-dagpengeregelverket, som krever at den ledige
-må ha hatt lovlig opphold i Danmark eller EU/
-EØS minst sju av de siste tolv årene for å ha rett til
-dagpenger. Botidskravet skal etter planen være
-fullt innfaset i 2021.
-
-1992
-
-Kapittel 5
-
-1990
-
-112
-
-Uføretrygd
-Dagpenger
-
-Figur 5.15 Mottakere av inntektssikringsytelser
-i Nederland i prosent av befolkningen
-Sykefravær viser prosent av alle sysselsatte. Andre ytelser viser prosent av befolkningen 15–64 år.
-Kilder: Eurostat, OECD og Centraal Bureau voor de Statistiek
-
-[Side 115]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-premien, og en stor andel overlater også oppfølgingen av de sykmeldte til forsikringsselskapene.
-Tiltakene som ble iverksatt på slutten av 1990tallet og begynnelsen av 2000-tallet hadde stor
-effekt på tilstrømmingen til uføretrygd. Mens
-antallet nye mottakere av uføretrygd var rundt 1,2
-prosent av befolkningen 20–64 år i 2001, var andelen nye mottakere 0,2 prosent i 2009.
-Portvokterprotokollen regnes som det mest
-effektive tiltaket for å redusere antall mottakere
-av uføretrygd, og noen studier anslår at tiltaket
-har redusert tilstrømmingen til uføretrygd med
-40 prosent (Koning og Lindeboom 2015).
-Studier tyder også på at økning av arbeidsgivers finansieringsansvar har hatt effekt. Koning
-(2009) og Van Sonsbeek og Gradus (2013) finner
-at bruk av uførepremier reduserte tilstrømmingen til uføretrygd med 15 prosent. De Groot og
-Koning (2016) viser at et midlertidig unntak fra
-uførepremien for små virksomheter mellom 2003
-og 2008 førte til en økning i tilstrømming fra små
-virksomheter til uføretrygd med 7 prosent, og en
-reduksjon i avgang fra uføretrygd med 12 prosent.
-Det er samtidig stor bekymring for at økt
-arbeidsgiveransvar skal gjøre det mindre attraktivt å ansette personer med dårlig helse. Koning
-og Lindeboom (2015) finner imidlertid at sysselsettingsandelen for personer med dårlig helse
-økte mellom 2002 og 2010. Økningen skyldes trolig at færre med dårlig helse går over på uføretrygd, og studien kan ikke utelukke at arbeidsgivere har blitt mer skeptiske til å ansette personer
-med helseproblemer.
-I tillegg til økt ansvar til arbeidsgiver har Nederland gjennomført andre innstramminger i uføreordningen. Det har blitt strengere krav til tap av
-arbeidsevne, beregning av inntektstap og hvilke
-type jobber en person med nedsatt arbeidsevne
-kan utføre. Mens det tidligere var mulig å få uføretrygd etter ett år, ble det i 2003 bestemt at innvilgelse av uføretrygd først kunne skje etter to år.
-Uførereformen i 2006 innførte et skille i uføreytelsen mellom personer med fullstendig og delvis
-nedsatt arbeidsevne, som gjorde at personer med
-restarbeidsevne fikk sterkere insentiver til arbeid.
-I perioden 2004–2009 fikk alle uføre født etter
-1959 sin uføregrad revurdert etter de nye strengere reglene. 20 prosent av mottakerne som ble
-revurdert mistet retten til uføretrygd. I tillegg ble
-uføregraden satt ned for 12 prosent av de vurderte
-uføre, mens den ble satt opp for 6 prosent av uføremottakerne (Einerhand og Swart 2010). Om lag
-60 prosent av gruppen som mistet retten til uføretrygd eller fikk nedjustert uføregraden sin var sysselsatt tre år senere (De Jong 2015).
-
-5.8
-
-113
-
-Kapittel 5
-
-Oppsummering
-
-Det norske velferdssystemet har en rekke ulike
-ordninger som har som hovedformål å sikre inntekt når evnen til selvforsørging er bortfalt eller
-redusert. Ordningene skiller seg fra hverandre
-gjennom ulikheter i inngangsvilkår, ytelsesnivåer,
-varighet, regler for avkorting mot arbeidsinntekt
-mv.
-De helserelaterte ytelsene, det vil si sykepenger, arbeidsavklaringspenger og uføretrygd, er
-samlet sett mer sjenerøse enn ytelser uten medisinske inngangsvilkår. Det samme hovedbildet
-framkommer når de helserelaterte ytelsene i
-Norge sammenlignes med tilsvarende ordninger i
-andre land. Det kan gjenspeile at hensynet til inntektssikring, fordeling og andre sosiale hensyn er
-sterkere vektlagt i de helserelaterte ytelsene i
-Norge, mens hensynet til arbeidsinsentiver er
-vektlagt svakere i disse ordningene, både sett i
-forhold til andre ytelser i Norge og tilsvarende
-ordninger i andre land.
-Sammenlignet med mange andre land legger
-de norske inntektssikringsordningene mer vekt
-på standardsikring, i den forstand at ytelsene
-beregnes ut fra tidligere inntekt. Dette innebærer
-bedre forsikring også høyere opp i inntektsfordelingen, men gir samlet sett dyrere ytelser enn ordninger som er mer målrettet mot minstesikring og
-fattigdomsbekjempelse.
-I Norge gir de helserelaterte ordningene høyest ytelse i starten av forløpet, i form av sykepenger. Det tilsier at hensynet til å gi tid til tilpasning
-til et lavere inntektsnivå er vektlagt mer enn hensynet til å synliggjøre langsiktige konsekvenser av
-å bli stående utenfor arbeidslivet.
-Det er godt dokumentert at økonomiske
-insentiver kan påvirke overganger mellom arbeid
-og trygd også for personer med helseproblemer.
-Enkelte medisinske tilstander er uforenlig med
-arbeid, men i mange tilfeller er helseproblemer
-forenlig med større eller mindre grad av arbeid
-eller aktivitet.
-Flere land har gjennomført betydelige reformer i inntektssikringsordningene de siste tiårene.
-Sverige har gjennomført flere innstramminger i
-inntektssikringsordningene, mens Nederland har
-flyttet mye av ansvaret for helserelaterte ytelser
-over på arbeidsgivere. Danmark har de senere
-årene gjort flere endringer for å gjøre inntektssikringsordningene mer arbeidsrettet og gjort det
-vanskeligere å få innvilget varig uføretrygd.
-
-[Side 116]
-
-114
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-2019
-
-[Side 117]
-
-Del III
-Inntektssikring gjennom deltakelse
-
-[Side 118]
-
-[Side 119]
-
-NOU 2019: 7
-Arbeid og inntektssikring
-
-117
-
-Kapittel 6
-
-Kapittel 6
-
-Unge på helserelaterte ytelser
-Andelen unge under 30 år på uføretrygd eller
-arbeidsavklaringspenger har økt fra 3,4 prosent i år
-2000 til 5,1 prosent i 2017. Økt andel på arbeidsavklaringspenger utgjorde det meste av denne økningen. For mange unge på arbeidsavklaringspenger er
-helseproblemene ikke nødvendigvis hovedårsaken til
-at de er uten arbeid. For denne gruppen kan mottak
-av en helserelatert ytelse føre til overdrevent fokus
-på helsemessige utfordringer og svekke mulighetene
-til å komme i arbeid. Det gir grunn til tiltak for å
-redusere tilstrømmingen av unge til helserelaterte
-ytelser.
-Nivået på helserelaterte ytelser for unge mennesker bør ses i sammenheng med inntektsnivået for
-jevnaldrende som ikke mottar ytelser. I aldersgruppen 18–24 år er inntektsnivået i dag betydelig høyere for personer som mottar ytelser hele året enn for
-de som ikke mottar ytelser, også dersom studiestøtte
-inkluderes. Det gir en uheldig insentivvirkning som
-kan bidra til at flere mottar ytelser, og det gir et for
-positivt bilde av de langsiktige økonomiske konsekvensene av å stå utenfor arbeidslivet.
-Det foreslås at minstenivået for arbeidsavklaringspenger reduseres for de unge, for å styrke
-arbeidsinsentivene og bidra til at færre kommer inn
-på ordningene. Minstenivåene bør differensieres
-innenfor aldersgruppen under 25 år, og det bør vurderes å skille mellom hjemme- og borteboende for de
-eldste i denne aldersgruppen. Innsparingene ved
-reduserte ytelser bør først og fremst brukes for å
-bedre oppfølging og tiltak for unge, med sikte på å
-redusere antall unge trygdemottakere.
-Det bør gjennomføres tiltak som begrenser tilgangen til de helserelaterte ytelsene for unge mennesker som ikke har vært i arbeid, og hvor utfordringene i større grad kan være av kompetansemessig enn av helsemessig art. Målet er å forhindre
-mulig medikalisering, og de uheldige langsiktige
-effektene dette kan ha for unge mennesker. Kvalifiseringsprogrammet eller andre egnede arbeidsrettede
-tiltak bør i større grad benyttes for denne gruppen.
-Dette kapitlet drøfter mulige endringer i utformingen av inntektssikringsordningene som kan bidra
-
-til å redusere tilstrømmingen av unge til helserelaterte ytelser.
-I mandatet er ekspertgruppen bedt om å vurdere mulige tiltak for å øke yrkesdeltakelsen blant
-personer som har nedsatt funksjonsevne, nedsatt
-produktivitet eller ikke kan jobbe full tid. Vi er
-også bedt om å vurdere om offentlige overføringer og støtteordninger til personer i yrkesaktiv
-alder er tilstrekkelig formålsrettet og egnet til å
-støtte opp under økt yrkesdeltakelse og sysselsetting.
-Avsnitt 6.1 gir en beskrivelse av utviklingen i
-bruk av helserelaterte ytelser i de yngste aldersgruppene. Avsnitt 6.2 viser at det foreligger indikasjoner på at utformingen av inntektssikringsordningene kan bidra til medikalisering. Vi drøfter tiltak for å møte denne utfordringen, med
-hovedfokus på personer under 30 år. Avsnitt 6.3–
-6.6 tar for seg mulige tilpasninger i utformingen
-av de helserelaterte ytelsene som kan bidra til at
-færre unge mottar disse ytelsene. Avsnitt 6.3
-omhandler nivået på ytelsene. Avsnitt 6.4 drøfter
-inngangen til arbeidsavklaringspenger, mens
-avsnitt 6.5 tar opp muligheten for å innføre revurdering av uføretrygd. Avsnitt 6.6 drøfter økt bruk
-av kvalifiseringsprogrammet.
-
-6.1
-
-Utviklingen blant unge
-ytelsesmottakere
-
-Ved utgangen av 2017 mottok i underkant av
-100 000 unge i alderen 18–29 år en livsoppholdsytelse fra NAV. For mer enn 60 prosent var dette
-en helserelatert ytelse, se figur 6.1 A. For befolkningen som helhet har andelen som mottar
-arbeidsavklaringspenger eller uføretrygd, økt
-med i underkant av 10 prosent siden 2000. For
-unge under 30 år har denne andelen økt med 50
-prosent fra 3,4 til 5,1 prosent, se figur 6.1 B. Andelen på arbeidsavklaringspenger økte fra 2,2 til 3,4
-prosent, og stod dermed for størstedelen av den
-samlede økningen.
-
-[Side 120]
-
-118
-
-NOU 2019: 7
-
-Kapittel 6
-
-Arbeid og inntektssikring
-
-A. 2017
-
-B. 2000–2017
-
-4
-
-4
-
-2
-
-2
-
-2
-
-2
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-Sosialhjelp
-Dagpenger
-Arbeidsavklaringspenger
-
-2000
-2001
-2002
-2003
-2004
-2005
-2006
-2007
-2008
-2009
-2010
-2011
-2012
-2013
-2014
-2015
-2016
-2017
-
-3
-
-6
-
-29 år
-
-3
-6
-
-28 år
-
-4
-
-8
-
-27 år
-
-4
-
-8
-
-26 år
-
-10
-
-25 år
-
-10
-
-24 år
-
-5
-
-23 år
-
-5
-
-22 år
-
-12
-
-21 år
-
-12
-
-20 år
-
-6
-
-19 år
-
-6
-
-18 år
-
-14
-
-18-29 år
-
-14
-
-Uføretrygd eller arbeidsavklaringspenger
-Arbeidsavklaringspenger
-Uføretrygd
+Arbeids- og velferdsdirektoratet, Arbetsförmedlingen, borger.dk, Europakommisjonen og egne beregninger
 
 Sykepenger
-Uføretrygd
 
-Figur 6.1 Andel av befolkningen i alderen 18–29 år som mottar ulike inntektssikringsordninger. Prosent
-Arbeidsavklaringspenger inkluderer forløperne til ordningen (rehabiliteringspenger, attføringspenger og tidsbegrenset uførestønad). Det er mulig å motta flere ytelser samtidig. Tallene er justert for slike dobbelttellinger. Tallene gjelder ved utgangen av året.
-Kilde: Arbeids- og velferdsdirektoratet
+Tabell 5.3 gir en overordnet oversikt over sykepengeordningene i Norge, Sverige, Danmark og Nederland. I alle landene er sykepenger i hovedsak en rettighet til arbeidstakere som har fått arbeidsevnen helt eller delvis nedsatt grunnet sykdom eller skade.
 
-I perioden fra 2000 til 2010 var det en liten nedgang i andelen som var uføre, men samtidig en
-betydelig økning i andelen mottakere av rehabiliteringspenger, attføringspenger og tidsbegrenset
-uførestønad, dvs. forløperne til arbeidsavklaringspenger. En årsak til dette var bruken av tidsbegrenset uførestønad fra 2004 til 2010, da unge
-over 20 år i de fleste tilfeller fikk tidsbegrenset
-uførestønad når de søkte om uføretrygd.
-Fra 2010 til 2017 har andelen uføre økt, mens
-andelen mottakere av arbeidsavklaringspenger
-har avtatt. Særlig har det vært en økning i overgang fra arbeidsavklaringspenger til uføretrygd i
-perioden fra 2014, og spesielt for unge under 30
-år.
-Det har vært en betydelig økning i uføretrygding av 18-åringer (Bragstad 2018). Økningen i
-antall 18-åringer som blir uføretrygdet, har ført til
-at personer som ble uføretrygdet som 18-åringer
-utgjorde 44 prosent av alle uføre under 30 år i
-2016, en økning fra 33 prosent i 2000. Brage og
-Thune (2015) viser til at flere barn med alvorlige
-helseproblemer vokser opp og når voksen alder,
-blant annet som følge av medisinske framskritt.
-De fleste av 29-åringene som er uføretrygdet
-eller mottar arbeidsavklaringspenger, har likevel
-kommet på en helserelatert ytelse etter at de ble
-20. I 2017 mottok 6,3 prosent av 29-åringene uføretrygd eller arbeidsavklaringspenger. Det var en
-økning med om lag 20 prosent, fra 5,2 prosent i
+Hovedtrekk ved sykepenger i Norge, Sverige, Danmark og Nederland
 
-2000, og over halvparten av dette var økt bruk av
-arbeidsavklaringspenger. Økningen i andelen som
-ble uføretrygdet som 18-åringer, utgjør bare en
-mindre del av økningen i andelen 29-åringer som
-mottar uføretrygd eller arbeidsavklaringspenger.
+05J1xx2
 
-6.2
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Norge</th>
+<th>Sverige</th>
+<th>Danmark</th>
+<th>Nederland</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Varighet og finansieringsansvar</td>
+<td><p>Ett år.</p>
+<p>Arbeidsgiverperiode dag 1–16.</p>
+<p>Staten betaler sykepenger fra dag 17.</p></td>
+<td><p>Ingen tidsbegrensning, men vilkåret blir strengere etter 90 og 180 dager, og kompensasjonsgraden reduseres etter ett år.</p>
+<p>Arbeidsgiverperioden er mellom dag 2 og dag 14.</p>
+<p>Staten betaler sykepenger fra dag 15 for ansatte, og fra dag to for arbeidsløse.</p></td>
+<td><p>Varighet er 22 uker etter arbeidsgiverperioden. Kan forlenges til 69 eller 134 uker i bestemte tilfeller. Det er ingen varighetsgrense for personer med alvorlige og livstruende sykdommer.</p>
+<p>Arbeidsgiverperiode dag 1–30.</p>
+<p>Kommunen utbetaler sykepenger fra dag 31.</p></td>
+<td><p>To år finansiert av arbeidsgiver. Kan utvides til tre år om arbeidsgiver ikke gir nok oppfølging og tilrettelegging.</p>
+<p>Arbeidsgiver har ansvar for å hjelpe arbeidstakeren til å søke arbeid andre steder dersom det ikke finnes tilpassede jobber i virksomheten.</p>
+<p>Staten har finansieringsansvar for sykmeldte uten en arbeidsgiver.</p></td>
+</tr>
+<tr class="even">
+<td>Erstatningsnivå</td>
+<td><p>100 pst. av inntekt opp til 6 G (581 298 kroner).</p>
+<p>Mange har tariffavtaler som dekker lønn ut over 6 G.</p></td>
+<td><p>En karensdag (eller 20 pst. av ukentlig arbeidstid). Dersom arbeidstakeren blir sykmeldt innen fem dager etter tilbakekomst til arbeidet frafaller karensdagen. Høyrisikogrupper slipper karensdag.</p>
+<p>Arbeidsgiver dekker 80 pst. av lønnen i arbeidsgiverperioden.</p>
+<p>Staten dekker i underkant av 80 pst. av lønn opp til 8 PB (364 000 SEK) det første året, deretter 75 pst.</p>
+<p>Tariffavtaler supplerer sykepenger fra staten, men sykepenger fra staten avkortes forholdsmessig dersom samlet. kompensasjonsgrad overstiger 90 pst.</p></td>
+<td><p>Lønn blir erstattet opp til maksimal sykepengesats på 116 DKK per time, noe som tilsvarer 4 300 DKK per uke for heltidsansatte. Dette utgjør om lag 67 pst. av medianlønnen.</p>
+<p>Om lag 60 pst. av arbeidstakere er dekket av funksjonærloven som gir sykepenger som tilsvarer full lønn i sykdomsperioden. Funksjonærer i privat sektor kan imidlertid bli sagt opp med en måneds oppsigelsestid dersom de har mottatt sykepenger i 120 dager i løpet av de siste tolv månedene.</p>
+<p>Andre tariffavtaler kan f.eks. gi rett til sykepenger som tilsvarer full lønn i 56 dager.</p></td>
+<td><p>Lovpålagt 70 pst. av lønnen, men kan ikke være lavere enn minstelønnen.</p>
+<p>Gjennom tariffavtaler er kompensasjonsgraden typisk 100 pst. første året og 70 pst. andre året.</p>
+<p>Maksimal dagslønn som inngår i beregningsgrunnlaget er 211 euro, eller om lag 530 000 NOK årlig.</p></td>
+</tr>
+<tr class="odd">
+<td>Gradering</td>
+<td>Kan graderes etter arbeidsevne mellom 20 og 80 pst.</td>
+<td>Kan graderes etter arbeidsevne: 25, 50 eller 75 pst.</td>
+<td>Sykepenger kan graderes ned til om lag 10 pst. (fire timers sykefravær i uken).</td>
+<td>Ikke formelt system for gradert sykmelding. Planen som utarbeides av arbeidstaker og arbeidsgiver kan inneholde redusert arbeidsmengde.</td>
+</tr>
+</tbody>
+</table>
 
-Inntektssikringsordningene kan
-bidra til medikalisering
+Tabellen gir en oversikt over de generelle sykepengeordningene som gjelder alle arbeidstakere. Tabellen omtaler noen relevante supplerende ordninger gjennom tariffavtaler, men gir ikke en fullstendig oversikt.
 
-Den økende bruken av arbeidsavklaringspenger
-og uføretrygd som inntektssikring for unge mennesker kan i noen grad være et utrykk for at det
-skjer en medikalisering. Medikalisering vil si at
-hendelser eller tilstander som i utgangspunktet
-ikke har en helsebegrunnelse omgjøres til medisinske problemer. Det gjelder særlig unge med
-svak tilknytning til arbeidslivet.
-Medikalisering kan innebære at arbeidsledighet blir gjort til et helseproblem, der den enkelte
-og omgivelsene får en forståelse av at problemer
-på flere livsområder har medisinske årsaksforhold som kan behandles av helsevesenet. En diagnose og en langvarig helseytelse kan påvirke brukerens selvforståelse og omgivelsenes oppfatning
-av personen; «problemer på arbeidsmarkedet kan
-da lett oversettes til å bli helseproblemer hos den
-enkelte» (Grødem m.fl. 2014).
-Det er flere årsaker til økningen i antall unge
-mottakere av arbeidsavklaringspenger og uføre-
+Sverige er det eneste landet med en lovpålagt karensdag. Arbeidsgiverperioden er 13 dager etter karensdagen. Arbeidsgivere har ofte et større finansieringsansvar enn dette siden mange tariffavtaler gir arbeidstaker rett til høyere sykepenger delvis utbetalt av arbeidsgiver. Det er ingen tidsbegrensning i den svenske sykepengeordningen, men kompensasjonsgraden reduseres etter ett år. For sykmeldte med alvorlig sykdom blir ikke kompensasjonsgraden redusert. I Sverige blir vilkåret for sykepenger strengere utover i perioden. Etter 91 dager vurderes arbeidsevnen opp mot alle typer arbeid i virksomheten, og etter 180 dager vurderes arbeidsevnen opp mot alle type jobber i arbeidsmarkedet, med mindre det er gode utsikter til å komme tilbake i samme jobb innen 365 dager av sykefraværet (se også boks 11.2).
+
+I Danmark har arbeidsgiver finansieringsansvar de første 30 dagene av sykefraværet. Sykepenger ut over arbeidsgiverperioden utbetales av kommunene som har størsteparten av finansieringsansvaret. Ordinær varighet på sykepenger er 22 uker etter arbeidsgiverperioden, men perioden kan forlenges til 69 eller 134 uker under bestemte betingelser. Varigheten kan for eksempel forlenges dersom det er sannsynlig at den sykmeldte kan komme tilbake til det ordinære arbeidslivet gjennom arbeidsrettet rehabilitering eller medisinsk behandling. Det er ingen tidsbegrensning dersom sykdommen er alvorlig og livstruende.
+
+Nederland skiller seg ut fra de andre landene ved at arbeidsgiver har finansieringsansvar i hele sykepengeperioden på to år. Staten dekker imidlertid utbetalingene til blant annet gravide og personer med nedsatt arbeidsevne.
+
+Figur 5.6 viser nivået på sykepengeordningene i Norge, Sverige, Danmark og Nederland. Figuren viser kompensasjonsgrad etter inntekt i de generelle sykepengeordningene. For Sverige og Danmark viser figuren kompensasjonsgrad etter arbeidsgiverperioden. Norge skiller seg ut ved at arbeidstakere har rett på full lønn opp til 6 G i hele sykepengeperioden. Kompensasjonsgraden i Sverige og Danmark er særlig lav for arbeidstakere med høy tidligere inntekt, siden taket på inntekt som inngår i beregningsgrunnlaget er betydelig lavere enn i Norge. Den generelle sykepengeordningen i Danmark dekker 100 prosent av lønnen opp til 116 DKK i timen, noe som tilsvarer et tak på 4 300 DKK per uke for heltidsansatte. Dette utgjør om lag 67 prosent av medianlønnen i Danmark. For det store flertallet av danske arbeidere fungerer den offentlige sykepengeordningen som en tilnærmet flat sats der nivået på ytelsen varierer med stillingsprosenten. Figuren inkluderer ikke tariffestede avtaler som supplerer sykepengene ut over arbeidsgiverperioden. Den reelle kompensasjonsgraden er dermed høyere enn det som framkommer av figur 5.6 for de fleste arbeidstakere i Sverige, Danmark og Nederland.
+
+\[:figur:figX-X.jpg\]
+
+Kompensasjonsgrad før skatt i generelle sykepengeordninger. Prosent av tidligere inntekt
+
+Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Generelle sykepengeordninger defineres som grunnleggende offentlige sykepengeordninger som gjelder for alle arbeidstakere. For Norge, Sverige og Danmark viser figuren kompensasjonsgraden etter arbeidsgiverperioden. Ytelsene er konvertert til norske kroner. For Danmark legges det til grunn at personer med inntekt på 2 G tjener maksimalt 116 DKK per time, mens personer som tjener 3 G og høyere arbeider fulltid.
+
+Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
+
+I Norge, Sverige, Danmark og Nederland blir de fleste arbeidstakere dekket av tariffavtaler som gir høyere kompensasjonsgrad under sykdom. Figur 5.7 viser eksempler på gjennomsnittlig kompensasjonsgrad i sykepengeordningene for ulike grupper arbeidstakere med henholdsvis gjennomsnittslønn og 150 prosent av den nasjonale gjennomsnittslønnen.
+
+I Sverige er de tariffestede sykepengeordningene mer sjenerøse for funksjonærer i statlig, kommunal og privat sektor enn for arbeidere i privat sektor, særlig for høytlønnede. Tariffavtalene til arbeidere i privat sektor vil som regel ikke gi noen erstatning for inntekt over 364 000 SEK. Sykepenger fra Försäkringskassan avkortes forholdsmessig dersom den samlede kompensasjonsgraden overstiger 90 prosent, noe som i praksis setter et tak på maksimal kompensasjonsgrad for alle arbeidstakere. Unntaket er dersom sykefraværet skyldes arbeidsskade.
+
+\[:figur:figX-X.jpg\]
+
+Kompensasjonsgrad før skatt i sykepengeordninger. Prosent av tidligere inntekt
+
+Beregningene bruker trygderegler og bestemmelser i tariffavtaler for 2018. Figuren viser gjennomsnittlig kompensasjonsgrad ved 360 dagers sykefravær. Panel A viser kompensasjonsgraden for arbeidstakere med gjennomsnittlig fulltidslønn, mens panel B viser gjennomsnittlig kompensasjonsgrad for arbeidstakere med 150 prosent av gjennomsnittlig fulltidslønn. Kompensasjonsgrader for ulike yrkesgrupper er beregnet basert på betingelsene i typiske tariffavtaler. For Norge forutsettes det at statlige ansatte og funksjonærer i privat sektor får dekket full lønn ut over 6 G, mens arbeidere i privat sektor kun får dekket full lønn ut over 6 G i tre måneder. For Danmark legges det til grunn at statlige ansatte ikke blir sagt opp og mottar full lønn det første året av sykepengeperioden. For funksjonærer i privat sektor legges det til grunn at de blir sagt opp etter 120 dager og får forlenget perioden med kommunale sykepenger etter 22 uker. For danske arbeidere er det tatt utgangspunkt i metal-transportoverenskomsten 2017–2020. For Nederland forutsettes det at statlige ansatte og funksjonærer i privat sektor gjennom tariffavtaler får dekket full lønn i hele sykdomsperioden, mens arbeidere i privat sektor kun får dekket full lønn opp til maksimal dagslønn på 211 euro.
+
+Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
+
+I Danmark er om lag 60 prosent av arbeidstakerne dekket av funksjonærloven som sikrer full lønn fra arbeidsgiver i sykefraværsperioden. Arbeidsgiver får refundert den delen av lønnen som ellers ville blitt utbetalt som sykepenger av kommunen etter arbeidsgiverperioden på 30 dager. Funksjonærer i privat sektor kan imidlertid bli sagt opp med en måneds oppsigelsesvarsel dersom de har vært borte fra jobben grunnet sykdom 120 dager de siste tolv månedene. Det er imidlertid krav om at dette er nedfelt i arbeidskontrakten og at oppsigelsen er saklig begrunnet, blant annet med at sykefraværet skaper vanskeligheter for driften i virksomheten. Det er ikke statistikk på hvor mange som blir sagt opp etter 120 dagers sykefravær, men ifølge danske myndigheter er det ikke uvanlig at regelen blir praktisert. Funksjonærer i offentlig sektor kan også bli sagt opp grunnet sykdom, men da gjelder alminnelig oppsigelsesvarsel på tre måneder. I figuren har vi skjønnsmessig lagt til grunn at funksjonærer i offentlig sektor ikke blir sagt opp det første året av sykefraværet, mens funksjonærer i privat sektor blir sagt opp etter 120 dager. Kompensasjonsgraden under sykdom i Danmark er dermed svært sensitiv til hvilke forutsetninger om oppsigelse som blir lagt til grunn. Ytterligere om lag 30 prosent av de sysselsatte er omfattet av tariffavtaler som sikrer høyere kompensasjonsgrad, for eksempel gjennom sykepenger med full lønnskompensasjon i en begrenset periode (Pedersen m.fl. 2019).
+
+I Nederland gir tariffavtaler vanligvis 100 prosent lønnskompensasjon det første året, og 70 prosent kompensasjon det andre året.
+
+Midlertidige uføreytelser
+
+Midlertidige uføreytelser innvilges til personer med nedsatt arbeidsevne grunnet sykdom eller skade, men som ikke lenger har rett til sykepenger. Midlertidige uføreytelser er hovedsakelig rettet mot personer med delvis nedsatt arbeidsevne eller med en nedsatt arbeidsevne som kan forbedres gjennom medisinsk rehabilitering eller arbeidsrettede tiltak. Arbeidsavklaringspenger i Norge er i denne sammenheng en midlertidig uføreytelse. Tabell 5.4 gir en overordnet oversikt over ordningene i Norge, Sverige, Danmark og Nederland. Utformingen av midlertidige uføreytelser varierer mer mellom landene enn innretningen av både sykepenger og varige uføreytelser. Den danske fleksjobbytelsen kan for eksempel innvilges til personer med varig og delvis nedsatt arbeidsevne.
+
+Hovedtrekk ved midlertidige og delvise uføreytelser i Norge, Sverige, Danmark og Nederland
+
+05J1xx2
+
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Norge</th>
+<th>Sverige</th>
+<th>Danmark</th>
+<th>Nederland</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ytelser</td>
+<td>Arbeidsavklaringspenger</td>
+<td>Aktivitetserstatning</td>
+<td><p>Ressursforløpsytelse</p>
+<p>Fleksjobbytelse</p></td>
+<td>- Delvis uførestønad (WGA)<sup>1</sup></td>
+</tr>
+<tr class="even">
+<td>Vilkår</td>
+<td><p>Arbeidsevne nedsatt med minst 50 pst.</p>
+<p>Arbeidsevnen skal kunne forbedres gjennom medisinsk rehabilitering eller arbeidsrettede tiltak.</p></td>
+<td><p>Personer under 30 år som trolig ikke vil kunne arbeide i minst ett år grunnet sykdom, skade eller funksjonsnedsettelse.</p>
+<p>Gjennom medisinsk behandling og arbeidsrettet aktivitet er målet å øke arbeidsevnen.</p></td>
+<td><p><em>Ressursforløpsytelse</em></p>
+<p>1. Jobbavklaringsforløp:</p>
+<p>Får ikke forlenget sykepenger etter 22 uker, men er fortsatt arbeidsufør grunnet sykdom.</p>
+<p>2. Ressursforløp:</p>
+<p>Anbefaling om ressursforløp fra kommunens rehabiliteringsteam grunnet sammensatte problemer.</p>
+<p><em>Fleksjobbytelse</em></p>
+<p>Vesentlig og varig nedsatt arbeidsevne, og alle muligheter for å få en ordinær stilling er forsøkt.</p></td>
+<td><p>Arbeidsevnen er midlertidig nedsatt, eller arbeidsevnen er varig nedsatt med mellom 35 og 80 pst.</p>
+<p>Arbeidet 26 av siste 36 uker før arbeidsevnen ble nedsatt.</p></td>
+</tr>
+<tr class="odd">
+<td>Maksimal varighet og finansieringsansvar</td>
+<td><p>Tre år.</p>
+<p>Kan i særlige tilfeller forlenges i maksimalt to år.</p>
+<p>Statlig finansieringsansvar.</p></td>
+<td><p>Innvilges for 1–3 år om gangen.</p>
+<p>Kan utbetales så lenge arbeidsevnen er nedsatt inntil mottakeren er 30 år.</p>
+<p>Statlig finansieringsansvar.</p></td>
+<td><p><em>Ressursforløpsytelse</em></p>
+<p>1. Jobbavklaringsforløp: To år med mulighet for to perioder.</p>
+<p>2. Ressursforløp: Mellom ett og fem år.</p>
+<p><em>Fleksjobbytelse</em></p>
+<p>Innvilges fem år om gangen.</p>
+<p>Personer over 40 år kan få permanent fleksjobb etter første femårsperiode.</p>
+<p>Finansieringsansvaret er delt mellom stat og kommune. Kommunene har utbetalingsansvar.</p></td>
+<td><p><em>Fase 1:</em> Mellom 3 og 38 mnd.</p>
+<p><em>Fase 2:</em> Ingen tidsbegrensning</p>
+<p>Staten har finansieringsansvar.</p>
+<p>Virksomheter betaler erfaringsbasert forsikringspremie som beregnes på bakgrunn av historisk overgang fra virksomheten til WGA.</p></td>
+</tr>
+<tr class="even">
+<td>Erstatningsnivå</td>
+<td><p>66 pst. av tidligere inntekt opp til 6 G</p>
+<p>Minsteytelse:</p>
+<p>– 2 G</p>
+<p>– 2,44 G (ung ufør)</p></td>
+<td><p>64,7 pst. av tidligere inntekt. Maksimal utbetaling er 18 400 SEK per måned.</p>
+<p>Minsteytelse: Stigende med alder. Mellom 8 455 og 9 403 SEK per mnd.</p>
+<p>Kan få særegen bostøtte for uføre.</p></td>
+<td><p><em>Ressursforløpsytelser</em></p>
+<p>Forsørger/ikke-forsørger: 14 800/11 100 DKK per måned.</p>
+<p>Hjemmeboende under 25 år: 3 466 DKK.</p>
+<p><em>Fleksjobbytelse</em></p>
+<p>Maksimalt 18 260 DKK per måned for mottaker i arbeid.</p>
+<p>Maksimalt 16 600 DKK per måned om mottakeren er arbeidsledig.</p></td>
+<td><p><em>Fase 1:</em> 70 pst. av tidligere inntekt.</p>
+<p>Maksimalt beregningsgrunnlag er 4 600 euro per måned.</p>
+<p><em>Fase 2:</em> Det settes en restarbeidsevne. For personer som jobber minst 50 pst. av restarbeidsevnen er kompensasjonsgraden 70 pst. av tidligere inntekt.</p>
+<p>Personer som utnytter mindre enn 50 pst. av restinntektsevnen mottar en ytelse som utgjør 70 pst. av minstelønnen justert for graderingen i ytelsen.</p></td>
+</tr>
+<tr class="odd">
+<td>Gradering</td>
+<td>Nei</td>
+<td>Ja, kan graderes med 25, 50 eller 75 pst.</td>
+<td>Nei, men personer i fleksjobbordningen som ikke utnytter sin restarbeidsevne mottar en ledighetsytelse på lavere nivå.</td>
+<td>Ja, se regelverk over.</td>
+</tr>
+<tr class="even">
+<td>Avkorting mot arbeidsinntekt</td>
+<td>Reduseres mot faktisk eller forventet antall arbeidstimer mottaker kan jobbe. Avkorting typisk rundt 66 pst.</td>
+<td><p>Hvis man har mottatt uføretrygd i ett år kan man søke om «hvilende» trygd i to år mens man jobber.</p>
+<p>Andelen av trygden som blir hvilende avhenger av hvor mye man jobber.</p>
+<p>25 pst. av den hvilende trygden gis som et ekstrabeløp mens man jobber. Man kan returnere til aktivitetserstatning hvis man blir syk igjen.</p></td>
+<td><p>Avkortingen mot arbeidsinntekt er lik i begge ordningene.</p>
+<p>30 pst. av arbeidsinntekt opp mot 14 400 DKK.</p>
+<p>55 pst. av arbeidsinntekt ut over dette.</p></td>
+<td>70 pst.</td>
+</tr>
+</tbody>
+</table>
+
+<sup>1</sup> Werkhervatting Gedeeltelijk Arbeidsgeschikten
+
+Tabellen gir en oversikt over ytelser til personer med midlertidig eller delvis nedsatt arbeidsevne. Tabellen gir kun en oversikt over lovfestede ytelser. Eventuelle supplerende ytelser fra private forsikringer eller tjenestepensjoner er ikke inkludert. Oversikten er ikke uttømmende, f.eks. er ikke den norske kvalifiseringsstønaden inkludert, som kan ha likhetstrekk med ressursforløp i Danmark. I Danmark finnes det også en revalideringsytelse for personer som trenger et tilrettelagt forløp for å komme tilbake i arbeidsmarkedet. Ytelsen er høyere enn ressursforløpsytelsen, men etter at antall mottakere har falt over lengre tid, er det svært få mottakere av revalideringsytelse igjen.
+
+Som omtalt er det ingen tidsbegrensning i den svenske sykepengeordningen så lenge vilkårene for rett til sykepenger er oppfylt. For mange svensker med midlertidig nedsatt arbeidsevne vil dermed sykepenger fungere som en midlertidig uføreytelse. Sverige har også en midlertidig uføreytelse, aktivitetserstatning, som er rettet mot unge under 30 år. Vilkåret for å få aktivitetserstatning er at arbeidsevnen forventes å være nedsatt i minst 52 uker. Sverige har imidlertid ikke noen midlertidige uføreytelser for personer over 30 år tilsvarende ordningen med arbeidsavklaringspenger i Norge. I Danmark vil personer med nedsatt arbeidsevne som ikke har rett til sykepenger, bli tilbudt et jobbavklaringsforløp eller ressursforløp. Formålet med begge ordningene er en helhetlig innsats for å få mottakeren tilbake eller inn i arbeidslivet. Dersom alle muligheter til å komme inn i ordinært arbeid er forsøkt, kan personer med varig nedsatt arbeidsevne bli klarert for fleksjobb. Fleksjobb er en ordning som kombinerer en trygdeytelse med tilpasset arbeid i det ordinære arbeidslivet, se nærmere omtale i boks 5.1. I Nederland er målgruppen for den midlertidige uføreytelsen personer med midlertidig eller delvis nedsatt arbeidsevne. Formålet med den midlertidige ytelsen er å gi denne gruppen bedre insentiver til å utnytte sin restarbeidsevne.
+
+Figur 5.8 A gir en oversikt over kompensasjonsgradene i Norge, Sverige, Danmark og Nederland. Kompensasjonsgraden for midlertidig uføretrygd i Sverige er i utgangspunktet på omtrent samme nivå som arbeidsavklaringspenger i Norge, men maksimal inntekt som inngår i beregningsgrunnlaget er langt lavere i Sverige. Det reelle erstatningsnivået blir derfor lavere i Sverige enn i Norge. Minsteytelsen er også betydelig lavere i Sverige enn i Norge, men mottakere av minsteytelsen kan kvalifisere til særskilt bostøtte for uføre.
+
+Fleksjobb og fleksjobbytelse
+
+Danmark skiller seg ut fra de andre landene som omtales i kapitlet med en egen arbeidsrettet trygdeordning kalt fleksjobb, som er tilrettelagt arbeid i det ordinære arbeidslivet for personer som ikke kan jobbe fulltid eller med full produktivitet. Fleksjobb innvilges for fem år av gangen. Mottakere over 40 år kan få innvilget varig fleksjobb etter den første femårsperioden. Vilkåret for å få innvilget fleksjobb er at arbeidsevnen er vesentlig og varig nedsatt, og at alle muligheter for ordinært arbeid er prøvd ut. Fleksjobb fungerer som et alternativ til uføretrygd, og de fleste som blir klarert for fleksjobb har forsøkt å forbedre arbeidsevnen gjennom et ressursforløp.
+
+Når en person er klarert for fleksjobb må vedkommende selv søke på ordinære deltidsjobber eller utlyste fleksjobber. Personer som arbeider i en fleksjobb mottar en fleksjobbytelse i tillegg til lønn fra arbeidsgiver. Lønnen fra arbeidsgiver er justert for faktisk produktivitet ved at arbeidsgiver kun betaler for effektive arbeidstimer, noe som kan være lavere enn faktisk antall timer som arbeides. Dette kan blant annet skyldes at arbeidstakeren har behov for flere pauser eller arbeider i et lavere tempo. Arbeidsgiver og arbeidstaker avtaler hvor mange timer som skal avlønnes, men kommunen gir en veiledende vurdering av arbeidsevnen til mottakeren i den konkrete jobben. Størrelsen på fleksjobbytelsen er et fast beløp og uavhengig av tidligere inntekt. Beløpet tilsvarer om lag satsen for en enslig mottaker av førtidspensjon (uføretrygd). Tilskuddet avkortes mot arbeidsinntekt. Sum av lønn og tilskudd kan ikke overstige lønnen til en fulltidsarbeider i samme stilling. Arbeidet i fleksjobb skal tilsvare restarbeidsevnen. Ledige som oppfyller vilkårene for fleksjobb har rett til en ledighetsytelse. Ledighetsytelsen kan maksimalt utgjøre 89 prosent av høyeste dagpengesats og det er krav om aktiv arbeidssøking.
+
+\[Boks slutt\]
+
+I Danmark gis ressursforløpsytelsen som et fast beløp uavhengig av tidligere inntekt. Ressursforløpsytelsen tilsvarer satsen for sosialhjelp, men avkortes betydelig mildere enn sosialhjelp mot arbeidsinntekt og blir ikke behovsprøvd på bakgrunn av formue. Utbetalingene er også i Danmark lavere enn i Norge, særlig for personer med høy tidligere inntekt eller unge som bor hjemme. På den andre siden vil mottakere av ressursforløpsytelsen sitte igjen med en større del av inntekten ved arbeid sammenlignet med mottakere av arbeidsavklaringspenger. Kommunen har størsteparten av finansieringsansvaret for ressursforløpsytelsen.
+
+Figur 5.8 B viser nivået på minsteytelser for de midlertidige uføreytelsene i Norge, Sverige og Danmark som prosent av landets gjennomsnittlige fulltidslønn. I Danmark er ressursforløpsytelsen for forsørgere omtrent på nivå med minsteytelsen i arbeidsavklaringspenger, men ytelsen for ikke-forsørgere, og særlig unge hjemmeboende, er betydelig lavere i Danmark. Minsteytelsen i aktivitetserstatningen i Sverige er betydelig lavere enn minsteytelsen i arbeidsavklaringspenger i Norge. Også i Sverige er det i praksis stor forskjell mellom støtten til hjemmeboende og borteboende, siden den lave minsteytelsen kan bli supplert med en særegen bostøtte for uføre med dokumenterte boutgifter.
+
+\[:figur:figX-X.jpg\]
+
+Kompensasjonsgrad før skatt for midlertidige uføreytelser. Prosent av tidligere inntekt
+
+Beregningene bruker trygderegler fra 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Panel A viser kompensasjonsgrad før skatt for en enslig mottaker uten forsørgeransvar av hhv. arbeidsavklaringspenger, aktivitetserstatning, ressursforløpsytelse og WGA fase 1 etter tidligere inntekt. Panel A inkluderer ikke bostøtte eller ung ufør-tillegg. Ytelsene er konvertert til norske kroner. Panel B viser minsteytelsen for en enslig mottaker uten forsørgeransvar av hhv. arbeidsavklaringspenger, aktivitetserstatning og ressursforløpsytelsen som prosent av gjennomsnittlig fulltidslønn for alle lønnstakere i hhv. Norge, Sverige og Danmark. Panel B inkluderer maksimal bostøtte for uføre med boutgifter.
+
+I Norge er nivået på minsteytelsen i arbeidsavklaringspenger uavhengig av alder. I Sverige er ytelsen differensiert etter alder, men aktivitetserstatning kan ikke gis til personer som er 30 år eller eldre. I Danmark er minsteytelsen lavere for hjemmeboende under 25 år.
+
+Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
+
+I Nederland er den midlertidige uføreytelsen delt i to faser. I den første fasen er kompensasjonsgraden 70 prosent, noe høyere enn i Norge. I den andre fasen blir det fastsatt en restarbeidsevne. Dersom mottakerens arbeid tilsvarer minst 50 prosent av restarbeidsevnen vil kompensasjonsgraden fortsatt være 70 prosent, men ytelsen avkortes samtidig 70 prosent mot arbeidsinntekten. Mottakere som i liten grad benytter arbeidsevnen, vil derimot få et betydelig inntektstap, og kun motta 70 prosent av minstelønnen justert for graderingen av ytelsen. Nederland skiller seg ut også her ved at virksomhetene betaler en erfaringsbasert forsikringspremie, som beregnes ut fra historiske tall på hvor mange av virksomhetens ansatte som har gått over til midlertidig uføretrygd. Den midlertidige uføreytelsen ble innført i 2006. Om lag 75 prosent av nye mottakere av uføreytelser siden reformen i 2006 mottar den midlertidige uføreytelsen istedenfor varig uføretrygd.
+
+Varige uføreytelser
+
+Tabell 5.5 gir en overordnet oversikt over varige uføreytelser. I Sverige, Danmark og Nederland er det et særskilt regelverk for unge. I Sverige og Danmark er varig uføretrygd med visse unntak ikke tilgjengelige for personer under henholdsvis 30 og 40 år. I Sverige vil også uføre under 30 år som oppfyller inngangsvilkåret motta en lavere minsteytelse enn personer over 30 år. Nederland har en egen ytelse rettet mot unge uten tidligere inntekt med en alvorlig langvarig sykdom eller funksjonshemming. Ytelsen for unge uføre i Nederland er lavere for personer mellom 18 og 21 år.
+
+I Sverige er vilkårene for å få innvilget varig uføretrygd (sjukersättning) i utgangspunktet at man har fylt 30 år og trolig aldri vil kunne arbeide heltid, heller ikke i tilpasset arbeid eller med lønnstilskudd. Personer under 30 år kan få innvilget varig uføretrygd dersom de ikke kan jobbe i det hele tatt og er uten utsikter til forbedring. Både regelverket og praktiseringen av regelverket for å få innvilget varig uføretrygd i Sverige har blitt strammet inn flere ganger siden midten av 1990-tallet, se avsnitt 5.7.1.
+
+I Danmark er vilkåret for å få innvilget varig uføretrygd (førtidspensjon) at man ikke vil kunne ha mulighet til å arbeide i verken ordinær stilling eller i en fleksjobb. For personer med restarbeidsevne kan dermed fleksjobb fungere som en varig uføreytelse. Danmark skiller seg videre ut fra de øvrige landene ved at det som hovedregel er kommunen som har ansvaret for å sette i gang prosessen som kan lede fram til innvilgelse av uføretrygd. Loven spesifiserer dermed ikke lenger en individuell rett til å få uføretrygd hvis visse vilkår er oppfylt, men overlater i stedet til kommunen å vurdere når bestrebelsene på rehabilitering og arbeidsmarkedsintegrasjon skal avsluttes (Pedersen m.fl. 2019).
+
+Hovedtrekk ved varig uføretrygd i Norge, Sverige, Danmark og Nederland
+
+05J1xx2
+
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Norge</th>
+<th>Sverige</th>
+<th>Danmark</th>
+<th>Nederland</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ytelse</td>
+<td>Uføretrygd</td>
+<td>Sjukersättning</td>
+<td>Førtidspensjon</td>
+<td><p>Wajong</p>
+<p>Varig uføretrygd (IVA)<sup>1</sup></p></td>
+</tr>
+<tr class="even">
+<td>Inngangsvilkår/målgruppe</td>
+<td>Inntektsevnen er varig nedsatt med minst 50 pst. grunnet sykdom og/eller skade. For personer som kommer fra arbeidsavklaringspenger er det tilstrekkelig at inntektsevnen er nedsatt med 40 pst.</td>
+<td><p>Personer over 30 år med arbeidsevne som er varig nedsatt med minst 25 pst. uten utsikt til bedring.</p>
+<p>Personer under 30 år med arbeidsevne som er varig nedsatt med 100 pst. uten utsikt til bedring.</p></td>
+<td><p>Mottaker må i utgangspunktet være over 40 år. Ikke mulig å arbeide i en ordinær stilling eller fleksjobb.</p>
+<p>Unntak for 40-årsgrensen dersom det er åpenbart at arbeidsevnen ikke kan forbedres.</p></td>
+<td><p><em>Wajong</em></p>
+<p>Unge uten tidligere inntekt med en alvorlig og langvarig sykdom eller funksjonshemming.</p>
+<p>Kan innvilges til uføre når de fyller 18 år.</p>
+<p>Kan også innvilges til unge mellom 19 og 30 år som ble uføre mens de studerte.</p>
+<p><em>IVA</em></p>
+<p>Uføre med tidligere arbeidsinntekt. Arbeidsevnen er varig nedsatt med minst 80 pst.</p></td>
+</tr>
+<tr class="odd">
+<td>Erstatningsnivå</td>
+<td><p>66 pst. av tidligere inntekt opp til 6 G.</p>
+<p>Minsteytelser:</p>
+<p>Mellom 2,28 G og 2,91 G.</p>
+<p>Se tabell 5.1 for detaljer.</p></td>
+<td><p>64,7 pst. av tidligere inntekt. Maksimal utbetaling er 18 400 SEK per måned.</p>
+<p>Minsteytelse: Mellom 8 455 og 9 403 SEK per måned for mottakere under 30 år. For personer over 30 år er minsteytelsen 9 593 SEK per måned.</p>
+<p>Kan få særegen bostøtte for uføre.</p></td>
+<td><p>Enslige: 19 000 DKK per måned.</p>
+<p>Gifte/Samboende: 16 000 DKK per måned.</p></td>
+<td><p><em>Wajong</em></p>
+<p>75 pst. av minstelønnen (1 594 euro per måned for personer over 22 år. Mellom 757 og 1 355 euro for personer mellom 18 og 21 år)</p>
+<p><em>IVA</em></p>
+<p>75 pst. av tidligere inntekt opp til 4 600 euro i måneden, eller om lag 530 000 NOK årlig.</p></td>
+</tr>
+<tr class="even">
+<td>Gradering</td>
+<td>Ja</td>
+<td><p>Personer over 30 år kan få uføretrygd med 25, 50 eller 75 pst. gradering.</p>
+<p>Hvis man har mottatt uføretrygd i ett år kan man søke om «hvilende» trygd i to år mens man jobber. Andelen av trygden som blir hvilende avhenger av hvor mye man jobber.</p>
+<p>25 pst. av den hvilende trygden gis som et ekstrabeløp mens man arbeider. Man kan returnere til uføretrygd hvis man blir syk igjen.</p></td>
+<td>Nei, nye mottakere med restarbeidsevne skal i utgangspunktet delta i fleksjobbordningen.</td>
+<td>Nei</td>
+</tr>
+<tr class="odd">
+<td>Varighet og finansiering</td>
+<td>Varig ytelse finansiert av staten.</td>
+<td>Varig ytelse finansiert av staten.</td>
+<td>Varig ytelse finansiert av staten.</td>
+<td>Varig ytelse finansiert av staten.</td>
+</tr>
+</tbody>
+</table>
+
+<sup>1</sup> Inkomensvoorziening Volledig Arbeidsongeschikten
+
+Tabellen gir en oversikt over de lovfestede varige uføreytelsene. Eventuelle supplerende ytelser gjennom private forsikringer eller tjenestepensjonsordninger er ikke inkludert.
+
+Figur 5.9 viser nivået på de varige uføreytelsene i Norge, Sverige, Danmark og Nederland sammenlignet med tidligere inntekt. Figur 5.10 viser nivået på minsteytelsen i Norge, Sverige og Danmark som prosent sammenlignet med gjennomsnittslønnen i landet. For den svenske uføretrygden er erstatningsnivåene de samme som for aktivitetserstatning, dvs. betydelig lavere enn i Norge. Men som i Norge har mange arbeidstakere i Sverige og Danmark tariffavtaler eller forsikringer som gir en høyere kompensasjonsgrad enn figuren viser.
+
+\[:figur:figX-X.jpg\]
+
+Kompensasjonsgrad før skatt for varig uføretrygd. Prosent av tidligere inntekt
+
+Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Figuren viser nivå før skatt for en enslig mottaker av varig uføretrygd. Figuren inkluderer ikke bostøtte eller ung ufør-tillegg. Ytelsene er konvertert til norske kroner.
+
+Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
+
+\[:figur:figX-X.jpg\]
+
+Nivå på minsteytelse i prosent av gjennomsnittslønn
+
+Beregningene bruker trygderegler for 2018 og grunnbeløp i folketrygden per 1. mai 2018 (96 883 kroner). Figuren viser minsteytelsen før skatt for en enslig mottaker av varig uføretrygd som prosent av gjennomsnittlig fulltidslønn for alle lønnstakere i hhv. Norge, Sverige og Danmark. Figuren inkluderer maksimal bostøtte for uføre med boutgifter. Minsteytelsene for enslige uføre i Norge er for høye til å kvalifisere for bostøtte..
+
+Arbeids- og velferdsdirektoratet, Försäkringskassan, borger.dk, Europakommisjonen og egne beregninger
+
+I Danmark gis førtidspensjon med et fast beløp uavhengig av tidligere inntekt. Satsene er høyere enn satsen for ressursforløpsytelse. Sammenlignet med Norge er kompensasjonsgraden betydelig lavere for mottakere med tidligere høy inntekt. For personer med lav tidligere inntekt er imidlertid kompensasjonsgraden høyere i Danmark.
+
+I Nederland gis varig uføretrygd kun til personer som har minst 80 prosent nedsatt arbeidsevne, og ikke har mulighet til å forbedre arbeidsevnen. Kompensasjonsgraden for varig uføretrygd i Nederland er noe høyere enn i Norge, men det er ingen minsteytelse i den nederlandske uføretrygden, med unntak av i Wajong, uføreytelsen for personer som blir uføre i ung alder.
+
+Jobbskattefradrag
+
+Sverige, Danmark og Nederland har jobbskattefradrag, som Norge ikke har. Jobbskattefradrag er et fradrag i skatten eller i inntekten som inngår i skattegrunnlaget, som bare gis til sysselsatte. Hovedformålene med jobbskattefradrag er å forbedre insentivene til arbeid og øke inntekten til lavlønnsgrupper.
+
+Hovedtrekk ved jobbskattefradrag
+
+05J1xx2
+
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Type fradrag</th>
+<th>Innfasing</th>
+<th>Maksimal reduksjon i inntektsskatten</th>
+<th>Utfasing</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sverige – «jobbskatteavdraget»</td>
+<td><p>Fradrag i skatten for alle arbeidstakere</p>
+<p>Fradraget er større for arbeidstakere som har fylt 65 år.</p></td>
+<td><p>Størrelsen på skattefradraget avhenger av kommunal skattesats. Fases inn fram mot inntekt på 367 640 SEK, men den prosentvise skattereduksjonen er størst for lavere inntektsnivåer.</p>
+<p>For personer over 65 år fases fradraget inn med 20 pst. fram til 100 000 SEK og med 5 pst. for inntekt mellom 100 000 og 300 000 SEK.</p></td>
+<td><p>27 190 SEK<sup>1</sup></p>
+<p>30 00 SEK for arbeidstakere som har fylt 65 år.</p></td>
+<td><p>Fases ut med 3 pst. for inntekter mellom 616 000 og 1 500 000 SEK.</p>
+<p>Fases ut med 3 pst. for inntekter over 600 000 for arbeidstakere som har fylt 65 år.</p></td>
+</tr>
+<tr class="even">
+<td>Danmark – «beskjeftigelsesfradrag» + fradrag for enslige forsørgere</td>
+<td>Fradrag i skattbar inntekt for alle arbeidstakere + et ekstra fradrag for arbeidende enslige forsørgere.</td>
+<td><p>Fases inn med en sats på 9,5 pst. fram til 350 000 DKK.</p>
+<p>Det ekstra fradraget for enslige forsørgere fases inn med en sats på 6 pst.</p></td>
+<td><p>11 100 DKK<sup>2</sup></p>
+<p>7 070 DKK for enslige forsørgere.<sup>3</sup></p></td>
+<td>Ingen utfasing</td>
+</tr>
+<tr class="odd">
+<td>Nederland – «arbeidskorting»</td>
+<td>Fradrag i inntekt for alle arbeidstakere.</td>
+<td>Fases inn med en sats på 1,7 pst. for inntekter opp til 9 309 euro og en sats på 28,3 pst. for inntekter mellom 9 309 og 20 108 euro.</td>
+<td>3 223 euro</td>
+<td>Fases ut med 3,6 pst. for inntekter over 32 444 euro.</td>
+</tr>
+<tr class="even">
+<td>Nederland – «forsørgerfradrag»</td>
+<td>Fradrag i skatten for to grupper i arbeid: 1) enslige forsørgere; 2) forsørger nummer to i husholdningen.</td>
+<td><p>Skattefradrag på 1 043 euro dersom arbeidsinntekt er minst 4 895 euro.</p>
+<p>Fradraget fases deretter inn med en sats på 6,2 pst. for inntekter mellom 4 895 og 30 803 euro.</p></td>
+<td>2 778 euro</td>
+<td>Ingen utfasing</td>
+</tr>
+</tbody>
+</table>
+
+Regelverk fra 2018
+
+<sup>1</sup> Forutsetter gjennomsnittlig kommunalskatt.
+
+<sup>2</sup> Maksimalt fradrag er 33 300 DKK. Legger til grunn en gjennomsnittskatt på 33,33 pst.
+
+<sup>3</sup> Maksimalt fradrag er 55 500 DKK. Legger til grunn en gjennomsnittskatt på 33,33 pst.
+
+Laun (2019)
+
+I 2007 innførte Sverige jobbskatteavdraget (JSA) som et fradrag i skatt som betales på lønn og aktiv næringsvirksomhet. Ordningen ble gradvis utvidet fram til 2011. Skattefradraget er større for personer over 65 år, som følge av et ønske om å stimulere arbeidstilbudet til eldre arbeidstakere. JSA innebærer at gjennomsnittsskatten er lavere for alle som mottar fradraget, mens marginalskatten reduseres for inntekter under 367 640 SEK. Marginalskatten øker imidlertid med tre prosent for inntekter mellom 616 000 og 1 500 000 SEK, som er inntektsintervallet der fradraget i skatten fases ut.
+
+Danmark innførte en fradragsordning for lønnsinntekt i beregningen av kommunalskatten i 2004 (*Beskæftigelsesfradrag*). I 2012 ble det besluttet å trappe opp inntektsfradraget til 10,65 prosent i perioden fram til 2022. Samtidig ble det innført et ekstra fradrag i lønnsinntekten for enslige forsørgere som vil utgjøre 6,25 prosent i 2019, begrunnet med at særlig enslige forsørgere blir rammet av høy avkortning av trygdeytelser. Den danske ordningen har ikke noen utfasing av fradraget ved høyere lønnsinntekter.
+
+I 2018 innførte den danske regjeringen et nytt *Jobfradrag* på lønnsinntekt som ikke er vist i tabellen. Fradraget utgjør 4,5 prosent av bruttolønnen mellom 187 500 og 243 000 DKK. Maksimalt vil *Jobfradraget* utgjøre 2 500 kroner årlig fra 2020, noe som gir en skattereduksjon på 650 kroner årlig i gjennomsnitt.
+
+I Nederland ble flere ulike typer jobbskattefradrag innført i forbindelse med en stor skattereform i 2001. Nederland har et jobbskattefradrag rettet mot alle arbeidstakere, samt et eget jobbskattefradrag rettet mot enslige forsørgere og forsørger nummer to i husholdningen. Begrunnelsen for et målrettet fradrag for enslige forsørgere og ektefeller er at disse gruppene ofte står overfor svært høye direkte og indirekte skattesatser. Verdien av skattefradragene i Nederland er høy, samtidig som det generelle jobbskattefradraget fases ut fra et langt lavere nivå enn i Sverige.
+
+Jobbskattefradrag er nærmere omtalt i eget digitalt vedlegg, se Laun (2019).
+
+### Forskjeller og likheter på systemnivå
+
+Institutt for samfunnsforskning (ISF) har sammenlignet inntektssikringssystemene i de nordiske landene, Nederland, Tyskland og Storbritannia, se Pedersen m.fl. (2019).
+
+Studien finner at de norske helserelaterte ytelsene er mer sjenerøse enn ordningene i de andre landene ISF har undersøkt, med en kombinasjon av høy universell minstesikring og høy standardsikring for personer med opptjening. Norge er det eneste landet i undersøkelsen med en offentlig sykepengeordning som gir 100 prosent lønnskompensasjon i ett år. Arbeidsgivere i Norge og Finland har også mindre direkte finansieringsansvar for de ansattes sykepengerettigheter enn de andre landene i undersøkelsen.
+
+Pedersen m.fl. (2019) finner at den norske arbeidsledighetstrygden skiller seg i liten grad fra de andre landene i studien når det kommer til sjenerøsitet og andre vilkår. Unntaket er Storbritannia som har en lite sjenerøs arbeidsledighetstrygd. Den norske sosialhjelpen er heller ikke spesielt sjenerøs sammenlignet med de andre landene når man ser på de statlige veiledende satsene for stønad til livsopphold, og ordningen i Norge har et sterkere residualt og mindre rettighetsorientert preg enn ordningene i enkelte andre land. Et sentralt særtrekk ved det norske systemet er derfor at de helserelaterte ytelsene er klart høyere og mer tilgjengelige enn de ikke-helserelaterte ytelsene for befolkningen i yrkesaktiv alder (Pedersen m.fl. 2019).

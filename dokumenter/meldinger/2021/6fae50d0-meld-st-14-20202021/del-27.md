@@ -1,375 +1,122 @@
-# Meld. St. 14 (2020–2021), del 27 av 27 (side 307–312)
+# Meld. St. 14 (2020–2021), del 27 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 307]
+## Oppsummering av strategier for en innovativ og effektiv offentlig sektor
 
-2020–2021
+En effektiv og fremtidsrettet offentlig sektor er del av regjeringens strategi for et bærekraftig velferdssamfunn. Offentlig sektor utfører mange oppgaver i det norske samfunnet og bør være effektivt innrettet for å opprettholde tilliten mellom innbyggere og offentlige myndigheter, og ikke sløse med fellesskapets midler. Innovasjon er avgjørende for å utvikle tjenestetilbudet i takt med at samfunnet endrer seg. Offentlige virksomheter må ta i bruk ny teknologi og jobbe smartere, slik at vi kan fortsette å utvikle og finansiere gode tjenester. Gode insentiver til innovasjon og effektiv ressursbruk er avgjørende for å oppnå dette.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Regjeringens strategier for offentlig sektor er:
 
-12.4.3 Felles ansvar for kostnadseffektivitet
-og samfunnsnytte
-Staten må ta et helhetlig perspektiv når den investerer. Fagmyndigheter og lokale myndigheter har
-en viktig rolle for å ivareta sentrale hensyn. Det
-gjelder for eksempel effektiv og rasjonell bruk av
-arealer, barn og unges oppvekstsvilkår, miljø og
-kulturminner. Dette påvirker rammebetingelsene
-og stiller krav til virksomheter som skal gjennomføre investeringer. Fagmyndigheter og lokale
-myndigheter har samtidig et ansvar for å bidra til
-at deres hensyn kan ivaretas mest mulig effektivt,
-og må også ta hensyn til at økte kostnader i et prosjekt reduserer muligheten til å gjennomføre
-andre ønskede tiltak. Dette tilsier at sektorovergripende krav og regulering innen ulike områder
-fastsettes slik at de legger til rette for å bli ivaretatt på en mest mulig kostnadseffektiv måte. Det
-innebærer også at håndhevelsen av gjeldende
-krav og forventninger til enkeltprosjekter innrettes med sikte på kostnadseffektivitet.
-Planleggingssystemet fremmer ulike brukerinteresser, sektorinteresser og lokale hensyn
-uten nødvendigvis å ta inn over seg virkningene
-for samfunnet som helhet. Forskning peker på at
-dette er en av årsakene til at investeringer blir
-dyrere gjennom planleggingsfasen. Det er særlig
-fare for kostbare endringer i tilfeller der nytten tilfaller en begrenset gruppe eller region uten at
-dette forplikter mottakerne økonomisk eller på
-annen måte.11 Det kan også være en utfordring
-hvordan investeringsbeslutninger i virksomheter
-med klart definerte sektormandat skal ta hensyn
-til virkningene deres tiltak har på andre samfunnsområder på en god måte. Dette drøftes i en gjennomgang av prosjektmodeller i statlige foretak og
-statsaksjeselskaper.12 OECD har også pekt på
-kostnadsøkninger gjennom planprosessen, og
-anbefalte i landrapporten om Norge fra 2018 økt
-statlig styring av planleggingen av investeringer i
-transportsektoren for å gi bedre sammenheng
-mellom målene for ulike sektorer, og for å redusere kostnadskrevende endringer i planleggingsprosessen.
+- *Ansvarsplassering på riktig forvaltningsnivå*. Det er viktig med gode insentiver slik at nivået med ansvar for oppgaveløsingen også bærer finansieringen. Prinsippet med generalistkommuner fordrer en hensiktsmessig kommunestruktur. Det skal fortsatt legges til rette for kommunesammenslåinger for å sikre innbyggerne gode tjenester i årene som kommer.
 
-11
+- *Organisering som er tilpasset ny teknologi og endrede arbeidsformer*. Det må jobbes aktivt med å høste gevinstene av innovasjon og ny teknologi, både for å opprettholde høy kvalitet på tjenestene og for mest mulig effektiv drift. Nye organiseringsformer og teknologi skal legge til rette for at offentlige kompetansearbeidsplasser fortsatt kan være spredt utover i landet. Lokalisering av statlige arbeidsplasser skal også ta hensyn til kostnader og muligheten for rekruttering av stabile og kompetente fagmiljøer.
 
-Samset, K. et al. (2014). Mot sin hensikt: Perverse insentiver – om offentlige investeringsprosjekter som ikke forplikter. NTNU. Concept-rapport. Nr. 40.
-12
-Volden, G.H. & B. Andersen (Red.) (2019). Ekstern kvalitetssikring av investeringsprosjekter i statlige foretak og
-statsaksjeselskaper: En gjennomgang av prosjektmodeller
-og kvalitetssikring for de regionale helseforetakene, Statnett (OED), Avinor, Bane NOR og NyeVeier. NTNU. Concept arbeidsrapport. Nr. 2019-7.
+- *Samordning av arbeidet med digitalisering:* Det skal legges vekt på å dra nytte av, og forsterke, stordriftsfordeler og nettverkseffekter knyttet til ny teknologi. Dette oppnås blant annet gjennom standardisering, samarbeid om løsninger og arbeid for teknologispredning mellom sektorer og forvaltningsnivåer.
 
-305
+- *Styring og ledelse for innovasjon:* Offentlige virksomheter må gis handlingsrom og insentiver til innovasjon. Ledere må utvikle kultur og kompetanse for innovasjon. Offentlige virksomheter må søke nye former for samarbeid, også med privat sektor og sosiale entreprenører. Offentlige tjenester skal ta utgangspunkt i brukernes behov og være samordnet på tvers av sektorer, forvaltningsnivåer og virksomheter der det gir bedre løsninger.
 
-Nye krav og ønsker kan komme fra brukere,
-fagmyndigheter samt kommuner og fylkeskommuner som skal ivareta kryssende hensyn som
-for eksempel miljø eller arealplanlegging. Plan- og
-bygningsloven setter viktige rammer slik at planleggingen fremmer helhet ved at sektorer, oppgaver og interesser i et område ses i sammenheng
-gjennom samordning og samarbeid mellom
-berørte. Slik involvering er nyttig fordi man gjennom planarbeidet får mer detaljert kunnskap om
-ulike tema, som for eksempel naturmangfold,
-jordvern, kulturminner, støy, grunnforhold m.m.
-Statlige innsigelser på kommunale reguleringsplaner fordelt på tema gir en indikasjon om hvilke
-områder som er sentrale. Basert på tall fra 2016
-fordeler dette seg på temaene transport (18,1
-pst.), flom (7,9 pst.), utbyggingsmønster (9,6 pst.),
-forurensning/støy (9,1 pst.), områdestabilitet/
-skredfare (9,1 pst.), barn og unges oppvekstsvilkår (7,2 pst.) og kulturminner/kulturlandskap
-(7,2 pst.).
-Det vil ofte være rom for skjønn i hvordan
-lokale hensyn og fagmyndigheters ansvar skal ivaretas. En områdegjennomgang av Statens vegvesen fra 2017/2018 gir gode eksempler på hvordan
-krav fra kommuner og pressgrupper har vært
-kostnadsdrivende i planleggingsfasen for veiprosjektet. Det har skjedd blant annet gjennom krav
-til hvilken rekkefølge utbygging skal skje og til
-utvikling av sentrum i tettsteder og byer i tilknytning til store veiprosjekter. For et prosjekt ble det
-for eksempel avdekket mulige kostnadsbesparelser på 25–30 pst. sammenlignet med alternativet
-som ligger inne i Nasjonal transportplan 2018–
-2029, der deler av besparelsen var knyttet til
-lokale tiltak, som for eksempel sentrums- og miljøtiltak. Kostnader knyttet til miljøkrav er anslått
-til mellom 1–10 pst. av investeringskostnadene
-generelt, med enkelte eksempler der disse kommer opp i 20–25 pst. Da er det potensial for å ivareta samfunnsinteressene som kravene representerer, på en mer kostnadseffektiv måte.13
-Når ulike hensyn veies mot hverandre, må
-kostnadseffektivitet vektlegges i den samlede vurderingen. Det vil gi bedre rammebetingelser for
-privat næringsliv og bidra til å ivareta bærekraftige offentlige finanser. Det fremgår av Nasjonale
-forventninger til regional og kommunal planlegging
-2019–2023 at regjeringen forventer at fylkeskommunene og kommunene vektlegger kostnadseffektivitet for private og offentlige aktører på kommunalt, fylkeskommunalt og statlig nivå i sin plan13
+- *Gevinstrealisering og frigjøring av ressurser:* Gevinster av digitalisering og forenkling av regelverk, tjenesteproduksjon og arbeidsprosesser skal synliggjøres og realiseres i form av bedre tjenester og budsjettbesparelser. Gevinstrealisering vil også innebære frigjøring av arbeidskraft til andre sektorer der det er hensiktsmessig.
 
-Capgemini Consulting (2017). Områdegjennomgang av
-Statens vegvesen. Rapport.
+# Bærekraftige velferdsordninger
 
-[Side 308]
+## Innledning
 
-306
+Norge har gode og omfattende velferdsordninger. De omfatter alle og er i hovedsak finansiert over offentlige budsjetter. I internasjonal sammenheng har Norge et meget godt velferdssystem. Velferdsordningene legger til rette for god helse, inntektssikring og omfordeling, og de gir et godt grunnlag for å håndtere både økonomiske og helsetruende kriser. Universelle velferdsordninger som tar vare på barn og eldre, har vært viktige for kvinners muligheter til å delta i arbeidslivet og for likestilling. Et godt velferdssystem bidrar dermed til flere sentrale bærekraftsmål.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Bærekraften til velferdssamfunnet utfordres når en økende andel av befolkningen ikke arbeider. Det er et gode både for den enkelte og for oss som samfunn at vi lever lenger. Utgiftene til pensjoner og helse- og omsorgstjenester vil imidlertid øke kraftig med en aldrende befolkning, og finansieringen av velferdssamfunnet vil kreve mer av dem som er i arbeidsfør alder.
 
-legging. Den samme forventingen gjelder også
-statlige aktører som stiller krav til prosjekter.
-Dette gir grunnlag for en økt vektlegging av kostnadseffektivitet i planprosessene. Det gjelder når
-kommunen og vedkommende innsigelsesorgan
-skal bli enige om planløsningen, i statsforvalterens mekling eller i siste instans når Kommunalog moderniseringsdepartementet treffer beslutning i en innsigelsessak. Over tid vil dette bidra til
-mer kostnadseffektive løsninger i statlige investeringer.
-Gjennom regionreformen legger regjeringen
-opp til en mer forpliktende regional planlegging
-som ser de ulike statlige interessene i sammenheng. I Meld. St. 6 (2018–2019) Oppgaver til nye
-regioner, forutsettes det at statlige organer deltar i
-de regionale planprosessene på en mer aktiv måte
-enn de har gjort til nå. Departementene vil
-pålegge sine underliggende etater aktiv og forpliktende deltakelse i planprosesser. Statsforvalteren
-skal i større grad samordne og avklare eventuelle
-motstridende statlige interesser i det regionale
-planarbeidet. Slik samordning gir staten økt
-mulighet til å prioritere mellom ulike hensyn i lys
-av hvordan nytte og kostnader i prosjektet påvirkes. Det er fortsatt for tidlig å si i hvor stor grad
-dette potensialet blir utnyttet tilstrekkelig og gir
-ønskede virkninger.
+Dette kapitlet vurderer velferdsordningene, både i form av tjenester og økonomiske ytelser. Kapittel 8 presenterte økt sysselsetting og effektiv ressursbruk som regjeringens hovedstrategier i møte med de langsiktige utfordringene i offentlige finanser. Velferdsordningene er viktige for bærekraften i offentlige finanser både fordi de påvirker insentiver til arbeid (omtalt i kapittel 9), og fordi det er viktig med effektiv ressursbruk av en så stor del av de totale utgiftene. Behovsveksten fremover vil være størst i helse- og omsorgssektoren, og kapitlet vil i stor grad belyse utfordringer og strategier for denne sektoren.
 
-12.4.4 God prioritering i en verden i endring
-Når staten investerer, må den prioritere prosjekter
-som ivaretar innbyggernes behov best mulig og til
-lavest mulig kostnad. Det vil si at man i utgangspunktet bør prioritere de mest samfunnsøkonomisk lønnsomme prosjektene.
-På noen områder er det fastsatt systemer der
-investeringer styres i et porteføljeperspektiv og
-prioriteres etter samfunnsøkonomisk lønnsomhet. Eksempelvis bygger, eier og driver Statnett
-det sentrale strømnettet og har i sitt mandat at de
-skal prioritere samfunnsøkonomisk lønnsomme
-investeringer. Det statlige selskapet Nye Veier har
-et tilsvarende mandat for veinettet de har ansvar
-for. NVEs sikringstiltak mot flom og skred prioriteres ut fra de som har høyest samfunnsmessig
-nytte i forhold til kostnadene, og der det kan være
-fare for liv og helse.
-På andre områder er det imidlertid svakere
-kobling mellom samfunnsøkonomisk lønnsomhet
-og prioritering. En større områdegjennomgang av
-bygge- og eiendomspolitikken i statlig sivil sektor
-pekte på at økt grad av porteføljestyring samt mer
-konkrete krav om kostnadseffektive løsninger
-kan bidra til at det planlegges mer kostnadseffek-
+Å sikre bærekraftige velferdsordninger når befolkningen blir eldre, vil kreve innsats på mange felt. Velferdsordningene må tilpasses til behovene de skal møte, og tjenestene som tilbys, må produseres effektivt. Forebyggende innsats for å redusere behovsveksten er en viktig del av løsningen i tiden fremover. Koronapandemien viser viktigheten av å planlegge også for store kriser og ha god beredskap når sentrale samfunnsfunksjoner og folks helse trues.
 
-2020–2021
+Effektiv ressursbruk kan oppnås med god kunnskap om virkninger av tiltak, systematiske sammenlikninger av tjenestetilbud og god utnyttelse av teknologiske fremskritt. Samtidig vil det bli stadig viktigere å gjøre bevisste valg om hva velferdstilbudene skal omfatte, og ha gode, transparente systemer for prioritering. Privat medfinansiering kan være til hjelp og bidra til mer målrettet ressursbruk for enkelte tjenester. Dette kapitlet viser hvordan ulike delstrategier kan bidra til å ruste og videreutvikle velferdsordningene for fremtiden. Vi må bevare det beste i vår velferdsmodell, samtidig som ordningene må gjøres i stand til å møte utfordringene fremover. Vi må forberede oss på både de langsiktige demografiske endringene og på mer overraskende og kortsiktige utfordringer som vil kunne utfordre oss i fremtiden, slik koronapandemien er et eksempel på. Målet er å sikre velferdsordninger som er fremtidsrettede, har tillit i befolkningen og kan opprettholdes innenfor bærekraftige offentlige finanser.
 
-tivt og øke den samfunnsmessige nytten. Gjennomgangen viste at det i begrenset grad gjøres
-helhetlige vurderinger på tvers av sektorer i den
-tidlige planleggingen av nye byggeprosjekter. Det
-gjøres også i liten grad systematiske vurderinger
-av prosjekter innenfor en sektor, det vil si innenfor
-det enkelte departement sin portefølje av byggeprosjekter. Statsbygg må tilpasse sin virksomhet
-til den samlede oppdragsmengden og har ikke
-mulighet til å prioritere porteføljen av byggeprosjektene slik at samfunnet får mest mulig igjen per
-investerte krone. Områdegjennomgangen viste at
-det ikke er tydelig hvem som har ansvaret for å
-gjøre slike vurderinger. Regjeringen arbeider
-aktivt med ytterligere tiltak og vil komme tilbake
-med oppfølging av funnene i områdegjennomgangen.
-I sin landrapport om Norge fra 2018 var OECD
-spesielt kritisk til den svake sammenhengen mellom samfunnsøkonomisk lønnsomhet og hvilke
-prosjekter som velges innen transportsektoren.
-OECD pekte på at mens mange høytrafikkerte
-veier har lav standard, investeres betydelige midler i utvalgte dyre prosjekter. Også i sin rapport
-om vekst og utvikling fra 2019 Going for Growth
-anbefaler organisasjonen Norge å styrke rollen
-nytte-kostnadsanalyser har ved valg av infrastrukturprosjekter. Produktivitetskommisjonen drøftet
-kilder til dårlige prioriteringer og ineffektiv ressursutnyttelse i samferdselssektoren i sin første
-rapport (NOU 2015: 1). Den trakk frem at samfunnsøkonomisk lønnsomhet ikke hadde en fremtredende plass i de overordnede målene for transportpolitikken. Videre pekte den på at målene i
-transportpolitikken delvis stod i motsetning til
-hverandre, uten at det var avklart hvordan slike
-målkonflikter skulle løses.
-Med Nasjonal transportplan 2022–2033 innfører regjeringen nå porteføljestyring i større grad i
-flere transportvirksomheter. Samfunnsøkonomisk
-lønnsomhet vil være hovedkriteriet for prioritering, og «mer for pengene» er satt som ett av fem
-hovedmål for transportplanen. Hensikten er å
-legge til rette for forutsigbarhet i forholdet mellom planlegging og gjennomføring, samtidig som
-planen også skal utformes så fleksibelt at det kan
-tas hensyn til endringer i behov og handlingsrom
-som vil komme i planperioden.Virksomhetene
-skal i prioriteringsarbeidet vurdere alternative
-måter å løse utfordringene på. Dette vil gi en overordnet tilnærming for prioritering av prosjekter
-og tiltak som skal løse de viktigste utfordringene
-og transportbehovene fremover. I første seksårsperiode skal det omtales prosjekter som kan løse
-disse utfordringene. I andre seksårsperiode skal
+Punkt 11.2 viser at velferdsordningene utgjør en stor del av de offentlige utgiftene og påvirker livene våre på mange måter. I punkt 11.3 redegjøres det for sentrale utviklingstrekk og utfordringer. En eldre befolkning vil kreve økt ressursinnsats. I punkt 11.4 presenteres strategier for å møte utfordringene. Det omfatter gode systemer for prioritering (11.4.1), kunnskapsbaserte ordninger og tjenester (11.4.2), forebygging og tilrettelegging (11.4.3), god utnyttelse av teknologiske fremskritt (11.4.4), privat medfinansiering av noen tjenester (11.4.5) og tilpasning og fornyelse av velferdsordninger (11.4.6). Avslutningsvis oppsummeres strategiene for bærekraftige velferdsordninger i punkt 11.5.
 
-[Side 309]
+## Velferdsordningenes størrelse og betydning
 
-2020–2021
+Velferdssamfunnet har utviklet seg parallelt med og vært en drivkraft for store forbedringer i levekår og helsetilstand. For hundre år siden var folkehelsen preget av infeksjonssykdommer.[^257] Bekjempelsen av slike sykdommer, blant annet gjennom vaksinasjon av barn, har sammen med bedre kosthold, boforhold og hygiene over tid bidratt til at flere barn vokser opp og til bedre helse.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Senere overtok kroniske sykdommer, særlig hjerte- og karlidelser, som den viktigste helseutfordningen. Fra 1980-tallet har forekomsten av hjerte- og karlidelser blitt redusert. HIV-epidemien rammet verden verden på 1980-tallet og er fortsatt en stor global utfordring blant annet fordi det ikke har lykkes å utvikle en vaksine. Sammen med den pågående koronapandemien viser dette at infeksjonssykdommer fortsatt kan utgjøre en stor trussel for folkehelsen.
 
-det foreslås ressursbruk som kan løse utfordringene i ulike korridorer/områder, ikke på prosjektnivå.
-At et enkeltprosjekt er samfunnsøkonomisk
-lønnsomt, betyr ikke nødvendigvis at det bør gjennomføres. For det første må det være mer lønnsomt enn alternativene prosjektet vurderes opp
-mot, og det må vurderes om det er tilgjengelige
-midler til gjennomføring. For det andre vil det
-innen de fleste sektorer være mål og hensyn som
-kommer i tillegg til virkningene som inngår i vurdering av samfunnsøkonomisk lønnsomhet eller
-som vektes annerledes. Det kan for eksempel
-gjelde prinsipielle spørsmål, eller spørsmål om
-økonomisk eller geografisk fordeling. Samfunnsøkonomiske analyser med tilhørende fordelingsanalyser og eventuelle drøftinger av andre hensyn
-gir også i disse tilfeller verdifull informasjon for å
-gjøre avveiningene på best mulig måte.
-Slike analyser kan også være til nytte når man
-skal vurdere innspill fra grupper som særlig berøres av tiltaket. Godt organiserte særinteresser kan
-argumentere sterkt for at et konkret prosjekt bør
-realiseres på tross av lav lønnsomhet. Det
-omvendte kan også gjelde ved at en liten gruppe
-kan tape mye på noe som er godt for samfunnet
-som helhet. Da kan man vurdere om gruppen
-som taper bør kompenseres. Det sentrale er at staten kjenner konsekvensene for innbyggerne, slik
-at behov samlet sett kan ivaretas best mulig.
-Det er et mål for regjeringen å ha levende
-lokalsamfunn og vekst i hele landet, se Meld. St. 5
-(2019–2020) Levende lokalsamfunn for fremtiden.
-Vektlegging av samfunnsøkonomisk lønnsomhet
-blir ofte fremstilt som at det står i motsetning til å
-ta hensyn til sterke distrikter. Det kan skyldes at
-prosjekter med få brukere ofte kan gi lavere samlet nytte. Det betyr imidlertid ikke at prosjekter i
-distriktene nødvendigvis vil være mindre lønnsomme enn prosjekter i tettbygde strøk. For
-eksempel vil transportprosjekter som vesentlig
-reduserer reisetiden på en strekning, være samfunnsøkonomisk lønnsomme også med et lavere
-transportgrunnlag. Man kan videre forbedre samfunnsøkonomisk lønnsomhet ved at prosjektene
-dimensjoneres til bruken. Store muligheter for
-næringsutvikling vil også kunne gi samfunnsøkonomisk lønnsomhet. Samfunnsøkonomisk lønnsomhet vil uansett være et viktig kriterium for å
-ordne køen av mulige prosjekter, også for tiltak
-der verdien av samlede nyttevirkninger ikke
-anslås å overstige kostnadene. Ved mål om geografisk fordeling, vil for eksempel rangering av
-alternative tiltak etter lønnsomhet innad i regio-
+I gjennomsnitt lever nordmenn nå mer enn 25 år lenger enn de gjorde i første halvdel av forrige århundre. De siste tiårene har livslengden økt med to-tre år hvert eneste tiår. Mesteparten skyldes bedre levekår og godt folkehelsearbeid, men også moderne medisinsk behandling har gitt viktige bidrag. Velferdssamfunnet har vært viktig i denne utviklingen og betyr nå mye for innbyggernes livsløp.
 
-307
+Et kjennetegn ved den norske velferdsmodellen er omfattende inntektssikringsordninger ved sykdom, arbeidsledighet og alderdom gjennom folketrygden og universelle tjenester innen helse og omsorg. Ordningene er i hovedsak finansiert over offentlige budsjetter. Velferdsordningene utfordres når det blir flere eldre i befolkningen og relativt sett færre i arbeidsfør alder som kan finansiere pensjoner og helse- og omsorgstjenester.
 
-ner eller landsdeler kunne bidra til bedre løsninger for innbyggerne.
-Koronapandemien har vist med stor tydelighet
-at samfunnet kan utsettes for store og brå
-endringer. Det illustrerer verdien av at investeringsplaner er fleksible og oppdateres i lys av
-endringer i samfunnet. Man vil aldri kunne vite
-hvordan verden blir, men man kan være sikre på
-at den er i endring. Derfor må regjeringen bygge
-systemene for planlegging og prioritering slik at
-de håndterer endringer i prosjektene, samfunnet
-og rammebetingelsene.
-Det blir bedre investeringer og mer igjen for
-pengene når den langsiktige planleggingen av statlige investeringer er lagt opp slik at man kan ta
-hensyn til endringer i prosjektene, samfunnet
-eller rammebetingelsene, og når ressursbruken
-prioriteres etter hva som gir høyest samfunnsmessig nytte i forhold til kostnadene. Ved oppdatering
-av utredningsplaner eller investeringsplaner, må
-man sørge for at også prosjekter som tidligere har
-vært prioritert, vurderes kritisk opp mot øvrige tiltak ut fra mest mulig objektive kriterier. Slik kan
-man unngå feilinvesteringer som primært svarer
-på gårsdagens problemer. Virksomheter med
-ansvar for investeringer bør derfor ha langsiktige
-planer som har tilstrekkelig fleksibilitet til omprioritering. Dette bør følges av rutiner for å styre
-porteføljen av prosjekter. Med jevne mellomrom
-bør råd til beslutningstakerne oppdateres i lys av
-tydelige prioriteringskriterier. Dette vil gi strategisk planlegging av enkeltprosjekter som kombineres med god porteføljestyring som er fleksibel
-nok til ikke å binde seg til utdaterte løsninger, og
-til å kunne tilpasse samlet aktivitet til handlingsrommet i budsjettene.
+Den nordiske modellen med felles ansvar for velferdsordninger og utdanning bidrar til oppslutning om et relativt høyt skattenivå og tillit til at tjenestene er gode. Modellen medfører også, sammenlignet med mer markedsbaserte løsninger med individuelt ansvar, enklere finansieringsordninger og dermed også mindre administrasjon. Det gir enklere kontakt mellom den enkelte og tjenesteyterne, enten tjenestene utføres i offentlig egenregi eller av private på oppdrag fra det offentlige. Felles ansvar for velferdsordningene har vært en styrke for en samlet nasjonal håndtering av den pågående pandemien. Inntektssikringsordningene bidrar til at folk fortsatt har inntekt når de ikke får jobbe eller de må holde seg hjemme for å forhindre smittespredning, og en universell helsetjeneste gir tilgang til testing og behandling. Fellesfinansiert helsetilbud og utdanning skaper likere muligheter for alle, og skal sette alle i stand til å utnytte sine evner uavhengig av utgangspunkt og bakgrunn. Fellesfinansierte omsorgstjenester bidrar til å avlaste og frigjøre den private omsorgen, slik at familie og andre pårørende kan fortsette å delta i arbeidslivet. Det fremmer produktivitet og verdiskaping, gir bedre inntektsmuligheter for den enkelte og bidrar til å redusere sosiale og økonomiske forskjeller i samfunnet. Felles ansvar legger også til rette for at det kan tas hensyn til samspillet mellom ulike tiltak, eksempelvis at forebyggende tiltak i utdanningssektoren kan redusere behovet for tjenester i helsesektoren. Det krever samtidig at utviklingen av de ulike ordningene ses i sammenheng.
 
-12.5 Oppsummering av strategier for
-bedre statlige investeringer
-Statens investeringer må utvikles med sikte på
-høyest mulig nytte for innbyggerne til lavest
-mulig kostnad slik at de løser viktige samfunnsproblemer så effektivt som mulig. De beste prosjektene skal prioriteres først. Dette er et felles
-ansvar for de som forvalter investeringsporteføljene, for de som gjennomfører investeringene og
-for de som påvirker rammebetingelsene for investeringene. Det krever gode beslutningsgrunnlag
-og riktige insentiver.
-Arbeidet med å legge til rette for bedre investeringsbeslutninger bygges på følgende strategier:
+Felles ansvar for velferdstjenester skaper samtidig noen utfordringer og kan begrense den enkeltes valgfrihet. Omfattende velferdstjenester utelukkende i offentlig egenregi reduserer mangfoldet og kan hemme innovasjon og videreutvikling av tjenestene. Videre kan et betydelig offentlig ansvar bidra til urealistiske forventninger om at det offentlig skal bistå husholdninger og bedrifter i møte med alle typer negative hendelser.
 
-[Side 310]
+Offentlige utgifter til velferdsordninger, inkludert utgifter til helse, har over lang tid utgjort en stor del av offentlige utgifter i Norge. Ifølge SSB utgjorde velferdsordningene i 2019 om lag 55 ½ pst. av alle offentlige utgifter på statlig og kommunalt nivå.[^258] Etter en periode med vekst i andelen har den vært relativt stabil de siste 15 årene, se figur 11.1. Det må ses i sammenheng med at samlede offentlige utgifter har økt reelt med over 60 pst. siden 1996.[^259] I en periode med betydelig vekst i offentlige utgifter har utgiftene til velferdsordningene økt tilsvarende.
 
-308
+Utvikling i utgifter til velferdsordninger1 1996–2019
 
-–
+<sup>1</sup> Sosial beskyttelse omfatter i hovedsak folketrygdens stønadsordninger og tjenester til barn og eldre mv.
 
-–
+SSB.
 
-–
+I 2019 ble om lag 1 000 mrd. kroner brukt på velferdsordninger, inkludert helse, i Norge.
 
-2020–2021
+I 2019 var utgiftene til folketrygdens ulike ordninger på 477 mrd. kroner. Utgiftene var blant annet knyttet til sikring mot inntektsbortfall ved sykdom og alderdom, og enkelte helsetjenester. Mot slutten av inneværende tiår kan utgiftene i folketrygden forventes å øke reelt med 12 mrd. kroner per år, forutsatt at regelverket videreføres som i dag. Dette legger beslag på en stor del av den forventede økningen i statens inntekter de nærmeste årene, se kapittel 7.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+Alderpensjonen kostet 232 mrd. kroner i 2019, se figur 11.2. To tredjedeler av veksten i folketrygden fremover kan knyttes til alderspensjon alene. Pensjonsreformen har gitt bedre insentiver til å stå i arbeid, og vil fremover dempe utgiftsveksten, se boks 7.3.
 
-Gode utredninger: Utredninger skal få frem
-alternative måter å løse konkrete samfunnsutfordringer på og gi kunnskap om samfunnsnytte og -kostnader. Tydelige krav til utredning
-og kvalitetssikring skal gi gode beslutningsgrunnlag slik at de beste prosjektene kan identifiseres.
-Kontinuerlig forbedring gjennom god styring:
-Statens investeringsprosjekter skal forbedres
-kontinuerlig gjennom hele prosjektets liv – fra
-idé til gjennomføring. Det krever tilstrekkelig
-fleksibilitet i prosjektene til å utnytte nye muligheter og ny informasjon, og det krever
-systemer for å følge med på utviklingen i både
-kostnader og nytte underveis. For å kunne
-gjøre gode politiske valg, må planleggingsprosessen være slik at de riktige spørsmålene løftes til beslutning på riktig tidspunkt og med
-reelle valgmuligheter. Virksomheter med
-ansvar for investeringer skal styres med sikte
-på høyest mulig nytte til lavest mulig kostnad,
-og virksomhetene skal ha insentiver til å planlegge for kostnadseffektive løsninger.
-Felles ansvar for kostnadseffektivitet og samfunnsnytte: Alle offentlige virksomheter som
-påvirker statlige investeringer, har et felles
+Utgifter til folketrygden 2019. Mrd. kroner
 
-–
+Finansdepartementet.
 
-ansvar for kostnadseffektive løsninger. Behov
-og krav fra fagmyndigheter og lokale myndigheter skal ivaretas på en kostnadseffektiv
-måte.
-Prioritere de beste prosjektene først og fleksibilitet
-i møte med endring: Investeringer må ses i sammenheng i et porteføljeperspektiv og langsiktig planlegging skal kombineres med fleksibilitet til omprioritering i møte med endringer i
-prosjektene, samfunnet og rammebetingelsene. Fleksibilitet i det enkelte prosjekt og i
-porteføljen gjør det mulig å ta hensyn til at teknologisk utvikling, klimaendringer og uventede hendelser kan påvirke behov og forutsetninger for offentlige investeringer i fremtiden,
-samt å tilpasse samlet aktivitet til handlingsrommet i budsjettene.
-Finansdepartementet
-tilrår:
+Helseutgifter utenom investeringer utgjorde 372 mrd. kroner i 2019, se figur 11.3. Det tilsvarer 10,5 pst. av BNP, en økning på vel 1 ½ prosentenheter siden 2013. Til sammenligning lå utgiftene til helsetjenester i OECD-landene i gjennomsnitt på knapt 9 pst. av BNP. Norge ligger dermed høyere enn gjennomsnittet i OECD, men om lag på linje med de øvrige nordiske landene, og langt lavere enn for eksempel USA, som ligger på 17 pst. av BNP. Den offentlige andelen av finansieringen er på vel 85 pst. Norge skiller seg ut sammen med de nordiske landene og Nederland med høye utgifter til helserelaterte omsorgsutgifter, herunder sykehjem. Disse utgiftene var i 2019 på 109 mrd. kroner. Utgifter til praktisk bistand til eldre mv. som ikke defineres som helseutgifter, kommer i tillegg. De kan anslås til 23 mrd. kroner.
 
-Tilråding fra Finansdepartementet 12. februar
-2021 om Perspektivmeldingen 2021 blir sendt
-Stortinget.
+Utgifter til helse – 2019. Mrd. kroner
 
-[Side 311]
+SSB.
 
-2
+Velferdsordningene er også viktige fordi de i mange tilfeller påvirker arbeidstilbudet. Slike insentivvirkninger er drøftet i kapittel 9.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+## Utviklingstrekk og utfordringer
 
-2020–2021
+Utgifter til offentlige ytelser og tjenester avhenger av befolkningssammensetningen. Flere eldre gir ikke bare økte pensjonsutgifter, men også behov for å øke ressursinnsatsen til helse og omsorg. Det er positivt at vi lever lenger. Store årskull har nå nådd pensjonsalder; 1946-kullet ble 67 år i 2013 og blir 80 år i 2026. Fremskritt i levekår og bedre helsetjenester har medført at levealderen øker.
 
-[Side 312]
+Antall personer over 80 år kan, ut fra hovedalternativet i SSBs befolkningsfremskrivinger, komme til å øke fra vel 230 000 personer i 2020 til vel 360 000 i 2030, nesten 430 000 personer i 2035 og til nesten 720 000 i 2060. Mens de over 80 år i dag utgjør knapt 4 ½ pst. av befolkningen, ventes andelen å øke til nesten 12 pst. i 2060. Figur 11.4 viser utviklingen i andelen over 80 år fra 1986 til i dag, og mulige alternativer frem til 2060 ut fra ulike forutsetninger om fruktbarhet og utvikling i levealder i SSBs befolkningsfremskrivinger.
 
-Bestilling av publikasjoner
-Departementenes sikkerhets- og serviceorganisasjon
-www.publikasjoner.dep.no
-Telefon: 22 24 00 00
-Publikasjonene er også tilgjengelige på
-www.regjeringen.no
-Omslagsillustrasjon: Anagram Design AS
-Foto: Getty Images
+Utvikling i andel av befolkningen over 80 år fra 1986 til 2060.
 
-ME
+SSB.
 
-R K E T T RY
+Ytterpunktene i fremskrivingene viser andelen over 80 år i alternativene «sterk aldring» (der fruktbarheten er lav, levealderen høy og innvandringen lav) og «svak aldring» (høy fruktbarhet, lav levealder og høy innvandring). Uansett forutsetninger vil andelen over 80 år øke sterkt i perioden. Selv i det laveste alternativet med svak aldring, vil andelen 80-åringer i befolkningen nesten fordobles. Dette står i klar kontrast til andelen over 80 fra 1986 til i dag, som har variert mellom 3 ½ pst. og 4 ½ pst.
 
-1
+I kapittel 7 ble veksten i det årlige utgiftsbehovet i helseforetakene og kommunene som følge av aldringen av befolkningen frem til 2030 anslått til 4-5 mrd. kroner, og høyest i slutten av perioden.
 
-46
+Økningen i antall eldre innebærer også et behov for flere årsverk i helse- og omsorgssektoren. Hjemås, Holmøy og Haugstveit har anslått at antall årsverk kan måtte øke fra 310 000 i 2018 til knapt 425 000 årsverk i 2035, og om lag 570 000 i 2060, se figur 11.5.[^260]<sup>,</sup> [^261]
 
-20
+Årsverkvekst i helse- og omsorgssektoren under ulike forutsetninger.
 
-4
+SSB.
 
-KK
+Slike anslag avhenger av mange forutsetninger. I referansealternativet i fremskrivingen forutsettes det at familieomsorgen holdes konstant på 90 000 årsverk, og ikke vokser med antallet eldre. Videre forutsettes det at helsetilstanden for personer over 55 år bedres i takt med avtakende dødelighet, og at produktivitetsveksten i helse- og omsorgstjenestene er på 0,5 pst. årlig. Standarden målt som endring i timeverk per bruker øker med 1 pst. i året.
 
-K
+Endringer i forutsetningene kan vise betydningen av ulike drivkrefter som kan påvirke utgiftsbehovet. Forutsetningene er usikre og må ikke tas for gitt, men kan påvirkes ved tiltak.
 
-MI
+- Lavere *produktivitetsvekst* vil utløse et behov for enda flere ansatte i helse- og omsorgssektoren. Uten produktivitetsvekst vil årsverksbehovet øke til 470 000 i 2035 og til knapt 725 000 i 2060. En forbedring på en halv prosent årlig, som ligger inne i fremskrivingene i rapporten fra Hjemås, Holmøy og Haugstveit, er i tråd med den forventningen som ligger til grunn for effektivitetsutviklingen i staten gjennom ABE-reformen, se kapittel 10. For mange varer og tjenester er det en betydelig produktivitetsutvikling som gir rom for færre ansatte, samtidig som produksjonen holdes oppe eller økes. Men for en del av velferdsstatens tjenester som er arbeidsintensive, f.eks. barnehager og omsorgstjenester, kan det være vanskeligere. Ny velferdsteknologi som for eksempel gjør at flere kan bo hjemme lenger, vil kunne avlaste de økte behovene fremover. Det kan også være gevinster ved at arbeidstidsordninger innrettes bedre for å sikre tjenestebehov gjennom hele uken, se også omtale i kapittel 4. Til tross for slike muligheter vil økt behov for omsorg også måtte møtes med flere ansatte.
 
-JØ
+- Dersom helsen ikke bedres slik det forutsettes i referansealternativet, men *helsetilstanden* i stedet holder seg uendret, vil årsverksbehovet øke mer enn i referansealternativet. Behovet i 2035 kan da være vel 485 000 årsverk, og i 2060 kan behovet være 835 000 årsverk. Økende levealder kan være et uttrykk for bedret helsetilstand, og friskere aldring kan dermed fremstå som en rimelig forutsetning. I basisforløpet i denne meldingen er det lagt til grunn en friskere aldring[^262], men noe mindre enn i Hjemås, Holmøy og Haugstveits referansealternativ. Det betyr mye i hvilken grad den enkelte og samfunnet som helhet kan legge til rette for at eldre kan klare seg uten de mest kostbare offentlige tjenestetilbudene, slik som sykehjemsplasser. Blant annet er det viktig at eldre bor i egnede boliger, slik at det blir lettere å bo hjemme lenger.
 
-SA
+- Økt *familieomsorg* kan redusere personellbehovet og dermed avhjelpe utfordringene i helse- og omsorgssektoren fremover. I Hjemås, Holmøy og Haugstveits referansealternativ legges det til grunn at antallet som får omsorg hjemme hos familien, holdes konstant fremover. Det betyr at andelen som får slik omsorg hjemme, går ned over tid. Hvis familieomsorgen i stedet øker i takt med det offentlige tjenestetilbudet, vil personellbehovet i 2035 være vel 395 000 og i 2060 være 505 000 personer.
 
-L
+- Begrensning av veksten i *standarden* på tjenestene vil også gi lavere vekst i behovet for personell. Hvis standarden målt ved årsverk per bruker holdes fast, i stedet for å øke slik den gjør i referansealternativet fra Hjemås, Holmøy og Haugstveit, vil personellbehovet i 2035 være på knapt 345 000 i 2035 og om lag det samme i 2060. En grunnleggende utfordring for helse- og omsorgstjenester er at mulighetene og behovene alltid vil overstige de tilgjengelige ressursene, selv i et rikt land som Norge. Den medisinsk-tekniske utviklingen går fort og gir tilgang på nye, kostbare behandlingsmuligheter. Det vil dermed være en forventning og ønske om et stadig bedre tilbud. Et viktig spørsmål vil være om denne forbedringen i tilbudet kan oppnås ved mer effektiv ressursbruk eller bedre utnyttelse av teknologi, uten at utgiftene eller bruken av arbeidskraft øker tilsvarende.
 
-Trykk: Departementenes sikkerhets- og
-serviceorganisasjon – 02/2021
+Nesten uansett hvor høy produktivitetsvekst eller hvor lav standardutvikling som legges til grunn for fremskrivingene, vil aldersutviklingen kreve betydelig vekst i ressursinnsatsen fremover. Gitt en velferdsmodell med offentlig finansieringsansvar for sentrale velferdstjenester, vil dette være krevende å finansiere. Aldersutviklingen vil også påvirke ulike deler av landet forskjellig, og bli særlig krevende for små distriktskommuner, se omtale i kapittel 10.
 
-De
+Det er utfordringer for tjenestetilbudet også i dag, som vil øke på grunn av den demografiske utviklingen. Når andelen eldre øker, øker også andelen personer som har kronisk sykdom og sammensatte diagnoser. Disse personene trenger gjerne oppfølging fra ulike deler av helsetjenesten. Det krever god samhandling mellom spesialisthelsetjenesten og den kommunale helse- og omsorgstjenesten. Overgangene mellom tjenestenivåene er sårbare. Riksrevisjonen har avdekket at det er stor variasjon i legenes henvisningspraksis[^263], og mener det er mulig å redusere omfanget av unødige reinnleggelser.[^264] Svikt i overgangene mellom tjenestenivåene kan ha negative konsekvenser for pasienten og føre til uhensiktsmessig ressursbruk.
 
-p M edia
+Behovsveksten ved at vi blir flere eldre vil kunne gjøre det mer krevende å prioritere ressurser til andre tjenesteområder. Tjenester og tiltak for eksempelvis barn og unge må også videreutvikles, og det vil være behov for effektiv og målrettet ressursbruk også her.
 
-04
+Det er og vil fortsatt være en utfordring å sikre lik kvalitet på tjenestetilbudet til alle innbyggere, i hele landet. I kapittel 10 fremgår det at det er betydelig variasjon i den kommunale oppgaveløsingen. På mange områder i helsetjenesten i Norge er det avdekket variasjon i tjenestetilbud som ikke kan forklares med strukturelle forhold, befolkningens sykelighet, pasientpreferanser eller annet. Variasjon i tjenestetilbud kan være et symptom på for dårlig kunnskap om effektene av ulike offentlige tiltak. Med knappere ressursrammer fremover vil det bli økt behov for å bruke ressursene slik at målene for tjenestene oppnås.
+
+Samfunnet er i konstant endring. Ordninger som dekket behov da ordningene ble opprettet, trenger ikke være like nødvendige i dag. Teknologisk utvikling, med økt bruk av blant annet velferdsteknologi, tilsier at helse- og velferdsbehov fremover vil kunne dekkes på nye måter. Det er en utfordring å kontinuerlig tilpasse ordningene etter nye behov og nye muligheter.

@@ -1,1459 +1,352 @@
-# Meld. St. 29 (2016–2017), del 17 av 18 (side 206–217)
+# Meld. St. 29 (2016–2017), del 17 av 17
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2017/d6328393-meld-st-29-20162017.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/
 - Original-PDF: https://www.regjeringen.no/contentassets/aefd9d12738d43078cbc647448bbeca1/no/pdfs/stm201620170029000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 18 tabeller, 126 figurer, 740 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 206]
-
-206
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-10.6 En bærekraftig regional- og
-distriktspolitikk – sterke regioner
-i hele landet
-En fremtidsrettet og bærekraftig regional- og distriktspolitikk må ta utgangspunkt i faktorene som
-påvirker hvor folk bosetter seg og hvor arbeidsplasser lokaliseres. At mange som i utgangspunktet kan bidra, står utenfor arbeidslivet, innebærer
-et stort tap for samfunnet. Det tilsier at det er
-behov for en aktiv politikk som støtter opp om at
-en størst mulig andel av landets menneskelige
-ressurser og naturressurser blir tatt i bruk. Langsiktig omstillingsevne og et konkurransedyktig
-næringsliv i distriktene er en forutsetning for
-dette.
-Politikken må rettes inn mot hva som er mulig
-å oppnå og hva som virker. Politikken må derfor
-utnytte drivkreftene som ligger i teknologisk
-utvikling og økende utdanningsnivå i befolkningen. Det krever robuste arbeidsmarkeder av en
-viss størrelse og med et visst mangfold for velfungerende arbeidsmarkedsregioner i hele landet.
-OECD (2016) anbefaler at både målsetninger
-og virkemidler for den brede regional- og distriktspolitikken i mindre grad brukes til å opprettholde «status quo» gjennom subsidier til for
-eksempel landbruket. I stedet bør innsatsen kanaliseres mot tiltak som underbygger langsiktig
-økonomisk bærekraft, også i mindre sentrale
-strøk.
-En areal- og transportpolitikk som legger til
-rette for høy kollektivdekning i byområder, er
-vesentlig for et kostnadseffektivt transportsystem.
-Fortetting rundt kollektivknutepunkt i byområdene vil være sentralt. Samtidig kan transport- og
-infrastrukturinvesteringer bidra til å øke produktiviteten ved kortere reisetider og sammenkoblede
-arbeidsmarkeder. Bedre teknologi og utbygging
-av digital infrastruktur kan også bidra til at
-avstand er mindre viktig enn før. De største gevinstene oppnås dersom de mest lønnsomme prosjektene prioriteres. Det fremmer økonomisk
-vekst og dermed bærekraftige regioner.
-En mer krevende situasjon for offentlige
-finanser i årene fremover tilsier en vridning i virkemiddelbruken. En bærekraftig politikk bør
-både legge til rette for å benytte menneskelige
-ressurser og naturressurser i hele landet og dra
-nytte av fordelene ved regionalisering og lokale
-vekstsentra. Lønnsom utbygging av infrastruktur
-og en fornuftig organisering av offentlig forvaltning kan spille en sentral rolle. Både kommune-
-
-2016–2017
-
-strukturen og regionstrukturen samt den regionale inndelingen av ulike statlige etater må bygge
-opp under bærekraftige bo- og arbeidsmarkeder i
-hele landet. Motstykket vil være en struktur som
-vil være svært kostbar, som svekker vekstgrunnlaget i økonomien og som vil gjøre det vanskelig å
-opprettholde kvaliteten på offentlige tjenester
-over tid.
-
-10.7 Regjeringens strategi
-En bærekraftig regional- og distriktspolitikk må
-legge til rette for å utnytte menneskelige ressurser og naturressurser i hele landet. Vi må vektlegge fordelene ved regionalisering og lokale
-vekstsentra og at bærekraftige byer og sterke distrikter kan dra nytte av hverandre. Regjeringen
-mener viktige elementer for å møte regional- og
-distriktspolitiske utfordringer vil være:
-– Bærekraftige bo- og arbeidsmarkedsregioner. Velfungerende arbeidsmarkeder spiller en avgjørende rolle for lokal og regional samfunnsutvikling både i byregioner og i spredtbygde
-områder. Avstandsulemper kan reduseres ved
-bruk av bedre teknologi, utbygging av digital
-infrastruktur og fornuftige investeringer i vei
-og jernbane.
-– Langsiktig omstillingsevne og konkurransedyktig
-næringsliv. Regional- og distriktspolitikken må
-både legge til rette for å bruke menneskelige
-ressurser og naturressurser i hele landet, og
-dra nytte av fordelene ved regionalisering. Det
-bør legges vekt på virkemidler som styrker de
-langsiktige forutsetningene for konkurranseevne og regional vekst. Bedre markedsadgang
-for norske distriktsnæringer kan styrke lokale
-næringsgrunnlag og arbeidsmarkeder, blant
-annet innen fiskeri.
-– Virkemidler som virker. Det bør skilles tydelig
-mellom mål og virkemidler i regional- og distriktspolitikken. Virkemidler bør velges ut fra
-hvor treffsikkert og effektivt de bidrar til
-måloppnåelse.
-– Bærekraftig organisering og struktur. En god
-kommune- og regioninndeling legger grunnlag
-for videreutvikling av fremtidens velferdstjenester og for et likeverdig offentlig tjenestetilbud i hele landet. En hensiktsmessig struktur vil bygge opp under god samfunnsutvikling
-lokalt og regionalt.
-
-[Side 207]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-207
-
-11 Utfordringer og muligheter for fremtidens velferdsordninger
-11.1 Innledning
-Norge har siden årtusenskiftet hatt en velstandsvekst i privat sektor og et handlingsrom i
-finanspolitikken som få andre land har opplevd.
-Oljevirksomheten har vært en viktig drivkraft.
-Økt etterspørsel fra oljenæringen har trukket opp
-aktiviteten i fastlandsøkonomien og har bidratt til
-økte inntekter og flere godt betalte jobber. Høye
-oljepriser har gitt raskere vekst i Statens pensjonsfond utland enn noen forestilte seg. Veksten i produktiviteten var også høy på 1990-tallet og et godt
-stykke inn på 2000-tallet. Samtidig har utviklingen
-i befolkningens sammensetning, med en økende
-andel av befolkningen i arbeidsdyktig alder, vært
-gunstig for verdiskaping og offentlige finanser.
-De neste årene ser disse utviklingstrekkene
-annerledes ut. Etterspørselen fra oljevirksomheten har blitt redusert de siste årene, og det er ikke
-lenger utsikter til store, nye olje- og fondsinntekter som kan fases inn i økonomien. Veksten i produktiviteten har falt betydelig, ikke bare i Norge,
-men også i landene rundt oss. Avkastningen i fondet ventes å bli lavere enn før. Andelen i arbeidsdyktig alder ventes å falle. Det kan legge en demper på den økonomiske veksten og øke presset på
-offentlige finanser.
-Det ligger an til at handlingsrommet i
-finanspolitikken de neste 10–15 årene blir vesentlig mindre enn vi er blitt vant til. Etter 2030 blir
-utfordringene enda større siden andelen eldre
-over 80 år da tiltar, samtidig som bidraget fra fondet gradvis vil finansiere en mindre del av de
-offentlige utgiftene. Det vil oppstå et økende finansieringsbehov i offentlig forvaltning som betyr at
-budsjettene må styrkes ved økte inntekter eller
-reduserte utgifter. En videre utbygging av det
-offentlige tjenestetilbudet vil øke utfordringene.
-Finansiering av fremtidens velferdssamfunn vil
-kreve gode og bevisste valg i årene som kommer.
-Gode løsninger vil kreve innsats på flere områder. Økt yrkesdeltakelse – ved at flere står lenger i
-jobb og at flere deltar – er avgjørende. Økt
-arbeidstid gjennom mer heltid og mindre sykefravær vil også kunne bidra. Høy sysselsetting i en
-verden som gjør stadige teknologiske fremskritt,
+Økt mobilitet er positivt for verdiskapingen, men er en utfordring for beskatningen. Selskapsskatten er særlig utsatt og er satt ned i flere land, se figur 11.13A. Blant annet fører digitalisering med seg nye forretningsmodeller som kan ha konsekvenser for beskatningen. Internasjonale plattformer som formidler utleie eller tjenesteytelser i den digitale delingsøkonomien, tar gjerne en fast andel av omsetningen. Disse internasjonale plattformene kan benytte samme metoder for skattetilpasning som andre internasjonale selskaper, slik at de i praksis ilegges minimal skatt. I så fall blir bare den delen av betalingen som tilfaller utleier eller tjenesteyter, beskattet nasjonalt. Tjenestetilbyderne er oftest privatpersoner som hver har forholdsvis liten omsetning. Følgelig drives mye av delingsaktivitetene innenfor eller nær minstegrenser i skattesystemet.
 
-krever at vi satser på utdanning, forskning og innovasjon. Økt arbeidsinnsats er likevel neppe tilstrekkelig. Mer effektive løsninger i offentlig sektor må også til. Det krever god organisering og
-tydelige prioriteringer. Vi må ta i bruk de mulighetene som ligger i ny velferdsteknologi og digitalisering av forvaltningen. Det kan også legge til
-rette for bedre tjenester. Hvis vi ikke lykkes godt
-nok på disse områdene, vil økt privat medfinansiering eller økte skatter også bli nødvendig for å
-finansiere fremtidens velferdssamfunn. Arbeidsdelingen mellom privat og offentlig sektor må tilpasses befolkningsendringer, velstandsøkning og
-en ny hverdag for offentlige finanser.
-Norsk økonomi har et godt utgangspunkt for å
-møte fremtidige utfordringer. Vi har et produktivt
-næringsliv, mange i arbeid og solide statsfinanser.
-Vi har et velfungerende samfunnsliv med evne til
-å finne fram til bredt forankrede løsninger. Vår
-evne til å skape gode arbeidsplasser, øke deltakelsen i arbeidslivet og utvikle og ta i bruk ny teknologi, nye produkter og nye organisasjons- og
-arbeidsformer vil være avgjørende for veksten i
-verdiskapingen og det offentlige tjenestetilbudet i
-årene fremover, og dermed også for hvilket velferdsnivå Norge kan ha.
+I takt med at utslipp i ikke-kvotepliktig sektor skal reduseres fram mot 2030, vil inntektene fra dagens miljørelaterte avgifter reduseres. I tillegg blir avgifter som tidligere har vært begrunnet med behovet for offentlige inntekter, i økende grad brukt aktivt for å oppnå miljøpolitiske målsettinger. I 2015 utgjorde særavgiftene på kjøp, eie og bruk av kjøretøy om lag 52 mrd. kroner. For å redusere utslippene av klimagasser fra transportsektoren brukes sterke virkemidler for å fase inn kjøretøy som ikke har utslipp. Slike kjøretøy er i dag fritatt for merverdiavgift og engangsavgift, ilegges lav årsavgift og er ikke omfattet av veibruksavgiftene. Det er i tillegg fremmet anmodningsvedtak om at nullutslippsbiler skal fritas for årsavgift og omregistreringsavgift. Rask teknologisk utvikling kombinert med sterke insentiver gjør at nullutslippskjøretøy kan bli faset inn i bilparken i løpet av få år. Det vil føre til et tilsvarende raskt fall i inntektene fra engangsavgiften, mens inntektene fra årsavgiften, omregistreringsavgiften og drivstoffavgiftene vil reduseres gradvis i takt med at bilparken går over fra bensin- og dieselbiler til nullutslippskjøretøy. Dersom alle nye personbiler er nullutslippsbiler fra og med 2025, vil de årlige inntektene fra bilrelaterte avgifter kunne falle med om lag 30 mrd. kroner fram til 2030, hvorav det alt vesentligste fram til 2025, se figur 11.13B. I tillegg kommer reduserte inntekter fra merverdiavgift på kjøretøy, bompenger mv. Beregningene illustrerer at en videreføring av avgiftsfordeler for nullutslippsbilenes kombinert med en rask innfasing av nullutslippsbiler, i løpet av få år kan føre til en kraftig reduksjon i handlingsrommet i statsbudsjettet.
 
-11.2 Handlingsrommet i budsjettet
-fram mot 2030
-11.2.1 Lavere vekst i skatteinntekter og økte
-utgifter
-Velferdsstaten innebærer en betydelig omfordeling over livsløpet. Som barn, ungdom og eldre
-mottar vi mye offentlige tjenester og overføringer,
-samtidig som vi betaler mindre skatt. Da er vi
-netto mottakere av overføringer fra statsbudsjettet, se figur 11.1A. I yrkesaktiv alder betaler vi i
-gjennomsnitt mer i skatter og avgifter enn vi mottar. Da er vi netto bidragsytere. Dette mønsteret
-betyr at offentlige finanser påvirkes av endringer i
-alderssammensetningen av befolkningen.
-I tiårene fremover vil andelen eldre i befolkningen øke kraftig, se figur 11.1B. Det vil isolert
-sett trekke opp utgifter til helse- og omsorgstje-
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-[Side 208]
+1.  <u>Formelle selskapsskattesatser i utvalgte land og bilrelaterte avgifter. Prosent</u>
 
-208
+<u>OECD og Finansdepartementet.</u>
 
-2016–2017
+**<u>\[Boks slutt\]</u>**
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Internasjonalt diskuteres det hvordan nasjonale og internasjonale skatteregler bør tilpasses for å beskytte selskapsskattegrunnlaget og motvirke flytting av overskudd til lavskatteland. Den norske selskapsskattesatsen er gradvis redusert de siste årene. Det er også innført en regel som begrenser overskuddsflytting gjennom gjeldsopptak ved at selskapenes muligheter til å trekke fra gjeldsrenter betalt til nærstående långiver er begrenset. I 2015 inngikk et bredt flertall på Stortinget et skatteforlik som blant annet innebærer at selskapsskatten vil reduseres til 23 pst. i 2018. Skatteforliket innebærer også at regjeringen skal arbeide for å forhindre uthuling av skattegrunnlagene ved påse en rask og mest mulig fullstendig implementering av BEPS-anbefalingene i det norske regelverket.[^140]
 
-Aldersutfordringen
-A. Netto overføringer per person etter alder
-i 2010.1 1 000 kroner
+Dersom offentlige budsjetter skal balanseres ved økte skatter alene, er det over tid vanskelig å komme utenom vridende skatter med konsekvenser for arbeidstilbud og investeringer. Skatt på arbeid utgjør over halvparten av de samlede skatte- og avgiftsinntektene fra fastlandsøkonomien. I beregningene i figur 11.14 er det som en illustrasjon vist den nødvendige utviklingen i direkte skatter og trygdeavgifter betalt av husholdningene for å balansere offentlige budsjetter fram mot 2060. Uten tilbakevirkende, negative effekter fra skatt til arbeidstilbud, må direkte skatter på husholdningenes inntekter øke med 7 prosentenheter (27 pst.) fram til 2060 for å balansere offentlige budsjetter. Det vil svekke insentivene til arbeid, redusere skattegrunnlagene og gjøre det nødvendig å øke skattenivået ytterligere. Dette er illustrert ved den stiplede røde linjen i figuren, hvor det er forutsatt at en økning i skattenivået med 1 pst. reduserer arbeidstilbudet med 0,1 pst. Det øker inndekningsbehovet med i underkant av 0,4 prosentenheter per tiår sammenliknet med inndekning gjennom for eksempel økt mobilisering av arbeidskraft eller innsparing gjennom effektivisering av offentlig tjenesteyting. Økt skatt på kapital vil også svekke viktige skattegrunnlag, blant annet ved å påvirke insentivene til å investere og produsere i Norge.
 
-B. Antall eldre (67 år og over) i forhold til antall
-personer i yrkesaktiv alder (20–66 år). Prosent
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-600
+1.  <u>Direkte skatter betalt av hushold- ningene som andel av BNP Fastlands-Norge. Faktisk utvikling og forløp for skatteandelen som dekker finansieringsbehovet i basisforløpet med og uten tilbakevirkninger på arbeidstilbudet. Prosent</u>
 
-600
+<u>Finansdepartementet og Statistisk sentralbyrå.</u>
 
-500
+*<u>Oppsummering</u>*
 
-500
+I dette avsnittet er det redegjort for fire handlingsalternativer som kan vurderes i en samlet løsning for å finansiere velferdsordningene i tiårene fremover. Økt arbeidsinnsats står helt sentralt. Det styrker offentlige finanser, og gir den enkelte mulighet til å øke sin inntekt og velstand. Videre vil en mer effektiv offentlig forvaltning og klare prioriteringer ut fra hva som gir mest velferd for pengene være nødvendige elementer i et bærekraftig velferdssamfunn. Det gjelder ikke bare offentlige finansierte tjenester, men også overføringer som utgjør en stor del av de samlede offentlige utgiftene. Historien har vist at det er mulig. Subsidier til næringslivet har falt, og pensjonsreformen har gjort pensjonssystemet robust overfor økende levealder.
 
-400
+Beregningene viser at inndekningsbehovet ikke alene kan møtes med *ett* handlingsalternativ. Det er for eksempel ikke sannsynlig at en mer effektiv offentlig forvaltning alene vil få utgiftsveksten ned på linje med veksten i inntektene. Det beregningene antyder er at en vellykket kombinasjon av de to handlingsalternativene – høy sysselsetting og en effektiv offentlig forvaltning – vil kunne gi et godt bidrag til å møte de utfordringene vi står overfor i tiårene fremover.
 
-400
+1.  **<u>Regjeringens strategi for fremtidens velferdssamfunn</u>**
 
-300
-
-300
+Fremtiden vil by på utfordringer og muligheter. Noen utfordringer vet vi ganske sikkert vil komme, og da må fornuftige tiltak settes inn i tide. Inntektene må opp eller utgiftene ned sammenliknet med om vi sitter stille. Regjeringen mener viktige elementer i en strategi for å trygge velferdsordningene i tiårene fremover er:
 
-200
+- *<u>Ø</u><u>kt deltakelse</u>*<u>. Når levealderen øker, må avgangsalderen fra arbeidslivet øke. Samtidig må flere bli bedre integrert i arbeidsmarkedet. Økt kompetanse er viktig for å få til dette. Trygdeordninger og skattesystemet må gjøre det mer lønnsomt å jobbe.</u>
 
-200
+- *<u>Mer effektiv offentlig ressursbruk og klare prioriteringer</u>*<u>. Bærekraftige velferdsordninger forutsetter en hensiktsmessig organisering av offentlig virksomhet og en systematisk, kontinuerlig og aktiv innsats for å øke effektiviteten i offentlig sektor. Innretningen av offentlig budsjetter må målrettes, slik at vi får mest mulig velferd ut av pengene.</u>
 
-100
+En politikk for en stabil økonomisk utvikling bidrar til økt velstand og velferd over tid. Regjeringen vil føre en ansvarlig økonomisk politikk basert på handlingsregelen for uttak av pensjonsfondet. Det legges til grunn en forventet realavkastning på 3 pst. Finanspolitikken skal tilpasses situasjonen i norsk økonomi, med mål om å jevne ut svingninger i produksjon og sysselsetting.
 
-100
+Da Stortinget sluttet seg til handlingsregelen i 2001, ble det understreket at oljeinntektene ikke måtte bli en unnskyldning for å la være å foreta nødvendige systemreformer. Arbeidet med en mer effektiv organisering av offentlig forvaltning er krevende, men samtidig avgjørende for at vi skal klare å dra nytte av nye muligheter til å tilby nye og bedre tjenester. En innovativ privat sektor vil også være viktig for å få til en effektiv offentlig sektor med smarte løsninger. Samtidig må det legges til rette for at alle innbyggere, uansett hvor i landet de bor, ved hjelp av moderne løsninger skal kunne benytte seg av de samme gode offentlige tjenestene.
 
-0
+Et velfungerende arbeidsmarked er avgjørende for en sterk økonomi. For den enkelte betyr det å ha en jobb både stabil inntekt og deltakelse på en sosial arena. Det kan også gi personlig utvikling og bedre helse. Samtidig er gode fellesfinansierte velferdsordninger avhengige av balanse mellom hvor mange som bidrar til inntektene og hvor mange som mottar ytelser. Utdanning legger grunnlaget for en stor og kompetent arbeidsstyrke som både kan bidra til, og dra nytte av, den teknologiske utviklingen, og er en hovedprioritering for regjeringen. Samtidig må vi sørge for at grupper som i dag har lav yrkesdeltakelse får en sterkere tilknytning til arbeidslivet. Det stiller krav både til den enkelte, og til at det legges til rette for at mangfoldet i arbeidsmarkedet utnyttes best mulig.
 
-0
+Figur 11.15 oppsummerer handlingsalternativene for å møte det økende inndekningsbehovet i offentlige finanser – økt sysselsetting, en mer effektiv forvaltning, økt privat medfinansiering og økt skatt. Det er lite sannsynlig at noen av disse strategiene alene vil kunne være løsningen på de utfordringene finansieringen av velferdsordningene står overfor. Vi må lykkes på flere områder samtidig. En kombinasjon av økt arbeidsinnsats og en mer effektiv tjenesteyting vil være avgjørende for å trygge fortsatt gode velferdsordninger.
 
--100
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-50
+1.  <u>Finansiering av velferdsordningene. Behov for finansiering (blå søyler) og inndeknings- alternativer regnet per tiår fra 2030 til 2060. Basisalternativet</u><sup><u>1</u></sup><u> og et alternativ med styrket velferdstilbud.</u><sup><u>2</u></sup><u> Prosent av BNP Fastlands-Norge</u>
 
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-20
-
-10
-
-10
-
--100
-
--200
-
--200
-0
-
-10 20 30 40 50 60 70 80 90 100
-
-0
-1970
-
-0
-1990
-
-2010
-
-2030
-
-2060
-
-Figur 11.1 Aldringsutfordringen: Netto overføringer mellom det offentlige og en gjennomsnittlig
-innbygger over livsløpet og andelen eldre i befolkningen
-1
-
-Omfatter offentlige utgifter til utdanning, helse, omsorg og overføringer til privatpersoner (herunder alderspensjon, sykepenger
-og uføretrygd), fratrukket personskatter, merverdiavgift og størsteparten av øvrige avgifter.
-Kilde: Statistisk Sentralbyrå.
-
-nester og pensjoner og gi lavere sysselsetting og
-dermed svekke skattegrunnlagene. Veksten i pensjonsutgifter har allerede skutt fart, mens veksten
-i utgiftene til pleie- og omsorgstjenester først ventes å tilta etter 2030, når andelen av befolkningen
-over 80 år tar seg markert opp.
-Velferdsstaten gir også en betydelig omfordeling mellom ulike grupper i befolkningen gjennom et sikkerhetsnett for innbyggere som ikke
-kan forsørge seg selv som følge av sykdom,
-arbeidsledighet eller svak tilknytning til arbeidslivet av andre årsaker. Med bred deltakelse i
-arbeidslivet fordeles finansieringen på mange.
-Offentlige velferdsordninger finansieres i
-hovedsak av skatter og avgifter fra fastlandsøkonomien. Siden skattereformen i 1992 har skatteog avgiftssystemet i stor grad bygget på prinsippene om brede skattegrunnlag, lave satser og
-symmetrisk behandling av inntekter og utgifter.
-Det bidrar til å holde kostnadene ved beskatning
-nede og til at skattyterne i stor grad behandles
-likt.
-Norge har godt utbygde velferdsordninger.
-Det krever et forholdsvis høyt skatte- og avgiftsnivå. Samlede skatter og avgifter fra FastlandsNorge har de siste årene avtatt noe målt som
-andel av verdiskapingen. Samlet sett brakte skat-
-
-tesystemet inn om lag 1 200 mrd. kroner i 2016,
-hvorav om lag 1 150 mrd. kroner fra fastlandsøkonomien.
-Flere forhold ventes å føre til noe svakere
-vekst i skatteinntektene i årene fremover enn i
-perioden vi har bak oss. Etterspørselen fra petroleumsvirksomheten vil trolig avta over tid, og vil
-dermed ikke gi de samme sterke vekstimpulsene
-til norsk økonomi som tidligere. Flere eldre og
-lavere produktivitetsvekst demper også vekstevnen i økonomien. Tilsvarende vil offentlige
-finanser svekkes hvis omstillingsevnen er lav og
-ny næringsvirksomhet ikke vokser fram.
-Skattegrunnlagene utfordres også av andre
-utviklingstrekk, se boks 11.6. Flere skattegrunnlag er blitt mer mobile enn før. Det har bidratt til
-at både skattenivået og innretningen av skattesystemet nå har større innvirkning på privat atferd
-enn tidligere. Digitalisering fører med seg nye forretningsmodeller som kan ha konsekvenser for
-beskatningen. Internasjonalt er det også en klar
-tendens til at skattesatsen for selskaper reduseres. Det nære økonomiske samkvemmet med
-andre land setter grenser for hvor mye skattesatsene i Norge kan avvike fra skattesatsene i utlandet.
+<sup><u>1</u></sup><u> Alternativene er nærmere beskrevet avsnitt 11.4, mens basisalternativet er beskrevet i boks 11.5.</u>
 
-[Side 209]
+<sup><u>2</u></sup><u> I alternativet </u>*<u>styrket velferd</u>*<u> øker ressursinnsatsen per bruker innenfor helse og omsorg med 1 pst. per år. Som en teknisk illustrasjon er det lagt til grunn en inndekning i form av økt arbeidsinnsats (10 pst. flere timeverk per innbygger i 2060 sammenliknet med basisalternativet) og økt effektivitet i offentlig forvaltning (¼ pst. per år). Ytterligere tiltak tilsvarer gjenstående inndekningsbehov.</u>
 
-2016–2017
+<u>Finansdepartementet.</u>
 
-209
+Erfaringer viser at velferdssamfunnet er i stadig utvikling. Helt til høyre i figuren vises et forløp der velferdsordningene bygges ytterligere ut i årene fremover, om enn ikke så raskt som de siste tiårene. For å finansiere en slik styrking av velferdsordningene må arbeidsinnsatsen frem mot 2060 ta seg opp til nivåene fra tidligere høykonjunkturer, til tross for at demografien i denne perioden trekker i motsatt retning. Samtidig må vi evne å få mer ut av offentlige ressurser. Et ambisjonsnivå for velferdsordningene som skissert i dette forløpet, vil i tillegg kreve andre tiltak som styrker de offentlige finansene. Det kan være tiltak som ytterligere øker arbeidsinnsatsen eller effektiviteten i offentlig forvaltning. Alternativt må offentlige budsjetter styrkes ved at deler av tjenesteproduksjonen overlates til det private markedet, eller gjennom økt medfinansiering eller økte skatter.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Med solide statsfinanser, et produktivt næringsliv og en høyt utdannet arbeidsstyrke har Norge et godt utgangspunkt i møte med fremtiden. Selv med gode forutsetninger, står norsk økonomi likevel overfor betydelige utfordringer. Skal vi trygge det norske velferdssamfunnet i nye tiår, må vi først og fremst legge til rette for økt yrkesdeltakelse og åpne for nye og bedre løsninger.
 
-11.2.2 Lavere olje- og fondsinntekter
-Oljerikdommen gir Norge muligheter få andre
-land er forunt, men stiller oss samtidig overfor
-særskilte utfordringer. Inntektene fra oljevirksomheten er basert på uttapping av en ikke-fornybar
-naturressurs og vil avta etterhvert som ressursene tømmes. Det finanspolitiske rammeverket
-sikter mot å skjerme utgiftssiden i statsbudsjettet
-og fastlandsøkonomien fra svingningene i oljeinntektene, og samtidig fordele oljeformuen over
-flere generasjoner, se boks 11.1.
-Store avsetninger til Statens pensjonsfond
-utland og god avkastning i fondet har gjort det
-mulig å øke bruken av olje- og fondsinntekter
-markert siden 2001. I 2017 anslås bruken å tilsvare nesten 8 pst. av verdiskapningen i fastlandsøkonomien, opp fra 1½ pst. i 2001. Hver syvende
-krone som brukes over offentlige budsjetter, vil i
-år hentes fra Statens pensjonsfond utland. Det svarer til 42 000 kroner per innbygger.
-I tråd med det finanspolitiske rammeverket
-har finanspolitikken det enkelte år vært tilpasset
-situasjonen i økonomien. I år med lav aktivitet i
-økonomien har oljepengebruken gjennomgående
-økt raskere enn i år med høy aktivitet. De siste
-årene har budsjettene blitt brukt aktivt for å motvirke tilbakeslaget som fulgte av lavere oljepris.
-Mens andre oljeproduserende land har måttet
-kutte i offentlige budsjetter som følge av oljepris-
+<u>Finansdepartementet</u>
 
-fallet, har vi både kunnet øke utgiftene og redusere skattene, for å støtte opp under arbeid, aktivitet og omstilling. Det viser styrken i vårt finanspolitiske rammeverk. Som følge av den kraftige
-økningen i fondskapitalen fram til i fjor, utgjør bruken av olje- og fondsinntekter i budsjettet for 2017
-likevel ikke mer enn 3,0 pst. av kapitalen i fondet
-ved inngangen til året.
-Da handlingsregelen ble etablert i 2001, ble
-det lagt vekt på at den økte oljepengebruken
-skulle gå til områder som styrker vekstevnen i
-økonomien, se boks 11.1. Skatteletter og investeringer i samferdsel, forskning og utdanning har
-vært prioritert de siste årene, se figur 11.2A. Fornuftige investeringer på blant annet disse områdene er nøkkelen til å komme styrket ut av de krevende omstillingene vi nå står i, med varig lavere
-vekstbidrag fra oljevirksomheten. De vil heve
-kompetansen i befolkningen, styrke nyskapingen
-og redusere næringslivets transportkostnader.
-Som det fremgår av figur 11.2B, er offentlige
-investeringer i Norge nå på et høyt nivå, både historisk og sammenliknet med andre land. Lavere
-bedriftsskatter øker konkurranseevnen for norsk
-næringsliv og gjør det mer lønnsomt å investere
-og arbeide i Norge.
-I årene fremover er veksten i Statens pensjonsfond utland ventet å bli mindre. Det skyldes først
-og fremst at statens netto inntekter fra petroleumsvirksomheten anslås å bli lavere enn i årene vi
+<u>tilrår:</u>
 
-Prioriteringer i budsjettet
-B. Offentlig forvaltnings bruttoinvesteringer i
-realkapital. Prosent av BNP
+Tilråding fra Finansdepartementet 31. mars 2017 om Perspektivmeldingen 2017 blir sendt Stortinget.
 
-A. Prioriteringer av samferdsel, kunnskap og
-skattelette. Prosent av samlet handlingsrom
-100
+[^1]: <u>NOU 2013: 13 Lønnsdannelsen og utfordringer for norsk økonomi.</u>
 
-100
+[^2]: <u>Medianinntekten er inntekten for den midterste personen i inntektsfordelingen.</u>
 
-90
+[^3]: <u>Avbyråkratiserings- og effektiviseringsreformen</u>
 
-90
+[^4]: <u>Basisforløpet, som beskrevet i boks 11.5 i kapittel 11.</u>
 
-80
+[^5]: <u>I figuren illustrert ved økt ressursinnsats per bruker innenfor helse og omsorg med 1 pst. per år, se omtale av alternativet med styrket tjenestetilbud i kapittel 11.</u>
 
-80
+[^6]: <u>Se bl.a. Brynjolsson og McAfee (2014). «The second machine age: Work, progress, and prosperity in a time of brilliant technologies».</u>
 
-70
+[^7]: <u>Foreign Account Tax Compliance Act. Den amerikanske loven som er grunnlaget for avtalene.</u>
 
-70
+[^8]: <u>Reinhart, Carmen og Kenneth S. Rogoff (2009). «This Time is Different».</u>
 
-60
+[^9]: <u>Gordon, Robert J. (2016). «The Rise and Fall of American Growth».</u>
 
-60
+[^10]: <u>Se bl.a. PRIO, Conflict trends 01/2016.</u>
 
-50
+[^11]: <u>Når personer med norsk landbakgrunn bosatt i utlandet holdes utenom.</u>
 
-50
+[^12]: <u>De statistiske analysene tyder ikke på at brohodeeffekten har hatt betydning for landgruppene 1 og 2. Det samme gjelder nivået på arbeidsledigheten i landgruppe 3 og størrelsen på befolkningen i landgruppe 1.</u>
 
-40
+[^13]: <u>Rogne, A.F. (2016): Hvor godt treffer befolkningsframskrivingene? i Økonomiske analyser 3/2016, Statistisk sentralbyrå.</u>
 
-40
+[^14]: <u>Se figur II.3.4 og II.3.8 i OECD (2013). </u>*<u>PISA 2012 Results: Excellence Through Equity. Giving Every Student The Chance To Su</u><u>c</u><u>ceed.</u>*<u> (Volume II) OECD Publishing; og figur I.7.4 i OECD (2016f). </u>*<u>PISA 2015 Results (Volume I): Excellence and Equity In Education</u>*<u>. OECD publishing.</u>
 
-30
+[^15]: <u>Lauglo, J. (2010). </u>*<u>Unge fra innvandrerfamilier og sosial kapital for utdanning</u>*<u>. Kunnskapsoversikt, Norges forskningsråd; Bakken, A. (2010). </u>*<u>Prestasjonsforskjeller i Kunnskapsl</u><u>ø</u><u>ftets f</u><u>ø</u><u>rste </u><u>å</u><u>r </u><u>–</u><u> kj</u><u>ø</u><u>nn, minoritetsstatus og foreldres utdanning</u>*<u>. NOVA Rapport 9/2010.</u>
 
-30
+[^16]: <u>Caspersen, J., Hovdhaugen, E. & Karlsen, H. (2012). </u>*<u>Ulikhet i h</u><u>ø</u><u>yere utdanning. En litteraturgjennomgang for perioden 2002</u><u>–</u><u>2012</u>*<u>. Rapport 32/2012 NIFU.</u>
 
-20
+[^17]: <u>Hoel, Bruvoll og Vennemo (2012). Betydningen av karbonlekkasjer for norsk næringsliv. Rapport nr. 2012/06. Vista Anallyse AS.</u>
 
-20
+[^18]: <u>Næss-Schmidt, Hansen og Kirk (2012). Carbon leakage from a Nordic perspektive. Tema Nord 2012: 502.</u>
 
-10
+[^19]: <u>Bygger på forslag sommeren 2015 om at den årlige reduksjonsfaktoren i antall kvoter som utstedes øker fra 1,74 pst. til 2,2 pst. årlig fra 2021. Ved en videreføring av reduksjonsfaktoren vil kvotemengden være 84 pst. lavere i 2050 enn i 2005. Utslippstaket vil nå eller gå mot null i 2060.</u>
 
-10
-0
+[^20]: <u>For å motvirke at utslipp og produksjon bare flytter ut av Europa må også andre store land og regioner øke sine priser på utslipp.</u>
 
-0
-2002-2005
-Skattelette
+[^21]: <u>Transportøkonomisk institutt anslår at marginale eksterne kostnader ved lokal luftforurensning, ulykker, støy, kø, veislitasje og vinterdrift er høyere enn nivået på veibruksavgiften, spesielt i storbyer og ved rush-trafikk.</u>
 
-2006-2013
+[^22]: <u>For luftfart og bedrifter.</u>
 
-Kunnskap
+[^23]: <u>Regulation (EU) No 517/2014.</u>
 
-2014-2017
+[^24]: <u>Millenium ecosystem assessment, UNEP 2005.</u>
 
-Samferdsel
+[^25]: <u>Biomangfoldkonvensjonens perioderapport Global Biodiversity Outlook 4 (2014).</u>
 
-7
+[^26]: <u>Environmental Outlook to 2050, OECD 2012.</u>
 
-7
+[^27]: <u>The Economic Consequences of Climate Change. OECD 2015.</u>
 
-6
+[^28]: <u>Better Growth, Better Climate: The New Climate Economy Report. The Global Commission on the Economy and Climate, 2014.</u>
 
-6
+[^29]: <u>Hvilke sektorer som inkluderes i gruppen petroleumsrelatert virksomhet varierer mellom ulike publikasjoner og institusjoner. Statistisk sentralbyrå (SSB) og International Research Institute of Stavanger (IRIS) definerer petroleumsrelatert virksomhet på hver sin måte.</u>
 
-5
+[^30]: <u>Hungnes, H., D. Kolsrud, J. Nitter-Hauge, J. B. Prestmo, B. Strøm: Ringvirkninger av petroleumsnæringen i norsk økonomi. SSB-rapport nr. 2016/17.</u>
 
-5
+[^31]: <u>Økonomiske analyser 1/2017, Statistisk sentralbyrå.</u>
 
-4
+[^32]: <u>IRIS (2015) Industribyggerne 2015, Rapport 2015/031.</u>
 
-4
+[^33]: <u>Utgangspunktet for fremskrivingene er nivået på petroleumsrelatert sysselsetting, slik SSB beregnet dette i Rapport nr. 2016/17 og som SSB januar 2017 oppdaterte med sysselsettingstall for 2016. Fremskrivingene er basert på kryssløpstabeller fra nasjonalregnskapet slik disse er beskrevet i den makroøkonomiske modellen MODAG, en metodikk som tilsvarer det SSB har benyttet for å beregne petroleumsrelatert sysselsetting frem til 2016. I fremskrivingene er det lagt til grunn at produktivitetsutviklingen i petroleumsrettede næringer utvikler seg på linje med produktivitetsutviklingen i økonomien for øvrig.</u>
 
-3
+[^34]: <u>Et oljeserviceselskap defineres som et selskap som leverer olje- og gassrelaterte produkter eller tjenester til oppstrøms olje- og gassindustri. Selskapet kan enten levere direkte til olje- og gasselskapene eller til andre oljeserviceselskap. Andre leverandører som ikke leverer olje- og gassrelaterte produkter og tjenester, inngår ikke blant oljeserviceselskapene. Det gjelder blant annet leverandører av hotell, kontortjenester, reiser (offshore helikoptertransport er inkludert), teletjenester, eiendom, arrangementer veitransport, drivstoff, strøm og andre råvarer.</u>
 
-3
+[^35]: <u>https://www.regjeringen.no/contentassets/ f250e428ad8d46ba90b31352fa7bfebf/20161024-rystad- energy_internasjonal-omsetning-fra-norske- oljeserviceselskaper_offentlig-rapport-2016.pdf</u>
 
-2
-1
-0
-1985
+[^36]: <u>IEA World Energy Outlook 2016.</u>
 
-Norge
-Fastlands-Norge
-Euroområdet
-Sverige
-Danmark
+[^37]: <u>Hovedscenarioet til IEA kalles «New Policy Scenario», der alle dagens løfter om utslippsreduksjoner og energieffektivisering holdes. </u>
 
-2
-1
-0
+[^38]: <u>Liquefied Natural Gas.</u>
 
-1990
+[^39]: <u>Et spotmarked er et finansmarked hvor finansielle instrumenter eller råvarer omsettes for umiddelbar levering.</u>
 
-1995
+[^40]: <u>Ukonvensjonell gass er gassreserver som ikke kan utvinnes og produseres ved hjelp av tradisjonelle metoder. </u>
 
-2000
+[^41]: <u>IEA World Energy Outlook 2016.</u>
 
-2005
+[^42]: <u>OGP (2014). Environment Performance Indicators. http://www.iogp.org/Reports/Type/2013e/id/776</u>
 
-2010
-
-Øvrige formål
-
-Figur 11.2 Prioriteringer av samferdsel, kunnskap og skattelette og offentlig forvaltnings
-bruttoinvesteringer i realkapital
-Kilder: Finansdepartementet, OECD, Eurostat og Statistisk sentralbyrå.
+[^43]: <u>Se klima- og miljødepartementets rapport til FN 2014.</u>
 
-2016
+[^44]: <u>Statens direkte økonomiske engasjement (SDØE) er en portefølje bestående av statens andeler av produksjonsrettigheter på norsk kontinentalsokkel. Gjennom SDØE dekker staten sin andel av kostnadene og mottar den samme andelen av inntektene i en utvinningstillatelse. </u>
 
-[Side 210]
+[^45]: <u>Se rapport til Finansdepartementet 3. desember 2014 om Statens pensjonsfond utlands investeringer i kull- og petroleumsselskaper.</u>
 
-210
+[^46]: <u>NOU 2016: 20 Aksjeandelen i Statens pensjonsfond utland.</u>
 
-Meld. St. 29
-Perspektivmeldingen 2017
+[^47]: <u>Se Finansdepartementets nettsider for dokumentasjon av beregningene og et sett med følsomhetsanalyser.</u>
 
-2016–2017
+[^48]: <u>Trond Døskeland: «Bør vi bruke finansielle strategier for å sikre oss mot en varig lav oljepris?». Arbeidsnotat fra Finansdepartementet 2017/5.</u>
 
-Boks 11.1 Det finanspolitiske rammeverket
-tene målt som andel av verdiskapningen i økoStatens pensjonsfond utland (SPU) og handnomien vært om lag på linje med det som ble
-lingsregelen har siden 2001 gitt en plan for gradanslått i 2001.
-vis økt bruk av olje- og fondsinntekter i norsk
-Da Stortinget sluttet seg til retningslinjene i
-økonomi. I lov om Statens pensjonsfond fremgår
-2001, ble det understreket at økningen i bruken
-det at statens netto kontantstrøm fra petroleav petroleumsinntekter bør rettes inn mot tiltak
-umsvirksomheten i sin helhet skal tilføres Stasom kan øke produktiviteten, og dermed vektens pensjonsfond utland, og at midlene i fondet
-stevnen, i resten av økonomien. En enstemmig
-bare kan anvendes til en beløpsmessig overføfinanskomité pekte på at skatte- og avgiftspolitikring til statsbudsjettet etter vedtak i Stortinget.
-ken og satsing på infrastruktur, utdanning og
-Siden 2001 er følgende retningslinjer lagt til
-forskning er viktig for å få en mer velfungerende
-grunn for uttak fra fondet (handlingsregelen):
-økonomi. Komitéen understreket også viktighe– Bruken av fondsinntekter skal over tid følge
-ten av effektiv ressursbruk både i privat og
-den forventede realavkastningen av Statens
-offentlig sektor. Disse formålene må stå sentralt
-pensjonsfond utland.
-også i årene fremover.
-– Det må legges stor vekt på å jevne ut svingI 2001 ble det videre pekt på at petroleumsninger i økonomien for å sikre god kapasiformuen og -inntektene ikke må bli en unnskyldtetsutnyttelse og lav arbeidsledighet.
-ning for å la være å foreta nødvendige systemreformer. I årene fremover må vi få mer ut av penDet ble videre lagt til grunn en forventet realavgene som brukes i offentlig sektor. Offentlig
-kastning på 4 pst. i Statens pensjonsfond utland.
-virksomhet må bli mer effektiv, med større oppMed utgangspunkt i analyser fra Thøgersenmerksomhet om resultater og hva vi får igjen for
-utvalget, Mork-utvalget og Norges Bank legges
-pengene. Produktivitetsvekst i offentlig sektor
-det fra nå av til grunn en forventet realavkastbetyr at tjenestetilbudet kan forbedres uten
-ning i fondet på 3 pst.
-utgiftsøkninger, noe som også fremmer konkurDet finanspolitiske rammeverket legger til
-ransekraft og legger til rette for ny virksomhet i
-rette for at realverdien av fondet opprettholdes
-privat sektor.
-til nytte for fremtidige generasjoner. Samtidig
-Selv om det finanspolitiske rammeverket er
-bidrar fondet og handlingsregelen til å skjerme
-tilpasset de særlige utfordringene Norge står
-statsbudsjettet fra kortsiktige svingninger i oljeoverfor i håndteringen av en stor petroleumsforinntektene, og gir oss handlefrihet i finanspolimue, har handlingsregelen klare paralleller til
-tikken til å motvirke økonomiske tilbakeslag.
-finanspolitiske regler i andre europeiske land.
-Ved særskilt store endringer i fondskapitalen
-Handlingsregelen stiller krav til utviklingen i det
-eller i faktorer som påvirker det strukturelle,
-oljekorrigerte underskuddet på statsbudsjettet,
-oljekorrigerte underskuddet fra et år til det
-og er slik sett en balanseregel. Regelen sier at
-neste, skal endringen i bruken av oljeinntekter
-utgiftene på statsbudsjettet over tid skal følge
-fordeles over flere år, basert på et anslag på størsummen av statens inntekter fra fastlandsøkonorelsen på realavkastningen av fondet noen år
-mien og den forventede realavkastningen av
-fram i tid.
-fondet. Flere land, herunder alle landene i EU,
-Høy utvinning av olje og gass på sokkelen og
-har regler som setter krav til utviklingen i budhøye olje- og gasspriser har bidratt til rask oppsjettbalansen.
-bygging av kapitalen i SPU. Selv om fondet har
-økt raskere enn forutsatt, har bruken av inntek-
+[^49]: <u>Det er i prinsippet flere måter å tilpasse strategien til SPU på for å redusere risikoen i nasjonalformuen. I praksis vil imidlertid slike tilpasninger i strategien være svært krevende å gjennomføre. Det skyldes blant annet at historiske mønstre for samvariasjon er usikre og varierer over tid, noe også Mork-utvalget peker på i sin rapport. Finansdepartementet kjenner ikke til andre, sammenliknbare fond som gjør denne typen tilpasninger i sin investeringsstrategi. For omtale av den finansteoretiske bakgrunnen og mulige tilpasninger, se kap. 7 i meldingen om forvaltningen av Statens pensjonsfond i 2016.</u>
 
-har bak oss, noe som gir mindre avsetninger i fondet. Norsk petroleumsproduksjon passerte toppen allerede midt i forrige tiår, og fallet i oljeprisen har trukket ned verdien av produksjonen. Fra
-2014 til 2016 falt statens netto kontantstrøm fra
-petroleumsvirksomheten med over 60 pst. Samti-
+[^50]: <u>Sektoren utgjorde på samme tidspunkt 6,4 pst. av den faktiske aksjebeholdningen.</u>
 
-dig er bruken av olje- og fondsinntekter økt. I
-årene fremover er en viss oppgang i oljeprisen
-ventet å bidra til noe økte inntekter fra norsk sokkel, men årene med svært høye avsetninger i fondet er trolig tilbakelagt.
+[^51]: <u>Finansdepartementet vurderte i fondsmeldingen for 2013 de empiriske sammenhengene mellom olje- og gassaksjer og oljeprisen på kort og lang sikt. En oppdatert versjon av disse analysene er tilgjengelig på departementets nettsider.</u>
 
-[Side 211]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Utsiktene til realavkastning i fondet er klart
-svakere enn da Stortinget sluttet seg til handlingsregelen i 2001. Langsiktige realrenter verden over
-har falt, se figur 11.3, og mye kan tyde på at rentene internasjonalt vil ligge lavt i mange år fremover.
-Økt sparing i verdensøkonomien de siste tiårene trekkes ofte fram som en strukturell forklaring på stadig lavere realrenter.1 Med økt tilbud av
-kapital faller avkastningen på kapitalen. Den økte
-sparingen må delvis ses i sammenheng med
-demografiske utviklingstrekk. Andelen middelaldrende i verdens befolkning har vært høy de siste
-tiårene, og det er i den yrkesaktive delen av livet
-at spareraten er høyest. Samtidig har økende levealder bidratt til høyere pensjonssparing. Økt global sparing kan også ses i sammenheng med tiltakende inntektsulikhet i mange land, da det er de
-med høyest inntekt som i gjennomsnitt sparer
-mest. I tillegg er sparingen høy i mange fremvoksende økonomier, blant annet fordi mange av landene har et dårlig utviklet sosialt sikkerhetsnett.
-Lavere produktivitetsvekst og lave investeringer i privat sektor, særlig etter finanskrisen, trek-
+[^52]: <u>Paul Krugman (1994). The Age of Diminished Expectations.</u>
 
-Lavere realrenter
-6
+[^53]: <u>Produktivitet er her og i mesteparten av kapittelet angitt som timeverksproduktivitet, som måler produksjon per enhet arbeidsinnsats. Mesteparten av veksten i timeverksproduktivitet kommer fra økt total faktorproduktivitet (TFP), som blant annet omfatter økt kompetanse hos de ansatte og bedre kvalitet på kapitalutstyret. Rent teknisk beregnes TFP som en restfaktor. Timeverksproduktiviteten tiltar også når kapitalintensiteten øker.</u>
 
-6
-
-5
-
-5
-
-4
-
-4
-
-3
+[^54]: <u>NOU 2015: 1, Produktivitetskommisjonens første rapport. Kapittel 4.</u>
 
-3
+[^55]: <u>Salvanes (2017).</u>
 
-2
+[^56]: <u>Gini-koeffisienten er et vanlig mål på den generelle inntektsulikheten i et samfunn og benyttes som oftest til å sammenlikne inntektsulikhet mellom land og over tid. Dersom alle har lik inntekt, er Gini-koeffisienten null. Dersom kun én person har hele inntekten i samfunnet, er det maksimal ulikhet og Gini-koeffisienten får verdien 1. I denne meldingen er Gini-koeffisienten skalert til et tall mellom 0 og 100.</u>
 
-2
+[^57]: <u>OECD (2015) </u>*<u>In it Together: Why Less Inequality Benefits All</u>*<u>, Paris.</u>
 
-1
+[^58]: <u>OECD (2011) </u>*<u>Divided We Stand: Why Inequality Keeps Rising</u>*<u>, Paris og OECD (2015) </u>*<u>In It Together: Why Less Inequality Ben</u><u>e</u><u>fits All</u>*<u>, Paris. </u>
 
-1
-0
-
-0
-Global realrente
--1
-
--1
-USA
-
--2
-1985
-
-1993
-
-2001
-
-2009
-
--2
-2017
-
-Figur 11.3 Renten på realrenteobligasjoner for
-USA med en løpetid på 10 år og på et uvektet
-gjennomsnitt av realrenteobligasjoner med
-løpetid på om lag 10 år i G7-landene utenom
-Italia. Prosent
-
-kes også fram som mulige forklaringer på stadig
-lavere realrenter. Videre er det grunn til å tro at
-den svært ekspansive pengepolitikken som nå
-føres i mange land, har bidratt til å trekke ned
-langsiktige realrenter.2
-Det er lite trolig at alle disse utviklingstrekkene vil reverseres fullt ut i årene som kommer,
-men enkelte forhold taler for en viss reversering
-over tid. Når de store etterkrigskullene blir pensjonister og andelen eldre øker i de fleste land, vil
-sparingen kunne avta igjen.3 Etter svak utvikling i
-kjølvannet av finanskrisen og gjeldskrisen i
-Europa, er det ventet at veksten i flere land etter
-hvert vil ta seg noe opp. Den siste tiden har inflasjonsutsiktene i USA og mange land i Europa også
-tiltatt noe. Etter hvert som konjunkturene snur, vil
-pengepolitikken i mange land kunne tilpasses i en
-mindre ekspansiv retning. I hvilken grad den
-svake utviklingen i produktiviteten viser seg å
-være forbigående, er usikkert. Hvis svak produktivitetsvekst henger sammen med at lave renter
-låser kapital til lite produktive virksomheter, vil
-økte renter også kunne bidra til høyere produktivitetsvekst.
-En eventuell reversering av de strukturelle
-utviklingstrekkene vil trolig ta tid. Slik utsiktene
-nå fremstår, er det grunn til å vente forholdsvis
-lave renter i mange år fremover. Råd og vurderinger fra både Thøgersen-utvalget, Mork-utvalget
-og Norges Bank tilsier at vi må belage oss på en
-lengre periode med vesentlig lavere avkastning i
-Statens pensjonsfond utland enn tidligere lagt til
-grunn, se boks 11.2.
-Regjeringen vil føre en ansvarlig økonomisk
-politikk basert på handlingsregelen for bruk av
-oljepenger. Handlingsregelen legger opp til at det
-strukturelle, oljekorrigerte underskuddet på
-statsbudsjettet over tid skal svare til den forventede realavkastningen i Statens pensjonsfond
-utland. For å bevare realverdien av fondet til fremtidige generasjoner, må utsikter til lavere realavkastning få konsekvenser for bruken av olje- og
-fondsinntekter. Med en aksjeandel på 70 pst. legges det i årene som kommer til grunn en forventet realavkastning på 3 pst. Finanspolitikken skal
-fortsatt tilpasses situasjonen i norsk økonomi,
-2
-
-Kilde: King og Low (2014) Measuring the «world» interest rate,
-NBER Working Paper 1987 og Finansdepartementet.
-
-1
-
-Se blant annet Rachel, L. og T. D. Smith (2015) Secular drivers of the global real interest rate, Staff Working Paper No.
-571, Bank of England.
-
-211
-
-3
-
-Strengere reguleringer av forsikringsselskaper er også
-pekt på som et forhold som har trukket ned langsiktige
-realrenter. Fra 1. januar 2016 ble det innført et nytt soliditetsregelverk for forsikringsselskaper (kalt Solvens II) i
-EU/EØS. Mange forsikringsselskaper kan ha økt sine
-beholdninger av mer sikre verdipapirer med lang løpetid
-for å oppfylle de nye soliditetskravene.
-OECD (2014) The long-term global outlook for interest rates,
-vedlegg 5, NOU 2015: 9 Finanspolitikk i en oljeøkonomi.
-
-[Side 212]
-
-212
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-Boks 11.2 Forventet realavkastning av Statens pensjonsfond utland
-Finansdepartementet har lagt vekt på at
-Siden 2001 er det blitt lagt til grunn en forventet
-anslaget for forventet obligasjonsavkastning bør
-realavkastning av Statens pensjonsfond utland
-være langsiktig og ikke avhenge av konjunkturpå 4 pst.1 Med utgangspunkt i råd og vurderinsituasjonen. Informasjon basert på markedspriger fra Thøgersen-utvalget, Mork-utvalget og
-ser må derfor sammenholdes med antagelser
-Norges Bank legger regjeringen nå til grunn en
-om fremtidig likevektsrente i obligasjonsmarkeforventet realavkastning 3 pst.
-dene, basert på både teori og empiri. Som NorBåde Thøgersen-utvalget, Mork-utvalget og
-ges Bank peker på viser analyser fra blant annet
-Norges Bank peker på at nedgangen i langsikIMF, OECD og forskere ved den britiske sentige realrenter delvis skyldes strukturelle fortralbanken at denne renten trolig er noe høyere
-hold, og at det har svekket utsiktene for forvenenn nivået som følger av markedsprisene de
-tet realavkastning av fondet fremover. Med
-nærmeste ti årene. Etter en samlet vurdering
-utgangspunkt i prisingen av realrenteobligasjolegger Finansdepartementet til grunn en langner i de største markedene internasjonalt, legsiktig forventet realavkastning av obligasjonsinger Mork-utvalget til grunn en årlig realavkastdeksen i fondet på 0,5–1,0 pst.2 Finansdepartening av obligasjoner på 0 – 1 pst. de neste 30
-årene. Norges Bank anslår den årlige realavmentet legger videre til grunn en forventet
-kastningen av obligasjoner til 0,75 pst., og viser
-aksjepremie på 3 prosentenheter.
-til at denne delen av porteføljen er bredt invesMed disse forutsetningene kan den langsiktert internasjonalt. Med utgangspunkt i histotige årlige realavkastningen av Statens pensjonsriske tidsserier anslår Mork-utvalget aksjeprefond utland anslås til 3 pst. med en aksjeandel på
-mien til 2 – 4 prosentenheter, mens Norges
-70 pst. En nærmere omtale av anslagene for forBank, basert på ulike metoder, legger til grunn
-ventet realavkastning av Statens pensjonsfond
-en forventet aksjepremie på 3 prosentenheter.
-utland er gitt i avsnitt 3.1.3 i fondsmeldingen for
-2016 (Meld. St. 26 (2016–2017)).
-1
+[^59]: <u>R. Aaberge og M. Mogstad (2011) </u>*<u>Robust inequality comparisons</u>*<u>, Journal of Economic Inequality 353–371, viser at Gini-koeffisienten for lønns- og næringsinntekt (arbeidsinntekt) økte fra 1980 til 1990 for menn i alderen 20–65 år. Hovedrapporten fra teknisk beregningsutvalg for inntektsoppgjørene (2016) viser at Gini-koeffisienten for heltidsekvivalent lønn har økt for både kvinner og menn i perioden 1997-2015.</u>
 
-2
+[^60]: <u>Noe av økningen kan trolig forklares med endringer i skattereglene fra 1992, hvor kapitalinntekter i større grad enn tidligere ble registrert.</u>
 
-Anslaget er basert på såkalte ubetingede forventninger til avkastningen av aksjer og obligasjoner, dvs. at anslagene er basert
-på lange, historiske avkastningsserier og langsiktige vurderinger. Vurderinger som er basert på markedspriser eller særtrekk ved dagens situasjon, omtales som en betinget forventning. Anslaget inkluderer kreditt- og terminpremier.
-Det er lagt til grunn at intervallet på 0,5–1 pst. inkluderer termin- og kredittpremier. I likhet med Mork-utvalget har departementet ikke søkt å tallfeste disse premiene. Norges Bank legger til grunn at forventet terminpremie for obligasjoner er
-tilnærmet null, men har ikke tallfestet en eventuell kredittpremie.
+[^61]: <u>Tallene er for 2014 og ekskluderer studenthusholdninger. Negative nettoformuer er satt til null i beregningen av Gini-koeffisienten for formue. Tallet undervurderer trolig de reelle forskjellene i formue fordi en benytter skattemessige verdier som kan være betydelig lavere enn markedsverdien. Dette gjelder særlig ikke-børsnoterte aksjer. Tallene inkluderer imidlertid beregnet markedsverdi for boliger.</u>
 
-med mål om å jevne ut svingninger i produksjon
-og sysselsetting.
-Fortsatt tilførsel av petroleumsinntekter vil
-bidra til vekst i fondet i årene fremover, men veksten vil trolig være vesentlig lavere enn i årene vi
-har bak oss. En slik utvikling har vært ventet. Allerede i 2001 ble det anslått at finansieringsbidraget
-fra fondet ville flate ut på slutten av dette tiåret.
-Slik tallene nå står, vil veksten i fondet gi grunnlag
-for å øke bruken av olje- og fondsinntekter i en
-normal konjunktursituasjon med 3–4 mrd. kroner
-per år de neste 10–15 årene, målt i faste kroner på
-statsbudsjettet, se figur 11.4A. Målt som andel av
-verdiskapingen i fastlandsøkonomien vil finansieringsbidraget fra fondet være om lag uendret fram
-mot 2030, se figur 11.4B. Utsiktene er således
-svært annerledes enn utviklingen i 15-årsperioden
-vi har bak oss, der oljepengebruken i gjennomsnitt har økt med om lag 12 mrd. kroner årlig
+[^62]: <u>Det er kun i Luxembourg at kjøpekraften ved 60 pst. av medianen er høyere enn i Norge i 2015.</u>
 
-(målt i faste 2017-kroner). Også Thøgersen-utvalget anbefalte en mer gradvis innfasing av olje- og
-fondsinntekter i årene fremover, se boks 11.3.
-Figur 11.5 viser betydningen av ulike forløp for
-avkastning og oljepris. I basisforløpet4 er det
-beregningsteknisk lagt til grunn en realavkastning i fondet på 3 pst. og en oljepris som gradvis
-stiger fra omlag 480 kroner per fat i 2017 til 510
-2017-kroner per fat fra og med 2025. Det tilsvarer
-rundt 60 dollar per fat med dollarkursen ved inngangen til 2017.
-Hvis vi i stedet skulle få en gjennomsnittlig
-årlig realavkastning på 4 pst., vil bruken av oljeog fondsinntekter kunne øke med i gjennomsnitt
-vel 5 mrd. 2017-kroner per år frem til 2030, som er
-2 mrd. kroner mer enn i basisforløpet. Tilsva4
+[^63]: <u>Personer med innvandrerbakgrunn er personer som selv har innvandret eller som er norskfødte med innvandrerforeldre.</u>
 
-Se boks 11.5 for en beskrivelse av basisforløpet.
+[^64]: <u>Bell, A., R. Chetty, X. Jaravel, N. Petkova, J. Van Reenen (2016) </u>*<u>The lifecycle of Inventors</u>*<u>, Working Paper, 13. juni 2016.</u>
 
-[Side 213]
+[^65]: <u>Se OECD (2010) </u>*<u>A Family Affair: Intergenerational Social Mobility across OECD Countries</u>*<u>, i Going for Growth 2010, Paris.</u>
 
-2016–2017
+[^66]: <u>Inntektselastisiteten måler hvor stor andel av inntektsforskjellene for en generasjon som overføres til den neste generasjonen. </u>
 
-213
+[^67]: <u>Se Corak (2016) </u>*<u>Inequality from Generation to Generation: The United States in Comparison</u>*<u>, IZA Discussion Paper No. 9929.</u>
 
-Meld. St. 29
-Perspektivmeldingen 2017
+[^68]: <u>Tall for USA: Chetty, R., N. Hendren, P. Kline og E. Saez (2014) </u>*<u>Where is the Land of Opportunity? The Geography of Interg</u><u>e</u><u>nerational Mobility in the United States</u>*<u>, Working Paper, Juni 2014. Tall for Norge: Pekkarinen, T., K.G. Salvanes og M. Sarvimäki (2016) </u>*<u>The Evolution of Social Mobility: Norway over the 20th Century, </u>*<u>IZA DP No. 9752, Februar 2016. Tall for Danmark: Boserup, S., W. Kopczuk og C. Kreiner (2013) </u>*<u>Intergenerational Wealth Mobility: Evidence from Danish Wealth Records of Three G</u><u>e</u><u>nerations</u>*<u>, Universitetet i København, mimeo. Tall for Canada: Corak, M. og A. Heisz (1999) </u>*<u>The Intergenerational Earnings and Income Mobility of Canadian Men: Evidence from Longitudinal Income Tax Data</u>*<u>, Journal of Human Resources, 34(3): 504–533.</u>
 
-Finansieringsbidraget fra Statens pensjonsfond utland
-A. Finansieringsbidraget fra fondet i mrd.
-2017-kroner
+[^69]: <u>Se Corak (2013) </u>*<u>Income Inequality, Equality of Opportunity, and Intergenerational Mobility</u>*<u>, Journal of Economic Perspectives 27:3, 79–102.</u>
 
-B. Finansieringsbidraget fra fondet i prosent av
-trend-BNP for Fastlands-Norge
+[^70]: <u>Keeley, B. (2015) </u>*<u>Income Inequality: The Gap between Rich and Poor</u>*<u>, OECD Insights, Paris.</u>
 
-350
+[^71]: <u>En analyse fra Senter for lønnsdannelse </u>*<u>Å</u><u>rsaken bak </u><u>ø</u><u>kt ulikhet: Teknologiske endringer eller maktforskyvning?</u>*<u> viser imidlertid at lønnsandelen har falt noe også i Norge dersom en korrigerer for utviklingen i antall selvstendige næringsdrivende blant de sysselsatte over tid.</u>
 
-350
+[^72]: <u>Skjæveland, A. (2015) </u>*<u>Globalisering og det norske arbeidsmarkedet</u>*<u>, Magma 05.</u>
 
-12
+[^73]: <u>Blau og Kahn (2013) </u>*<u>Immigration and the Distribution of Incomes</u>*<u>, CESifo Working Paper No. 4561.</u>
 
-12
-Strukturelt, oljekorrigert underskudd
+[^74]: <u>NOU 2016: 13 </u>*<u>Ved et vendepunkt: Fra ressurs</u><u>ø</u><u>konomi til kunnskaps</u><u>ø</u><u>konomi</u>*<u>.</u>
 
-Strukturelt, oljekorrigert underskudd
-300
+[^75]: <u>Brynjulfsson, E. og A. McAfee (2014) </u>*<u>The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technol</u><u>o</u><u>gies</u>*<u>. New York: W.W. Norton & Company.</u>
 
-300
+[^76]: <u>Bjørnstad, R. og R. Nymoen (2015) </u>*<u>Frontfagmodellen i fortid, n</u><u>å</u><u>tid og framtid</u>*<u>, Senter for lønnsdannelse rapport 1/2015.</u>
 
-3-prosentbanen
+[^77]: <u>Se OECD (2011) </u>*<u>Divided We Stand: Why Inequality Keeps Rising</u>*<u>, Paris.</u>
 
-250
+[^78]: <u>Keeley, B. (2015) </u>*<u>Income Inequality: The Gap between Rich and Poor</u>*<u>, OECD Insights. </u>
 
-250
+[^79]: <u>Se Eika, L., M. Mogstad og B. Zafar (2014) </u>*<u>Educational Assortive Mating and Household Income Inequality</u>*<u>, Federal Reserve Bank of New York Staff Reports no. 682. Korrelasjon i inntekt mellom kvinner og menn bidrar til høyere ulikhet, men forskerne finner ikke tegn til at dette har forsterket seg i en grad som gjør at det har bidratt til en økning i ulikheten i Norge over tid.</u>
 
-200
+[^80]: <u>En del av økningen i den målte ulikheten kan trolig forklares ved endringer i skattesystemet i forbindelse med skattereformen 1992. Reformen resulterte i at en større andel av kapitalinntekter ble synlig i offentlig statistikk.</u>
 
-200
+[^81]: <u>Keeley, B (2015) </u>*<u>Income Inequality: The Gap between Rich and Poor</u>*<u>. OECD Insights. Paris.</u>
 
-150
+[^82]: <u>Inkluderer utdanning, helse- og omsorgstjenester og andre sosiale ordninger (herunder subsidierte barnehager mv.). Inkluderer ikke rene offentlige goder som forsvar, politi o.l.</u>
 
-150
+[^83]: <u>OECD (2011) </u>*<u>Divided We Stand: Why Inequality Keeps Rising</u>*<u>, Paris.</u>
 
-100
+[^84]: <u>Aaberge, Langørgen og Lindgren (2016) </u>*<u>The Distributional Impact of Public Services in European Countries</u>*<u>, kapittel 8 i Monitoring Social Europe av Atkinson, Guio og Marlier (red.).</u>
 
-100
+[^85]: <u>For Norge er det mest hensiktsmessig å sammenlikne BNP per innbygger for Fastlands-Norge med andre land. Samlet BNP for Norge påvirkes i stor grad av ressursrenten ved petroleumsvinning, som i hovedsak er omplassering av formue fra petroleumsressurs til finansiell formue i Statens pensjonsfond Utland.</u>
 
-50
-0
-2000
+[^86]: <u>Hermansen, M., N. Ruiz og O. Causa (2016) </u>*<u>The distribution of the growth dividends</u>*<u>, OECD Economics Department Working Papers, no. 1343, OECD Publishing, Paris.</u>
 
-2005
+[^87]: <u>Se OECD (2015) </u>*<u>In it together. Why Less Inequality Benefits All</u>*<u>, Paris.</u>
 
-2010
+[^88]: <u>Bernstein (2013) </u>*<u>The Impact of Inequality on Growth</u>*<u>, Center for American Progress, Washington D.C.</u>
 
-2015
+[^89]: <u>Se OECD (2015) </u>*<u>In it together. Why Less Inequality Benefits All</u>*<u>, Paris.</u>
 
-2020
+[^90]: <u>Ostry, J., A. Berg og C. Tsangarides (2014) </u>*<u>Redistribution, Inequality and Growth</u>*<u>, IMF Staff Discussion Note.</u>
 
-2025
+[^91]: <u>Brueckner, M. og D. Lederman (2015) </u>*<u>Effects of Income Inequality on Aggregate Output</u>*<u>, World Bank Policy Discussion Paper 7317.</u>
 
-10
+[^92]: <u>Andersen, T. og J. Maibom (2016) </u>*<u>The Big Trade-off between Efficiency and Equity </u><u>–</u><u> Is it there?</u>*<u>, CEPR Discussion Paper Series 11189.</u>
 
-10
+[^93]: <u>Andersen, T. (2015) </u>*<u>The Welfare State and Economic Performance</u>*<u>, Bilag 4 til den svenske «Långtidsutredningen 2015» (SOU 2015: 53).</u>
 
-3-prosentbanen
+[^94]: <u>Barth, E., K.O. Moene og F. Willumsen (2015) </u>*<u>The Scandinavian model </u><u>–</u><u> An interpretation (reprint)</u>*<u>, Journal of Public Economics 127, s. 17–29.</u>
 
-8
+[^95]: <u>Hernæs, E., Markussen, S., Piggot, J., Røed, K. (2016): Pension reform and labor supply. Journal of Public Economics 142 (2016), 39–55. og Hernæs, E. (2017): Yrkesaktivitet og pensjonsuttak etter pensjonsreformen. Frischsenteret</u>
 
-8
+[^96]: <u>Bratsberg, B, Raaum, O, Røed,K. (2017): Immigrant Labor Market Integration across Admission classes. IZA discussion paper no. 10513</u>
 
-6
+[^97]: <u>OECD (2010): Sickness, disability and work: Breaking the barriers. </u>
 
-6
+[^98]: <u>Markussen, S., Røed, K., Røgeberg, O., Gaure, S. (2011): The Anatomy of Absenteeism og Rege, M., Telle, K., Votruba, M. (2007): The effect of plant downsizing on disability pension utilization.</u>
 
-4
+[^99]: <u>OECD (2016), Skills matter; Further Results from the Survey of Adult Skills, OECD Skills Studies, OECD Publishing, Paris.</u>
 
-4
+[^100]: <u>Bratsberg, B., O. Raaum og K. Røed (2016). Flytninger på det norske arbeidsmarkedet. Søkelys på arbeidslivet 03/2016 s. 185-2017. </u>
 
-50
+[^101]: <u>Ekeland, A., Pajarinen, M. og Rouvinen, R. (2015). Computerization and the Future of Jobs in Norway. Utredning til Ludvigsen-utvalget.</u>
 
-2
+[^102]: <u>David, H. (2015). Why are there still so many jobs? The history and future of workplace automation. </u>*<u>The Journal of Economic Perspectives</u>*<u>, </u>*<u>29</u>*<u>(3), 3-30.</u>
 
-2
+[^103]: <u>Goos, M., Manning, A., & Salomons, A. (2014). Explaining job polarization: Routine-biased technological change and offshoring. </u>*<u>The American Economic Review</u>*<u>, </u>*<u>104</u>*<u>(8), 2509-2526; David, H., & Dorn, D. (2013). 1. Title: The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market. </u>*<u>The American Economic Review</u>*<u>, </u>*<u>103</u>*<u>(5).</u>
 
-0
+[^104]: <u>Moen, Dalen og Riis (2003). Privat arbeidsformidling. Forskningsrapport 9:2003. Handelshøyskolen BI.</u>
 
-0
+[^105]: <u>Gautun, Borgen og Grødum (2013). Konsekvenser av konkurranseutsetting, kvalitet, effektivitet og arbeidsvilkår i sykehjem og hjemmetjeneste, FAFO-rapport 2013:24, FAFO.</u>
 
-0
-2000
+[^106]: <u>NOU 2011: 3 Kompetansearbeidsplasser – drivkraft for vekst i hele landet.</u>
 
-2030
+[^107]: <u>Meld. St. 18 (2016–2017) </u>*<u>B</u><u>æ</u><u>rekraftige byer og sterke distrikter</u>*
 
-2005
+[^108]: <u>Se Gundersen og Juvkam (2013): Inndelinger i senterstruktur, sentralitet og BA-regioner, NIBR-rapport 2013:1.</u>
 
-2010
+[^109]: <u>Se Asplan Viak (2013) </u>*<u>Analyse av arealbruk i byomr</u><u>å</u><u>der </u><u>–</u><u> arealbruk, arealbehov og potensial for fortetting rundt kollektivkn</u><u>u</u><u>tepunkter i seks norske byomr</u><u>å</u><u>der.</u>*<u> Utredning for Kommunal- og moderniseringsdepartementet. </u>
 
-2015
+[^110]: <u>Karen Helene Ulltveit-Moe (2016): </u>*<u>Fremtidsrettet regionalpolitikk</u>*<u>, i arbeidsnotat 2017/3 Effektivitet i distrikts- og regionalpolitikken, Finansdepartementet. </u>
 
-2020
+[^111]: <u>Rege, M, K. Telle og M. Votruba (2009): </u>*<u>The effect of plan downsizing on disability pension utilization</u>*<u>, Journal of the European Economic Association 7(4), p. 754-785. </u>
 
-2025
+[^112]: <u>Rege, M, K. Telle og M. Votruba (2012): </u>*<u>Social Interaction Effects in Disability Pension Participation: Evidence from Plant Downsizing</u>*<u>, Scandinavian Journal of Economics, 114(4), 1208-1239.</u>
 
-2030
+[^113]: <u>NOU 2015: 1 Produktivitet – grunnlag for vekst og velferd.</u>
 
-Figur 11.4 Strukturelt, oljekorrigert underskudd og forventet realavkastning av Statens pensjonsfond
-utland1
-1
+[^114]: <u>NOU 2004: 2 Effekter og effektivitet – Effekter av statlig innsats for regional utvikling og distriktspolitiske mål.</u>
 
-I fremskrivingen av fondskapitalen er det forutsatt en forventet årlig realavkastning på 3 pst. I tråd med handlingsregelen er det
-lagt til grunn at uttaket fra fondet over tid følger den forventede realavkastningen.
-Kilde: Finansdepartementet.
+[^115]: <u>NOU 2015: 1 Produktivitet – grunnlag for vekst og velferd.</u>
 
-Finansieringsbidraget fra fondet med ulike forløp for avkastning og oljepris
-B. Betydning av lav og høy oljepris.2
-Mrd. 2017-kroner
+[^116]: <u>von der Fehr, N.-H.M. (2016) </u>*<u>En mer effektiv distriktspolitikk</u>*<u>, i arbeidsnotat 2017/3 Effektivitet i distrikts- og regionalpolitikken, Finansdepartementet. </u>
 
-A. Betydning av lav og høy avkastning.
-Mrd. 2017-kroner
-350
+[^117]: <u>OECD 2016: OECD Economic Surveys Norway 2016.</u>
 
-350
+[^118]: <u>Angel, E. (red.) (2012) </u>*<u>Tiltakssonen for Finnmark og Nord-Troms- utviklingstrekk og gjennomgang av virkemidlene. </u>*<u>Norut og Menon</u>
 
-300
+[^119]: <u>Budsjettnemnda for jordbruket, 2016</u>
 
-300
+[^120]: <u>Fjose, S. og S. V. Dombu (2016): </u>*<u>Ringvirkninger av landbrukets leverand</u><u>ø</u><u>rindustri</u>*<u>, Menon-rapport</u>
 
-250
+[^121]: *<u>Norway: Staff concluding statement of the 2016 article IV mission</u>*<u>. IMF, 2016</u>
 
-250
+[^122]: <u>S.I. Steinshamn (2005): «Ressursrenten i norske fiskerier», SNF rapport nr. 06/05.</u>
 
-200
+[^123]: <u>NOU 2016: 26 Et fremtidsrettet kvotesystem</u>
 
-200
+[^124]: <u>NOU 2015: 1 Produktivitetskommisjonen og NOU 2016: 26 Et fremtidsrettet kvotesystem.</u>
 
-200
+[^125]: <u>Bråthen, S., K.S. Eriksen, H. Minken, E. Ohr og L. Thoresen (2003): Virkninger av tiltak innen transportsektoren. En kunnskapsoversikt. Rapport til Effektutvalget.</u>
 
-200
+[^126]: <u>Gjerdåker, A. og J. Lian (2008): Regionale virkninger av infrastrukturinvesteringer. TØI-rapport 989.</u>
 
-150
+[^127]: <u>Produktivitetskommisjonens første rapport NOU 2015: 1.</u>
 
-150
+[^128]: <u>Minken, H. (2014): Oppskrift for en bedre prioritering av vegprosjektene. Samferdsel nr. 1/2014.</u>
 
-150
+[^129]: <u>OECD 2016: OECD Economic Surveys Norway 2016.</u>
 
-150
+[^130]: <u>Selv om det er forankret i økonomisk teori at det finnes mekaniser mellom produktivitet og funksjonell bystørrelse, er det svært vanskelig å identifisere en slik effekt empirisk (NOU 2012: 16). Slike analyser inkluderes derfor ikke i de samfunnsøkonomiske analysene av infrastrukturprosjektene. Hagen-utvalget (NOU 2012: 16) anbefaler imidlertid at det kan gjennomføres en separat drøfting av netto ringvirkninger for prosjekter der det er sannsynliggjøres en systematisk høyere produktivitet i tillegg til hovedanalysen av prosjektets samfunnsøkonomiske netto nytte. </u>
 
-100
+[^131]: <u>Nilsen og Langset (2015), Statens regionale inndeling og kommunestrukturen – konsekvenser for samhandling, NIVI-rapport 2015:3.</u>
 
-100
+[^132]: <u>Meld. St. 22 (2015–2016) Nye folkevalgte regioner – rolle struktur og oppgaver.</u>
 
-100
+[^133]: <u>Plan for lokalisering av statlige arbeidsplasser, utrykt vedlegg til Meld. St. 18 (2016–2017)</u>*<u> B</u><u>æ</u><u>rekraftige byer og sterke distri</u><u>k</u><u>ter.</u>*<u> </u>
 
-100
+[^134]: <u>Se blant annet Rachel, L. og T. D. Smith (2015) </u>*<u>Secular drivers of the global real interest rate</u>*<u>, Staff Working Paper No. 571, Bank of England.</u>
 
-50
+[^135]: <u>Strengere reguleringer av forsikringsselskaper er også pekt på som et forhold som har trukket ned langsiktige realrenter. Fra 1. januar 2016 ble det innført et nytt soliditetsregelverk for forsikringsselskaper (kalt Solvens II) i EU/EØS. Mange forsikringsselskaper kan ha økt sine beholdninger av mer sikre verdipapirer med lang løpetid for å oppfylle de nye soliditetskravene. </u>
 
-50
+[^136]: <u>OECD (2014) </u>*<u>The long-term global outlook for interest rates</u>*<u>, vedlegg 5, NOU 2015: 9 Finanspolitikk i en oljeøkonomi.</u>
 
-50
+[^137]: <u>Se boks 11.5 for en beskrivelse av basisforløpet.</u>
 
-50
+[^138]: <u>Statens pensjonsfond skal understøtte statlig sparing for finansiering av folketrygdens pensjonsutgifter og underbygge langsiktige hensyn ved anvendelse av statens petroleumsinntekter. Alle offentlige utgifter, herunder pensjonsutgifter, finansieres imidlertid løpende over statsbudsjettet, uten øremerkinger til spesifikke formål.</u>
 
-0
+[^139]: <u>OECD (2017), </u>*<u>New Health Technologies: Managing access, value and sustainability</u>*<u>, OECD Publishing, Paris.</u>
 
-0
-
-350
-
-Strukturelt underskudd
-3% realavkastning
-
-300
-
-4% realavkastning
-2% realavkastning
-
-250
-
-0
-2000
-
-2005
-
-2010
-
-2015
-
-2020
-
-2025
-
-2030
-
-350
-
-Strukturelt underskudd
-3% realavkastning
-100 kroner høyere oljepris
-100 kroner lavere oljepris
-
-300
-250
-
-0
-2000
-
-2005
-
-2010
-
-2015
-
-2020
-
-2025
-
-2030
-
-Figur 11.5 Finansieringsbidraget fra Statens pensjonsfond utland med ulike forløp for avkastning og
-oljepris1
-1
-
-Fremskrivingene er basert på et årlig uttak på 3 pst. av fondskapitalen i alle alternativene.
-I basisforløpet er det lagt til grunn en oljepris som gradvis stiger fra om lag 480 kroner per fat i 2017 til 510 2017-kroner (om lag
-60 dollar) per fat fra og med 2025. I alternativene er gassprisen endret tilsvarende endringen i oljeprisen.
-Kilde: Finansdepartementet.
-2
-
-[Side 214]
-
-214
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Store svingninger i verdien av Statens pensjonsfond utland
-B. Anslag for uttaksbaner på ulike tidspunkt.
-Prosent av trend-BNP for Fastlands-Norge
-
-A. Årlig avkastning i Statens pensjonsfond
-utland. Mrd. kroner
-1400
-
-1400
-
-Samlet avkastning i fondet
-
-1200
-
-1200
-
-Herav renter og utbytte
-1000
-
-1000
-
-800
-
-800
-
-600
-
-600
-
-400
-
-400
-
-200
-
-200
-
-0
-
-0
-
--200
-
--200
-2000
-
-2004
-
-2008
-
-2012
-
-2016
-
-12
-
-12
-
-10
-
-10
-
-NB16
-
-8
-
-8
-
-6
-
-6
-
-4
-
-NB04
-
-NB05
-
-2
-0
-2000
-
-4
-2
-
-2010
-
-2020
-
-2030
-
-2040
-
-2050
-
-0
-2060
-
-Figur 11.6 Avkastningen i Statens pensjonsfond utland og anslag for uttaksbaner på ulike tidspunkt.
-Prosent av trend–BNP for Fastlands-Norge
-Kilde: Finansdepartementet.
-
-rende vil en oljepris som er 100 kroner høyere enn
-i basisforløpet, også gi rom for en gjennomsnittlig
-årlig økning i bruken av olje- og fondsinntekter på
-om lag 5 mrd. kroner. Hvis avkastningen blir
-2 pst. eller oljeprisen blir 100 kroner lavere, vil
-rommet for innfasing være tilsvarende mindre.
-
-11.2.3 Store svingninger i Statens
-pensjonsfond utland
-Statens inntekter fra oljevirksomheten har vist
-store variasjoner fra år til år, særlig som følge av
-endringer i oljeprisen. Ved å skille bruken av oljeinntekter fra den løpende opptjeningen av dem,
-har det finanspolitiske rammeverket bidratt til å
-skjerme budsjettpolitikken og norsk økonomi fra
-svingninger i oljeinntektene. Svingninger i oljeinntektene får liten direkte betydning for handlingsrommet i budsjettet fra år til år. For eksempel vil
-en endring i oljeinntektene på 100 mrd. kroner
-endre den forventede realavkastningen i påfølgende år med 3 mrd. kroner når det legges til
-grunn en realrente på 3 pst.
-Etter hvert som oljeinntektene blir omplassert
-til en bredt investert finansformue i utlandet, blir
-petroleumsformuen bedre diversifisert. Selv om
-de store variasjonene i oljeinntektene vil bety mindre, vil fondet være utsatt for svingninger i kapitalmarkedene. Med et fond som svarer til over 2½
-års verdiskaping i fastlandsøkonomien, kan sving-
-
-ningene i fondets verdi bli store sett i forhold til
-norsk økonomi. Den årlige nominelle avkastningen i fondet har grovt sett variert fra minus 25 pst.
-til pluss 25 pst. I 2014 økte verdien på fondet med
-over 1 200 mrd. kroner, når det ses bort fra uttak
-og tilførsel, se figur 11.6A. Verdiøkningen tilsvarte
-nesten halvparten av BNP for fastlands-Norge det
-året. En svakere krone stod for om lag halvparten
-av oppgangen i fondsverdien i årene 2013–2015,
-en periode der fondet nær ble doblet i verdi. I
-andre år, som i 2008, 2009 og 2016, har endringer i
-kronekursen dempet utslaget i fondets verdi. Fondets bokførte, kontante inntekter har steget forholdsvis jevnt i takt med fondets økende verdi.
-Disse inntektene består av renter på obligasjonslån, utbytte fra aksjeselskaper og leieinntekter fra
-eiendomsinvesteringene. De store svingningene i
-fondets avkastning skyldes altså endringer i markedsverdien av fondets eiendeler og endringer i
-kronekursen.
-Fremskrivingene av fondets størrelse tar
-utgangspunkt i fondets observerte verdi.
-Endringer i markedsverdien får dermed betydning for fremskrivingene av finansieringsbidraget
-fra fondet og vurderingene av handlingsrommet i
-finanspolitikken i årene fremover, se figur 11.6B.
-Med de store svingningene vi må regne med å se i
-verdien av fondet, kan vi ikke vente at utviklingen
-i banen for forventet fondsavkastning vil gi en stabil, operativ rettesnor for finanspolitikken på kort
-
-[Side 215]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-215
-
-Boks 11.3 Hovedanbefalinger fra Thøgersen-utvalget
-fondsuttaket til 3 pst. av fondskapitalen eller
-Regjeringen satte høsten 2014 ned et utvalg for å
-begrense økningen i oljepengebruken fra et år
-vurdere praktiseringen av retningslinjene for
-til det neste til 0,1–0,2 prosentenheter av BNP
-bruken av oljeinntekter i lys av den kraftige vekfor Fastlands-Norge. Det skal fortsatt tas hensten i Statens pensjonsfond utland, utfordrinsyn til konjunkturene, noe som kan åpne for
-gene norsk økonomi står overfor på kort og lang
-avvik fra reglene.
-sikt, samt hensynet til kommende generasjoner.
-– Finanspolitikken bør støtte opp under høy verEkspertutvalget ble ledet av professor Øystein
-diskaping, sysselsetting og økonomisk vekst.
-Thøgersen fra Norges Handelshøyskole og
-For vekstevnen er det viktig at ressursene
-hadde en bred sammensetning med deltakelse
-brukes effektivt på alle budsjettområder.
-fra blant annet akademia, LO og NHO og finansOljeinntektene må ikke bli en unnskyldning
-næringen. Utvalgets rapport, NOU 2015: 9
-for å la være å gjennomføre nødvendige sysFinanspolitikk i en oljeøkonomi – Praktisering av
-temreformer.
-handlingsregelen, ble overlevert finansministeren i juni 2015.
-Utvalgets innstilling ble sendt på høring og disse
-Utvalget la til grunn at finanspolitikken skal
-ble oppsummert i Revidert nasjonalbudsjett
-følge handlingsregelen. Vinteren 2014–2015 ble
-2016. Høringsuttalelsene uttrykte i hovedsak en
-bruken av olje- og fondsinntekter anslått å ligge
-bred støtte til det finanspolitiske rammeverket.
-langt under 4 pst. av fondsverdien. Samtidig var
-De ga også bred støtte til at oljeinntektene bør
-det utsikter til at finansieringsbidraget fra fondet
-fases inn mer gradvis i årene fremover enn i
-etter hvert ville avta. Med dette utgangspunktet
-perioden fra 2001 og fram til i dag, blant annet
-samlet utvalget seg om følgende hovedanbefafordi lave internasjonale renter gir lavere forvenlinger:
-tet avkastning fremover og fordi økte utgifter til
-– Oljeinntekter bør fases inn mer gradvis i årene
-en eldre befolkning fram i tid taler for å holde
-fremover enn i de siste 15 årene. En mer gradmer i reserve på kort sikt. Mange høringsutvis innfasing vil gi en jevnere bane for bruk av
-talelser pekte på at det er viktig hva oljepengene
-oljeinntekter og redusere behovet for en brå
-brukes til og at det her bør prioriteres bedre.
-omlegging av finanspolitikken i fremtiden.
-– Utvalget pekte på to tilleggsregler som i denne
-sammenhengen kan være nyttige – begrense
-
-og mellomlang sikt. Det gjelder uavhengig av størrelsen på den forventede realavkastningen og
-skyldes at de store svingningene i markedsverdien av fondet får direkte gjennomslag i beregningen av banen for forventet realavkastning. Thøgersen-utvalget vurderte ulike formaliserte regler
-for glatting av den samlede fondskapitalen, men
-mente dette var til liten hjelp og anbefalte ikke å
-gå i denne retningen.
-Dagens retningslinjer er fleksible, nettopp for
-å bidra til at finanspolitikken skal støtte opp under
-en stabil utvikling i norsk økonomi. Ser vi oss tilbake, har bruken av olje- og fondsinntekter variert
-langt mindre fra år til år enn den forventede realavkastningen i fondet. Samtidig er det blitt lagt
-vekt på å tilpasse finanspolitikken til situasjonen i
-norsk økonomi.
-De store svingningene i fondets verdi blir mer
-krevende å håndtere når veksten i fondet avtar. Et
-
-fall i fondsverdien kan da ikke møtes med å holde
-bruken uendret i noen år. Vi må også regne med
-at svingningene vil øke noe med høyere aksjeandel. Fremover må det derfor i enda større grad
-legges vekt på å skjerme finanspolitikken og
-norsk økonomi fra svingningene i fondet, samtidig
-som det holdes fast ved at bruken av olje- og fondsinntekter over tid skal følge den forventede realavkastningen.
-Siden svingningene i fondet særlig skyldes
-endringer i markedsverdien av fondets investeringer, mens de bokførte rente- og utbytteinntektene
-er mer stabile, bør det spesielt vurderes hvordan
-verdiendringene i fondet skal slå gjennom i rettesnoren for finanspolitikken. Regjeringen vil
-komme tilbake til Stortinget i de ordinære budsjettdokumentene med vurderinger av hvordan
-rettesnoren for finanspolitikken kan skjermes mot
-store utslag i fondet innenfor de rammene hand-
-
-[Side 216]
-
-216
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-lingsregelen setter for uttak fra fondet over tid.
-Regjeringen legger vekt på at eventuelle justeringer skal være godt forankret og forstått.
-
-11.3 Offentlige finanser på lengre sikt
-En eldre befolkning vil gi økte utgifter til pensjoner selv med den gjennomførte pensjonsreformen, se figur 11.7.5 Levealdersjustering av alderspensjon og nye reguleringsprinsipper fra 2011
-bidrar til at disse utgiftene øker mindre enn de
-ellers ville ha gjort. Likevel gir de store årskullene
-fra etterkrigstiden en kraftig økning i antall pensjonister, og dermed også en økning pensjonsutgifter som andel av verdiskapingen. Figuren viser
-samtidig det avtakende finansieringsbidraget fra
-Statens pensjonsfond fremover. Disse to
-utviklingstrekkene vil legge et økende press på
-offentlige finanser. I tillegg vil en eldre befolkning
-gi betydelig økte utgifter til helse og omsorg.
-
-Pensjonsutgifter og 3-prosentbanen
-16
-
-16
-
-14
-
-14
-
-12
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-Strukturelt underskudd
-
-4
-
-4
-3-prosentbanen
-
-2
-0
-2000
-
-Alders- og uførepensjon
-i folketrygden
-2010
-
-2020
-
-2030
-
-2040
-
-2050
-
-2
-
-0
-2060
-
-Figur 11.7 Strukturelt, oljekorrigert underskudd,
-3-prosentbanen og alders- og uførepensjoner
-i folketrygden.1 Prosent av trend-BNP for
-Fastlands-Norge
-1
-
-Folketrygdens brutto utgifter til alders- og uførepensjoner
-er fremskrevet med utgangspunkt i dagens pensjonssystem
-og sysselsettingsutviklingen i basisalternativet i denne meldingen.
-Kilde: Finansdepartementet og Statistisk sentralbyrå.
-5
-
-Statens pensjonsfond skal understøtte statlig sparing for
-finansiering av folketrygdens pensjonsutgifter og underbygge langsiktige hensyn ved anvendelse av statens petroleumsinntekter. Alle offentlige utgifter, herunder pensjonsutgifter, finansieres imidlertid løpende over statsbudsjettet,
-uten øremerkinger til spesifikke formål.
-
-2016–2017
-
-Aldringen av befolkningen må først og fremst
-ses i sammenheng med økende levealder. Økningen gjenspeiler bedre helsetilstand som følge av
-bedre levekår i vid forstand, blant annet arbeidsmiljø, bomiljø og velferdsordninger. Hvis eldre
-som lever lenger også holder seg friske, vil de
-kunne jobbe mer og trenge mindre helse- og
-omsorgstjenester, se boks 11.4. En friskere aldring vil således dempe utfordringene for statsfinansene som følger med en eldre befolkning. Det
-er tatt hensyn til dette i basisforløpet i denne meldingen, samtidig som det også er lagt til grunn en
-viss økning i ressursbruken per bruker innenfor
-helsetjenester, se boks 11.5. Flere friske leveår
-legger videre til rette for høyere sysselsetting
-blant de eldre aldersgruppene. I basisforløpet er
-det lagt til grunn virkninger av pensjonsreformen
-på yrkesdeltakingen blant eldre.
-Fremskrivingene i basisforløpet innebærer at
-offentlige utgifter øker raskere enn offentlige inntekter fra slutten av 2020-tallet. I gjennomsnitt
-anslås et inndekningsbehov på 1,7 pst. av verdiskapingen i fastlandsøkonomien per tiår fra 2030.
-For å oppnå balanserte budsjetter må derfor utgiftene reduseres eller inntektene økes sammenliknet med basisforløpet. Med dagens nivå på BNP
-for Fastlands-Norge svarer inndekningsbehovet
-til nær 50 mrd. kroner per tiår, eller 5 mrd. kroner
-per år. Anslaget tar ikke hensyn til at finansieringen av inndekningsbehovet kan virke negativt på
-insentivene til å arbeide og investere. Dersom
-offentlige budsjetter for eksempel balanseres ved
-økte skatter som reduserer arbeidstilbudet, vil
-verdiskapingen i økonomien og inntektene i både
-privat og offentlig sektor svekkes. Utfordringene i
-offentlige finanser vil da forsterkes.
-Figur 11.8 illustrerer hvordan størrelsen på
-inndekningsbehovet i basisforløpet avhenger av
-de forutsetninger som gjøres. Noen av størrelsene det gjøres forutsetninger om kan vi i liten
-grad kontrollere selv, som prisene på olje og gass
-på verdensmarkedet og avkastningen i de internasjonale aksje- og obligasjonsmarkedene.
-Produktivitet i privat sektor kan i større grad
-påvirkes, blant annet gjennom en økonomisk politikk som vektlegger stabilitet og forutsigbarhet og
-ved å legge til rette for konkurranse, åpenhet for
-internasjonal handel og en kompetent arbeidsstyrke. Samtidig er det mange ytre forhold som
-påvirker produktiviteten som vi som et lite land
-har liten eller ingen kontroll over, som for eksempel den teknologiske utviklingen internasjonalt.
-Selv om økt produktivitet er avgjørende for
-utviklingen i velstandsnivået i Norge over tid,
-illustrerer figur 11.8 at økt produktivitet i privat
-
-[Side 217]
-
-2016–2017
-
-217
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Inndekningsbehov i offentlige finanser. Per tiår 2030-2060
-Basisforløp
-
-1,7
-
-Høyere olje- og gasspris
-
-1,3
-
-Lavere olje- og gasspris
-
-Olje- og gasspris: 100 2017-kroner
-lavere/høyere oljepris per fat.
-Gassprisen endres lsvarende.
-
-2,1
-
-Høyere realavkastning
-
-Realavkastning: 1 prosentenhet
-lavere/høyere realavkastning i SPU.
-Uaket fra fondet justeres
-lsvarende.
-
-0,9
-
-Lavere realavkastning
-
-2,5
-
-Høyere privat produktivitetsvekst
-
-Produkvitetsvekst: ½ prosentenhet lavere/høyere årlig
-produkvitetsvekst i privat sektor.
-
-1,6
-
-Lavere privat produktivitetsvekst
-
-1,8
-
-Økt sysselsetting
-
-Økt sysselseng: 10 pst. høyere enn
-i basisforløpet i 2060.
-
-0,4
-0,6
-
-Mer effektiv forvaltning
-
-Økt eﬀekvitet: ¼ pst. per år.
-
-Styrket velferd
-
-Styrket velferd: 1 pst. årlig økning i
-ressursinnsatsen per bruker innenfor
-helse og omsorg.
-
-3,3
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-Figur 11.8 Behov for inndekning i offentlige finanser på lang sikt regnet per tiår.1 Prosent av BNP for
-Fastlands-Norge
-1
-
-Gjennomsnittlig inndekningsbehov per tiår i perioden 2030–2060.
-Kilde: Finansdepartementet.
-
-sektor i seg selv ikke er avgjørende for inndekningsbehovet i offentlige finanser. Det er fordi økt
-produktivitet i privat sektor som regel slår ut i økt
-lønn, og dermed også gir høyere utgifter i det
-offentlige til lønninger, pensjoner og andre overføringer.
-Økt produktivitet i offentlig forvaltning vil
-imidlertid ha stor betydning for bærekraften i velferdsordningene. Det samme gjelder økt arbeidsinnsats i økonomien. Dette er samtidig forhold
-som kan påvirkes av politikk. Figuren viser hvordan inndekningsbehovet blir vesentlig redusert
-om vi lykkes på disse to politikkområdene. Disse
-to politikkområdene står sentralt i regjeringens
-strategi for fremtidens velferdssamfunn, og er
-nærmere omtalt i de neste avsnittene.
-Brochmann-utvalget (NOU 2017: 2 Integrasjon og tillit) så blant annet på konsekvenser av
-innvandring fra ikke-vestlige land for offentlige
-finanser. Lavere innvandring reduserer inndekningsbehovet noe, først og fremst fordi avkastnin-
-
-gen fra Statens pensjonsfond utland deles på
-færre. Høyere innvandring øker inndekningsbehovet noe, selv om høyere innvandring gir noe
-høyere befolkningsandel i yrkesaktiv alder. Samlet sett fremstår utslagene på offentlige finanser
-som forholdsvis beskjedne.
-Fremskrivingene i basisforløpet innebærer en
-langt mer forsiktig utbygging av det offentlig
-finansierte velferdstilbudet enn i perioden vi har
-bak oss. Figur 11.8 viser at konsekvensene for inndekningsbehovet kan bli store om veksten i ressursbruken per bruker av offentlige tjenester blir
-noe nærmere det vi har sett historisk. Et slikt forløp med «styrket velferd» omtales i avsnitt 11.5.
-Figur 11.9 illustrerer hvordan velferdsstaten
-er bygget kraftig ut siden begynnelsen av 1970-tallet. Veksten skyldes i sin helhet økt ressursbruk
-per bruker av offentlige velferdsordninger, særlig
-fram til slutten av 1990-tallet. Uten en slik standardheving, ville sysselsettingen i offentlig tjenesteyting vært om lag uendret fra 1970. Det er sær-
+[^140]: <u>I regi av OECD har over 100 land samarbeidet om anbefalinger for å forhindre uthuling av statenes skattegrunnlag og sikre at inntektene skattlegges der verdiskaping skjer. BEPS står for «Base Erosion and Profit Shifting».</u>

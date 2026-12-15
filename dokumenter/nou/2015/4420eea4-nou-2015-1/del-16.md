@@ -1,1254 +1,216 @@
-# NOU 2015: 1, del 16 av 37 (side 185–196)
+# NOU 2015: 1, del 16 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 185]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-185
-
-Kapittel 10
-
-Boks 10.1 Konkurranse og etablering i dagligvarebransjen
-ut av det norske markedet etter å ha oppnådd
-Dagligvaremarkedet har stor betydning for normarkedsandeler på 1–2 pst. Samme år solgte
-ske forbrukere, med en omsetning på mer enn
-den norske kjeden Smart Club sine butikker.
-150 mrd. kroner, eksklusive merverdiavgift, i
-Ingen andre landsdekkende kjeder har etablert
-2013 (Dagligvarefasiten 2014). Norske matvareseg i Norge de siste 20 årene. Dette indikerer at
-priser er langt høyere enn i øvrige skandinaetableringshindringene er betydelige. Både
-viske land og i EU, og samtidig er vareutvalget
-Gaasland (2011 a) og Gabrielsen (2011) argusmalere (NOU 2011: 4). Rapportene fra Matkjementerer for at importvernet er en etableringsdeutvalget (NOU 2011: 4) og Hjelmengutvalget
-hindring i det norske dagligvaremarkedet. Uten(NOU 2013: 6) har særlig rettet oppmerksomhelandske kjeder med stor omsetning i andre land
-ten mot den vertikale relasjonen mellom dagligkan ikke dra nytte av sine leverandøravtaler fra
-varekjeder og leverandører. Den viktigste forututlandet for produktgrupper som er beskyttet av
-setningen for lavere priser og bedre utvalg til
-importvernet. De blir dermed avhengig av avtaforbrukerne er imidlertid sterk horisontal konler med norske næringsmiddelleverandører for
-kurranse mellom dagligvarekjedene.
-videresalg i det norske markedet, og må derfor
-Det norske dagligvaremarkedet er svært
-kjøpe inn i liten skala til høye priser inntil de når
-konsentrert på detaljist- og engrosleddet. Fire
-en høyere markedsandel i det norske markedet.
-vertikalt integrerte kjeder dekker til sammen om
-Etableringsbarrierer påvirker konsentrasjolag 96 pst. av markedet. Norgesgruppen hadde i
-nen og konkurransen i dagligvaremarkedet. En
-2013 en markedsandel på 39,3 pst., Rema 1000
-stor forskjell mellom det norske og de andre
-hadde en markedsandel på 23,1 pst. Coop og Ica
-skandinaviske markedene er fraværet av små
-Norge hadde markedsandeler på hhv. 22,7 pst.
-utenlandske utfordrere, og fraværet av potensiog 11,1 pst. (Dagligvarerapporten 2014).
-ell konkurranse fra utenlandske kjeder. I forbinForbrukerne handler nær bosted og arbeidsdelse med salget av Ica Norge til Coop høsten
-sted, slik at markedene i utgangspunktet er
-2014 uttalte den svenske konsernsjefen at det
-lokale, men flere viktige konkurranseparametere
-var stor interesse fra lokale norske aktører for å
-bestemmes av kjedene på nasjonalt hold. Dette
-overta Ica-butikkene, mens interessen fra utengjelder bl.a. grunnsortiment i profilkjedene,
-landske aktører ikke var til stede.
-nasjonale markedsføringskampanjer og nasjoI tillegg til høy konsentrasjon på engros- og
-nale maksimalpriser. Nasjonale markedsandeler
-detaljistleddet, er også leverandørleddet svært
-er likevel ikke nødvendigvis et godt mål på konkonsentrert. For store produktgrupper som
-kurranseintensiteten i markedet. Dagligvarekjef.eks. meieriprodukter og kjøttprodukter er
-dene har insentiver til å fastsette også nasjonale
-importvernet en viktig årsak til dette. Mankonkurranseparametere ut fra konkurransesituglende konkurranse på leverandørleddet kan
-asjonen i de lokale markedene. Konsentrasjonen
-være en medvirkende årsak til høye priser og
-i en rekke lokale markeder er betydelig høyere
-liten bredde i utvalget, og markedsmakt på leveenn de nasjonale markedsandelene til dagligvarandørleddet kan også bidra til etableringshindrekjedene skulle tilsi. Samtidig er etableringsbarringene på detaljleddet. At primærprodusenrierene i mange lokale markeder betydelige, for
-tene innenfor landbruket kan ta ut økte priser på
-eksempel på grunn av mangel på egnede tomter
-sine produkter, er en tilsiktet virkning av
-eller håndheving av reguleringer som plan- og
-importvernet. Svekket konkurranse på både
-bygningsloven og bestemmelser gitt i medhold
-industri-, engros- og detaljleddet er utilsiktede
-av denne. Dette tyder på at konkurransen i
-virkninger som er til skade for forbrukerne og
-mange lokale markeder er begrenset.
-samfunnet.
-Også på nasjonalt nivå er det vesentlige etableringshindringer. I 2008 trakk tyske Lidl seg
-
-(ii) Reguleringer som hindrer effektiv
-konkurranseatferd
-Myndighetene kan begrense mulighetene for
-effektiv konkurranseatferd ved å begrense aktøre-
-
-nes handlefrihet. Foruten landbrukssektoren, er
-det særlig to sektorer hvor prisen settes eller
-påvirkes gjennom regulering – bokbransjen og
-drosjenæringen. I bokbransjen gir unntak fra konkurranseloven og aktørenes egen bransjeregule-
-
-[Side 186]
-
-186
-
-Kapittel 10
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-ring mulighet til å sette fastpris på bøker, jf.
-omtalte i avsnitt 10.1.2.
-I drosjenæringen fastsetter og justerer Konkurransetilsynet priser i regulerte områder (alle
-deler av landet unntatt de seks største byene).
-Samtidig begrenses tilgangen til drosjemarkedet
-gjennom offentlig behovsprøving av drosjeløyver.
-Dersom behovsprøvingen og prisreguleringen
-oppheves, vil markedet i større grad enn i dag
-kunne følge etterspørselen etter drosjetjenester.
-Dette ville fremme nyetablering i drosjenæringen,
-øke konkurransen, effektivisere og gi muligheter
-for et mer differensiert tilbud.
-Pris kan også påvirkes gjennom andre offentlige reguleringer som skatter og avgifter. I dag er
-det flere særregler i merverdiavgiftssystemet. En
-lang rekke tjenester er utenfor merverdiavgiftssystemet. Enkelte vare- og tjenesteområder har en
-lavere merverdiavgiftssats enn den generelle satsen og enkelte varer har nullsats i merverdiavgiftssystemet. Et annet eksempel er dokumentavgiften for kjøp av bolig, som innebærer en betydelig kostnad ved bytte av bolig og som derfor virker mobilitetshindrende. Dette kan også redusere
-mulighetene for en effektiv utnyttelse av arbeidskraften ved at det blir kostbart for arbeidstakere å
-skrifte arbeidssted hvis dette medfører flyttebehov.
-Også lokale reguleringer kan påvirke konkurransen. Enkelte fylkeskommuner har vært kritisert av buss- og transportselskapene for at de
-begrenser konkurransen om andre konkurranseparametere (enn pris) ved å utlyse svært detaljerte anbudsdokumenter og overta en stor del av
-logistikkoperasjonen, herunder ruteadministrasjon og planlegging. Generelt er det slik at jo lenger bestiller strekker grensen mot utfører, desto
-mindre blir det å konkurrere om. Dette er aktuelt
-for eksempel i godstransporten, der private aktører ønsker å ha kontroll over hele logistikkoperasjonen (bl.a. lasting og lossing på jernbaneterminalene), og ikke bare transporten på skinnegangene.
-(iii) Reguleringer som begrenser insentivene til å
-konkurrere
-Reguleringer som stiller eksplisitte krav til hvordan produksjonen skal foregå, begrenser aktørenes mulighet til å utnytte naturlige fortrinn, eller
-til å videreutvikle varer og tjenester.
-I mange tilfeller inneholder offentlige reguleringer forenklede rutiner for små og mellomstore
-bedrifter. Dette fører nødvendigvis til at de administrative kostnadene stiger når virksomheten
-
-vokser forbi slike regelverksgrenser, og det kan
-forventes å se en opphoping av foretak med størrelse rett under den fastsatte grensen. Det er for
-eksempel en stor kostnad for et foretak å gå fra
-forenklet til full regnskapslov, og følgelig kan foretakets valg av antall ansatte mv. bestemmes av
-andre forhold enn bedriftsøkonomiske hensyn.
-Små aksjeselskap har også mulighet til ikke å la
-seg revidere, og det er forenklede regler for oppbevaring av regnskap og vedlegg for små selskap.
-Ved siden av regnskapsreglene reduseres også
-kompensasjonsgraden i enkelte støtteordninger
-ved fastsatte innslagspunkt.
-Nyere undersøkelser fra bl.a. OECD viser at
-nettopp forholdsvis nystartede og hurtigvoksende
-selskap bidrar til en stor del av sysselsettingsveksten og dermed et lands vekstevne og produktivitetsvekst (OECD 2014e). Reguleringer som
-hemmer veksten i selskapene, kan derfor bidra til
-å redusere den samlede produktiviteten i økonomien. På den annen side er mange av disse reguleringene ment å redusere kostnadene ved å etablere en virksomhet, og på den måten redusere
-etableringshindringer. Slike reguleringer påvirker
-også andre forhold i markedet, slik at de samlede
-effektene er vanskelig å anslå.
-Garciano, Lelarge og Van Reenen (2013) viser
-at den franske grensen på 50 ansatte før fulle
-trygde- og sosiale forpliktelser slår inn, har ført til
-en kraftig opphoping av foretak i størrelsesgruppene noe under grensen, og tilsvarende lave tall
-like over grensen. På noen områder er det også i
-Norge slik at en økning i antall ansatte gir foretak
-større regulerings- og rapporteringskostnader. Et
-eksempel er når ansettelser fører til en overgang
-fra regnskapsavleggelse som små- og mellomstort
-foretak til regnskapsavleggelse etter de mer
-omfattende og krevende reglene for store foretak.
-Det foreligger lite empirisk forskning i Norge om
-ulike former for terskelverdier på dette området.
-Konkurransen mellom eksisterende aktører i
-en bransje kan også begrenses av at insentivene
-til konkurranse forstyrres. Dette kan skje ved at
-myndighets- og aktørrollen blandes, at en sektor
-reguleres med lag på lag med detaljerte reguleringer, at konkurranseskadelig informasjon deles
-mellom konkurrenter og ved hemmende kundemobilitet mellom ulike tilbydere eller unntak fra
-bestemmelsene i konkurranseloven.
-I næringsmiddelindustrien har de største aktørene, Tine og Nortura, rollen som markedsaktør
-samtidig som de er tildelt rollen som markedsregulator i flere av markedene de opptrer i. Dette
-kan innebære en sammenblanding av myndighets-
-
-[Side 187]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-og aktørrollen som kan være uheldig for konkurransen.
-Bruk av standarder kan også være eksempler
-på sammenblanding av myndighets- og aktørrollen. Standarder kan bidra til forenkling og effektivisering, men kan også virke konkurransehemmende. Markedsaktørene deltar som regel i arbeidet med å utvikle standarder, og kan ha insentiver
-til å fremme forslag som favoriserer egne løsninger. Standarder er frivillige å bruke, men benyttes
-bl.a. som referanser i offentlige veiledere som
-eksempler på hvordan krav kan oppfylles. Byggeog anleggsnæringen er eksempel på en næring
-hvor standarder har stor betydning, jf. kapittel 11.
-Det er flere eksempler på at regulering avler
-regulering. Lag på lag med detaljerte reguleringer
-begrenser konkurransen og vrir markedsaktørenes oppmerksomhet bort fra konkurranse og innovasjon og over til å finne måter å omgå regulering på, utnytte mulighetene reguleringen gir og
-ikke minst bruke ressurser til å påvirke myndighetene.
-Regelverket for innsamling av EE-avfall (kasserte elektroniske og elektriske produkter) er et
-eksempel på at en type regulering kan skape
-behov for ny regulering. Miljødirektoratets mål
-om å samle inn EE-avfall i hele landet er løst ved
-innsamlingskrav til avfallsselskapene. Dette er
-omtalt over som et eksempel på regulering som
-virker etableringshindrende. Til tross for reguleringen har avfall blitt stående uavhentet i flere
-regioner over lang tid. For å bøte på problemet
-har direktoratet foreslått en etterregulering som
-legger til rette for at under- eller overoppfyllelse
-av innsamlingsforpliktelsen kan tas med i beregningen av neste års innsamlingsforpliktelse. Det
-er satt et tak på hvor mye selskapene kan få godtgjort i neste periode for å hindre insentiver til
-hamstring. Tilsvarende er det, for å hindre at selskapene samler inn for lite avfall, foreslått et rentepåslag. I tillegg er det foreslått at rapportering i
-forbindelse med etterreguleringen skal kvalitetssikres av en uavhengig part. Samlet vil kostnaden
-ved å overvåke ordningen øke, og ressursutnyttelsen kan bli mindre effektiv. Dette må veies opp
-mot hvorvidt man i større grad klarer å oppnå
-målet om innsamling av EE-avfall.
-Et av formålene med regelverket for offentlige
-anskaffelser er å bidra til økt verdiskaping gjennom konkurranse. Regelverket har imidlertid blitt
-så komplisert at det er fare for at virksomhetene,
-framfor å bruke ressurser på å gjennomføre gode
-innkjøp, bruker for mye ressurser på å forsøke å
-unngå å bli klaget inn til Klagenemda for offentlige anskaffelser.7 Resultatet kan bli at gevinstene
-
-187
-
-Kapittel 10
-
-ved konkurranse spises opp av kostnadene ved
-etterlevelse av regelverket.
-Et annet bekymringsfullt aspekt er at offentleglova åpner for at konkurrenter kan gis informasjon om hverandres tilbud i en periode mellom
-valg av tilbyder og kontraktsignering. Bakgrunnen er å gi mulighet til å klage på anbudskonkurransen, bl.a. for å hindre korrupsjon og samarbeid
-om kontrakter mellom selskaper. Denne åpenheten kan imidlertid føre til at konkurranseskadelig
-informasjon deles mellom konkurrenter. Konkurransen kan komme til å bli avlyst (fordi noen trekker seg i frykt for å måtte dele informasjon), og
-konkurrentene vil kunne møte hverandre i andre
-konkurranser, og der gi anbud basert på informasjon om konkurrenten i forrige anbud. Avhengig
-av hvor godt anbudene er «vasket» for forretningshemmeligheter, kan også forretningssensitiv informasjon på denne måten komme på avveie.
-iv) Reguleringer som begrenser forbrukernes
-valgmulighet og informasjonsgrunnlag
-Reguleringer kan både fremme og hemme mobilitet mellom ulike tilbydere. Da energiloven kom i
-1991, var det viktig at kundene lett kunne få oversikt over priser hos alternative tilbydere, og lett
-kunne skifte leverandør til så lav kostnad som
-mulig. Kraftprisdatabasen i regi av Konkurransetilsynet var et virkemiddel i så måte. Reguleringer
-innenfor finanssektoren, bl.a. krav om å oppgi
-opplysninger om effektiv rente og forbud mot
-innelåsende produktpakker, gjør det enklere å
-skifte bank. Finansportalen, som ble etablert etter
-initiativ fra Finanstilsynet, Forbrukerrådet og Forbrukerombudet, er også et virkemiddel for å øke
-konkurransen.
-Tilsvarende kan reguleringer hemme kundemobilitet, for eksempel gjennom lovpålagte
-direkte eller indirekte kostnader knyttet til bytte
-av leverandør, eller ved å begrense hvem forbrukerne kan kjøpe varer eller tjenester hos. Videre
-kan reguleringer legge begrensinger på kundenes
-informasjon, for eksempel gjennom begrensninger på markedsføring. Høye tinglysningsgebyr
-kan være et hinder for bytte av bank for boliglån,
-og reguleringer for fastsettelse av bindingstid for
-ulike abonnementer kan gjøre det kostbart å bytte
-leverandør og dermed redusere konkurransen
-mellom ulike tilbydere.
-
-7
-
-Klagenemda for offentlige anskaffelser (KOFA) behandler
-klager fra leverandører eller andre som gjelder brudd på
-regelverket for offentlige anskaffelser.
-
-[Side 188]
-
-188
-
-Kapittel 10
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-For en rekke offentlige tjenester er det sterke
-begrensinger på forbrukernes valgmuligheter. I
-noen tilfeller finnes det ikke valgmulighet, i andre
-tilfeller kan det kun velges mellom offentlige tilbydere. I tilfeller der også private tilbydere kan velges, vil valgmulighetene ofte være begrenset til
-nasjonale tilbydere
-(v) Konkurransebegrensende utgangsbarrierer
-For at konkurransen skal virke, må det ikke bare
-skje en etablering av bedrifter som utfordrer de
-bestående. Lavproduktive bedrifter må også
-selekteres ut. I en rekke sektorer er det reguleringer eller offentlige støtteordninger som hindrer at
-denne seleksjonen får virke. Lavproduktive bedrifter vil da stenge for nykommere eller hindre at
-høyproduktive eksisterende bedrifter får vilkår
-som bidrar til vekst. En effektiv seleksjon av
-bedrifter er derfor helt sentralt for produktivitetsvekst. En effektiv konkurslovgivning, som gjør
-det mulig for de som driver dårlig å gå konkurs,
-men også til å starte ny virksomhet, er viktig.
-Banksektorens behandling av bedrifter som får
-betalingsproblemer, kan også påvirke produktivitetsutviklingen.
-Også innenfor offentlig sektor er det flere
-eksempler på manglende seleksjon av virksomheter som driver dårlig. Det finnes eksempler på
-sykehjem, skoler, sykehus og andre virksomheter
-som ikke legges ned selv om driften er av lav kvalitet. Heller ikke ved fritt brukervalg er det tilstrekkelige mekanismer for å selektere ut svake
-virksomheter. Et eksempel på dette er universitets- og høyskolesektoren. Riktignok gir lave
-søkertall og lave gjennomsnittskarakterer økonomiske konsekvenser, men dette fører sjelden til
-nedlegging, fordi institusjonene ofte reddes av
-politiske beslutninger om å videreføre tilbudene.
-Universitets- og høyskolesektoren drives i all
-hovedsak med offentlige midler, og fortsatt støtte
-til lavproduktive enheter fortrenger nye studier
-og vekst hos mer produktive og bedre læresteder.
-Universitets- og høyskolesektoren er drøftet i
-kapittel 17.
-Spørsmål om offentlig støtte oppstår ofte når
-virksomheter på ensidige industristeder eller virksomheter som regnes som nasjonale helter, er
-nedleggingstruet. Flere forsøk på å beskytte slike
-bedrifter fra nedleggelse har ikke vært vellykket,
-og problemene har i flere tilfeller bare blitt utsatt
-og forlenget. Slik støtte vil dessuten i de fleste tilfeller være forbudt etter EØS-avtalen. Flere av
-bedriftene som er nedlagt, har imidlertid skapt
-grunnlag for knoppskyting av en rekke kompetan-
-
-semiljøer. Nedleggelse har derfor gitt rom for nyetablering. Eksempler på dette er Norsk Data,
-Kongsberg Våpenfabrikk og Union.
-
-10.4 Konkurranse og produktivitet
-10.4.1 Konkurranse som drivkraft for produktivitet
-I litteraturen pekes det særlig på to sentrale mekanismer som gjør at konkurranse er en viktig drivkraft for produktivitet, jf. omtale i kapittel 6. Den
-første handler om at konkurranse skaper og styrker insentiver til omstilling, innovasjon og økt
-effektivitet i eksisterende bedrifter. Den andre
-mekanismen handler om at konkurranse bidrar til
-omstilling ved at ressursene flyttes dit de kaster
-mest av seg. Mer produktive bedrifter slipper til
-og vokser, og mindre produktive bedriftene selekteres ut.
-Barth og Moene (2014) skiller mellom det de
-kaller ideell og reell konkurranse. Den ideelle
-konkurransen beskrives som statisk priskonkurranse og er konkurranse på marginen. Den skjer
-når de viktigste teknologiske og organisasjonsmessige forholdene er fastlagt. Den reelle konkurransen skjer på et tidligere trinn i prosessen og er
-dynamisk. Reell konkurranse er knyttet til innovasjon og nye ideer, og er av Barth og Moene trukket fram som den viktigste formen for konkurranse. Om konkurransen er reell eller ideell, vil
-trolig avhenge av sektor og graden av modenhet i
-sektoren.
-Kapittel 6 peker også på at internasjonalisering gjennom handel og outsourcing, utenlandsinvesteringer og migrasjon er viktige kilder til konkurranse, større markeder og teknologiadopsjon
-som igjen er avgjørende for produktivitetsveksten.
-En sentral konklusjon fra den danske produktivitetskommisjonen er at internasjonalisering er en
-av de viktigste drivkreftene for produktivitetsvekst.
-Konkurranse vil kun være en drivkraft for produktivitet hvis virksomhetene har mulighet til å
-konkurrere om kunder og markedsandeler, og
-hvis insentivene til å konkurrere er til stede. For å
-vinne markedsandeler fra konkurrenter må produktive virksomheter ha mulighet til å utvide produksjonen. Reguleringer som hindrer slike utvidelser, for eksempel begrensede åpningstider og
-forbud mot å åpne nye butikker, kan hindre konkurransen. Regelverk som er vanskelig å forstå,
-og treg eller ressurskrevende saksbehandling,
-kan også hemme utvidelser.
-
-[Side 189]
-
-189
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Det er viktig at barrierene for både etablering
-og avvikling av virksomheter er lave. Kampen
-blant virksomhetene om å forsvare og styrke sin
-posisjon i markedet skaper insentiver til kostnadsreduksjon og innovasjon. Bedrifter vil bl.a. søke å
-høyne kvaliteten på varene og tjenestene de produserer, bedre organisasjonsstrukturen og utforske nye markedsmuligheter eller nye anvendelser
-for produkter og tjenester.
-Virksomheter som taper markedsandeler eller
-må avvikle, må kunne kvitte seg med overflødig
-kapital og arbeidskraft slik at disse ressursene
-kan tilflyte virksomheter som trenger mer ressurser for å utvide produksjonen. Et fleksibelt
-arbeidsmarked og en velfungerende finansiell
-sektor er viktige forutsetninger for virksom konkurranse. Offentlige støtteordninger som holder
-kunstig liv i lavproduktive bedrifter vil hindre konkurranse- mekanismene i å virke. Offentlig sektor
-har videre en viktig rolle som tjenesteleverandør.
-Hvordan denne rollen utøves vil påvirke konkurransen.
-Det er ikke nok at virksomhetene har mulighet og insentiver til å konkurrere om kunder og
-markedsandeler. De må også avskjæres fra å samarbeide (sette høyere priser, dele markeder mellom seg eller begrense produksjonen), forsøke å
-presse andre virksomheter ut av markedet, hindre
-nye virksomheter å etablere seg eller slå seg
-sammen med andre for å oppnå større kontroll og
-høyere lønnsomhet i et marked. Konkurranseloven forbyr i stor grad denne typen atferd.
-Det er vanskelig, om ikke umulig, å få til velfungerende konkurranse dersom forbrukerne
-ikke er godt informert om markedsforhold og
-sine rettigheter som forbrukere (Gabrielsen,
-2012). God informasjon til kundene og muligheten til å bytte mellom alternative tilbydere er viktige faktorer i denne sammenhengen.
-Noen næringer er mer utsatt for konkurranse
-enn andre. Dette skyldes bl.a. forskjeller i transportkostnader, nærhet til naturressurser, skjerming som følge av politiske vedtak og andre produkt- og næringsspesifikke forhold.
-Holden III-utvalget definerte i sin rapport konkurranseutsatte og skjermede næringer med
-utgangspunkt i næringenes eksport- og importandeler. Konkurranseutsatte næringer ble definert
-som næringer der summen av eksport- og
-importandelen er større enn 50 pst.8 Basert på
-definisjonen i Holden III sto de konkurranseutsatte næringene i 2013 for rundt 45 pst. av verdiskapingen i de markedsrettede næringene i økonomien, jf. tabell 10.1. Konkurranseutsatte fast-
-
-Kapittel 10
-
-Utvikling i arbeidsproduktivitet i
-markedsrettet k- og s-sektor
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-100
-
-1995
-
-1998
-
-2001
-
-2004
-
-2007
-
-2010
-
-2013
-
-Konkurranseutsatte næringer
-Konkurranseutsatte fastlandsnæringer
-Skjermede næringer utenom varehandel,
-IKT og bank og forsikring
-
-Figur 10.2 Utvikling i arbeidsproduktivitet i markedsrettet k- og s-sektor. Bruttoprodukt per
-utførte timeverk. Indeks 1995 = 100
-Kilde: Statistisk sentralbyrå.
-
-landsnæringer9 sto for om lag 20 pst. av verdiskapingen i de markedsrettede fastlandsnæringene.
-De konkurranseutsatte fastlandsnæringene
-har siden 2006 hatt en klart sterkere produktivitetsvekst enn de skjermede næringene utenom
-varehandel, IKT og bank og forsikring jf. figur
-10.2. De konkurranseutsatte næringene medregnet petroleumsutvinning hadde et klart fall i produktivitetsveksten fra 2004. Dette skyldes bl.a. at
-utvinning av petroleum nådde en topp i 2004, og at
-det deretter har vært en nedgang. For hele perioden fra 1995 til 2013 var den gjennomsnittlige
-årlige produktivitetsveksten rundt null for de konkurranseutsatte næringene samlet, men 2,5 pst.
-for de konkurranseutsatte fastlandsnæringene, og
-1,2 pst. for de skjermede næringene utenom varehandel, IKT og bank og forsikring. Leverandører
-8
-
-9
-
-Eksportandel er definert som verdiskaping direkte og indirekte til eksport som andel av bruttoproduktet i næringen,
-og importandel er definert som import som andel av innenlandsk anvendelse av produkter assosiert med de enkelte
-næringene.
-Petroleumssektoren er her definert som utvinning av råolje
-og naturgass, rørtransport og utenriks sjøfart.
-
-[Side 190]
-
-190
-
-Kapittel 10
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Tabell 10.1 Konkurranseutsatte og skjermede markedsrettede næringer. Prosent av samlet bruttoprodukt og sysselsetting i 2013
-Andel av
-bruttoproduk
-
-Andel av
-sysselsettingen
-
-Konkurranseutsatte næringer
-
-44,5
-
-20,2
-
-Utvinning av råolje og naturgass
-
-28,6
-
-1,7
-
-Bergverksdrift
-
-0,2
-
-0,3
-
-Fiske, fangst og akvakultur
-
-1,2
-
-0,9
-
-Skogbruk
-
-0,2
-
-0,3
-
-Trelast- og trevareindustri, unntatt møbler
-
-0,4
-
-0,8
-
-Produksjon av metaller
-
-0,3
-
-0,5
-
-Produksjon av papir og papirvare
-
-0,1
-
-0,2
-
-Nærings-, drikkevare- og tobakksindustri
-
-1,8
-
-3,0
-
-Tjenester tilknyttet utvinning av råolje og naturgass
+Standardisering av produksjonen kan være et virkemiddel for økt effektivitet og lavere kostnader. Samtidig kan krav som fremmer standardisering, gi svakere insentiver til innovasjon. Byggteknisk forskrift består dels av minstekrav og dels av funksjonskrav. Minstekrav kan styre utviklingen i en samfunnsmessig ønsket retning, men kan svekke insentivene til å prøve ut andre løsninger. Ved funksjonskrav står utbyggere fritt i å oppfylle kravene på en rimeligst mulig måte, gitt at det kan dokumenteres at kravene er oppfylt. Funksjonskrav skal i større grad kunne bidra til innovasjon i byggenæringen, og i større grad være teknologinøytrale. Samtidig øker funksjonskrav behovet for dokumentasjon, noe som kan være en ulempe for mindre aktører.
 
-2,3
+*Tomtemarked og areal- og transportplanlegging*
 
-1,7
+Begrenset tilgang på tomter vil kunne hemme konkurransen og øke kostnader og priser. Mange kommuner har trolig nok regulerte tomter, jf. Barlindhaug (2002). Tomt er imidlertid et heterogent gode, og det er store forskjeller på hvor attraktive tomter er for utbygging og salg. Antall regulerte tomter er derfor bare delvis en indikator på tomtetilgangen. Andre kommuner kan ha ønske om å begrense omfanget av regulerte tomter av hensyn til kommunens veksttakt. Manglende kollektivtransport eller vegkapasitet kan også være årsaker til at tomter ikke er byggeklare eller at kommunene ikke regulerer til boligbygging. Samferdselsprosjekter i pressområder og områder egnet for boligbygging vil således kunne bidra til økt tomtetilbud og dempe etterspørselspresset i sentrale strøk.
 
-Reparasjon og installasjon av maskiner og utstyr
+Større kommuner, særlig i store byområder, vil kunne medvirke til at kommunene tar et mer helhetlig ansvar for regionens samlede behov for tomter og boliger. Mer samarbeid på tvers av kommunegrensene vil også kunne ha slike effekter. Kommunal- og moderniseringsdepartementet har utarbeidet nye statlige planretningslinjer for bolig-, areal- og transportplanlegging, hvor betydningen av å planlegge for tilstrekkelig boligbygging blir framhevet. Innsigelser og medvirkningsprosesser kan også ha betydning for omfanget og plasseringen av regulerte boligtomter. Bindinger på arealbruken, f.eks. som følge av jordvern, kan også begrense arealdisponeringen i sentrale strøk.
 
-0,8
+Samtidig kan også markedet i seg selv bidra til lavt tomtetilbud. Med stigende priser og stor etterspørsel vil grunneiere kunne vurdere det som lønnsomt å utsette salget. Dette er beskrevet i internasjonal litteratur som «hold-out»-strategier, jf. Nordahl (2012). Attraktive tomter i sentrale strøk kan da bli liggende uutviklet. Mange tomter gir også inntekter uten videre utbygging, for eksempel som parkeringsplasser, lager eller industri. Det reduserer grunneiers insentiver til å bygge ut eller selge.
 
-1,1
+Større utbyggere kan finne det ønskelig og lønnsomt å binde opp ressurser i tomtereserver, for å sikre jevn utbygging. Undersøkelser tyder på at utbyggernes tomtereserver i Oslo-området har økt fra tilsvarende tre til fem års boligproduksjon til ti års produksjon, jf. Nordahl (2012). Økende bruk av tomtereserver kan være en indikasjon på at utbyggere opplever tomtetilbudet som begrenset. Tomtereserver hos boligutviklingsselskaper kan samtidig redusere tomtetilbudet for andre, og det kan gjøre terskelen for nye aktører høyere. Reservene kan også benyttes til å porsjonere ut boligbyggingen og holde prisene oppe. Utbredt bruk av tomtereserver omtales som en utfordring blant flere aktører i næringen, jf. Barlindhaug og Nordahl (2011). Noen kommuner har forsøkt å tilrettelegge for mindre utbyggere, gjennom avtaler og salg av kommunale tomter.
 
-Verftsindustri og annen transportmiddelindustri
+*Forslag til tiltak for forenklinger og reduserte krav*
 
-1,2
+En rekke aktører har spilt inn forslag til forenklinger av regelverket og reduserte krav til bygging av boliger. Etter et høringsmøte i Kommunal- og moderniseringsdepartementet 3. november 2011, ble det på initiativ fra boligprodusentene og Byggenæringens Landsforbund opprettet et utvalg med sentrale aktører i boligmarkedet som skulle foreslå tiltak for å oppnå økt boligbygging på kort og lang sikt. Utvalget foreslo bl.a. reduserte krav til tilgjengelighet og universell utforming, sammenhengende utvikling av infrastruktur og boligbygging, og begrensninger i bruken av innsigelser (Boligprodusentenes forening m.fl. 2011).
 
-1,7
+Det er de seneste årene gjennomført flere tiltak i tråd med utvalgets forslag, herunder presisering av føringene for innsigelser, nye statlige planretningslinjer for bolig-, areal- og transportplanlegging, justerte krav til tilgjengelighet og administrativ samordning av ansvaret for plan- og bygningslovgivningen.
 
-Rørtransport
+1.  **Nærmere om utvalgte reguleringer og regelverksendringer**
 
-0,8
+*Plandelen av plan- og bygningsloven*
 
-0,0
+Totalt 83 pst. av landets ikke-vernede arealressurser forvaltes etter plan- og bygningsloven. Avveiinger mellom ulike hensyn som ikke allerede er avklart i kommuneplanen, må håndteres i reguleringssaken. Ordningen med kommuneplaner bidrar følgelig til mer forutberegnelighet i den etterfølgende reguleringsprosessen og korter ned saksbehandlingstiden for detaljreguleringen. Mellom 60 og 70 pst. av reguleringsplanene som kommunene vedtar har utgangspunkt i private planforslag. En uregulert tomt har som oftest liten verdi, men en ferdig regulert tomt kan ha betydelig verdi. Verdistigningen som følge av reguleringen representerer ofte flere hundre prosent av den opprinnelige tomteverdien.
 
-Utenriks sjøfart
+Byggenæringens kritikk av plansystemet gjelder spesielt mangel på byggeklare tomter og lang planleggingstid. I tillegg møter enkelte kommuner kritikk for å ha satt særlige krav i reguleringsplanen.
 
-1,5
+Kommunene kan gjennom reguleringsplaner stille krav til boligers utforming som ikke er regulert i teknisk forskrift. Det kan stilles krav til lysforhold, for eksempel at boliger ikke kun kan ha lysinngang fra nord. Det kan også stilles krav til boligenes størrelse. Oslo kommune har for eksempel en begrensing på antall små leiligheter i indre by, for å gi en balansert befolkningssammensetning og gode bomiljøer. I 2013 ble normen endret, med mulighet for større innslag av små leiligheter.[^88]
 
-1,9
+Det er grunn til å anta at behandlingstiden for reguleringsplaner har økt gjennom de siste tiår. Høringsfristen er nå seks uker, mens den tidligere var fire. Det skyldes at EU har krav til seks uker høring for Konsekvensutredninger (KU), noe Norge er bundet av. En viktigere årsak til økt tidsbruk er trolig at det er blitt flere hensyn (interesser) som skal samordnes og avklares gjennom planleggingen, for eksempel miljøforhold (klima, forurensing, naturmangfold, kulturminner og kulturmiljø), folkehelse, kriminalitetsforebygging, samfunnssikkerhet, jordvern, landskapsvern, hensynet til barn og unge mv. Alt dette er vurderinger som kan kreve til dels omfattende utredninger. Kravene til, og mulighetene for, medvirkning fra publikum, berørte grunneiere og sektormyndigheter er blitt vesentlig større enn før, noe som også bidrar til økt behandlingstid. Medvirkningsbestemmelsene kom inn i loven fra 1985.
 
-Oljeraffinering, kjemisk og farmasøytisk industri
+Mer av utbyggingen skjer nå i tettbygde områder. Jo tettere bebygde områder, desto mer komplisert blir gjennomføringen av planleggingen. Videre varierer planleggingskompetansen mellom kommunene, noe som gjør at framdrift og kvalitet på planprosessen også varierer. Det brukes i dag også mye tid på å finne ut hvem som skal bekoste nødvendig infrastruktur for større utbygginger, jf. for eksempel Fornebu-utbyggingen.
 
-0,7
+Fram til 1985 ble alle reguleringsplaner stadfestet i Miljøverndepartementet, noe som bidro til lang saksbehandlingstid. Kommuners egengodkjenning av reguleringsplaner, som ble innført med den nye loven i 1985, var et betydelig forenklingsgrep. Det ga raskere prosesser og mer nærhet til beslutningene. Samtidig med denne endringen ble det imidlertid innført en ordning med innsigelser som begrenser kommunenes myndighet. Denne ordningen skal sikre at nasjonale og vesentlige regionale interesser blir godt nok ivaretatt. Innsigelsesmyndighetenes rolle er å formidle nasjonale og regionale mål og retningslinjer gjennom faglige råd og merknader, og eventuelt fremme innsigelse. En innsigelse betyr at kommunens planvedtak ikke blir rettslig bindende, og at myndigheten til å treffe planvedtak overføres til Kommunal- og moderniseringsdepartementet.
 
-0,7
+I en rapport bestilt av Kommunens Sentralforbund (Asplan Viak og Agenda 2012) ble det konkludert med at praktiseringen av innsigelsesinstituttet varierer fra å være god og konstruktiv til å være misbruk av systemet. En høy andel innsigelser hadde grunnlag i ikke-juridiske dokumenter som stortingsmeldinger, konvensjoner mv. Dette er dokumenter hvor det åpnes for stor grad av skjønnsvurderinger. Ifølge undersøkelsen er også mange innsigelser ikke dokumentert ut fra nasjonale eller vesentlig regionale hensyn. Nesten halvparten av innsigelsesmyndighetene oppga at de i stor eller noen grad bruker innsigelsesinstituttet til å komme i dialog med kommunene. 13 pst. av de spurte i administrasjonen i kommunene og 40 pst. blant innsigelsesmyndighetene mente at innsigelsesmyndighetene avveier interesser og bidrar til helhetsløsninger. I de tilfeller der innsigelsesmyndighetene ikke bidrar til helhetsløsninger, kan kommunene måtte mekle mellom ulike sektorinteresser i utviklingen av planforslagene. I NIBR-rapport 2013:10 Innsigelser etter plan- og bygningsloven blir det framhevet at tidlig medvirkning i planprosessene og økt koordinering mellom regionale myndigheter er viktig for å få til gode planløsninger og redusere antall innsigelser.
 
-Produksjon av metallvarer, elektrisk utstyr og maskiner
+Kommunal- og moderniseringsdepartementet har i rundskriv H-2/14 videreført rundskriv fra 2013 om retningslinjer for bruken av innsigelser. I tilhørende brev av 17.02.2014 er det presisert at innsigelser bare skal fremmes når dette er nødvendig for å ivareta nasjonale og viktige regionale interesser, og at hensynet til lokaldemokratiet skal vektlegges sterkere framover. I tillegg er det igangsatt et forsøk i seks fylker hvor fylkesmannen gis myndighet til å samordne, og om nødvendig avskjære, statlige innsigelser. Forsøksordningen utvides med seks nye fylker i 2015. Foreløpige erfaringer tyder på at ordningen og signalene som er gitt i innsigelsesrundskrivet, fører til færre innsigelser.
 
-3,3
+Loven pålegger samordning i saker som involverer flere sektorer. For å kunne utnytte denne effekten best mulig er det viktig å avdekke konfliktområder mellom berørte parter og interessenter så tidlig som mulig i prosessen. Konflikter som ikke allerede er avklart i kommuneplanen, må håndteres i reguleringssaken. Jo lenger kommunen kommer i sin planlegging uten at konfliktene av avdekket og håndtert, jo større er faren for at konfliktene medfører innsigelser. Dersom flere konflikter løses gjennom overordnede planer, som kommuneplan, vil det kunne være tidsbesparende. Det er foreslått innført nye tidsfrister for å redusere tiden en sak ligger i ro uten behandling. Undersøkelser viser at private forslagsstillere bruker lang tid på å framskaffe nødvendig dokumentasjon og opplysninger, og at kvaliteten på de private planforslagene ofte er mangelfulle. Det øker også tidsbruken i planprosessene.
 
-3,8
+*Utbyggingsavtaler*
 
-Tekstil-, beklednings- og lærvareindustri
+Utbyggingsavtaler er en avtaleform som ble lovregulert i 2005, som en del av plan- og bygningsloven. I en del tilfeller er utbygging hindret av manglende kommunal finansiering av teknisk infrastruktur som vei, vann og anløp. Da kan avtaler om finansieringsbidrag fra utbyggere framskynde byggeprosessen. Lovreglene stiller krav til prosess og setter genser for hva kommunen kan kreve av bidrag fra utbyggere, ved at bidragene må stå i rimelig forhold til utbyggingens art og omfang. Det er også forbud mot at avtalene kan omfatte bidrag til «sosial» infrastruktur, som barnehager, skoler og sykehjem. Utbyggingsavtaler kan delvis fungere som et alternativ til at kommunen krever refusjon fra utbygger for opparbeiding av vei, vann og avløp etter regler angitt i plan- og bygningsloven.
 
-0,1
+Bruken av slike avtaler har vært økende, og de kan medføre betydelige ekstrakostnader for utbyggere. I en undersøkelse utført av NIBR uttalte en representant for byggebransjen at de største kostnadene for regulering har sammenheng med utbyggingsavtaler. Utbyggeren mente det ofte innebar bidrag på 100 000 kroner per bolig for å dekke infrastrukturkostnader, jf. Kvinge m. fl. (2012). Effektene for boligbyggingen avhenger av hvordan ordningen blir praktisert i kommunene. Utbyggingsavtaler kan føre til at kommuner aksepterer utbygging i områder hvor de ikke selv prioriterer finansiering av nødvendig infrastruktur. Det kan også føre til at prosjekter blir skrinlagt på grunn av kostnadspåslagene. I en forhandlingssituasjon hvor utbygger har sterkt ønske om å bygge ut, og dette er mindre presserende for kommunen, kan også reglene om forholdsmessighet bli satt under press. Det vil si at utbygger i teorien kan se seg tjent med å finansiere mer enn reglene tilsier, framfor å utsette utbygging.
 
-0,2
+Utbygging i områder med ledig kapasitet i infrastrukturen vil kunne være god ressursforvaltning og samfunnsøkonomisk lønnsomt. Kommunene benytter ofte rekkefølge-bestemmelser for å styre hvor infrastruktur må på plass før det kan bygges. Kombinert med kommunenes investeringsbudsjetter legger disse bestemmelsene føringer for hvor utbygginger kan finne sted. Mange kommuner kombinerer også rekkefølgebestemmelsene med forhandlinger om utbyggingsavtaler. Utbyggerne får da mulighet til å bygge i områder hvor infrastrukturen ikke er tilstrekkelig, ved selv å bidra til finansieringen. Utbyggingsavtaler kan på denne måten føre til at utbyggerne internaliserer kostnadene ved infrastrukturutbygging, og byggeprosjektene rettes mot områder hvor lønnsomheten er størst. Det kan gi økt samfunnsøkonomisk effektivitet, jf. Borge (2002).
 
-Gummivare- og plastindustri, mineralindustri
+*Saksbehandlingsregler i plan- og bygningsloven og byggesaksforskriften*[^89]
 
-0,6
+Plan- og bygningsloven med forskrifter skal sikre kvalitet i bygg og hindre ulemper for omgivelsene og samfunnet. I tillegg er det bestemmelser som skal ivareta rettssikkerhet og sørge for effektiv byggesaksbehandling. I utgangspunktet er det nødvendig med en byggetillatelse, og en rekke tiltak skal også forestås av kvalifiserte foretak. Flere tiltak er unntatt fra søknadsplikt. For disse tiltakene er konsekvensene av eventuelle feil ikke så alvorlige at krav om saksbehandling står i forhold til ulempene for tiltakshaveren.
 
-0,9
+Ulike forhold i et søknadspliktig byggetiltak behandles forskjellig, avhengig av om de berører omgivelsene eller ikke. Ytre forhold (naboer, forurensing, utseende mv.) skal vurderes av kommunen, eventuelt ved behandling av en egen søknad om rammetillatelse. Andre forhold (teknisk kvalitet mv.) er tiltakshaverens ansvar, eventuelt ved bruk av kvalifiserte foretak, og disse løsningene vil bare vurderes av kommunen ved tilsyn. Dette vil inngå i en igangsettingstillatelse.
 
-Produksjon av møbler og annen industriprduksjon
+Det er stor variasjon i hvor lang tid kommunene bruker på byggesaksbehandling. Kompleksiteten i prosjektene, og hvor mye utbyggernes forslag avviker fra de foreliggende kommunale planene, kan ha betydning for tidsbruken. En del kommuner prioriterer å få raskt gjennom enkle saker, mens andre kommuner i større grad prioriterer behandlingen av saker etter når søknadene kommer inn. For å sikre større forutsigbarhet og minske negative konsekvenser av lang saksbehandlingstid ble det i 2003 innført tidsfrister for kommunens behandling av søknader om byggetillatelse.
 
-0,3
+Kommunal- og moderniseringsdepartementet har i 2014 gjennomført flere tiltak for å forenkle og effektivisere byggesaksprosessene. Blant annet skal det gis unntak fra søknadsplikt for frittliggende bygg på under 50 kvm som ikke skal brukes til beboelse eller varig opphold, som garasjer, uthus og lignende. Byggesaksreglene er også forenklet med hensyn til reglene om nabovarsling, bl. a. ved at det ikke skal stilles krav om nytt nabovarsel i byggesak når tiltaket framgår detaljert nok i vedtatt detaljregulering eller områderegulering. I tillegg er det innført noen begrensninger i klageadgangen for byggesaker og skjerpede tidsfrister i saksbehandlingen.[^90] Endringene vil tre i kraft sammen med forskriften til bestemmelsene.
 
-0,5
+Departementet har også initiert arbeidet med elektroniske saksbehandlingssystemer for å effektivisere saksbehandlingen. ByggSøk ble tatt i bruk for over 10 år siden og har vært et viktig første skritt i retning av en elektronisk byggesøknad. Nåværende ByggSøk bygger imidlertid på gammel teknologi som ikke tilfredsstiller dagens forventninger til regelsjekking og økt grad av selvbetjening. Det er også kostbart og tidkrevende å programmere om systemet når det kommer nye regler. Ved behandling av søknadspliktige byggesøknader er en rekke myndigheter involvert, og mye av denne involveringen er papirbasert. I tillegg har byggenæringen selv i varierende grad tatt i bruk digitale verktøy i prosjektutformingen. Økt bruk av digitale verktøy åpner for større grad av selvbetjent saksbehandling, og vil gjøre det enklere å følge regelverket. Det vil spare både næringen og kommunene for tid og kostnader. Direktoratet for byggkvalitet (DiBK) har utarbeidet en strategi for digitalisering av byggsektoren, med mål om bedre IKT-verktøy i alle faser av et byggs levetid. De identifiserte tiltakene er beregnet til å kunne spare samfunnet for om lag to mrd. kroner, med en investering på om lag 400 mill. kroner, jf. Oslo Economics (2014). Etter strategien skal de konkrete løsningene utvikles av kommunene og byggenæringen. DiBK skal først og fremst legge til rette for utviklingen.
 
-Markedsrettede skjermede næringer
+*Kontroll, tilsyn og godkjenningsordning*
 
-55,5
+Fram til 1997 hadde kommunene et hovedansvar for å se til at kravene i teknisk forskrift var oppfylt. Fra 1997 ble ansvaret i større grad lagt på søker, prosjekterende og utførende, bl.a. fordi kommunene kontrollerte kvaliteten på byggverk i mindre grad enn regelverket forutsatte. Hensikten var bl.a. å redusere omfanget av byggfeil gjennom tydeligere ansvar hos tiltakshaver og hos de foretakene som utførte arbeidet. Reformen medførte endringer i ressursbruken både for næringen og kommunene. Den første tiden var det samlet sett noe økt ressursbruk til dokumentasjon for næringen. Samtidig har ordningen gitt byggenæringen større grad av ansvar for selv å styre oppfyllelsen av krav etter plan- og bygningsloven.
 
-79,7
+Hovedprinsippet i 1997 var at tiltak skulle kontrolleres først og fremst gjennom egenkontroll, og at kommunene skulle føre tilsyn med at den planlagte kontrollen ble gjennomført. I 2003 ble det offentliges rolle ytterligere redusert ved at kontrollplanen ikke lenger skulle godkjennes av kommunen og at kommunale vedtekter ikke skulle godkjennes av departementet. Det er også gjort flere endringer etter 1997 for å forenkle systemet med kontroll og tilsyn.
 
-Jordbruk
+Som følge av et fortsatt stort omfang av byggfeil, ble det fra 2013 innført nye regler om uavhengig kontroll av bl.a. våtrom i småhus og konstruksjonssikkerhet i større hus.[^91] Kommunal- og moderniseringsdepartementet har anslått kostnadene til 1 000 – 5 000 kroner per bygg. Byggebransjen har anslått kostnadene til om lag 30 000 kroner per bygg, jf. Tellevik (2011).
 
-0,6
+Siden tiltakshaver og foretak skulle få mer ansvar for kvaliteten, ble det i 1997 innført en ordning hvor foretak i sentrale roller i byggeprosjekter skal godkjennes av kommunen, for å sikre at de er kvalifisert. Ordningen med lokal godkjenning ble opphevet i 2014, fordi EFTAs overvåkingsorgan (ESA) anså ordningen å være i strid med tjenestedirektivet. [^92] Selv om foretak ikke lenger skal godkjennes av kommunen for å utføre byggeprosjekter, kreves det at foretak påtar seg ansvar for sentrale roller for større tiltak som boliger. Det skal fastsettes hvem som har ansvar for søknad, prosjektering og utføring av byggeprosjekter. Foretakene skal være kvalifiserte. Kvalifikasjonskravene skal i henhold til EØS-regelverket utformes slik at de tilfører kvalitet i det konkrete tiltaket og står i rimelig forhold til behovet for sikkerhet mv. I utgangspunktet skal regelverket utformes slik at norske og utenlandske firmaer stiller mest mulig likt, og at kvalifikasjonskravene ikke er til hinder for utenlandske firmaer. Det vil si at foretak som kan oppføre en enebolig i hjemlandet, som hovedregel er kvalifisert for å oppføre eneboliger i Norge. Det opprettholdes en ordning hvor foretak frivillig kan søke om sentral godkjenning for å dokumentere sine kvalifikasjoner. Yrker innen bygg og anlegg er ikke lovregulert, med unntak av elektrisk arbeid. I samarbeid med byggenæringen vil det bli vurdert om ordningen med sentral godkjenning skal endres for å bli et mer effektivt hjelpemiddel for seriøse foretak og motvirke svart arbeid. Et utvalg med aktører fra bygge- og anleggsnæringen har utarbeidet en rapport med en rekke forslag til tiltak for å fremme kvalifikasjoner og seriøsitet i bygge- og anleggsnæringen (Byggenæringens Landsforening m.fl. 2014). Utvalget foreslår bl. a. å utvide den sentrale godkjenningsordningen til å synliggjøre og dokumentere kvalifikasjoner i hele foretaket og at det opprettes sterkere og mer målrettet tilsyn og kontroll og automatisk informasjonsflyt mellom offentlige myndigheter. Regjeringen arbeider med å videreutvikle ordningen med sentral godkjenning av foretak og utrede mulig modeller for registre eller godkjenningsordninger som synliggjør om foretak følger regelverket, jf. regjeringens strategi mot arbeidslivskriminalitet.
 
-2,5
+*Byggteknisk forskrift – TEK 10*
 
-Trykking og reprodusjon av innspilte opptak
+Byggteknisk forskrift er endret de siste årene. Forskriften fra 1997 ble primært endret i 2007 (energikrav), og 2010 (krav til tilgjengelighet, energi og sikkerhet). I det følgende gjennomgås sentrale endringer og anslag på økning i byggekostnader som følge av endringene.
 
-0,2
+Boliger finansiert med lån fra Husbanken skal i tillegg oppfylle krav tilknyttet lånene. En rekke av disse kravene er redusert over tid, samtidig som andelen husbankfinansierte boliger generelt sett er redusert.
 
-0,3
+*Tilgjengelighet og universell utforming*
 
-Elektrisitets-, gass- og varmtvannsforsyning
+I 2010 ble det innført krav om heis i boligbygg med tre etasjer eller mer. Samtidig ble det åpnet for at det kan brukes løfteplattform istedenfor heis hvis heisen ikke betjener mer enn seks boenheter. For arbeids- og publikumsbygg gjelder kravet om heis ved to eller flere etasjer. Før 2010 gjaldt kravet om heis for boligblokker med fem etasjer eller flere og felles inngang til flere enn 12 boenheter, og for arbeids- og publikumsbygg med mer enn tre etasjer. Ifølge en gjennomgang gjort på oppdrag for Boligprodusentene koster bygging av en heis om lag 1,5 mill. kroner. I tillegg må det settes av areal til heisen.
 
-2,8
+Heis gir sannsynligvis økt nytteverdi for beboerne, som reflekteres i at boligkjøpere er villige til å betale mer for boliger med heis. Heis anses av mange utbyggere som god standard som det er ønskelig å tilby kjøpere, jf. Kvinge m.fl. (2012). Også eiendomsmeglere rapporterer at mange er opptatt av heis for komforten skyld, jf. Barlindhaug m.fl. (2012).
 
-0,7
+I 2010 ble også reglene for boligenes inngangsparti skjerpet. Videre ble kravene til tilgjengelighet inne i boligene endret. Før 2010 var kravene noe rundere formulert, og rommene skulle ha plass til en sirkel med diameter på 1,4 meter, bl.a. for å kunne snu en rullestol. Etter 2010 er det satt et klarere minstekrav på en snusirkel på 1,5 meter. I tillegg kom det krav til fri passasjebredde på bad. Kravet om 1,5 snusirkel er basert på NAVs krav til elektrisk rullestol for begrenset utendørsbruk.
 
-Vannforsyning, avløp og renovasjon
+I en leilighet med bad, gang, åpen stue/kjøkken-løsning og ett soverom vil endringen fra 1,4 til 1,5 meter tilsi et behov for 0,4 kvm ekstra areal. Arealeffektene er sannsynligvis større, da de tidligere kravene var formulert mindre tydelig, noe som trolig innebar at færre forholdt seg eksplisitt til dem. Arealkravene fra før 2010 har blitt betegnet som i stor grad sovende, jf. Nørve m.fl. (2006). Endringene i kravene er anslått å innebære om lag 4 pst. økt bruttoareal i en typisk boligblokk, ifølge Bånerud og Rudén (2013). En typisk toroms leilighet på rundt 48 kvm ble anslått økt til om lag 50 kvm. Kravene til tilgjengelighet i boliger har særlig betydning for små boliger med høye tomtekostnader. Det kan gjøre det vanskelig å få bygd de minste boligene på 30 – 40 kvm, og boliger på 50 – 60 kvm må utvides noe for å få en egnet arealfordeling. I perioden 2001 – 2011 ble det bygget mellom 20 000 og 30 000 boliger årlig, hvorav om lag 15 pst. var under 50 kvm. Bedre tilgjengelighet kan gi noe økt betalingsvillighet, men trolig i liten grad, jf. Barlindhaug m.fl. (2012).
 
-0,3
+Arealøkning på boliger kan bety at det bygges noe færre boliger i de enkelte prosjektene, at det avsettes mindre uteareal eller at utbygger må kjøpe større tomt. På den annen side vil større boliger kunne selges til høyere pris. Dette vil, i hvert fall delvis, kunne motvirke utbyggernes inntektstap, men vil kunne medføre en noe lavere nytte for boligkjøpere som ikke har behov for en ekstra kvadratmeter i gang eller bad.
 
-0,5
+Kravene til tilgjengelighet i boliger bidrar til at flere kan bo hjemme lenger og klare seg med mindre hjelp i hjemmet. Det kan spare samfunnet for kostnader til omsorgsboliger og sykehjemsplasser og ombygginger av eksisterende boliger. En tilgjengelig boligmasse er også i tråd med prinsippet om et likestilt samfunn. Kravene er også begrunnet ut fra hensynet til forbrukervern. Det er basert på undersøkelser som tilsier at forbrukerne bl.a. kan ha problemer med å vurdere det reelle plassbehovet til senger og garderober av normal størrelse. Besparelsene kan dermed være høyere enn kostnadene for samfunnet, selv om det kan innebære lavere nytte for boligkjøpere.
 
-Bygge- og anleggsvirksomhet
+Fra 1. januar 2015 ble det lempet på enkelte av kravene til tilgjengelighet i Byggteknisk forskrift. Det gis bl. a. unntak fra tilgjengelighetskravene på halvparten av leilighetene på 50 kvm eller mindre med ett eller to rom. I tillegg er kravene til stigningsforhold på atkomstvei og ramper justert slik at det skal kreve mindre terrenginngrep og være mulig å bygge i brattere terreng.
 
-7,6
+Tilgjengelighet i boliger fremmes også gjennom økonomiske støtteordninger. Husbankens tilskudd til etablering og tilpasning skal bl. a. bidra til tilpasning av bolig for personer med nedsatt funksjonsevne, til investering i heis i eksisterende boligbygg og til kjøp av egnet bolig for vanskeligstilte på boligmarkedet.
 
-11,5
+1.  **Merkostnader pga. skjerpede myndighetskrav – anslag fra boligbyggere**
 
-Varehandel og reparasjon av motorvogner
+Flere boligbyggere har kommet med anslag på hva endrede krav til kvalitet koster. Tabell 11.2 oppsummerer anslagene fra tre utbyggere. Ulikhetene i anslagene kan skyldes at de er usikre, og at de baseres på ulike byggemetoder. Kostnadsanslagene er også til dels betydelig høyere enn anslag gjort på oppdrag for offentlige myndigheter. Anslagene ble gitt før de siste lempingene i kravene til universell tilgjengelighet.
 
-9,2
+1.  Anslag fra boligbyggere på merkostnader ved forskriftsendringer fra TEK97 til TEK10. Kroner per bolig. Leiligeter på 60 – 65 kvm, tre etasjer
 
-20,1
+|                             |          |           |               |
+|-----------------------------|----------|-----------|---------------|
+| Kostnader                   | Selvaag  | OBOS      | Entreprenør X |
+|                             |          |           |               |
+| Saksomkostninger            | 1  000   | 1 000     | n.a.          |
+| Tredjepartskontroll         | 19  000  | 20   000  | 4 850         |
+| NEK400                      | 19  000  | 20   000  | n.a.          |
+| Energikrav                  | 195  000 | 100   000 | 109  500      |
+| Energimerke                 | 1  500   | 1   500   | 1  500        |
+| Brann                       | 25  000  | 65   000  | 15  000       |
+| Lyd                         | 15  000  | 15   000  | n.a.          |
+| Radon                       | 2  000   | 11 300    | 4  000        |
+| Økt areal / tilgjengelighet | 150  000 | 112   500 | 150  000      |
+| Heis                        | 150  000 | 55   000  | 62  500       |
+| Garanti                     | 6  000   | 2   000   | n.a.          |
+| Vannsikring/bad             | n.a.     | 6   000   | n.a.          |
+| Universell utforming ute    | 20  000  | n.a.      | n.a.          |
+| Sum                         | 600  000 | 408 300   | 351  500      |
+|                             |          |           |               |
 
-Transport utenom utenriks sjøfart
+Kvinge m.fl. (2012).
 
-4,2
+Kostnadsanslagene baseres bl.a. på forutsetninger om at boligen blir om lag 5 kvm større pga. kravene til universell utforming og at heiskravet var endret, dvs. at bygningen har tre eller fire etasjer. Hvis en for de postene som mangler i tabellen bruker gjennomsnittet av de øvrige anslagene, øker Selvaags anslag til 606 000 kroner, OBOSs anslag til 428 300 kroner og anslaget fra den tredje entreprenøren til 417 500 kroner.
 
-6,5
+*Energi*
 
-Post og distribusjonsvirksomhet
+I 2007 ble kravene til varmeisolasjon, varmetap og tetthet i bygningsskallet skjerpet. Det ble også stilt krav til ventilasjonsanlegg og energiforsyning. I 2010 kom bl.a. strengere krav til glassareal og til varmegjenvinning i næringsbygg. Også krav til energiforsyning ble skjerpet i 2010 for bygg over  500 kvm, og det ble innført forbud mot å installere oljekjel. De største endringene kom i 2007.
 
-0,4
+Økt isolasjon i vegger og tak reduserer det salgbare arealet. Aktører i byggenæringen anslår at dette utgjør om lag 2 pst. av en blokkleilighets areal. Det vil si én kvadratmeter i en leilighet på 50 kvm. Merkostnaden som følge av 2007-kravene ble anslått til 450 kroner per kvm for småhus, 340 kroner per kvm for boligblokk og 430 kroner per kvm for kontorbygg. For et småhus på 160 kvm innebar det økning i investeringskostnadene på 70 000 kroner. Beregningene var basert på en nedbetalingstid på 10 år for boligblokk og 18 år for småhus, grunnet lavere energiutgifter.[^93] Kravet til varmegjenvinning i næringsbygg, som kom i 2010, ble beregnet å gi en ekstrakostnad på 3,50 kroner per kvm, og en nedbetalingstid på 2 måneder.
 
-1,1
+Gjennom Stortingets behandling av Meld. St. 21 (2011 – 2012) Norsk klimapolitikk ble det vedtatt å skjerpe kravene i byggteknisk forskrift til passivhusnivå i 2015 og nesten nullenerginivå i 2020.
 
-Overnattings- og serveringsvirksomhet
+Innsparingspotensialet ved mer energieffektive bygg er stort. Om lag 40 pst. av energiforbruket går til drift av bygninger. Energieffektive bygg gir lavere energiutgifter, som på sikt kan kompensere helt eller delvis for de ekstra investeringskostnadene. Krav til energieffektive bygg er begrunnet ut fra markedssvikt. Offentlige inngrep på dette området er basert på hensynet til energiforsyningssikkerhet og de antatte negative konsekvensene ved klimaproblemer. Eksterne effekter som følger direkte av energiforbruket, bør primært korrigeres av energiprisen. Når det likevel er innført energikrav, begrunnes det med at det er vanskelig for kjøper å skaffe seg kunnskap om boligenes energikvaliteter, at kostnadsreduksjon på energieffektive løsninger forutsetter en betydelig etterspørsel, at kortsiktige investeringskostnader kan veie tyngre enn langsiktige gevinster, og at det er vanskelig korrigere energiprisen gjennom virkemidler som avgifter slik at denne reflekterer alle eksterne effekter.
 
-1,7
+*Sikkerhet og helse*
 
-4,7
+For bygninger med heis skal det installeres automatisk brannslokkeanlegg, og det er innført krav om at røykvarslere innenfor samme branncelle skal være seriekoplede. Ifølge tall fra boligprodusenter er kostnaden for et automatisk brannslokkeanlegg 25 000 kroner, og for seriekoplet røykvarsleranlegg om lag 3 300 kroner per bolig, jf. Tellevik (2011).
 
-Informasjon og kommunikasjon
+I 2010 ble også kravene til radontiltak skjerpet. Dette er av boligprodusenter anslått å koste 10 000 – 20 000 kroner per bolig (Tellevik 2011). Det ble også innført krav om at det i rom med sluk skal finnes lekkasjevarsler og en installasjon som fører til automatisk avstenging av vannet om lekkasje skulle inntreffe. Dette er anslått av boligprodusenter å koste 10 000 kroner per bolig.
 
-4,9
+*Standard for elektroinstallasjoner – NEK 400*
 
-4,8
+NEK 400 ble revidert i 2010 med bl.a. krav til overspenningsvern og jordfeilbryter, flere elektriske kurser og stikkontakter og strengere krav til overført effekt per kurs. Hensikten var å redusere risiko for brann grunnet overspenninger. Boligprodusenter har anslått at endringene gir en ekstrakostnad på 20 000 – 30 000 kroner per bolig (Tellevik 2011).
 
-Finansierings- og forsikringsvirksomhet
+Økt sikkerhet mot brann og vannlekkasje kan bidra til kvalitetsheving av byggene og økt nytte for kjøper, uten at dette reflekteres i økt salgspris. Det er vanskelig å overprøve faglige myndigheters vurdering av hva som er et forsvarlig minstenivå, selv om også disse avgjørelsene må baseres på en vurdering av kostnadene ved kravene veid opp mot nytten.
 
-6,6
+*Garantibestemmelser i bustadoppføringslova*
 
-2,7
+I 2011 ble garantibestemmelsene i bustadoppføringslova endret. Bestemmelsene regulerer entreprenørenes økonomiske garanti for oppfyllelse av avtalen og dekking av kjøpers tap ved byggfeil. Garantiperioden ble utvidet fra to til fem år, og prosentsatsen for garantien ble økt. Endringen gir økt binding for entreprenørenes egenkapital. Bakgrunnen for forslaget var det store omfanget av byggfeil. Endringen var basert på en avveiing mellom hensynet til forbrukernes økonomiske sikkerhet og ulempene for boligprodusentene ved utvidede garantiordninger. Boligprodusentenes forening har anslått at kostnaden ville være mellom 2 000 og 15 000 kroner. De konkrete kostnadene for tiltaket vil avhenge av bankenes individuelle vurderinger av entreprenøren.
 
-Omsetning og drift av fast eiendom
+1.  **Kommisjonens vurderinger**
 
-3,6
+Kostnadene ved å bygge nye boliger har økt markert de siste årene. Årsakene til kostnadsveksten kan være mange, herunder økt kvalitet, dyrere materialer, mer kompliserte grunnforhold og dyrere tomter som følge av sentralisering, strengere byggtekniske krav og lav produktivitetsvekst i næringen. I perioder med sterkt etterspørselspress og kapasitetsbegrensninger kan høye priser også ha bidratt til å øke kostnadene gjennom høyere tomtepriser, lønninger og fortjenestemarginer.
 
-1,4
+Byggenæringen sliter med lav grad av innovasjon og standardisering, sammenlignet med andre næringer, og et betydelig omfang av byggfeil. Det kan være ulike forhold ved næringsstrukturen som hemmer en effektivisering. Mange byggeprosjekter er kompliserte, og involverer en rekke underleverandører og små firmaer med spesialisert kompetanse. Effektivisering avhenger da av at mange aktører drar i samme retning. Kompleksiteten og manglende kompetanse på etterspørselssiden kan svekke insentivene til kvalitetsforbedringer. Prosjektene må tilpasses omgivelsene og lokale planer, og det kan gjøre erfaringsoverføring vanskelig. Byggenæringen har hovedansvaret for å effektivisere egen virksomhet. Imidlertid tilsier næringens kompleksitet og betydningen byggenæringen har for norsk velferd at det offentlige bør bidra til kompetanseheving gjennom initiativ som Bygg 21. Økt bruk av IKT og benchmarking kan bidra til økt effektivitet i næringen og gjøre næringen mer transparent.
 
-Faglig, vitenskapelig og teknisk tjenesteyting
+Strengere reguleringer av byggenæringen har bidratt til kostnadsøkninger ved bygging av nye boliger. Det er behov for en grundig gjennomgang av om reguleringene av byggenæringen er blitt for omfattende og om de i tilstrekkelig grad veier velferds- og energipolitiske hensyn opp mot hensynet til kostnadsutviklingen i byggeprosjekter. Krav til energi og tilgjengelighet kan være eksempler på dette.
 
-5,9
+Som et generelt prinsipp bør en ved alle nye byggtekniske reguleringer forsøke å beregne hvor mye det slår ut i økte kostnader for typeeksempler av boliger. De økte kostnadene må veies opp med gevinsten ved den nye reguleringen. Ved større endringer bør det foretas beregninger av konsekvensene også for boligproduksjonen. Det bør være jevnlige, kritiske gjennomganger av regelverket i Byggteknisk forskrift, for å vurdere om konsekvensvurderingene er gode nok, om regelverket har utilsiktede konsekvenser eller om det kan gjøres forenklinger. Minst hvert fjerde år bør det gis en samlet gjennomgang av kostnadsvirkninger av de siste års regelendringer. Det bør bl.a. vurderes om kostnadsanslagene er gode nok, og om reglene motiverer til standardisering og innovasjon. Slike gjennomganger bør motvirke at de enkelte myndigheter kun vurderer effektene av reguleringene innenfor sitt ansvarsområde.
 
-6,7
+Plan- og byggesaksprosesser utgjør en vesentlig kostnad for boligutviklere. Som en del av en gjennomgang av reguleringene av byggenæringen bør det også evalueres om innsigelsesinstituttet ved behandling av reguleringsplaner er for omfattende og tidkrevende, til tross for de siste årenes endringer for å redusere unødvendige innsigelser.
 
-Forretningsmessig tjenesteyting
+Ved økt bruk av IKT i plan- og byggesaksbehandlingen kan utbyggere lettere utarbeide søknader i tråd med gjeldende regler, og både næringen og kommunene kan spare tid og ressurser. Behandlingen av enkle saker vil i større grad kunne automatiseres, og kommunale saksbehandlere vil kunne prioritere tiden på de kompliserte sakene. Digitale søknadsprosesser, med enklere tilgang på informasjon, vil også kunne gi bedre forutberegnelighet og senke tersklene for nyetablerere. Kommisjonen mener derfor det er behov for økt satsing på IKT i plan- og byggesaksbehandlingen. Besparelsene ved økt IKT-bruk i saksbehandlingen blir større hvis også byggenæringen satser på IKT i prosjektutformingen.
 
-3,6
+Kommunene tok tidligere et større ansvar enn i dag for tomtetilrettelegging ved boligutbygging. I dag er det i hovedsak private aktører som tar ansvaret for tomteanskaffelser, infrastruktur og reguleringsplanarbeid. Lange og usikre reguleringsplanprosesser og høye tomtekostnader kan utgjøre en terskel for nye aktører som vil etablere seg i markedet. Dersom kommunenes overordnede planer og tilrettelegging i liten grad bidrar til økonomisk lønnsom utbygging, vil det kunne gi langvarige omkamper. Aktive kommuner, med markedstilpassede kommuneplaner, vil kunne senke terskelen for nye aktører. Planmyndigheter på kommunalt og regionalt nivå bør få økt ansvar og kompetanse på å tilrettelegge for tilstrekkelig boligbygging. Jordvern bør ikke begrense utbygging i sentrale strøk dersom arealbruken til boligformål gir vesentlig høyere avkastning enn jordbruksformål, jf. nærmere drøfting av prinsipper for prising av dyrket mark i kapittel 13.
 
-7,1
+Samordnet areal- og transportplanlegging kan bidra til gode kollektiv- og samferdselsårer til områder som egner seg for nye boligområder. Samferdselsprosjekter i pressområder og tilrettelegging av områder egnet for boligbygging vil kunne bidra til økt tomtetilbud. Endret kommunestruktur i retning av større kommuner, særlig i store byområder, vil kunne medvirke til at kommunene tar et mer helhetlig ansvar for regionens samlede behov for tomter og boliger. Mer samarbeid på tvers av kommunegrensene vil også kunne ha slike effekter. Se nærmere drøfting i kapittel 7.
 
-Undervisning
+Konkurranse er en viktig drivkraft for effektivisering, og kompliserte regler kan hindre konkurransen. De seneste årene har det skjedd en sterk økning av internasjonale aktører i bygg- og anleggsbransjen, sammen med høy etterspørsel og vekst i verdiskapingen. Kommisjonen mener at potensialet for økt internasjonal konkurranse trolig er stort, og det er grunn til å tro at utviklingen med flere internasjonale aktører og arbeidstakere vil fortsette. Den internasjonale konkurransen bør stimuleres, og kommisjonen vil særlig peke på økt digitalisering av plan- og byggesaksprosesser og mer effektive og forutsigbare planprosesser som virkemidler for å fremme konkurransen. Samtidig har vi sett en utvikling med mer ufaglært arbeidskraft, og utfordringer med svart arbeid, brudd på lønns- og arbeidsbetingelsene, og annen kriminalitet. Manglende kvalifikasjoner kan gjøre det krevende å sikre kvaliteten på byggeprosjektene. Arbeidslivskriminalitet kan skape vanskelige konkurranseforhold og presse ut seriøse aktører.
 
-0,4
+Reguleringen av utbyggingsavtaler bør evalueres, for å vurdere om kommunene i tilstrekkelig grad stiller krav som står i et rimelig til utbyggingens art og omfang, og for å vurdere om regelverket i tilstrekkelig grad bidrar til at det bygges nye boliger.
 
-0,8
+Strengere byggtekniske løsninger og økt kvalitet på boligene har trolig i Statistisk sentralbyrås statistikk i for stor grad blitt registrert som prisøkninger, og i for liten grad som volumøkninger. Informasjonsverdien av produktivitetstallene for byggenæringen kan derfor være liten. Dette bør forbedres. Det er også behov for å øke kunnskapen om hvor godt konkurransen fungerer i byggemarkedet. Det bør bl.a. undersøkes om det er regionale forskjeller som kan belyse ulike konkurransehindre, og hvordan kostnadsnivået er i Norge sammenlignet med andre land.
 
-Helse- og omsorgstjenester
+1.  **Arbeidstidsreguleringer**
 
-2,1
+*Arbeidsmiljøloven er en vernelov. Behovet for å ha et vern knyttet til lange arbeidsøkter, skiftarbeid og nattarbeid er godt dokumentert. Norge har særlig høy yrkesdeltakelse blant kvinner og eldre i sammenlignet med andre OECD-land. Noe av dette kan knyttes til rammebetingelsene i arbeidsmarkedet, for eksempel ved at de samlet sett legger til rette for å kunne kombinere jobb og omsorg for barn. Radikale endringer vil derfor kunne påvirke tilgangen på arbeidskraft.*
 
-5,3
+*På den annen side er det store forskjeller mellom ulike deler av arbeidslivet, både når det gjelder risiko (helseeffekter for ansatte, arbeidsulykker og fare for feil) og i hvilken grad virksomhetene har behov for fleksibilitet ut over hovedreglene i loven. Arbeidstakere er forskjellige og har ulike ønsker om bl.a. annet overtid og arbeidsrytme.*
 
-Kultur, underholdning og annen tjenesteyting
+*Fleksibel bruk av arbeidskraft over tid, for å møte variasjoner i etterspørsel og for å utnytte produksjonsutstyr bedre, kan være viktig for produktivitetsutviklingen. I arbeidsmarkedet er det flere reguleringer som skal sikre arbeidstakerens behov for vern og velferdsmessige og sosiale behov. Arbeidstidsreguleringer, enten de er lovfestede eller tariffestede, kan begrense muligheten for fleksibel bruk av arbeidskraften og effektiv utnyttelse av infrastruktur og utstyr. Eventuelle produktivitetsgevinster av en mer fleksibel bruk av arbeidskraften må imidlertid veies mot ulempene for arbeidstakerne ved lang og/eller ugunstig arbeidstid.*
 
-1,2
+*Som gjennomgangen i dette kapitlet viser, er ulike typer avtaler om alternative arbeidstidsordninger utbredt. På den ene siden sikrer dette fleksibilitet og at det tas hensyn til lokale forhold. På den andre siden er mengden søknader om unntak til både fagforeningene og tilsynene stor, og innvilgede unntak må fornyes jevnlig. Systemet er derfor forholdsvis byråkratisk.*
 
-2,9
+*I deler av offentlig sektor er bemanningen på kveldstid og i helger vesentlig lavere enn det som er ønskelig, både fra et effektivitets- og et brukerperspektiv. Arbeidstidsreguleringer på sykehusene bidrar til at en del aktivitet bare drives innenfor et forholdsvis snevert tidsrom på dagtid, slik at dyrt utstyr og infrastruktur er ubenyttet store deler av døgnet. Mange pasienter og brukere ønsker også tilbud utenfor egen arbeidstid. Arbeidstidsreguleringer i politiet bidrar til at det er færrest på vakt når behovet er størst, på kveldene og i helgene. Også i skolen har tariffavtalte arbeidstidsreguleringer betydning for lærernes tidsbruk og skoleledelsens styringsrett over arbeidstiden.*
 
-Kilder: NOU 2013: 13 Lønnsdannelsen og utfordringer for norsk økonomi (Holden III-utvalget) og Finansdepartementet.
+*Arbeidstidsordninger i petroleumssektoren gir høyere kostnader i norsk oljevirksomhet enn for eksempel på britisk sokkel, og dermed svakere konkurranseevne for norsk oljenæring. Dette kan bidra til å redusere andelen av norske petroleumsressurser som blir utvunnet.*
 
-[Side 191]
+*Kommisjonen mener det er nødvendig å se nærmere på behovet for fleksibilitet, variasjoner i behovet for regulering i ulike deler av arbeidsmarkedet og muligheter for å regulere unntak fra arbeidsmiljøloven på en enklere måte. Det er oppnevnt et eget arbeidstidsutvalg, som vil komme inn på enkelte av disse problemstillingene.*
 
-191
+1.  **Innledning**
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+Arbeidskraften er den viktigste ressursen i samfunnet. Høy yrkesdeltakelse og en godt kvalifisert arbeidsstyrke er avgjørende for vekst og velstand. Samtidig er det avgjørende hvordan arbeidstiden innrettes, slik at kapitalutstyr og viktige behov kan ivaretas på en kostnadseffektiv måte. Dette kapitlet drøfter hvordan arbeidstidsreguleringer, enten de er lovfestede eller tariffestede, kan påvirke muligheten for fleksibel bruk av arbeidskraften.
 
-til petroleumsvirksomheten, der både aktiviteten
-og produktivitetsveksten er påvirket av aktivitetsnivået i petroleumssektoren, inngår blant de konkurranseutsatte fastlandsnæringene. I perioden
-2006–2013 økte petroleumsinvesteringene med
-nærmere 60 pst.
-Det vil alltid være avgrensningsproblemer ved
-klassifiseringer av konkurranseutsatte og ikkekonkurranseutsatte næringer. Over tid vil bildet
-heller ikke være statisk fordi stadig flere næringer
-utsettes for konkurranse fra utlandet. Dette skjer
-både i eksportmarkedene og ved at utenlandske
-bedrifter i økende grad ønsker å konkurrere i det
-norske markedet. Også blant de næringene som
-Holden III definerte som skjermede, er det flere
-som er utsatt for internasjonal konkurranse, for
-eksempel transport, forretningsmessig tjenesteyting og faglig, vitenskapelig og teknisk tjenesteyting.
-Graden av utenlandsk konkurranse en virksomhet står overfor, kan også måles ved å se på
-eksportverdi som andel av de samlede driftsinntektene. Statistisk sentralbyrå har på oppdrag fra
-kommisjonen foretatt beregninger på mikrodata.10 Figur 10.3 A viser gjennomsnittlig årlig
+Arbeidstidsreguleringer er fastsatt for å sikre arbeidstakerens behov for vern og velferdsmessige og sosiale behov, samt ivareta hensynet til sikkerhet. Fleksibel bruk av arbeidskraft over tid, for å møte variasjoner i etterspørsel og for å utnytte produksjonsutstyr bedre, kan være viktig for produktivitetsutviklingen. Eventuelle produktivitetsgevinster av en mer fleksibel bruk av arbeidskraften må imidlertid avveis mot de hensyn arbeidstidsreguleringene er ment å ivareta. Dette kapitlet belyser at denne avveiingen på noen punkter bør tas opp til ny vurdering.
 
-Kapittel 10
+Skatt på arbeid kan føre til at den enkelte arbeidstaker velger å arbeide mindre enn det som er samfunnsøkonomisk optimalt. Reguleringer i arbeidslivet bidrar til at den enkelte ikke velger arbeidsinnsats på helt fritt grunnlag. Reguleringer av arbeidstid, men også pensjonsordninger og retten til deltid, kan bidra til å holde gjennomsnittlig arbeidstid oppe, selv med økende preferanser for fritid i befolkningen. I dette perspektivet er det derfor viktig for samfunnet å holde fast ved en norm om heltid, og at heltidsnormen ikke er for lav. Det er likevel verdt å minne om at for liten fleksibilitet til å jobbe deltid kan hemme yrkesdeltakelsen, særlig blant kvinner, eldre og personer med nedsatt arbeidsevne. Det er samtidig viktig å sørge for tilstrekkelig fleksibilitet til å jobbe overtid.
 
-produktivitetsvekst i perioden 1995–2012 når det
-skilles mellom foretak med høy og lav, ingen
-eksport. Figur 10.3 B viser bidrag til årlig gjennomsnittlig produktivitetsvekst i samme periode.
-Høy eksport er her definert ved at eksportverdien
-utgjør minst 25 pst. av de samlede driftsinntektene. I overkant av 20 pst. av alle foretak i fastlandsnæringene er i gruppen høy eksport. Andelen er om lag 50 pst. for industriforetak og rundt
-20 pst. for tjenesteproduserende foretak. Figuren
-viser at internasjonalisering og konkurranse fra
-utlandet bidrar til økt produktivitet. Særlig er
-dette tydelig innenfor industrien, der gjennomsnittlig årlig produktivitetsvekst er betydelig høyere for foretak med høy eksport enn for foretak
-med lav eksport (figur 10.3 A), og foretak med
-høy eksport bidrar til nesten hele den årlige gjennomsnittlige produktivitetsveksten i perioden
-(figur 10.3 B). Også når en ser alle fastlandsnæringene under ett har foretak med høy eksport hatt
-en høyere produktivitetsvekst enn foretak med lav
-eksport, og bidraget til den årlige gjennomsnitt10
+1.  **Arbeidstid og produktivitet**
 
-Som omtalt i kapittel 8 avviker beregningene på mikrodataene fra nasjonalregnskapstall.
+Som vist i figur 3.9 i kapittel 3, er arbeidsproduktiviteten høy i Norge. Andelen av befolkningen som er i arbeid, er også høy i internasjonal sammenheng, særlig blant kvinner og eldre. Antall arbeidede timer per sysselsatt er derimot forholdsvis lavt i forhold til andre land. Det må bl.a. ses i sammenheng med godt utbygde permisjonsordninger og høyt sykefravær, i tillegg til at deltidsandelen er noe høyere enn i gjennomsnitt for OECD-området. Dessuten vil økende produktivitet på samfunnsnivå føre til at gjennomsnittlig arbeidstid går ned. Dette har sammenheng med at god produktivitetsvekst legger til rette for velstandsvekst, som delvis tas ut som økte inntekter, og dels som økt fritid.
 
-Produktivitetsvekst og bidrag fra foretak med høy eller lav eksport
-A. Årlig gjennomsnittlig produktivitetsvekst
-5
+Den motsatte effekten, altså hvordan økt arbeidstid påvirker produktiviteten, er mer komplisert og mindre entydig. Det er godt dokumentert at lang arbeidstid (herunder bl.a. lange arbeidsøkter) gir negative helseeffekter, flere arbeidsulykker og økt fare for feil (Lie m.fl. 2014). Særlig i fysisk krevende arbeid og for arbeid som krever stor konsentrasjon og oppmerksomhet, må det antas at det er produktivitetsfremmende å ha klare grenser for arbeidstiden.
 
-B. Bidrag
-5
+På den annen side vil kort arbeidstid i noen tilfeller ha klart negative virkninger på produktiviteten. Dette gjelder for eksempel når arbeidsgiver må dele oppgaver på mange stillinger, slik det er vanlig i pleie- og omsorgssektoren i kommunene. Det kan føre til lite effektiv drift, dårlig kvalitet på tjenestene og dårlig arbeidsmiljø for de ansatte (Moland 2013). I slike tilfeller kan samfunnet få dårlig utbytte av den enkeltes kompetanse. I tillegg vil mye ressurser gå med til rekruttering, planlegging og opplæring. Læringen hos den enkelte kan også bli dårligere dersom tiden på jobben er lav. I disse tilfellene kan en organisering som muliggjør flere heltidsstillinger, gi produktivitetsgevinster.
 
-5
-
-Lav eksport
-
-4
-
-5
-Høy eksport
-
-Høy eksport
-4
-
-4
-
-Lav eksport
-
-4
-
-Vekst per år
-3
-
-3
-
-3
-
-3
-
-2
-
-2
-
-2
-
-2
-
-1
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-Fastlandsnæringer
-
-Industri og
-bergverk
-
-Tjenester eksl.
-boligtjenester
-
-0
-Fastlandsnæringer
-
-Industri og
-bergverk
-
-Tjenester eksl.
-boligtjenester
-
-Figur 10.3 Årlig gjennomsnittlig produktivitetsvekst og bidrag til produktivitetsvekst i fastlandsnæringene samlet, tjenesteytende næringer1 og industri og bergverk for foretak med høy eller lav/ingen
-eksport.2 1995–2012
-1
-
-Tjenesteytende næringer eksklusive boligtjenester.
-Foretak med høy og lav eksport er definert som foretak med en eksportverdi som er henholdsvis større eller mindre enn 25 pst.
-av driftsinntekten i hele perioden.
-Kilde: Statistisk sentralbyrå.
-2
-
-[Side 192]
-
-192
-
-Kapittel 10
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-lige produktivitetsveksten i perioden er størst fra
-foretak med høy eksport.
-For tjenesteytende foretak er årlig gjennomsnittlig produktivitetsvekst høyere for foretak
-med lav eksport enn for foretak med høy eksport.
-Bidraget til årlig gjennomsnittlig produktivitetsvekst er likevel om lag like stort fra foretak med
-hhv. høy og lav eksport. Ettersom det er færre
-foretak med høy eksport enn med lav, tyder dette
-på at det er noen få store tjenesteytende foretak
-med høy eksport som bidrar mye og trekker opp
-det samlede bidraget.
-Ifølge Syverson (2011) er det en sterk samvariasjon mellom gjennomsnittlig produktivitetsnivå
-for en virksomhet og eksponeringen for konkurranse fra utlandet. Internasjonale studier tyder
-imidlertid på at dette ikke nødvendigvis er en ren
-årsakssammenheng. Det kan også reflekterer at
-eksporterende foretak er mer produktive enn
-andre foretak i utgangspunktet. I litteraturen legges det vekt på at åpenhet for internasjonale markeder både gir større konkurranse og økt mulighet for teknologisk læring, jf. kapittel 6.
-Direkteinvesteringer og utenlandsk eierskap
-er en viktig kilde til teknologioverføring mellom
-land og styrking av konkurransen i vertslandet, se
-for eksempel Caves (1974). Internasjonale foretak
-er ofte blant de mest produktive fordi de gjerne
-har høy kunnskapsintensivitet og investerer mye i
-forskning og utvikling. Omfanget av direkteinvesteringer på tvers av land, FDI, har vokst betydelig
-gjennom de siste tiårene. Som omtalt i kapittel 9,
-viser Heum (2013) at det stadig er flere norske
-foretak som orienterer seg internasjonalt, og de
-største foretakene vokser først og fremst utenfor
-Norge. De siste 25 årene har stadig flere norske
-storforetak kjøpt og etablert datterselskap i utlandet. Dette avspeiler bl.a. at barrierene for internasjonale kapitalbevegelser har blitt redusert.
-FDI kan fremme produktiviteten i et land ved
-at de bringer med seg ny kunnskap og bidrar til
-økt konkurranse i landet. FDI kan også øke den
-internasjonale arbeidsdelingen ved at de mest
-arbeidsintensive delene av produksjonen flyttes til
-land med stor tilgang på arbeidskraft, mens kunnskapsintensive funksjoner legges til land med en
-høyt utdannet arbeidsstyrke. FDI bidrar også til å
-redusere transportkostnader og handelsrestriksjoner ved å legge produksjonen nærmere markedet.
-Utenlandske direkteinvesteringer i Norge tilsvarte i 2013 i underkant av 2 pst. av BNP, jf. figur
-10.4. Dette er høyere enn i Sverige, Danmark,
-USA og Storbritannia. Norske direkteinvesteringer i utlandet har svingt en del de siste årene, fra
-
-Utenlandske direkteinvesteringer
-7
-
-7
-Inngående
-
-6
-
-6
-Utgående
-
-5
-
-5
-
-4
-
-4
-
-3
-
-3
-
-2
-
-2
-
-1
-
-1
-
-0
-
-0
-
-Figur 10.4 Utenlandske direkteinvesteringer. Inngående og utgående. Andel av BNP i 2013
-Kilde: OECD.
-
-et nivå på 1,3 pst. av BNP i 2001 til 7,5 pst. i 2005. I
-2013 svarte direkteinvesteringene til 3,5 pst. av
-BNP, som er relativt høyt i internasjonal sammenheng.
-I 2011 genererte utenlandskeide bedrifter i
-Norge i underkant av 200 000 fulltidsjobber. Dette
-tilsvarer om lag 17 pst. av alle fulltidsjobbene i
-Norge ekskludert offentlig sektor. (Nordkvelde,
-Gowda og Reve 2014). Det var flest svenskeide
-virksomheter, etterfulgt av amerikanske og danske. Verdiskapingen i de utenlandsk eide virksomhetene som andel av total verdiskaping i Norge,
-har økt fra rundt 20 pst. i 2008 til 25 pst. i 2012, og
-de finnes i flere ulike sektorer. Ifølge samme rapport er utenlandskeide virksomheter mer produktive enn de norskeide for hele norsk økonomi
-under ett. Tallene for norskeide bedrifter kan
-imidlertid ha blitt trukket ned ved at de inkluderer offentlig sektor. Norskeide virksomheter er
-mer produktive enn utenlandskeide i noen næringer, som petroleumssektoren og IKT, mens de
-utenlandskeide virksomhetene er mer produktive
-enn de norskeide innenfor detaljhandel og finans.
-Forskjeller i produktmarkedsregulering, skattesystem og offentlige institusjoner mellom land
-kan påvirke nivået på utenlandske direkteinvesteringer. Som omtalt i kapittel 5, skårer Norge høyt
-for bl.a. oppstart av virksomheter, betaling av skatter og avgifter og konkurshåndtering i Verdensbankens Doing Business-rapport fra 2014. Ifølge
-rapporten har imidlertid Norge strengere og mer
-
-[Side 193]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-omfattende reguleringer enn våre naboland på
-enkelte områder.
-Balsvik og Haller (2009) ser på forholdet mellom etablering av utenlandsk eide bedrifter og
-produktivitet i vertslandet. Ved bruk av 24-års
-paneldata for norsk industri finner de at etablering
-av utenlandske selskaper i Norge har en negativ
-effekt på produktiviteten i de eksisterende bedriftene i bransjen, trolig fordi den økte konkurransen på kort sikt tvinger de eksisterende bedriftene til å redusere produksjonen, mens det tar tid
-før sysselsettingen justeres. Etablering gjennom
-oppkjøp av norske virksomheter virker derimot
-positivt for produktiviteten også i eksisterende
-bedrifter. Dette kan skyldes at slike oppkjøp
-bidrar til spredning av teknologi også til andre
-bedrifter i samme næring.
-
-10.4.2 Næringer med mangelfull konkurranse
-Konkurransen i markeder som er utsatt for internasjonal konkurranse synes å være sterkere enn i
-markeder som er skjermet, jf. avsnitt 10.4.1. Konkurransen kan imidlertid være sterk også i det
-som karakteriseres som skjermede næringer
-fordi nasjonale aktører konkurrerer mot hverandre, eller fordi utenlandske aktører er etablert
-på det norske markedet. Eksempler på dette kan
-være servicenæringer som hoteller og restauranter i store byer, og butikker og kjøpesentra i
-samme geografiske område.
-Graden av konkurranse i et marked kan ikke
-måles ved hjelp av enkeltindikatorer. Konkurranseintensitet vil variere mellom ulike markeder,
-både produktmessig og geografisk, og et relevant
-marked, slik det blir definert i en konkurransefaglig analyse, vil avvike fra næringer eller sektorer
-slik de vanligvis er definert i offentlig tilgjengelig
-statistikk. Konkurranseintensitet kan best vurderes ved å se på særskilte avgrensede markeder
-hver for seg, og i hvert tilfelle kreves en grundig
-konkurransefaglig analyse.
-Sentrale begreper for å vurdere konkurranseintensitet er markedsstruktur og konkurransekultur. Disse påvirkes av hverandre og av det regulatoriske rammeverket, konkurransen fra offentlig
-sektor og ikke minst hvordan konkurranseloven
-er utformet og håndhevet. Disse problemstillingene er drøftet i avsnitt 10.1–10.3.
-Jo færre aktører det er i et marked, desto mer
-konsentrert blir markedsstrukturen. En konsentrert markedsstruktur trenger ikke i seg selv å
-være et tegn på begrenset konkurranse.11 Problemet oppstår gjerne når strukturen er slik at det
-ligger til rette for implisitt eller eksplisitt samar-
-
-193
-
-Kapittel 10
-
-beid, dvs. når det oppstår en svak konkurransekultur, for eksempel ved at høye etableringshindringer begrenser den disiplinen som ligger i nyetablering.
-Bortsett fra de kjente markedene for tele,
-transport, jernbane mv. vil markedsstrukturen
-kunne indentifiseres gjennom en strukturell analyse av konsentrasjonsindekser (for eksempel
-Herfindahl-Hirshman-indeks). Konkurransekultur kan identifiseres ved strukturelle eller atferdsmessige tilnærminger. En strukturell tilnærming
-innebærer at man velger ut markeder som skal
-analyseres basert på ulike indikatorer som for
-eksempel antall selskap, homogenitet i produkter
-og tjenester, stabilitet på etterspørsel, transparens
-og eksistensen av bransjeforeninger. En atferdsmessig tilnærming innebærer at en forsøker å
-avdekke samarbeid eller resultat av samarbeid.
-Ofte brukes en kombinasjon av begge tilnærmingene, der den strukturelle tilnærmingen brukes
-som et grunnlag for å angi hvilke sektorer som
-skal studeres nærmere i en konkurransefaglig
-analyse.
-Hvis det er få aktører i et marked, kan aktørene lettere øke prisene uten å miste kundene til
-konkurrenter. Ved å sammenligne prispåslag
-innenfor samme type næringer mellom land kan
-man dermed få et bilde av om konkurransen i en
-næring er sterk eller svak. Novella og Monár
-(2010) estimerer prispåslag for tjenesteytende
-næringer i en rekke OECD-land i perioden 1993–
-2006. Studien viser store variasjoner mellom land,
-og det konkluderes på et overordnet nivå med at
-konkurranseintensiteten ser ut til å være høy i
-Storbritannia, Danmark og Norge, og lavere i Sentral-Europa, Sverige og Italia. Spania, Tyskland og
-Frankrike ligger mellom de to grupperingene. For
-Norge trekkes det fram at prispåslagene ser ut til
-å være lavere enn i andre land for eksempel for
-arkitekttjenester, ingeniørtjenester og regnskapstjenester. I likhet med i flere andre land er
-imidlertid prispåslagene i Norge høye for advokattjenester.
-Denne studien gir likevel ikke grunnlag for å
-friskmelde konkurransesituasjonen i Norge. En
-systematisk gjennomgang av bransjer som av
-ulike grunner har konkurransebegrensninger, vil
-være en tid- og ressurskrevende øvelse. I Danmark har de hatt en slik gjennomgang. Konkurrence- og Forbrugerstyrelsen har hvert år fra
-1999–2010 presentert anbefalinger for å styrke
-konkurransen i Danmark i publikasjonen Konkur11
-
-I oligopoler, markeder med få aktører og vesentlige etableringshindringer, kan konkurransen være sterk.
-
-[Side 194]
-
-194
-
-NOU 2015: 1
-
-Kapittel 10
-
-Produktivitet – grunnlag for vekst og velferd
-
-renceredegørelse. Hvert år er ulike sektorer og
-reguleringer plukket ut for vurdering. Kriteriene
-for å velge ut sektorer har vært basert på potensielle konkurransebegrensende reguleringer, selvregulering (for eksempel bransjeforeninger med
-ulike bransjestandarder) eller dårlig skår på indikatorer som måler konkurranseintensiteten.
-I Sverige ga den svenske regjeringen i 2008
-Konkurrensverket i oppdrag å vurdere konkurransesituasjonen i Sverige bredt, og komme med
-forslag til tiltak for å styrke konkurransen. Konkurrensverket valgte å oppfordre næringslivet og
-offentlige aktører til å komme med innspill. Over
-600 etater og organisasjoner ble kontaktet. Også
-publikum kunne sende inn forslag, og forskere og
-konsulenter ble bedt om å utarbeide rapporter på
-spesifikke problemstillinger.
-Norge har ikke hatt noen tilsvarende systematisk gjennomgang, og kommisjonen har ikke hatt
-anledning til å gjennomføre en slik omfattende
-analyse. Gjennomgangen i avsnitt 10.3 viser imidlertid flere eksempler på reguleringer som kan
-være konkurransebegrensende. I avsnitt 10.1.2 er
-det pekt på markeder der unntak fra konkurranseloven svekker konkurransen. Flere kapitler i
-denne rapporten viser videre at konkurransen i
-ulike markeder i Norge ikke er så sterk som en
-kunne ønske. Kapittel 11 viser bl.a. at reguleringene i byggebransjen hever terskelen for nyeta-
-
-bleringer, noe som svekker konkurransen og dermed insentivene til effektivisering og innovasjon.
-Næringsstøtte, som drøftes i kapittel 13, påvirker
-konkurransen mellom bedrifter og næringer. Her
-drøftes også hvordan importvernet og andre reguleringer påvirker konkurransen i landbruket,
-næringsmiddelindustrien og dagligvarehandelen.
-I kapittel 14 om offentlig eierskap drøftes bl.a.
-hvordan industrikonsesjonslovens bestemmelser
-om offentlig eierskap i kraftsektoren (konsolideringsmodellen) virker innelåsende på eierskapet
-sektoren. Kapittel 15 drøfter konkurranse som virkemiddel i offentlig sektor.
-Konkurransetilsynet har gjennom sitt arbeid
-opparbeidet seg betydelig kunnskap om markeder som av ulike grunner har konkurranseutfordringer. Noen av disse utfordringene har blitt pekt
-på i markedsstudier, høringsuttalelser, aviskronikker og i publikasjoner, for eksempel Konkurransen i Norge fra 2009. Tabell 10.2 viser eksempler
-på noen markeder der det ser ut til å være konkurranseutfordringer. Tabellen er basert på en oppsummering av tilsynets løpende arbeid.
-Et supplement finnes også i Konkurransetilsynets omdømmeundersøkelse. Her blir profesjonelle målgrupper (advokater, næringslivsledere,
-journalister mv.) spurt om deres oppfatning av
-konkurransesituasjonen i ulike sektorer. Figur
-
-Opplevd konkurranse i ulike markeder
-Tele
-Forskning
-Bank
-Media
-Dagligvarer
-Luftfart
-Markedet for elektrisk kraft
-Bokbransjen
-Fergetrafikk
-Helse
-Landbruk
-0
-
-20
-
-40
-
-60
-
-80
-
-100
-
-Figur 10.5 Profesjonelle målgruppers1 opplevelse av i hvilken grad det er reell konkurranse i ulike markeder. 2008
-1
-
-Advokater, næringslivsledere, journalister, representanter for akademia, sentralforvaltningen, tilsyn, næringspolitiske organisasjoner og politiske miljø.
-Kilde: Synovate Research reinvented (2008).
-
-[Side 195]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-195
-
-Kapittel 10
-
-Tabell 10.2 Næringer med konkurranseutfordringer basert på en oppsummering av tilsynets løpende
-arbeid
-Næringer med svak
-konkurransekultur
-
-Sektor/næring
-
-Problem
-
-Bygg- og anleggssektoren med tilknyttede næringer (elektro,
-vvs, asfalt mv.)
-
-Markeder som erfaringsmessig er eksponert for eksplisitt
-eller implisitt samarbeid
-
-Drosjemarkedet (anbud) Markeder som erfaringsmessig er eksponert for eksplisitt
-eller implisitt samarbeid
-Naturlige monopol,
-infrastruktur
-
-Telekom
-
-Konsentrert marked, rammeverk for frekvenstildeling
-
-Bredbånd
-
-Lokale og regionale monopol
-
-Persontransport på jern- I all hovedsak kke konkurranse i persontransportmarkedet
-bane
-Busstransport
-
-Rammeverk for tildeling av lokale og regionale driftsrettigheter
-
-Fergetransport
-
-Rammeverk for tildeling av lokale og regionale driftsrettigheter
-
-Flytransport
-
-Tilrettelegging for konkurranse på kortbanenettet
-
-Havner
-
-Tilgang til essensielle fasiliteter
-
-Offentlige regulering Landbruk
-og selvregulering
-
-Unntak fra konkurranseloven
-
-Bokbransjen
-
-Unntak fra konkurranseloven
-
-Førstehåndsomsetning
-av fisk
-
-Unntak fra konkurranseloven
-
-Media (NRK)
-
-Aktør med offentlig enerett som opptrer (eller ønsker å opptre) i konkurransemarkeder
-
-Kraft – produksjon og
-nett
-
-Aktør med offentlig enerett som opptrer (eller ønsker å opptre) i konkurransemarkeder
-
-Avfall – kommunale forbrenningsanlegg
-
-Aktør med offentlig enerett som opptrer (eller ønsker å opptre) i konkurransemarkeder
-
-Helse – avtalespesialister Aktør med offentlig enerett som opptrer (eller ønsker å opptre) i konkurransemarkeder
-Pensjonsmarkedet
-
-Kapitalkrav, regler for overgang fra ytelse- til innskuddsbasert pensjon
-
-Bankmarkedet
-
-Kapitalkrav
-
-Miljøsektoren
-
-Ulike reguleringer, grønne sertifikater, regulering av
-kasserte elektroniske og elektriske produkter
-
-Bygg og anlegg
-
-Standardene TEK 07 og TEK 10, regulering av tomteutvikling og bygging
-
-Kraftsektoren
-
-Konsolideringsmodellen (hjemfallsinstituttet)
-
-Næringsmiddel
-
-Regulering av landbruk og importvern
-
-Dagligvare
-
-Regulering av landbruk og importvern og utfordring med tilgang til tomter
-
-Drosje
-
-Behovsprøvd løyvetildeling, manglende og dårlig prisinformasjon
-
-Landbrukssamvirkebedriftene
-
-Markedsaktør og markedsregulator
-
-Fri yrker og andre selvregulerte bransjer
-
-Markedsføring, klausuler, uforholdsmessige profesjonsstandarder, krav til fagutdanning mv.
-
-Kilde: Konkurransetilsynet.
-
-[Side 196]
-
-196
-
-Kapittel 10
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-10.5 viser svarene fra siste undersøkelse for året
-2008.
-
-10.5 Kommisjonens vurderinger
-Konkurranse er en viktig drivkraft for produktivitet. Den norske konkurranseloven fungerer i all
-hovedsak godt, men kommisjonen vil peke på at
-unntakene fra loven innebærer at andre hensyn
-settes foran samfunnsøkonomisk effektivitet og
-hensynet til forbrukerne. Dette kan ha uheldige
-konsekvenser for produktivitet og velferd. Unntaket fra konkurranseloven for landbruk og fiske er
-omfattende og tillater horisontale produksjonsavtaler som skjermer for nasjonal konkurranse.
-Unntaket for bokmarkedet innebærer ingen
-direkte insentiver som sørger for at målene i litteraturpolitikken oppnås. Kommisjonen mener at
-mer målrettede virkemidler som ikke har de
-samme konkurranseskadelige virkningene, bør
-benyttes for å oppnå kulturpolitiske mål. Videre
-støtter kommisjonen etablering av et uavhengig
-klageorgan og mener at terskelverdiene for meldeplikt ved fusjonssaker bør vurderes etter noe
-tid.
-Kommisjonen mener at virkemidlene i konkurranseloven ikke er tilstrekkelige for å sikre konkurranse på like vilkår mellom offentlige og private tjenestetilbydere. Konkurransemyndighetene i våre naboland har de senere årene fått nye
-
-redskap som tar sikte på å løse konkurranseutfordringer som oppstår når det offentlige utfører oppgaver i et konkurransemarked. Slike redskap vil
-kunne sørge for at konkurransevridninger knyttet
-til skattefritak for offentlige virksomheter, risiko
-for kryssubsidiering pga. manglende organisatorisk og regnskapsmessig skille og manglende fortjenestekrav til offentlige virksomheter vil kunne
-begrenses. Kommisjonen mener det er viktig at
-Norge får et sterkere håndhevingsregime for å
-sikre likere konkurransevilkår mellom offentlige
-og privat aktører.
-Gjennomgangen i avsnitt 10.3.3 viser flere
-eksempler på reguleringer som kan være konkurransebegrensende og som kan gi lavere produktivitet og høyere kostnader. Kommisjonen mener
-det er behov for en mer systematisk gjennomgang
-av reguleringer som kan virke konkurransebegrensende. Når det innføres nye reguleringer, bør
-eventuelle konkurranse- og produktivitetshemmende effekter vurderes særskilt. Avsnitt 10.4.2
-viser at en systematisk gjennomgang av bransjer
-som av ulike grunner har konkurransebegrensninger, vil være en tid- og ressurskrevende øvelse.
-Basert på arbeid som er tilgjengelig så langt, har
-kommisjonen likevel pekt på flere næringer der
-det ser ut til å være konkurransemessige utfordringer. Kommisjonen mener generelt det er
-behov for en mer systematisk gjennomgang konkurransebegrensninger som oppstår i ulike markeder.
+Sett fra mange bedrifters side kan produktiviteten bedres dersom arbeidskraften kan brukes fleksibelt over tid. Det gjelder særlig i bedrifter der det er behov for mye arbeidskraft i perioder med stor etterspørsel, og mindre arbeidskraft i perioder med lavere etterspørsel. Eksempler på dette finnes i virksomheter som står overfor sesongvariasjoner, som reiselivsnæringen, eller virksomheter som konkurrerer om store kontrakter som kan gi arbeidstopper i perioder, for eksempel verftsindustrien. Både overtidsreglene og reglene for gjennomsnittsberegning av arbeidstid gir en viss fleksibilitet til å møte slike variasjoner, og kan dermed bidra til høyere produktivitet enn ved midlertidige ansettelser eller innleie av arbeidskraft. Det er ikke ønskelig ut i fra et produktivitetsperspektiv å ha en grunnbemanning som er tilpasset høy etterspørsel eller høysesong. Dette kan både innebære høy bruk av permitteringer og/eller at arbeidsstokken er unødig stor i perioder med lav etterspørsel. Blant arbeidstakerne vil det trolig være noen som ønsker fleksibilitet til å jobbe mer intensivt i enkelte perioder for å kunne ta fri senere, mens andre har behov for regelmessig arbeidstid. Overtid anses som en ulempe som kompenseres økonomisk. Et minstenivå på denne kompensasjonen er fastsatt i arbeidsmiljøloven.

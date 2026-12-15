@@ -1,1874 +1,206 @@
-# NOU 2016: 3, del 4 av 20 (side 44–56)
+# NOU 2016: 3, del 4 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 44]
-
-44
-
-Kapittel 2
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-duktivitet, kompetanse og offentlige finanser.
-Torfinn Harding har bidratt til kommisjonens
-arbeid. Følgende notater fra innlederne er mottatt
-av kommisjonen:
-– Tom Colbjørnsen: Ledelse og styring i offentlig
-sektor
-– Mats Benner: Gjennombruddsforskningens
-vilkår i Norge
-– Ola Kvaløy: Insentiver i offentlig sektor
-– Knut Haanæs: Kobling mellom forskning
-og næringsliv
-– Difi: Offentlige anskaffelser og effektivitet
-i offentlig sektor
-– Teknologirådet: Denne gangen er det
-personlig: Digitalt skifte i offentlig sektor.
-Kommisjonen har også i andre fase lagt vekt på en
-åpen arbeidsform. Høringsuttalelser til første rap­
-port er lagt ut på nettsidene. Det har vært mulig å
-komme med innspill på produktivitetskommisjo­
-nen.no, og foredragene som er holdt for kommi­
-sjonen og tilknyttede notater er blitt lagt ut der.
-Kommisjonen har holdt tre seminarer som har
-vært åpne for pressen og overført på nett-tv. Orga­
-nisasjonene i arbeids- og næringslivet og rele­
-vante institusjoner har vært invitert. Følgende
-seminarer er gjennomført:
-– 9. november 2015: «Offentlig sektor i endring».
-Generelle innledninger av kommunal- og
-moderniseringsminister Jan Tore Sanner og
-leder av Produktivitetskommisjonen Jørn
-Rattsø. Muligheter og utfordringer sett fra en
-leders perspektiv ble drøftet av Marianne
-Andreassen, Eva Hildrum og Christine Meyer.
-– 26. november 2015: «Arbeidsintegrering – nøk­
-kelen til god samfunnsøkonomi». Statssekre­
-tær Kristian Dahlberg Hauge i Arbeids- og sosi­
-aldepartementet innledet om myndighetenes
-rolle i arbeidsintegreringen. Knut Røed og
-Anne Britt Djuve presenterte kunnskaps­
-grunnlaget. Kjell Salvanes belyste hvorfor
-kompetanse blir viktig. Sjefsøkonom i LO Stein
-Reegård og direktør i NHO Svein Oppegaard
-presenterte utfordringer for arbeidsmarkedet.
-– 4. februar 2016: «Evaluering som verktøy for
-politikkutforming». Finansminister Siv Jensen
-innledet generelt om behovet for prioriteringer
-og gode verktøy. Jørn Rattsø og Øystein Bør­
-mer drøftet bruken av evalueringer. John
-Raaum presenterte et eksempel på bruk av
-effektevaluering. Innledningene ble etterfulgt
-av panelsamtale mellom innlederne.
-
-Kommisjonens leder, medlemmer og sekretariat
-har gjennom 2015 holdt en rekke presentasjoner
-for organisasjoner og i andre sammenhenger.
-Kommisjonen har bygget videre på arbeidet fra
-første fase, i tillegg til å bruke internasjonale sam­
-menligninger og nyere forskning, bl.a. fra OECD.
-
-2.3
-
-Økonomiske og administrative
-konsekvenser
-
-I henhold til regjeringens utredningsinstruks skal
-det redegjøres for økonomiske, administrative og
-andre vesentlige konsekvenser av forslag som
-fremmes. Kommisjonen peker på utfordringer,
-reformer og tiltak. På flere områder innebærer tilta­
-kene endringer i organisering, rammeverk og regu­
-leringer for å øke produktivitetsveksten og bedre
-ressursbruken. Kommisjonen har som utgangs­
-punkt at de tiltak som gjennomføres skal være sam­
-funnsøkonomisk lønnsomme.
-Kommisjonen har i denne rapporten lagt vekt
-på å beskrive sentrale framtidsutsikter innenfor
-forskning og innovasjon, arbeidsmarkedet og
-offentlig sektor, samt anbefale tiltak for å bedre
-utnyttelsen av samfunnets ressurser og øke pro­
-duktiviteten innenfor disse områdene.
-En grundig vurdering av økonomiske og admi­
-nistrative konsekvenser på de ulike områdene
-skal være en del av forberedelsene som gjøres i en
-oppfølging av kommisjonens anbefalinger, i tråd
-med regjeringens utredningsinstruks. I forarbei­
-det bør videre kostnader, gevinster og byrdeforde­
-ling være nøye vurdert. Alternative løsninger og
-antatte konsekvenser på kort og lang sikt må
-være godt belyst i beslutningsgrunnlaget. I noen
-tilfeller bør det også vurderes å forsøke ut alterna­
-tive løsninger. En kan eksempelvis bruke forsøks­
-ordninger for begrensede grupper for å forbedre
-beslutningsgrunnlaget for reformer og tiltak.
-Slike forsøk må utformes for å gi mulighet til
-læring. På den måten kan man unngå å gjøre feil­
-grep som kan gjøre offentlig forvaltning mindre
-effektiv over lang tid. Et godt beslutningsgrunn­
-lag legger til rette for effektiv og målrettet gjen­
-nomføring etter at vedtaket er fattet. Uten gode
-utredninger øker risikoen for at det fattes beslut­
-ninger som ikke kan gjennomføres, gir uønskede
-virkninger eller innebærer sløsing med samfun­
-nets ressurser.
-
-[Side 45]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-45
-
-Kapittel 3
-
-Kapittel 3
-
-Omstillings- og vekstutfordringer i norsk økonomi
-3.1
-
-Ved et vendepunkt
-
-Norge har hatt eventyrlig inntektsvekst med oljen,
-og det er skapt oljebasert industri som kan vokse
-videre på internasjonale markeder. Oljen vil fort­
-satt være viktig del av norsk økonomi, men ny inn­
-tektsvekst må primært skapes i nye næringer. I så
-måte er vi ved et vendepunkt. Vi må ha et skifte
-fra ressursøkonomi til kunnskapsøkonomi. Dette
-er krevende, særlig når kunnskapsproduksjonen
-halter.
-I likhet med øvrige OECD-land har produktivi­
-tetsveksten i Norge avtatt de siste ti årene. Samti­
-dig har norsk økonomi opplevd 10–15 svært gun­
-stige år med store bytteforholdsgevinster overfor
-utlandet, høy aktivitet i petroleumssektoren, høy
-arbeidsinnvandring og stadig økende offentlige
-inntekter. Arbeidsledigheten har vært lav og real­
-lønnsveksten høy. Mange forhold tilsier svakere
-tider fremover, i første rekke synliggjort av det
-kraftige fallet i oljeprisen siden sommeren 2014.
-Den økonomiske veksten har sakket av og arbeids­
-ledigheten er økende, først og fremst i fylker på
-Sør- og Vestlandet med sterk tilknytning til oljenæ­
-ringen. Det er lite trolig at oljesektoren igjen vil bli
-den kraftige vekstmotoren den har vært.
-Aldringen av befolkningen vil trekke veksten i
-arbeidstilbudet ned framover. Den sterke flyktnin­
-gestrømmen vil kunne avhjelpe noe av dette og
-trekke arbeidstilbudet opp, hvis vi lykkes med å få
-de som kommer godt integrert i arbeidsmarkedet.
-På lengre sikt er det grunn til å vente at den første
-effekten er sterkest, og dette vil trekke veksten i
-økonomien ned. Dessuten vil trolig mange av de
-som kommer til Norge ha lave kvalifikasjoner og
-dårlig norskkunnskaper, noe som vil kunne
-trekke produktiviteten ned.
-Rammeverket for den økonomiske politikken
-har bidratt til å dempe utslagene av oljeprisned­
-gangen. Først og fremst har en svakere krone
-vært viktig for å legge til rette for de nødvendige
-omstillingene.
-Finanspolitikken har vært innrettet med tanke
-på å holde den samlede økonomiske aktiviteten
-
-oppe når etterspørselen fra oljevirksomheten fal­
-ler. Samtidig kan en for ekspansiv finanspolitikk
-bremse tilpasningen til et mer konkurransedyktig
-lønns- og kostnadsnivå, svekke mobiliteten i
-arbeidsmarkedet og flytte arbeidskraft fra olje- og
-gassnæringen til skjermet sektor, i stedet for til
-annen konkurranseutsatt virksomhet. En slik
-utvikling er ikke et godt svar på de strukturelle
-utfordringene norsk økonomi står overfor.
-En politikk som bidrar til en balansert utvik­
-ling over tid, kan bidra til høyere økonomisk
-vekst. For Norge er det spesielt viktig at bruken
-av oljeinntekter legger til rette for en jevn utvik­
-ling i det offentlige tjenestetilbudet.
-Med en tredel av sysselsettingen og med et
-utgiftsnivå betydelig over gjennomsnittet for EU,
-har Norge en stor offentlig sektor. Det i seg selv
-gjør det særlig viktig for Norge å etterstrebe høy
-produktivitet i offentlig tjenesteyting. Fremover
-vil i tillegg aldringen av befolkningen bidra til økt
-etterspørsel etter offentlige tjenester. En effektiv
-offentlig sektor er en nødvendig forutsetning for
-at dagens velferdsordninger kan videreføres.
-Kommisjonen har i denne og i den forrige rappor­
-ten pekt på en rekke områder der det bør være
-mulig å øke effektiviteten i offentlig sektor uten at
-dette vil gå ut over kvaliteten i tjenestene. Også
-når det gjelder reformer av overføringsordnin­
-gene bør det være mye å hente.
-Velstandsutviklingen bestemmes over tid av
-produktivitetsveksten, som igjen er avhengig av
-en omstillingsdyktig økonomi. Omfattende struk­
-turreformer på 1990-tallet bidro trolig til den
-sterke produktivitetsveksten frem til midten av
-2000-tallet. Perioden med handlingsregelen har
-vært preget av stadig økende budsjetter, og med
-unntak av pensjonsreformen har det stort sett
-vært fravær av omfattende strukturreformer.
-En kunnskapsbasert økonomi er avgjørende
-for fremtidig vekst og velstand. Internasjonale
-erfaringer viser at land med store naturressurser
-gjerne investerer mindre i utdanning. Norge skil­
-ler seg på én måte fra denne tendensen ved at
-mange tar høyere utdanning. Samtidig er det for­
-
-[Side 46]
-
-46
-
-NOU 2016: 3
-
-Kapittel 3
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-holdsvis mange ikke fullfører utdanningen, i til­
-legg til at det er tegn til at kvaliteten på utdannin­
-gen ikke er så god som den burde.
-
-3.2
-
-Den økonomiske utviklingen
-
-Sterk vekst i Kina og andre framvoksende økono­
-mier bidro lenge til høye priser på olje og andre
-råvarer på 2000-tallet. Økt etterspørsel etter varer
-og tjenester fra petroleumssektoren og økt bruk
-av olje- og fondsinntekter over statsbudsjettet, i
-tråd med handlingsregelen for finanspolitikken,
-trakk veksten i norsk fastlandsøkonomi opp.
-Norsk sokkel er en moden oljeregion, og det har
-lenge vært ventet at aktiviteten vil avta framover,
-se figur 3.1. Selv om utvinning av olje og gass fort­
-satt vil gi store inntekter for Norge i mange år, vil
-næringens bidrag til veksten i resten av økono­
-mien trolig avta. Den kraftige nedgangen i oljepri­
-sen siden sommeren 2014 gjør at omslaget på kort
-sikt blir større. Jo raskere nedgangen kommer,
-desto mer krevende blir omstillingene for norsk
-økonomi de nærmeste årene.
-Den underliggende trendveksten i verdiska­
-pingen kan ikke observeres direkte, men kan
-anslås med utgangspunkt i statistikk og analyser.
-Trendveksten avhenger av utviklingen i produkti­
-vitet, kapitaltilgang og demografiske forhold, herunder arbeidsinnvandring. Finansdepartemen­
-tets beregninger i Nasjonalbudsjettet 2016 tyder
-
-på at den underliggende veksten i fastlandsøkono­
-mien var om lag 3 pst. ved årtusenskiftet, mens
-den de siste årene har avtatt, se figur 3.2. Som i
-Produktivitetskommisjonens forrige rapport,
-peker Finansdepartementet (2015) på at avdem­
-pingen trolig må ses i sammenheng med en
-underliggende nedgang i etterspørselen fra petro­
-leumsnæringen, lavere produktivitetsvekst og en
-aldrende befolkning.
-Oljeprisen har falt fra om lag 110 dollar fatet i
-fjor sommer til om lag 30 dollar fatet nå. Staten
-bærer en stor del av tapet i form av lavere inntek­
-ter fra petroleumsvirksomheten. Det gjør at min­
-dre spares til framtidige generasjoner. Selv om
-pensjonsfondet skjermer statsbudsjettet fra kort­
-siktige svingninger i oljeprisen, reduseres hand­
-lingsrommet i finanspolitikken over tid dersom
-oljeprisen forblir på et lavt nivå lenge.
-Fallet i oljeprisen reduserer også inntektene i
-oljenæringen og forsterker selskapenes behov for
-å få ned sine kostnader. Det gjør at oljeselskapene
-nå kutter sin etterspørsel etter varer og tjenester,
-noe som trekker veksten i norsk økonomi ned.
-Hvis oljeprisen forblir lav, kan flere investerings­
-prosjekter bli endret, utsatt eller skrinlagt. I
-Nasjonalbudsjettet 2016 ventes det ytterligere
-nedgang i petroleumsinvesteringene de to neste
-årene, men fallet blir trolig mindre enn i 2015.
-Lavere aktivitet i oljerettet næringsliv gir
-utslag i arbeidsmarkedet. Selv om sysselsettingen
-har fortsatt å øke, har arbeidsmarkedet blir grad-
-
-Etterspørsel fra petroleumssektoren
-
-Vekst i BNP for Fastlands-Norge
-
-16
-
-16
-
-14
-
-14
-
-12
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-1970
-
-0
-1980
-
-1990
-
-2000
-
-2010
-
-2020
-
-2030
-
-8
-
-8
-
-Årlig vekst
-
-Trend
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-
--2
-
--2
-1991
-
-1995
-
-1999
-
-2003
-
-2007
-
-2011
-
-2015
-
-Figur 3.1 Etterspørsel fra petroleumssektoren.
-Prosent av BNP Fastlands-Norge
-
-Figur 3.2 Vekst i BNP for Fastlands-Norge og
-beregnet trend. Prosent
-
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
-
-Kilder: Statistisk sentralbyrå og Finansdepartementet.
-
-[Side 47]
-
-47
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-vis mindre stramt. Så langt har arbeidsledigheten
-først og fremst steget i fylker på Sør- og Vestlandet
-med sterk tilknytning til oljenæringen. Ledighe­
-ten har falt eller vært uendret i flertallet av de
-øvrige fylkene. Arbeidsledigheten målt ved AKU
-har tatt seg markert opp det siste året og utgjorde
-sesongjustert 4,6 pst. av arbeidsstyrken i 3. kvar­
-tal, se figur 3.3. Gjennomsnittet for 2014 var 3,5
-pst. Den registrerte ledigheten har økt mer moderat det siste året. Registrert ledighet utgjorde 3,1
-pst. av arbeidsstyrken i desember (sesongjustert),
-opp fra 2,8 pst. som gjennomsnitt for 2014.
-På den annen side vil nedgangen i oljeprisen
-isolert sett trekke opp veksten i verdensøkono­
-mien. Lave renter og andre pengepolitiske tiltak,
-særlig i de tradisjonelle industrilandene, støtter
-også opp under den økonomiske aktiviteten. Vek­
-sten hos Norges handelspartnere har tatt seg for­
-siktig opp fra et lavt nivå i 2012 og 2013. Utviklin­
-gen er fortsatt ustabil og ujevnt fordelt mellom
-landene. Internasjonal økonomi ventes å ta seg
-videre opp neste år, drevet av bedring i de tradisjo­
-nelle industrilandene. Oppgangen er moderat i
-Europa, mens utsiktene er forholdsvis gode i ame­
-rikansk økonomi. Selv om veksten i Kina og flere
-andre fremvoksende økonomier ser ut til å gå noe
-ned, vil disse landene fortsatt gi betydelige bidrag
-til den samlede veksten i verdensøkonomien.
-Kronen har svekket seg markert de siste to-tre
-årene. Det styrker konkurranseevnen for eksport­
-bedrifter, leverandører til oljevirksomheten og
-
-andre bedrifter som møter konkurranse fra utlan­
-det i det norske hjemmemarkedet. Kronesvekkel­
-sen er en sentral støtdemper for økonomien og
-bidrar, sammen med sterkere internasjonal vekst,
-til økt eksport fra fastlandsøkonomien. Det er sam­
-tidig stor usikkerhet forbundet med valutakurser,
-og utviklingen i kronekursen kan raskt snu. Det
-ventes at oppgang i fastlandsindustriens investe­
-ringer vil trekke aktiviteten i norsk økonomi opp
-fremover. Sammen med lavere rente og en ekspan­
-siv finanspolitikk bidrar det til å dempe utslagene i
-aktivitet og sysselsetting av lavere oljepris. Det let­
-ter omstillingskostnadene for norsk økonomi.
-Også lavere lønnsvekst bidrar til å bedre kon­
-kurranseevnen for norske bedrifter, se figur 3.4.
-Lønnsoppgjøret i år legger til rette for en klart
-lavere årslønnsvekst enn i de foregående årene.
-Den krevende situasjonen for virksomheter som
-leverer til oljevirksomheten, ventes å føre til
-moderat lønnsvekst også i 2016. Kostnadsnivået
-vil fortsatt være klart høyere enn hos våre han­
-delspartnere.
-Til tross for at den økonomiske veksten har
-avtatt, er veksten i boligprisene fortsatt høy for lan­
-det sett under ett. Økt urbanisering og forskjeller i
-aktivitet og inntektsutvikling har bidratt til regio­
-nale forskjeller i boligprisutviklingen. Økt aktivitet
-i petroleumsnæringen har for eksempel bidratt til
-at Rogaland er fylket der prisene på brukte boliger
-har steget mest i perioden siden 2003. Tilsvarende
-ser vi nå at avtakende aktivitet i petroleumsnærin­
+Nederland brukte store deler av 1980- og 1990-tallet på å få orden i økonomien. McMahon (2000) beskriver hvordan forsøk på moderasjon i lønns- og utgiftsveksten på 1980-tallet feilet utover i tiåret. Først på midten av 1990-tallet, etter aggressive reformer som reduserte skattene og modererte lønnsveksten, ble grunnlaget igjen lagt for bærekraftig økonomisk vekst. De mange kriseårene er den hardeste perioden i nederlandsk økonomisk historie i fredstid. Arbeidsledigheten, som så langt i etterkrigstiden ikke hadde vært et problem, økte raskt opp til 17 pst. i 1984. Mellom 1981 og 1983 mistet nær 300 000 personer jobben. I 1984 økte arbeidsledigheten med 10 000 personer hver måned til antallet nådde 800 000 personer. Den økonomiske veksten stoppet nesten helt opp gjennom store deler av 1980-tallet. Nederland hadde før dette vært en av de sterkeste økonomiene i OECD i etterkrigstiden. Erfaringene fra Nederland viser hvordan selv en sterk økonomi, uavhengig av tidligere suksess, ved en uforsvarlig politikk kan havne i alvorlige problemer som det tar lang tid å komme ut av.
 
-Arbeidsledighet
+Når en skal vurdere hvordan oljeinntektene kan brukes slik at de fremmer vekstevnen i økonomien, må det også tas hensyn til ulempen ved å fase oljepengene inn for raskt eller bruke mer enn det som er opprettholdbart over tid. Erfaringene fra Nederland viser at en slik politikk kan gi betydelige omstillingskostnader, en ustabil økonomisk utvikling og fare for at mange varig vil kunne falle ut av arbeidsmarkedet. Slik ustabilitet fremmer ikke vekst. Allerede i Meld. St. 25 (1973–74) «Petroleumsvirksomhetens plass i det norske samfunn» påpekte Finansdepartementet at stor oljevirksomhet og bruk av mye oljeinntekter ville legge press på andre konkurranseutsatte næringer slik at virksomheten og sysselsettingen kunne gå ned. Thøgersen-utvalget peker på at en jevn og langsiktig opprettholdbar innfasing av oljeinntektene reduserer faren for hollandsk syke og feilsteg som svekker arbeidsinnsatsen eller produktiviteten. Et viktig mål med Statens pensjonsfond utland og handlingsregelen for bruk av oljeinntekter er nettopp å legge til rette for en slik utvikling.
 
-Timelønnskostnader
+Strukturreformer tidlig på 1990-tallet bidro trolig til den markerte veksten i produktiviteten vi så i dette tiåret (se for eksempel kapittel 19 i kommisjonens første rapport). Bruk av informasjons- og kommunikasjonsteknologi og etablering av nye selskapsstrukturer med større konsern eller kjeder startet i 1980-årene og fikk et bredt gjennomslag i 1990-årene. Mer hensiktsmessige reguleringer, med økt vekt på konkurranse og markedsmekanismer i bl.a. finansmarkedene, kraftmarkedet, markedet for flytransport, markedene for elektronisk kommunikasjon, betalingsformidling og i dagligvarehandelen bidro til disse omstillingene. Viktige milepæler er også skattereformen i 1992 og EØS-avtalen i 1994, som bidro til like konkurransevilkår og til å begrense statsstøtte til bedrifter og næringer. Det kan indikere at strukturreformer er særlig viktige for produktivitetsveksten, noe som for øvrig er godt i samsvar med OECDs funn i Going for Growth-studien. Også andre forhold kan ha trukket opp veksten i produktiviteten på 1990-tallet, som utvikling av ny teknologi i oljeleverandørnæringen.
 
-5
+Thøgersen-utvalget peker på at Norge har lykkes forholdsvis godt med å ta vare på ressursene i fastlandsøkonomien i årene etter 2001, samtidig som de løpende inntektene fra olje og gass har vært på sitt høyeste. Yrkesdeltakelsen er høy, arbeidsledigheten lav og arbeidslinjen er holdt fast som prinsipp for velferdsordningene. Det er gjennomført en pensjonsreform som gjør de offentlige finansene mer robuste mot økning i levealderen. Pensjonsfondet og handlingsregelen har hjulpet med å legge til rette for en stabil økonomisk utvikling og vekst i fastlandsøkonomien. Norge har ifølge utvalget i mindre grad lykkes med å innrette bruken av offentlige midler slik at den støtter opp under vekstevnen i fastlandsøkonomien. De tre områdene som finanskomiteen løftet fram i sin innstilling er i så måte viktige, men samtidig kan ressursbruken på disse områdene bli mer effektiv, gitt målet om å legge til rette for en mer velfungerende økonomi.
 
-5
+Både Produktivitetskommisjonens første rapport og Thøgersen-utvalget er tydelige på at offentlige investeringer i Norge ofte ikke går til de samfunnsøkonomisk mest lønnsomme prosjektene. I stedet velger regjering og storting ofte å se bort fra kostnads-nytte beregninger og legge større vekt på andre hensyn. Gitt valget av investeringsprosjekt, eller annet tiltak, er det også vanskelig å vite om de realiseres på en kostnadseffektiv måte, se Harding (2015). Generelt vites det lite om produktiviteten i offentlig sektor. Det er et fundamentalt problem. Uten priser og markeder er det krevende å måle produktiviteten (se kapittel 14 i kommisjonens første rapport).
 
-4
+Figur 3.9 viser den totale reformresponsen for perioden 2007–2014 for en rekke OECD-land. Den totale reformresponsen er et kvalitativt mål på hvor mange og i hvilken grad reformanbefalingene fra OECD er fulgt opp i de forskjellige landene. Norge kommer ut med svak respons på anbefalingene om reformer, og kun Luxemburg og Island er bak oss av landene som er med i OECD-rapporten. Samtidig kan OECDs forslag til reformer i de enkelte landene preges av situasjonen som landene befinner seg i. Det har vært et etterslep på reformsiden i flere av landene som nylig har opplevd statsfinansiell krise, og dermed kan det også være flere svært nødvendige reformer som er foreslått av OECD. Gjennomførte reformer som ikke har vært foreslått av OECD kommer heller ikke frem i den beregnede reformresponsen. Mange av landene som har hatt svak respons på OECDs reformanbefalinger, er fortsatt blant de rikeste målt ved BNP per innbygger.
 
-4
+**\[:figur:figX-X.jpg\]**
 
-3
+1.  Oppfølging av OECDs reformanbefalinger (reformrespons). 2007–2014
 
-3
+OECD Going for Growth (2015).
 
-2
+Reformaktiviteten i Norge har vært lav de 10–15 siste årene, se figur 3.9 og OECD (2015g). Mens mange land har vært nødt til å ta grep grunnet svak økonomisk utvikling og statsfinansielle problemer etter finanskrisen, har Norge i stor grad vært skjermet for denne utviklingen. Den lavere reformaktiviteten kan dermed ha sammenheng med den svært gunstige situasjonen i norsk økonomi. Strukturreformer kan ofte være upopulære og vil ofte først gi gevinster på lengre sikt. De kan være vanskelig å gjennomføre når det ikke er en omforent oppfatning om at de er nødvendige (se kapittel 19 i utvalgets første rapport). På den måten kan det være enklere å få oppslutning om reformer når det er krise i økonomien, selv om det hadde gitt lavere kostnader for samfunnet å bruke de gode tidene til å styrke den underliggende vekstevnen. I de siste par årene har viktigheten av vekstfremmende strukturreformer kommet høyere på den politiske agendaen i Norge. OECD (2016) peker i denne sammenheng på initiativ som skattereformen, kommunereformen, liberalisering av arbeidsmiljøloven og diverse tiltak rettet mot en mer effektiv offentlig sektor.
 
-2
+1.  **Ressursrikdom, næringsutvikling og vekst**
 
-150
+I forskningslitteraturen legges det særlig vekt på hvordan insentivene til utdanning og innovasjon kan påvirkes i en ressursdrevet økonomi. Hvis det er slik at en forbigående ressursrikdom reduserer investeringene i humankapital og nyskaping, vil det kunne trekke ned økonomiens langsiktige vekstpotensial.
 
-150
+Selv om utdanningsnivået i Norge generelt sett er høyt, er andelen som tar master- og doktorgrader lavere enn i mange andre OECD-land (OECD 2015i), se figur 3.10 og en bredere omtale i kapittel 6. Det er også relativt få som tar fagutdanning i Norge sammenlignet med mange andre vestlige land. Høyt frafall fra videregående skole og lav gjennomføringsgrad ved universiteter og høyskoler representerer sløsing med offentlige midler og gir svak vekst i kompetansenivået, noe som bidrar til å trekke produktivitetsveksten ned over tid.
 
-140
+**\[:figur:figX-X.jpg\]**
 
-140
+1.  Andelen av befolkningen (30–34 år) med master- eller doktorgrad. Prosent
 
-130
+OECD Educational at a Glance (2015).
 
-130
+Manglende press for å utforme en vekstfremmende politikk kan gjøre at land med rik tilgang på ressurser investerer for lite i utdanning. Gylfason (2001) finner en sterk negativ sammenheng mellom investering i utdanning og ressursrikdom, basert på en analyse som omfatter 84 land. Land med store naturressurser har lavere investeringer i utdanning enn sammenlignbare land uten samme tilgang på ressurser. En av mekanismene som trekkes fram er at naturressursindustrier ofte har mindre behov for høykompetent arbeidskraft, og at dette svekker insentivene til å ta utdanning. Det samme kan være tilfellet med oljesektoren for Norges del. Selv om det har vært behov for en del høyt utdannede ingeniører og andre faggrupper i oljebransjen, har det også vært jobbmuligheter med gode vilkår for de med korte fagutdanninger eller ingen utdannelse i bransjen. Norge nevnes av Gylfason som et av landene der det på tross av å være rikt på naturressurser investeres mye i utdanning. Den sterke veksten i antallet som tar høyere utdanning brukes som belegg for at utdanning har vært prioritert i Norge, men utdanningskvaliteten trekkes fram som et mulig problem. Artikkelen drøfter ikke gjennomføringen i utdanningsløpet eller hvorvidt den høyere utdanningen er på bachelor- eller mastergradsnivå. Det kan være at ressursrikheten heller har påvirket nivået og gjennomføringen i høyere utdanning i Norge, fremfor antallet i høyere utdanning.
 
-120
+Cascio og Narayan (2015) (se også Rickman m.fl. 2016) finner en lignende effekt som Gylfason (2001) ved å analysere utviklingen innen utvinning av skifergass (fracking) i USA. De viser at dette har medført økt etterspørsel etter lavkompetent arbeidskraft. Insentivene til utdannelse har dermed blitt svekket, og dette vises i en lavere andel som fullfører videregående skole (college). Derimot finner Emery m.fl. (2011), på grunnlag av data for Canada, at ressursboomen på 1970-tallet i hovedsak førte til at mange utsatte skolegangen, men at det ikke fikk langvarig virkning på utdanningsnivået. Ettersom Norges oljealder har vart vesentlig lenger, kan disse resultatene neppe automatisk overføres til Norge. Når oljevirksomheten med stor sannsynlighet blir mindre viktig framover, kan det bidra til at tilstrømmingen til høyere utdanning vil øke.
 
-120
+Entreprenørskap som skaper innovasjon er en av drivkreftene for produktivitetsvekst. Ett mål på entreprenørskap er oppstart av nye selskaper. Farzanegan (2014) undersøker sammenhengen mellom ressursrikdom og oppstart av selskaper, og finner at land med store naturressurser har lavere oppstart av selskaper, også når det tas hensyn til andre forhold som er viktige for oppstart. Farzanegan argumenterer videre for at rask innfasing av ressursinntekter i økonomien kan føre til sløsing ved at de brukes lite effektivt. Det kan fortrenge lønnsom aktivitet i næringslivet. Det trekkes derfor frem at effektivitet i offentlig sektor kan gjøre den negative virkningen av ressursrikdom på oppstart av selskaper mindre.
 
-110
+Oppstart av nye selskaper har ligget noe lavere i Norge sammenlignet med andre land, se kapittel 5. Når økonomien skal legges om fra en ressursøkonomi til en kunnskapsøkonomi, vil oppstart og nedleggelse av selskaper være en nødvendig del omstillingen. For vekst og produktivitetsutvikling er det ikke hvilke næringer som oppstår som er det sentrale, men at næringslivet har rammebetingelser som gjør det lønnsomt å flytte ressurser til de næringene som har størst potensiale for vekst. Myndighetene kan bidra i denne prosessen ved å redusere reguleringer og kutte støtten til lite lønnsomme næringer. Særlig vil det bli viktig å øke produktivitetsveksten i tjenesteytende næringer, siden disse vil utgjøre en stadig større del av økonomien. Å åpne opp for større konkurranse, også fra utlandet, vil kunne gi økt produktivitet og økt innovasjonstakt. Forskning og utvikling er en viktig del av denne prosessen, både for å gjøre eksisterende næringer mer konkurransedyktige og for å skape nye vekstkraftige næringer. Bedre samarbeid mellom næringsliv og universitets- og høyskolesektoren kan bidra til å få fram nye næringer og produkter, og til å sikre god tilgang på riktig kompetanse.
 
-110
+Investeringer i immateriell kapital er lavere i Norge enn i mange sammenlignbare land, se figur 3.11. Den spesielle næringsstrukturen kan forklare noe av dette, men overgangen til en kunnskapsøkonomi vil også kreve økte investeringer i denne typen kapital.
 
-100
-1
+**\[:figur:figX-X.jpg\]**
 
-AKU-ledighet
+1.  Investeringer i immateriell kapital
 
-90
-0
+OECD.
 
-2003
+Ressursrikdommen har gitt Norge store inntekter, men den har samtidig hatt betydelig påvirkning på næringsstrukturen og kan ha svekket insentivene til utdanning, entreprenørskap og innovasjon. En tilleggsrisiko ved en lite diversifisert økonomi er at en er særlig sårbar for svingninger i prisene på enkelte varer, slik en nå ser med nedgangen i oljeprisen. Om oljesektoren har gitt en varig innvirkning på underliggende faktorer for produktivitetsvekst, eller om overgangen til en kunnskapsøkonomi vil gjøre at Norge blir mer som andre rike land, er vanskelig å vurdere. Reformer og strukturtiltak som foreslås av kommisjonen i denne og i den forrige rapporten vil gjøre omstillingene fra en ressursøkonomi til en kunnskapsøkonomi lettere.
 
-2006
+1.  **Utfordringer for offentlige finanser**
 
-2009
+*Retningslinjene for finanspolitikken*
 
-2012
+Siden 2001 har skiftende regjeringer lagt handlingsregelen til grunn for finanspolitikken. Handlingsregelen er en plan for gradvis å fase petroleumsinntektene inn i norsk økonomi. Rammeverket innebærer at statens netto kontantstrøm fra petroleumsvirksomheten i sin helhet overføres til i Statens pensjonsfond utland. Over tid skal et beløp som om lag svarer til forventet realavkastning av fondsmidlene, anslått til 4 pst., overføres fra fondet til statsbudsjettet for å dekke det oljekorrigerte underskuddet. For det enkelte år skal bruken av oljeinntekter tilpasses situasjonen i norsk økonomi.
 
-2015
+*Aldringen av befolkningen*
 
-Figur 3.3 Arbeidsledighet i prosent av arbeidsstyrken. Sesongjusterte tall
-Kilder: Arbeids- og velferdsdirektoratet og Statistisk sentral­
-byrå.
+På lengre sikt vil vi stå overfor store utfordringer i offentlige finanser. Det skyldes først og fremst at befolkningen gradvis blir eldre som følge av stadig økende forventet levealder. Fra et bunnivå i andelen eldre (67 år og over) i forhold til antall personer i yrkesaktiv alder i 2009 viser befolkningsframskrivingene fra Statistisk sentralbyrå en dobling i denne andelen fram mot 2060, se figur 3.12A. En lignende utvikling ventes i de fleste andre industrilandene.
 
-100
+Velferdsordningene finansieres i all hovedsak av befolkningen i yrkesaktiv alder, mens bruken av ordningene er konsentrert blant unge og eldre, se figur 3.12B. Den endrede alderssammensetningen i befolkningen vil dermed svekke finansieringsgrunnlaget for velferdsordningene. I tillegg vil størrelsen på Statens pensjonsfond utland, og dermed også den forventede realavkastningen, etter hvert avta som andel av verdiskapingen i fastlandsøkonomien, se figur 3.13. Figuren illustrerer de langsiktige utfordringene for statsfinansene. I dag tilsvarer den forventede realavkastningen av fondet om lag utgiftene til alders- og uførepensjoner i folketrygden, men framover vil disse utgiftene i økende grad overstige inntektene fra fondet. Også offentlige utgifter til helse og omsorg vil øke etter hvert som befolkningen blir eldre.
 
-Relative timelønnskostnader,
-nasjonal valuta
+**\[:figur:figX-X.jpg\]**
 
-1
+1.  Langsiktige utfordringer
 
-Registrert ledighet
-0
-2000
+Finansdepartementet, Statistisk sentralbyrå, Eurostat, Statistiska centralbyrån og Danmarks statistikk.
 
-Kapittel 3
+**\[:figur:figX-X.jpg\]**
 
-Relative timelønnskostnader, felles
-valuta
+1.  Strukturelt, oljekorrigert underskudd, forventet fondsavkastning og alders- og uførepensjoner i folketrygden. Prosent av trend-BNP Fastlands-Norge
 
-80
-2000
+Statistisk sentralbyrå og Finansdepartementet.
 
-2003
+Historisk sett har det vært en tendens til relativt høy kostnadsvekst i offentlig (og tilsvarende privat) tjenesteproduksjon fordi muligheten for produktivitetsvekst ser ut til å være mer begrenset enn i annen produksjon («Baumol-effekten»). Økt etterspørsel etter tjenester som i dag tilbys av det offentlige kan dermed trekke i retning av lavere produktivitetsvekst i økonomien sett under ett. I tillegg er det en tendens til at etterspørselen etter utdanning, helse og andre viktige tjenesteområder øker raskere enn veksten i økonomien («Wagners lov»). Det forsterker utfordringene ved den norske velferdsmodellen, hvor det offentlige har et hovedansvar for produksjon og finansiering av sentrale velferdstjenester.
 
-2006
+Finansdepartementet legger jevnlig fram langsiktige framskrivinger av offentlige finanser. De siste beregningene ble gjort til Nasjonalbudsjettet 2015 og viste et inndekningsbehov i offentlige finanser som gradvis øker til over 5 pst. av BNP for Fastlands-Norge i 2060. I Nasjonalbudsjettet 2016 vises det til at siste års utvikling i fondets verdi og nye oljeprisanslag i liten grad endrer bildet av det langsiktige inndekningsbehovet i offentlige finanser.
 
-2009
+*Hvordan redusere inndekningsbehovet?*
 
-2012
+Da handlingsregelen ble introdusert i 2001, ble det understreket at regelen i seg selv ikke ville løse de langsiktige utfordringene som følger av en aldrende befolkning. Handlingsregelen ville gi en innfasing av oljeinntektene som bare et stykke på vei tok høyde for framtidig vekst i pensjonsutgiftene. Det ville derfor bli nødvendig med tiltak som demper veksten i offentlige utgifter i tiårene framover.
 
-90
-80
+Utviklingen i oljeprisen og fondets verdi de siste årene illustrerer at de langsiktige budsjettframskrivingene bygger på usikre anslag for utviklingen i størrelser som raskt kan endres. Noen av disse størrelsene kan vi ikke påvirke selv, slik som prisene på olje og gass på verdensmarkedet og avkastningen i de internasjonale aksje- og obligasjonsmarkedene. Beregningene i kapittel 4 illustrerer hvordan reformer som øker arbeidstilbudet, og dermed skatteinntektene, vil kunne gi et vesentlig bidrag til å styrke offentlige budsjetter. Det samme vil økt effektivitet i offentlig tjenesteproduksjon, dersom gevinstene brukes til å redusere ressursinnsatsen og ikke til å øke kvaliteten på tjenestene.
 
-2015
+En politikk som legger til rette for økt arbeidsinnsats, vil både gi økt verdiskaping og høyere skatteinntekter til stat og kommune. Over tid er det utviklingen i produktiviteten som er avgjørende for velstandsnivået i samfunnet. Beregningene i Nasjonalbudsjettet 2015 viser at dersom den årlige produktivitetsveksten i privat sektor øker med ¼ pst., vil det isolert sett løfte verdiskapingen i fastlandsøkonomien med 13½ pst. i 2060. Det er mer enn det dobbelte av hva Statens pensjonsfond utland forventes å bidra med i avkastning på dette tidspunktet.
 
-Figur 3.4 Timelønnskostnader for ansatte i
-industrien. Norge relativt til våre handelspartnere.
-Indeks 2000=100
-Kilde: Det tekniske beregningsutvalget for inntektsoppgjørene
-(TBU).
+En slik høyere produktivitet vil gi høyere skatteinntekter, men samtidig vil også lønnsnivået i økonomien stige. Det gir økte utgifter til lønn og pensjoner over offentlige budsjetter. I tillegg reduseres betydningen av overføringene fra Statens pensjonsfond utland som finansieringskilde, fordi kapitalen i fondet ikke øker i takt med verdiskapingen i økonomien. Den samlede virkningen på offentlige finanser av økt produktivitet i privat sektor, anslås dermed å være beskjeden. I denne typen beregninger blir det gjerne lagt til grunn at produktivitetsveksten i offentlig sektor er uavhengig av produktivitetsveksten i privat sektor. Det behøver ikke være tilfelle. En høy innovasjonstakt i privat sektor, for eksempel i form av nytt og bedre medisinsk utstyr, vil også kunne gi økt produktivitet i offentlig sektor. Det er imidlertid ikke opplagt at det vil gi lavere offentlige utgifter eller krav om nye eller bedre tjenester.
 
-[Side 48]
+Den forventede svekkelsen av offentlige finanser i tiårene fremover kan ikke møtes med skatteøkninger alene. Det norske skattenivået er allerede forholdsvis høyt (se figur 3.14), og flere land setter nå ned skattene, særlig på foretak (NOU 2014: 13). Økt skatt på arbeidsinntekt kan redusere arbeidstilbudet, særlig for grupper med lave inntekter, og dermed øke inndekningsbehovet. Høy skatt på kapitalavkastning kan redusere skattegrunnlaget ved å gjøre det mindre lønnsomt å investere i Norge. Den negative sammenhengen mellom skattesatser og skattegrunnlag er trolig blitt forsterket gjennom internasjonaliseringen av norsk økonomi. Det nære økonomiske samkvemmet med andre land setter grenser for hvor mye skattesatsene i Norge kan avvike fra skattesatsene i utlandet. Økte egenandeler og mer privatfinansierte helsetjenester vil kunne redusere behovet for økte skatter, se kapittel 4.
 
-48
+**\[:figur:figX-X.jpg\]**
 
-NOU 2016: 3
+1.  Skatt som andel av BNP. 2013. Prosent. Andel av BNP Fastlands-Norge
 
-Kapittel 3
+OECD (2013f).
 
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
+1.  **Langtidskonsekvenser av lav produktivitetsvekst**
 
-Råoljepris
-140
+    1.  **Innledning**
 
-140
+        1.  **Motivasjon**
 
-120
+Produktivitetsvekst har vært den klart viktigste kilden til den sterke forbedringen av norske innbyggeres materielle levestandard i etterkrigstiden. I en bredere forståelse av bakgrunnen for inntektsveksten må det tas hensyn til direkte og indirekte virkninger av utvinningen av petroleumsressursene i Nordsjøen. Som beskrevet i kapittel 3, har Norge vært en ressursøkonomi som har klart å holde høy produktivitetsvekst. Betydningen av produktivitet framkommer i alle empiriske analyser av kilder til økonomisk vekst, i Norge og i andre land, se kapittel 4 i Produktivitetskommisjonens første rapport, NOU 2015: 1.
 
-120
+I økonomisk analyse fastlegges vanligvis produktivitetsveksten som en reststørrelse etter at man har tatt hensyn til hvordan innsatsen av produksjonsfaktorer (arbeidskraft, kapital) bidrar til økt produksjon. Av den grunn framstilles ofte veksten i den totale faktorproduktiviteten (TFP) som ‘et mål på uvitenhet’. En omfattende forskningslitteratur har etter hvert gitt relativt god kvalitativ innsikt om hvilke faktorer som bidrar til produktivitetsvekst. Den empiriske kunnskapen om enkeltfaktorers betydning er derimot mangelfull. Det skyldes bl.a. at produktivitetsveksten er et resultat av en lang rekke endringer av produksjonsprosesser og produkter som enkeltvis kan være vanskelig å identifisere.
 
-100
+Selv når de er betydelige for samfunnet som helhet, kan gevinstene av slike endringer fortone seg som beskjedne og diffuse for de fleste enkeltpersoner. De er ofte uopplevde før og under omstillingen, og de deles typisk av mange, slik at den enkeltes gevinst blir beskjeden selv om summen for samfunnet er stor. Tapene ved omstilling vil derimot normalt være konkrete, umiddelbare og ofte store for den enkelte, siden de normalt bæres av relativt få. Denne asymmetrien mellom fordeler og ulemper skaper sterke insentiver til motstand mot omstillinger blant dem som taper, mens insentivene for vinnerne er svake.
 
-100
+Hensikten med dette kapitlet er å konkretisere størrelsesordenen på de gevinstene man på lang sikt går glipp av dersom man forsinker eller blokkerer tiltak, reformer og andre typer omstillinger som kan skape sterkere produktivitetsvekst. Det viser dessuten at det ville trengs en klart sterkere produktivitetsvekst framover enn den man hadde i norsk økonomi før 2005 for at de siste tiårenes vekst i gjennomsnittlig levestandard skulle kunne videreføres. Dette gjøres ved å sammenligne langsiktige modellberegnede scenarier for norsk økonomi basert på ulike forutsetninger om produktivitetsvekst i henholdsvis private næringer og offentlig tjenesteproduksjon. Modellberegningene er dokumentert i Holmøy og Strøm (2016). Framstillingen konsentrerer seg om størrelser som generelt har stor interesse og som det knytter seg politiske målsettinger til, spesielt økonomisk vekst og skattebyrde.
 
-80
+Langsiktige framskrivninger er et av de svært få virkemidlene man har til å synliggjøre og konkretisere gevinster av politiske reformer eller andre endringer som krever lang tid før de realiseres. I ettertid vil det normalt være svært vanskelig å identifisere gevinstene av enkeltreformer som har gitt slike langsiktige virkninger, fordi en rekke andre endringer også vil ha påvirket den økonomiske utviklingen. Pensjonsreformen av 2011 er et eksempel på en svært viktig reform der gevinstene ligger langt fram i tid. Ved hjelp av langsiktige, modellbaserte framskrivninger kunne disse gevinstene tallfestes. Det er grunn til å tro at dette lettet arbeidet med å få den tilslutning som krevdes for å få reformen vedtatt.
 
-80
+Beregningene i det følgende har mye til felles med langsiktige framskrivninger i de siste perspektivmeldingene fra Finansdepartementet, både tematisk og metodisk. De er normalt ikke prognoser for den mest sannsynlige utviklingen for norsk økonomi på lang sikt. Hensikten er i stedet å vise hvorfor og i hvilken grad utviklingen kan gå i uønskede og/eller urealistiske retninger som bør utløse snarlige politikkendringer. Modellberegninger setter forutsetninger om framtidig utvikling i enkeltstørrelser inn i logiske, konsistente og helhetlige sammenhenger. De kan da gi en tallfestet og begrunnet avsløring av at forutsetninger som hver for seg kan virke velbegrunnede, samlet sett fører til klart urealistiske eller uønskede resultater. Denne innsikten kan utnyttes til å begrunne hvilke forutsetninger som må endres og størrelsesordenen på slike endringer. Når det gjelder de beregnede virkningene av *gitte* endringer i produktivitet, er disse ment å være realistiske, men *de gir i seg selv ingen oppskrift på hvordan disse endringene skal realiseres*. Spesielt har ikke beregningene som ambisjon å tallfeste virkningene av de enkelttiltakene som foreslås av produktivitetskommisjonen.
 
-60
+1.  **4.1.2 Oppsummering og konklusjoner**
 
-60
-Faktisk
-02.feb.15
+Modellanalysene er utarbeidet for å diskutere utfordringer som følger av lav produktivitetsvekst. Framskrivningen som fungerer som en referansebane for analysene, er en god illustrasjon av at partielle vurderinger av hva som er en realistisk utvikling for enkeltstørrelser i økonomien, kan føre til en urealistisk utvikling når de ses i sammenheng. Her videreføres både det siste tiårets lave produktivitetsvekst, dagens kjønns- og aldersspesifikke arbeidstilbud og bruk av skattefinansierte tjenester, pensjoner og andre kontantoverføringer. Forutsetningene innebærer at gjennomsnittsinnbyggeren etter 2025 vil oppleve nullvekst i BNP og avtakende privat konsum, og offentlig sektor vil ikke være økonomisk bærekraftig. Resultatet betyr at produktivitetsveksten må økes kraftig fra nåværende trend for å gi rom for økt inntekt og forbruk. Beregningene av økt produktivitetsvekst innenfor henholdsvis privat og offentlig sektor viser størrelsen på virkningene. Utslaget avhenger av hvor mange sysselsatte som opplever endret produktivitetsvekst. Det betyr at en gitt produktivitetsvekst i offentlig sektor har sterkere veksteffekter for samfunnet desto flere som jobber i offentlig tjenesteproduksjon. Produktivitetsvekst i kun privat sektor vil få avtakende veksteffekt for samfunnet over tid når den offentlige sysselsettingsandelen øker.
 
-40
+For offentlige finanser har produktivitetsvekst i privat sektor liten betydning, fordi lønnsøkninger som skyldes høyere produktivitet fører til vekst i offentlige utgifter som tilnærmet spiser opp effekten av større skattegrunnlag. Selv om det offentliges udekkede finansieringsbehov øker i kroner, kan likevel dette behovets andel av et aktuelt skattegrunnlag avta når skattegrunnlagene øker som følge av produktivitetsvekst. Derimot gir produktivitetsvekst i offentlig tjenesteyting en klar styrking av offentlige finanser, dersom den brukes til å redusere ressursbruken i offentlig sektor framfor å øke produksjonen.
 
-40
+Størrelsen på offentlig sektor, og den betydning aldringen av befolkningen har for denne, har nødvendiggjort nærmere analyse av offentlig sysselsetting og finansieringen av offentlig sektor. Det er spesielt veksten i etterspørselen etter helse- og omsorgstjenester som må fanges opp. Utviklingen i helse- og omsorgstilbudet vil selvfølgelig avhenge av organisering, finansiering og bruk av markedsløsninger. Analysene legger til grunn en videreføring av offentlig organisering og finansiering. Det forutsettes i referansebanen en årlig standardheving tilsvarende 1 pst. økt bruk av arbeidskraft per tjenestebruker. Det er grunn til å tvile på at standardhevingen av offentlige tjenester vil fortsette med uforminsket styrke mens privat forbruk per innbygger etter hvert faller. Videre virker det klart urealistisk at demokratisk valgte myndigheter får politisk aksept for en så høy skattebyrde som etter hvert blir nødvendig. Beregningene tar ikke hensyn til at skattetilpasninger og en stadig tøffere interessekamp om skattekroner trolig vil svekke den økonomiske veksten. Selv om utviklingen modifiseres eller snus før skattene på husholdningenes inntekt passerer 50 pst., mot 37 pst. i dag, kan økt omfang av skattemotiverte tilpasninger påføre Norge betydelige samfunnsøkonomiske tap ved at ressursene i mindre grad kanaliseres til formål der de kaster mest av seg for samfunnet.
 
-04.des.15
-15.jan.16
+Mindre standardheving på offentlige tjenester betyr lavere bemanningsbehov i offentlig sektor. Skattebyrden reduseres, og rommet for privat konsum øker. En del av denne konsumøkningen vil trolig bli brukt til private kjøp av bl.a. undervisnings-, helse- og omsorgstjenester for å kompensere for lav standardheving av den skattefinansierte produksjonen av disse tjenestene. Også BNP øker desto flere som sysselsettes i markedsrettet framfor offentlig sektor, fordi produktivitetsveksten er høyest i markedsrettet produksjon. Denne BNP-økningen kan ikke tolkes som en velferdseffekt. Den forutsetter at sammensetningen av den totale produksjonen i økonomien endres – ikke kun en flytting av produksjonen av gitte tjenester fra offentlig til privat sektor. Lavere standardheving fører til at høyere produktivitetsvekst i private næringer får en litt sterkere veksteffekt på BNP og en svakere skattereduserende effekt.
 
-20
-0
-2005
+1.  **Viktige utviklingstrekk og forutsetninger i framskrivningene**
 
-20
-0
+    1.  **Implikasjoner av et langsiktig tidsperspektiv**
 
-2006
+Beregningene i dette kapitlet viser plausible langsiktige trender fram til 2060. Langsiktige endringer påvirkes nærmest per definisjon lite av kortsiktige variasjoner, men av de trendene den faktiske utviklingen varierer rundt. Dette perspektivet er det mest relevante når man skal forklare hvorfor den materielle levestandarden per innbygger er mye høyere i dag enn den var noen tiår eller mer tilbake i tid. Veksten over slike lange tidsrom bestemmes i hovedsak av tilbudet av arbeidskraft og andre ressurser, samt produktiviteten av disse, ikke av variasjoner i utnyttelsen av arbeidskraften og andre ressurser. Arbeidstilbudet bestemmes av utviklingen i folkemengden i arbeidsfør alder, alders- og kjønnsspesifikke yrkesfrekvenser og arbeidstider. I dette langsiktige perspektivet skal produktivitetsveksten i framskrivningene tolkes som et resultat av endringer i bl.a. teknologi, organisering og kunnskaper – ikke som et resultat av varierende kapasitetsutnyttelse.
 
-2007
+Beregningene i dette kapitlet legger dette langsiktige perspektivet til grunn. Det innebærer bl.a. en forutsetning om at omstillingene som følge av lavere oljepris og aktivitet i petroleumsrelaterte næringer gjennomføres relativt raskt. Svak kronekurs, andre markedskrefter og stabiliseringspolitikk vil sørge for at arbeidskraft og kapital finner alternativ sysselsetting.
 
-2008
+Disse implikasjonene av et langsiktig perspektiv er lagt til grunn i modellen DEMEC[^2] som beregningene i dette kapitlet baserer seg på. Velfungerende markedsmekanismer sørger for balanse mellom tilbud og etterspørsel i alle markeder. Spesielt er arbeidskraft en knapp ressurs, da arbeidsledighetsprosenten forutsettes konstant på det som har vært et normalt nivå i Norge, dvs. tilnærmet 3,5 pst. DEMEC er dermed en såkalt generell likevektsmodell. Modellen er relativt enkel, men gir et uttømmende og konsistent bilde av makroøkonomi og offentlige finanser basert på nasjonalregnskapets definisjoner og sammenhenger.
 
-2009
+I tråd med standard teori beskrives Norge som en åpen økonomi som på lang sikt er for liten til å influere på priser og kapitalavkastning i andre land. Den nominelle lønnsveksten følger den såkalte hovedkursen, og blir dermed tilnærmet lik summen av vekst i arbeidsproduktiviteten (AP) i konkurranseutsatte næringer og den internasjonale prisveksten. Som følge av sterk konkurranse i markedene er prisene på norskproduserte varer og tjenester lik de marginale produksjonskostnadene.
 
-2010
+Modellens resultater for privat forbruk bør tolkes som et mål på potensielle forbruksmuligheter. Tidsprofilen for privat forbruk kan avvike fra forbruksmulighetene gjennom endringer i privat sparing. Her er følgende forutsetning lagt til grunn: Husholdningenes nettogjeld holder seg uendret i hele beregningsperioden. Det samme gjelder selskapssektoren og kommuneforvaltningen. Endringer i Norges netto fordringer på utlandet er dermed lik endringene i statens netto fordringer. Disse bestemmes av handlingsregelen for bruk av petroleumsinntekter. Dette samsvarer relativt godt med utviklingen i de senere år. Dersom det oljekorrigerte offentlige budsjettunderskuddet er større (mindre) enn det handlingsregelen tilsier, dekkes avviket med en uspesifisert overføring fra (til) husholdningene. Privat forbruk bestemmes dermed i all hovedsak av realinntektsutviklingen, det importoverskuddet som følger av handlingsregelen via utviklingen i Norges fordringer på utlandet og offentlig konsum.
 
-2011
+Modellen tar ikke hensyn til effekter av endringer i skattebyrde på individuell atferd. Det mest realistiske ville trolig vært at den effektive skattesatsen på lønnsinntekt ville blitt endret, direkte eller indirekte via arbeidsgiveravgiften eller merverdiavgiften. Den empiriske forskningen viser små effekter på arbeidstilbudet av skatteøkninger, se litteraturoversikten i Holmøy og Thoresen (2013). Imidlertid blir den nødvendige skattebyrden i noen av framskrivningene i dette kapitlet langt tyngre enn man har opplevd tidligere, slik at empiriske studier da gir få eller ingen holdepunkter for å si noe kvantitativt om atferdseffekter. Det er likevel grunn til å anta at arbeidstilbudet kan bli betydelig redusert hvis den effektive marginale skattesatsen på arbeidsinntekt øker med mer enn 10 prosentpoeng.
 
-2012
+DEMEC gir den samme uttømmende beskrivelse av offentlige inntekter og utgifter som man finner i nasjonalregnskapet. Offentlig konsum måles som produksjonskostnadene i offentlig forvaltning pluss det offentliges produktkjøp minus egenandeler og brukerbetalinger. For gitt bruk av innsatsfaktorer vokser offentlig konsum, målt i faste priser, isolert sett som følge av vekst i total faktorproduktivitet (TFP), satt til 0,5 pst. per år. Dette er et sjablongpreget anslag som går igjen i de fleste framskrivninger. For individrettede offentlige tjenester bestemmes ressursbruken av befolkningens størrelse og fordeling på alder og kjønn, samt alders- og kjønnsspesifikke forholdstall for brukere per innbygger og standarden målt ved ressursbruken per bruker. For barnehager, utdanning og helse- og omsorgstjenester tar DEMEC hensyn til alders- og kjønnsforskjeller i tjenestebruken per innbygger og standarden. I tillegg til produksjonskostnader omfatter offentlige utgifter også trygder og andre kontantoverføringer, subsidier og kjøp av produkter fra private bedrifter og ideelle organisasjoner.
 
-2013
+Det følger av forutsetningene i DEMEC at sysselsettingen er avgjørende for skatteinntektene utenom statens inntekter fra petroleumsvirksomheten og avkastningen av Statens pensjonsfond utland (SPU). En slik sammenheng er åpenbar for direkte skatt på lønnsinntekt. Arbeidsgiveravgiften er også proporsjonal med lønnsinntekten før skatt, men her vil det være kun lønn i privat sektor som gir offentlige nettoinntekter. Grunnen er at arbeidsgiveravgiften for offentlig ansatte representerer en like stor inntekt som utgift for stat og kommuner sett under ett. Også inntektene fra merverdiavgiften og andre indirekte skatter og avgifter vil være nær proporsjonale med privat sysselsetting, fordi det er varer og tjenester produsert i kun privat sektor som utgjør grunnlaget for disse indirekte skattene. Den samme tilnærmede proporsjonaliteten gjelder bedriftsbetalte skatter på overskudd og bruken av innsatsfaktorer, fordi økt privat sysselsetting gir proporsjonal økning i produksjonen og bruken av andre innsatsfaktorer, og dermed også på overskuddet.
 
-2014
+I det følgende gjøres det rede for de mer konkrete forutsetningene som framskrivningene bygger på. Det vil nødvendigvis knytte seg stor usikkerhet til forutsetninger om framtiden. For mange størrelser øker denne usikkerheten jo lenger fram man regner. Med unntak av forutsetningene om produktivitetsvekst, standard på offentlige tjenester, oljepris og arbeidstilbud, er forutsetningene de samme i alle framskrivningene.
 
-2015
+1.  **4.2.2 Befolkningsutvikling**
 
-2016
+Befolkningsutviklingen i framskrivningene er den samme som i mellomalternativet i Statistisk sentralbyrås befolkningsframskrivninger fra 2014. Denne bygger på det som i 2014 ble betraktet som de mest realistiske forutsetningene om dødelighet, fruktbarhet, innvandring og utvandring. Det har ikke vært mulig å endre befolkningsutviklingen i lys av den uventede og sterke tilstrømningen av flyktninger i siste del av 2015. Beregninger i Statistisk sentralbyrå (2015e) viser at selv en så sterk flyktningstrøm som man antar vil komme i 2015–2018, gir relativt små makroøkonomiske virkninger i disse årene; Fastlands-Norges BNP øker med ¼ pst. i forhold til en hypotetisk utvikling med normal innvandring.
 
-2017
+I det såkalte mellomalternativet i befolkningsframskrivningene fra 2014 øker Norges samlede folkemengde fra 5,2 millioner i 2015 til 6,9 millioner i 2060. Befolkningsvekst innebærer at Norges petroleumsformue vil bli fordelt på flere innbyggere. Betydningen av dette for gjennomsnittlig levestandard er imidlertid liten sammenlignet med virkningene av endringer i fordelingen på yrkesaktive og yrkespassive aldersgrupper. Figur 4.1 viser at antallet i den «arbeidsføre» aldersgruppen 20–66 år per innbygger vil falle fra 1,62 (det høyeste etter 1950) til 1,27 i 2060. Mer dramatisk er utviklingen i forholdet mellom antall arbeidsføre og antall 67 år eller eldre, som forventes å falle vedvarende, fra 4,8 i 2010 til 2,5 i 2060. Dette skyldes i hovedsak høyere levealder. Aldringsprosessen har preget det meste av etterkrigstiden. I den grad man bruker uttrykket «bølge» i beskrivelsen av befolkningsutviklingen, viser figur 4.1 at dette passer best for perioden 1990–2010. Her skapte store fødselskull på 1960-tallet og arbeidsinnvandring en «yngrebølge» i form av en forbigående nedgang i forholdet mellom arbeidsføre og eldre. Høyere levealder må betraktes som en meget god oppsummerende indikator på folks livskvalitet, men det svekker offentlige finanser i en generøs velferdsstat som den norske. Norge har altså nylig lagt bak seg en 20-årsperiode der endringene i alderssammensetningen isolert sett har styrket offentlige finanser. Det motsatte vil skje framover.
 
-Figur 3.5 Råoljepris (Brent). USD per fat. Spotpriser og terminpriser
-Kilder: Macrobond, ICE, Statistisk sentralbyrå og Finansdepartementet.
+**\[:figur:figX-X.jpg\]**
 
-gen bidrar til at boligprisene utvikler seg svakere i
-Rogaland enn i andre deler av landet.
-Kortsiktige utviklingstrekk i økonomien siden
-kommisjonens første rapport
-Bildet som ble tegnet i kommisjonens første rap­
-port om petroleumsvirksomhetens avtakende
-rolle som drivkraft til veksten i fastlandsøkono­
-mien er enda mer markert nå med en lavere olje­
+1.  Forholdet mellom antall 20–66 år og antall 67 år eller eldre. Framskrivninger 2014–2060 basert på MMMM-alternativet i Statistisk sentralbyrås framskrivninger fra 2014
 
-pris. Utsiktene vurderes nå som litt svakere enn i
-februar 2015. Oljeprisen er lavere, se figur 3.5, og
-legger en demper på etterspørselen etter varer og
-tjenester fra petroleumsvirksomheten. Arbeidsle­
-digheten har økt siden sommeren 2014, først og
-fremst på Sør- og Vestlandet, der petroleumsvirk­
-somheten er særlig viktig for øvrig næringsliv.
-Styringsrenten er satt ned og kronekursen har
-svekket seg ytterligere siden forrige rapport, se
-figur 3.6. På kort sikt er det utviklingen i krone-
+Statistisk sentralbyrå.
 
-Importveid kronekurs
-115
+1.  **4.2.3 Arbeidstilbud**
 
-115
+Framskrivningene av antall yrkesaktive per innbygger har tatt utgangspunkt i en videreføring av gjennomsnittlige arbeidstider og sysselsettingsandelene for henholdsvis kvinner og menn på hvert alderstrinn og for ulike utdanningsnivåer. Før man tar hensyn til pensjonsreformen, gir dette svært små endringer i de totale gjennomsnittstallene for arbeidstid og sysselsettingsandel. Figur 4.2 viser at dette innebærer en videreføring av den flate trenden man har hatt i disse størrelsene så langt på 2000-tallet. Derimot er det et klart brudd fra den fallende tendensen for arbeidstid i perioden 1930–2000. Bruddet med veksten i sysselsettingsandelene fra midten av 1970-tallet til rundt 2000 skyldes at det meste av potensialet for flytting av kvinners arbeidsinnsats fra hjemmet til det formelle arbeidsmarkedet er uttømt.
 
-110
+**\[:figur:figX-X.jpg\]**
 
-110
+1.  Sysselsetting og arbeidsinnsats per person i aldersgruppen 16–74 år. 1930–2060. Referansebanen fra og med 2014.
 
-105
+Statistisk sentralbyrå og Holmøy og Strøm (2016).
 
-105
+Det er imidlertid lagt inn en positiv effekt på sysselsettingsandelene for gruppen mellom 62 og 70 år av pensjonsreformen av 2011. Denne reformen inneholder klare insentiver for yrkesaktive i privat sektor til å stå lenger i arbeid. Økende levealder forsterker denne effekten over tid, fra 0,24 år i 2011 til 2,74 år i 2060. Pensjonsreformen antas også å øke yrkesaktives arbeidstilbud med 2,5 pst. som følge av sterkere sammenheng mellom arbeid og alderspensjon i Folketrygden. I 2060 antas pensjonsreformen isolert sett å ha økt sysselsettingen med 7,1 pst. sammenlignet med en utvikling uten reform. Bortsett fra de beregningene hvor arbeidstilbudet eksplisitt endres, holder timeverkene per sysselsatt seg tilnærmet konstant til 2060. Samlet sett øker sysselsettingsandelen i befolkningen 16–74 år svakt og jevnt til et 2060-nivå som er 4 prosentpoeng over dagens nivå.
 
-100
+1.  **4.2.4 Produktivitetsvekst**
 
-100
+Tidligere har man i langsiktige framskrivninger typisk forutsatt at arbeidsproduktiviteten (AP) i markedsrettede næringer vokser med rundt 2 pst. per år. Tabell 4.7 i kommisjonens første rapport viser at et slikt anslag ligger under den observerte AP-veksten i perioden 1971–2005. I årene 2006–2013 har imidlertid AP-veksten vært kun 0,8 pst., målt som årlig gjennomsnitt. I noen grad reflekterer denne svake AP-veksten effekter av finanskrisen som vil være forbigående. Men uten reformer og omstillinger mener kommisjonen at det er mest realistisk at AP-veksten framover vil ligge klart lavere enn 2 pst. I den framskrivningen som i det følgende brukes som et sammenligningsgrunnlag for virkninger av alternative forutsetninger – *referansebanen* – antas det derfor en årlig AP-vekst i markedsrettede næringer på kun 1 pst. Videre antas nullvekst i produktiviteten av realkapital og produktinnsats i disse næringene. Veksten i den totale faktorproduktiviteten (TFP) vil derfor være betydelig lavere enn AP-veksten. Virkningsberegningene i avsnitt 4 viser betydningen av sterkere produktivitetsvekst.
 
-95
+I offentlig sektor forutsettes i utgangspunktet produktivitetsveksten å øke mengden og/eller kvaliteten på tjenestene med 0,5 pst. per år for gitt faktorinnsats, altså produksjonsutvidende vekst i den totale faktorproduktiviteten (TFP). I avsnitt 4.4 nedenfor vises i tillegg betydningen av produktivitetsvekst som tas ut i form av redusert offentlig ressursbruk framfor økt produksjon.
 
-95
+1.  **4.2.5 Bruken av og standarden på offentlig velferd**
 
-90
+Med offentlig velferd menes her skattefinansierte kontantoverføringer til personer, herunder Folketrygdens pensjonsytelser, og skattefinansierte tjenester innenfor bl.a. barnehager, utdanning og helse- og omsorgstjenester. Forutsetningene om bruken av og standarden på disse tjenestene har åpenbare konsekvenser for offentlige finanser. De påvirker også den økonomiske veksten, fordi det er grunn til å anta at mulighetene for produktivitetsvekst over lange tidsrom er mindre for denne typen produksjon enn i produksjonen av andre goder.
 
-90
+Framskrivningene forutsetter videreføring av dagens regelverk for trygder og andre kontantoverføringer. Videre holdes mottaket av disse ytelsene, unntatt alders- og uførepensjon reelt uendret framover på hvert alderstrinn for både kvinner og menn. Virkningene av pensjonsreformen er innarbeidet som i Fredriksen, Holmøy, Strøm og Stølen (2015). Reformen reduserer på lang sikt statens utgifter til alders- og uførepensjon, samtidig som den stimulerer sysselsettingen og dermed øker skattegrunnlagene.
 
-85
-1.1.2015
+Når det gjelder skattefinansiert tjenesteproduksjon, er det i perspektivmeldingenes referansebaner antatt at dagens kjønns- og alders-spesifikke brukerfrekvenser (antall brukere dividert på antall personer) videreføres på samme nivå som man har observert i framskrivningenes startår. Det samme gjelder den kjønns- og aldersspesifikke standarden på tjenestene, definert ved arbeidskraft og annen ressursbruk per bruker. Også Thøgersen-utvalget (NOU 2015: 9) forutsetter dette.
 
-85
-3.1.2015
+Alle framskrivningene i dette kapitlet forutsetter at dagens *brukerfrekvenser* videreføres. For mange tjenester er dette relativt ukontroversielt. Det gjelder bl.a. tjenestene knyttet til barnehager, skolefritidsordning og grunnskole, samt bruken av helsetjenester blant yngre og middelaldrende. For videregående og høyere utdanning vil raskere gjennomstrømning redusere tjenestebruken, men dette er altså ikke forskuttert i framskrivningene.
 
-5.1.2015
+Forutsetningen om uendrede brukerfrekvenser er mest diskutabel for bruken av helse- og omsorgstjenester blant eldre. Økningen i levealder som er lagt til grunn i framskrivningene skyldes nesten utelukkende en fortsatt gradvis nedgang i dødeligheten blant personer over 70 år. Det er en utbredt, men ikke enerådende, oppfatning at en slik nedgang vil avspeile en tilsvarende bedring av de eldres helsetilstand. I den grad dette skyldes en sunnere livsstil og andre forebyggende tiltak, burde dette isolert sett bety en viss nedgang i de aldersspesifikke brukerfrekvensene. Det kan imidlertid argumenteres for at fallende dødelighet og bedre helse for gitt alder også er et resultat av økt bruk av helsetjenester. For eksempel skyldes ikke fallet i dødelighet som følge av hjerte- og karsykdommer, bare sunnere livsstil (mindre røyking og sunnere kosthold), men også forbedret diagnostikk og utvikling av bedre behandlingsmetoder og medisiner. Det samme gjelder kreftsykdommer. I tillegg vil personer som overlever disse sykdommene ofte være relativt tunge brukere av helsetjenester. Det er dessuten godt empirisk grunnlag for å anta at fortsatt vekst i den enkeltes realinntekt vil bidra til økt bruk av helsetjenester, og at dette også vil slå ut i økte brukerfrekvenser.
 
-7.1.2015
+Denne inntektseffekten er også relevant når det gjelder bruken av eldreomsorg. I denne sektoren er det dessuten et viktig moment at det hittil ikke har skjedd noen medisinske gjennombrudd som tilsier nedgang i den høye forekomsten av demens blant personer eldre enn 80 år. Tendensen innenfor eldreomsorg er overgang fra institusjonsbasert til hjemmebasert omsorg. Det er grunn til å anta at denne overgangen reduserer ressursbruken per bruker, men billigere omsorgstjenester kan i seg selv øke brukerfrekvenser for eldreomsorg, fordi kommunene kan gi tilbud til flere innenfor en gitt kostnadsramme. Det er også viktig å huske på at skattefinansiert eldreomsorg typisk vil være et rasjonert gode, fordi skattefinansieringen gjør at prisen for brukeren er betydelig lavere enn betalingsvilligheten hos brukerne og deres pårørende. I en slik situasjon vil det være et politisk press for å utvide det skattefinansierte tilbudet. Det er grunn til å tro at dette presset vil øke med vekst i antall eldre med høyt omsorgsbehov.
 
-Figur 3.6 Importveid kronekurs. Indeks 1995=100
-Kilde: Macrobond.
+Fortsatt dekker omsorg utført av nær familie en betydelig del av etterspørselen etter eldreomsorg som ikke dekkes av det offentlige tilbudet. Slik familieomsorg utgjør i dag rundt 100 000 årsverk (Otnes 2013). Hvis man holder de kjønns- og aldersspesifikke brukerfrekvensene for eldreomsorg konstant, impliserer det vekst også i familieomsorgen når antall eldre øker framover. Det kan være urealistisk av flere grunner, bl.a. fordi flere eldre kvinner med pleietrengende foreldre vil være yrkesaktive framover enn i tidligere år. I samme retning trekker trolig økende gjennomsnittlig inntektsnivå og økningen i antall samlivsbrudd. Lavere familieomsorg per bruker vil isolert sett trolig forsterke ønskene om å bruke offentlige omsorgstjenester, og dermed de brukerfrekvensene som inngår i framskrivningene.
 
-9.1.2015
+Det er en samlet vurdering av de ovennevnte momentene som har ledet kommisjonen til å anta konstante kjønns- og aldersspesifikke brukerfrekvenser for helse- og omsorgstjenester, også for eldre, i framskrivningene.
 
-11.1.2015
+Når det gjelder *standarden* på offentlige tjenester, mener kommisjonen at det er mest realistisk å anta vekst for sivile tjenester. I referansebanen antas standarden, målt ved ressursinnsats per bruker, å øke med 1 pst. hvert år i hele framskrivningsperioden. Dette anslaget er ikke spesielt høyt sammenlignet med anslag i tilsvarende beregninger i andre land, se for eksempel oversikter i Holmøy (2015) og OECD (2013e). I referansebanen i dette kapitlet blir imidlertid den årlige realveksten i privat konsum per innbygger klart lavere enn 1 pst. i de fleste årene fram mot 2060. Framskrivningene viser også at standardheving av skattefinansierte tjenester trekker den samlede realinntektsveksten ned og skattebyrden opp. Disse virkningene kan lett tolkes dithen at standardheving av skattefinansierte tjenester er noe negativt. En slik tolkning er for enkel og unyansert. Det er derfor behov for å nyansere kommisjonens vurderinger av standardhevingen i referansebanen.
 
-1.1.2016
-
-[Side 49]
-
-49
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-kursen som er viktigst for konkurranseevnen til
-tradisjonell eksportvirksomhet. Lønnsveksten har
-avtatt, men er fortsatt høyere enn hos flere av våre
-handelspartnere.
-Utviklingen i flyktningsituasjonen represente­
-rer en betydelig usikkerhet for norsk økonomi og
-offentlige finanser. Tilstrømmingen av asylsøkere
-økte dramatisk utover høsten 2015. Etter framleg­
-gelsen av Nasjonalbudsjettet 7. oktober, la Regje­
-ringen 30. oktober fram et tillegg til statsbudsjet­
-tet med bakgrunn i den store tilstrømmingen av
-asylsøkere. I tillegget til statsbudsjettet ble det
-anslått 33 000 asylankomster i både 2015 og 2016,
-mens anslaget i Nasjonalbudsjettet var 11 000
-hvert av årene. Til sammen vil asylankomstene i
-disse to årene da tilsvare over 1 pst. av den norske
-befolkningen, noe som er høyt sammenliknet med
-de fleste andre europeiske land. Den økte til­
-strømmingen ble isolert sett anslått å medføre 9,5
-mrd. kroner i økte utgifter på statsbudsjettet i
-2016 og vel 1,8 mrd. kroner i økte utgifter i 2015
-(ved nysalderingen av budsjettet). Ved å se på
-kostnadene til bl.a. saksbehandling, asylmottak og
-diverse integreringstilskudd ble samlede kostna­
-der over en seksårsperiode av til sammen 66 000
-asylankomster anslått til 85 mrd. kroner. Det er da
-ikke tatt hensyn til økte skatteinntekter ved at
-asylsøkere etter hvert kommer i arbeid.
-Den samlede virkningen av innvandring på
-offentlige budsjetter og verdiskaping per innbyg­
-ger er usikker og vil avhenge av flere forhold, sær­
-
-Kapittel 3
-
-lig hvor godt man lykkes med å få innvandrerne
-integrert i arbeidsmarkedet. For flyktninger og
-asylsøkere er kostnadene særlig store de første
-årene, da etableringskostnadene er betydelige.
-Analyser fra Statistisk sentralbyrå viser betydelige
-kostnader for det offentlige ved innvandring fra
-fattige land (Holmøy og Strøm, 2013). Beregnin­
-gene illustrerer hvor viktig det er at de som kom­
-mer, vinner innpass i arbeidsmarkedet. Selv om
-en vellykket integrering er samfunnsøkonomisk
-særdeles lønnsomt og et avgjørende overordnet
-suksesskriterium, vil det samtidig kunne bidra til
-lavere produktivitet i makro. Årsaken til dette er
-at arbeidsstokken ikke er homogen – de nye som
-kommer inn har i mange tilfeller lavere produkti­
-vitet enn de som er der fra før, bl.a. på grunn av
-svake norskkunnskaper og svak kompetanse. Til­
-tak for mobilisering av innvandrere inn i arbeids­
-markedet er diskutert i kapittel 6.
-
-3.3
-
-Produktivitetsutviklingen
-
-Produktivitetsveksten i Fastlands-Norge i perio­
-den 1970–2004 var noe høyere enn i de fleste
-andre OECD-land. I de markedsrettede fastlands­
-næringene falt produktivitetsveksten fra om lag 3
-pst. per år i perioden 1996–2005 til 0,8 pst. i perio­
-den 2006– 2014, se figur 3.7. Noe av denne ned­
-gangen må antas å være konjunkturelt betinget,
-men også strukturelle faktorer kan ha trukket
-
-Timeverksproduktivitet, markedsrettede fastlandsnæringer
-5
-
-5
-4
-
-4
-
-3 pst.
-
-3
-
-3
-2
-
-0,8 pst.
-
-2
-
-1
-
-1
-
-0
-
-0
-
--1
-
--1
-
--2
-
--2
--3
-
--3
-1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014
-
-Figur 3.7 Utvikling i arbeidsproduktivitet i markedsrettet virksomhet i Fastlands-Norge (utenom bolig­
-tjenester). Årlig prosentvis vekst. 1996–2014
-Kilde: Statistisk sentralbyrå.
-
-[Side 50]
-
-50
-
-NOU 2016: 3
-
-Kapittel 3
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Arbeidsproduktivitet i utvalgte OECD-land
-150
-
-150
-145
-
-145
-
-Sverige
-Danmark
-
-140
-
-140
-
-Tyskland
-135
-
-USA
-
-135
-
-130
-
-Fastlands-Norge
-
-130
-
-125
-
-125
-
-120
-
-120
-
-115
-
-115
-
-110
-
-110
-
-105
-
-105
-100
-
-100
-1995
-
-1998
-
-2001
-
-2004
-
-2007
-
-2010
-
-2013
-
-Figur 3.8 Utvikling i arbeidsproduktivitet i utvalgte OECD-land. Indeks. 1995=100
-Kilder: OECD og Statistisk sentralbyrå.
-
-produktivitetsveksten ned. Siden 1995 har produktivitetsutviklingen i Norge vært sterkere enn i
-Tyskland og Danmark og på linje med Sverige,
-men svakere enn i USA, slik figur 3.8 viser. Samtidig har alle landene en svekket produktivitetsvekst etter 2007, bl.a. forårsaket av finanskrisen.
-Den lave produktivitetsveksten i 2006 og 2007
-i norsk fastlandsøkonomi henger sammen med en
-sterk vekst i sysselsettingen målt i antall timeverk.
-
-Også 2008 var det oppgang i sysselsettingen,
-mens veksten i produksjonen stoppet opp og ga et
-fall i produktiviteten. Norsk økonomi befant seg i
-sluttfasen av en oppgangskonjunktur i disse
-årene, med press på kapasiteten i de fleste nærin­
-ger. Samtidig ble Norge rammet av de internasjonale virkningene av finanskrisen. Det var derfor
-grunn til å vente en viss demping av produksjons­
-og produktivitetsveksten. Den sterke sysselset-
-
-Boks 3.1 Norsk produktivitetsparadoks?
-Investeringene i FoU i Norge har vært lavere
-enn i mange sammenlignbare land, samtidig
-som produktivitetsveksten for Fastlands-Norge
-har vært høyere enn i de fleste av disse landene
-fra midten av 1990-årene. Dette har av bl.a.
-OECD blitt omtalt som det norske produktivitetsparadokset.
-Brasch (2015) har analysert årsakene til
-dette og hvorvidt utviklingen representerer et
-paradoks. Analysen består i å gjennomgå hvordan produktivitetsnivå og produktivitetsvekst
-måles.
-I en situasjon hvor landene som sammenlignes har ulik næringsstruktur og hvor bytteforholdet bedres, slik Norge opplevde fra 1998, vil
-en prisstigning på eksportvarer feilaktig kunne
-
-gi seg utslag i høyere målt produktivitet. Ved å
-bruke kjøpekraftspariteter med basisår i 1997,
-før bytteforholdsforbedringen, måles produktivi­
-tetsnivået i Norge til om lag å være på høyde
-med nivået i Sverige og Frankrike i 2005, men 7
-og 3 prosent lavere enn i henholdsvis USA og
-Tyskland.
-I tillegg viser Brasch at den høye vekstraten
-kan forklares med en empirisk modell som tar
-hensyn til utviklingen i både FoU kapital,
-humankapital og avstanden til teknologifronten.
-Basert på disse resultatene konkluderer
-Brasch med at det ikke er grunn til å hevde at
-produktivitetsutviklingen i Norge har vært para­
-doksal.
-
-[Side 51]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-tingsveksten skyldtes hovedsakelig den høye
-arbeidsinnvandringen etter EU-utvidelsen i 2004.
-Det ser ut til at en betydelig andel av de som kom
-til Norge, ble sysselsatt i relativt arbeidsintensive
-næringer. Dette reduserte isolert sett produktivi­
-teten for økonomien sett under ett.
-En del av produktivitetsfallet kan tolkes som et
-resultat av at sammensetningen av arbeidskraf­
-tens har endret seg i favør av timeverk med lavere
-lønn enn gjennomsnittet. Gitt at forskjeller i time­
-lønn i stor grad avspeiler forskjeller i produktivi­
-tet, kan man si at denne sammensetningseffekten
-har bidratt til å redusere arbeidsproduktiviteten.
-Brasch, Cappelen og Iancu (2015) finner at denne
-effekten alene forklarer en fjerdedel av produktivi­
-tetsfallet etter 2005. Sammenfallet i tid gjør det
-nærliggende å tolke denne sammensetningseffek­
-ten som et resultat av arbeidsinnvandringen, men
-denne hypotesen er ikke undersøkt i Brasch m.fl.
-Over tid avhenger produktivitetsveksten i
-Norge av evnen til å flytte teknologifronten gjen­
-nom innovasjon og ved å ta i bruk teknologi som
-utvikles i utlandet. I tillegg til slike læringseffekter
-bestemmes produktiviteten av omstillinger og ved
-overflytting av produksjon fra lavproduktive til
-høyproduktive virksomheter og geografiske
-områder.
-For et lite land som Norge er teknologiadop­
-sjon fra utlandet avgjørende for produktivitets­
-vekst, fordi nesten all ny teknologi utvikles i utlan­
-det. Åpenhet overfor omverdenen i form av han­
-del, utenlandsk eierskap og mobilitet av mennes­
-ker bidrar til å lette teknologiadopsjon. Et lands
-evne til å utnytte teknologi som er utviklet i utlan­
-det bestemmes i stor grad av den samlede kunn­
-skapskapitalen, som igjen påvirkes av utdannings­
-og forskningssystemet. Disse forholdene drøftes
-nærmere i kommisjonens første rapport (kapittel
-6) og i denne rapporten i kapittel 5 og 6.
-Hvordan har petroleumsvirksomheten påvirket
-produktivitetsveksten i fastlandsøkonomien?
-Petroleumsvirksomheten har endret norsk
-næringsstruktur gjennom tre mekanismer. For det
-første har leting, utvinning og transport av olje og
-gass krevd ressurser direkte i petroleumsnærin­
-gen og i næringer som direkte og indirekte leve­
-rer produkter til denne. For det andre har petrole­
-umsinntektene gjort det mulig å øke privat og
-offentlig forbruk, og det har bidratt til sterkere
-vekst i privat og offentlig tjenesteyting enn man
-ville hatt uten petroleumsinntekter. For det tredje
-har de valutainntektene som petroleumsekspor­
-
-51
-Kapittel 3
-
-ten representerer, redusert tradisjonell konkur­
-ranseutsatt produksjon.
-Markedskreftene har sørget for å flytte ressur­
-ser over til oljerelatert virksomhet gjennom en
-kombinasjon av høyere lønnsvekst enn i andre
-land og styrket kronekurs. Det er grunn til å tro at
-denne prosessen har bidratt til å øke gjennom­
-snittsproduktiviteten i tradisjonelle eksportret­
-tete næringer. Dette skyldes at aktiviteten først og
-fremst er redusert i næringer med den relativt
-sett laveste produktiviteten og lønnsevnen. Hvor­
-vidt disse omstillingene har ført til høyere produk­
-tivitetsvekst i fastlandsøkonomien sett under ett,
-avhenger imidlertid av om produktivitetsveksten
-(og -nivået) i de næringene som har trukket til seg
-ressurser, har vært sterkere enn i de næringene
-som har avgitt ressurser.
-Kuralbayeva og Stefanski (2013) forsøker å
-forklare den lave gjennomsnittsproduktiviteten i
-en del ressursrike land. De argumenterer for at
-det ikke er den produktive industrisektoren som
-har blitt mindre produktiv, men at ressurser fra
-den produktive industrisektoren har blitt overført
-til andre sektorer hvor de er mindre produktive,
-for eksempel tjenestesektoren. Ut fra dette forventer de at ressursrike land vil ha en produktiv
-industrisektor, mens den ikke-industrielle sekto­
-ren vil være mindre produktiv enn andre land.
-Dette viser også at næringsstrukturen kan være
-en viktig årsak til lavere produktivitet i en del res­
-sursrike land, selv om det ser ut til at Norge har
-vært i stand til å ha stor ressursrikhet og samtidig
-ha høy samlet produktivitet.
-I tråd med disse funnene er det grunn til å tro
-at den økte bruken av oljeinntekter i norsk øko­
-nomi kan ha bidratt til å trekke ned produktivitets­
-veksten i fastlandsøkonomien, bl.a. siden veksten
-i offentlig tjenesteyting ellers ville vært lavere. Pri­
-vat produksjon ville i så fall vært forholdsvis høy­
-ere. Det ville isolert sett gitt høyere produktivi­
-tetsvekst for Norge sett under ett, gitt nasjonal­
-regnskapets metode for å anslå produktivitets­
-veksten i offentlig forvaltning.
-Harding og Venables (2015) viser ved empi­
-risk analyse av eksport og import i 41 ressursrike
-land hvordan eksport av naturressurser erstatter
-ikke-naturressurseksport ved en faktor på 75 øre
-per krone. De finner også at erstatning av annen
-eksportindustri er større i høyinntektsland. En
-slik utvikling er, som de peker på, problematisk
-dersom et ressursrikt land skal bevare en noen­
-lunde diversifisert eksport. Diversifisert eksport
-kan være ønskelig for å gjøre landet mindre utsatt
-for svingninger i råvarepriser.
-
-[Side 52]
-
-52
-
-NOU 2016: 3
-
-Kapittel 3
-
-3.4
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Reformer i en oljeøkonomi
-
-Det er mange eksempler på land som ikke har lyk­
-tes med å bruke høye inntekter fra naturressurser
-til varig glede for det brede lag av befolkningen.
-Tvert imot er det mange ressursrike land som over
-tid har kommet dårligere ut enn land uten vesent­
-lige ressursinntekter. En omfattende litteratur har
-forsøkt å finne forklaringer på denne tilsynelatende
-paradoksale sammenhengen, som ofte omtales som
-ressursenes forbannelse («the resource curse»).
-Thøgersen-utvalget (NOU 2015: 9 Finanspolitikk i
-en oljeøkonomi) trekker fram flere årsaker, herunder for rask bruk av inntektene og mangel på
-gjennomføringskraft i strukturpolitikken.
-Da handlingsregelen ble innført i 2001, ble det
-lagt vekt på at handlingsrommet fra innfasingen
-av oljeinntektene måtte brukes på en måte som
-også ville styrke vekstevnen i norsk økonomi.
-Både i St.meld. nr. 29 (2000–2001) og i finansko­
-miteens innstilling ble det pekt på at skatte- og
-avgiftspolitikken og satsing på infrastruktur,
-utdanning og forskning kan støtte opp under vek­
-stevnen i fastlandsøkonomien. En samlet finans­
-komité understreket også hvor viktig det er å
-bruke ressursene effektivt og gjennomføre nød­
-vendige systemreformer. I Innst. S. nr. 229 (2000–
-2001) heter det:
-«Komiteen vil peke på at skatte- og avgiftspoli­
-tikken og satsing på infrastruktur, utdanning
-og forskning er viktig for å få en mer velfunge­
-rende økonomi. Komiteen mener det, utover
-økt satsing, er avgjørende å sørge for en mest
-mulig effektiv bruk av de store ressursene som
-brukes både i offentlig og privat sektor i dag.
-Det må unngås at petroleumsformuen og -inn­
-tektene brukes som unnskyldning for å la være
-å foreta nødvendige systemreformer».
-En av farene ved ressursrikdom er sløsing, i bred
-forstand. Finanskomiteen advarte i innstillingen
-til St.meld. nr. 29 (2000–2001) mot å sløse med
-offentlige midler, enten ved å bruke dem ineffek­
-tivt eller på ufornuftige formål, og advarte mot å
-sløse bort ressursene i fastlandsøkonomien ved å
-unnlate å gjennomføre nødvendige systemrefor­
-mer. Selv små feiltrinn i den økonomiske politik­
-ken kan koste oss dyrt hvis det reduserer produk­
-tiviteten eller arbeidsinnsatsen i fastlandsøkono­
-mien. For eksempel viser Thøgersen-utvalget til at
-en reduksjon i arbeidsinnsatsen i samfunnet på 10
-pst., fordi flere ble stående utenfor det betalte
-arbeidslivet, vil redusere Norges nasjonalformue
-med et like stort beløp som summen av petrole­
-
-umsformuen i bakken og i Statens pensjonsfond
-utland.
-Den løpende kontantstrømmen fra ikke-forny­
-bare naturressurser kan være betydelig sett i forhold til størrelsen på økonomien, den kan svinge
-mye og den vil etter hvert ta slutt. Hvis det ikke
-tas tilstrekkelig hensyn til dette ved bruken av
-dem, kan store naturressursinntekter fort undergrave vekstevnen og stabiliteten i resten av økono­
-mien. Dette kan typisk skje gjennom en for kraftig
-nedbygging av konkurranseutsatt sektor, slik at
-den langsiktige balansen i utenriksøkonomien
-undergraves og landet må gjennom vanskelige
-omstillinger når ressursene tar slutt. Det kan også
-skje ved at arbeidskraften brukes dårlig. I Neder­
-land gjorde begge disse mekanismene seg gjel­
-dende da store gassinntekter på 1970-tallet ble
-brukt slik at resten av eksportsektoren ble kraftig
-bygget ned, samtidig som velferdsordningene ble
-utvidet og mange ble innvilget trygd. I den økono­
-miske litteraturen er dette fenomenet derfor
-betegnet som «hollandsk syke».
-Nederland brukte store deler av 1980- og 1990­
-tallet på å få orden i økonomien. McMahon (2000)
-beskriver hvordan forsøk på moderasjon i lønns­
-og utgiftsveksten på 1980-tallet feilet utover i tiå­
-ret. Først på midten av 1990-tallet, etter aggres­
-sive reformer som reduserte skattene og mode­
-rerte lønnsveksten, ble grunnlaget igjen lagt for
-bærekraftig økonomisk vekst. De mange krise­
-årene er den hardeste perioden i nederlandsk
-økonomisk historie i fredstid. Arbeidsledigheten,
-som så langt i etterkrigstiden ikke hadde vært et
-problem, økte raskt opp til 17 pst. i 1984. Mellom
-1981 og 1983 mistet nær 300 000 personer jobben.
-I 1984 økte arbeidsledigheten med 10 000 perso­
-ner hver måned til antallet nådde 800 000 perso­
-ner. Den økonomiske veksten stoppet nesten helt
-opp gjennom store deler av 1980-tallet. Nederland
-hadde før dette vært en av de sterkeste økonomi­
-ene i OECD i etterkrigstiden. Erfaringene fra
-Nederland viser hvordan selv en sterk økonomi,
-uavhengig av tidligere suksess, ved en uforsvarlig
-politikk kan havne i alvorlige problemer som det
-tar lang tid å komme ut av.
-Når en skal vurdere hvordan oljeinntektene
-kan brukes slik at de fremmer vekstevnen i øko­
-nomien, må det også tas hensyn til ulempen ved å
-fase oljepengene inn for raskt eller bruke mer enn
-det som er opprettholdbart over tid. Erfaringene
-fra Nederland viser at en slik politikk kan gi bety­
-delige omstillingskostnader, en ustabil økonomisk
-utvikling og fare for at mange varig vil kunne falle
-ut av arbeidsmarkedet. Slik ustabilitet fremmer
-ikke vekst. Allerede i Meld. St. 25 (1973–74)
-
-[Side 53]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-«Petroleumsvirksomhetens plass i det norske
-samfunn» påpekte Finansdepartementet at stor
-oljevirksomhet og bruk av mye oljeinntekter ville
-legge press på andre konkurranseutsatte nærin­
-ger slik at virksomheten og sysselsettingen kunne
-gå ned. Thøgersen-utvalget peker på at en jevn og
-langsiktig opprettholdbar innfasing av oljeinntek­
-tene reduserer faren for hollandsk syke og feil­
-steg som svekker arbeidsinnsatsen eller produkti­
-viteten. Et viktig mål med Statens pensjonsfond
-utland og handlingsregelen for bruk av oljeinntek­
-ter er nettopp å legge til rette for en slik utvikling.
-Strukturreformer tidlig på 1990-tallet bidro
-trolig til den markerte veksten i produktiviteten vi
-så i dette tiåret (se for eksempel kapittel 19 i kom­
-misjonens første rapport). Bruk av informasjons­
-og kommunikasjonsteknologi og etablering av
-nye selskapsstrukturer med større konsern eller
-kjeder startet i 1980-årene og fikk et bredt gjen­
-nomslag i 1990-årene. Mer hensiktsmessige regu­
-leringer, med økt vekt på konkurranse og mar­
-kedsmekanismer i bl.a. finansmarkedene, kraft­
-markedet, markedet for flytransport, markedene
-for elektronisk kommunikasjon, betalingsformid­
-ling og i dagligvarehandelen bidro til disse omstil­
-lingene. Viktige milepæler er også skatterefor­
-men i 1992 og EØS-avtalen i 1994, som bidro til
-like konkurransevilkår og til å begrense stats­
-støtte til bedrifter og næringer. Det kan indikere
-at strukturreformer er særlig viktige for produkti­
-vitetsveksten, noe som for øvrig er godt i samsvar
-med OECDs funn i Going for Growth-studien.
-Også andre forhold kan ha trukket opp veksten i
-produktiviteten på 1990-tallet, som utvikling av ny
-teknologi i oljeleverandørnæringen.
-Thøgersen-utvalget peker på at Norge har lyk­
-kes forholdsvis godt med å ta vare på ressursene i
-fastlandsøkonomien i årene etter 2001, samtidig
-som de løpende inntektene fra olje og gass har
-vært på sitt høyeste. Yrkesdeltakelsen er høy,
-arbeidsledigheten lav og arbeidslinjen er holdt
-fast som prinsipp for velferdsordningene. Det er
-gjennomført en pensjonsreform som gjør de
-offentlige finansene mer robuste mot økning i
-levealderen. Pensjonsfondet og handlingsregelen
-har hjulpet med å legge til rette for en stabil øko­
-nomisk utvikling og vekst i fastlandsøkonomien.
-Norge har ifølge utvalget i mindre grad lykkes
-med å innrette bruken av offentlige midler slik at
-den støtter opp under vekstevnen i fastlandsøko­
-nomien. De tre områdene som finanskomiteen løf­
-tet fram i sin innstilling er i så måte viktige, men
-samtidig kan ressursbruken på disse områdene
-bli mer effektiv, gitt målet om å legge til rette for
-en mer velfungerende økonomi.
-
-53
-Kapittel 3
-
-Både Produktivitetskommisjonens første rap­
-port og Thøgersen-utvalget er tydelige på at
-offentlige investeringer i Norge ofte ikke går til de
-samfunnsøkonomisk mest lønnsomme prosjek­
-tene. I stedet velger regjering og storting ofte å se
-bort fra kostnads-nytte beregninger og legge
-større vekt på andre hensyn. Gitt valget av inves­
-teringsprosjekt, eller annet tiltak, er det også van­
-skelig å vite om de realiseres på en kostnadseffek­
-tiv måte, se Harding (2015). Generelt vites det lite
-om produktiviteten i offentlig sektor. Det er et fun­
-damentalt problem. Uten priser og markeder er
-det krevende å måle produktiviteten (se kapittel
-14 i kommisjonens første rapport).
-Figur 3.9 viser den totale reformresponsen for
-perioden 2007–2014 for en rekke OECD-land.
-Den totale reformresponsen er et kvalitativt mål
-på hvor mange og i hvilken grad reformanbefalin­
-gene fra OECD er fulgt opp i de forskjellige lan­
-dene. Norge kommer ut med svak respons på
-anbefalingene om reformer, og kun Luxemburg
-og Island er bak oss av landene som er med i
-OECD-rapporten. Samtidig kan OECDs forslag til
-reformer i de enkelte landene preges av situasjo­
-nen som landene befinner seg i. Det har vært et
-etterslep på reformsiden i flere av landene som
-nylig har opplevd statsfinansiell krise, og dermed
-kan det også være flere svært nødvendige refor­
-mer som er foreslått av OECD. Gjennomførte
-reformer som ikke har vært foreslått av OECD
-kommer heller ikke frem i den beregnede reform­
-responsen. Mange av landene som har hatt svak
-respons på OECDs reformanbefalinger, er fortsatt
-blant de rikeste målt ved BNP per innbygger.
-Reformaktiviteten i Norge har vært lav de 10–
-15 siste årene, se figur 3.9 og OECD (2015g).
-Mens mange land har vært nødt til å ta grep grun­
-net svak økonomisk utvikling og statsfinansielle
-problemer etter finanskrisen, har Norge i stor
-grad vært skjermet for denne utviklingen. Den
-lavere reformaktiviteten kan dermed ha sammen­
-heng med den svært gunstige situasjonen i norsk
-økonomi. Strukturreformer kan ofte være upopu­
-lære og vil ofte først gi gevinster på lengre sikt.
-De kan være vanskelig å gjennomføre når det ikke
-er en omforent oppfatning om at de er nødvendige
-(se kapittel 19 i utvalgets første rapport). På den
-måten kan det være enklere å få oppslutning om
-reformer når det er krise i økonomien, selv om det
-hadde gitt lavere kostnader for samfunnet å bruke
-de gode tidene til å styrke den underliggende vek­
-stevnen. I de siste par årene har viktigheten av
-vekstfremmende strukturreformer kommet høy­
-ere på den politiske agendaen i Norge. OECD
-(2016) peker i denne sammenheng på initiativ
-
-[Side 54]
-
-54
-
-NOU 2016: 3
-
-Kapittel 3
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Reformrespons
-0,7
-
-0,6
-
-0,6
-
-0,5
-
-0,5
-
-0,4
-
-0,4
-
-0,3
-
-0,3
-
-0,2
-
-0,2
-
-0,1
-
-0,1
-
-0,0
-
-0,0
-
-Lu Isl
-xe an
-m d
-bu
-N rg
-or
-g
-Be e
-lg
-ia
-U
-SA
-T
-Ty yrki
-sk a
-N la
-ed n
-er d
-l
-Sv a n d
-er
-ig
-Ja e
-p
-C an
-an
-a
-Fi d a
-nl
-an
-d
-Ts EU
-j
-F ek
-St ran kia
-or kr
-br ike
-ita
-nn
-ia
-Ita
-lia
-S
-D veit
-an s
-Ø ma
-st rk
-Sø erri
-r-K ke
-A u ore
-st a
-ra
-M lia
-ex
-Sl ico
-ov
-ak
-i
-Po a
-U len
-ng
-N S arn
-ew p
-a
-Ze nia
-al
-an
-Irl d
-Po and
-rtu
-g
-H al
-el
-la
-s
-
-0,7
-
-Figur 3.9 Oppfølging av OECDs reformanbefalinger (reformrespons). 2007–2014
-Kilde: OECD Going for Growth (2015).
-
-som skattereformen, kommunereformen, liberali­
-sering av arbeidsmiljøloven og diverse tiltak rettet
-mot en mer effektiv offentlig sektor.
-
-3.5
-
-Ressursrikdom, næringsutvikling
-og vekst
-
-I forskningslitteraturen legges det særlig vekt på
-hvordan insentivene til utdanning og innovasjon
-kan påvirkes i en ressursdrevet økonomi. Hvis det
-er slik at en forbigående ressursrikdom reduserer
-investeringene i humankapital og nyskaping, vil
-det kunne trekke ned økonomiens langsiktige
-vekstpotensial.
-Selv om utdanningsnivået i Norge generelt
-sett er høyt, er andelen som tar master- og doktor­
-grader lavere enn i mange andre OECD-land
-(OECD 2015i), se figur 3.10 og en bredere omtale
-i kapittel 6. Det er også relativt få som tar fagut­
-danning i Norge sammenlignet med mange andre
-vestlige land. Høyt frafall fra videregående skole
-og lav gjennomføringsgrad ved universiteter og
-høyskoler representerer sløsing med offentlige
-midler og gir svak vekst i kompetansenivået, noe
-som bidrar til å trekke produktivitetsveksten ned
-over tid.
-Manglende press for å utforme en vekstfrem­
-mende politikk kan gjøre at land med rik tilgang
-på ressurser investerer for lite i utdanning. Gylfa­
-son (2001) finner en sterk negativ sammenheng
-mellom investering i utdanning og ressursrikdom,
-
-basert på en analyse som omfatter 84 land. Land
-med store naturressurser har lavere investeringer
-i utdanning enn sammenlignbare land uten
-samme tilgang på ressurser. En av mekanismene
-som trekkes fram er at naturressursindustrier ofte
-har mindre behov for høykompetent arbeidskraft,
-og at dette svekker insentivene til å ta utdanning.
-Det samme kan være tilfellet med oljesektoren for
-Norges del. Selv om det har vært behov for en del
-høyt utdannede ingeniører og andre faggrupper i
-oljebransjen, har det også vært jobbmuligheter
-med gode vilkår for de med korte fagutdanninger
-eller ingen utdannelse i bransjen. Norge nevnes
-av Gylfason som et av landene der det på tross av
-å være rikt på naturressurser investeres mye i
-utdanning. Den sterke veksten i antallet som tar
-høyere utdanning brukes som belegg for at utdan­
-ning har vært prioritert i Norge, men utdannings­
-kvaliteten trekkes fram som et mulig problem.
-Artikkelen drøfter ikke gjennomføringen i utdan­
-ningsløpet eller hvorvidt den høyere utdanningen
-er på bachelor- eller mastergradsnivå. Det kan
-være at ressursrikheten heller har påvirket nivået
-og gjennomføringen i høyere utdanning i Norge,
-fremfor antallet i høyere utdanning.
-Cascio og Narayan (2015) (se også Rickman
-m.fl. 2016) finner en lignende effekt som Gylfason
-(2001) ved å analysere utviklingen innen utvin­
-ning av skifergass (fracking) i USA. De viser at
-dette har medført økt etterspørsel etter lavkompe­
-tent arbeidskraft. Insentivene til utdannelse har
-dermed blitt svekket, og dette vises i en lavere
-
-[Side 55]
-
-55
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Kapittel 3
-
-Andel med master- eller doktorgrad
-35
-
-30
-
-30
-
-25
-
-25
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
-0
-
-0
-
-C
-hi
-Ty le
-rk
-N
-ew He ia
-Ze llas
-a
-Au lan
-st d
-r
-C alia
-an
-ad
-Irl a
-an
-St
-or Isr d
-br ae
-ita l
-nn
-ia
-U
-Fr S
-an A
-kr
-ik
-Is e
-la
-U nd
-n
-Ty gar
-sk n
-ln
-N ad
-or
-ge
-N OE
-ed C
-er D
-la
-nd
-Ita
-Sp lia
-a
-Fi nia
-nl
-an
-EU d
-Sv 21
-D erig
-an e
-m
-Ts ark
-je
-Ø kk
-st i a
-er
-ri
-B e ke
-Es l i g a
-t
-Sl oni
-ov a
-Sl aki
-ov a
-en
-Sv ia
-P e
-Lu ort its
-xe ug
-m al
-bo
-u
-Po g
-le
-n
-
-35
-
-Figur 3.10 Andelen av befolkningen (30–34 år) med master- eller doktorgrad. Prosent
-Kilde: OECD Educational at a Glance (2015).
-
-andel som fullfører videregående skole (college).
-Derimot finner Emery m.fl. (2011), på grunnlag av
-data for Canada, at ressursboomen på 1970-tallet i
-hovedsak førte til at mange utsatte skolegangen,
-men at det ikke fikk langvarig virkning på utdan­
-ningsnivået. Ettersom Norges oljealder har vart
-vesentlig lenger, kan disse resultatene neppe auto­
-matisk overføres til Norge. Når oljevirksomheten
-med stor sannsynlighet blir mindre viktig fram­
-over, kan det bidra til at tilstrømmingen til høyere
-utdanning vil øke.
-Entreprenørskap som skaper innovasjon er en
-av drivkreftene for produktivitetsvekst. Ett mål på
-entreprenørskap er oppstart av nye selskaper. Far­
-zanegan (2014) undersøker sammenhengen mel­
-lom ressursrikdom og oppstart av selskaper, og
-finner at land med store naturressurser har lavere
-oppstart av selskaper, også når det tas hensyn til
-andre forhold som er viktige for oppstart. Farza­
-negan argumenterer videre for at rask innfasing
-av ressursinntekter i økonomien kan føre til slø­
-sing ved at de brukes lite effektivt. Det kan for­
-trenge lønnsom aktivitet i næringslivet. Det trek­
-kes derfor frem at effektivitet i offentlig sektor
-kan gjøre den negative virkningen av ressursrik­
-dom på oppstart av selskaper mindre.
-Oppstart av nye selskaper har ligget noe
-lavere i Norge sammenlignet med andre land, se
-kapittel 5. Når økonomien skal legges om fra en
-ressursøkonomi til en kunnskapsøkonomi, vil
-oppstart og nedleggelse av selskaper være en
-nødvendig del omstillingen. For vekst og produk­
-tivitetsutvikling er det ikke hvilke næringer som
-
-oppstår som er det sentrale, men at næringslivet
-har rammebetingelser som gjør det lønnsomt å
-flytte ressurser til de næringene som har størst
-potensiale for vekst. Myndighetene kan bidra i
-denne prosessen ved å redusere reguleringer og
-kutte støtten til lite lønnsomme næringer. Særlig
-vil det bli viktig å øke produktivitetsveksten i tje­
-nesteytende næringer, siden disse vil utgjøre en
-stadig større del av økonomien. Å åpne opp for
-større konkurranse, også fra utlandet, vil kunne gi
-økt produktivitet og økt innovasjonstakt.
-Forskning og utvikling er en viktig del av denne
-prosessen, både for å gjøre eksisterende næringer
-mer konkurransedyktige og for å skape nye vekst­
-kraftige næringer. Bedre samarbeid mellom
-næringsliv og universitets- og høyskolesektoren
-kan bidra til å få fram nye næringer og produkter,
-og til å sikre god tilgang på riktig kompetanse.
-Investeringer i immateriell kapital er lavere i
-Norge enn i mange sammenlignbare land, se figur
-3.11. Den spesielle næringsstrukturen kan for­
-klare noe av dette, men overgangen til en kunn­
-skapsøkonomi vil også kreve økte investeringer i
-denne typen kapital.
-Ressursrikdommen har gitt Norge store inn­
-tekter, men den har samtidig hatt betydelig
-påvirkning på næringsstrukturen og kan ha svek­
-ket insentivene til utdanning, entreprenørskap og
-innovasjon. En tilleggsrisiko ved en lite diversifi­
-sert økonomi er at en er særlig sårbar for sving­
-ninger i prisene på enkelte varer, slik en nå ser
-med nedgangen i oljeprisen. Om oljesektoren har
-gitt en varig innvirkning på underliggende fakto­
-
-[Side 56]
-
-56
-
-NOU 2016: 3
-
-Kapittel 3
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Investeringer i immateriell kapital
-12
-
-12
-Organisatorisk kapital mv.
-10
-
-Programvare, kodebiblioteker mv.
-
-10
-
-Immaterielle verdier (FoU, patentering, varemerker, mv.)
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-
-St
-
-C
-
-Ja
-
-U
-
-pa
-an n
-ad
-or
-a
-br
-ita
-nn
-Sv ia
-er
-ig
-Be e
-l
-D gia
-an
-N ma
-ed rk
-er
-la
-n
-Fi d
-nl
-Fr an
-an d
-k
-Sl rike
-ov
-en
-U ia
-ng
-Ty arn
-sk
-la
-nd
-Tj
-ek
-Ø ki
-a
-Lu ster
-xe rik
-m e
-bo
-ur
-g
-Irl
-a
-Au nd
-st
-r
-Po alia
-rtu
-ga
-Es l
-tla
-S p nd
-a
-Sl n i a
-ov
-ak
-ia
-Po
-le
-n
-Ita
-lia
-N
-or
-ge
-H
-el
-la
-s
-
-8
-
-SA
-
-8
-
-Figur 3.11 Investeringer i immateriell kapital
-Kilde: OECD.
-
-rer for produktivitetsvekst, eller om overgangen
-til en kunnskapsøkonomi vil gjøre at Norge blir
-mer som andre rike land, er vanskelig å vurdere.
-Reformer og strukturtiltak som foreslås av kom­
-misjonen i denne og i den forrige rapporten vil
-gjøre omstillingene fra en ressursøkonomi til en
-kunnskapsøkonomi lettere.
-
-3.6
-
-Utfordringer for offentlige finanser
-
-Retningslinjene for finanspolitikken
-Siden 2001 har skiftende regjeringer lagt hand­
-lingsregelen til grunn for finanspolitikken. Hand­
-lingsregelen er en plan for gradvis å fase petrole­
-umsinntektene inn i norsk økonomi. Rammever­
-ket innebærer at statens netto kontantstrøm fra
-petroleumsvirksomheten i sin helhet overføres til
-i Statens pensjonsfond utland. Over tid skal et
-beløp som om lag svarer til forventet realavkast­
-ning av fondsmidlene, anslått til 4 pst., overføres
-fra fondet til statsbudsjettet for å dekke det olje­
-korrigerte underskuddet. For det enkelte år skal
-bruken av oljeinntekter tilpasses situasjonen i
-norsk økonomi.
-Aldringen av befolkningen
-På lengre sikt vil vi stå overfor store utfordringer i
-offentlige finanser. Det skyldes først og fremst at
-
-befolkningen gradvis blir eldre som følge av sta­
-dig økende forventet levealder. Fra et bunnivå i
-andelen eldre (67 år og over) i forhold til antall
-personer i yrkesaktiv alder i 2009 viser befolk­
-ningsframskrivingene fra Statistisk sentralbyrå en
-dobling i denne andelen fram mot 2060, se figur
-3.12A. En lignende utvikling ventes i de fleste
-andre industrilandene.
-Velferdsordningene finansieres i all hovedsak
-av befolkningen i yrkesaktiv alder, mens bruken
-av ordningene er konsentrert blant unge og eldre,
-se figur 3.12B. Den endrede alderssammensetnin­
-gen i befolkningen vil dermed svekke finansier­
-ingsgrunnlaget for velferdsordningene. I tillegg
-vil størrelsen på Statens pensjonsfond utland, og
-dermed også den forventede realavkastningen,
-etter hvert avta som andel av verdiskapingen i
-fastlandsøkonomien, se figur 3.13. Figuren illus­
-trerer de langsiktige utfordringene for statsfi­
-nansene. I dag tilsvarer den forventede realav­
-kastningen av fondet om lag utgiftene til alders- og
-uførepensjoner i folketrygden, men framover vil
-disse utgiftene i økende grad overstige inntektene
-fra fondet. Også offentlige utgifter til helse og
-omsorg vil øke etter hvert som befolkningen blir
-eldre.
-Historisk sett har det vært en tendens til rela­
-tivt høy kostnadsvekst i offentlig (og tilsvarende
-privat) tjenesteproduksjon fordi muligheten for
-produktivitetsvekst ser ut til å være mer begren­
+Den viktigste begrunnelsen er at fortsatt inntektsvekst for gjennomsnittsinnbyggeren vil øke etterspørselen etter de fleste goder, også dem som i hovedsak skattefinansieres og produseres i offentlig forvaltning. Dette er også omtalt i kapittel 7. Det er i seg selv ikke noe mindreverdig ved tjenester innenfor for eksempel utdanning, barnehager, helse og omsorg som gjør det problematisk for samfunnet at inntektsvekst brukes på slike tjenester i tillegg til eller framfor for eksempel flere feriereiser, restaurantmåltider og fritidsboliger. Det som derimot vil være et problem for samfunnet er at de *beslutningsprosessene* som bestemmer standarden på skattefinansierte tjenester, innebærer en fare for at standardhevingen blir systematisk sterkere enn det som følger av rasjonelle nytte-kostnadsanalyser. Den ubalanserte veksten i referansebanen i dette kapitlet gir grunn til å spørre om den standardhevingen man tidligere har betraktet som relativt nøktern, innebærer en slik form for overproduksjon av skattefinansierte tjenester.

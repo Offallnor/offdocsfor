@@ -1,822 +1,820 @@
-# NOU 2015: 1, del 33 av 37 (side 378–387)
+# NOU 2015: 1, del 33 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 378]
-
-378
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-bystørrelse som kan føre til at bo- og arbeidsmarkeder utvides. Bakgrunnen er en hypotese om at
-det kan være en positiv sammenheng mellom
-bystørrelse og produktivitet. Større byer kan
-bidra til å bedre samspillet mellom arbeidstakere
-og arbeidsgivere og til å lette interaksjonen mellom bedrifter i en næringskjede, i tillegg til at byer
-kan gi opphav til positive kunnskapseksternaliteter mellom arbeidstakere ved at de er samlet på et
-sted. Det samme vil gjelde tiltak som i realiteten
-innebærer å knytte flere mennesker og bedrifter
-sammen til ett funksjonelt byområde.
-Sammenheng mellom bystørrelse og produktivitet er viet et eget kapittel i Hagen-utvalgets rapport. Her pekes det på at det er svært vanskelig å
-identifisere en slik sammenheng når man evaluerer effekten av et tiltak eller en serie av tiltak etter
-at det er gjennomført. Hagen-utvalget anbefalte
-derfor generelt ikke å legge til grunn en slik mernytte når man skal vurdere et prosjekt før det
-gjennomføres. Også Minken (2014b) konkluderer
-med at det er vanskelig å tallfeste eller på annen
-måte kvantifisere produktivitetsvirkningene i
-form av mernytte av enkelttiltak.
-Hagen-utvalget vektlegger i denne sammenheng bl.a. Graham og van Dender (2010) som
-peker på at selv store prosjekter i liten grad
-endrer den totale funksjonelle bystørrelsen i en
-by, og de argumenterer for at tradisjonelle tilnærminger for å estimere ringvirkninger ikke tar hensyn til dette i tilstrekkelig grad. For å kartlegge
-sammenhengen kan man forsøke å estimere hvor
-mange prosent produktiviteten i byer vokser dersom reell bystørrelse vokser med én prosent
-(elastisiteten med hensyn på et mål på funksjonell
-bystørrelse). Denne elastisiteten varierer med
-hvor geografisk konsentrert økonomisk aktivitet i
-utgangspunktet er. For visse segmenter kan det
-ikke identifiseres noen sammenheng. Graham og
-van Dender (2010) konkluderer med at det ikke er
-mulig å skille effekten av funksjonell bystørrelse
-på produktivitet fra andre mulige forklaringsfaktorer.
-Teorien gir imidlertid grunn til å tro at det kan
-være positive netto ringvirkninger, dvs. produktivitetsgevinster, av samferdselsprosjekter i byområder. Hagen-utvalget anbefalte derfor at samfunnsøkonomiske analyser av store prosjekter i tilknytning til et byområde der det kan sannsynliggjøres
-systematisk høyere produktivitet, kan utvides
-med en separat drøfting av netto ringvirkninger.
-En slik analyse kan være både kvalitativ og kvantitativ og bør drøfte om det ligger til rette for slike
-effekter.
-
-Eksistensen av denne typen mernytte kan
-begrunne å prioritere ressurser til samferdselsprosjekter i bynære områder. Gode prosjekter
-i byer kan bidra til kortere avstand mellom
-arbeidstakere og bedrifter, og dermed gi produktivitetsgevinster utover tidsbesparelsene. Selv om
-man ikke kan identifisere bidraget til bedret produktivitet fra et enkelt prosjekt, er det likevel
-rimelig å legge til grunn at et godt transportnett
-med minst mulig kø over tid, vil være nødvendig
-for ikke å hemme den generelle virkemåten i et
-byområde. Ordinære samfunnsøkonomiske analyser vektlegger først og fremst reisetid og ulykker,
-og også i slike analyser vil prosjekter i befolkningstette områder kunne fremstå som gode, jf.
-Minken (2014b). Prioriteringer på grunnlag av
-prissatte virkninger vil således ofte samsvare med
-en langsiktig strategi om god infrastruktur i
-byområder som mulig bidrag til den langsiktige
-produktivitetsutviklingen.
-Gjennomgangen over tilsier at samfunnsøkonomisk lønnsomhet ikke kan være absolutt styrende for alle prioriteringer i samferdselssektoren. Det er likevel liten tvil om at det bør tillegges
-betydelig mer vekt enn i dag. Og i tilfeller hvor
-samfunnsøkonomisk lønnsomme alternativer ikke
-prioriteres, bør de forhold som i stedet tillegges
-mer vekt, dokumenteres. Bruken av offentlige
-ressurser, og især i den størrelsesorden som
-benyttes i samferdselssektoren, bør være transparent.
-Samfunnsøkonomiske analyser slik de utføres
-i dag, legger til rette for å rangere prosjekter og
-tiltak etter lønnsomhet. Hovedproblemet er ikke
-mangel på gode analyser, men snarere mangel på
-prioriteringer. Forhold ved selve beslutningsstrukturen bidrar trolig til at prioritering skjer på
-grunnlag av andre kriterier enn samfunnsøkonomiske.
-Bypakker
-Bypakker er langsiktige planer for utviklingen av
-transportsystemet i en by eller byregion. En
-bypakke er typisk delfinansiert med en bomring
-eller bompenger på de enkeltstående prosjektene.
-Ytterligere finansiering kommer gjerne fra lokale
-myndigheter og staten. Bypakken inneholder
-investeringsprosjekter både til vei og kollektivsystemet, rammer for tilskudd til kollektivtrafikken,
-en pott for mindre forbedringstiltak og en finansieringsplan. Det fastsettes gjerne også et styringssystem.
-Fram til nå har bypakker som regel bygd på
-brede politiske avtaler, både mellom politiske par-
-
-[Side 379]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-tier på kommuneplan og mellom kommuner eller
-fylker. Ved at bompenger er en del av finansieringen, skal slike pakker opp i Stortinget.
-I enda større grad enn for strekningsvise bompengeprosjekter, er det vanskelig for sentrale
-myndigheter reelt sett å påvirke bypakker når det
-skal fattes beslutning sentralt. Sammensetningen
-av prosjekter, tiltak og finansiering er gjerne et
-resultat av lokale politiske forhandlinger der både
-ulike interesser mellom partier må hensyntas for
-å få lokalt flertall, og der ulike interesser mellom
-de involverte kommunene/fylkeskommunene
-inngår. Det er ikke nødvendigvis slik at resultatet
-av en slik «kjøpslåing» blir en løsning der samfunnsøkonomisk lønnsomhet har fått stor vekt. En
-slik pakke er lett et så vidt skjørt politisk kompromiss at den i realiteten må aksepteres eller avvises
-i sin helhet når det kommer til beslutning i Stortinget. Å avvise retten til å kreve inn bompenger
-er lite politisk realistisk.
-Dette tilsier at det er til stede et behov for å
-sørge for at prioriteringer i bypakker må ta hensyn til overordnet samfunnsøkonomisk lønnsomhet – og at dette må skje på et punkt før lokale
-politiske kompromiss etableres. Konseptvalgsutredning og kvalitetssikring av disse er et slikt
-verktøy. Staten har i stigende grad krevd innflytelse på pakkene før de har kommet til Stortinget,
-for eksempel ved å etablere en styringsgruppe der
-både staten, fylkeskommunen og kommunene er
-representert, jf. Minken (2014b). En slik styringsgruppe må imidlertid gis så klart mandat at det
-ikke blir mulig å frikoble seg fra vurderinger av
-samfunnsøkonomisk lønnsomhet.
-I forbindelse med NTP 2014–2023 er det videreutviklet en ordning med bymiljøavtaler, en samarbeidsform som skal brukes i de ni største byområdene. Bymiljøavtalene vil være gjenstand for forhandlinger mellom stat, fylkeskommune og kommuner. På den måten vil staten kunne få økt innflytelse over transportpolitikken i byene. Ifølge
-Norheim (2013) er bymiljøavtalene mer målstyrt
-og helhetlige enn dagens bypakker. Arealplanlegging og restriksjoner på biltrafikken vil få en mer
-sentral plass iht. NTP 2014–2023. På den annen
-side vil de enkelte aktørene i bymiljøavtalene
-kunne ha manglende insentiv til å ta innover seg
-hele kostnadsbildet, jf. drøftingen Minken (2014)
-og drøftingen ovenfor av prosessene for NTP.
-Veinormaler
-Med hjemmel i vegloven kan Samferdselsdepartementet fastsette nærmere retningslinjer for
-anlegg av offentlig vei, såkalte veinormaler. Vei-
-
-379
-
-Kapittel 18
-
-normalene er viktige styringsverktøy og legges til
-grunn ved utforming og dimensjonering av nye
-veianlegg. Normalene inneholder føringer som
-både skal, bør og kan følges. «Skal» og «bør» er
-krav, mens «kan» er å anse som anbefalinger. Selv
-om veinormalene i utgangspunktet skal være
-førende ved nye prosjekter, kan de fravikes etter
-søknad. Nærmere regulering av veinormaler er
-fastsatt i Forskrift etter vegloven § 13 om anlegg
-av offentlig veg av 29. mars 2007. § 3 i forskriften,
-andre ledd, lyder som følger:
-«Statens vegvesen ved Vegdirektoratet kan innenfor rammen av forskriftene fastsette utfyllende
-bestemmelser – vegnormaler. Målet med normalene er effektiv og trafikksikker transport av mennesker og gods, og best mulig tilpasning til bebyggelse, bomiljø, bymiljø, landskap, naturmangfold,
-kulturmiljø, vegetasjon og landbruksarealer.»
-Videre i bestemmelsens tredje ledd heter det bl.a.
-at det skal redegjøres for miljø- og samfunnsmessige konsekvenser av veinormalene før de vedtas.
-På samme måte som for de overordnede målene
-for transportpolitikken, jf. avsnitt 18.3.1, er heller
-ikke veinormalene eller kriteriene for fastsettelse
-av disse primært innrettet med sikte på samfunnsøkonomisk effektiv ressursanvendelse.
-I Statens vegvesens stamnettutredning til NTP
-2014–2023 presenteres analyser og vurderinger
-av utfordringer og aktuelle tiltak på riksveinettet
-utenfor de store byene i et langsiktig perspektiv,
-med vekt på de kommende 30 årene. Her legger
-etaten stor vekt på veinormalene. En grov vurdering viser at om lag 82 pst. av riksveinettet mangler veinormalstandard ved inngangen til NTPperioden 2014–2023 (Statens vegvesen 2011). Det
-presiseres samtidig at ettersom det hele tiden
-skjer en utvikling av veinormalene, vil veinettet
-aldri fullt ut kunne tilfredsstille den til enhver tid
-gjeldende standarden. Som påpekt i Welde m.fl.
-(2013), synes mange likevel å ha en oppfatning
-om at «alle» veier bør ha veinormalstandard, dvs.
-samme standard som nye veier, og at avvik mellom dette og dagens standard gjerne utløser et
-«behov» for investeringer. Utredningene fra Statens vegvesen viser at det vil koste om lag 400–
-500 mrd. kroner å utbedre hele veinettet til veinormalstandard. Dette er over 30 ganger mer enn
-bevilgningen til veiinvesteringer i 2014, som illustrerer at det neppe er meningsfylt å se for seg at
-alle gamle veier skal opp til samme standard som
-nye veier. Generelt vil det være rasjonelt med høyere standard på det som bygges nytt, uten at det
-
-[Side 380]
-
-380
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-automatisk skal lede til at alt gammelt skal oppgraderes.
-Det presiseres at stamnettutredningen ikke er
-Statens vegvesens forslag til prioritering av prosjekter og økonomiske rammer, og at det ikke kan
-forventes at alle veinormaler skal kunne innfris på
-eksisterende veier. Utredningen og den påfølgende offentlige debatten er likevel ment å være
-et sentralt grunnlag for utarbeiding av etatens
-planforslag til NTP. Det er like fullt grunn til å tro
-at slike utredninger blir premissgivende og bidrar
-til å skape forventninger om snarlig utbygging av
-et veinett som ikke bare overgår dagens standard,
-men kanskje også overstiger det nivået samfunnet
-burde sikte mot ut fra en samfunnsøkonomisk
-betraktning. Det faktum at det som av ansvarlige
-myndigheter vurderes å være en rimelig standard/veinormal, er så vidt langt fra tilstanden på
-eksisterende infrastruktur og at forholdet til samfunnsøkonomisk optimal standard ikke er problematisert og drøftet, gir grunn til å stille spørsmål
-ved om fastsettelsen av slike standarder og bruken av disse er hensiktsmessig.
-Ved fastsettelse av nye og endringer i eksisterende veinormaler, bør det stilles krav om at det
-utarbeides en samfunnsøkonomisk analyse av kravet som vurderes, og at samfunnsøkonomisk lønnsomhet skal tillegges vesentlig vekt når standarden settes. Likeledes, når eksisterende standarder legges til grunn i enkeltprosjekter, bør samfunnsøkonomisk lønnsomhet vektlegges og
-kunne ligge til grunn for avvik fra standarden.
-Manglende samfunnsøkonomisk analyse av
-vedlikehold
-Det er ikke gitt hva som vil være et riktig nivå på
-vedlikeholdstiltak. Dette kan imidlertid belyses
-gjennom en samfunnsøkonomisk analyse. Samfunnsøkonomiske analyser av vedlikeholdstiltak
-gjennomføres imidlertid kun i begrenset grad, og
-metodene for praktisk gjennomføring av slike analyser er ikke godt nok utviklet.5 Drifts- og vedlikeholdstiltak inngår heller ikke i beregningen av
-samfunnsøkonomisk lønnsomhet av tiltakene i
-NTP 2014–2023. Man kan se for seg at bedre vedlikehold vil kunne gi mindre investeringsbehov på
-sikt. Dette vil kunne belyses med en systematisk
-analyse. Samtidig vil det i mange tilfeller være slik
-at investeringsbehov skyldes trafikkvekst utover
-det dagens vei kan håndtere. Da vil vedlikehold
-ikke kunne erstatte nyinvestering. I et slikt tilfelle
-vil imidlertid en god analyse kunne avdekke at et
-5
-
-Jfr. også Minken m.fl. (2011).
-
-optimalt vedlikehold fram til ny investering er noe
-lavere enn det som ellers ville vært tilrådelig.
-Samferdselsdepartementet har i oppdragsbrev
-til transportetatene våren 2014 bedt om at disse
-forholdene utredes (Samferdselsdepartementet
-2014). Det blir viktig at resultatene av dette arbeidet vurderes nøye og at oppdraget følges opp i
-praksis i arbeidet med framtidig transportplanlegging.
-Også for andre mindre investeringstunge tiltak er bruk av samfunnsøkonomiske analyser
-begrenset. Av NTP 2014–2023 framgår det f.eks.
-at det ikke er beregnet effekter av kollektivtiltak
-på vei eller av tiltak rettet mot syklister og gående.
-Bruk av informasjons- og kommunikasjonsteknologi i transportsektoren er et annet type virkemiddel hvor det i liten grad foreligger samfunnsøkonomiske analyser.
-Det vil bli et bedre beslutningsgrunnlag for å
-kunne fremme effektivitet i sektoren dersom det
-utarbeides bedre samfunnsøkonomiske analyse
-av vedlikeholdstiltak, f.eks. gjennom å etablere en
-metode for å angi om vedlikeholdet er «for dårlig», «bra nok» eller «for bra» ut fra samfunnsøkonomiske kriterier.
-Andre krav og bibetingelser
-Også andre, mer eller mindre eksternt gitte krav
-påvirker ressursanvendelsen i samferdselssektoren. Dette gjelder både sektorspesifikke og sektorovergripende reguleringer, som f.eks. tunnelsikkerhetsforskriften og elektroforskriften, samt
-bestemmelser om støy, forurensing og miljø, inkl.
-internasjonale forpliktelser. Slike krav, reguleringer og forpliktelser vil, sammen med overordnede
-mål, både påvirke hvilke prosjekter som gjennomføres og den konkrete innrettingen av enkeltprosjekter. Slike bibetingelser kan bidra til å vri ressursutnyttelsen i retning av lavere lønnsomhet og
-mindre effektiv ressursbruk.
-Det vil alltid foreligge mer eller mindre
-eksternt gitt krav som ansvarlige samferdselsmyndigheter i ulik grad har mulighet til å
-påvirke utformingen av. Det er imidlertid viktig at
-det ved fastsettelsen av slike bestemmelser gjøres
-en vurdering av kostnaden kravet medfører målt
-opp mot nytten som kravet er forventet å gi. Likeledes bør det tas hensyn til kostnaden og nytten
-knyttet til gjeldende krav i den samfunnsøkonomiske analysen av prosjektet.
-Også omfanget av mer «selvpålagte» krav og
-premisser for planlegging av nye prosjekter bør
-gjennomgås kritisk.
-
-[Side 381]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-En politisk målsetting om jordvern er i denne
-sammenhengen en type premiss i denne sammenheng som kan drive kostnadene opp i enkeltprosjekter. Virkningene av slike «selvpålagte» krav
-bør inngå i den samfunnsøkonomiske analysen,
-slik at prisen for slike føringer synliggjøres og kan
-veies opp mot andre hensyn. Det vises til nærmere omtale av prinsipper for prising av dyrket
-mark i kapittel 13 om offentlige støtteordninger.
-
-18.4 Kommisjonens vurderinger
-Det er behov for klarere målformuleringer i NTP
-enn i dag, og samfunnsøkonomisk lønnsomhet må
-få en framtredende plass. Det vil være mulig å øke
-avkastningen av samferdselsinvesteringene vesentlig dersom det ved valg av prosjekter legges
-større vekt på samfunnsøkonomisk lønnsomhet.
-For å bidra til at samfunnsøkonomisk lønnsomhet i større grad blir lagt til grunn for prosjek-
-
-381
-
-Kapittel 18
-
-ter i samferdselssektoren mener kommisjonen at
-prosessen rundt utvelgelsen av samferdselsprosjekter bør endres. Sentrale myndigheters prioriteringer bør gjøres på et høyest mulig politisk nivå
-ved å fastsette overordnede føringer og rammer,
-og ikke gjennom avveiinger som innebærer at
-store samfunnsøkonomiske kostnader bestemmes av samferdselsetatene som i dag. Et skritt på
-veien kan være å innføre et mer bindende prinsipp
-om å vektlegge samfunnsøkonomisk lønnsomhet
-på etatsnivå. Dersom man skal avvike fra samfunnsøkonomisk lønnsomhet, bør det fastlegges
-beslutningsprosesser for dette.
-Staten bør aktivt bruke det nye systemet med
-bymiljøavtaler for å rette disse inn mot å realiseresamfunnsøkonomisk lønnsomme prosjekter. Staten bør også i avtalen stille krav om effektiv utnyttelse av eksisterende og ny infrastruktur gjennom
-bruk av rushtidsavgifter.
-
-[Side 382]
-
-382
-
-Kapittel 19
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 19
-
-Gjennomføring av reformer
-De foregående kapitlene viser til flere områder i
-norsk økonomi der det er stort potensial for økt produktivitet. For å utløse dette potensialet kreves politisk initierte tiltak, enten i form av enkelttiltak på
-bestemte områder eller større reformer som favner
-bredere. Felles for slike tiltak og reformer er at de
-innebærer endringer i rammeverk og reguleringer
-med formål å bedre ressursallokeringen og vekstevnen i økonomien. Skattereformen i 1992 og
-endringene i pensjonssystemet fra 2011 er eksempler
-på brede reformer som er blitt iverksatt de siste tiårene. Det er også mange eksempler på enkelttiltak
-på ulike områder som har bidratt til en mer effektiv
-ressursanvendelse. Gevinstene i form av økt produktivitet og bedre ressursutnyttelse kan være store.
-Erfaring viser at det kan være krevende å gjennomføre endringer, særlig når endringene berører
-enkeltpersoner og organisasjoner direkte. Dette kan
-skyldes flere forhold. Mens kostnadene og ulempene
-ved reformer kan komme raskt, vil de økonomiske
-gevinstene gjerne først kunne hentes ut etter flere år.
-Videre kan kostnadene være konsentrert på en relativt liten gruppe, mens gevinstene kan være spredt
-på svært mange. Grupper som kommer dårligere
-ut, vil naturlig nok være skeptiske og bidra til å
-bremse et forsøk på reform hvis de ikke blir kompensert.
-Politiske og institusjonelle forhold har også
-betydning for mulighetene til å få gjennomført reformer. Politiske insentiver kan føre til at kortsiktige
-hensyn blir tillagt mest vekt, på bekostning av reformer der gevinsten først viser seg etter en stund.
-For større reformer er det nødvendig å etablere
-tilstrekkelig bred politisk støtte. For å lette gjennomføringen er det viktig med god kommunikasjon med
-grupper som særlig berøres av reformen.
-De samfunnsøkonomiske gevinstene ved reformer, og kostnader ved mislykkede reformer, kan
-være store. Å lykkes med å utforme og gjennomføre
-reformer på en best mulig måte, er generelt avhengig av at det gjøres et grundig forarbeid. Det bør
-foretas utredninger der både kostnader, gevinster og
-byrdefordeling blir nøye vurdert, og utredningene
-bør fortrinnsvis gjøres av uavhengige eksperter og
-
-fagfolk på det aktuelle området. Før det skal fattes
-en beslutning, bør alternative løsninger være vurdert. Antatte konsekvenser på kort og lang sikt må
-være godt belyst i beslutningsgrunnlaget. I noen tilfeller bør det også vurderes å gå gradvis fram gjennom forsøksordninger for begrensede grupper. Slike
-forsøk må utformes slik at de gir mulighet til læring.
-På den måten kan man få nærmere kunnskap om
-reformen gir den ønskede virkning, før den gjennomføres i stor skala.
-Et godt forarbeid bidrar både til at reformer blir
-utformet på en best mulig måte, og til å lette gjennomføringen av dem. En effektiv gjennomføring er
-avhengig av god styring og en kompetent ledelse.
-Formålet med utredningsinstruksen er å framskaffe
-et godt grunnlag for beslutninger om statlige tiltak.
-Kommisjonen har merket seg kritikken fra Difi og
-Riksrevisjonen om manglende etterlevelse av den
-nåværende utredningsinstruksen. Kommisjonen er
-kjent med at instruksen er under revisjon, og at en i
-den forbindelse også vil vurdere tiltak som sørger for
-bedre etterlevelse av kravene i instruksen.
-
-19.1 Internasjonale og norske studier av
-reformgjennomføring
-Det foreligger en rekke internasjonale studier av
-faktorer som driver fram reformer i ulike land.
-OECD har identifisert økonomisk-politiske forutsetninger som kan være til nytte for politiske
-myndigheter i forberedelse og gjennomføring av
-reformer. Tompson (OECD 2009) har forsøkt å
-finne forklaringer på hvorfor en har lykkes i å
-gjennomføre reformer på noen områder, men ikke
-på andre, ved å se nærmere på 20 konkrete
-eksempler fra 10 OECD-land (Australia, Frankrike, Italia, Mexico, Nederland, Polen, Spania,
-Sverige, Tyskland og USA) i perioden 1990–2008.
-Studien omfatter pensjonsreformer, reformer i
-arbeidsmarkedet og produktmarkedsreformer.
-I studien trekkes det bl.a. følgende konklusjoner:
-
-[Side 383]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-–
-
-–
-
-–
-
-–
-
-Sjansen for å lykkes med å gjennomføre reformer
-øker betraktelig dersom regjeringen har fått et
-klart mandat fra velgerne. Dette har bl.a. sammenheng med at reformer sjelden gir store
-gevinster på kort sikt. En slik aksept på forhånd er spesielt viktig dersom husholdninger
-og arbeidstakere blir direkte berørt av reformen, som ved pensjonsreformer og arbeidsmarkedsreformer, og mindre viktig dersom
-virkningen for den enkelte er mer indirekte og
-vanskeligere å måle, som ved reformer i produktmarkedene. Det kan videre være gunstig
-for regjeringen å handle mens mandatet fra velgerne er friskt i minnet.
-Reformer bør være basert på solid forskning og
-grundige analyser. Gode analyser bidrar både til
-å bedre kvaliteten på reformer, til å øke sannsynligheten for at de får støtte og blir gjennomført og til at de forespeilede gevinstene blir realisert. Størst effekt oppnås dersom slike analyser gjøres av institusjoner med høy faglig
-autoritet, som er uavhengige av politiske partier og som nyter bred tillit.
-Flere reformer er blitt til gjennom formaliserte
-prosesser der regjeringer har invitert partene i
-arbeidslivet til å delta. En klar intensjon om hva
-en regjering ønsker å få ut av reformen, har
-vært en forutsetning for å lykkes i slike prosesser. Et ris bak speilet, om at regjeringen uansett
-vil gå videre med arbeidet, kan være et insentiv
-for å få til et slikt samarbeid. Et trepartssamarbeid med partene i arbeidslivet er særlig nyttig
-dersom reformen gjelder et område som berører partene, og de uansett vil måtte være involvert i gjennomføringen av reformen.
-Vellykkede reformer har vært ledsaget av god
-kommunikasjon om hvor viktig reformen er. I
-denne sammenhengen er det ikke minst viktig
-å få fram kostnaden for samfunnet uten en
-reform. Det er ofte krevende. Mens de som
-berøres av reformer ofte er lette å identifisere,
-er ikke kostnadene ved «status quo» like synlige. Det er for eksempel ikke alltid enkelt å forutse og beskrive hvilke nye bedrifter som vil
-oppstå eller utvikles som følge av en reform,
-eller hvem som vil få de nye jobbene.
-
-Arbeid med reformer kan på denne bakgrunn være
-omfattende og tidkrevende. Reformer som har lykkes, har gjerne tatt mer enn to år å forberede og
-gjennomføre. Før dette har det gjerne vært
-mange år med diskusjoner og studier, før myndighetene har konkretisert arbeidet fram mot en
-reform. Forsøk på reformer som har vært preget
-av hastverk, har ifølge Tompson ofte mislykkes.
-
-383
-
-Kapittel 19
-
-Resultater av reformarbeidet er i OECD-studien målt ved hvorvidt myndighetene har lykkes i
-å gjennomføre den aktuelle reformen, mens de
-samfunnsøkonomiske virkningene ikke inngår i
-studien. Samtidig pekes det på at selv om et reformarbeid er blitt stanset eller redusert i omfang, har
-arbeidet ikke nødvendigvis vært mislykket. Arbeid
-som er blitt gjort i en tidlig fase, kan snarere sies å
-ha vært et nødvendig første skritt på veien mot det
-som senere blir en mer omfattende reform. Utholdenhet er derfor nødvendig, ifølge studien.
-Press på offentlige finanser kan i utgangspunktet påskynde reformer for økt effektivitet og
-bedre ressursutnyttelse. Selv om reformer gir
-samfunnsøkonomiske gevinster over tid, vil de
-ofte innebære en budsjettmessig kostnad på kort
-sikt. En slik kostnad kan skyldes et behov for å
-kompensere de gruppene som kommer dårlig ut,
-for på den måten å bidra til å lette gjennomføringen. Dette kan gjøre det vanskeligere å iverksette
-reformer for land som har statsfinansielle problemer og kan trolig bidra til å forklare resultatene i
-flere empiriske studier som finner klare positive
-sammenhenger mellom solide statsfinanser og forekomsten av strukturreformer (se bl.a. IMF 2004 og
-Duval og Elmeskov 2005).
-Også Grüner (2013) legger vekt på betydningen av å ta hensyn til fordelingsvirkninger av reformer. Han ser særlig på reformer som er blitt gjennomført i enkelte gjeldsutsatte euroland de
-senere årene. Selv om slike reformer ofte øker
-verdiskapingen samlet sett, i hvert fall etter noe
-tid, vil gjerne noen grupper komme dårligere ut.
-Misnøye fra de tapende gruppene vil både gjøre
-det vanskeligere å gjennomføre reformene i første
-omgang, og i tillegg øke risikoen for at reformene
-vil bli reversert senere. Grüner viser i denne sammenhengen bl.a. til reformen av arbeidsmarkedet
-i Tyskland i årene 2003–2005, også kalt Hartzreformen, som omfattet flere tiltak for å øke
-arbeidsstyrken, redusere pensjonskostnadene og
-gjøre arbeidsmarkedet mer fleksibelt. Reformen
-førte til økt sysselsetting og lavere ledighet, og
-kan ha bidratt til at Tyskland kom bedre gjennom
-finanskrisen i 2008 og 2009 enn mange andre
-land. Samtidig stagnerte imidlertid reallønningene, til ugunst for de som allerede var i arbeid.
-Økende misnøye i disse gruppene bidro ifølge
-Grüner til at den sittende regjeringen tapte det
-neste valget. Flere av reformtiltakene er senere
-delvis blitt reversert, mens andre er under press.
-For å gjøre reformer mer robuste er det ifølge
-Grüner derfor viktig å ta hensyn til fordelingseffektene. Hvis noen grupper kommer særlig dårlig
-ut, kan det være at de bør kompenseres. EUs land-
-
-[Side 384]
-
-384
-
-Kapittel 19
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-bruksreform fra 2005 trekkes fram som et eksempel der dette ble gjort.
-Grüner skriver videre at hensynet til fordeling
-kan tale for at det i stedet for å arbeide for enkeltstående reformer, legges opp til reformpakker. Dersom
-en reform slår dårlig ut for én gruppe, kan en
-annen reform kompensere for dette. Mens for
-eksempel arbeidsmarkedsreformer ofte er gunstige for kapitaleiere og ugunstige for grupper av
-ansatte, kan produktmarkedsreformer virke motsatt. Det kan tale for å se disse i sammenheng.
-Hvis dette ikke lar seg gjøre, bør kompensasjon i
-form av økte overføringer til grupper som taper
-vurderes. Dette kan imidlertid være krevende,
-ettersom det kan innebære en eller annen form
-for skattlegging av reformvinnerne og således
-redusere gevinsten ved reformen, eller til og med
-endre innrettingen av den.
-Den politiske situasjonen kan også spille en
-rolle for hvor lett det er å gjennomføre reformer.
-Tompson mener at enighet om reformer innad i
-en regjering er viktig, slik at det ikke sendes ut
-motstridende signaler, og at dette gjennomgående
-synes å være enda viktigere enn at regjeringen
-har et bredt parlamentarisk grunnlag. Videre
-synes det å være lettere å få gjennomført reformer
-når en regjering er ny enn når den har sittet en
-stund. Dette støttes også av andre studier, bl.a.
-Alesina m.fl. (2006). Alesina m.fl. ser i sin studie
-på hvorfor land venter med å iverksette tiltak for å
-stabilisere store og økende budsjettunderskudd
-og stigende inflasjon. De finner at sjansen for at tiltak settes i verk er størst under økonomiske kriser, når det kommer en ny regjering, eller når
-regjeringen er sterk i den forstand at de er preget
-av konsensus og støttes av et flertall i parlamentet.
-Sverige kan tjene som eksempel i denne sammenhengen, som på 1990-tallet var tidlig ute med en
-omfattende pensjonsreform. De meget store statsfinansielle utfordringene landet hadde på den
-tiden var trolig en viktig årsak til at reformen lot
-seg gjennomføre så raskt og så tidlig.
-I publikasjonen «Going for Growth» gir OECD
-hvert år råd til medlemslandene om reformer som
-landene bør iverksette. Samtidig beskrives hvordan tidligere råd er blitt fulgt opp. Ifølge OECDs
-rapporter har færre OECD-land gjennomført
-vekstfremmende reformer i toårsperioden 2012–
-2013 enn de første årene etter finanskrisen i
-2008–2009. Reformaktiviteten har likevel fortsatt
-vært høy i Hellas, Portugal, Irland og Spania, som
-var blant de OECD-landene som ble hardest rammet av krisen. I Norden og kjernelandene i euroområdet, som ble mindre berørt av finanskrisen,
-har reformaktiviteten vært lav, og endog falt.
-
-Norge er blant de land som hadde lavest reformaktivitet de første årene etter finanskrisen.
-OECD-land som har gjennomført reformer, har
-prioritert utdanning og aktiv arbeidsmarkedspolitikk. Utenfor OECD-området har reformaktiviteten vært større, særlig i Kina og Mexico.
-Difi (2014) har vurdert reformer på virksomhetsplan i offentlig sektor i Norge, og sett på
-hvilke faktorer som har størst betydning for gode
-prosesser og et godt resultat. De legger vekt på at
-alle ledd er viktige i en slik sammenheng, både
-forberedelsen, gjennomføringen og oppfølgingen
-etterpå. God kvalitet på analysene i forkant av prosessen, dvs. fram mot beslutning, er avgjørende
-for å lykkes med reformer. Særlig viser det seg at
-det kan være tendenser til å operere med for lave
-kostnadsanslag og for høye gevinstanslag, slik at
-reformer startes opp uten å ha tilstrekkelige midler til gjennomføring. Dette kan skyldes en undervurdering av kompleksiteten, særlig i store reformer. Det er også eksempler på at viktige suksessfaktorer ikke er identifisert ved beslutning og
-iverksetting, som for eksempel behovet for gode
-IKT-systemer. En god prosess rundt utarbeidelsen av beslutningsgrunnlaget reduserer risikoen
-for at viktige forutsetninger og virkninger blir
-oversett.
-Difi peker også på at det ved en reform må settes av nok tid og ressurser til gjennomføring og
-kompetanseutvikling. En realistisk tidsplan for
-gjennomføringen bør ha innebygd en fleksibilitet
-som gjør det mulig å håndtere uforutsette problemer. Tidsplanen må også ta høyde for at reformer
-og løpende drift skal gjennomføres parallelt, og til
-en viss grad trekke på de samme ressursene.
-Det er også viktig med en tydelig rolle- og
-ansvarsdeling mellom forvaltningsnivåene, og
-mellom politisk og administrativ ledelse. Ikke
-minst peker Difi på betydningen av god ledelse og
-kommunikasjon. Selv om det kan være tids- og
-arbeidskrevende å basere seg på reell medvirkning fra ansatte og brukere i reformprosesser,
-vektlegger direktoratet at det er store fordeler
-med en aktiv involvering. Planlagt og tidlig involvering fremheves, særlig der reformer har store
-konsekvenser for ansatte i form av nedbemanning, sammenslåing og flytting av arbeidsplasser.
-Det er ifølge Difi viktig at reformer planlegges
-og gjennomføres på en måte som gir grunnlag for
-å vurdere effektene. Ideelt sett bør dette gjøres
-før reformen rulles ut i stor skala, for eksempel
-ved forsøksordninger som evalueres før endelig
-beslutning tas. Bruk av såkalte kontrollerte
-eksperimenter eller tidsavgrensede ordninger er
-mulige virkemidler, jf. omtale i boks 19.1.
-
-[Side 385]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-385
-
-Kapittel 19
-
-19.2 Erfaringer fra noen større reformer
-i Norge
-
-drivkrefter bak de ulike reformene, og hvilke forberedelser som ble gjort.
-
-Det er over tid blitt gjennomført en rekke reformer i Norge som har bedret konkurransen i
-næringslivet og økt produktiviteten i norsk økonomi. Økt konkurranse i tjenesteytende næringer
-har vært en viktig drivkraft for anvendelse av ny
-teknologi, for introduksjon av nye produkter og
-for forbedring av kvalitet og service. Bruk av
-informasjons- og kommunikasjonsteknologi og
-etablering av nye selskapsstrukturer med større
-konsern eller kjeder startet i 1980-årene og fikk
-bredt gjennomslag i 1990-årene. Mer hensiktsmessige reguleringer med økt vekt på konkurranse og markedsmekanismer i bl.a. finansmarkedene, kraftmarkedet, markedet for flytransport,
-markedene for elektronisk kommunikasjon, betalingsformidling og i dagligvarehandelen bidro til
-disse omstillingene og til å begrense mulighetene
-til å utnytte markedsmakt. Oppmyking i åpningstidsbestemmelsene for butikker i 1985 bidro til
-økt fleksibilitet for både kunder og bransjen selv.
-EØS-avtalen som trådte i kraft fra 1994, har
-vært av stor betydning for å gi like konkurransevilkår for næringsliv i europeiske land. Avtalen
-åpnet det norske markedet for europeiske varer
-og tjenester og de europeiske markedene for norske varer og tjenester. Norges aktive bidrag til
-opprettelsen av EØS-avtalen sprang ut av en frykt
-for at et stort indre marked i EU, som Norge risikerte å stå utenfor, kunne svekke norsk økonomi,
-særlig på lengre sikt. Det var forventninger til at
-reformene knyttet til det indre marked ville gi økt
-produktivitet, og det er grunn til å tro at de har
-hatt en slik effekt. På grunnlag av EØS-avtalen er
-det bl.a. laget klare retningslinjer for å regulere og
-begrense statsstøtte til bedrifter og næringer.
-EØS-avtalen har også bidratt til standardisering av
-produktkrav og nedbygging av ikke-tollmessige
-handelshindringer. Det er blitt åpnet for internasjonal konkurranse på finansmarkedet. Varehandel og finansiell tjenesteyting utmerker seg med
-særlig høy produktivitetsvekst på 1990-tallet.
-I det følgende redegjøres det for noen reformer som er gjennomført i Norge. Først følger en
-omtale av skattereformen i 1992 og pensjonsreformen i 2011, og deretter er sykehusreformen fra
-2002, NAV-reformen fra 2005 og samhandlingsreformen fra 2012 kort beskrevet. Deretter omtales
-kort to omstillinger av markeder av stor betydning i privat sektor, kraftmarkedet og telemarkedet. Til sist omtales en reform som ble fremmet,
-men som ikke ble gjennomført; kommunereformen av 1995. Omtalene illustrerer noen viktige
-
-19.2.1 Skattereformen av 1992
-Utover på 1970- og 1980-tallet var det i mange
-kretser en økende erkjennelse av at skattesystemet hadde alvorlige svakheter. Den store
-verdien av rentefradraget, særlig for høyinntektsgrupper, vanskeliggjorde styringen av kredittmarkedet og medvirket til den svært kraftige kredittveksten som fulgte fjerningen av kvantitative kredittreguleringer i 1984. Høy skatt (50 pst.) på overskudd i aksjeselskaper kombinert med et utall fradragsmuligheter for distriktsinvesteringer og
-andre mer eller mindre gode formål, gjorde det
-lite lønnsomt å flytte penger mellom selskaper.
-Kapitalen «frøs fast» i virksomhet som ofte var
-mindre lønnsom. Sterk pris- og lønnsvekst hadde
-på 1970-tallet forsterket virkningene av skatteprogresjonen for mange grupper. «Det var jo aldri
-meningen at skatteprogresjonen skulle ramme
-våre folk» som daværende LO-formann Tor
-Aspengren uttrykte det.
-Et forsøk på skattereform fra daværende
-finansminister Per Kleppe (A) høsten 1979 (Nasjonalbudsjettet 1980) møtte motstand fra partier
-både til venstre og til høyre, og det ble ikke gjennomført vesentlige endringer.
-Regjeringen Brundtland oppnevnte i 1981 en
-bredt sammensatt skattekommisjon under ledelse
-av tidligere arbeiderpartistatsråd Leif Aune og
-med Høyres Sverre Walter Rostoft som et sentralt
-medlem. Kommisjonens innstilling våren 1984
-inneholdt forslag til en straksløsning med reduserte skattesatser, begrensede fradragsmuligheter, lavere progresjon, samt økt bruttobeskatning
-gjennom økt medlemsavgift til folketrygden. Det
-ble også foreslått en tredobling av de reelle
-takstene for boliger, ved tilbakeføring til realnivået
-fra 1970, og fjerning av særlig sparestimulerende
-ordninger. Innstillingen møtte liten begeistring fra
-Willoch-regjeringen og mye motstand i ulike
-grupper som ble berørt av reduserte fradragsmuligheter.
-Etter regjeringsskiftet våren 1986 tok den nye
-Brundtland-regjeringen i statsbudsjettet for 1987
-et klart skritt i retning av mer bruttobeskatning.
-Stortinget ble invitert til en bred drøfting av prinsippene for personbeskatningen i St.meld. nr. 35
-(1986–87), som i stor grad bygde på Skattekommisjonens utredning. Drøftingene i Stortinget
-viste økende forståelse for at det var nødvendig
-med en bred reform av skattesystemet. Muligheten for reformer i selskapsbeskatningen var imid-
-
-[Side 386]
-
-386
-
-Kapittel 19
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-lertid avhengig av at man fant en teknisk modell
-for å dele næringsinntekt i en persondel og en
-næringsdel, der persondelen var underlagt ordinær personbeskatning. En ekspertgruppe ledet av
-professor Magnus Aarbakke bidro til å utvikle en
-modell for slik deling.
-Utredningen fra Aarbakke-gruppen ble presentert for Stortinget av regjeringen Brundtland i
-Nasjonalbudsjettet for 1990. Den ble så fulgt opp
-av finansminister Skauge i Syse-regjeringen i melding til Stortinget i 1990. Det var med visshet om
-bred støtte i Stortinget at en ny mindretallsregjering (Brundtland i 1991) kunne fremme de konkrete lovforslagene i skattereformen som tok til å
-gjelde fra og med 1992.
-Hovedtrekkene i reformen var en fjerning av
-mange fradrag, slik at skattegrunnlaget ble bredere og satsene lavere, og slik at skatteinntektene
-i hovedtrekk kunne opprettholdes. Det ble laget
-to inntektsbegreper; alminnelig inntekt med fradrag og en gjennomgående flat skattesats på 28
-pst. og personinntekt uten fradrag og med progresjon i form av toppskatt på bruttoinntekter over et
-visst nivå. Gjennom disse endringene ble verdien
-av de gjenstående fradragene, herunder rentefradraget, redusert til 28 pst. For høyinntektsgruppene hadde verdien av dette fradraget tidligere i
-perioder vært på over 70 pst.
-Like viktig var en enhetlig næringsbeskatning
-for aksjeselskaper, andelslag og personlig drevet
-næringsvirksomhet. Fjerning av mange fradrag
-og en lav og enhetlig skattesats gjorde slutt på innlåsingen av kapital og frigjorde kapital for flytting
-mellom virksomheter og til investeringer i ny virksomhet.
-Det er gjort flere empiriske studier som viser
-at skattereformen ga klare bidrag til økt produksjon og velferd. En studie av Holmøy og Vennemo
-fra 1995 anslår gevinsten å tilsvare 0,75 pst. høyere nivå på privat konsum sammenlignet med en
-situasjon uten reform. Denne velferdsøkningen
-springer ifølge studien ut av økt produktivitet som
-skyldtes at reformen bidro til at investeringene
-ble kanalisert til de sektorer der de kastet mest av
-seg.
-Reformen bidro også til at sentralbanken
-kunne bruke renten mer effektivt som styringsverktøy i penge- og kredittpolitikken.
-Senere skattereformer har bygd videre på
-reformen fra 1992, men rettet opp svakheter som
-etter hvert kom til syne, bl.a. gjennom utnytting
-av mulighetene for skattefritt utbytte. Reformene
-har i stor grad bygd på den brede politiske plattformen som ble etablert i 1990–91.
-
-De faglige utredningene som ble gjort før
-reformen, og som viste nye muligheter i skattepolitikken, var av stor betydning for at man lyktes i å
-gjennomføre en bredt anlagt skattereform i 1992.
-Samtidig bidro det kraftige økonomiske tilbakeslaget på slutten av 1980-tallet og tegn til en
-begynnende bankkrise til et klima med press på
-det politiske miljøet for å gjennomføre reformer
-som kunne bidra til en opprettholdbar høyere
-økonomisk vekst og en mer stabil økonomisk
-utvikling. Dette underbygde en erkjennelse hos
-de to store partiene, Arbeiderpartiet og Høyre,
-om at det var mer å vinne på samarbeid om et nytt
-og mer stabilt skattesystem enn å profilere uenighet. Mellompartiene, med Kristelig Folkeparti i
-spissen, var også pådriver for et bredt forlik. SV
-og Fremskrittspartiet valgte å profilere egne
-standpunkter.
-
-19.2.2 Pensjonsreformen
-Prosessen med pensjonsreformen startet med
-nedsettelsen av Pensjonskommisjonen i 2001.
-Stortinget vedtok reformen i 2009, med ikrafttredelse fra 2011. Bakgrunnen var en erkjennelse av
-at det norske pensjonssystemet ikke var bærekraftig over tid, bl.a. som følge av en aldrende befolkning. Til tross for at statsfinansene i utgangspunktet var gode, og at en ikke sto overfor noe akutt
-problem, lyktes det å lose en stor reform av pensjonssystemet gjennom det politiske systemet,
-med bred tilslutning fra de politiske partiene og
-uten å bli møtt med omfattende streiker og
-demonstrasjoner.
-Pensjonskommisjonen var sammensatt av
-representanter fra alle partiene på Stortinget
-(unntatt Kystpartiet) og fire uavhengige eksperter. Arbeidslivets parter var ikke med. I sin endelige rapport, NOU 2004: 1 Modernisert folketrygd,
-samlet kommisjonen seg om en reform av folketrygdens pensjonssystem som innebar tre prinsipielle endringer: a) overgang til et nytt opptjeningssystem med sterkere sammenheng mellom
-inntekten gjennom hele livet og opptjeningen av
-pensjon (alleårsregel), b) innføring av levealdersjustering som innebærer at både usikkerhet og
-kostnader knyttet til fremtidige økninger i levealderen bæres av pensjonistene og c) innføring av et
-nøytralt system for uttak av pensjon i folketrygden
-fra 62 år, der den enkelte selv betaler for sitt valg
-av uttakstidspunkt.
-Pensjonskommisjonen konsentrerte seg om
-folketrygdens pensjonssystem, mens spørsmål
-om tilpasning av tjenestepensjonsordningene i privat og offentlig sektor, tilpasning av skattereglene,
-
-[Side 387]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-forholdet til uførepensjonsordningen mv. ble overlatt til den videre oppfølgingsprosessen.
-Den politiske prosessen i regjering og Storting
-førte til noen justeringer sammenlignet med det
-opprinnelige forslaget fra pensjonskommisjonen. I
-stortingsforliket i 2005 ble det gitt signaler om at
-den sosiale fordelingsprofilen skulle forbedres, og
-regjeringen Stoltenberg II valgte senere å øke
-opptjeningsprosenten noe for å motvirke at noen
-inntektsgrupper skulle komme ut som tapere,
-samtidig som taket for pensjonsopptjening ble noe
-redusert. Regjeringen tok dessuten senere initiativ til å øke minstepensjonen og å innføre en delvis
-skjerming av uførepensjonistene mot levealdersjusteringen. Ifølge Pedersen (2014) var dette
-nødvendige kompromisser for å få med fagbevegelsen på reformen. Samlet bidro disse justeringene til at innsparingen ble mindre og arbeidsinsentivene svakere enn i Pensjonskommisjonens
-forslag. Stortingsforliket i 2005 ga imidlertid ikke
-klare svar på spørsmål om bl.a. tilpasning av tjenestepensjonsordningene i privat og offentlig sektor, tilpasning av skattereglene og forholdet til uførepensjonsordningen.
-I forbindelse med tariffoppgjøret 2008 ga
-regjeringen løfte om å videreføre de statlige subsidiene til AFP-ordningen og å mildne innfasingen
-av levealdersjusteringen for eldre alderskohorter.
-I tariffoppjøret i privat sektor ble partene enige
-om å legge om AFP-ordningen fra en ren tidligpensjonsordning for 62- til 66-åringer med pro
-rata-avkorting av ytelsen mot arbeidsinntekt, til en
-supplerende alderspensjon uten avkorting mot
-arbeidsinntekt, med aktuariell justering av årlig
-ytelse avhengig av uttaksalder.
-Offentlig ansatte i Norge med full pensjonsopptjening er garantert 66 pst. av sluttlønnen i
-alderspensjon. Dette kalles bruttogaranti-ordningen. Denne garantien strider mot prinsippet i pensjonsreformen om at pensjonen skal stå i forhold
-til inntekten over hele den yrkesaktive karrieren.
-Offentlig ansatte har også en AFP-ordning som tilsvarer den tidligere AFP-ordningen i privat sektor,
-med de samme disinsentivene til å fortsette i
-arbeid etter fylte 62 år. Offentlige ansatte kan dermed fortsatt ikke kombinere pensjon og arbeid på
-samme måte som ansatte i privat virksomhet.
-Offentlig tjenestepensjon var et tema i tarifforhandlingene i 2009, men regjeringen Stoltenberg
-II måtte gi opp forsøket på å tilpasse AFP-ordningen og tjenestepensjonsordningene i offentlig
-sektor til prinsippene om alleårsregel og nøytralt
-uttak. I tråd med stortingsforliket i 2005 ble det
-imidlertid innført levealdersjustering av de offent-
-
-387
-
-Kapittel 19
-
-lige tjenestepensjonene og nye reguleringsregler
-for løpende pensjoner.
-Pensjonssystemet er dermed ulikt for offentlig
-og privat sektor. Dette medfører bl.a. at det er
-enda vanskeligere enn tidligere å bevege seg mellom privat og offentlig sektor. Spesielt vanskelig
-er det blitt for erfarne arbeidstakere å gå fra en
-offentlig til en privat arbeidsplass. Ansatte låses på
-den måten inne i offentlig sektor og i bedrifter
-med AFP-rett i privat sektor. Dette gjør at pensjonsreformen fortsatt kan anses som ufullendt.
-Berg m.fl. (2014) har sett på virkningen av
-reformen på arbeidsinnsatsen til eldre arbeidstakere, og finner at andelen som fortsetter i arbeid
-etter fylte 62 år er klart høyere i privat sektor med
-AFP enn det den var før reformen. Ved å sammenligne arbeidstakere som er omfattet av privat AFP
-og offentlig ansatte, som har beholdt gammel
-AFP-ordning, er det ifølge studien klare indikasjoner på at de endrede økonomiske insentivene er
-en viktig årsak til veksten i sysselsettingen blant
-eldre de siste årene. Arbeids- og sosialdepartementet har gitt Forskningsrådet i oppgave å evaluere pensjonsreformen opp mot de sentrale målene
-om økonomisk og sosialt bærekraftig pensjonssystem, å legge til rette for en fleksibel og individuelt tilpasset overgang fra arbeid til pensjon, å
-motivere til arbeid, god fordelings- og likestillingsprofil samt enkle hovedprinsipper og god informasjon.
-Pensjonsreformen bygde på grundige utredninger. Den brede politiske forankringen allerede
-fra starten av, ved at Pensjonskommisjonen
-bestod av både uavhengige eksperter og representanter fra partiene på Stortinget, bidro trolig til
-å lette gjennomføringen. Partene i arbeidslivet var
-ikke med i kommisjonen, men det var politisk
-kontakt med dem i den etterfølgende behandlingen i regjering og Storting. Dette bidro til en viss
-utvanning av kommisjonens forslag, men forhindret samtidig streiker og konflikter. Partene har
-fram til nå vært motvillig til å samordne pensjonssystemet i offentlig sektor med privat sektor.
-
-19.2.3 Sykehusreformen
-Sommeren 2000 varslet daværende statsminister
-Jens Stoltenberg at det innen to år skulle etableres
-en modell for offentlig sykehusdrift som både var
-mer robust og mer effektiv enn gjeldende modell.
-Ett år senere, i juni 2001, fikk regjeringen Stoltenberg I, med støtte fra Høyre og FrP, vedtatt lov om
-helseforetak i Stortinget. Sykehusreformen ble
-gjennomført fra 1. januar 2002 og var en omfattende reform av helsesektoren.
+Bom, P.R. D. og Ligthart, J. E. (2008): *How productive is public capital? a meta-analysis*. CESifo working paper, No. 2206.
+
+Bonaccorsi, A., Daraio, C. og Simar, L. (2014): *Efficiency and economies of scale and scope in European universities. A directional distance approach*. Sapienza Università di Roma, technical Report 8.
+
+Bonesrønning, H. og Vaag Iversen, J. M (2010): *Prestasjonsforskjeller mellom skoler og kommuner*: *Analyse av nasjonale prøver 2008. SØF-rapport nr. 01/10.*
+
+Bonesrønning, H. og Vaag Iversen, J. M (2011): *SØF-rapport 05/11 Kommunale skoleeiere: Nye styringssystemer og endringer i ressursbruk*. Trondheim: Senter for økonomisk forskning.
+
+Bonesrønning, H., Vaag Iversen, J.M (2012): *SØF-rapport nr. 04/12 Kommunal variasjon i elevresultater, ressursinnsats og styringssystemer. *Trondheim: Senter for økonomisk forskning.
+
+Borge, L. E., Nyhus, O.H., Pettersen, I. (2014): *Effektivitet og effektivitetsutvikling i kommunale tjenester: Analyser for 2010 – 2012*, Notat, Senter for økonomisk forskning, NTNU.
+
+Borge, L. E., Rattsø, J. og Falch, T. (2002): *Samfunnsøkonomisk vurdering av utbyggingsavgifter*, ALLFORSK.
+
+Borge, L. E. (2010). *Growth and design of earmarked grants: The Norwegian experience*, i J. Kim, J. Lotz and N.J. Mau (red), General Grants versus Earmarked Grants: Theory and Practice, The Korea Institute of Public Finance og Indenrigs- og Sundhedsminsiteriet.
+
+Borge, L. E., Håkonsen, L., Løyland, K. og Stokke, H.E. (2013) *Lokale skatter og insentiver til næringsutvikling,* Rapport 02/13, Senter for økonomisk forskning, NTNU.
+
+Borge, L. E. (2014) *Effektivitet i kommunesektoren*. Notat for produktivitetskommisjonen.
+
+Borge, L. E. og Hopland, A.O. (2014): *Fiscal adjustment and balanced-budget-rules: Evidence from a Norwegian reform*, preliminary version, NTNU/NHH.
+
+Borge, L. E., Falch, F. og Tovmo, P. (2008): *Public sector efficiency: The roles of political and budgetary institutions, fiscal capacity, and democratic participation*, Public Choice 136.
+
+Borge, L. E. og Haraldsvik, M. (2007): *Effektivitetsforskjeller og effektiviseringspotensial i barnehagesektoren*. Rapport 02/07, Senter for økonomisk forskning, NTNU.
+
+Borge, L .E. og Haraldsvik, M. (2009): *Efficiency potential and determinants of efficiency: An analysis of the care for the elderly sector in Norway*, International Tax and Public Finance 16.
+
+Borge, L. E. og Rattsø J. (2005). *Kommunene økonomiske tilpasning til tidsavgrensede statlige satsinger*, Rapport 03/05, Senter for økonomisk forskning, NTNU.
+
+Borge, L. E. og Rattsø J. (2008). *Property taxation as incentive for cost control: Empirical evidence for utility services in Norway*, European Economic Review 52, 1035 – 1054.
+
+Borge, L. E., Naper, L.R. (2006): *Efficiency potential and efficiency variation in Norwegian lower secondary schools*, FinanzArchiv 62, 221 – 249.
+
+Borge, L. E. og Haraldsvik, M.(2006). *Empirisk analyse av handlingsplanen for eldreomsorgen*, Rapport 06/06, Senter for økonomisk forskning, NTNU.
+
+Borge, L. E., Nyhus, O. og Pettersen, I. (2015): *Effektivitet i kommunale tjenester*: analyser for 2010 – 2013.
+
+Borge, L. E., Pettersen, I. (2012):* Effektivitet i kommunale tjenester: Analyser for 2009 og 2010*. SØF-rapport nr. 03/12, Senter for økonomisk forskning AS.
+
+Borge, L. E., Pettersen, I., Tovmo, P. (2011): *Effektivitet i kommunale tjenester*. SØF-rapport nr. 02/11, Senter for økonomisk forskning AS.
+
+Boschma, R. og Frenken, K. (2011): *The emerging e*mpirics of evolutionary economic geography. Papers in Evolutionary Economic Geography 11.01. Utrecht University. Urban & Regional reserach centre Utrecht.
+
+Boskin, M., Dulberger, E.R., Gordon, R.J., Griliches, Z. og Jorgenson, D. (1996): *Toward A More Accurate Measure Of The Cost Of Living*.
+
+Bouis, R. og Duval, R. (2011): *Raising Potential Growth After the Crisis: A Quantitative Assessment of the Potential Gains from Various Structural Reforms in the OECD Area and Beyond*. OECD Economics Department Working Papers 835.
+
+Boulés, R., Cette, G., Lopez, J., Mairesse, J. og Nicoletti, G. (2010): *Do product marked regulations in upstream sectors curb productivity growth? Panel data evidence for OECD countires.* NBER Working Paper No. 16520.
+
+Braconier, H., Nicoletti, G. Westmore, B. (2014): *Policy Challenges for the Next 50 Years,* OECD Economic Policy paper No. 9, OECD juli 2014.
+
+Braess, D. (1969): *Über ein Paradoxon aus der Verkehrsplanung*. Unternehmensforschung 12.
+
+Brander, A.S., Brekke, H. og Naug, B.E (2013): *Hvordan vil omsetningen i norske bedrifter bli påvirket av et fall i oljeprisen*? Aktuell kommentar fra Norges Bank 4/2013.
+
+Brasch, T. (2014a): *The Norwegian Productivity Puzzle – not so puzzling after all*. Manuskript, Statistisk sentralbyrå.
+
+Brasch, T. (2014b): *The Norwegian Productivity Puzzle – not so puzzling after all*, Kommer i serien Discussion Papers, Statistisk sentralbyrå.
+
+Bratsberg, B., Raaum, O. (2012): *Immigration and Wages: Evidence from Construction*, The Economic Journal Vol. 122(565), 2012.
+
+Braunerhjem, P., Heum, P. og Ylä-Anttila, P. (1996):«*Internationalization of Industrial Firms. Implications for growth and industrial structure in the Nordic countries*». The Research Institute of the Finnish Economy (ETLA), Discussion Papers 551.
+
+Brekke, I., Røed, M. og Schøne, P. (2013): *Påvirker innvandring investering i utdanning*? Søkelys på arbeidslivet nr. 3 2013.
+
+Brugård, K.H. (2013): *Does School Choice Improve Student Performance?* Artikkel til Ph.d.-avhandling ved NTNU.
+
+Bruns, C., Himmler, O. (2011): *Newspaper circulation and local government efficiency*, The Scandinavian Journal of Economics Vol 113(2).
+
+Brunstad, R. J. og Gaasland, I. (2006): *WTO og norsk landbruk. Liva laga eller kroken på døra?* Økonomisk forum nr. 1 2006.
+
+Brunstad, R. J. og Vårdal, E. (2010): *Lite målrettet styring av jordbruket: Riksrevisjonens rapport om jordbrukspolitikken. *Samfunnsøkonomen nr. 7/2010.
+
+Brynjolfsson, E. og McAfee, A. (2014): *The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies*, W. W. Norton & Company.
+
+Bråten, B., Drange og N.,Haakestad, H., Telle, K. (2014): *Gratis kjernetid i barnehager*. Sluttrapport. Fafo-rapport 2014:44.
+
+Buccirossi, P., Ciari,L., Duso, T., Spagnolo, G. og Vitale, C. (2013): *Competition policy and productivity growth*: An empirical assessemnt, The Review of Economic and Statistics, Vol. 94(4).
+
+Budsjettnemnda for jordbruket (2014): *Resultatkontroll for gjennomføring av landbrukspolitikken.*
+
+Budsjettnemnda for jordbruket (2014): *Totalkalkylen for jordbruket 2014.*
+
+Bye, B. og Fæhn, T. (2012): *Flere forskere – mer forskning?* Samfunnsøkonomen nr. 9 2012. Samfunnsøkonomene.
+
+Bygballe, L., Goldeng, E. (2011): *En kunnskapsbasert bygg-, anlegg- og eiendomsnæring*, Handelshøyskolen BI, Forskningsrapport 2/2011.
+
+Bygganalyse (2011). *Tema 2011 – hvorfor øker boligprisen*.
+
+Byggenæringens Landsforening m. fl. (2014). *Enkelt å være seriøs.*
+
+Bütikofer, A. Polovkova, D. og Salvanes, K.G. (2014): *What is the City but the People?* Changes in Urban Wage Premium and Migrant Selection Since the 1960s, mimeo, Norwegian School of Economics.
+
+Bøhren, Ø. (2011): *Eierne, styret og ledelsen. Corporate governance i Norge*. Fagbokforlaget.
+
+Bøler, E.A, Moxnes, A., Ulltveit-Moe, K.H. (2014): ‘*Technological change, trade in intermediates and the joint impact on productivity’*, CEPR Discussion paper no. 8884.
+
+Bånerud, Ø. og Rudén, O. (2013): *Kostnadsvurdering av boligblokk med kjeller* AS Bygganalyse.
+
+Calderóna, C., Moral-Benitob, E. og Servén, L. (2011): *Is infrastructure capital productive? A dynamic heterogeneous approach.* Policy Research Working Paper 5682,The World Bank.
+
+Capgemini Norge (2014): Utredning om effektivisering mv av de administrative funksjonene i departementsfellesskapet.
+
+Cappelen, Å, Fjærli, E., Foyn, F., Hægeland, T., Møen, J., Raknerud, A., og Rybalka, M. (2008): *Evaluering av Skattefunn: Hovedrapport (med delrapporter)*. SSB Rapporter 2008/2.
+
+Cappelen, Å. (2014): *Innovasjonssystem og innovasjonspolitikk*, invitert innlegg på kommisjonens nettsider.
+
+Cappelen, Å., Eika, T. og Prestmo, J. (2013): *Petroleumsvirksomhetens virkning på norsk økonomi og lønnsdannelse, framtidig nedbygging og følsomhet for oljeprissjokk* i Vedlegg til NOU 2013: 13 Lønnsdannelsen og utfordringer for norsk økonomi.
+
+Cappelen, Å., Raknerud, A. og Rybalka, M. (2013): *Returns to public R&D grants and subsidies*. Discussion papers 740, Statistisk sentralbyrå.
+
+Carlsen, F., Rattsø, J. og Stokke, H.E. (2014): *Education, experience and dynamic urban wage premium*. Department of Economics, Norwegian University of Science and Technology.
+
+Caselli, F. (2005): *Accounting for Cross-Country Income Differences*. Handbook of economic growth, Vol.1, Part A.
+
+Causa, Orsetta, Henrik, Araujo, S., Cavaciuti, A., Ruiz, N., Smidova, Z. (2014): *Economic Growth from the Household Perspective:* *GDP and income distribution developments across OECD countries*. OECD Economics Department Working Papers No. 1111.
+
+Caves, R. (1974): M*ulitnational Firms, Compeition and Productivity in the Host Countr*y. Economica 41: 176 – 193.
+
+Chetty, R., Friedman, J.N., Rockoff, J.E. (2014): *The Long-Term Impacts Of Teachers*. Se nettsted for bl.a. artikler publisert i American Economic Review.
+
+Christensen, Lægreid (2002): *Reformer og lederskap*, Oslo. Universitetsforlaget.
+
+Ciccone, A., Hall, R. E. (1996): *Productivity and the Density of Economic Activity*. The American Economic Review, Vol. 86(1), March 1996*.*
+
+Center for International Development (2013): *The Atlas of Economic Complexity*.
+
+Cingano, F. (2014): *Trends in Income Inequality and its Impact on Economic Growth*. OECD Social, Employment and Migration Working Papers, No. 163.
+
+Civitas (2014): *Kommuneplanens arealdel som grunnlag for helhetlige bymiljøavtaler. Kartlegging, vurdering, anbefalninge*r. Utredning for Kommunal- og moderniseringsdepartementet.
+
+Clemet, K. (2007): Budsjettprosessen: I verdens rikeste land. Blogginnlegg publisert på Civita.no 01.03.2007.
+
+Colbjørnsen, T. (2014a): *Samfunnsoppdrag og forretning. Topplederes handlingsrom og gjennomføringskraft i statlig eide sektorselskaper*. Forprosjektrapport, Arbeidsgiverforeningen Spekter.
+
+Colbjørnsen, T. (2014b): *Demokrati og forutsigbarhet*. Dagens Næringsliv, 23. mars 2014.
+
+Combes, P., Duranton, G., Gobillon, L., Roux, S. (2010): *Estimating Agglomeration Economies with History, Geology, and Worker Effects*. I Glaeser, E. L. (red) Agglomeration Economics. The University of Chicago Press.
+
+Copenhagen Economics (2007): *Ekstern utredning om virkningen av Konkurransetilsynets håndheving*.
+
+Cowen, Tyler (2013): *Average is over: Powering America beyond the age of the great stagnation*, Penguin Group, New York.
+
+Dagbladet (2010): *Troms Kraft engasjerte First House til å påvirke sine eiere. *Dagbladet, 17. september 2010.
+
+Dagens Næringsliv (2014): *Troms Kraft: Tapte en halv milliard, trekker seg*. Dagens Næringsliv, 26. mai 2014.
+
+Dagligvarefasiten (2014): *Dagligvarehandelen*. Trade press AS.
+
+Dagligvarerapporten (2014): *Nielsen Company*. Oslo.
+
+Dahler-Larsen, P. (2014): *NAV-evalueringen som eksempel på evaluering af politiske reformer*, Foredrag på avslutningskonferanse for Nav-evalueringen 12. juni 2014.
+
+Damvad, Pöyry og Agenda Kaupang (2010): *Evaluering av Innovasjon Norge*. Rapport utarbeidet for NHD. Econ-rapport R-2010 – 054.
+
+Danielsen, Å., Hagen, T. P., Sørensen, R. (2004): *Den norske sykehusreformen: Hva som er galt, og hvordan den kan forbedres? *Økonomisk Forum nr. 8 2004.
+
+Dansk Arbejdsgiverforening (2011): *Arbejdsmarkedsrapport 2011: Vækst og velstand – udfordringer for den offentlige sektor. *DA Forlag.
+
+Danske produktivitetskommissionen (2013): *Danmarks produktivitet – hvor er problemerne?*, Analyserapport 1.
+
+Davis, J. C., Henderson, J. V. (2008): *The agglomeration of headquarters*. Regional Science and Urban Economics 38 (2008).
+
+De la Fuente, A (2011): *Human Capital and Productivity*. Nordic Economic Policy Review 2/2011. Nordisk ministerråd.
+
+De la Fuente, A., Domenech, R. (2006): *Human capital in growth regressions: how much difference does data quality make?* Journal of the European Economic Association March 2006.
+
+Deloitte (2013): *Deloittes årlige undersøkelse om virksomhetsstyring i staten.*
+
+Department of Trade and Industry (1998): *Rethinking Construction: The Report of the Construction Task Force.*
+
+Difi (1999): *Rapport 1999:16 Statlig eierskap og sektorstyring. En studie av fem deregulerte politikkområder.*
+
+Difi (2011):* Statlege selskap og føretak med sektorpolitiske mål. Ei kartlegging av styringshøve og faktisk bruk av verkemiddel*. Difi rapport 2011:5.
+
+Difi (2012): Rapport 2012:8 *Graves det dypt nok?*
+
+Difi (2012a): *Graves det dypt nok? *Rapport 2012:8, Difi.
+
+Difi (2012b): *Ute av kontroll? En artikkelsamling om kontroll og rapportering i staten.* Difi rapport 2012:14.
+
+Difi (2013a): *Innbyggerundersøkelsen 2013, Hva mener brukerne? *Difi rapport 2013:7.
+
+Difi (2013b): *Medarbeiderundersøkelsen i staten 2013*. Difi rapport 2013:8.
+
+Difi (2014): *Mot alle odds? Veier til samordning i norsk forvaltning. *Difi rapport 2014:7.
+
+Direktoratet for økonomistyring (2011): *Bruk av informasjon om produktivitet i styringen av statlige virksomheter – en kartlegging*. DFØ-Rapport 3/11.
+
+DNB (2014): *Årsrapport 2013. DNB-konsernet.*
+
+Domberger, S. og Jensen, P. (1997): *Contracting out by the Public Sector: Theory, Evidence, Prospects*, Oxford Review of Economic Policy, VOL. 13(4).
+
+Dovre Group, Transportøkonomisk institutt (2012): *Regionpakke Bergen. Kvalitetssikring av beslutningsunderlag for konseptvalg (KS1)*.
+
+Downs, A. (2004): *Why Traffic Congestion is Here to Stay … and Will Get Worse*. Access no 25.
+
+Drange, N. (2013): *Evaluering av forsøk med gratis kjernetid i barnehage. Foreløpige analyser av sammenhengen mellom gratis kjernetid og skoleresultatene på 1. trinn*. Rapport 56/2013, Statistisk sentralbyrå.
+
+Duranton, G. og Puga, D. (2004): *Micro-Foundations of Urban Agglomeration Economies*. Henderson, J. V. og J-F. Thisse (red) *Handbook og Urban and Regional Economics Vol 4, Cities and Geography.*
+
+Duranton, G. og Puga, D. (2005): *From sectoral to functional urban specialisation*. Journal of Urban Economics 57 (2005)*.*
+
+Duranton, G. og Puga, D. (2013): *The growth of cities.*
+
+Dustman, C., Frattini, T. og Preston, I. (2012): *The Effect of Immigration along the Distribution of Wages*, Review of Economic Studies, 2012.
+
+Duval, R. og Elmeskov, J. (2005): «*The Effects of EMU on Structural Reforms in Labour and Product Markets*», OECD Economics Department Working Papers, No. 438.
+
+Eaton, J. Kortum, S. og Kramarz, F. (2011): *An Anatomy of International Trade: Evidence From French Firms*. Econometrica, Econometric Society, vol. 79(5).
+
+Econ (2011): *Kartlegging av potensial for videre utskilling av tjenesteproduksjon fra offentlig forvaltning*. Econ-rapport 2011 – 060.
+
+Econ Pöyry (2010): *Evaluering av sysselsettingsordningene for sjøfolk.* Econ-rapport 2010 – 023
+
+Economist Intelligence Unit (2014): *The Global Food Security Index.*
+
+Edvardsen, D.F., Førsund, F.R. og Aas, E. (2000): *Effektivitet i pleie- og omsorgssektoren*, Rapport 2/2000, Frischsenteret, Universitetet i Oslo.
+
+Edvardsen, D.F., Førsund, F.R. og Kittelsen, S. A.C. (2010): *Effektivitets- og produktivitetsanalyser på StatRes-data*. Frisch Rapport 2/2010.
+
+Edvardsen, D.F., Førsund, F.R., Kittelsen og S. A.C. (2014): *Produktivitetsanalyse av Universitets- og høgskolesektoren 2004 – 201*3. Rapport 2/2014, Frischsenteret.
+
+EFTA Surveillance Authority (2014): *EFTA Surveillance Authority decision. Dec. No. 273/14/COL*.
+
+Eielsen, G., Kirkebøren, L.J., Leuven, E, Rønning, M., Raaum, O. (2013): *Effektevaluering av intensivopplæringen i overgangsprosjektet, Ny GIV: Første delrapport*, Rapport 2013/54. Statistisk sentralbyrå.
+
+Eika, T., Prestmo, J. og Tveter, E. (2010) Ringvirkninger fra petroleumsvirksomheten- Hvilke næringer leverer? Rapporter 8/2010, Statistisk sentralbyrå.
+
+Ekspertgruppe for kommunereform (2014): *Kriterier for god kommunestruktur. Delrapport fra ekspertutvalget, mars 2014.*
+
+Ekspertutvalg for kommunereform (2014): *Kriterier for god kommunestruktur*. Sluttrapport fra ekspertutvalget.
+
+Engebretsen, Ø. (2013): *Bystrukturer og transport – effekter av ulik arealbruk. *Foredrag på nettverksamling i Framtidens byer* *Tilrettelegging for sykkel og arealplanlegging*, *Kristiansand 18. oktober 201.3
+
+Engebretsen, Ø. og Gjerdåker, A. (2012*)*:* Potensial for regionforstørring*. TØI-rapport 1208/2012*.* Transportøkonomisk Institutt.
+
+Enova (2014): *Enova investerer 1,55 milliarder i Hydros pilotanlegg på Karmøy*. Enova aktuelt 2014.
+
+EU (2014): *Innovation Union Scoreboard 2014.*
+
+Europakommisjonen (2014): *2013 EU Industrial R&D Investment Scoreboard*. Joint Research Centre, Institute for Prospective Technological Studies.
+
+European Environment Agency (2012): *Climate change, impacts and vulnerability in Europe 2012*. An indicator-based report. EEA Report No 12/2012.
+
+Eurostat (2001): *Handbook on Prices and volume measures in national accounts*.
+
+Fagerberg, J. (2013): *Innovation – a New Guide*. TIK Working Papers On Innovation Studies No. 20131119, Universitetet i Oslo, Friberg, Jon.
+
+Fagerberg, J., Mowery, D. og Verspagen, B. (2009): *Innovation, Path Dependency, and Policy*, Oxford University Press.
+
+Falch, T. (2014): Produktivitet i utdanningssystemet. Notat til produktivitetskommisjonen.
+
+Falch, T. og Rattsø, J. (1996): «*Sources of cost expansion*: Primary education in Norway 1946 – 1990». Education Economics, 4.
+
+Falch, T. og Rattsø, J. (1997): *Political economic determinants of school spending in federal states: Theory and time-series evidence*. European Journal of Political Economy, 13.
+
+Falch, T. og Strøm, B.(2013): *Kvalitetsforskjell mellom videregående skoler*?* *Tidsskrift for Samfunnsforskning 4/2013.
+
+Farsund, A. A. og Leknes, E. (2010) *Norske byregioner*. *Utviklingstrekk og styringsutfordringer.*
+
+Feldman, M. P. og Audretsch, D. B. (1999): *Innovation in cities: Science-based diversity, specialization and localized competition*. European Economic Review 43(2).
+
+Fevang, E., Strøm, S., Sæther, E.M. (2008): *Er kommunesektoren og/eller staten lønnsledende. En sammenligning av lønnsnivå for arbeidstakere i kommunal, statlig og privat sektor. *PWC og Frischsenteret.
+
+Finne, H. (2011): *Utfører norske bedrifter mer forskning og utvikling enn de rapporterer? *Forskningspolitikk 3/2011.
+
+Fiva, J. H. og Rønning M. (2008). *The incentive effects of property taxation: Evidence from Norway*, Regional Science and Urban Economics 38.
+
+Fjose, S., Guldbrandsen, M. U., Mellbye, C, Jacobsen, E., Skogstrøm og J.E. ( 2013): *Er utvidet nettolønnsordning samfunnsøkonomisk lønnsomt?* Menon-publikasjon 2013.
+
+Flak, L. S. (2012): *Gevinstrealisering og offentlige IKT-investeringer*, Universitetsforlaget.
+
+FN, OECD, IMF, Verdensbanken og EU-kommisjonen (1993): *System of National Accounts 1993*.
+
+Folkehelseinstituttet (2014): *Psykisk helse hos barn og unge* – Folkehelserapporten 2014
+
+Forskningsrådet (2007): *Resultatevaluering av sykehusreformen. Tilgjengelighet, prioritering, effektivitet, brukermedvirkning og medbestemmelse*. Norges Forskningsråd.
+
+Frenken, K., van Oort, F. og Verburg, T. (2007): *Related Variety, Unrelated Variety and Regional Economic Growth*. Regional Studies, Vol. 41.5*.*
+
+Frey, C. B., Osborne og M. A. (2013): *The Future Of Employment*: How Susceptible Are Jobs To Computerisation?
+
+Friberg, J.H., Dølvik, J.E og, Eldring, L. (2013): *Arbeidsmigrasjon til Norge fra Øst- og Sentral-Europa*, Temanotat Forskningsrådet.
+
+Fridstrøm, L. og Elvik, R. (1997): *The barely revealed preference behind road investment priorities*. Public Choice, 92 (1 – 2).
+
+Fürst og Høverstad (2013): *Friere brukervalg i hjemmetjenesten*, KS FoU-prosjekt nr. 124016.
+
+Fæhn, T., Jørgensen, J., Strøm, B. og Åvitsland, T. (2001): *Effektive staser for næringsstøtte 1998.* Økonomiske Analyser 4/2001, Statistisk sentralbyrå.
+
+Gaasland, I. (2009): *Agriculture versus fish – Norway in WTO.* Food Policy 34 (2009).
+
+Gaasland, I. (2011): *Jordbrukspolitikk, matvarepriser og vareutvalg. Dagligvarehandel og mat 2011. Perspektiver for verdikjedene for matvarer*. Artikkelsamling.
+
+Gabrielsen, E. (2011): *Matkjedeutvalget og konkurransen i norsk matsektor: Konkurranseøkonomisk perspektiv. Dagligvarehandel og mat 2011. Perspektiver for verdikjedene for matvarer*. Artikkelsamling.
+
+Gabrielsen, E. (2013): *Beregninger presentert ved offentliggjøringen av de norske PIAAC-resultatene 2013.*
+
+Gautun, H., Bogen, H. og Grødem, A.S. (2013): *Konsekvenser av konkurranseutsetting, Kvalitet, effektivitet og arbeidsvilkår i sykehjem og hjemmetjenester*, FAFO-rapport 2013:24, FAFO.
+
+Gerciano, L., Lelarge, C., ogVan Reenen, J. (2013): *Firm Size Distortions and the Productivity Distribution: Evidence from France.* NBER Working Paper No. 18841
+
+Gerschhenkron, A. (1962): *Economic Backwardness in Historical Perspective*. Belknap Press.
+
+Giovanni, P. (2012): *The Effect Of Immigration On Productivity: Evidence From U.S. States*. The Review of Economics and Statistics, MIT Press Vol. 94(1).
+
+Gjefsen, H.M., Gunnes, T., Stølen, N.M. (2014): *Framskrivinger av befolkning og arbeidsstyrke etter utdanning med alternative forutsetninger for innvandring*. Rapporter 2014/31, Statistisk sentralbyrå.
+
+Glaeser, E. L., Gottlieb og J. D. (2008): *The Economics of Place-Making Policies. *NBER Working Paper No. 14373.
+
+Glaeser, E. L., Kallal, H. D., Scheinkman og J. A., Shleifer, A. (1992): *Growth in Cities*. I Journal of Political Economy, 1992, vol. 100(6).
+
+Glaeser, E. L., Kolko, J., Saiz, A. (2000): *Consumer City*. HIER Discussion Paper Number 1901* (JUNE 2000).* Harvard Institute of Economi Research.
+
+Glaeser, E.L., Gottlieb, J.D. (2009): *The Wealth of Cities: Agglomeration Economies and Spatial Equilibrium in the United States*. Journal of Economic Literature Vol. 47(4).
+
+Glaeser, E. L., Saiz, A. (2003). *The rise of the skilled city*.
+
+Gleaeser, E. (1996): *The incentive effects of property taxes on local government.* Public Choice 89,93
+
+Goldberg, P., Khandelwal, A., Pavcnik, N. og Topalova, P. (2009): *Trade Liberalization and New Imported Inputs*. American Economic Review Vol. 99(2),
+
+Goldeng, E. og Bygballe, L. (2013). *Bygg-, anlegg- og eiendomsnæringens betydning for Norge – oppdatering 2013.* Handelshøyskolen BI, Forskningsrapport 1/2013.
+
+Goos, M., Manning, A. og Salomons, A. (2014): *Explaining Job Polarization: Routine-Biased Technological Change and Offshoring*. American Economic Review, Vol. 104(8).
+
+Gordon, R.J. (1999): *The Boskin Commission and its Aftermath*, Paper presented at Conference on the Measurement of Inflation, Cardiff Business School, Wales.
+
+Gordon, R.J. (2006): *The Boskin Commission report: A Retrospective One Decade Later*, NBER Working paper 12311.
+
+Gordon, R. J. (2010): *Okun’s law, Productivity Innovations, and Conundrums in Business Cycle Dating*, American Economic Review Papers and Proceedings, vol. 100, no 2.
+
+Gordon, R.J. (2012): *Is U. S. Economic Growth Over*? *Faltering Innovation Confronts the Six Headwinds*, NBER Working Paper 18315.
+
+Gordon, R.J. (2013): *Revisiting U. S. Productivity Growth over the Past Century with a View of the Future*, in D. S. P. Rao and B. van Ark (eds.): World Economic Performance: Past, Present and Future. Cheltenham UK: Edward Elgar, Chapter 11.
+
+Gordon, R.J. (2014): *The Demise of U.S. Economic Growth: Restatement, Rebuttal, and Reflections*, NBER Working Paper No. 19895.
+
+Gornitzka, Å., Marheim Larsen, I. og Gunnes, H. (2009): *Universitetsadministrasjon i Kvalitetsreformens tiår*. NIFU-rapport 15/2009.
+
+Gottschalk, P. (2013): *Outsourcing – hva viser forskning om mål og resultat? Flytting av arbeidsoppgaver til utlandet*, rapport skrevet for Finansforbundet.
+
+Griffith, R., Redding, S., Van Reenen, J. (2004*): Mapping the two faces of R&D: productivity growth in a panel of OECD industries. *The Review of Economics and Statistics, Vol. 86, No. 4, doi:10.1162/0034653043125194.
+
+Grilliches Z. (ed.) (1992): *Output Measurement in the Service Sectors*, National Bureau of Economic Research Studies in Income and Wealth, Vol. 56, Chicago: University of Chicago Press.
+
+Grindheim, J.E., Skutlaberg, L.S, Høgestøl, A., Rasmussen, I. og Wøien Hanssen, V. (2014): *Rapporterings- og dokumentasjonskrav i skolesektoren*. ideas2evidence-rapport 12:2014.
+
+Grüner, H.P. (2013): *The Political Economy of Structural Reform and Fiscal Consolidation Revisited*, European Commission Economic Papers 487.
+
+Grønlund, A., Harstad, O.M. (2014): *Klimagasser fra jordbruket. *Bioforsk Rapport 11 (9) 2014.
+
+Guellec, D., Van Pottelsberghe de la Potterie, B. (2004): *From R&D to Productivity Growth: Do the Institutional Settings and the Source of Funds of R&D Matter?* Oxford Bulletin of Economics and Statistics vol. 66(3), pages 353 – 378.
+
+Gundersen, F., Onsager. K. (2011): *Regional innovasjon og næringsutvikling. *NIBR-rapport 2011:12.
+
+Gunnes, T., Kirkebøen, L.J., Rønning, M. (2013): *Financial incentives and study duration in higher education*. Labour Economics Vol. 25.
+
+Gønlund, A. (2013): *Effektive dyrkingssystemer for miljø og klima.* Bioforsk Rapport 171 (8) 2013.
+
+Haagensen, T. (2011): *Byer og mijlø. Indikatorer for miljøutviklingen i «Framtidens byer».* *SSB Rapporter 12/2011.*
+
+Hagen, T. (2014): *Effektivitet i helsetjenestene – hvor ligger hindringene* Presentasjon for produktivitetskommisjonen 22.8.2014.
+
+Hall, R. E. og Jones, C. I. (1999): *Why do some countries produce so much more output per worker than others? *The quarterly Journal of Economics Vol. 111.
+
+Hanushek, E.A, Piopiunik, M. og Wiederhold, S. (2014): *The Value of Smarter Teachers: International Evidence on Teacher Cognitive Skills and Student Performance.* NBER Working Paper No. 20727.
+
+Hanushek, E.A., Schwerdt, G., Wiederhold, S. og Woessmann, L. (2015): *Returns to Skills Around the World*: Evidence from PIAAC. European Economic Review, Vol 73.
+
+Hanushek, E.A. og Woessmann, L. (2008): *The role of cognitive skills in economic development*. Journal of Economic Literature Vol. 46.
+
+Hanushek, E.A. og Woessmann, L. (2012): *Do better schools lead to more growth? Cognitive skills, economic outcomes, and causation.* Journal of Economic Growth, 17.
+
+Hartman, L. (2011): *Konkurrensens konsekvenser, Vad händer med svensk välfärd*? SNS Förlag.
+
+Haskel, J.E., Pereira, S.C., Slaughter, M.J. (2007): *Does Inward Foreign Direct Investment Boost the Productivity of Domestic Firms*? The Review of Economics and Statistics, MIT Press, vol. 89(3).
+
+Heckman, J.J. (2000): *Policies to foster human capital*. Research in Economics 54.
+
+Hefetz, A. og Warner, M.E. (2011): *Contracting or Public Delivery? The Importance of Service, Market and Management Characteristics*. Journal of Public Administration Research and Theory.
+
+Helpman, E., Melitz, M.J. og Yeaple, S.R. (2004): *Export Versus FDI with Heterogeneous Firms*. American Economic Review Vol. 94(1).
+
+Helsedirektoratet (2012): *SAMDATA Spesialisthelsetjenesten 2012.*
+
+Helse- og omsorgsdepartementet (2013): *Mindre detaljsert styring og utvidet åpningstid i sykehusene.* Pressemelding 25.05.2013, nr. 16/2013
+
+Henderson, J.V. og Wang, H.G. (2007): *Urbanization and city growth: The role of institutions*. Regional Science and Urban Economics Vol. 37(3).
+
+Henderson, J.V., Ono, Y. (2008): *Where do manufacturing firms locate their headquarters?* Journal of Urban Economics, 63 (2008).
+
+Herfindal, S. (2008): *Veien frem til sykehusreformen – En studie av beslutningsprosessen bak lov om helseforetak*, ATM – Skriftserie, Nr. 2 – 2008, Rokkansenteret.
+
+Hervik, A., Bergem, B.G., Bræin, L. (2014): «*Resultatmåling av brukerstyrt forskning 2012»,* Møreforskning Rapport 1404.
+
+Hetland, O.R. og Mjøs, A.: *Bankmarkedet for norske bedriftskunder gjennom og etter finanskrisen*, Magma nr. 3/2014.
+
+Heum, P., Norman, E., Orvedal, L. (2012): *Tørrskodd Vestland – Arbeidsmarkedsvirkninger av ferjefritt samband Bergen-Stavanger.* SNF Arbeidsnotat 33/12. Samfunns- og næringslivsforskning AS.
+
+Heum, P. (2013): *Vekst og internasjonalisering i norske storforeta*k, SNF Arbeidsnotat 39/2013.
+
+Heum, P. (2013): *Vekst og internasjonalisering i norske storforetak* i Vedlegg til NOU 2013: 13: Lønnsdannelsen og utfordringer for norsk økonomi, Også utgitt som SNF Arbeidsnotat nr. 39/13.
+
+Hjorthol, R., Denstadli, J. M. og Uteng, T. P. (2014): *Den nasjonale reisevaneundersøkelsen 2013/14 – nøkkelrapport*. TØI-rapport 1383/2014.
+
+Holen, S. og Waagene, E. (2014): *Psykisk helse i skolen*: Utdanningsdirektoratets spørreundersøkelse blant lærere, skoleledere og skoleeiere. NIFU-rapport 9/2014.
+
+Holm P. og Henriksen, E. (2014): *Mot en ny samfunnskontrakt.* Norges Fiskerihøgskole og Nofima.
+
+Holmseth, S. (2013): *Fagopplæring og overgang til arbeidsliv. I Utdanning 2013 fra barnehage til doktorgrad*. Statistisk sentralbyrå.
+
+Holmøy E., Hægeland, T og Olsen, Ø. (1995): *Effective Rates of Assistance for Norwegian Industries*. Discussion Papers, No. 122, Statistisk sentralbyrå.
+
+Holmøy E., Hægeland, T og Rosendahl K. E. (2002): *Best I test, men hva så? Kommentarer til NOU 2001: 29.* Økonomisk forum nr. 2 2002.
+
+Holmøy, E. og Strøm, B. (2014): *Fritid, forbruk og skatt framover*, Samfunnsøkonomen nr. 6 2014.
+
+Holmøy, E. og Vennemo, H. (1995): *A general equilibrium assessment of a suggested reform in capital income taxation*, Journal of Policy Modeling, 17 (6).
+
+Hope, E. (2006):* Den norske kraftmarkedsreformen: Bakgrunn og opplegg*. 15 år* *med Energiloven,* *NVE, 2006.
+
+Hoxby, C. (1999): *The productivity of schools and other local public goodsproducers*. Journal of public Economics Vol. 74.
+
+Hsieh, Klenow (2009*): Misallocation And Manufacturing TFP In China And India*. The Quarterly Journal of Economics Vol. 124 (4).
+
+Huttuenen, C., Møen, J. og Salvanes, K. G. (2011): *How destructive is creative destruction? The cost of worker displacement*. Journal of the European Economic Association Vol. 9(5).
+
+Hvide, H. K. og Jones, B. (2014): *Innovation by university employees*. Universitetet i Bergen, kommer.
+
+Hægeland, T. (1997): *Hvor mye bidrar økt utdanning til økonomisk vekst?* Norsk økonomisk tidsskrift, 111, 93 – 120.
+
+Hægeland, T. (2003): *Økonomisk avkastning av utdanning*. Utdanning 2003, Statistiske analyser 60/2003 Statistisk sentralbyrå.
+
+Hægeland, T. (2001): *Experience and Scooling: Substitutes or Complements?* Human Capital, Earnings and Productivity, Dr. polit dissertation University of Oslo.
+
+Hægeland, T. og Klette, T. J (1999): *Do higher wages reflect higher productivity?* Education, gender and experience premiums in a matched plant-worker data set. (Reprint til dr.polit-graden UiO).
+
+Høst, H., Karlsen, H., Skålholt, A. og Hovdhaugen, E. (2012): *Yrkesfagutdanning eller allmennutdanning for sektoren?* NIFU-rapport 30/2012.
+
+Høst, H., Seland, I. og Skålholt, A. (2013): *Yrkesfagelevers ulike tilpasninger til fagopplæring. En undersøkelse av elever i tre yrkesfaglige utdanningsprogram i videregående skole*. NIFU-rapport 16/2013.
+
+Håkonsen, L. og Løyland K. (2000). *Kommunal tilpasning 2000 – når forventninger får malinga på skolene til å flasse*, Sosialøkonomen 54(4).
+
+IMD (2013) *World Competitiveness Yearbook 2014.*
+
+IMD (2014):* World Competitiveness Yearbook 2015.*
+
+IMF (2004): World Economic Outlook, kapittel III: *Advancing Structural Reforms*, International Monetary Fund, Washington, DC, April.
+
+IMF (2014): *IMF Country Report No. 14/260 – Norway. *Selected issues paper*.*
+
+IMF (2014): *Norway 2014 Article IV Consultation.* IMF Country Report no. 14/259.
+
+IMF (2014): World Economic Outlook September 2014.
+
+Ingvaldsen, T. (2008): *Byggskadeomfanget i Norge (2006),* SINTEF Byggforsk, Prosjektrapport 17.
+
+Ingvaldsen, T. og Edvardsen, D. F. (2007). *Effektivitetsanalyse av byggeprosjekter*, SINTEF-rapport.
+
+Inklaar, R., Timmer, M. P. og van Ark, B. (2008): *Market Services productivity Across Europe and the US*. Economic policy Vol. 23(53).
+
+Innst. O. nr. 67 (1989 – 1990): Om behandlingen av lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (Energiloven).
+
+Innst. S. 149 (2013 – 2014): *Innstilling fra næringskomiteen om representantforslag fra stortingsrepresentantene André N. Skjelstad, Pål Farstad, Ola Elvestuen og Abid Q. Raja om en helhetlig jordvernplan.*
+
+Innst. S. 118 (2012 – 2013): *Innstilling til Stortinget fra næringskomiteen om Secora AS – finansielle rammer.*
+
+Innst. S. nr. 225 (1995 – 96): Om behandlingen av kommune og fylkesinndelingen.
+
+Innst. S. nr. 71 (2003 – 2004): *Innstilling frå næringskomiteen om endringar av løyvingar på statsbudsjettet 2003 under Nærings- og handelsdepartementet.*
+
+Isdahl, B. (2012): *Flere barnefamilier til sentrum? Eksempelet Kongsberg*, Norsk Form, Oslo.
+
+Jacobs, J. (1969): *The Economcy of Cities.* Vintage, New York.
+
+Johannesen, A.B., Nyhus, O.H., Strøm, B. (2009): *Tidsbruk og organisering i grunnskolen: Resultater fra spørreundersøkelse.* SØF-rapport nr. 03/09.
+
+Johansson (2006): *Urbanisering, storstäder och tillväxt*. En kunskapsöversikt kring sambandet mellan städer och ekonomisk tillväxt. ITPS.
+
+Johansson, Å. m.fl. (2013): *Long-Term Growth Scenarios*. OECD Economics Department Working Papers, No. 1000.
+
+Jorgenson, D.W., Ho, M.S. og Stiroh, K. (2005): *Productivity Volume 3: Information Technology and the American Growth Resurgence,* MIT Press.
+
+Jorgenson, D.W., Ho, M.S. og Stiroh, K. (2008) «*A Retrospective Look at the U.S. Productivity Growth Resurgence,*» Journal of Economic Perspectives, Vol. 22, No. 1, pp. 3 – 24.
+
+Kalseth, J. og Rattsø, J. (1998): *Political control of administrative spending: The case of local governments in Norway*, Economics and Politics 10, 63 – 83.
+
+Karlsen, J. (2004) *Mindre byers rolle for regional utvikling.* Agderforskning. Prosjektrapport nr. 23/2004.
+
+Kauhann A. og Maliranta, M. (2014): *Industry- and firm-level mechanisms of competitiveness.* The Nordic model – challenged but capable of reform. Tema Nord 2014:531. The Nordic Council of Ministers.
+
+King, P. og Millard, S. (2014): *Modelling the service sector*, Working paper no. 500, Bank of England.
+
+Kirkebøen, L. J. (2010): *Forskjeller i livsløpsinntekt mellom utdanningsgrupper*. Rapport 2010/43, Statistisk Sentralbyrå.
+
+Kirkebøen, L. J., Leuven, E. og Mogstad, M. (2014): *Field of Study, Earnings, and Self-Selection*. Foreløpig versjon fra februar 2014.
+
+Kittelsen, S. (2014): *Sammenlikning av effektivitet ved nordiske sykehus* Presentasjon for produktivitetskommisjonen 22.8.2014.
+
+Kjekshus, L. E. (2005). «*Vil reformen med statlige, regionale helseforetak føre til effektivitetsforbedringer i norske sykehus?» *Norsk statsvitenskapelig tidsskrift 01 2005.
+
+Klenow, P. J. og Rodríguez-Clare, A. (2005): *Externalities and Growth*. Handbook of Economic Growth Vol.1, Part A, Chapter 11.
+
+Kneller, R. og Stevens, P.A. (2006): *Frontier Technology and Absorptive Capacity: Evidence from OECD Manufacturing Industries*. Oxford Bulletin of Economics and Statistics Vol. 68(1).
+
+Knudsen, E.S. og Lien, L.B. (2014): *Seleksjon i næringslivet*. Magma nr. 6/2014.
+
+Kommunal- og regionaldepartementet (2013): *Regionale utviklingstrekk 2014.*
+
+Kommunal- og regionaldepartementet (2013): Retningslinjer for fremtidig statlig regelverk rettet mot kommunesektoren (med merknader fra Kommunal- og regionaldepartementet).
+
+Kommunalbanken (2014): *Kommunalbanken AS. Årsrapport 2013.*
+
+Konkurransetilsynet (2012): *Svar på høring – utredning av litteratur- og språkpolitiske virkemidler*.
+
+Konkurransetilsynet (2014): *Drivstoffmarkedet i Norge – marginøkning og ny pristopp*. Rapport fra Konkurransetilsynet 2014.
+
+Konkurrensverket (2013): *Konkurrensen i Sverige 2013*. Rapport 2013:10.
+
+Krugman, P. (1997): *Pop Internationalism*. The MIT Press.
+
+Krugman, P. (2013): *Bubbles, Regulation, and Secular Stagnation*.
+
+Krugman, P. (2014): *Four observations on secular stagnation*, i C. Teulings og R. Baldwin (red.), Secular Stagnation: Facts, Causes and Cures. CEPR Press.
+
+KS (2010): *Nasjonalt program for leverandørutvikling, Innovative offentlige anskaffelser.*
+
+KS (2013): *KS EffektiviseringsNettverk 2013: Arbeid og status*.
+
+Kvinge, T. m. fl. (2012): *Hva betyr kvalitetskrav for byggekostnader og boligtilbud?* NIBR-notat 2012:11.
+
+Landbruks- og matdepartementet (2014): *Prop. 106 S (2013 – 2014). Jordbruksoppgjøret 2014 – endringer i statsbudsjettet 2014 m.m.*
+
+Langfeldt, L., Vabø, A., Wendt, K., Solberg E., Aanstad, S. og Olsen, B.M. (2014): *Satsing på MNT-fag – Hvordan følges de politiske føringene opp ved universiteter og høgskoler?* Rapport 33/2014, NIFU.
+
+Langlo, J. A., Bakken, S., Karud, O. J., Malm, E. og Andersen, B. (2014): *Måling av produktivitet og prestasjoner i byggenæringen*, Problemnotat, SINTEF m.fl.
+
+Latham, Sir M. (1994). *Constructing the Team: Final Report of the Government/Industry Review of Procurement and Contractual Arrangements in the UK Contruction.*
+
+Le Grand, J. og Bartlett, W. (1993): *The theory of quasi-markets.* Macmillian Press, Basingstoke,.
+
+Lee, S. (2009): *Ability Sorting and Consumer City*.
+
+Leite, T., Dotterud Leiren, M., Zibell, B., Fürst, D., Loeb, S. og Lauridsen, H. (2008): Integrating Land Use and Transport Planning: D*oes Regional Governance Matter?* TØI-rapport 958B/2008.
+
+Leknes, E. og Thesen, G. (2013): *Det norske «regionalparadokset»:* *Regionalt balansert innovasjonsmønster.* Plan* *nr.6/2013.
+
+Lian, J.I. (2005): *Effekter av hovedveiutbygging i Bergen og Oslo*. TØI rapport 770/2005
+
+Lie m.fl. (2014): Lie, J.A.S., L. Arneberg, L. O. Goffeng, H. M. Gravseth, A. Lie, C. H. Ljoså og D. Matre: *Arbeidstid og helse. Oppdatering av en systematisk litteraturstudie*. STAMI-rapport nr. 1 (2014).
+
+Lie, E. (2012): *Norsk økonomisk politikk etter 1905*, Universitetsforlaget.
+
+Lien, L. og Knudsen, E.S. (2012): «Norske bedrifter gjennom krisen: en oversikt», Magma nr. 6/2012.
+
+LSE Growth Commission (2013): *Investing for Prosperity.* Report of the LSE Growth Commission. Skills, Infrastructure and Innovation.
+
+Machin, S., Pelkonen P. og Salvanes K. G (2011). *Education and Mobility*. Journal of the European Economic Association, vol. 10 (2).
+
+Manuelli, R.E. og Seshadri, A. (2014): *Human Capital and the Wealth of Nations*, American Economic Review, 104(9), pp. 2736 – 2762.
+
+Markusen, J.R. (1995): *The Boundaries of Multinational Enterprises and the Theory of International Trade*. The Journal of Economic Perspectives, Vol. 9, No. 2 (Spring, 1995).
+
+Markussen, E. (2014): *Utdanning lønner seg*. NIFU-rapport 1/2014.
+
+Marshall, A. (1890): *Principles of Economics. *London.
+
+Mazzucato, M. (2014): *The Entrepreneurial state*. Anthem press.
+
+McCormick, Anderberg, Coenen, Neji (2013): *Advancing sustainable urban transformation*. I Journal of Cleaner Production 50 (2013).
+
+McKinsey (2010): *Creating Economic Growth in Denmark Through Competition. *McKinsey & Company.
+
+Meld. St. 1 (2014 – 2015): *Nasjonalbudsjettet 2015.*
+
+Meld. St. 3 (2013 – 2014): *Statsrekneskapen 2013*.
+
+Meld. St. 12 (2011 – 2012): *Stat og kommune – styring og samspel.*
+
+Meld. St. 28 (2011 – 2012): *Gode bygg for eit betre samfunn*.
+
+Meld. St. 12 (2012 – 2013): *Perspektivmeldingen 2013*.
+
+Meld. St. 22 (2012 – 2013): *Verdens fremste sjømatnasjon.*
+
+Meld. St. 23 (2012 – 2013): *Digital agenda for Norge. IKT for vekst og verdiskaping.*
+
+Meld. St. 26 (2012 – 2013): *Nasjonal transportplan 2014 – 2023.*
+
+Meld. St. 27 (2013 – 2014): *Et mangfoldig og verdiskapende eierskap*.
+
+Meld. St. 31 (2012 – 2013): *Verksemda til NSB AS.*
+
+Melitz M. J. (2003): *The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity*. Econometrica, Econometric Society Vol. 71(6).
+
+Mellbye, C., Fjose, S. og Jakobsen, E.W. (2012): *Internasjonalisering av offshoreleverandørindustrien 2011 – øker omsetning og blir mer global*. MENON.
+
+Menon (2010): *Forretningsengler i Norge: Omfang, betydning og behov for offentlig involvering*.
+
+Menon (2014): *Norsk aktive eierfond 2013: Store investeringer og økt nivå på avhendinger*.
+
+Menon (2014): *Evaluering av Miljøteknologiordningen*. MENON-rapport nr. 10/2014.
+
+Meyer, C. (2014): *Konkurranse og regulering, publisert på produktivitetskommisjonens hjemmesider*.
+
+Miljødirektoratet (2014): *Kunnskapsgrunnlag for lavutslippsutvikling*. Rapport M229 2014.
+
+Minken, H. (2012): En teori om hvorfor offentlige prosjekter tar så lang tid å bygge ut. TØI-rapport 1198/2012.
+
+Minken, H. (2014a): *Oppskrift for en bedre prioritering av vegprosjektene.* Samferdsel nr. 1/2014
+
+Minken, H. (2014b): Samfunnsøkonomisk ineffektivitet i transportsektoren. Notat til produktivitetskommisjonen.
+
+Mittenzwei, K. (2014): *Økonometrisk modellering av arbeidsforbruket i produksjon av melk, korn og sauekjøtt.* Personlig meddelelse.
+
+Mittenzwei, K. og Gaasland, I. (2008): *Dokumentasjon av Jordmod: Modellbeskrivelse og analyser.* NILF-rapport 2008 – 3.
+
+Mogstad, M. og Rege, M. (2013): *Barnehagens betydning for vanskeligstilte barn*. Artikkel 16, oppvekstrapporten 2013. Barne-, ungdoms- og familiedirektoratet.
+
+Moland, L. E (2013): *Heltid-deltid – en kunnskapsstatus. Begrunnelser og tiltak for å redusere omfanget av deltid og organisere for heltidsansettelser*. Fafo-rapport 2013:27.
+
+Moland, L.E. og Bråthen, K. (2012b): *Langturnus og hele stillinger i Bergen kommune. Arbeidstid i tjenester for utviklingshemmede og psykisk syke.* Fafo-rapport nr. 2012:60.
+
+Moland, L.E., Bråthen, K. (2012a): *Hvordan kan kommunene tilby flere heltidsstillinger?* Fafo-rapport 2012:14.
+
+Moody’s (2013):*Credit Analysis: Kommunalbanken AS. *Report No. 155500.
+
+Moody’s (2014): *Credit Opinion: DNB Bank ASA, Global Credit Research – 02 Dec 2014.*
+
+Moretti, E. (2010): Local Labor Markets. *Handbook of Labor Economics, Vol. 4b. Elsevier Ltd.*
+
+Moretti, E. (2011): *Local Labor Markets*. Handbook of Labor Economics, Vol. 4, Part B.
+
+Musset, P. (2012): *School Choice and Equity: Current Policies in OECD Countries and a Literature Review*. OECD Education Working Papers, No. 66.
+
+Møen, J., Rybalka, M. (2002): «». Magma Nr. 7.
+
+Møen, J., Salvanes K.G. og Sandvig Thorsen, H. (2012): *Har kvaliteten på lærere falt over tid?* Magma 6/2012.
+
+Narula, R. (2002): *Innovation systems and ‘inertia’ in R&D location: Norwegian firms and the role of systemic lock-in.* *Research Policy *31.
+
+Nelson, R.R., Phelps, E.S. (1966): *Investment in Humans, Technological Diffusion, and Economic Growth.* The American Economic Review Vol. 56(1/2).
+
+Nergaard, K. (2010): *Avtalt arbeidstid og arbeidstidsønsker blant deltidsansatte.* Fafo-notat 2010:17.
+
+NHO (2012):* Konkurranseevnebarometeret 2012.*
+
+Nicoletti, G. Scarpetta, S. (2005): *Regulation and Economic Performance: Product Market Reforms and Productivity in the OECD*. OECD Economics Department, Working Papers, No. 460.
+
+Nielsen, G., Arge, N., Moen, B., Strand, A. (2000): *Mer effektive institusjoner og bedre planlegging.* Synteserapport nr. 3. Program for lokal transport- og arealpolitikk (LOKTRA).
+
+NIVI analyse (2013): *Skisse til kommunalreform basert på sterkere primærkommuner – regionkommunealternativet*, NIVI-notat 2013:2, NIVI.
+
+Nordahl, B. (2013); *Boligbyggingens to jokere: regulering og byggegrunn*. UMB. Notat til Meld. St. 17(2012 – 2013).
+
+Nordahl, B., Barlindhaug, R., Havnen, E., Nørve, S. og Aamo, A. S. (2011). *Utbyggerstyrt byutvikling.* NIBR-rapport 2011:21.
+
+Nordbø, E.W. (2014): *Hvorfor er pris- og kostnadsnivået i Norge så høyt?* Aktuell kommentar nr. 7/2014, Norges Bank.
+
+Nordisk Ministerråd (2014): *Working environment and productivity – A register-based analysis of Nordic enterprises.* TemaNord 2014:546.
+
+Nordkvelde, M. K., Gowda, K.K. og Reve, T. (2014): *Foreign Multinationals in Norway*. BI Norwegian Business School.
+
+Norges Bank (2014a): *Den nøytrale og den normale renten*. Ramme i Pengepolitisk rapport 1/2014.
+
+Norges Bank (2014b): *Finansiell stabilitet 2014 – sårbarhet og risiko*, Norges Bank, oktober 2014.
+
+Norges forskningsråd (2013): *Det norske forsknings- og innovasjonssystemet – statistikk og indikatorer *(Indikatorrapporten 2013).
+
+Norheim, B. (2013): *Bymiljøavtaler i NTP. Et godt virkemiddel for bedre kollektivtrafikk og miljø?*
+
+Norman, V.D. og Ulltveit-Moe, K.H. (2008): *Globalisering og omstilling. Holder den norske modellen mål? *Samfunnsøkonomen nr. 6 2008.
+
+Norsk institutt for landbruksøkonomisk forskning (2013): *Utsyn over norsk landbruk.*
+
+NOU 1985: 9:* Energilovgivningen.*
+
+NOU 1989: 14: *Bedrifts- og kapitalbeskatningen – en skisse til reform.*
+
+NOU 1989: 5: *En bedre organisert stat*.
+
+NOU 1992: 15: *Kommune- og fylkesinndelingen i et Norge i forandring.*
+
+NOU 1996: 17: *I Norge – for tiden? Konsekvenser av økt internasjonalisering for en liten åpen økonomi.*
+
+NOU 1997: 8: *Om finansiering av kommunesektoren*.
+
+NOU 1999: 3: *Organisering av børsvirksomhet m.m.*
+
+NOU 2000: 21: *En strategi for sysselsetting og verdiskaping*.
+
+NOU 2000: 22: *Om oppgavefordelingen mellom stat, region og kommune.*
+
+NOU 2000: 7: *Ny giv for nyskaping (Hervik-utvalget).*
+
+NOU 2001: 29: *Best i test*.
+
+NOU 2004: 13: *En ny arbeids- og velferdsforvaltning — Om samordning av Aetats, trygdeetatens og sosialtjenestens oppgaver*.
+
+NOU 2004: 26 *Hjemfall*.
+
+NOU 2005: 18: *Fordeling, forenkling, forbedring – Inntektssystemet for kommuner og fylkeskommuner*.
+
+NOU 2005: 3: *Fra stykkevis til helt — En sammenhengende helsetjeneste.*
+
+NOU 2006: 4: *Rederiskatteutvalget. Forslag til endringer i beskatningen av norsk utenriks sjøfart.*
+
+NOU 2011: 3: *Kompetansearbeidsplasser – drivkraft for vekst i hele landet.*
+
+NOU 2011: 4: *Mat, makt av avmakt – om styrkeforholdene i verdikjeden for mat*.
+
+NOU 2011: 11: *Innovasjon i omsorg.*
+
+NOU 2011: 4: *Mat, makt og avmakt – om styrkeforholdene i verdikjeden for mat.*
+
+NOU 2012: 2: Utenfor og innenfor – Norges avtaler med EU
+
+NOU 2012: 14: *Rapport fra 22. juli-kommisjonen* (Gjørvkommisjonen).
+
+NOU 2012: 16: *Samfunnsøkonomiske analyser.*
+
+NOU 2012: 16: *Samfunnsøkonomiske analyser.*
+
+NOU 2012: 2: *Utenfor og Innenfor.*
+
+NOU 2012: 7: *Mer effektiv konkurranselov*.
+
+NOU 2012: 14: *Rapport fra 22. juli-kommisjonen.*
+
+NOU 2012: 2: *Utenfor og innenfor*.
+
+NOU 2013: 6: *God handelsskikk i dagligvarekjeden.*
+
+NOU 2013: 9 *Ett politi – rustet til å møte fremtidens utfordringer *(Politianalysen).
+
+NOU 2013: 13: *Lønnsdannelsen og utfordringer for norsk økonomi *(Holden III).
+
+NOU 2014: 4:* Enklere regler – bedre anskaffelser — Forenkling av det norske anskaffelsesregelverket *(Forenklingsutvalget).
+
+NOU 2014: 11 Konkurranseklagnemda – Etablering av et uavhenig klageorgan for konkurransesaker
+
+NOU 2014: 16: *Sjømatindustrien – Utredning av sjømatindustriens rammevilkår.*
+
+Novella, B. og Molnár, M. (2010): How large are competitive pressures in services markets? Estimation of mark-ups for selected OECD countries. OECD Journal: Economic Studies, Vol. 1 2010.
+
+Nyborg, K. og Brekke, K.A. (2008): Attracting Responsible Employees: Green Production as Labor Market Screening. Resource and Energy Economics.
+
+Nærings- og handelsdepartementet (2013): *Prop. 1 S (2013 – 2014).*
+
+Næringslivets hovedorganisasjon (2012): *Konkurranseevnebarometer 2012*.
+
+Nørve, S. m. fl. (2006): *På veg mot universelt utformede boliger? Utviklingen belyst fra tilbudssiden i boligmarkedet. *Norges Byggforskningsinstitutt Prosjektrapport 408.
+
+Odeck, J. (2010): What determines decision makers’ preferences for road investments? Evidence from the Norwegian road sector. Transport Reviews 30.
+
+O’Mahony, M. og Timmer, M.P. (2009): *Output, Input and Productivity Measures at the Industry Level: The EU KLEMS Database*. The Economic Journal, Vol. 119.
+
+OECD (2001): *Measuring Productivity: Measurement of aggregate and industry-level productivity growth.* OECD Manual.
+
+OECD (2004): *Understanding Economic Growth*: Macro Level, Industry Level, Firm Level.
+
+OECD (2005): *Methodological guide for developing producer price indices for services*.
+
+OECD (2006): *Going for Growth.*
+
+OECD (2007a): *Making the most of globalization*. OECD Economic Outlook No. 81.
+
+OECD (2007b): *Territorial Reviews Norway.*
+
+OECD (2008): *OECD Reviews of Innovation Policy: Norway*.
+
+OECD (2010a): *OECD Innovation Strategy – Key findings*. Ministerial report.
+
+OECD (2010b): *The High Cost of Low Educational Performance – The Long-Run Economic Impact Of Improving Pisa Outcomes*.
+
+OECD (2011a): *Competition Assessment Toolkit*, Volume II: Guidance.
+
+OECD (2011b): *Financing High-Growth Firms: The Role of Angel Investors*. 2011.
+
+OECD (2011c): *OECD Regional typology.*
+
+OECD (2011d): *School autonomy and accountability: Are they related to student performance?* PISA IN FOCUS 2011/9.
+
+OECD (2011e): *Science, Technology and Industry Scoreboard*.
+
+OECD (2012a): *Competitive Neutrality. Maintaining a level playing field between public and private business.*
+
+OECD (2012b): *Promoting growth in all regions*
+
+OECD (2012c): *Recommendation of the Council on Principles for Public Governance of Public*-*Private Partnerships.*
+
+OECD (2013a): *The effect of the crises on potential output*. OECD Economic Outlook Vol. 2013 Issue 1.
+
+*OECD (2013b): Global Value Chains: Norway*.
+
+OECD (2013c):* Going for Growth.*
+
+OECD (2013d): *Implication of Global Value Chains for Trade, Investment, Development and Jobs.* Fellesdokument fra OECD, WTO og UNCTAD.
+
+OECD (2013e): Education at a Glance 2013.
+
+OECD (2013f): *OECD Science, Technology and Industry Scoreboard 2013*.
+
+OECD (2013g): *OECD Skills Outlook – First results from the survey of adult skills*.
+
+OECD (2013h): *Raising the Returns to Innovation: Structural Policies for a Knowledge-based Economy*, OECD Economics Department Policy Notes, No. 17.
+
+OECD (2013i): *Supporting Investment in Knowledge Capital, Growth and Innovation*.

@@ -1,1122 +1,678 @@
-# NOU 2016: 3, del 18 av 20 (side 207–216)
+# NOU 2016: 3, del 18 av 19
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2016/7620756f-nou-2016-3.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2016-3/id2474809/
 - Original-PDF: https://www.regjeringen.no/contentassets/64bcb23719654abea6bf47c56d89bad5/no/pdfs/nou201620160003000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 15 tabeller, 109 figurer, 477 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 207]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-ning av innkjøpene gi lite fleksible og smidige løs­
-ninger, samtidig som rigide anbudsordninger kan
-gi høye transaksjonskostnader. Håndtert riktig er
-imidlertid potensialet for å høste gevinster stort,
-både i staten og kommunesektoren. Gode mar­
-kedsanalyser og dialog med markedet kan avhjelpe
-disse konkurransemessige utfordringene.
-I Danmark har kommunene valgt å gå
-sammen om en innkjøpsorganisasjon, KOMBIT,
-som forhandler og inngår kontrakter med IT-leve­
-randører på vegne av kommunene. Dette gjelder
-innkjøp der alle de 98 kommunene er enige om
-behovet og forplikter seg til å delta. Hensikten
-med KOMBIT har vært å komme ut av en situa­
-sjon med monopol på leverandørsiden, men
-modellen innebærer også større kjøpermakt til
-kommunene. KOMBIT ble etablert i 2009 og har i
-dag mer enn 30 prosjekter. De første avgjørende
-skrittene mot konkurranseutsetting av kommune­
-nes kritiske IKT-løsninger er tatt.
-Selv med kommunereform må vi anta at vi vil
-ha et høyt antall kommuner i Norge. Det kan stil­
-les spørsmål ved om det er fornuftig at hver kom­
-mune kjøper inn til dels like systemer, uten at
-behov og krav standardiseres og koordineres.
-Med tanke på hvilken kompetanse som kreves til
-anskaffelsen og leverandøroppfølgingen, er dette
-oppgaver som de fleste kommunene er dårlig rus­
-tet til å håndtere på egenhånd. Selv uten en egen
-innkjøpsenhet vil samarbeid mellom flere kommu­
-ner kunne gi lavere priser og bedre leveranser
-enn den enkelte kommune kan få til alene.
-Flere land, bl.a. Storbritannia og New Zealand,
-har gjennomført reformer for å begrense offent­
-lige utgifter. Mer effektive anskaffelser er et sen­
-tralt element i reformprogrammene. I Storbritan­
-nia har The Crown Commercial Services (CCS)
-ansvaret for offentlige anskaffelser. De rappor­
-terte en besparelse på £5,9 mrd. for 2014 (CCS
-2015). Av dette var £1,8 mrd. prisrelaterte bespa­
-relser fra sentraliserte innkjøp av varer og tjenes­
-ter, £1,6 mrd. ble spart ved å redusere forbruket
-på konsulent- og vikartjenester og £2,4 mrd. ble
-spart ved å samarbeide tettere med leverandørene
-og kontrollere leveranser og priser. I 2015 har
-CCS som mål å levere mellom £800 mill. og
-£1 mrd. i besparelse, eller mellom 4,5 pst. og
-5,6 pst. av totalt innkjøpsbeløp. CCS oppgir at
-besparelser opp mot 30 pst. er mulig gjennom
-bedre innkjøp. Å legge til rette for innovasjon hos
-leverandørene og sikre bedre styring er de to
-områdene med størst forbedringspotensial.
-I New Zealand legger de til grunn at det er
-mulig å kutte opptil 5 pst. på 20 pst. av totale årlige
-utgifter (New Zealand Cabinet 2012). De siste
-
-207
-
-Kapittel 7
-
-årene har New Zealand oppnådd store besparel­
-ser, spesielt på å samle innkjøpene gjennom inngå­
-else av såkalte all-of-Government kontrakter. Et
-tilsvarende estimat med utgangspunkt i den nor­
-ske statsforvaltningens innkjøp på 167 mrd. kro­
-ner i 2013, ville innebære en mulig besparelse på
-opp til 1,7 mrd. kroner.
-Effektiviseringspotensialet gjennom bedre anskaffelser
-Innledningsvis ble det antydet at det er store
-potensielle besparelser på en bedre innkjøpsprak­
-sis. Overordnet består anskaffelsesprosessen av
-behovsavklaring, konkurransegjennomføring og
-kontraktsoppfølging. Tradisjonelt har mange
-offentlige virksomheter lagt mest vekt på konkur­
-ransegjennomføringsfasen i anskaffelsesproses­
-sen, dvs. den fasen der man henvender seg til
-markedet, fortrinnsvis gjennom en kunngjøring
-på Doffin. Formålet er å inngå én eller flere kon­
-trakter som skal bidra til å nå mål og resultater
-nedfelt i konkurransegrunnlaget. I en undersø­
-kelse KS fikk utarbeidet i 2014 (Rambøll og Inven­
-tura 2014) framgår det at kommunesektoren i
-hovedsak prioriterer og bruker klart mest tid på
-gjennomføringsfasen. Flertallet av informantene i
-denne undersøkelsen oppgir at kommunen mang­
-ler en overordnet innkjøpsstrategi, noe som med­
-fører manglende politisk og administrativ for­
-ankring av innkjøpsarbeidet. Heller ikke markeds­
-undersøkelser eller dialog med markedet er prio­
-ritert i anskaffelsesprosessen. Dette forklares
-med at det er begrensede ressurser i arbeidet
-med anskaffelsesprosesser, i tillegg til at mange
-kommuner er usikre på hvorvidt anskaffelsesre­
-gelverket tillater dialog med aktuelle tilbydere.
-Kommunesektoren vurderer også at de mangler
-gode rutiner og verktøy for å følge opp kontrakter,
-bestillinger innenfor rammeavtaler, fakturaer og
-leverandører. Informantene er enige om at økt
-oppmerksomhet om oppfølgingsfasen vil medføre
-raskere avviksoppfølging, bedre leveranser i henhold til inngåtte avtaler og bedre kontrakter med
-leverandører ved nye konkurranser. For å ta ut
-potensialet for bedre behovsdekning og effektivi­
-sering er det derfor helt nødvendig å legge mer
-arbeid i planleggings- og oppfølgingsfasen.
-I planleggingsfasen står man fritt til å trekke
-inn relevante ressurser både blant brukere og
-leverandører for å forstå hva som er virksom­
-hetens reelle behov og for å få gode innspill til
-aktuelle løsninger. Dialog med brukere er avgjø­
-rende for å få et godt bilde av det egentlige beho­
-vet, og dialog med markedet vil gi kunnskap om
-hvordan markedet best kan dekke de behov virk­
-
-[Side 208]
-
-208
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-somheten har, enten direkte eller i samspill med
-virksomhetens egne ressurser.
-EU-kommisjonen anslår at mer enn halvparten
-av offentlige anskaffelser ikke når målene som er
-satt for selve anskaffelsen (Menon 2015). Difi
-(2015d) beskriver også hvordan feil behovsspesifi­
-sering gir store følgekostnader i form av leveran­
-ser som ikke dekker behovet, med tilleggsanskaf­
-felser som resultat, eller at det stilles høyere krav
-enn behovet tilsier, slik at anskaffelsen blir unød­
-vendig kostbar. Evalueringen av forsvarssektoren
-viser til at overspesifisering er en utfordring og at
-forsvarssektoren kan få mer igjen for investerings­
-midlene uten at dette går på bekostning av nytte­
-verdi. Overspesifisering kan også begrense antal­
-let aktuelle leverandører, med lavere konkurranse
-og høyere pris som resultat. Et hyppig brukt
-eksempel er norsk politis innkjøp av politibiler,
-der en spesifikasjon med 150 detaljkrav førte til at
-det knapt fantes aktuelle leverandører. Difi trek­
-ker fram økt bruk av åpne spesifikasjoner og dia­
-log med brukere og leverandører som tiltak for å
-øke måloppnåelsen ved offentlige virksomheters
-anskaffelser, se eksempel i boks 7.6. I Difis bru­
-kerundersøkelse, som ble gjennomført vinteren
-2015, var det bare 21,2 pst. av respondentene som
-oppga at de kjente til prinsippene for leverandørdi­
-alog og brukte disse ofte. Dialog med leverandø­
-rer i markedet gir informasjon om hva som finnes
-i markedet og hva slags mulige løsninger som kan
-utvikles. Det er flere måter å gjennomføre dialog
-med markedet på; leverandørkonferanse, mar­
-kedsundersøkelse, dialogmøte/-konferanse, en-til­
-en-møter eller skriftlig henvendelse til leverandø­
-rene, hvor en ber om å få tilsendt relevant skriftlig
-informasjon knyttet til en anskaffelse (RFI – Requ­
-est for Information).
-Drivkrefter for effektive innkjøp
-En forutsetning for effektivisering av offentlige
-anskaffelser er at ledelsen i virksomhetene priori­
-terer og følger opp arbeidet med anskaffelser. I
-Difis brukerundersøkelse fra 2015 oppgir bare om
-lag halvparten av respondentene at de har en
-anskaffelsesstrategi, og det er enda færre som har
-etablert styringsparametere, eller såkalte KPIer
-(key performance indicator), for å følge opp arbei­
-det. I McKinsey rapporten (2015) som evaluerer
-ressursbruken i forsvarssektoren blir det også
-påpekt at svak kvalitet på innkjøpsdata gjør det
-krevende å analysere kostnader og følge opp bruk
-av avtaler. I dag har man heller ikke en systema­
-tisk overordnet oversikt over sammensetningen
-av, eller utviklingen i offentlige anskaffelser. Stan­
-
-dard kontoplan, som alle statlige virksomheter er
-pålagt å følge fra 2015, kan gi grunnlag for å fram­
-skaffe slik informasjon. Bedre statistikkgrunnlag
-legger til rette for økt datatilgang og åpenhet om
-offentlige anskaffelser, bedre analyse og sammen­
-ligning av ressursbruken i offentlig sektor, og det
-kan støtte den overordnede styringen og poli­
-tikkutformingen for offentlige anskaffelser. Det
-kan være grunn til å styrke statistikkgrunnlaget
-for offentlige virksomheters anskaffelser.
-
-7.8.4
-Innovative anskaffelser
-Hovedformålet med en offentlig anskaffelse er å
-dekke et konkret behov. Gjennom å satse på inno­
-vative innkjøp kan man «importere» produktivitet
-fra privat sektor, men dette skjer ikke automatisk.
-Offentlig sektor kan også øke innovasjonstakten i
-privat sektor ved å være «en krevende kunde»
-som gjennom sine innkjøp sikrer at leverandørene
-utvikler nye og mer tilpassede løsninger. Trolig vil
-teknologi og løsninger tilpasset offentlige kunder
-også ha anvendelse utenfor offentlig sektor i
-Norge, herunder i privat sektor og i andre land.
-Konkurranse er det grunnleggende hensynet i
-anskaffelsesregelverket. Den klassiske anskaffel­
-sen er innrettet slik at man oppnår en standardi­
-sert grenseflate mellom leverandør og virksom­
-het. Da kan leverandøren byttes ut uten store byt­
-tekostnader, og man unngår å komme i et avhen­
-gighetsforhold til leverandøren. Ved å inngå et tet­
-tere samarbeid med leverandøren kan imidlertid
-virksomheten få løsninger som er betydelig mer
-innovative, effektive og velutviklede. Professor
-ved BI, Håkan Håkansson, diskuterer dilemmaet
-mellom ønsket om å utnytte kompetansen hos
-leverandøren gjennom et tettere samarbeid, og
-faren for at det oppstår en for sterk leverandørav­
-hengighet (Håkansson 2015). Fordelene ved et
-tettere samarbeid med leverandør er flere; for
-eksempel bedre teknisk funksjonalitet, bedre
-logistikk og bedre administrative løsninger (inklu­
-dert IKT). En slik modell med tett samarbeid mel­
-lom leverandør og virksomhet innebærer at den
-standardiserte grenseflaten i den klassiske
-anskaffelsen byttes ut med en mer interaktiv eller
-funksjonell grenseflate. Her er selve grenseflaten
-en investering, og dette innebærer at det blir van­
-skeligere å bytte ut leverandører på kort sikt.
-Dette bryter med den klassiske innkjøpsmodel­
-len, der det gjelder alltid å ha alternativer og alltid
-være forberedt på å bytte. Mange offentlige virk­
-somheter opplever en slik nærhet til leverandør­
-ene problematisk ut fra anskaffelsesregelverket.
-
-[Side 209]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-209
-
-Kapittel 7
-
-Boks 7.6 Eksempel på bruk av åpen spesifikasjon: NAV – sette brukeren og
-brukerens behov i fokus
-Anskaffelsesseksjonen i NAV, som gjennomfører sentrale anskaffelser hovedsakelig innenfor
-hjelpemidler, har siden 2010 arbeidet med å
-sette brukeren og brukerens behov i fokus. Det
-etableres anskaffelsesteam, hvor innkjøper er
-med i referansegruppen. Hvert anbud de gjennomfører består av flere poster. Hver post inne-
-
-holder behovsbeskrivelser og er en selvstendig
-konkurranse. Ved evaluering av tilbudene vil
-produkter som oppnår en lav skår på ett eller
-flere underkriterier bli forkastet/ avvist fra kon­
-kurransen, fordi de ikke anses som egnet til å til­
-fredsstille brukerens behov. Figur 7.12 viser et
-eksempel på anbud med behovsspesifikasjoner.
-
-Post 1: Toalettstol – u/hjul og m/høyderegulering, kategori 091203
-
-Én vinner
-Enkeltprodukt
-A) Brukerne er typisk personer
-– som har behov for å gå på toalettet andre steder enn på baderommet
-– som har nedsatt eller ingen gangfunksjon
-B) Krav til dokumentasjon for hvert hovedprodukt for:
-– Samsvarserklæring
-– Standard for tekniske hjelpemidler
-Se punkt 2 for utdypende spesifisering av produkt- og dokumentasjonskrav
-C) Absolutte krav til produktets konfigurasjon:
-– Vanndrenerende konstruksjon
-– Sidebøyler/armlener
-– Ikke hjul
-– Ryggstøtte
-D) Brukerne har behov for en toalettstol med følgende egenskaper:
-1. Enkel å rengjøre
-2. Gir god støtte under bruk
-E) Tildelingskriteriet: Kvalitet vist gjennom behovsoppfyllelse vektes 55–65 %
-Produktets grad av oppfyllelse av brukers behov angitt i felt D, med hovedfokus på, men ikke
-begrenset til, følgende underkriterier:
-– Rengjøringsvennlighet (Brukerbehov 1)
-– Støtte under bruk (Brukerbehov 2)
-F) Tildelingskriteriet: Totalkostnad vektes 35–45 %
-Følgende elementer inngår i beregningen av totalkostnaden
-– Pris hovedprodukt + enhetspris utprøving
-– Økonomiske konsekvenser av eventuelle forbehold til kontraktsvilkårene
-
-Figur 7.12 Eksempel på anbud med behovsspesifikasjoner
-Kilde: NAV (2014).
-
-I tillegg går alle kvalifiserte produkter gjennom
-produktevaluering. Anskaffelsesteamet har også
-tett dialog med leverandørene. Før kunngjøring
-av anbud publiserer anskaffelsesteamet tidlig en
-veiledende kunngjøring for å få kontakt med alle
-relevante leverandører. De inviterer til en felles
-dialogkonferanse med interesserte leverandører
-
-og gjennomfører en-til-en møter. Ved behov sen­
-der de også utdrag av kravspesifikasjon på
-høring hos leverandørene. Etter kunngjøring av
-anbud arrangerer til tilbyderkonferanse med
-alle leverandørene. Ved kontraktsignering arran­
-geres egne oppstartsmøter.
-
-[Side 210]
-
-210
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Ifølge Håkansson er de viktigste forutsetning­
-ene for vellykkede offentlige anskaffelser gjen­
-nom tett samarbeid med leverandøren kompe­
-tanse, organisasjon og regelverk. Man er avhen­
-gig av den klassiske innkjøpskompetansen, men
-det er helt nødvendig å komplettere denne med
-betydelig områdespesifikk kunnskap. Den tradi­
-sjonelle måten anskaffelser organiseres på, med
-standardiserte prosesser, skaper hindre både
-internt og i forholdet til leverandørene. For å dra
-nytte av kompetansen hos leverandørene må ikke
-bare innkjøpsfunksjonen endres, men hele organi­
-sasjonen endres i retning av en mer teamorientert
-samarbeidsform (også omtalt som kategoristy­
-ring). Presise kravspesifikasjoner erstattes av en
-kontinuerlig prosess, der kravene endres hele
-tiden. Dette er krevende for dem som skal hånd­
-tere innkjøpene, og det kan derfor være enklere å
-beholde den gamle måten å jobbe på, med en mer
-lineær prosess med veldefinerte og avgrensede
-oppgaver.
-Mens man normalt vil søke ikke å bli avhengig
-av leverandøren, vil den interaktive praksisen som
-er beskrevet foran kunne føre til det motsatte. Her
-forsøker man nettopp å skape avhengigheter
-ettersom det kan gi betydelige besparelser og kva­
-litetsgevinster (ressurser kan utnyttes bedre, akti­
-viteter kan kobles sammen og effektiviseres).
-Utviklingen skjer ved at alle deltakerne i nettver­
-ket driver hverandre fremover både når det gjel­
-der kvalitetsforbedringer i løsningene og en konti­
-nuerlig kostnadsreduksjon. Håkansson viser til at
-vi kan observere en slik utvikling bl.a. innenfor
-IKT-området.
-I slike nettverk vil det alltid oppstå mer eller
-mindre skjeve maktforhold – store innkjøpere
-som kjøper fra små leverandører eller store bedrif­
-ter som selger til små innkjøpere. Men det vil ofte
-finnes forhold som balanserer dette. For eksem­
-pel kan investeringer, spesialisering og kunnskap
-balansere styrker som volum og størrelse. Samti­
-dig understreker Håkansson at slike nettverk ikke
-alltid utvikler seg i en positiv retning. Hvis for
-eksempel kjøperen ikke inntar en aktiv rolle,
-mens leverandøren er i en sterk posisjon, f.eks.
-gjennom tidligere leveranser, vil vi stå igjen med
-bare den negative virkningen gjennom økt leve­
-randøravhengighet, mens de positive virkningene
-kanskje ikke oppstår i det hele tatt. Da kan vi
-havne i en negativ spiral med svak konkurranse
-og lite innovasjon.
-Det er en risiko for at krav om innovasjon i
-offentlige anskaffelser kan være et lite kostnadsef­
-fektivt virkemiddel for å oppnå mer innovasjon, på
-samme måte som krav om miljøhensyn i offent­
-
-lige anskaffelser. Slike krav kan fordyre offentlige
-innkjøp. Samfunnsøkonomisk lønnsomme innova­
-sjoner kan oppnås mer effektivt gjennom f.eks.
-interaktiv praksis mellom leverandør og innkjø­
-per.
-Ett av målene med å revidere anskaffelsesre­
-gelverket har vært å åpne opp for større grad av
-fleksibilitet, men også dagens regelverk gir et
-betydelig rom for leverandørdialog. Dersom flek­
-sibiliteten skal kunne utnyttes med godt resultat,
-må imidlertid virksomhetene sørge for å ha
-anskaffelsesfaglig spisskompetanse som både
-kjenner regelverkets handlingsrom og har erfa­
-ring med komplekse anskaffelser. Difi og Nasjo­
-nalt program for leverandørutvikling har i oppdrag å heve kompetansen i hvordan innovasjons­
-fremmende anskaffelser skal skje. Formålet er å
-formidle offentlige virksomheters utviklingsbe­
-hov til markedet på et tidlig stadium og på en så
-effektiv måte at bedriftene kan komme fram til
-bedre løsninger.
-
-7.8.5
-Kommisjonens vurderinger
-Offentlige anskaffelser kan og bør være en kilde til
-innovasjon og produktivitetsforbedringer i offentlig
-sektor. Men kommisjonen pekte i første rapport på
-at anskaffelsesregelverket og praktiseringen av
-dette, sammen med organiseringen av innkjøpene,
-gir ineffektive anskaffelsesprosesser med høye admi­
-nistrative kostnader.
-Kommisjonen mener det er behov for forenklin­
-ger av loven om offentlige anskaffelser. Formålet
-med lov om anskaffelser bør være effektiv res­
-sursbruk. Andre mål og hensyn, for eksempel miljø
-og andre samfunnshensyn, vil kunne svekke konkur­
-ransen på leverandørsiden og gjøre offentlige
-anskaffelser dyrere. Det vil også gjøre regelverket
-komplisert og vanskelig å praktisere i tråd med
-hovedformålet.
-Kommisjonen mener det bør være færrest mulig
-andre mål enn effektiv ressursbruk. Ethvert nytt
-mål vil kunne svekke konkurransen, fordyre offent­
-lige innkjøp og komplisere regelverket. Andre mål
-kan nås mer effektivt gjennom andre og mer direkte
-virkemidler. Uklare regler der det må gjøres mange
-skjønnsmessige vurderinger kan forhindre effektiv
-ressursbruk og øker risikoen for korrupsjon. Kommi­
-sjonen støtter derfor forenklingsutvalgets vurdering
-om at ikke-anskaffelsesfaglige krav ikke bør være en
-del av anskaffelsesregelverket.
-Kommisjonen mener økonomiregelverkets krav
-til effektiv ressursutnytting, sammen med annen
-lovgivning, ivaretar nødvendige krav til etterrette­
-lighet og god økonomiforvaltning. De særnorske
-
-[Side 211]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-reglene for anskaffelser under EØS-terskelverdien
-bidrar til mer byråkratiske prosesser og bør derfor
-oppheves.
-Kommisjonen understreker betydningen av
-ledelsesforankring og innkjøpsfaglig kompetanse i
-virksomhetene for gjennomføringen av effektive
-anskaffelsesprosesser. Gode og framtidsrettede løs­
-ninger forutsetter at man klarer å utnytte kunnskap
-hos leverandøren. Innkjøpsprosedyrer som inne­
-bærer tettere samhandling med leverandører (for
-eksempel innovasjonspartnerskap) kan bidra til
-større innovasjonsgrad i offentlige anskaffelser, men
-stiller krav til innkjøpsfaglig kompetanse.
-
-7.9
-
-Bruk av IKT i offentlig sektor
-
-7.9.1
-Innledning
-Digitalisering kan gi store produktivitetsgevinster.
-En rapport fra NyAnalyse AS (2015) viser at digi­
-taliseringen stod for nesten 30 pst. av produktivi­
-tetsutviklingen i Norge i perioden 1995–2005, og
-dette økte til 50 pst. i perioden 2006–2013. Finans­
-næringen har siden 2000 hatt en gjennomsnittlig
-årlig produktivitetsvekst på 4,5 pst., og regner selv
-med at digitalisering er viktigste drivkraft. DnB
-har antydet at uten digitalisering ville de trengt
-minst 6 000 flere årsverk for å levere dagens tje­
-nester. A-ordningen, som ble innført 1. januar
-
-211
-
-Kapittel 7
-
-2015, er en samordnet, digital rapportering fra
-arbeidsgivere om inntekt, arbeidsforhold og skat­
-tetrekk til Skatteetaten, NAV og Statistisk sentral­
-byrå. Beregninger viser at ordningen vil gi
-arbeidsgiverne årlige besparelser på 600 mill. kro­
-ner. I tillegg kommer mindre ressursbruk i offent­
-lig forvaltning.
-Et viktig grep for å modernisere offentlig sek­
-tor er å ta igjen et etterslep i modernisering av
-eksisterende IKT-plattformer, noe som krever
-store investeringer (SINTEF 2014). Samtidig må
-større deler av offentlig sektor videreutvikle digi­
-tale tjenester for brukerne, og digitalisere og
-endre interne arbeidsprosesser. Mer selvbetje­
-ning kan både være positivt for brukerne og øke
-effektiviteten, slik en f.eks. har sett det for finansi­
-elle tjenester de siste årene. Fra offentlig sektor
-finnes tilsvarende eksempler, bl.a. innenfor Skat­
-teetaten, Lånekassen og registrene i Brønnøy­
-sund.
-Det er stort sprik mellom offentlige virksom­
-heter i hvor langt de har kommet i digitalisering
-av tjenester og arbeidsprosesser. Når noen har
-kommet kort i digitaliseringsarbeidet, kan det
-begrense mulighetene andre virksomheter har til
-å videreutvikle sine tjenester. På enkelte områder
-er det bl.a. begrenset samhandling mellom kom­
-munale og statlige IKT-løsninger, noe som påvir­
-ker effektiviteten i saksbehandlingsprosessen.
-
-Boks 7.7 Etablering av direktoratet for e-helse
-Helsesektoren er et område der man både har
-til kompetanse, og det oppstår et behov for
-statlige, kommunale og private aktører og der
-større fagmiljø innenfor e-helse.
-utfordringene med samordningen har blitt
-Et eget e-helsedirektorat gjør det mulig med
-beskrevet i flere NOUer og stortingsmeldinger.
-en sterkere styring av den nasjonale IT-portefølFra 1. januar 2016 er Direktoratet for e-helse
-jen, bl.a. ved å etablere en mer helhetlig organi­
-opprettet. Direktoratet vil ha som en av sine viksering av ansvaret for IT. Dermed øker også
-tigste oppgaver å samordne IT-utviklingen i helgjennomføringsevnen.
-sesektoren, med ansvar for styring, utvikling og
-Mange aktører bestiller mye av det samme
-gjennomføring av nasjonale IT-prosjekt. I tillegg
-hver for seg, med bare små ulikheter. Dermed
-får det ansvar for forvaltning og utvikling av
-må leverandørene bruke ressurser på å tilpasse
-lover og forskrifter og IT-standarder i helsesekløsninger, i stedet for å jobbe med det som kan
-toren. Direktoratet skal ha tett samarbeid med
-gjøre systemene bedre. Med den nye styringsHelsedirektoratet som faglig normerende etat.
-modellen vil det ideelt sett bli gjort felles bestilHelsesektoren består av over 17 000 aktører,
-linger basert på felles kravspesifikasjon. Det
-fordelt på fire regionale helseforetak og 428
-skal gi bedre forutsigbarhet for IT-leverandø­
-kommuner. Et eget e-helsedirektorat vil gi sterrene, slik at de får mulighet til å bruke tid og
-kere nasjonal styring av e-helsefeltet. Til nå har
-ressurser på å utvikle bedre løsninger. Når det
-situasjonen vært preget av svak nasjonal styring
-for eksempel er laget spesifikasjoner for en løs­
-og lite tilpassede virkemidler. Med forventning for fastlegene, vil det også bli satt av en
-ninger til digitale tjenester endres også kravene
-total pott med penger til anskaffelse av løsnin­
-gen.
-
-[Side 212]
-
-212
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Etableringen av Direktorat for e-helse er et tiltak
-for å løse dette problemet i helsesektoren, se
-omtale i boks 7.7.
-Flere rapporter (Difi 2011 og Rambøll 2015)
-dokumenterer utfordringer offentlige virksomhe­
-ter står overfor for å lykkes med digitalisering.
-Det pekes på manglende forståelse av digitalise­
-ring som strategisk virkemiddel for fornying og
-effektivisering, manglende forankring på leder­
-nivå, dårlig gjennomføring av IT-prosjekter, man­
-gelfull organisatorisk implementering og svakhe­
-ter i realisering av gevinster. For å lykkes er det
-avgjørende at lederne har god strategisk forstå­
-else av at digitalisering er en av de viktigste driv­
-kreftene for forvaltningsutvikling og effektivise­
-ring. Det er et topplederansvar å sette digitalise­
-ring og virksomhetsutvikling i en strategisk sam­
-menheng (Difi 2013a). Ansvaret for å forstå hvor­
-dan teknologi kan bidra til utvikling av
-virksomheten er ikke lenger noe ledere kan dele­
-gere til spesialister. Mangel på teknologiforståelse
-og strategisk IKT-kompetanse blant ledere i
-offentlige virksomheter kan begrense evnen til å
-opptre som kompetent bestiller av IKT fordi en
-ikke evner å se for seg hvordan teknologi kan
-være med på å utvikle organisasjonen (Difi
-2014a).
-Styringen og organiseringen av digitaliserings­
-tiltak på tvers av sektorer og forvaltningsnivåer
-fungerer ikke tilfredsstillende i dag. Mest slående
-er mangelen på samarbeid mellom kommunene.
-For å realisere mer av digitaliseringspotensialet i
-offentlig sektor, bør samordningen styrkes. God
-samordning på tvers av sektorer og forvalt­
-ningsnivåer forutsetter at det gis tilstrekkelige
-fullmakter til de som skal samordne. Erfaringene
-med store IKT-prosjekter i offentlig sektor har
-ofte vært dårlige, med altfor høye ambisjoner og
-store kostnadsoverskridelser. Slike erfaringer bør
-brukes til å få større realisme i planleggingen,
-bedre gjennomføring av prosjektene, unngå kost­
-nadssprekk og oppnå etterfølgende gevinstreali­
-sering. I IKT-prosjekter bør det vurderes om valg
-av løsning kan baseres på «standard hyllevare».
-På den måten kan kostnader knyttet til utvikling
-og vedlikehold holdes nede, og det blir enklere å
-videreutvikle systemene. Et stort innslag av
-«skreddersøm» kan medføre at man over tid blir
-sittende med utdaterte og lite velfungerende
-systemer. Samtidig vil det i en del tilfeller være
-slik at markedet ikke tilbyr «hyllevare» som er
-egnet til å løse de konkrete behovene som en virk­
-somhet har. Særlig gjelder dette for en del saksbe­
-
-handlingssystemer hvor saksbehandlingsproses­
-sen og rutinene må følge et regelverk som er spe­
-sifikt for den enkelte virksomhet. Da kan «skred­
-dersøm» være mest egnet.
-Kommisjonen har merket seg at stortingsfler­
-tallet i forbindelse med avtalen som ble inngått om
-statsbudsjettet for 2016 (Stortinget 2015c) ber
-regjeringen om å sette ned et utvalg som skal vur­
-dere en omorganisering av det statlige digitalise­
-ringsansvaret slik at en sikrer en sterkere samord­
-ning mellom sektorer og med kommunene. Spesi­
-elt skal det vurderes om den danske måten å orga­
-nisere dette på er riktig for Norge.
-
-7.9.2
-
-Norge er langt framme, men
-utviklingen er svak
-I den første rapporten pekte kommisjonen på at
-mens norsk forvaltning var tidlig ute i internasjo­
-nal sammenheng med å ta i bruk digital teknologi,
-har vi sakket etter de siste årene. Den samme ten­
-densen ser vi i andre undersøkelser. EUs Digital
-Economy and Society Index (EU-kommisjonen
-2015) måler hvor avanserte de europeiske lan­
-dene er når det gjelder bredbånd, befolkningens
-digitale kompetanse, bruk av internett, digitalise­
-ring av offentlige tjenester og digitalisering i
-næringslivet. Landene plasseres i tre nivågrupper:
-høy, middels og lav. Norge er, sammen med Danmark, Sverige, Nederland, Finland og Island, i
-gruppen som scorer høyest i 2015, men vi er ran­
-gert nederst av landene i «vår» gruppe. I United
-Nations e-Government survey (United Nations
-2015), som sammenligninger e-forvaltning i 193
-land, rangeres Norge som nummer 13 i 2014, ned
-fra nummer 8 i 2012. I kategorien digitale tjenes­
-ter har scoren falt jevnt fra nummer 1 i 2008 til
-nummer 18 i 2014, hvor norsk forvaltning særlig
-skårer lavt for mer avanserte tjenester.4
-En sterk drivkraft for mange av landene som
-har hatt framgang, er at finanskrisen i 2008 har
-gjort det nødvendig med tiltak for å begrense
-offentlige utgifter. Det har vært satset på digitali­
-sering for å bidra til effektivisering av offentlige
-tjenester og utgiftsreduksjoner i offentlig sektor.
-Den samme drivkraften har ikke norsk offentlig
-sektor hatt.
-
-4
-
-Avanserte tjenester innebærer toveis digital kommunika­
-sjon i forvaltningens kontakt med brukerne og tjenester
-som er tilpasset den enkelte brukergruppes behov også på
-tvers av sektorer.
-
-[Side 213]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-7.9.3
-
-Andre lands strategier for
-digitalisering av offentlig sektor
-Selv om det brukes store ressurser på digitalise­
-ring av offentlig sektor i Norge, kan det stilles
-spørsmål ved effektiviteten i digitaliseringsarbei­
-det. Andre europeiske land har «kniven mer på
-strupen» når det gjelder å finne finanspolitisk
-handlingsrom. Mange av disse landene har en
-mer aktiv strategi for å utnytte potensialet i den
-digitale teknologien, samtidig som flere land også
-har bedre systemer for å sikre gevinstene fra digi­
-taliseringen. Selv om ulike land har organisert for­
-valtningen ulikt er det grunnleggende likheter, og
-det er interessant for Norge å lære av andre land.
-Danmark
-I Danmark har Digitaliseringsstyrelsen ansvaret
-for å implementere regjeringens ambisjoner om
-økt digitalisering og utbredelse av velferdstekno­
-logi i offentlig sektor. Digitaliseringsstyrelsen lig­
-ger under Finansministeriet, og har en samord­
-ningsrolle for digitalisering og ansvar for enkelte
-fellesløsninger. Under Finansministeriet har
-Moderniseringsstyrelsen ansvar for modernise­
-ring av offentlig sektor.
-Den danske regjeringen, kommuner og regio­
-ner samarbeider om en felles strategi for digitali­
-sering av offentlig sektor. Den er et forpliktende
-samarbeid mellom partene for gjennomføring og
-gevinstrealisering, og strategien er finansiert av
-staten, kommunene og regionen i fellesskap. Stra­
-tegien handler om å utnytte potensialet i den digi­
-tale teknologien for å tilby innbyggerne bedre tje­
-nester med reduserte kostnader. Ifølge Digitalise­
-ringsstyrelsen (2015a) har strategien så langt gitt
-årlige innsparinger på opptil DKK 2,5 mrd. Den
-fellesoffentlige digitaliseringsstrategien for 2016–
-2020 skal sikre et tilgjengelig, raskt og sammen­
-hengende offentlig tjenestetilbud som er kost­
-nadseffektivt, og som understøtter vekst og pro­
-duktivitet i virksomhetene. Samtidig er det et mål
-at den nye strategien skal bidra til å frigjøre et
-ytterligere betydelig økonomisk potensial i offent­
-lig sektor fram mot 2020 (Digitaliseringsstyrelsen
-2015a).
-Digitaliseringsstrategien for 2011–2015 kjen­
-netegnes ved tydelige prioriteringer og tett oppføl­
-ging av status og framdrift. Digitaliseringen skal
-skje etter de tre hovedsporene digital kommuni­
-kasjon, digital velferd og tettere offentlig, digitalt
-samarbeid. Disse er igjen delt opp i 12 områder
-som til sammen inneholder 60 tiltak som gjen­
-nomføres i flere «bølger». Med «bølger» menes at
-
-213
-Kapittel 7
-
-det skjer flere trinnvise utvidelser når det gjelder
-hvilke områder som er omfattet av kravet om digi­
-tal selvbetjening. Målet er at 80 pst. av innbygger­
-nes kommunikasjon skal skje digitalt i 2015. Fol­
-ketinget har vedtatt en lov om obligatorisk digital
-selvbetjening som understøtter dette.
-Danske statlige myndigheter har fastsatt en
-rekke krav for gjennomføring av IKT-prosjekter
-for å fremme god prosjektgjennomføring og sikre
-at de planlagte gevinstene realiseres. Formålet er
-å sikre mer ensartet planlegging og styring, og
-dermed øke sannsynligheten for vellykkede IKT­
-initiativer. Alle statlige IKT-prosjekter, uavhengig
-av størrelse, skal bruke den fellesstatlige IT-pro­
-sjektmodell (Digitaliseringsstyrelsen 2015b).
-For å bidra til profesjonaliseringen av IT-pro­
-sjekter har Finansministeriet oppnevnt et IT-pro­
-sjektråd bestående av ti private og offentlige topp­
-ledere med erfaring fra store IT- eller endrings­
-prosjekter. Digitaliseringsstyrelsen er sekretariat
-for rådet. En av rådets viktigste oppgaver er å
-risikovurdere alle IT-prosjekter med budsjett over
-DKK 10 mill., og gi konkrete anbefalinger om
-håndtering av risiki i prosjektene. Prosjektene må
-to ganger i året sende statusrapport om prosjektet
-til IT-rådet, sende prosjektavslutningsrapport ved
-prosjektets avslutning og gevinstrealiseringsrap­
-port et år etter prosjektets avslutning. Dersom
-prosjektet overstiger DKK 60 mill., skal prosjektet
-også legges fram for regjeringens Finansutvalg. I
-tillegg skal Finansutvalget orienteres løpende om
-prosjektet i henhold til en fast tidsplan og Finans­
-utvalget skal også orienteres ved en rekke nær­
-mere definerte vesentlige endringer i prosjektet.
-Statusrapportene fra prosjektene er grunnlag
-for en samlet statusrapport for de store statlige IT­
-prosjektene som publiseres av IT-prosjektrådet to
-ganger i året. Rådet tildeler alle prosjekter et tra­
-fikklys (grønt/gult/rødt) for avvik fra planlagt
-tidsplan, budsjett og gevinstrealisering.
-Storbritannia
-I 2010 hadde Storbritannia et budsjettunderskudd
-på 10 pst. av BNP. Finanspolitikken ble strammet
-inn, men uten at man klarte å redusere under­
-skuddet vesentlig. I 2012 lanserte britene derfor
-en større reform for effektivisering av statsforvalt­
-ningen, Civil Service Reform Plan. Reformplanen
-er en handlingsplan som identifiserer flere kon­
-krete tiltak for endringer i statsforvaltningen i ret­
-ning av en mer kostnadseffektiv forvaltning som
-yter bedre tjenester til innbyggere og næringsliv,
-bl.a. gjennom bedre bruk av IKT. Britene klarte
-målet om å spare GBP 20 mrd. innen 2014/2015.
-
-[Side 214]
-
-214
-
-NOU 2016: 3
-
-Kapittel 7
-
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-De har også satt seg nye ambisiøse mål for innspa­
-ringer.
-Som en del av reformplanen ble det utarbeidet
-en digital strategi i 2012. Denne strategien beskri­
-ver hvordan forvaltningen skal bli «digital by
-default»:
-«By digital by default, we mean digital services
-that are so straightforward and convenient that
-all those who can use them will choose to do so
-whilst those who can’t are not excluded.»
-Strategien inneholder 16 tiltak, med særlig vekt­
-legging av kompetanse og redesign av tjenester.
-Alle tjenester skal finnes på en felles inngangspor­
-tal, GOV.UK. Blant tiltakene er også forenkling av
-anskaffelsesprosedyrer, støtte for ikke-digitale
-brukere, ny teknologiplattform, fjerning av juri­
-diske hindringer og samarbeid med partnere i
-næringsliv og frivillige organisasjoner.
-
-7.9.4
-
-Store potensielle gevinster,
-manglende koordinering
-Selv om det stadig produseres rapporter som
-viser store samfunnsøkonomiske gevinster av
-IKT-investeringer i offentlig sektor, ser tempoet i
-digitaliseringen ikke ut til å ta seg særlig opp. Som
-nevnt innledningsvis skyldes dette bl.a. man­
-glende forståelse i offentlig sektor for digitalise­
-ring som strategisk virkemiddel.
-Ofte betraktes IKT i stor grad som fysisk infra­
-struktur. Man bygger helt nytt og gjør lite vedlike­
-hold og justeringer underveis. Etter noen år er
-vedlikeholdsetterslepet så stort at hele systemet
-må erstattes. Dette fører også til at mange offent­
-lige virksomheter sitter på IKT-løsninger med
-utdatert teknologi. Forsinket implementering
-betyr at man går glipp av gevinster i den perioden
-løsningen kunne vært på plass. Gevinster spises
-dessuten opp av høyere driftskostnader fordi både
-gammelt og nytt system må driftes parallelt. Treg
-prosjektering og implementering kan dessuten
-øke risikoen for at det innen prosjektet ferdigstil­
-les har kommet ny og bedre teknologi som kan­
-skje heller burde vært valgt.
-Det er ulike grunner til at tilsynelatende svært
-lønnsomme prosjekter ikke er igangsatt. Det vil
-alltid være en kø av samfunnsøkonomisk lønn­
-somme investeringer, og budsjettskranker og pri­
-oriterte formål på andre områder tilsier at man
-ikke kan realisere alle disse på kort sikt. Det kan
-også være et problem for IKT-satsingen at gevin­
-stene ofte tilfaller andre enn dem som har ansva­
-
-ret for å drive fram prosjektet. Dette reduserer
-insentivene for å drive fram lønnsomme prosjek­
-ter.
-En del virksomheter som ønsker å gjennom­
-føre digitaliseringsprosjekter, rapporterer om at
-dagens finansieringsmuligheter ikke legger godt
-nok til rette for å få bevilgning til prosjekter, til
-tross for at de kan vise til positiv nytteverdi (Ram­
-bøll 2015) Dette gjelder særlig for bruttobudsjet­
-terte virksomheter som ikke har egen inntekt­
-skilde. En del av disse prosjektene kan da havne i
-et vakuum, der virksomhetene ikke har midler til
-å finansiere prosjektene innenfor egne budsjet­
-trammer, og der de ikke blir prioritert i satsings­
-forslagsprosessen. Samtidig opplever mange virk­
-somheter at satsingsforslagsprosessen trekker
-digitaliseringsprosjektene i retning av større kom­
-pleksitet og omfang. Virksomhetene opplever at
-de forslagene som går gjennom satsingsforslags­
-prosessen, enten er regulatoriske, politiske priori­
-terte områder eller store tverrgående prosjekter,
-og at mellomstore virksomhetsspesifikke prosjek­
-ter ikke blir prioritert. Flere virksomheter opple­
-ver derfor at de må gjøre løsningene større enn
-nødvendig for å få finansiering gjennom satsings­
-forslagsprosessen. Dette er uheldig, siden erfa­
-ring viser at risikoen for å mislykkes med IKT-pro­
-sjekter vokser jo større og mer komplekse pro­
-sjektene blir.
-Som et svar på denne utfordringen etablerer
-myndighetene fra 2016 en medfinansieringsord­
-ning for små og mellomstore digitaliseringspro­
-sjekter i staten. Medfinansieringsordningen inn­
-rettes som et investeringstilskudd som dekker
-deler av investeringskostnadene i prosjektet. Det
-er et kriterium at prosjektet kan vise til samfunns­
-økonomisk lønnsomhet. Ordningen skal bidra til
-at flere lønnsomme og innovative digitaliserings­
-prosjekter blir gjennomført, og på den måten
-bidra til å øke digitaliseringstempoet i offentlig
-sektor. Samtidig skal ordningen også bidra til at
-gevinster realiseres som forutsatt. I 2016 er total­
-rammen for ordningen 75 mill. kroner. Det er Difi
-som skal forvalte ordningen, og i vurderingen av
-søknadene skal det legges vekt på virksomhetens
-plan for realisering av gevinster. Der hvor det er
-interne gevinster, skal disse tilbakebetales i tråd
-med gevinstrealiseringsplanen. Børmerutvalget
-(NOU 2015: 14) har foreslått å utvide statlige virk­
-somheters adgang til å finansiere investeringer
-ved å trekke på fremtidige budsjetter fra tre til fem
-år. Dette er et tiltak som legger godt til rette for
-investeringer i IKT-løsninger der gevinstene i
-hovedsak tilfaller virksomheten selv.
-
-[Side 215]
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-Sterkere sentral styring
-Flere5 har argumentert for at det er behov for en
-sterkere sentral styring for å sikre best mulig
-effektivisering av offentlig sektor gjennom bruk
-av digital teknologi. Med unntak av en overordnet
-styrings- og finansieringsmodell foreslått i rappor­
-ten Felles arkitektur i offentlig sektor fra 2007
-(FAOS 2007), har det ikke blitt konkretisert hvor­
-dan en sterkere sentral styring kan organiseres og
-gjennomføres. Sektorprinsippet står sterkt i
-Norge, og ansvaret for å initiere og gjennomføre
-digitaliseringsprosjekter innenfor de ulike fagsek­
-torene hører inn under ansvarsområdet til det
-enkelte fagdepartementet. Utfordringene som
-skapes av sektorprinsippet er manglende koordi­
-nering og mangel på helhetlig tenkning. Målene
-som settes for etatene, legger i for liten grad vekt
-på samhandling med andre virksomheter og deri­
-gjennom den totale samfunnsnytten.
-Dette fører til manglende gjennomføringsevne
-og omkamper. 22. juli-kommisjonen påpekte man­
-glende samordning og evne til å gjennomføre
-besluttede tiltak. Kultur og ledelse har vært vik­
-tige faktorer bak dette bildet, der det kjempes
-kamper mellom sektorer og departementer.
-Beslutninger følges ikke opp, og man tillater
-5
-
-Bl.a. Digitutvalget (NOU 2013: 2) og IKT-Norge i brev til
-KMD av 20. mars 2015 og notat til Produktivitetskommisjo­
-nen av 23. oktober 2015.
-
-215
-
-Kapittel 7
-
-omkamper. Denne kulturen får også konsekven­
-ser på digitaliseringsområdet.
-Kommunal- og moderniseringsdepartementet
-(KMD) er gitt rollen som samordningsdeparte­
-ment for IKT-politikken. Dette innebærer et
-ansvar for å identifisere sektorovergripende utfor­
-dringer, og å initiere, koordinere og følge opp
-tverrgående tiltak i forvaltningen. KMD har imid­
-lertid ingen myndighet til å gjennomføre tiltak i
-sektorene for å fremme nødvendig samordning.
-Sektoransvaret gjelder, og ansvar for digitalise­
-ring i virksomhetene ligger hos det enkelte fagde­
-partement. Resultatet har blitt at digitaliseringen i
-staten er fragmentert, og at det er ikke en helhet­
-lig prioritering av hvilke digitaliseringsprosjekter
-som igangsettes, se boks 7.8.
-Difi som direktorat under KMD er operativt
-ansvarlig for koordinering og samordning av digi­
-taliseringen i offentlig sektor. Samtidig har Difi en
-rekke andre ansvarsområder, som dekker et bredt
-felt. Difi er med andre ord ikke et rent digitalise­
-ringsdirektorat. Agenda Kaupang peker på at Difi
-har lyktes med konkrete oppdrag og utviklings­
-oppgaver, men ikke med den strategiske pådriver­
-og samordningsrollen. I digitaliseringsarbeidet
-svekkes Difis legitimitet av at de både har en pre­
-missgiverrolle og en operativ rolle. Samtidig har
-denne rollekonflikten også hemmet Difis arbeid
-som premissgiver. Evalueringen fra Agenda
-Kaupang skulle legges til grunn for eventuelle
-endringer i Difis organisasjon eller portefølje, og
-
-Boks 7.8 Maktkamp og omkamp
-Det har tidvis vært en offentlig disputt mellom
-Agenda Kaupang skriver at grenseflaten melDifi og Brønnøysundregistrene om hvem som
-lom Difi og Altinn i prinsippet er enkel: Dette er
-er «digitaliseringsdirektoratet». Digital postto statlige virksomheter som eier og forvalter
-kasse til innbygger er et eksempel der det har
-hver sine felleskomponenter, og som burde
-vært omkamp om vedtatte beslutninger. Difi har
-klare å jobbe sammen på en konstruktiv måte –
-ansvar for digital postkasse til innbyggere, men
-mot felles mål om forenkling og digitalisering av
-Brønnøysundregistrene har stilt spørsmål ved
-forvaltningen. Imidlertid har de to et overlap­
-valg av løsning. Denne type prosesser medfører
-pende ansvar og delvis overlappende målgrup­
-både forsinkelser og unødig ressursbruk.
-per. At to aktører i ulike styringslinjer oppfatter
-Agenda Kaupang omtaler striden mellom Difi og
-å ha ansvar på det samme området, har gitt groBrønnøysundregistrene i rapporten om evaluebunn for en maktkamp mellom disse to. Denne
-ringen av Difi (Agenda Kaupang 2014). De er
-maktkampen har kunnet foregå så lenge de
-klare i sin kritikk av de to eierdepartementene,
-overordnede avklaringene og grenseoppganNFD og KMD, og deres manglende evne til å
-gene har vært for utydelige. At Difi ikke bare
-samordne og sikre at vedtak følges opp av
-har et operativt ansvar for «sine» felleskompo­
-underliggende etater. Det pekes på at dette har
-nenter, men også har rollen som pådriver og
-hemmet det samlede digitaliseringsarbeidet og
-premissleverandør for digitaliseringen i offentlig
-at forventede gevinster ikke realiseres.
-sektor har åpenbart vanskeliggjort samarbeidet
-mellom Brønnøysundregistrene og Difi.
-
-[Side 216]
-
-216
-
-Kapittel 7
-
-NOU 2016: 3
-Ved et vendepunkt: Fra ressursøkonomi til kunnskapsøkonomi
-
-særlig har det vært knyttet forventninger til om
-en grenseoppgang med andre aktører som Norsk
-sikkerhetsmyndighet, Direktoratet for økonomi­
-styring og Brønnøysundregistrene ville føre til
-organisatoriske endringer og flytting av ansvar og
-oppgaver. Resultatet er imidlertid ingen justerin­
-ger av oppgaver eller rolle, men Difi har fått noen
-nye virkemidler på digitaliseringsområdet, som
-den nye medfinansieringsordningen og sekretari­
-atet for det nye Digitaliseringsrådet. Det er ikke
-åpenbart at Difi har kommet styrket ut av prosessen, og Difi kan på ingen måte sies å ha blitt den
-sentrale «dirigenten» som har sterke fullmakter til
-å styre digitaliseringsområdet.
-Skate (Styring og koordinering av tjenester i e­
-forvaltning) er et strategisk samarbeidsråd med
-toppledere fra offentlige virksomheter som skal
-bidra til at digitaliseringen av offentlig sektor blir
-samordnet og gir gevinster for innbyggere,
-næringsliv og forvaltningen.6 Skate rapporterer
-gjennom Difi til KMD, og kan anmode KMD om å
-ta opp saker med andre departementer. I Skate
-kan virksomhetslederne diskutere saker som kre­
-ver felles oppmerksomhet og koordinering, og
-rådet har igangsatt flere felles analyser og forpro­
-sjekter. Skate er kun et rådgivende organ, uten
-myndighet til å fatte bindende avgjørelser. Der­
-som det er uenighet om vanskelige spørsmål og
-prioriteringer, blir det vanskelig for Skate å
-komme til konsensus, og de gir i slike tilfeller
-ingen råd.
-Flere rapporter peker på at kommunene hen­
-ger etter i digitaliseringsarbeidet, og at det er
-store forskjeller mellom kommunene (Devoteam
-daVinci 2011, IKT-Norge 2014, KS 2014). Senest
-har Riksrevisjonen gjennomført en undersøkelse
-av status for digitalisering av kommunale tjenes­
-ter, som ble oversendt Stortinget i januar i år
-(Riksrevisjonen 2016). Riksrevisjonen har kartlagt
-status for digital selvbetjening for til sammen 19
-tjenester innen oppvekst og utdanning, helse og
-velferd, og plan- og byggesaker i 261 kommuner.
-37 av kommunene tilbyr ikke nettbasert tilgang til
-noen av de kartlagte tjenestene på disse områ­
-dene. Små kommuner har kommet kortest: 29 av
-128 kommuner med under 5 000 innbyggere har
-ikke digitale tjenester på noen av områdene.
-Mange av kommunene har ifølge egne vurderin­
-ger ikke tilstrekkelig kompetanse på dette områ­
-det, og digitalisering blir ikke prioritert fordi kost6
-
-Difi er sekretariat og leder av Skate. Medlemmene av Skate
-er direktørene for Brønnøysundregistrene, Skattedirekto­
-ratet, Kartverket, Difi, Nav, Helsedirektoratet, Lånekassen,
-Statistisk sentralbyrå, KS/KommIT og Arkivverket.
-
-nadene anses som å være for høye. Et flertall av
-kommunene oppgir at de ikke har et systematisk
-arbeid for å realisere gevinster av digitalisering.
-Undersøkelsen viser videre at et flertall av kom­
-munene vurderer at samarbeidet mellom stat og
-kommune om å skape helhetlige digitale tjenester
-ikke er godt nok. 61 pst. av kommunene mener at
-kravene til digitalisering ikke er godt nok koordi­
-nert mellom de ansvarlige departementene.
-Riksrevisjonen konstaterer at de statlige virke­
-midlene ikke har vært godt nok tilpasset de nasjo­
-nale målene. Det er satt i gang tiltak på viktige
-områder, men det mangler både kunnskap, kom­
-petanse, kapasitet og statlig samordning for å
-oppnå helhetlige og fullstendige digitale tjenester.
-Riksrevisjonen konkluderer derfor med at det er
-behov for mer samordnet nasjonal innsats, og
-anbefaler at KMD tar et klarere ansvar for et mer
-forpliktende samarbeid med kommunesektoren.
-Kommuner og fylkeskommuner er i utgangs­
-punktet ikke underlagt andre organer enn Stortin­
-get, så lenge ikke underordningsforhold og styring fra staten følger av lov. Prinsippet er at det er
-opp til kommunen/fylkeskommunen selv å
-bestemme bruk av virkemidler og utforming av
-tjenestetilbudet til beste for brukerne og bor­
-gerne. I dag er det f.eks. opp til den enkelte kom­
-mune å utvikle løsninger for å digitalisere sine tje­
-nester overfor innbyggerne. Det er også i liten
-grad standardisert hvordan digitale kommunale
-tjenester bør være. Konsekvensen er at kommu­
-nene kjøper mye hver for seg i stedet for å bli
-enige om noen standarder som kan etterspørres i
-markedet. Dette er åpenbart lite kostnadseffek­
-tivt, selv om noen kommuner har kjøpt løsninger
-utviklet av andre kommuner. I Danmark er f.eks.
-arbeidet med å digitalisere kommunale tjenester i
-større grad basert på fellesoffentlig samarbeid
-med mye sentralisert styring, men med høy grad
-av samfinansiering mellom staten, kommunene
-og regionen. Dette er muliggjort bl.a. gjennom et
-sterkt politisk mandat, se kapittel 7.9.3. I Norge
-har man i stor grad overlatt digitaliseringsarbeidet
-i kommunal sektor til de 428 kommunene. Det er
-ikke noe formelt i veien for en strammere statlig
-styring av dette arbeidet. Sterkere styring bør ha
-som mål at tjenestene til innbyggerne skal bli
-enklere, og at kostnadene ved utvikling, drift og
-forvaltning av systemene skal bli lavere. Det er en
-langvarig etablert praksis for at Stortinget på en
-del områder griper inn og definerer kommunale
-tjenester – dette gjelder f.eks. både innenfor
-utdanning, helse og omsorg. Det er ikke lett å se
-hvorfor det skal være viktigere med kommunalt
-selvstyre ved valg av IKT-systemer og standarder
+*Det vil være store samfunnsmessige gevinster ved å øke digitaliseringen i den enkelte offentlige virksomhet, samtidig som det legges til rette for bedre samhandling mellom IKT-systemer i ulike deler av offentlig forvaltning. Som del av dette er det behov for å få på plass mer effektiv gjenbruk og utveksling av informasjon mellom virksomheter. Når det er påvist samfunnsøkonomiske gevinster på flere milliarder kroner dersom det igangsettes fellestiltak innen informasjonsforvaltning, er dette et område som bør prioriteres. Dette krever at det settes inn ressurser med sikte på rask og god framdrift i arbeidet med å legge til rette for bedre utnyttelse av offentlig informasjon og helhetlig informasjonsforvaltning på tvers i offentlig sektor. Samtidig krever dette at det stilles tydelige krav til virksomhetene, og med en tett oppfølging av at effektiviseringsgevinstene tas ut underveis.*
+
+*I valget mellom ulike prosjekter bør samfunnsøkonomisk lønnsomhet brukes som rangeringskriterium.*
+
+*Det synes generelt å være behov for en sterkere sentral styringsstruktur for digitalisering i offentlig forvaltning. Siktemålet må være enklere tjenester for innbyggerne på tvers av etater og forvaltningsnivåer, og billigere utvikling og forvaltning av systemene. I dag har Skate en uformell samordningsrolle. Verken Skate, KMD eller organer som Difi og Brønnøysundregistrene, har formell kompetanse til å lage bindende retningslinjer for digitalisering i offentlige virksomheter. Det er derfor helt nødvendig å arbeide for sterkere samordningsorganer, med større fullmakter enn det en har i dag. Det krever myndighet til å sette krav og å følge opp at kravene faktisk følges opp. I større grad bør det være obligatoriske føringer, og ikke som i dag bare anbefalinger som det er frivillig å følge. Det er viktig for å sikre gjennomføringskraft og lojalitet til beslutninger. Finansieringssystemet for fellesløsninger må støtte opp under dette.*
+
+*Evalueringen av Difi pekte på en del utfordringer som ikke er håndtert av KMD. Departementet har valgt å ikke gjøre vesentlige endringer verken i Difis organisering, grenseflate mot andre eller i oppgaveporteføljen. Difi har fått noen nye oppgaver og virkemidler, men «nye» Difi løser ikke behovet for et organ som kan sørge for nødvendig fremdrift i digitaliseringen av offentlig sektor, slik kommisjonen tidligere har påpekt behov for. De problemene som Agenda Kaupang peker på, med sektorstyre og manglende fullmakter ser ikke ut til å være ivaretatt med den løsningen som nå er valgt.*
+
+*Etableringen av Direktoratet for e-helse har kommet delvis som et svar på at det ikke er noen god overordnet styring av digitaliseringen av offentlig sektor. Men samtidig er det viktig at helse- og omsorgssektoren, som er en stor sektor med egne utfordringer, etablerer et eget organ som skal sikre fremdrift i digitaliseringen av sektoren. Én utfordring er å få til god koordinering på tvers av statlig, kommunal og privat sektor. Så lenge direktoratet følger de fellesføringene som gjelder, og benytter nasjonale fellesløsninger, kan dette være en god modell for store sektorer med omfattende behov for sektorspesifikke digitale løsninger.*
+
+*Erfaring viser at mange offentlige virksomheter starter for store prosjekter uten tilstrekkelig lederforankring, organisasjon eller erfaring. Det er også et trekk at offentlige virksomheter prøver å løse mange ulike problemer i samme prosjekt når de først har fått tilstrekkelige budsjettrammer, slik at prosjektet vokser i omfang og kompleksitet. Danmark har som prinsipp at prosjekter skal søke lav kompleksitet og ta utgangspunkt i hvor moden virksomheten er til å drive prosjekter. Kommisjonen anbefaler at det gis tilsvarende føringer også i Norge.*
+
+*Kommisjonen ser at Digitaliseringsrådet, som er etablert fra 1. januar 2016, kan være et godt tiltak som kan bidra til god innretting av IKT-prosjekter som igangsettes og til å redusere risikoen i prosjektene. Sammen med innføring av obligatorisk prosjektmodell kan Rådet bidra til å spre beste praksis for god prosjektplanlegging, gjennomføring og med det legge til rette for effektiv realisering av gevinster. Kommisjonen stiller imidlertid spørsmål ved effekten når ordningen er frivillig å bruke. Det er sannsynlig at de prosjektene med størst potensielt utbytte av en gjennomgang i Rådet ikke meldes inn, mens de som meldes inn er de der prosjekteiere har størst bevissthet om god prosjektmetodikk. Det bør vurderes hvorvidt Rådet bør kvalitetssikre alle digitaliseringsprosjekter under 750 mill. kroner, som er omfattet av kravet til prosjektmodell. Kommisjonen anbefaler at Rådets vurdering av det enkelte prosjekt skal foreligge når finansiering av prosjektet vurderes. Kommisjonen antar at krav om forpliktende gevinstrealisering vil gi sterke insentiver til bedre planlegging og kvalitetssikring. Kravene til kvalitetssikring må ses opp mot prosjektets størrelse. Kommisjonen mener det kan være hensiktsmessig å se ordningen for medfinansiering av digitaliseringsprosjekter sammen med Digitaliseringsrådet, slik at Rådet også kvalitetssikrer prosjekter som skal tildeles midler. Prosjektene vil da være gjenstand for Rådets prøving, og videre oppfølging av status og gevinstrealisering.*
+
+*Teknologibasert innovasjon av offentlige tjenester vil være en viktig faktor for produktivitetsvekst i offentlig sektor og for kapasiteten til å kunne tilby et tilfredsstillende tjenestetilbud til innbyggere og næringsliv. Velferdsteknologi må utnyttes i større grad. Her er potensialet for å kunne tilby gode tjenester og samtidig redusere kostnadene stort.*
+
+*Slike løsninger må utvikles av, eller i samarbeid med, private leverandører. For å få gode løsninger som dekker behovene, er det avgjørende at leverandørkompetansen utnyttes på en hensiktsmessig måte, noe som stiller krav til offentlige innkjøpsstrategier og -kompetanse.*
+
+*Mangelfull kommunikasjon mellom bruker, kjøper og leverandør er et hinder for økt implementering av velferdsteknologiske løsninger. Leverandører opplever at innkjøpsavdelinger ikke har et godt nok bilde av behovene hos brukeren, og heller ikke av mulighetene som ligger i tilgjengelige løsninger på markedet.*
+
+*For å utnytte gevinstene fra teknologien, må det tenkes nytt i tilnærmingen til hvordan offentlige tjenester kan tilbys. Derfor bør noen gå foran i utviklingen og utprøvingen av nye løsninger og modeller. Effekter av tiltak må dokumenteres, og man må både sikre at kunnskap om løsninger blir spredd, og vurdere om de skal bli nasjonale fellesløsninger. Informasjon om beste praksis er svært viktig. Det er nødvendig med større forpliktelse til å realisere gevinster av digitaliseringstiltak, og et større mot til å gjennomføre vanskelige omstillinger, for eksempel avvikle manuelt arbeid der digitale løsninger og automatisering kan overta. Dette dreier seg om å få og ta et ledelsesmessig handlingsrom. Gevinstrealiseringen kan sikres ved i større grad å budsjettere med forventede gevinster, og på den måten skape press på både ledelsen og organisasjonen til å faktisk realisere gevinstene. En slik praksis vil også kunne gi økt realisme i de samfunnsøkonomiske og budsjettmessige vurderingene av prosjektet før de settes i gang. Kommisjonen mener Børmerutvalgets forslag om å utvide muligheten til å finansiere investeringer ved å trekke på fremtidige budsjetter fra tre til fem år er et tiltak som legger godt til rette for investeringer i IKT-løsninger der gevinstene i hovedsak tilfaller virksomheten selv.*
+
+**Referanser**
+
+Aaberge, R., T. Atkinson, J. Modalsli (2013): *Er rike mennesker alltid rike?* Økonomiske analyser 4/2013, Statistisk Sentralbyrå.
+
+Aakvik, A., K. G. Salvanes og K. Vaage (2010): *Measuring heterogeneity in the returns to education in Norway using educational reforms.* European Economic Review Vol. 54(4).
+
+Aamodt, P. O., H. Høst, C. Å. Arnesen og N. Terje (2011) *Evaluering av Kompetanseløftet 2015.* Underveisrapport 3, NIFU-rapport 1/2011, Nordisk institutt for studier av innovasjon, forskning og utdanning.
+
+Acemoglu, D. (1998): *Why Do New Technologies Complement Skills? Directed Technical Change and Wage Inequality.* Quarterly Journal of Economics 113(4): 1055–1089.
+
+Acemoglu, D., J. A. Robinson, T. Verdier (2014): *Asymmetric Growth and Institutions in an Interdependent World.* Working paper.
+
+Actecan (2013): *Den kostbare senioren – fakta eller myte?* Oslo: Actecan. Rapport 2013–06.
+
+Agenda Kaupang (2014): *Evaluering av Difi*, Rapport 31. desember 2014.
+
+Aghion, P., M. Dewatripont, C. M. Hoxby, A. Mas-Colell og A. Sapir (2010): *The governance and performance of universities: evidence from Europe and the US*. Economic Policy Vol. 25, No. 61, s. 7–59.
+
+Andersen, S.K., C.L. Isben, K. Alsos, K. Nergaard og P. Sauramo (2015): *Wage bargaining under the new European Governance. Alternative strategies for inclusive growth.* Red. G. Van Guyes og T. Schutten. European Trade Union Institute (ETUI), Brüssel.
+
+Andersen, T. (2012): *A Flexicurity Labour Market in the Great Recession: The Case of Denmark.* De Economist, vol. 160(2), s. 117–140.
+
+Andrews, D., C. Criscuolo og P. N. Gal (2015): *Frontier Firms, Technology Diffusion And Public Policy: Micro Evidence From Oecd Countries.* The Future Of Productivity: Main Background Papers. OECD.
+
+Arnesen og Hagen (2008): *Fra vesen til virksomhet – et tilbakeblikk på erfaringene med fristilte statlige virksomheter*. Forskningsrapport BI nr. 3 2008.
+
+Arnold, E. og B. Mahieu (2012): *A Good Council? Evaluation of the Research Council of Norway*. Technopolis Group.
+
+Askim, J. (2015): *Styring og effektivitet i offentlig sektor*. Innlegg for Produktivitetskommisjonen, 16. mars 2015.
+
+Askim J., R. Eltun og E. Fremstad (2014): *Mål og resultatstyring, riktig oppskrift for styring av statsforvaltningen?* Artikkel i «Det norske demokratiet i det 21. århundre» Harald Baldersheim og Øyvind Østerud (red.) Fagbokforlaget.
+
+Askim, J., R. Karlsen og K. Koltveit (2014), *Statssekretærene i norsk politikk. De oversette maktutøverne*. Norsk statsvitenskapelig tidsskrift nr. 4/2014.
+
+Autor, D.H. og D. Dorn (2013): *The growth of low-skill service jobs and the polarization of the US labor market.* American Economic Review 103(5).
+
+Balsvik, R., S. Jensen, og K. G. Salvanes (2015): *Made in China, Sold in Norway: Local Labor Market Effects of an Import Shock.* Journal of Public Economics, vol. 127.
+
+Bank of England (2014) *The UK Productivity Puzzle.* Quarterly Bulletin 2014 Q2: 114–128.
+
+Barkbu, B. B., R. Nymoen og K. Røed (2003): *Wage coordination and unemployment dynamics in Norway and Sweden.* The Journal of Socio-Economics, 32(1), 37–58.
+
+Barmby, T., C. Orme og J. Treble (1995): *Worker absence histories: A panel data study.* Labour Economics, vol. 2, s. 53–65.
+
+Barnett, A, B. Broadbent, A. Chiu, J. Franklin og H. Miller (2014b): *Impaired capital reallocation and productivity.* National Institute Economic Review.
+
+Barth, E. og K. O. Moene (2014): *Innovasjon, kunnskap og omstillinger – reell versus ideell konkurranse.* Notat til produktivitetskommisjonens første rapport.
+
+Barth, E., B. Bratsberg og O. Raaum (2015): *Prestasjonslønn i nye former*, Harald Dale-Olsen (red.), Norsk arbeidsliv i turbulente tider. Gyldendal Akademisk.
+
+Barth, E., K. O. Moene og F. Willumsen (2014): *The Scandinavian Model – An interpretation.* Journal of Public Economics, vol. 117, s. 60–72.
+
+Baumol, W. J. (2012): *The Cost Disease*. New Haven and London: Yale University Press.
+
+Benner, M. (2015b): *Norsk forskning – mot höjda ambitioner och ökad effektivitet. *Notat til Produktivitetskommisjonen.
+
+Benner, M. (2015): *Värdsledande kunskapsmiljöer: Kunnskapsstatus*. Artikkel i «Eksellens. Innovasjon. Effekt. – Resultater fra forskningen» Sluttrapport FORFI, Forskningsrådet.
+
+Benner, M. og G. Öquist (2014): *Room for increased ambitions? Governing breakthrough research in Norway 1990–2013*. Forskningsrådet.
+
+Berglann, H., E. R. Moen, K. Røed og J.F. Skogstrøm (2011): *Entrepreneurship: Origins and returns. *Labour Economics, 18(2), 180–193.
+
+Berglund, T. og B. Furåker (2011): *Flexicurity Institutions and Labour Market Mobility. An Intra-Nordic Comparison,* Gøteborgs universitet.
+
+Bikard, M. og M. Marx (2015): *Frictions in the Flow of Academic Knowledge to Industry: Evidence from Simultaneous Discoveries*. Working paper.
+
+Bjørnstad, R. og R. Nymoen (2015): *Frontfagmodellen i fortid, nåtid og framtid.* Senter for lønnsdannelse, rapport nr. 1–2015.
+
+Bjørnstad, R., R. Røtnes og S. Aasland (2015): *Eksplorative scenarioanalyser om framtidens kompetansebehov.* Samfunnsøkonomisk analyse rapport nr. 19–2015.
+
+Blanchard, O., F. Jaumotte og P. Loungani (2013): *Unemployment, Labour-Market Flexiblity and IMF Advice: Moving beyond Mantras. *VOX CEPR’s Policy Portal.
+
+Blomquist, S. og K.O. Moene (2015): *The Nordic Model.* Journal of Public Economics, vol. 127, s. 1–2.
+
+Bragelien, I., og A. Mjøs (2009): *En gjennomgang av statens lederlønnssystem*. SNF-rapport 20009–03.
+
+Brasch, T. v. (2015): *The Norwegian productivity puzzle – not so puzzling after all? *Statistics Norway Discussion Papers no. 796.
+
+Brasch, T. v., Å. Cappelen og D. Iancu (2015): *Understanding the Productivity Slowdown*. Statistics Norway Discussion Papers no. 818.
+
+Bratsberg, B. og O. Raaum (2012): *Immigration and wages: evidence from construction.* The Economic Journal, 122(565): 1177–1205.
+
+Bratsberg, B. og O. Raaum (2013): *Migrasjonsstrømmenes påvirkning på lønns- og arbeidsvilkår.* Samfunnsøkonomene 3: 2013.
+
+Bratsberg, B., E. Fevang og K. Røed(2010): *Disability in the Welfare State: An Unemployment Problem in Disguise?* IZA discussion paper no. 4897.
+
+Bratsberg, B., O. Raaum og K. Røed (2010): *When minority labor migrants meet the welfare state.* Journal of Labor Economics, 28(3): 633–676.
+
+Bratsberg, B., O. Raaum K. Røed (2014): *Immigrants, labour market performance and social insurance. *The Economic Journal, 124(580): 644–683.
+
+Bratsberg, B., O. Raaum, M. Røed og P. Schøne (2013): *Immigration Wage Impact by Origin. *Scandinavian Journal of Economics, 116(2): 356–393.
+
+Bravo Biosca, A., C. Criscuolo og C. Menon (2013): *What Drives the Dynamics of Business Growth? *OECD Science, Technology and Industry Policy Papers, No. 1.
+
+Bresnahan, T., E. Brynjolfsson og L. Hitt (2002): *Information Technology, Workplace Organization, And The Demand For Skilled Labor: Firm-Level Evidence.* The Quarterly Journal of Economics, 117(1): 339–376.
+
+Bruce, D. (2002): *Taxes and Entrepreneurial Endurance: Evidence from the Self Employed.* National Tax Journal 55(1): 5–24.
+
+Brynjolfsson, E. og A. McAfee (2014): *The second machine age: Work, progress, and prosperity in a time of brilliant technologies*. WW Norton & Company.
+
+Brynjolfsson, E. og A. McAfee (2012): *Race against the machine: How the digital revolution is accelerating innovation, driving productivity, and irreversibly transforming employment and the economy*. Digital Frontier, Lexington, MA.
+
+Brønnøysundregistrene (2015): *Sluttrapport for utredning av informasjonsforvaltning i offentlig sektor. *Brønnøysundregistrene, 2. mars 2015.
+
+Budzier, A. og B. Flyvbjerg (2013): *Why Your IT Project May be Riskier than You Think.* Harvard Business Review, vol. 89, no. 9, pp. 601–603.
+
+Bützer, S., C. Jordan og L. Stracca (2013): *Macroeconomic Imbalanses: A Question of Trust?* IZA Working Paper no. 1584.
+
+Bøler, E. A., A. Moxnes og K. H. Ulltveit-Moe (2015*): R&D, International Sourcing, and the Joint Impact on Firm Performance*. American Economic Review 2015, 105(12): 3704–3739.
+
+Calmfors, L., A. Booth, M. Burda, D. Checchi, R. og J. Vissler (2001): *The future of collective bargaining in Europe*. Redaktører: Boeri, T., A. Brugiavini og L. Calmfors The role of Unions in the Twenty-First Century. Oxford, Oxford University Press.
+
+Calmfors, L. og J. Driffil, (1988): *Bargaining structure, corporatism, and macroeconomic performance*. Economic Policy, No. 6, 1988.
+
+Calmfors, L. (2014): *How well is the Nordic model doing? Recent performance and future challenges. In The Nordic Model – challenged but capale of reform.* Redaktører: Valkonen, T. og Vihriälä. TemaNord 2014: 531.
+
+CapGemini Norge (2014): *Utredning om effektivisering mv av de administrative funksjonene i departementsfellesskapet. *Rapport skrevet på oppdrag fra Kommunal- og moderniseringsdepartementet.
+
+Cappelen, Å., E. Fjærli, F. Foyn, T. Hægeland, J. Møen, A. Raknerud og M. Rybalka (2008): *Evaluering av Skattfunn – Sluttrapport.* Statistisk sentralbyrå, rapport 2008/2.
+
+Cappelen, Å, H. M. Gjefsen, M. Gjelsvik, I. Holm og N. M. Stølen (2013): *Forecasting demand and supply of labour by education.* Statistisk sentralbyrå, rapport 48/2013.
+
+Cappelen, Å., J. Fagerberg og A. Sandmo (2011): *Et åpnere forskningssystem?* Samfunnsøkonomen nr. 9/2011.
+
+Card, D. (1992a): *Using Regional Variation in Wages to Measure the Effects of the Federal Minimum Wage.* Industrial and Labor Relations Review, vol. 46, nr. 1, s. 22–37.
+
+Card, D. (1992b) *Do Minimum Wages Reduce Employment? *Industrial and Labor Relations Review, vol. 46, nr. 1, s. 38–54.
+
+Card, D., J. Kluve og A. Weber (2010): *Active labour market policy evaluations: a meta-analysis.* The Economic Journal, nr. 120, 2010.
+
+Carrington, W. (1996): *The Alaskian Labor Market during the Pipeline Era.* The Journal of Political Economy, vol. 104, no. 1, s. 186–218.
+
+Cascio, E. U. og A. Narayan (2015): *Who Needs a Fracking Education? The Educational Response to Low-Skill Biased Technological Change*. National Buerau of Economic Research Working paper no. 21359.
+
+CCS (2015): *Annual Reports and Accounts 2014/15, *UK Crown Commercial Service.
+
+Cingano, F. (2014): *Trends in Income Inequality and its Impact on Economic Growth. *OECD Social, Employment and Migration Working Papers, No. 163.
+
+Claus, G., P. Nordby og H. Næsheim (2014): *Yrkesaktivitet blant eldre før og etter pensjonsreformen. *Statistisk sentralbyrå, rapport 2014/19
+
+Claus, G., P. Nordby og H. Næsheim (2015): *Yrkesaktivitet blant eldre før og etter pensjonsreformen.* Statistisk sentralbyrå, rapport 2015/12.
+
+Coe, P.J. og J.C.H. Emery(2004): *The Dis-Integrating Candian Labour Market? The Extent of the market Then and Now.* Canadian Journal of Economics, 37(4), s. 879–897.
+
+Colbjørnsen, T (2015).: *Ledelse og styring i offentlig sektor*, Notat til Produktivitetskommisjonen, 27. mai 2015.
+
+Coryn, Chris L. S. (2008): *The Fundamental Characteristics Of International Models And Mechanisms For Evaluating Government-Funded Research*. ACCESS Critical Perspectives on Communication, Cultural & Policy Studies Vol. 27 (1 & 2) 2008.
+
+Crespi, G., C. Criscuolo, J. E. Haskel, og M. Slaughter (2008): *Productivity Growth, Knowledge Flows, and Spillovers*. NBER Working Paper No. 13959.
+
+Dagens næringsliv (2014): *Harde bud. *Artikkel 29. august 2014.
+
+Dagens næringsliv (2015): *Halvparten av kjøpene var ulovlige – Oslo universitetssykehus bryter bevisst innkjøpsreglene i sine byggeprosjekter, ifølge en ny rapport.* Artikkel 1. juni 2015.
+
+Dahl, E.H. og O. C. Lien (2013): *Pensjonsreformen – flere i arbeid.* NAV Arbeid og velferd, 1/2013.
+
+Damvad (2012): *Evaluering av basisfinansieringen til norske forskningsinstitutter som omfattes av retningslinjene for basisfinansiering*, Damvad Analytics, August 2012.
+
+Damvad (2014a). *Privat bidrag til offentlig finansiert helse og omsorg i Norge.* Utarbeidet for NHO. Damvad Analytics, 7. juni 2014.
+
+Damvad (2014b) *Styringsvirkemidler som påvirker utdanningsvalg.* Kunnskapsoppsummering og analyse. 02/06/15, Damvad Analytics.
+
+Daatland, S. O., K. Høyland og B. Otnes (2015): *Scandinavian Contrasts and Norwegian Variations in Special Housing for older People. *Journal of Housing For the Elderly. Volume 29, Issue 1–2, 2015.
+
+Degen, K. og R. Lalive (2013): *How do reductions in potential benefit duration affect medium-run earnings and employment for older workers.* In IZA Workshop on Labour Markets and Labour Market Policies for Older Workers 2013.
+
+Delfgaauw, J., og Dur, R. (2008): *Incentives and Workers' Motivation in the Public Sector.* The Economic Journal, 118 (525): 171–191.
+
+Devoteam DaVinci (2011): *Felles IKT-utvikling i kommunal sektor. Utfordringer og muligheter med IKT-styring og IKT-samarbeid. *Rapport,1. mars 2011.
+
+Difi (2011): *Digitalt førstevalg – en kartlegging av hindringer og muligheter*, rapport 2011: 3.
+
+Difi (2012): *Graves det dypt nok? Om utredningsarbeidet i departementene*, rapport 2012: 8.
+
+Difi (2013a): *Å lede digitale endringsprosjekter – hva er suksesskriteriene?*, rapport 2013: 5.
+
+Difi (2013b): *Informasjonsforvaltning i offentleg sektor*, rapport 2013: 10.
+
+Difi (2013c): *Merverdi eller unødig omvei? – Om direktoratenes rolle i gjennomføring av nasjonal politikk*, rapport 2013: 11.
+
+Difi (2013d): *Direktoratenes rolle i statens styring av kommunene*, rapport 2013: 14.
+
+Difi (2014a): *Erfaringar frå endringsprosessar generelt, og invovlering av brukarar og tilsette spesielt,* rapport 2014: 1.
+
+Difi (2014b)*: Mot alle odds – Veier til samordning i norsk forvaltning*, rapport 2014: 7.
+
+Difi (2015a): *Statlig styring av kommunene. En kartlegging av virkemiddelbruk og utviklingstrekk for tre sektorer i perioden 1999–2015.* Rapport 2015: 19.
+
+Difi (2015b): *Tre prosjekter for styrket koordinering av forskningspolitikken*. Difi-rapport 2015: 2.
+
+Difi (2015c): *Arbeidsrapport om de store gruppene av innmeldte tidstyver.* Rapport fra Difi til Kommunal- og moderniseringsdepartementet, 20. april 2015.
+
+Difi (2015d): *Offentlige anskaffelser og effektivitet i offentlig sektor, Eksempler.* Notat til Produktivitetskommisjonen.
+
+Difi (2015e): *Innbyggerundersøkelsen 2015. Hva mener innbyggerne? *Rapport 2015: 5.
+
+Digitaliseringsstyrelsen (2015a): *Status på den fællesoffentlige digitaliseringsstrategi 2011–2015 – Den digitale vej til fremtidens velfærd.* Digitaliseringsstyrelsen, mars 2015.
+
+Digitaliseringsstyrelsen (2015b): *Ny digitaliseringsstrategi 2016–2020*, artikkel på nettsiden digst.dk.
+
+Digitaliseringsstyrelsen (2015c): *Lovkrav til it-projekter, *artikkel på nettsiden digst.dk.
+
+Djuve, A.B. (2016): *Arbeidsmarkedsintegrering av flyktninger*. Foredrag på frokostseminar arrangert av Produktivitetskommisjonen desember 2015.
+
+Djuve, A.B., H. Haakestad og E. B. Sterri (2014): *Rett til utdanning? Grunnskoleopplæring og videregående opplæring som tiltak i introduksjonsprogrammet for nyankomne innvandrere. *FAFO-rapport 2014: 34.
+
+DNV GL og Menon (2015): *Gevinstpotensialet i et felles konsept for informasjonsforvaltning i offentlig sektor. *Rapport utarbeidet på oppdrag for Brønnøysundregistrene.
+
+Dohmen, T. og F. Armin (2011): *Performance Pay and Multidimensional Sorting: Productivity, Preferences and Gender*, American Economic Review, 101.
+
+Dur, R. og R. Zoutenbier (2014): *Working for a good cause. *Public Administration Review, 74.
+
+Dustman, C., B. Fitzenberg, U. Schönberg og A. Spitz-Oener (2014): *From Sick Man of Europe to Economic Superstar: Germany’s Resurgent Economy.* The Journal of Economic Perspectives, 28(1), pp. 167–188.
+
+Dølvik, J.E., T. Fløtten, J. M. Hippe og B. Jordfald(2014): *Den nordiske modellen mot 2030.* *Et nytt kapittel?* FAFO-rapport 2014: 46.
+
+Døving, E., B. Elstad, S. A. Haugland (2001): *Utvikling av realkompetanse på arbeidsplassen: uformell læring i tre norske virksomheter. *SNF rapport 2001: 3.
+
+Ebhart, R., C. E. Eesley, K. M. Eiesenhardt (2014): *Failure is an Option: Failure Barriers and New Firm Perfomance.* Stanford University Working Paper No. 111.
+
+Ekeland, A., M. Pajarinen og R. Rouvinen (2015): *Computerization and the Future of Jobs in Norway.* Utredning til Ludvigsen-utvalget.
+
+Ekholm, K., A. Moxnes, K. H. Ulltveit-Moe (2012): *Manufacturing Restructuring and the Role of Real Exchange Rate Shocks. *Journal of International Economics, 86: 101–117.
+
+El-Darwiche B., M. Singh, S. Ganediwalla (2012): *Digitization and Prosperity.* strategy+business 68, Booz and Company*.*
+
+Eldring, L. og K. Alsos (2014): *Lovfestet minstelønn: Norden og Europa – en oppdatering.* FAFO-notat 2014: 20.
+
+Eltun, R. (2013): *Mål- og resultatstyring av Norges forskningsråd 2004–2012.* Masteroppgave ved Institutt for statsvitenskap, Universitetet i Oslo.
+
+Emery, H., A. Ferrer og D. Green (2011): *Long Term Consequences of Natural Resource Booms for Human Capital Accumulation*. Canadian Labour Market and Skills Researcher. Network Working paper no. 74.
+
+Emery, J. H., A. Ferrer og D. Green (2012*): Long-term consequences of natural resource booms for human capital accumulation.* Industrial & Labor Relations Review, 65(3), 708–734.
+
+Estermann, T., T. Nokkala og M. Steinel (2011): *University Autonomy in Europe II. The Scorecard. *European Univerity Association.
+
+EU-kommisjonen (2014): *A Study on R&D Tax Incentives. *TAXUD/2013/DE/315. Haag, 28. November 2014.
+
+EU-kommisjonen (2015): *Digital Economy and Society Index (DESI).*
+
+Eurostat (2015): *Gini coefficient of equivalised disposable income.*
+
+Evju, S., K. Nergaard og T.A. Stokke (2013): *Det kollektive arbeidslivet.* Universitetsforlaget.
+
+Fagernæs, S.O. og S. Gjedrem (2016): *Kunnskapssektoren sett utenfra – Gjennomgang av organiseringen av de sentraladministrative oppgavene i kunnskapssektoren.* Rapport til Kunnskapsdepartementet 6. januar 2016.
+
+Falch, N.S. og K. Røed (2012) *Analyse av en dagpengereform: Virkninger av en forkortet dagpengeperiode. *Søkelys på arbeidslivet*,* 29(3), s. 181–197.
+
+FAOS (2007): *Felles IKT-arkitektur i offentlig sektor*, rapport utarbeidet for Fornyings- og administrasjonsdepartementet, 21. desember 2007.
+
+Farzanegan, M. R. (2014): *Can oil rich countries encourage entrepreneurship? *Entrepreneurship & Regional Development.
+
+Fevang, E. og K. Røed (2006): *Veien til uføretrygd i Norge.* Frischsenteret rapport 10/2006.
+
+Finansdepartementet (2015): *Nasjonalbudsjettet 2016*. Meld. St. 1 (2015–2016).
+
+Finanspolitiska råd (2011): *Svensk Finanspolitikk.* Finanspolitiska rådets rapport 2011. Stockholm, Sverige.
+
+Forskningsrådet (2008): *Nukleære virksomheter ved Institutt for energiteknikk.*
+
+Forskningsrådet (2012): *Utredning om forskning på voksnes læring, en litteraturgjennomgang.*
+
+Forskningsrådet (2015): *Basic and long-term research within Engineering Science in Norway. Report from the principal evaluetion commitee.*
+
+Fredriksen, D., E. Holmøy, B. Strøm and N. M. Stølen (2015): *Fiscal effects of the Norwegian pension reform – A micro-macro assessment*. Statistisk sentralbyrå, Discussion paper 821.
+
+Frey, C.B. og M. A. Osborne (2013): *The Furture of Employment: How Susceptible are Jobs to Computerisation? *OMS Working Papers.
+
+Friberg, J.H. og O. Elgvin (2014): *Når aktivering blir ydmykelse. En studie av møte mellom somaliske innvandrere og NAV.* FAFO-rapport 2014: 43.
+
+Gabrielsen, E. (2013): *Beregninger presentert ved offentliggjøringen av de norske PIAAC-resultatene 2013.*
+
+Gartner (2015): *Sluttevaluering av LØFT programmet.* Rapport skrevet på oppdrag fra Lånekassen, 22. januar 2015.
+
+Gjefsen, H.M., T. Gunnes og N. M. Stølen(2014): *Framskrivinger av befolkning og arbeidsstyrke etter utdanning med alternative forutsetninger for innvandring.* Statistisk sentralbyrå, rapport nr. 31/2014.
+
+Goos, M., A. Manning og A. Salomons (2014): *Explaining job polarization: Routine-biased technological change and offshoring.* The American Economic Review, 104(8), 2509–2526.
+
+Graetz, G. og G. Michaels (2015): *Robots at Work.* IZA Discussion Paper No 8938.
+
+Grønlie, T. og Y. Flo (2009): *Sentraladministrasjonens historie etter 1945.* Fagbokforlaget.
+
+Grimsby, G. (2015): *Three essays on competent capital. *Doktoravhandling, Økonomisk Institutt, Universitetet i Oslo.
+
+Guellec, D. og B. Van Pottelsberghe de la Potterie (2004): *From R&D to Productivity Growth: Do the Institutional Settings and the Source of Funds of R&D Matter?* Oxford Bulletin of Economics and Statistics vol. 66(3), s. 353–378.
+
+Gulbrandsen, M. (2009): *The role of basic research in innovation*. Centre for Advanced Study at the Norwegian Academy of Science and Letters.
+
+Gulbrandsen, M., T. M. Thune, S. B. Borlaug, J. Hanson (2015). *Emerging Hybrid Practises In Public–Private Research Centres*. Public Administration.
+
+Gupta, N. D. og M. Larsen(2010) *Evaluating labour market effects of wage subsidies for the disabled – the danish flexjob scheme.* SFI The Danish national centre for social research, 07: 2010.
+
+Gylfason, T. (2001): *Natural resources, education and economic development*. European Economic Review 45: 847–859.
+
+Haga, O. (2015): *Forventa pensjoneringsalder og yrkesaktivitet.* NAV Arbeid og velferd, 2/2015.
+
+Hagen, T.P. (2013): *Pasientrettigheter og bruk av private kommersielle sykehus.* Universitetet i Oslo, 2013.
+
+Harding, T. (2015) *Fortsatt vekst i offentlig sektor – bør fagøkonomer bry seg?* Samfunnsøkonomen, nr. 5, 2015.
+
+Harding, T. og A. J. Venables (2015): *The* *implications of natural resource exports for non resource trade.* Working paper.
+
+Hart, O. (2006): *Dice Report: Bankruptcy.* Journal for Institutional Comparisons, CESifo.
+
+Heinze, T. (2008): *How to sponsor ground-breaking research: a comparison of funding schemes*. Science and Public Policy, 35(5), juni 2008, s. 302–318.
+
+Hellmann, T. og M. Puri (2002): *Venture capital and the professionalization of start-up firms. Empirical evidence.* The Journal of Finance 57 (1), 169–197.
+
+Henrekson, M. og M. Persson (2004): *The effects on sick leave of changes in the sickness insurance system. *Journal of Labor Economics, 22(1), s. 87–113.
+
+Hermansen, T. (2015): *En bedre styrt stat?* Fagbokforlaget 2015.
+
+Hernæs E., J. Piggott, T. Zhang og S. Strøm (2011): *Occupational pension, tenure, and taxes.* Journal of Pension Economics and Finance 10(3): 435–456.
+
+Hernæs, E., J. Piggott, O. Lotherington Vestad og T. Zhang (2011): * Labour Mobility, Pension Portability and the Lack of Lock-In Effects*. UNSW Australian School of Business Research Paper No. 2011 AIPAR 01.
+
+Hernæs, Ø., S. Markussen og K. Røed (2015): *Kompensasjonsgrader i inntektssikringssystemet for personer med svak tilknytning til arbeidsmarkedet*. Upublisert manuskript.
+
+Hernæs, Ø., S. Markussen og K. Røed (2015): *Can Welfare Conditionality Combat High School Dropout?* Frischsenteret, upublisert artikkel.
+
+Holden, S., S. Markussen og K. Røed (2012): *Arbeid til alle? *Samfunnsøkonomen nr. 9, 2015, s. 82–94.
+
+Holmøy, E. (2015): Etterspørselen etter individrettede tjenester hvor det offentlige sørger for mye av tilbudet. Notater 2015/11, Statistisk sentralbyrå.
+
+Holmøy, E. og B. Strøm (2012): *Makroøkonomi og offentlige finanser i ulike scenarioer for innvandring.* Rapporter 15/2012, Statistisk sentralbyrå.
+
+Holmøy, E. og B. Strøm (2016): *Hvor viktig er produktivitetsvekst for økonomisk vekst og offentlige finanser?* Kommer i serien Rapporter, Statistisk sentralbyrå.
+
+Holmøy, E. og T. O. Thoresen (2013): *Grunnlag for vurdering av arbeidstilbudspotensialet i Norge på lang sikt*. Rapporter 9/2013, Statistisk sentralbyrå.
+
+Holmøy E., J. Kjelvik og B. Strøm (2014): *Behovet for arbeidskraft i helse- og omsorgssektoren fremover.* Statistisk sentralbyrå, rapport 2014/14.
+
+Holmøy, E. og B. Strøm (2013): *Kostnadene for det offentlige av flere innvandrere. *Samfunnsspeilet 5/2013. Statistisk sentralbyrå.
+
+Homme, A. D. og H. Høst (2008): *Hvem pleier de gamle i Oslo? Om hjelpepleiernes og helsefagarbeidernes posisjon i pleie- og omsorgstjenestene i hovedstaden.* Rokkansenteret, rapport 8/2008.
+
+Huttunen, K., J. Møen og K.G. Salvanes (2011): *How destructive is creative destruction? Effects of job loss on job mobility, withdrawal and income.* Journal of the European Economic Association, 9(5): 840–870.
+
+Hvidsten, H. (2012): *Innsikt i offentlig evalueringspraksis, *Skrevet på oppdrag fra Riksrevisjonen.
+
+Hægeland-gruppen (2014): *Finansiering for kvalitet, mangfold og samspill. Nytt finansieringssystem for universiteter og høyskoler.* Rapport overlevert Kunnskapsdepartementet, 7. april 2015.
+
+Hægeland, T. (2003): *Økonomisk avkastning av utdanning.* Utdanning 2003. Statistiske analyser 60/2003, Statistisk sentralbyrå.
+
+Høst, H. (2006): *Kunnskapsstatus vedrørende rekruttering og utdanning til pleie- og omsorgstjenestene i nordiske land.* Notat 4–2006. Rokkansenteret. Universitetet i Bergen.
+
+Høst, H., C. Å. Arnesen, T. Næss og P. O. Aamodt (2010): *Evaluering av kompetanseløftet 2015 – underveisrapport 2*, NIFU-rapport 3–2010.
+
+Håkon, H. (2011): *Praksisbrev – et vellykket tiltak mot frafall: Hva er lærdommene.* Sluttrapport fra den forskningsbaserte evalueringen av forsøk med praksisbrev 2008–2011. NIFU-rapport 27–2011.
+
+Høst, H., A. Skålholt, R. B. Reiling og C. Gjerustad (2014): *Hvorfor blir lærlingordningen annerledes i kommunene enn i privat sektor? *NIFU-rapport 22–2014.
+
+Håkansson, H. (2015): *Utvecklingspotential i «offentlig anskaffelse»,* Notat til Produktivitetskommisjonen.
+
+IKT-Norge (2014): *IKT-Norges kommunekartlegging 2014.*18. september 2014.
+
+IKT-Norge (2015): *Digitalisering = produktivitet*. Notat til Produktivitetskommisjonen, 23. oktober 2015.
+
+IMF (2014): *IMF Country Report,* No. 14/260 – Norway. Selected issues paper.
+
+Jaumotte, F. og C. O. Buitron (2015): *Inequality and Labor Market Institutions.* IMF Staff Discussion Note.
+
+Johansson, P., og M. Palme (2005): *Moral hazard and sickness insurance.* Journal of Public Economics, 89(9), s. 1879–1890.
+
+Johansson, P. og M. Palme (1996): *Do economic incentives affect work absence? Empirical evidence using Swedish micro data.* Journal of Public Economics 59: 195–218.
+
+Junge, M., B. Severgnini og A. Sørensen (2013): *Evidence on the Impact of Education on Innovation and Productivity.* Working paper.
+
+Jørgensen, M. (2015a): *A Survey on the Characteristics of Projects with Success in Delivering Client Benefits*, Simula Research Labratory.
+
+Jørgensen, M. (2015b): *Suksess og fiasko i offentlige IKT-prosjekter: En oppsummering av forskningsbasert kunnskap og evidensbaserte tiltak.* Simula Research Laboratory, Universitetet i Oslo, Scienta.
+
+Kahn, C. og P. Kristoffersen (2015): *Arbeidsavklaringspenger- helt forskjellig fra forløperne?* Arbeid og velferd, 3/2015.
+
+Katz, L.F. og A. B. Krueger (1992): T*he Effect of the Minimum Wage on the Fast-Food Industri. *Industrial and Labor Relations Review, 46(1): 6–21.
+
+Kilde, H. (2015): *Gevinstrealisering fra offentlige prosjekter.* Presentasjon for Produktivitetskommisjonen 19. mai 2015.
+
+Kjærvik, J. og J. Askim (2015) «Etatsstyring i praksis: En kartlegging av departementenes målstyring av underliggende virksomheter». Institutt for statsvitenskap, Universitetet i Oslo.
+
+Klemetsen, M. (2015): *The effects of innovation policies on firm level patenting*. Discussion Papers No. 830, Statistisk sentralbyrå.
+
+Kluge, J. (2010): *The effectiveness of European active labor programs*. Labour Economics 17: 904–918.
+
+Konkurransetilsynet (2015): Et drosjemarked for fremtiden. Rapport.
+
+Kostøl, A.R. og M. Mogstad (2012): *How Financial Incentives Induce Disability Insurance Recipients to Return to Work.* Forthcoming in the American Economic Review.
+
+Krueger, A.B. og M. Lindahl (2001): *Education for Growth: Why and for Whom?* Journal of Economic Literature, vol. 39(4): 1101–1136.
+
+KS (2014a): *Innspill fra KS til bilateralt konsultasjonsmøte 10. november 2014, *Kommunens Sentralforbund, notat 7. november 2014.
+
+KS (2014b): * eKommunekartleggingen 2014. *Kommunenes sentralforbund.
+
+Kube, S., M. A. Maréchal. og C. Puppe (2012): *The currency of reciprocity: Gift-exchange in the workplace.* American Economic Review 102: 1644–1662.
+
+Kurabayeva, K. og R. Stefanski (2013): *Windfalls, structural transformation and specialization*. Journal of International Economics 90: 273–301.
+
+Kvaløy, O. (2014) *Offer for egen suksess.* Dagen Næringsliv, 21. mars 2014.
+
+Kvaløy, O. (2015): *Insentiver i offentlig sektor. *Notat til Produktivitetskommisjonen.
+
+Kvaløy, O., P. Nieken og A. Schöttner (2015): *Hidden Benefits of Reward: A Field Experiment on Motivation and Monetary Incentives*. European Economic Review 76.
+
+Langfeldt, L., A. Vabø, K. Wendt, E. Solberg, S. Aanstad og B. M. Olsen (2014): *Satsing på matematikk, naturvitenskap og teknologi (MNT-fag) – Hvordan følges de politiske føringene opp ved universiteter og høgskoler?* NIFU-rapport 33–2014.
+
+Lee, S., Y. Yamakawa, M. W. Peng og J. B. Barney (2011): *How do bankruptcy laws affect entrepreneurship development around the world?* Journal of Business Venturing* *26: 505–520.
+
+Lentz, R. og D. Mortensen (2008): *An Empirical Model of Growth Through Product Innovation. *Econometrica 76 (6): 1317–1373.
+
+Lerner, J. (2009): *Boulevard of Broken Dreams: Why Public Efforts to Boost Entrepreneurship and Venture Capital Have Failed – and What to Do About It*, Princeton, Princeton University Press, 2009.
+
+Leuven, E. (2015): The importance of mismatching in schooling. Presentasjon på produktivitetskommisjonens møte 21. september 2015.
+
+Lie, E. (2015): * Et forsvar for fagligheten, *Kronikk i Aftenposten 13. september 2015.
+
+Lien, O. C. (2014): *Få bytter jobb etter fylte 50 år.* Arbeid og velferd 1/2014.
+
+Lillejord, S., K. Halvorsrud, E. Ruud, K. Morgan, T. Freyr, P. Fischer-Griffiths, O. J. Eikeland, T. E. Hauge, A. D. Homme og T. Manger (2015): *Frafall i videregående opplæring: En systematisk kunnskapsoversikt.* Kunnskapssenter for utdanning.
+
+Mandal, R., H. O. Jacobsen, C. Jensen og S. O. Ose (2015): *Hvordan fungerer arbeidsavklaringspenger (AAP) som ytelse og ordning?* Et samarbeidsprosjekt mellom SINTEF og Nasjonalt kompetansesenter for arbeidsretta rehabilitering. SINTEF 2015.
+
+McGowan, M.A. og D. Andrews (2015). *Skill mismatch and public policy in OECD countries. *OECD Economic Department Working paper nr. 1210.
+
+McMahon, F. (2000): *Road to Growth: How Lagging Economies Become Prosperous.* Atlantic Institute for Market Studies.
+
+McKinsey (2015): *Modernisering og effektivisering av stabs-, støtte- og forvaltningsfunksjoner i forsvarssektoren.* McKinsey & Company 17. mars 2015.
+
+Meld. St. 14 (2014–2015): *Kommunereform – nye og større oppgaver til kommunene.*
+
+Meld. St. 1 (2014–2015): *Nasjonalbudsjettet 2015*.
+
+Meld. St. 1 (2015–2016): *Nasjonalbudsjettet 2016.*
+
+Menon (2009): *Evaluering av såkornfondordningen* (Evaluation of the Norwegian Seed Fund Program), MENON-publikasjon nr. 13/2009.
+
+Menon (2011): *BIP: Brukerstyrte innovasjonsprosjekter og samfunnsøkonomisk avkastning*. Menon-publikasjon nr. 12/2011.
+
+Menon (2013): *Kunnskap som virkemiddel i offentlige innkjøpsprosesser. *Menon-publikasjon nr. 17/2013.
+
+Menon (2015): *Kostnadsutvikling mellom KS1 og KS2 i byggeprosjekter. *Menon-publikasjon nr. 38/2015.
+
+Moberg, L. og J.O. Sæter (2015): *På tide med tydeligere krav.* Artikkel i Stat&Styring nr. 3–2015.
+
+MoE New Zealand: *An international comparison of performance-based research funding systems (PBRFS),* Ministry of Education New Zealand.
+
+NAV (2014): *Erfaring og praktiske råd.* Foredrag av Eva Kollerud Søndergaard, 13. november 2014.
+
+Nesheim, T. (2015): *Enhetlig styring i en mangfoldig stat?* SNF-rapport 1315.
+
+Neumark, D. og W. Wascher (2008): *Minium wages*. Cambridge, MA: MIT Press.
+
+Neumark, D., J. I. Salas og W. Wascher (2014): *Revisiting the Minimum Wage – Emplyment Debate: Throwing Out the Baby with the Bathwater?* Industrial & Labor Relations* Review*, 67(3 suppl), 608–648.
+
+New Zealand Cabinet (2012): *Government Procurement Functional Leadership.* New Zealand Cabinet Paper, Released 20 December 2012.
+
+Nilsen J. K., M. Langset (2015): *Statens regionale inndeling og kommunesektoren – konsekvenser for samhandling.* NIVI-Analyse Rapport 2015: 3.
+
+Nordic Innovation Report (2012): *The Nordic Entrepreneurship Review.* Oslo, Nordic Innovation Publication 2015: 25.
+
+Norges forskningsråd (2008): *Nukleære virksomheter ved Institutt for energiteknikk – IFE. En samfunnsøkonomisk kost/nytte-analyse.* Rapport fra et ekspertutvalg.
+
+Norges forskningsråd (2014): *Instituttsektoren. Forskningsrådets strategi 2014–2018.*
+
+NOU 1989:  5: *En bedre organisert stat*. (Hermansen-utvalget).
+
+NOU 2009:  10: *Fordelingsutvalget.*
+
+NOU 2010:  13: *Arbeid for helse – Sykefravær og utstøting i helse- og omsorgssektoren.*
+
+NOU 2011:  7: *Velferd og migrasjon* (Brochman-utvalget).
+
+NOU 2013:  2: *Hindre for digital verdiskaping.* (Digit-utvalget).
+
+NOU 2013:  9: *Ett politi – rustet til å møte fremtidens utfordringer *(Politianalysen).
+
+NOU 2013:  13: *Lønnsdannelsen og utfordringer for norsk økonomi* (Holden III-utvalget).
+
+NOU 2014:  4: *Enklere regler – bedre anskaffelser – Forenkling av det norske anskaffelsesregelverket* (Forenklingsutvalget).
+
+NOU 2014:  13: *Kapitalbeskatning i en internasjonal økonomi *(Scheel-utvalget).
+
+NOU 2015:  9: *Finanspolitikk i en oljeøkonomi. Praktisering av handlingsregelen*(Thøgersen-utvalget).
+
+NOU 2015:  14: *Bedre beslutningsgrunnlag, bedre styring, – Budsjett og regnskap i staten.* (Børmer-utvalget).
+
+Ny Analyse (2015a): *ByråkratiBarometer 2014.*
+
+Ny Analyse og Samfunnsøkonomisk analyse (2015): *IKT og produktivitet. Betydningen av IKT for produktivitetsveksten i Norge.* Rapport skrevet på oppdrag fra Telenor.
+
+Nyen, T. og A. H. Tøder (2014) *Yrkesfagene under press.* Universitetsforlaget, Oslo.
+
+OECD (2006) *Employment Outlook 2006*. Paris, OECD.
+
+OECD (2010) *Measuring Innovation: A New Perspective*. Paris, OECD.
+
+OECD (2012): *Employment Outlook 2012*. OECD, Paris.
+
+OECD (2013a) *Ageing and Employment Policies: Norway 2013*. Paris, OECD.
+
+OECD (2013b) *Employment Outlook 2013. *Paris, OECD.
+
+OECD (2013c): *Value for Money, Norway*. Paris, OECD.
+
+OECD (2013d): *Commercialising Public Research: New Trends and Strategies*, Paris, OECD.
+
+OECD (2013e): *Public spending on health and long-term-care: a new set of projections.* OECD Economic Policy Papers nr. 6, 2013.
+
+OECD (2013f): *Supporting Investment in Knowledge Capital, Growth and Innovation.* Paris, OECD.
+
+OECD (2014a): *Policy challenges for the next 50 years.* OECD economic policy paper nr. 9, 2014. Paris, OECD.
+
+OECD (2014b): *Skill Strategy Action Report. Norway*. Paris, OECD.
+
+OECD (2014c): *OECD Economic Surveys. Norway*. Paris, OECD.
+
+OECD (2014d): *Employment Outlook 2014. *Paris, OECD.
+
+OECD (2014e): *STI Outlook 2014. *Paris, OECD.
+
+OECD (2015a): *The Future of Productivity*. Paris, OECD.
+
+OECD (2015b): *Education Policy Outlook 2015*. *Making Reforms Happen*. Paris, OECD.
+
+OECD (2015c): *In It Together: Why Less Inequality Benefits All. *Paris, OECD.
+
+OECD (2015d): *Entrepreneurship at a Glance*. Paris, OECD.
+
+OECD (2015e): *Skills Outlook 2015*. Paris, OECD.
+
+OECD (2015f): *Market Power and Wealth Distribution. *Paris, OECD.
+
+OECD (2015g): *Going for Growth. *Paris, OECD.
+
+OECD (2015h): *New Approaches to SME and Entrepreneurship Financing: Broadening the Range of Instruments. *Report transmitted to G20 Finance Ministers and Central Bank Governors at their meeting on 9.-10. February 2015.
+
+OECD (2015i): *Education at a Glance 2015.* Paris, OECD.
+
+OECD (2015j): *Pensions of a Glance 2015.* Paris, OECD.
+
+OECD (2016): *OECD Economic Surveys. Norway*. Paris, OECD.
+
+Ollivaud, P. og D. Turner (2014): *The Effect of the Global Financial Crisis on OECD Potential Output.* OECD Economics Department Working Papers nr. 1166.
+
+Olsen, D.R. og L. Holden (2015): *Samarbeid om fremragende og innovativ forskning*. Kronikk, Forskningspolitikk 23. mars 2015.
+
+Olsen, Ø. (2015): *Sentralbanksjefens årstale. Økonomiske perspektiver* Norges Bank.
+
+Otnes, B. (2013): *Familieomsorg – fortsatt viktig*. I J. Ramm (red.): Eldres bruk av helse- og omsorgstjenester, Statistiske analyser 137, Statistisk sentralbyrå.
+
+PACEC (2015): *Research to Assess the Nature and Annual Value of Student Start-Ups. *A report prepared by PACEC on behalf of HEFCE.
+
+Pajarinen, M. og P. Rouvinen (2014): *Computerization Threatens One Thrid of Finnish Employment.* ETLA Briefs 22, 13. Januar 2014.
+
+Perspektivmeldingen 2013. Meld. St. 12 (2012–13).
+
+Proba (2014): *Internasjonal sammenligning av sykefravær*. Delrapport 1. Rapport 2014–03.
+
+Produktivitetskommisionen (2014): *Utdannelse og innovation*. Analyserapport 4 fra den danske produktivitetskommisjonen.
+
+Prop. 39 L (2014–2015): *Endringer i arbeidsmiljøloven og sosialtjenesteloven (adgang til midlertidig ansettelse mv. og vilkår om aktivitet for stønad til livsopphold).*
+
+Prop. 1 LS (2015–2016) Skatter, avgifter og toll 2016.
+
+PwC (2011): *Public Procurement in Europe. Cost and effectiveness. *Rapport utarbeidet på oppdrag fra EU-kommisjonen.
+
+PwC (2015): *Digitalisering i offentlig sektor. Hvorfor går det så sakte, og koster så mye?* Notat til Produktivitetskommisjonen
+
+Pöyry (2011): *Kartlegging av potensial for videre utskilling av tjenesteproduksjon fra offentlig forvaltning. *Econ-rapport nr. R -2011–060.
+
+Rambøll (2014): *Kartlegging av finansierings- og gevinstrealiseringsmodeller i IKT-utviklingsprosjekter,* rapport utarbeidet på oppdrag for Kommunal- og moderniseringsdepartementet.
+
+Rambøll og Inventura (2014): *Kostnader, besparelser og effektivisering ved konkurranse.* KS Rapport Februar 2014.
+
+Rambøll (2015): *IT i praksis 2015.*
+
+Rasmussen, C. C. (2013): *Vekst i små og mellomstore bedrifter: Betydningen av kollektive kompetanse-baserte ressurser.* Doktoravhandling, Handelshøyskolen, Universitetet for miljø- og biovitenskap, 2013.
+
+Rege, M., K. Telle og M. Votruba (2009): *The effect of plant downsizing on disability pension utilization.* Journal of the European Economic Association,7(4), 754–785.
+
+Reichborn, A.N., A. Pape og K. Kleven(1998): *Papir på egen dyktighet. Dokumentasjon av egen realkompetanse*. FAFO-rapport nr. 245.
+
+Reitan, B. og R. Sørheim (2002): *Betydningen av eksterne eiere og private investorer – finansielle vilkår for små og mellomstore bedrifter*, Magma 4/2001.
+
+Revidert Nasjonalbudsjett 2015. Meld. St. 2 (2014–2015).
+
+Rickman, D.S., H. Wang og I.V. Winters (2016): *Is Shale Development Drilling Holes in the Human Capital Pipeline?* IZA Discussion Paper Series.
+
+Riggutvalget (2012): *Økt bore- og brønnaktivitet på norsk sokkel.* Rapport overlevert Olje- og energidepartementet, 16. august 2012.
+
+Rigsrevisionen (2005): *Beretning til statsrevisorene om statens anvendelse av evalueringer*, Maj 2005 RB A302/05.
+
+Riksrevisjonen (2007): *Riksrevisjonens undersøkelse av elektronisk informasjonsutveksling og tjenesteutvikling i offentlig sektor,* Dok 3: 12 (2007–2008).
+
+Riksrevisjonen (2011): *Riksrevisjonens undersøking av årsaker til at statlege verksemder ikkje etterlever regelverket for offentlege anskaffingar*. Dok 3: 6 (2010–2011).
+
+Riksrevisjonen (2013): *Riksrevisjonens undersøkelse av om offentlige tiltak utredes på en tilfredsstillende måte.* Dok. 3: 10 (2012–2013).
+
+Riksrevisjonen (2014): *Undersøkelse av effektivitet og resultatoppnåelse i Helsedirektoratet*. Dok 3: 3 (2013–2014).
+
+Riksrevisjonen (2014b): *Riksrevisjonens undersøkelse av effektivitet i sykehus.* (Dok 3: 4, 2013–2014)
+
+Riksrevisjonen (2015a): *Undersøkelse av Justis- og beredskapsdepartementets arbeid med samfunnssikkerhet*. Dok 3: 7 (2014–2015).
+
+Riksrevisjonen (2015b): *Riksrevisjonens undersøkelse av arbeid med gevinstrealisering i statlige ikt-prosjekter*, Administrativ rapport nr. 1 2015.
+
+Roksvaag, K. og I. Texmon (2012): *Arbeidsmarkedet for helse- og sosialpersonell fram mot år 2035. Dokumentasjon av beregninger med HELSEMOD 2012.* Statistisk sentralbyrå, rapport 14/2012.
+
+Romer, P. M. (1990): *Endogenous Technological Change*, Journal of Political Economy, 98, 71–72.
+
+Rosenberg, G. (2015): Presentasjon av Research Excellence Framework 2014 på på FORFI-konferansen «Gjerrige på kunnskap?» 3. mars 2015.
+
+Røed, K. (2012): *Active social insurance.* IZA Journal of Labour Policy No. 1: 8.
+
+Røed, K. og J. F. Skogstrøm (2014): *Job Loss and Entrepreneurship.* Oxford Bulletin of Economics and Statistics, 76, s. 727–744.
+
+Røed, K. og M. Fevang (2007): Organizational Change, Absenteeism, and Welfare Dependency.
+
+Røed, M. og P. Schøne (2012): *The impact of immigration on investments in vocational skills.* Institute for Social Research, Mimeo.
+
+Saia, A., D. Andrews, S. Albrizio (2015): *Public Policy and Spillovers From the Global Productivity Frontier: Industry Level Evidence*, OECD Economics Department Working Papers, No. 1238.
+
+Salter, A. (2015): *Profiting from Research*. Foredrag på FORFI-konferansen «Gjerrige på kunnskap?» 3. mars 2015.
+
+Samset, K., K. Forss og O. Hauglin (1993): *Learning from experience. A study of the feedback from evaluations and reviews in Norwegian bilateral aid.* The Norwegian Ministry of Foreign Affairs, Evaluation report no. 1. 1993.
+
+Samset, K. (2015): *Reell eller rituell evaluering?* Artikkel i Stat og Styring 3–2015.
+
+Sandbæk, M.L. og A. B. Djuve (2012): *Fortellinger om motivasjon. Hva er gode arbeidsmetoder i NAVs AMO-kurs for innvandrere?* FAFO-rapport 2012: 27.
+
+Sandmo-gruppen (2004): *Kapitaltilgang og økonomisk utvikling.* Rapport fra ekspertgruppe som har vurdert Norges kapitalstyrke. Finansdepartementet, 21. juni 2004.
+
+SINTEF (2014): *Utfordringer og gode grep i store IKT-investeringer i offentlig sektor. Erfaringer og kvalifiserte synspunkter.*
+
+SINTEF (2015): *Effekter av teknologiske endringer på norsk nærings- og arbeidsliv*.
+
+Schumpeter, J. (1942) *Capitalsim, Socialism and Democracy*. Unwin University Press, London.
+
+Skjæveland, A. (2015) *Globalisering og det norske arbeidsmarkedet.* Magma, 5/2015.
+
+Skogstrøm, J. F. (2012). *Entrepreneurial School Dropouts: A Model on Signalling, Education and Entrepreneurship.* University of Oslo, Memorandum, nr. 10/2012.
+
+Smith, E. (2015): *«Ministerstyre» – et hinder for samordning?* Nytt Norsk Tidsskrift Nr. 3 2015.
+
+Solberg, E. (2014): *Næringsrettet forskning – små skritt mot store mål.* Forskningspolitikk, 25. mars 2014.
+
+Solberg, E., K. Larsen, O. Wiig, K. Aagaard og G. Sivertsen (2012): *Markets for Applied Research – A comparative analysis of R&D-systems in five countries.* NIFU-rapport 46/2012.

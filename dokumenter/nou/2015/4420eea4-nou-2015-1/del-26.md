@@ -1,1133 +1,237 @@
-# NOU 2015: 1, del 26 av 37 (side 299–310)
+# NOU 2015: 1, del 26 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 299]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-rammeavtalesentre, og erfaringene med disse er
-gode. Oslo Economics (2013) finner at det er stordriftsfordeler ved samordning av visse typer varer
-og tjenester. De statsfinansielle gevinstene knytter seg til bedre betingelser hos leverandører
-gjennom storkunderabatt, og til lavere transaksjonskostnader. Den samfunnsøkonomiske gevinsten er beregnet til mellom 2 og 7 mrd. kroner
-over 15 år.
-Det kan også være samfunnsøkonomiske kostnader forbundet med økt samordning. Det er særlig grunn til å være oppmerksom på muligheten
-for langsiktige negative virkninger for konkurransen i markedet som følge av økt offentlig kjøpermakt. Andre potensielle kostnader skyldes mindre fleksibilitet ved innkjøp av varer og tjenester,
-og utgifter ved opprettelse av et felles innkjøpssenter. Regjeringen sendte høsten 2013 på høring
-et forslag om å samordne statlige innkjøp. Konkret gikk forslaget ut på å opprette en samordningsenhet med ansvar for å inngå og forvalte
-rammeavtaler på vegne av statlige virksomheter.
-Høringsnotatet trakk opp tre alternative modeller:
-opprette et nytt forvaltningsorgan, opprette et nytt
-statlig heleid selskap eller legge oppgaven til et
-eksisterende forvaltningsorgan. Det er ikke fattet
-beslutning i saken.
-Storbritannias løsning for å effektivisere
-offentlige aktørers innkjøp av IKT-og konsulenttjenester innen sky-lagring og infrastrukturtjenester (som lagring/«hosting» og prosessorkapasitet) er en modell med prekvalifisering av tilbydere kombinert med åpenhet om vilkårene som
-tilbys. En slik modell kan evt. realiseres gjennom
-en statlig innkjøpsenhet som har ansvaret for prekvalifisering mv. Fordelen med en slik tilnærming
-er at det forenkler anskaffelsesprosessen for
-offentlige virksomheter, samt at det kan virke
-positivt for markedet ved å legge til rette for at
-også små tilbydere kan være aktuelle for oppdrag.
-En slik modell forutsetter imidlertid at man benytter seg av standardløsninger framfor skreddersydde løsninger, og det kan også innvendes at
-strategien med offentlighet om priser ikke vil
-fremme priskonkurranse.
-
-15.4.2
-
-Effektivitet i og
-produktivitetsgevinster fra offentlige
-innkjøp
-Dagens anskaffelsesregelverk blir kritisert for å
-være for detaljert, komplisert og formalistisk.
-Dette medfører store transaksjonskostnader for
-både oppdragsgivere og leverandører. Ifølge Rambøll og Inventura (2014) gir bruk av konkurranse
-
-299
-
-Kapittel 15
-
-lavere priser og lønner seg for kommunene. Det
-knytter seg imidlertid betydelige transaksjonskostnader til å gjennomføre anskaffelsesprosessene i henhold til regelverket. Manglende kompetanse om å gjennomføre anskaffelser og dårlig
-kjennskap til regelverket sammen med frykt for å
-gjøre feil, medfører at transaksjonskostnadene
-blir høyere enn de kunne vært.
-Dagens anskaffelsesregelverk medfører at det
-ikke er lov å endre eller forsøke å endre tilbudene
-i en anbudskonkurranse gjennom forhandling.
-Ved at det skapes armlengdes avstand mellom
-innkjøper og leverandør, reduseres faren for
-leverandøravhengighet. Konkurranser organisert
-etter anbudsprinsippet fungerer spesielt godt for
-standardiserte, rutinemessige transaksjoner. Mer
-kompliserte kjøp kan kreve at den endelige løsningen utvikles i tett samarbeid mellom selger og
-kjøper. Forhandlingsforbudet praktiseres strengt
-og regelverket er blitt kritisert for å gi for liten
-fleksibilitet til dialog mellom innkjøper og leverandør. Konsekvensen kan bli at man ikke får utnyttet
-kreativitet og kompetanse hos leverandørene godt
-nok, gammeldagse løsninger og lite innovasjon.
-Kritikken om at anskaffelsesregelverket er for
-detaljert, komplisert og formalistisk, har ført til at
-det er satt i gang arbeider med å revidere regelverket både nasjonalt og i EU. EU vedtok på
-nyåret 2014 nye regler for offentlige anskaffelser.
-De nye reglene gir utvidet adgang til å benytte
-konkurranse med forhandling. Innovativt partnerskap innføres som ny prosedyre, som skal gi rom
-for et tettere samarbeid mellom oppdragsgiver og
-leverandør. Det vil også være adgang til å avvise
-leverandører som oppdragsgiver har dårlig erfaring med fra tidligere kontrakter.
-I Norge er arbeidet med å implementere direktivene allerede i gang, en prosess som går parallelt med Forenklingsutvalgets arbeid med å forenkle det norske anskaffelsesregelverket. Forenklingsutvalget (NOU 2014: 4) la i juni 2014 fram
-sitt forslag til forenklinger i den særnorske delen
-av regelverket. De foreslår vesentlige oppmykinger omkring offentlige anskaffelser under EU/
-EØS terskelverdiene.
-NHO og KS har tatt initiativ til et nasjonalt program for leverandørutvikling (KS (2010)). Programmet skal bidra til at offentlige anskaffelser i
-større grad stimulerer til innovasjon og verdiskaping. Leverandørutviklingsprogrammet gir gjennom verktøy for innovative innkjøp mulighet for i
-større grad å trekke inn leverandører i «tenke- og
-designfasen». Et mulig dilemma er at virksomheten blir for avhengig av en privat leverandør. Slik
-avhengighet kan føre til inflasjon i utviklingskost-
-
-[Side 300]
-
-300
-
-Kapittel 15
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-nadene, men kan unngås ved for eksempel å
-bruke designkonkurranser. Ved på kort sikt å
-bruke noen ressurser på å utløse privat kreativitet, kan offentlig sektor spare mye ressurser på
-lang sikt.
-
-15.4.3
-
-Utnytting av synergier og
-stordriftsfordeler
-Ulike etater og virksomheter dekker spesialiserte
-fagområder og er avhengig av spesialisert fagkompetanse. Svært mange av de administrative
-funksjonene er imidlertid felles mellom etatene.
-Ved å gå sammen om felles støttefunksjoner som
-arkiv, sentralbord, husdrift, IKT-brukerstøtte, fakturabehandling, lønnsutbetaling, regnskap og HRfunksjoner kan virksomhetene spare ressurser
-gjennom å utnytte stordrifts- og spesialiseringsgevinster.
-Synergier utløses gjennom samordning. Dette
-kan også omfatte felles utnytting av faglige ressurser, for eksempel at et fagmiljø i en etat i enkelttilfeller bistår en annen etat med kompetanse og
-data. Avsløringen av kriminelle forhold i dagligvarekjeden Lime skjedde som følge av samarbeid
-mellom etater på helt ulike områder som bl.a.
-skatt, innvandring og arbeidstilsyn. Nye muligheter og nye behov som følge av teknologisk utvikling endrer relevansen til eksisterende etater. I
-enkelte tilfeller er det nødvendig å endre den formelle organiseringen for å utnytte potensialet for
-stordriftsfordeler. Et slikt eksempel er overflyttingen av innkrevingsoppgaver fra toll- og avgiftsetaten til skatteetaten (se avsnitt 15.6).
-Samordning kan også handle om standardisering. Ved å fastsette sentrale krav for funksjonskrav til IT-løsninger legger en til rette for samhandling og gjenbruk av løsninger. Formålet med
-standardisering er å få løsninger som fungerer
-sammen og unngå at det brukes store ressurser
-på å finne opp hjulet mange ganger. Dette er viktig
-for å redusere digitaliseringskostnadene. Samtidig må disse gevinstene balanseres opp mot faren
-for at man standardiserer for mye og for tidlig,
-med negative konsekvenser for innovasjon og tilpasning til lokale behov.
-Ifølge Difi (2014) kan forvaltningen bli langt
-bedre til å løse oppgaver på tvers av sektorer.
-Mekanismer og virkemidler for samordning er på
-plass, selv om noen av dem bør forsterkes og gjøres mer målrettede. Hovedproblemet synes å
-være at virkemidlene ikke etterleves eller utnyttes
-godt nok. Difi peker på noen punkter som bør gis
-særskilt oppmerksomhet i det videre arbeidet. De
-gjelder i særlig grad de tilfellene der man står
-
-overfor gjenstridige problemområder («wicked
-problems»). Sentrale kjennetegn ved gjenstridige
-problemer er at de involverer flere sektorer og at
-det er vanskelig å dele opp problemene i avgrensede ansvarsområder. De respektive sektorene
-har ulik problemforståelse bl.a. på grunn av ulike
-typer virkemidler, og årsaksforholdene er uklare
-og til dels ukjente. Tydelig politisk lederskap og
-forankring er nødvendig for å løse problemer som
-krever samordning. Område- eller sektorgjennomganger kan etter Difis syn være et godt verktøy for å identifisere områder hvor samordning er
-nødvendig. Arbeidsformer, prosessregler og retningslinjer må sikre at problemer som krever
-samordning fanges opp på et tidlig stadium. De
-må også sikre at det skjer en tidlig avklaring av
-ansvar for videre prosess. Tydeliggjøring av lederansvaret for samordning er viktig.
-En utredning av de administrative funksjonene
-i departementsfellesskapet som Capgemini Norge
-(CapGemini Norge 2014) nylig har gjennomført
-på oppdrag fra Kommunal- og moderniseringsdepartementet viser at det ligger et effektiviseringspotensial ved en mer rasjonell ressursbruk i hele
-departementsfellesskapet. Rapporten peker på at
-departementene kan ta ut gevinster i form av mer
-effektive arbeidsprosesser eller bedre bruk av
-teknologi og moderne samhandlingsverktøy. Rapporten påpeker også at enkelte departementer
-har valgt å stå utenfor de felles IKT-løsningene,
-noe som både er fordyrende og hindrer samhandling.
-
-15.5 Effektivitetsgevinster gjennom
-bedre bruk av teknologi
-Bruk av ny teknologi er en viktig drivkraft for produktivitetsutviklingen i privat sektor. I internasjonal sammenheng var norsk forvaltning tidlig ute
-med å ta i bruk digital teknologi. De siste ti årene
-har forvaltningen sakket noe etter. Potensialet for
-økt effektivitet i offentlig sektor gjennom å utnytte
-tilgjengelig teknologi er trolig fortsatt betydelig.
-Dette kan også bidra til økt produktivitet for
-næringslivet. Bruk av IKT skal legge grunnlaget
-for lavere ressursbruk for de som rapporterer
-eller sender søknader til det offentlige, gi lettere
-tilgang til informasjon, raskere svar og høyere
-produktivitet i forvaltningen. IKT kan også gi
-mulighet til å utvikle nye og bedre tjenester, bl.a.
-gjennom en annen og mer effektiv organisering.
-Kritiske faktorer for en vellykket digitalisering
-av offentlig sektor er bl.a. kompetanse om IKT i
-virksomhetens ledelse, samordning, finansiering,
-
-[Side 301]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-prosjektgjennomføring og gevinstrealisering. For
-å realisere de potensielle gevinstene ved ny teknologi kreves ofte ytterligere tiltak enn rene IKTinvesteringer. Det er behov for å utvikle strategisk
-forståelse på toppledernivå av de mulighetene IKT
-åpner for. For å støtte opp under dette er det planer om et eget opplegg for kompetanseutvikling
-på dette feltet rettet mot statlige toppledere. En
-vellykket overgang til digitale tjenester forutsetter
-også at befolkningen har den nødvendige kompetansen til å ta tjenestene i bruk.
-
-15.5.1 Digitalisering av offentlig sektor
-De overordnede politiske prioriteringene om digitalisering av offentlig sektor framkommer i stortingsmeldingen om Digital agenda Norge (Meld.
-St. 23 (2012–2013)). Digital kommunikasjon med
-forvaltningen skal være hovedregelen. Det skal
-legges vekt på samordning og bruk av fellesløsninger. Nylige endringer i forvaltningsloven med
-forskrifter legger til rette for dette.
-For å realisere de fulle gevinstene ved IKT kan
-det være nødvendig å tenke nytt rundt hvordan
-oppgaver løses i offentlige sektor. Automatisert
-saksbehandling og muligheten for kommunikasjon mellom IT-systemer kan endre hvordan
-offentlige oppgaver skal organiseres og utformes.
-Ressursbruken til rapportering i næringslivet
-reduseres – dels ved at saksbehandling i større
-grad automatiseres, og dels ved at flere myndighetsbehov kan ivaretas samtidig. Automatisering
-reduserer dessuten risikoen for feil, som igjen kan
-redusere kontrollbehovet. Saksbehandlingstiden
-kan da kortes vesentlig ned. For eksempel er
-tiden det tar å etablere et selskap sterkt redusert
-etter innføring av samordnet registermelding i
-Altinn. Et annet eksempel er elektronisk tinglysning, hvor betydelige tidsgevinster for brukerne
-reduserer behovet for mellomfinansiering, i tillegg til portobesparelser og færre feil. Samfunnsøkonomiske analyser viser en gevinst anslått til
-opp til 1,7 mrd. 2012-kroner over ti år knyttet til
-denne tjenesten alene.
-En rekke offentlige funksjoner og tjenester er
-allerede digitalisert i Norge, og det pågår store og
-små digitaliseringsprosjekter – ikke minst i NAV,
-helsesektoren og justissektoren. Generelt er slike
-digitaliseringsprosjekter ikke rene teknologiprosjekt, men innebærer større omlegginger av
-arbeids- og organisasjonsform. Digitaliseringsprosjekter vil også ofte innebære større regelverksendringer.
-
-15.5.2
-
-301
-
-Kapittel 15
-
-Teknologi for samordning og bruk av
-fellesløsninger
-
-For å unngå at forskjellige deler av forvaltningen
-utvikler hver sin løsning for omtrent det samme
-behovet, er det behov for fellesløsninger på en del
-områder, jf. nærmere omtale i avsnitt 15.4. Registrene med informasjon om personer, eiendom og
-virksomheter (Folkeregisteret, Matrikkelen og
-Enhetsregisteret) er eksempler på dette. Andre
-fellesløsninger er Altinn og felles infrastruktur for
-elektronisk ID. Samordning er viktig for at digitaliseringstiltakene skal gi størst mulig gevinster.
-Det er iverksatt flere tiltak i staten, i kommunesektoren og mellom stat og kommune for å
-understøtte denne samordningen. På virksomhetsledernivå er det etablert et strategisk samordningsforum for digitalisering (Skate). KS har etablert en organisasjon (KommIT) som skal jobbe
-for samordning mellom kommunene på IKTsiden, men også mellom stat og kommune.
-En stor del av det offentliges tjenester til innbyggere og næringsliv er kommunale. Undersøkelser fra bl.a. KS og IKT-Norge viser store forskjeller mellom kommunene når det gjelder digitalisering. Framdriften i sektoren som helhet er
-lav. Samtidig opplever kommuner at flere statsetater ikke tar tilstrekkelig hensyn til kommunesektorens behov ved utarbeidelse av nye IKTsystemer.
-IKT-systemer er et område der kompetansebehovet og investeringskostnadene kan overstige de
-mulige gevinstene for den enkelte kommune.
-Samordningsgevinstene kan da være betydelige.
-Det kan være vanskelig for den enkelte kommune
-å ta initiativ til slikt samarbeid, og bidrag fra KS
-eller staten kan være nyttig. Det er et mål at det
-offentlige kun skal be innbyggere og næringsliv
-om å rapportere inn samme informasjon én gang.
-Ved at det offentlige gjenbruker informasjon sparer innbyggere og næringsliv tid når de skal rapportere. Samordning, felles arkitektur og utviklingen av felleskomponenter er viktige faktorer for å
-legge til rette for gjenbruk og de ressursbesparelsene dette kan gi både i offentlig og privat sektor.
-
-15.5.3
-
-Gevinstrealisering
-
-Offentlig sektor i Norge bruker årlig flere mrd.
-kroner på IKT-investeringer. IKT-investeringer i
-offentlig sektor kan potensielt gi store økonomiske besparelser og andre gevinster for samfunnet. Erfaringer fra Norge og andre land viser imidlertid at IKT-investeringer ofte ikke gir de forventede gevinstene. For eksempel finner Ward og
-
-[Side 302]
-
-302
-
-Kapittel 15
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Daniel (2008) at i flertallet (57 pst.) av virksomhetene de undersøkte, hadde mindre enn halvparten
-av prosjektene gitt de forventede gevinstene.
-På bakgrunn av utfordringene ved å ta ut
-gevinstene av IKT-investeringer har gevinstrealisering vokst fram som et eget fag. Fagfeltet har
-relevans både for privat og offentlig sektor, også
-på andre områder enn IKT.
-Det er gjerne flere og sammensatte årsaker til
-at man ikke får hentet ut gevinstene av et offentlig
-IKT-tiltak. IKT-prosjekter er ofte komplekse, og
-forutsetter gjerne at de ledsages av tilpasninger i
-organisasjoner og arbeidsprosesser. Det kan også
-være at store deler av gevinstene skal realiseres
-innenfor andre sektorer eller virksomheter enn de
-som utvikler og iverksetter IKT-tiltaket. Dårlig
-utredning og planlegging i forkant kan videre øke
-sjansen for at prosjektet ikke gir gevinstene som
-ble forespeilet. Det kan også være at offentlige
-virksomheter har svake insentiver til faktisk å realisere de potensielle gevinstene etter at finansiering og igangsetting av IKT-prosjektene er sikret.
-Det er i dag ikke noen fast ordning for at virksomheter som får bevilgninger over statsbudsjettet til
-effektiviserende IKT-tiltak, senere må kutte i sine
-budsjetter. En innstramming i retning av mer forpliktende gevinstrealisering kan redusere farene
-for at de som ønsker midler til IKT-tiltak overvurderer gevinstene av tiltaket.
-God planlegging og styring av IKT-prosjekter,
-sammen med en strategi for realisering av gevinstene, er viktige suksessfaktorer for digitaliseringen av offentlig sektor. Danmark har store ambisjoner om å bruke IKT i effektiviseringen av
-offentlig sektor, og har etablert et eget regime for
-IKT-investeringer som både omfatter kvalitetssikring av beslutningsgrunnlaget og prosjektplanen,
-finansiering og en forpliktende strategi for realisering av gevinstene.
-Også i Storbritannia har man lagt stor vekt på
-at det offentliges IKT-prosjekter, -programmer og
--porteføljer skal styres etter beste praksis og at
-gevinstene skal realiseres. Metoder og rammeverk som internasjonalt anses som beste praksis
-er utviklet med tett involvering fra myndighetene i
-Storbritannia.
-I Norge har Difi utviklet Prosjektveiviseren.no,
-som er Difis anbefalte prosjektmodell for gjennomføring av digitaliseringsprosjekter i offentlige
-virksomheter. Den er en tilpasning av PRINCE24
-4
-
-PRINCE2 (Projects in Controlled Enviroments) er en sertifisering for prosjektledelse basert på metode for effektiv
-prosjektledelse. PRINCE2 kommer opprinnelig fra Storbritannia, der metoden er utbredt i både offentlig og privat
-sektor.
-
-til IKT-prosjekter i offentlige virksomheter i
-Norge. Til forskjell fra den obligatoriske danske
-fellesstatlige IT-projektmodellen, er det ikke obligatorisk for de norske offentlige virksomhetene å
-bruke Prosjektveiviseren.
-Ifølge Flak (2012) er det lite empiri om gevinstrealisering av offentlige IKT-investeringer i
-Norge. En årsak til dette er trolig at offentlige
-virksomheter i liten grad måler og evaluerer resultatene av sine IKT-investeringer. Lite evaluering
-og måling av gevinstrealisering gjør bl.a. at det
-blir vanskeligere å vurdere potensialet for forbedringer i prosjektstyringen og muligheten for å
-hente ut flere gevinster. I tillegg får nye prosjekter
-for dårlig mulighet til å lære av tidligere gjennomførte prosjekter.
-Empiriske undersøkelser indikerer at de fleste
-offentlige virksomheter ikke jobber systematisk
-med gevinstrealisering etter at prosjektet er overlevert til linjeorganisasjonen. Det kan skyldes
-manglende ledelsesforankring av prosjekter og
-gevinster, og manglende kunnskap om hvordan
-de nødvendige endringsprosessene skal styres og
-gevinstene hentes ut. Det kan også være vanskelig å identifisere og måle gevinstene fra IKT-investeringer.
-Riksrevisjonen har pekt på at offentlig sektor i
-Norge ikke er god nok til å påvise om gevinster er
-realisert i forbindelse med IKT-investeringer. Det
-finnes imidlertid eksempler på IKT-prosjekter i
-norsk offentlig forvaltning der man har dokumentert innsparinger og bedre tjenestekvalitet. Et
-hyppig nevnt eksempel er moderniseringsprogrammet i Statens lånekasse for utdanning. Lånekassen har de siste årene gjennomført en storstilt
-omlegging til digitale tjenester. Bemanningen er
-redusert og tilpasset nye oppgaver, samtidig som
-det er blitt vesentlig flere kunder. I 2013 betjente
-Lånekassen 980 000 kunder, mot 790 000 i 2007.
-Dette skjedde med 20 pst. mindre ressursbruk,
-takket være gode digitale løsninger. Saksbehandlingstiden har gått ned fra 16 til 9 dager, og antall
-telefonsamtaler i året fra 1,5 millioner til vel
-500 000. Lånekassen har vært bevisste på å realisere gevinstene fra omleggingen bl.a. ved å styre
-kundene over mot de digitale tjenestene. Resultatene fra Innbyggerundersøkelsen 2013, der Lånekassen ble rangert øverst av alle de syv myndighetsorganene som var med i undersøkelsen, tyder
-på at kundene er godt fornøyde med tjenestene
-fra Lånekassen, jf Difi (2013a).
-Flere ulike grep kan gi mer systematisk arbeid
-med gevinstrealisering i offentlig sektor, bedre
-synliggjøring av gevinstene som oppnås og bedre
-læring på tvers av virksomheter. Dette kan først
-
-[Side 303]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-og fremst gjøres gjennom ordninger som sikrer at
-offentlige IKT-prosjekter og -porteføljer styres
-etter beste praksis.
-
-15.5.4
-
-Erfaringer med digitalisering av
-offentlig sektor
-
-Selv om det er bred enighet om fordeler ved digitalisering av offentlig sektor, er det mange eksempler på at gjennomføringen lar vente på seg. Politiet kan tjene som eksempel. Politiets foreldede
-datasystemer har gjort det umulig å implementere
-ny straffelov, selv om loven ble vedtatt av Stortinget allerede i 2005. Av samme grunn har heller
-ikke politiregisterloven av 2011 trådt i kraft. I rapporten fra 22. juli-kommisjonen (NOU 2012: 14)
-får Politiets IT-systemer sterk kritikk. Det pekes
-bl.a. på fravær av nødnett omkring Utøya, utdaterte systemer, systemer som ikke responderer,
-krisemeldinger som sendes per e-post og ingen tilgang til elektroniske kart i bilene. Dette var ikke
-ukjente problemer i årene før 22. juli 2011. Selv
-om det var stor enighet om at politiets IT-løsninger var utdaterte og gjorde politiarbeidet mindre
-effektivt, kom ikke oppdaterte løsninger og nødvendige systemer på plass. 22. juli-kommisjonen
-indikerer at den viktigste grunnen til at dette ikke
-ble tatt tak i var mangel på en klar, helhetlig IKTstrategi i politiet, altså at det skyldtes et ledelsesog styringsproblem, og ikke primært var et finansieringsproblem.
-Det finnes mange andre eksempler på lite vellykkede IKT-prosjekter i offentlig forvaltning.
-Årsakene er sammensatte, bl.a. for optimistiske
-planer og for dårlig styring Men også andre faktorer har spilt inn, ikke minst at kompleksiteten i
-store prosjekter har vært undervurdert.
-I Dokument 1 for (2014–2015) retter Riksrevisjonen sterk kritikk mot arbeidet med IKTsystemene i NAV. NAV har over 300 IKT-systemer
-som er bygd opp på ulike teknologiske plattformer. Det ble satt i gang et arbeid for å modernisere og samordne IKT-systemene, men arbeidet
-kunne ikke gjennomføres i henhold til planen og
-ble stoppet. Riksrevisjonen påpeker at det ble
-brukt over 700 mill. kroner fra prosjektet ble startet i 2012 til utgangen av 2013, midler som ifølge
-Riksrevisjonen i stor grad er tapt som følge av
-avvikling av prosjektorganisasjon og endret strategi. Riksrevisjonen finner årsakene til dette i
-manglende planlegging og kompetanse og påpeker at både etaten og Arbeidsdepartementet har
-ansvar for dette.
-I helsesektoren har Riksrevisjonen i Dokument 3: 2 (2014–2015) påpekt at mangelfulle IKT-
-
-303
-
-Kapittel 15
-
-systemer vanskeliggjør rask og effektiv utveksling
-av informasjon i behandling og oppfølging av pasienter. Dette fører til lavere produktivitet og dårligere pasientbehandling enn det som kunne vært
-mulig.
-Det er også mange eksempler på at offentlig
-sektor har kommet langt i å ta i bruk de muligheter IKT gir. Tall fra OECD viser at innkrevingskostnadene per skattekrone i Norge har falt
-fra 0,7 pst. i 2005 til 0,5 pst. i 2009, mens gjennomsnittet i OECD var på 1,0 pst. Elektronisk selvangivelse er en del av denne effektiviseringen.
-Eksempler fra helse- og omsorgssektoren er ereseptordningen og automatisk frikort for egenandeler på helsetjenester og medisiner, som både
-innebærer besparelse for offentlig sektor og også
-betydelig mer effektive tjenester for brukerne.
-Teknologi kan avhjelpe manglende personalressurser i pleie- og omsorgssektoren. Forutsetningen for å kunne dra nytte av teknologien er
-imidlertid at den tas i bruk på en måte som legger
-til rette for samarbeid gjennom hele verdikjeden,
-både mellom helse- og omsorgsinstitusjoner og på
-tvers av forvaltningsnivå og kommuner. Standardisering og skalering er viktige elementer i en slik
-teknologiinnføring.
-Et utvalg ledet av Kåre Hagen utredet innovative løsninger for å møte framtidens omsorgsutfordringer (NOU 2011: 11). Utvalget slo fast at
-«omsorgstjenestene har et stort uutnyttet potensial
-for å ta i bruk tilgjengelig teknologi og for å utvikle
-ny. Dette gjelder både velferdsteknologi som kan gi
-brukerne større trygghet og bedre mulighet til å
-klare seg selv i hverdagen, telemedisinske løsninger
-til hjelp i behandling, tilsyn og pleie og teknisk støtte
-til kommunikasjon, administrasjon og forvaltning
-som frigjør mer tid til direkte brukerkontakt».
-Velferdsteknologi omfatter alle teknologiske
-løsninger som hjelper brukerne med å gjøre livet
-enklere og bedre – ved å gjøre det mulig å bli
-boende hjemme eller i omsorgsboliger, enten hele
-tiden eller som del av en løsning. Det kan være
-bruk av komfyrvakter, fallsensorer, seriøse spill
-(gaming) som brukes for demente, GPS-sporingssystem, trygghetsalarmer, apper som minner om
-spisetider, integrerte løsninger for pasienter med
-kroniske lidelser som kols, hjerte- og karsykdommer, diabetes mv.
-Bruk av roboter under oppsyn av pleieren kan
-avlaste pleiere med tunge løft. I dag er tunge løft
-en av grunnene til at helsepersonell forsvinner tidlig ut av yrket. I tillegg vil pasienten bli løftet på en
-teknisk sett mer riktig og behagelig måte av en
-robot. Det finnes også andre områder der bruk av
-teknologi både gir bedre tjenester til brukerne og
-
-[Side 304]
-
-304
-
-NOU 2015: 1
-
-Kapittel 15
-
-Produktivitet – grunnlag for vekst og velferd
-
-kan avhjelpe knapphet på fagutdannet arbeidskraft i framtiden.
-Mulighetene er mange med velferdsteknologi.
-Mange løsninger er allerede på markedet, og flere
-løsninger er på vei. Velferdsteknologi utover den
-førstegenerasjonsteknologi vi har i dag krever
-imidlertid både organisatorisk og systemisk innovasjon, og det krever god kunnskap hos både
-bestillere og leverandører. I dag foretar sykehus,
-omsorgsinstitusjoner og andre innkjøp uten tilstrekkelig koordinering for at teknologien skal
-snakke sammen i en lengre verdikjede.
-
-15.6 Bedre utnytting av produktivitetspotensialet i offentlig sektor
-15.6.1 Effektivitetsanalyser
-Figur 15.7 sammenstiller resultater fra en rekke
-ulike studier som har benyttet DEA-metoden til å
-
-identifisere effektiviseringspotensialet innenfor
-ulike offentlige sektorer.5 I figuren er det angitt
-øvre og nedre prosentanslag for effektivitetspotensial innenfor de ulike områdene. Figuren illustrerer at det kan være store potensielle effektiviseringsgevinster.
-I 2010 utførte Frischsenteret en effektivitetsanalyse basert på StatRes-data. Analysen sammenlignet effektiviteten til produksjonsenheter innen
-områdene universitet og høyskole, politidistrikter,
-sykehus og barnevern. Også denne analysen indikerte et betydelig effektiviseringspotensial.
-Disse analysene er eksempler på bruk av
-DEA-metoden (Data Envelopment Analysis/
-dataomhyllingsanalyse), som er en av de mest
-utbredte analysemetodene i studier av effektivitet
-i offentlig sektor. Metoden beregner relativ effek5
-
-Studiene er gjennomført på ulike tidspunkt, og kan derfor
-ikke oppfattes å beskrive dagens situasjon.
-
-Beregnet effektiviseringspotensial
-SFO
-Kommunal pleie og omsorg
-Kommunal administrasjon
-Grunnskole
-Universitet og høyskoler
-Barnehage
-Laveste anslag
-Politi
-
-Høyeste anslag
-
-Sykehusene
-0
-
-10
-
-20
-
-30
-
-40
-
-50
-
-Figur 15.7 Beregnet effektiviseringspotensial basert på DEA-metode. Prosent
-Kilder: Borge, Pettersen, Tovmo (2011), Edvardsen, Førsund, Kittelsen (2010), Borge, Pettersen (2012), Kalseth, Rattsø (2004),
-Borge, Sunnevåg (2006).
-
-Tabell 15.1 Samlet sparepotensial med konfidensintervall for 2008
-Sektor
-
-Ressurs
-
-Effektivitet (pst.)
-
-Sparepotensial
-
-Universitet og høgskole
-
-Årsverk 29 051
-
-79
-
-6 039 årsverk
-
-Sykehus
-
-Mill. kr 56 793
-
-86
-
-8 207 mill. kr
-
-Barnevern
-
-Mill. kr 4 030
-
-89
-
-448 mill. kr
-
-Politidistrikt
-
-Årsverk 10 662
-
-81
-
-2 048 årsverk
-
-Kilder: Edvardsen, Førsund og Kittelsen (2010).
-
-[Side 305]
-
-305
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-tivitet ved at de mest effektive produksjonsenhetene utgjør en referansefront som de andre enhetene måles mot. Den samlede avstanden mellom
-de mest effektive og de mindre effektive enhetene
-angir en potensiell effektivitetsgevinst dersom alle
-enhetene blir like effektive som de mest effektive.
-For at gevinsten skal realiseres må det iverksettes tiltak for å redusere effektivitetsgapet. Det
-er flere grunner til at den potensielle effektivitetsgevinsten normalt ikke kan realiseres fullt ut. En
-grunn kan være at rammebetingelsene for produksjonsenhetene ikke er de samme. Det kan for
-eksempel være et ønske om å ha et distriktsbasert
-tilbud av en tjeneste, til tross for at dette medfører
-høyere produksjonskostnader enn om tilbudet
-hadde vært sentralisert. Et annet eksempel er
-undervisning, der kostnadene vil avhenge av
-hvilke fag det undervises i. Videre kan det være
-omstillingskostnader ved å utjevne forskjellene
-som er for store til at det er samfunnsøkonomisk
-lønnsomt å realisere gevinstene. På den annen
-side kan effektiviseringsmulighetene være større,
-siden metoden ikke tar høyde for at også de mest
-effektive enhetene i utvalget kan ha et forbedringspotensial.
-Kvaliteten på målinger av produktivitet og
-effektivitet er helt avhengig av kvaliteten på dataene. Ofte har man ikke tall for ressursbruk fordelt
-på den enkelte produksjonsenhet og det enkelte
-produkt.
-
-Kapittel 15
-
-Det er spesielt vanskelig å utvikle gode og
-objektive indikatorer for resultater og kvalitet. Et
-supplement til de kvantitative indikatorene kan
-derfor være undersøkelser av brukernes tilfredshet med offentlige tjenester. Det gjennomføres
-flere ulike innbygger- og brukerundersøkelser.
-Difis innbyggerundersøkelse er den mest omfattende. Den er så langt utført to ganger og skal
-gjennomføres annet hvert år framover. Undersøkelsene gir nyttig tilleggsinformasjon til de objektive indikatorene, men siden de er basert på
-respondentenes subjektive oppfatning må de tolkes med forsiktighet. Et interessant resultat er at
-de som faktisk har brukt en tjeneste, jevnt over
-svarer at de er mer fornøyd enn de som ikke har
-personlig erfaring med tjenesten.
-Eksempler på produktivitetsforskjeller
-i spesialisthelsetjenesten
-Figur 15.8, der hver søyle representerer ett sykehus, viser at det er store produktivitetsforskjeller
-mellom sykehus både mellom landene og innen
-de fire landene.6 Det mest slående resultatet er
-den lave produktiviteten i svensk spesialisthelse6
-
-Hver søyle representerer ett sykehus. Høyden på søylene
-illustrerer hvor langt sykehuset er fra det mest produktive
-sykehuset i Norden, og bredden på søylene representerer
-størrelsen på sykehuset målt ved dets andel av driftskostnadene i sektoren,
-
-Sykehusproduktivitet i Norden
-1,0
-Danmark
-
-Finland
-
-Norge
-
-Sverige
-
-0,9
-0,8
-
-Produktivitet
-
-0,7
-0,6
-0,5
-0,4
-0,3
-0,2
-0,1
-0,0
-Sykehusets størrelse
-
-Figur 15.8 Sykehusproduktivitet i Norden. Sykehussnitt med 95 prosent konfidensintervall. 2008 og
-2009
-Kilde: Kittelsen (2014).
-
-[Side 306]
-
-306
-
-NOU 2015: 1
-
-Kapittel 15
-
-Produktivitet – grunnlag for vekst og velferd
-
-husene har en desentralisert struktur med flere
-akuttenheter.
-Det er grunn til å anta at forskjellene innenfor
-de andre helseregionene også er store. Også andre
-studier viser store variasjoner i effektiviteten i sykehusene (bl.a. Hagen 2014). Ifølge en gjennomgang
-Riksrevisjonen la fram i 2013 (Dokument 3:4
-(2013–2014)) var det stor forskjell i effektiviteten
-mellom sykehus målt ved antall liggedøgn:
-• tre til elleve dager for innsetting av hofteprotese
-• fem til ti dager for operasjon av hoftebrudd
-• null til fire dager for operasjon av korsbånd
-• syv til elleve dager for operasjon av tykktarmskreft
-
-tjeneste, men ifølge figuren har også norske sykehus klart lavere produktivitet enn finske og danske, målt på denne måten. Sykehusstrukturen i
-Norge bidrar noe til det høyere ressursforbruket
-ved at det er noen flere sykehus med akuttberedskap og fødetilbud i Norge. Det er også noen flere
-sykehus med lavt befolkningsgrunnlag og lang
-reisetid for pasientene. Forskjellen i produktivitet
-mellom norske og finske sykehus forklares dels
-med at det er færre leger og sykepleiere per seng
-i Finland (Kittelsen (2014)). Casestudier kan også
-tyde på at det i Finland er bedre samspill mellom
-faggrupper i behandlingsforløpet og bedre avlastning ved bruk av helsesentre.
-En fersk effektivitetsstudie av helseforetak i
-Helse Sør-Øst viser relativt store forskjeller i produktiviteten målt ved produserte DRG7-poeng per
-brutto månedsverk, se figur 15.9. Som ved alle
-slike analyser kan det være spesielle forhold ved
-enkelte sykehus som forklarer forskjellene.8 Det
-er imidlertid en interessant observasjon at Sykehuset Telemark (ST) og Sykehuset Innlandet (SI)
-har nesten 15 pst. lavere produktivitet enn Vestre
-Viken (VV) målt på denne måten. Alle disse syke7
-
-8
-
-Riksrevisjonen anslo at dersom en tar utgangspunkt i døgnprisen for utskrivingsklare pasienter,
-kunne en spart 120 mill. kroner per år for disse
-behandlingsformene hvis alle sykehus hadde hatt
-gjennomsnittlig liggetid på samme nivå som det
-sykehuset der liggetiden er kortest. Riksrevisjonen viste også til at brukerundersøkelser ikke gir
-indikasjoner på at kortere liggetider på sykehus
-går utover kvaliteten på pasientbehandlingen.
-Av Riksrevisjonens rapport går det fram at tre
-av fire sykehus svarer at kapasiteten på operasjonsstuene begrenser mulighetene til å kunne
-operere flere pasienter. Rundt 80 pst. av de ortopediske pasientene opereres mellom kl. 8 og kl. 16.
-Andel stuetid mellom kl. 8 og kl. 16 er derfor
-brukt som indikator på i hvilken grad sykehusene
-
-DRG, diagnoserelaterte grupper, er et system som grupperer pasienter i somatiske sykehus etter hvilken ressursbruk som er forbundet med diagnose og behandling.
-Sunnås sykehus (SUN) er et spesialsykehus. Ulike resultater mellom Akershus universitetssykehus (AHUS) og Oslo
-universitetssykehus (OUS) kan muligens forklares ved at
-OUS har mer forskning og spesialavdelinger. Sykehuset i
-Vestfold (SiV) og Østfold (SØ) betjener geografisk kompakte områder.
-
-Sykehusproduktivitet
-4
-
-4
-DRG-poeng per brutto mnd. verk somatikk (faktisk)
-DRG-poeng per brutto mnd. verk somatikk (budsjett)
-
-3
-
-2
-
-3
-
-2
-
-2,09
-1,74
-
-1,83
-
-1,69
-
-1,91
-
-1,9
-
-1,87
-
-1,7
-
-1,47
-1
-
-1,71
-
-2,06
-1,05
-
-1,44
-
-2,12
-1,73
-
-1,7
-
-1,83
-
-2,01
-
-1,7
-
-1
-
-0,99
-0
-
-0
-AHUS
-
-OUS
-
-SUN
-
-SiV
-
-SiV
-
-ST
-
-SØ
-
-SS
-
-W
-
-HSØ
-
-Figur 15.9 Produktivitetsforskjeller mellom helseforetak i Helse Sør-Øst RHF. Første halvår 2014
-Kilde: Helse Sør-Øst/ Hagen (2014).
-
-[Side 307]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-307
-
-Kapittel 15
-
-hvilken grad ulike sykehus utnytter kapasiteten i
-operasjonsstuene. Figuren viser at gjennomsnittlig andel stuetid for alle sykehusene er 53 pst. Det
-innebærer at operasjonsstuene står uten pasienter
-omtrent halve dagen. Stuetiden varierer fra 38 til
-68 pst. mellom sykehusene. St. Olav har en stuetid
-på 68 pst., og sykehuset bruker dermed hver operasjonsstue én time mer om dagen enn gjennomsnittet. Samtlige sykehus som kun utfører planlagte operasjoner, utnytter operasjonsstuene godt.
-Riksrevisjonen påpeker i rapporten at en høy
-andel øyeblikkelighjelpskirurgi likevel ikke er til
-hinder for å utnytte operasjonsstuene godt. St.
-Olav, som har den høyeste kapasitetsutnyttelsen,
-har en andel ortopedisk øyeblikkelig hjelp på mer
-enn 80 pst. Flere av de andre sykehusene som
-utnytter operasjonsstuene godt, har også en høy
-andel øyeblikkelighjelpskirurgi.
-Figur 15.11 viser produktivitetsforskjeller mellom ukedagene for en ekkokardiografi-prosedyre
-(ultralyd av hjertet) ved et sykehus på Østlandet.
-X-aksen er tidsakse for hele året, Y-aksen viser
-antall prosedyrer per dag. Venstre del av figuren
-viser aktiviteten på alle årets mandager, og høyre
-del aktiviteten på fredager.
-To forhold er iøynefallende. For det første er
-det store svingninger gjennom året. Dette reflekterer stort sett ferieavvikling. En mer interessant
-observasjon er den store forskjellen mellom mandag og fredag. Forskjellene mellom ukedagene er
-så store at hvis aktiviteten på ukedager som ligger
-under gjennomsnittet ble hevet til gjennomsnittet,
-ville aktiviteten økt med 17 pst. Hadde man klart å
-heve aktivitetsnivået alle dager til nivået på mandager, ville aktiviteten økt med 34 pst. Ventetiden
-for denne typen undersøkelse, som er betydelig
-for det sykehuset eksempelet er hentet fra, ville
-da vært borte i løpet av noen få måneder.
-Eksemplene over indikerer at det er et betydelig effektiviseringspotensial i sykehussektoren.
-
-Kapasitetsutnytting
-St. Olav
-Hagevik
-Larvik
-Namsos
-Martina Hansen
-Kristiansand
-Tønsberg
-Røros
-Bodø
-Sarpsborg
-Ahus
-Førde
-Moss
-Levanger
-Tromsø
-Haukeland
-Fredrikstad
-Voss
-Stavanger
-Ålesund
-Drammen
-Bærum
-Kristiansund
-Volda
-Kongsvinger
-Nordfjord
-Kongsberg
-Harstad
-Lærdal
-Gjennomsnitt
-0
-
-20
-
-40
-
-60
-
-80
-
-100
-
-Prosent
-
-Figur 15.10 Utnytting av operasjonskapasitet.
-Prosent stuetid 8–16
-Kilde: Sykehusenes operasjonsplanleggingssystemer/Riksrevisjonen.
-
-utnytter kapasiteten på operasjonsstuene. Riksrevisjonen peker på at mange pasienter kunne fått
-kortere ventetid til operasjon dersom alle sykehusene hadde utnyttet kapasiteten på operasjonsstuene like godt som de beste. Figur 15.10 viser i
-
-Produktivitetsutfordringer i politietaten
-Politiet skal forebygge og bekjempe kriminalitet,
-og skape trygghet for befolkningen. Resultatene
-som oppnås avhenger av mange forhold, og bidraget fra selve polititjenestene er derfor krevende å
-måle. Det er også vanskelig å sammenligne
-omfanget av kriminalitet mellom land. Flere forhold peker imidlertid i retning av at Norge har lav
-kriminalitet sammenlignet med andre land, f.eks.
-målt ved antall drap per 100 000 innbyggere.
-Politiet er en stor organisasjon. For 2015 er det
-bevilget over 15 mrd. kroner til driften av politi og
-påtalemyndighet.
-
-[Side 308]
-
-308
-
-NOU 2015: 1
-
-Kapittel 15
-
-Produktivitet – grunnlag for vekst og velferd
-
-Kapasitetsutnyttelsen varierer etter ukedag
-30
-
-30
-
-30
-
-30
-
-25
-
-25
-
-25
-
-25
-
-20
-
-20
-
-20
-
-20
-
-15
-
-15
-
-15
-
-15
-
-10
-
-10
-
-10
-
-10
-
-5
-
-5
-
-5
-Mandag reell
-0
-
-5
-Fredag reell
-
-Snitt mandag
-0
-
-Mandager
-
-Snitt fredag
-
-0
-
-0
-Fredager
-
-Figur 15.11 Antall utførte prosedyrer etter ukedag, fredager og mandager (ekkokardiografi)
-Kilde: Sykehuspartner/Hagen (2014).
-
-Politianalysen (NOU 2013: 9) dokumenterte
-betydelige muligheter for bedre ressursbruk i
-politiet. Måten politiet organiserer og anvender
-sine ressurser på blir framhevet som den viktigste
-begrensningen for kvaliteten på de tjenestene
-norsk politi leverer. Bl.a. trengs det flere ansatte
-for å bemanne en døgnkontinuerlig turnus i politiet i Norge enn i andre nordiske land. Politianalyseutvalget foreslår en reform av norsk politi.
-I analysen pekes det på at det er stor variasjon
-i resultatene som oppnås internt i politiet, både
-mellom politidistriktene og innad i hvert politidistrikt. Noen av forskjellene kan forklares av ulike
-forutsetninger, men mange har ingen ytre årsaksfaktorer og kan kun forklares med varierende
-evne til å levere gode resultater. De minste tjenestestedene har i gjennomsnitt lavere oppklaringsprosent og lengre saksbehandlingstid enn de største. Det er 10 til 20 pst. høyere oppklaringsprosent
-for tjenestesteder med mer enn ti årsverk enn for
-de minste tjenestestedene. For de største stedene
-er oppklaringsprosenten lavere, primært på grunn
-av store mengder vinningskriminalitet på offentlig
-sted, som generelt har lav grad av oppklaring.
-Fordi det er vanskelig å måle resultatene på en
-god måte, velger man i stor grad i stedet å styre
-etter aktivitetsindikatorer. I kjølvannet av 22. julikommisjonens rapport (NOU 2012: 14) har departementenes etats- og sektorstyring blitt kritisert
-for detaljorientering, for mange mål, mangel på
-prioriteringer og for å gi virksomhetsledere for
-liten frihet i oppgaveløsningen. For å utvikle et
-bedre og mer effektivt politi i framtiden må poli-
-
-tiet, ifølge Politianalysen (NOU 2013: 9), gis
-større handlingsrom til å organisere, styre og lede
-virksomheten. I dag framstår den strategiske styringen og fastsettingen av rammer for politiet som
-fragmentert, hendelsesstyrt og kortsiktig, ifølge
-denne analysen.
-Det er store variasjoner i organisering, kvalitet
-og effektivitet og hvordan det enkelte politidistrikt
-prioriterer og innretter tjenesten. Dagens desentraliserte struktur gir ikke et effektivt lokalpoliti
-eller gode nok publikumstjenester lokalt, og politiet bør ifølge Politianalysen organiseres i færre
-og større politidistrikter, og det må sikres bedre
-teknologistøtte (bl.a. IKT). Utvalget anbefaler
-også en større konsentrasjon om kjerneoppgaver,
-med avlastning for oppgaver som ikke er klare
-politioppgaver.
-Oslopolitiet har gjennom en helhetlig virksomhetsstyring og bruk av mål og resultatstyring oppnådd positive resultater i en offensiv spesielt rettet
-mot vinningskriminalitet, som hadde økt kraftig.
-Eksempler på effektiviseringstiltak
-i statsforvaltningen
-Avbyråkratiserings- og effektiviseringsreformen
-Regjeringen innførte en effektiviseringsreform i
-statsforvaltningen fra og med 2015. Det forutsettes at alle statlige virksomheter gjennomfører tiltak for å bli mer effektive. Reformen innebærer
-også at deler av gevinstene fra mer effektiv bruk
-av bevilgningene tilbakeføres i de årlige budsjettene til fellesskapet. Overføringen er i 2015 satt til
-
-[Side 309]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-0,6 pst. av alle driftsutgifter som bevilges over
-statsbudsjettet. Samlet sett er overføringen som
-følge av reformen beregnet til 1,7 mrd. kroner i
-2015.
-Effektiviseringsreformen er ment å gi insentiver til mer effektiv statlig drift og skape handlingsrom for prioriteringer i statsbudsjettet. For å
-oppnå en varig effekt må tiltakene være en del av
-en planlagt prosess. Reformen skal derfor inngå
-som en fast del av budsjettarbeidet framover. Kravet til effektivisering gjelder alle statlige virksomheter som mottar driftsbevilgninger fra statsbudsjettet. Driftsutgiftene til departementer og etater
-hvor deler av virksomheten finansieres av gebyrer
-inkluderes også i reformen. Det er forutsatt at
-gebyrsatser som hovedregel tilpasses et lavere
-utgiftsnivå. Reformen vil dermed også komme
-publikum til gode direkte.
-Tiltaket er i tråd med anbefalinger fra OECD.
-Flere land, bl.a. Danmark, Finland og Sverige,
-reduserer på tilsvarende måte bevilgningene til
-drift for å oppnå effektiviseringsgevinster og
-handlingsrom for nye satsinger.
-Effektivisering av skatteinnkrevingen
-Dagens organisering av skatteoppkrevingen er
-fordelt mellom Skatteetaten og kommunene. Skatteetaten har det faglige ansvaret for skatteoppkrevingen, mens kommunene har det administrative
-ansvaret. I alt brukes nesten 1 500 årsverk på
-denne oppgaven, fordelt på 288 kommunale skatteoppkreverkontorer, og med 71 personer i Skatteetaten. Regjeringen har foreslått en reform som
-skal sikre sterkere kompetansemiljøer og samtidig spare over 500 årsverk gjennom å flytte oppgavene til 27 statlige skattekontorer rundt i alle
-fylkene. Tiltaket vil kunne styrke bekjempelsen av
-svart økonomi og arbeidsmarkedskriminalitet
-gjennom en kraftig forbedring av arbeidsgiverkontrollen, som skal styrkes og samordnes med
-Skatteetatens kontrollmiljøer. Det er anslått at innsparingene kan beløpe seg til i underkant av 400
-mill. kroner per år. Tiltaket vil også innebære en
-forenkling for de skatte- og avgiftspliktige, siden
-de får kun én etat å forholde seg til. Dette vil både
-kunne innebære økt effektivitet og økt kvalitet i
-tjenestene. Forslaget er nå sendt på høring. Tiltaket er en del av en større reform for å lage en
-bedre skatte- og avgiftsforvaltning, hvor det også
-skal flyttes oppgaver fra Toll- og avgiftsetaten til
-Skatteetaten. I disse tiltakene ligger det også betydelige kvalitets- og effektivitetsgevinster.
-
-309
-
-Kapittel 15
-
-15.7 Kommisjonens vurderinger
-Undersøkelser viser at det er stor variasjon i effektivitet i offentlig sektor, innen skolesektoren,
-sykehussektoren og ellers. Det må være en
-hovedoppgave for reformer i offentlig sektor å
-arbeide systematisk med overføring av positive
-erfaringer fra de beste enhetene til de som er mindre gode. For institusjoner som i særlig grad henger etter, må en vurdere mer omfattende oppfølgings- og omstillingstiltak. Styringssystemene må
-utvikles med sikte på økt læring, adopsjon og innovasjon i og på tvers av virksomheter og sektorer.
-Kvaliteten på og omfanget av data om resultater
-og effektivitet i offentlig tjenesteproduksjon må
-bedres.
-Mange og komplekse mål for offentlige virksomheter hindrer effektiv styring og skaper
-behov for omfattende kontrollordninger. Kommisjonen mener det er behov for å tydeliggjøre
-målene og spesielt prioriteringen av disse. Detaljstyring av oppgaveløsning bør erstattes med
-færre, men tydelige mål knyttet opp mot resultater for innbyggerne og en effektiv produksjon.
-Omfang av tilleggsmål må reduseres eller prioriteres ned.
-En profesjonell og tydelig virksomhetsledelse
-er et grunnleggende premiss for effektivitet og
-innovasjon både i privat og offentlig sektor.
-Ledere i offentlig sektor bør i større grad holdes
-ansvarlig for hvilke resultater de oppnår. Samtidig
-bør ledelsen sikres tilstrekkelig handlingsrom til
-at det er grunnlag for å stille dem ansvarlig.
-Økt effektivitet gjennom mindre kontroll og
-detaljstyring forutsetter mindre mulighet for innblanding fra folkevalgte organer. Utformingen av
-rammeverket må så langt det er mulig bidra til
-dette.
-Mulighetene for økt produktivitet avhenger av
-at de ansatte medvirker. Utvikling av samarbeidsog lønnssystemer som kan øke de ansattes motivasjon for å ta aktivt del i produktivitetsøkende tiltak vil derfor være viktig. Det vises til at Holden
-III-utvalget, hvor partene var representert, pekte
-på nødvendigheten av å bruke lønnssystemet i
-offentlig sektor for å fremme mer effektive og
-bedre offentlige tjenester.
-Mulighetsorientering bør øke på bekostning
-av kontroll og rapportering. Bruk av samfunnsøkonomiske analyser bør i større grad ligge til
-grunn for politiske beslutninger og beslutninger i
-virksomhetene. Den løpende styringen må øke
-oppmerksomheten på gevinstrealisering og økt
-produktivitet. Virksomhetene må få handlingsrom
-
-[Side 310]
-
-310
-
-Kapittel 15
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-og virksomhetsledere må utnytte sitt handlingsrom til å gjennomføre effektivitetstiltak.
-Der flere tilbydere er aktuelle og det kan påvises klare effektivitetsgevinster, bør konkurranse
-benyttes for å øke effektiviteten i offentlig sektor.
-Innenfor offentlig fastsatte rammer for innhold,
-omfang og fordeling av tjenestene bør en pragmatisk vurdere hvem som kan utføre tjenestene mest
-effektivt, enten dette er virksomheten selv, andre
-offentlige aktører eller private tilbydere. Regulering av private aktørers fortjenestemuligheter (for
-å sikre legitimiteten til den offentlige finansieringen) må avveies opp mot ønsket om å trekke til
-seg kapital og nye aktører.
-Det bør legges økt vekt på å utnytte stordriftsfordeler og synergier, gjennom å samordne mer
-standardiserte oppgaver i fellestjenester, fellesre-
-
-gistre og felleskomponenter. Muligheten for å
-oppnå stordriftsfordeler og synergier ved å se
-nærmere på organiseringen av den primære tjenesteproduksjon, f.eks. gjennom sammenslåing
-av virksomheter, eller endret oppgavefordeling
-mellom virksomheter må utforskes nærmere.
-Potensialet som ligger i bruk av IKT og digital
-kommunikasjon i offentlig sektor må utnyttes
-bedre. Mer selvbetjening kan både være positivt
-for brukerne og øke effektiviteten. IKT-prosjekter
-må planlegges og gjennomføres slik at forventede
-gevinster realiseres. Dette stiller også krav til
-samordning på tvers av virksomheter og fagområder. Samarbeid mellom kommunene og mellom
-kommunene og staten er nødvendig for å få effektive systemer for alle deler av kommunesektoren.
+Den økonomiske situasjonen i kommunesektorer er i hovedsak god, men det er bekymring for visse tegn på kortsiktighet. Fram til 2001 måtte alle kommuner og fylkeskommuner ha godkjenning fra det daværende Kommunal- og regionaldepartementet for å kunne foreta gyldige vedtak om låneopptak eller langsiktige leieavtaler. Fra 2001 ble godkjenningsordningen begrenset til å omfatte kommuner og fylkeskommuner med negativt netto driftsresultat (økonomisk ubalanse) og som var registrerte i ROBEK. Gjeldsgraden i kommunesektoren har økt betydelig siden begynnelsen av 2000-tallet. Dette må bl.a. ses i sammenheng med høy arbeidsinnvandring etter EU-utvidelsen i 2004, som har gitt rask befolkningsvekst i Norge og et økt investeringsbehov i kommunesektoren. Nettogjelden i sektoren anslås nå til 44. pst. av sektorens inntekter, som er 25 prosentenheter høyere enn for 10 år siden.
+
+Den raske veksten i kommunesektorens gjeld gir grunn til bekymring. En høy gjeldsgrad gjør den enkelte kommune sårbar for framtidig økning i rentenivået mot mer normale nivåer eller andre endringer som påvirker kommuneøkonomien negativt. Det vil kunne påvirke tjenestetilbudet til innbyggerne. Gjeldsutviklingen i kommunesektoren skiller seg også vesentlig fra utviklingen i Sverige. Svenske kommuner har de siste 20 årene hatt netto finansinvesteringer og nettogjeld nær null.
+
+Kommunesektoren har betydelige etterslep på vedlikehold av bygg og infrastruktur. Etterslepet har imidlertid avtatt noe siden 2008. KS fikk høsten 2008 utarbeidet en rapport om vedlikehold i kommunesektoren. Rapporten konkluderte med at det var et oppgraderingsbehov på 60 mrd. kroner de første fem årene og ytterligere 34 eller 92 mrd. kroner de påfølgende fem årene, avhengig av to alternative ambisjonsnivå. Det høyeste ambisjonsnivået tilsvarer en gjennomgående god eller akseptabel tilstand, mens ambisjonsnivå B er noe lavere, hvor det tillates enkeltkomponenter som er utilfredsstillende. I 2013 oppdaterte Multiconsult tallene med samme metode som i 2008. Oppgraderingsbehovet, gitt høyeste ambisjonsnivå, var redusert fra 162 mrd. kr i 2008 til 124 mrd. kr i 2013. Denne reduksjonen på 38 mrd. kr tilsvarer en reduksjon i vedlikeholdsetterslepet på ca. 7,5 mrd. kr per år.
+
+1.  **Produktivitetsutfordringer ved styringen av kommunesektoren**
+
+Det er behov for å vurdere dagens styringsopplegg for kommunesektoren for å bedre ressursutnyttelsen og styrke tjenestetilbudet. Det må bl.a. ses i lys av at befolkningsvekst og en økende andel eldre vil stille krav til omstilling og fornying i kommunene. Innen grunnskole, barnehage og pleie og omsorg sett under ett tyder analysene på et effektiviseringspotensial i kommunene på opp mot 15 pst. Det innebærer at ressursbruken kan reduseres med om lag 15 pst. uten at produksjonen reduseres, dersom alle kommuner er like effektive som de mest effektive kommunene i samtlige sektorer. For 2015 tilsvarer det en innsparing på om lag 30 mrd. kroner.
+
+Nedenfor vurderes endringer både i finansieringsmodell og den statlige reguleringen.
+
+1.  **Finansieringen av kommunesektoren**
+
+Rammestyring av kommunesektoren gir gode insentiver til fornuftig bruk av ressursene. Gevinster som følge av mer effektiv drift vil i sin helhet tilfalle den enkelte kommune. Samtidig står kommunen fritt til å tilpasse ressursbruken og utformingen av tjenestene til lokale forhold og prioriteringer.
+
+I dagens styringssystem har imidlertid kommunene begrensende muligheter til å påvirke egne inntekter. Finansieringen er sterkt sentralisert, med et omfattende overføringssystem, liten lokal skatteforankring og lite beskatningsfrihet. Med unntak av en viss frihet når det gjelder eiendomsskatt, fastsettes skattegrunnlag og skattesatser av Stortinget. Staten har dermed et ansvar for at kommunene har tilstrekkelig med midler til å finansiere tjenesteytingen
+
+Lokale/kommunale skatteinntekter skaper en kobling mellom innbyggere og næringsliv som betaler skatt og de samme innbyggere og næringsliv som har glede av de kommunale tjenestene. Denne sammenhengen kan legge til rette for gode beslutninger om tjenestetilbud og skattenivå. For at skattefinansieringen skal tjene denne funksjonen, må den være reell. Hvis sammenhengen mellom aktivitet i egen kommune og inntektsnivå er liten, kan det redusere kommunenes interesse for å legge til rette for næringsutvikling som øker det private inntektsnivået eller reduserer arbeidsledigheten blant kommunens innbyggere. Borge m.fl. (2013) har analysert denne problemstillingen empirisk. De ser på betydningen av tre skattevariabler: (i) kompensasjonsgraden i inntektsutjevningen, (ii) skattenes andel av de frie inntektene (skatteandel) og (iii) hvorvidt kommunen skriver ut eiendomsskatt eller ikke. Hovedresultatet er at skattevariablene har relativt liten effekt på kommunenes næringsinnsats, både målt ved faktiske utgifter og ved en spørreundersøkelse. Det er en viss tendens til at kommuner med høy skatteandel har prioriterer næringsinnsats høyere enn andre, men den kvantitative effekten er relativt beskjeden. Resultatene peker i retning av at en ambisiøs inntektsutjevning ikke har store negative konsekvenser for kommunenes aktivitet med hensyn til næringsutvikling. Én årsak til dette kan være at en god utvikling i det lokale næringslivet også har stor betydning for jobbmuligheter, flyttinger, boligpriser og oppfatningen av om kommunen er veldrevet eller ikke. Både lokalpolitikere og kommuneadministrasjon har derfor uansett sterk interesse av å legge til rette for dette.
+
+Dersom det likevel er ønskelig med sterkere lokal forankring av skatteinntektene, vil det kunne oppnås enten ved økt skatteandel eller ved redusert inntektsutjevning. Kommuneopplegget fastsettes for ett år av gangen og baseres på anslag for utviklingen i norsk økonomi, herunder for skatteinngangen til kommunene. Det er derfor først og fremst svingninger i skatteinntektene på nasjonalt nivå innenfor det enkelte budsjettår som påvirker kommuneøkonomien. Jo høyere skatteandel, desto mer svingninger i inntektene må kommunene bære selv. Lite stabile inntekter vil utfordre planlegging og drift av de viktige velferdstjenestene som kommunene har ansvaret for. En finansiering i form av egne skatteinntekter stiller større krav til økonomistyringen i den enkelte kommune og fylkeskommune, siden skatteinntektene også kan bli lavere enn ventet. Kommunesektorens størrelse i norsk økonomi innebærer at medsykliske utgifter i sektoren også vil kunne bidra til å undergrave stabiliteten og forutsigbarheten i norsk økonomi.
+
+Redusert skatteutjevning mellom kommuner framstår derfor som et mer egnet virkemiddel dersom man ønsker å øke sammenhengen mellom egen innsats og egne inntekter for den enkelte kommune. Med dagens system for inntektsutjevning vil flertallet av kommunene bare sitte igjen med 5 pst. av en marginal økning i skatteinntektene i kommunen. Lavere grad av utjevning har derfor potensial til å øke den lokale forankringen betydelig. Motstykket vil være større ulikhet i kommunenes inntekter og dermed tjenestetilbud. Ønskene om øremerking vil kunne øke. Mange forhold som påvirker innbyggernes inntekter, kan dessuten i liten eller ingen grad påvirkes av kommunen, samtidig som pendling bryter sammenhengen mellom opptjening og beskatning av inntektene i en del kommuner.
+
+Større og dermed mer mangfoldige kommuner kan bidra til å lette dilemmaet mellom lokal forankring og likeverdighet i tjenestetilbudet. Dersom større kommuner innebærer at flere kommuner omfatter både områder med høyt inntektsnivå og områder med lavere inntektsnivå, vil forskjellene automatisk reduseres uten av den lokale tilknytningen for kommunen som helhet svekkes.
+
+Fram til 1999 hadde kommuner og fylkeskommuner en andel av den samlede overskuddsskatten fra selskapene. Selskapsskatten ble omgjort til en ren statsskatt i kommuneopplegget for 1999. Kommunesektoren ble kompensert for bortfallet av selskapsskatten i form av økt skatt fra personlige skattytere. Dessuten ble naturressursskatten økt noe, og det ble innført et hovedstadstilskudd. Forslaget om å avvikle den kommunale selskapsskatten ble fremmet av Rattsø-utvalget (NOU 1997: 8). Et viktig formål med avviklingen var ønsket om en jevnere inntektsfordeling mellom kommunene. Selskapsskatten var svært ujevnt fordelt mellom kommunene, også sammenlignet med skatt fra personlige skattytere. Et annet viktig formål med avviklingen av kommunal selskapsskatt var hensynet til stabilitet og forutsigbarhet, både når det gjelder kommunenes inntekter og den makroøkonomiske styringen. I 2005 ble det innført symmetrisk inntektsutjevning for kommunene, og samtidig fikk kommunene tilført en andel av selskapsskatten. Disse skatteinntektene ble tilført kommunene via rammeoverføringene, og fordelingen mellom kommuner var basert på en kommunevis fordeling av sysselsettingen i de foretakene skatten var utlignet. Den etablerte ordningen for selskapsskatt hadde vesentlige svakheter som inntektsgrunnlag for kommunene. Selskapsskatten som ble tilført kommunene svingte kraftig for enkeltkommuner. Ordningen bidro til lite stabile og mindre forutsigbare inntekter for kommunene. Dette var en viktig grunn til at ordningen ble avviklet igjen i 2009. Inntektene fra selskapsskatt er også svært ujevnt fordelt geografisk. Avviklingen av kommunal selskapsskatt, med en motsvarende økning i andre inntekter, bidro til en jevnere inntektsfordeling mellom kommunene. Regjeringen har i Sundvolden-erklæringen varslet at den vil gjeninnføre en ordning med lokal selskapsskatt med det formål å styrke kommunenes insentiver til lokal næringsutvikling. En slik ordning bør om mulig utformes slik at den gir mer stabile inntekter til den enkelte kommune enn ordningen før 2009.
+
+Kommunene har i dag frihet til å fastsette egen skattøre på alminnelig inntekt opp til en øvre grense. Alle kommuner og fylkeskommuner har siden slutten av 1970-tallet benyttet maksimalsatsen. Friere kommunal skattøre vil derfor primært innebære en mulighet til å øke skattene. Beskatningsfrihet kan bidra til økt effektivitet i kommunenes ressursbruk, ved at skattenivå og tjenestetilbud i større grad kan tilpasses lokale forhold. Mulige gevinster for norske kommuner ved full beskatningsfrihet i inntektsskatten er beregnet av Borge (2006). Han finner at desentraliseringsgevinsten kan utgjøre opp mot 3 pst. av kommunenes inntekter, noe som reflekterer betydelig variasjon i beregnede inntektsskattesatser. Videre viser analysene at beskatningsfrihet bidrar til å redusere variasjonen i tjenestetilbud kommunene imellom. Forklaringen på dette, kanskje noe overraskende, resultatet er at små distriktskommuner i dagens situasjon uten beskatningsfrihet har et svært godt kommunalt tjenestetilbud og relativt lavt privat inntektsnivå. Med beskatningsfrihet antas de å redusere skattenivået for å få en bedre balanse mellom kommunale tjenester og privat konsum.
+
+Den anslåtte desentraliseringsgevinsten på opp mot 3 pst. forutsetter at enhetskostnadene i kommunal tjenesteproduksjon ikke endres. Dersom beskatningsfrihet bidrar til økt kostnadseffektivitet og lavere enhetskostnader, vil gevinstene bli større. Gevinstene vil bli tilsvarende mindre dersom kostnadseffektiviteten reduseres, og med en økning i enhetskostnadene på 3 pst. vil den samlede gevinsten være nær null.
+
+Beskatningsfrihet kan også påvirke interaksjonen mellom stat og kommune. Ett argument er at beskatningsfrihet bidrar til å ansvarliggjøre kommunene og at det blir lettere for staten å opprettholde stramme budsjettrammer. Ved krav om tilleggsbevilgninger kan staten henvise til at kommunene selv kan øke inntektene gjennom å øke inntektsskattesatsen. Men dersom staten ikke aksepterer variasjon i skattenivå, kan effekten bli motsatt. Beskatningsfrihet vil da gi kommunene et ekstra virkemiddel i spillet mot staten.
+
+Det norske skattesystemet integrerer person- og selskapsbeskatningen i et helhetlig inntektsskattesystem. Et grunnleggende element for en slik integrasjon er beskatning med lik prosentsats av arbeids- og kapitalinntekt for personer (skatt på alminnelig inntekt), herunder personlig næringsinntekt, og beskatningen av selskapsoverskudd. Progressiv skatt på arbeidsinntekt og personinntekt (toppskatt) blir i tillegg motsvart av progressiv skatt på aksjeinntekt på personlig hånd. Dette helhetlige systemet sikrer stor grad av likebehandling mellom organisasjonsformer og mellom uttak i form av lønn eller aksjeinntekt. I tillegg unngår en at ulike skattsatser på kapitalinntekt utnyttes til rene skattearbitrasjer mellom personer og selskaper. Økt skatt på alminnelig inntekt vil bryte med disse prinsippene.
+
+Økt skatt på arbeid gjør det mindre lønnsomt å arbeide og trekker dermed i retning svekket arbeidstilbud. Kommunene bærer i begrenset grad kostnadene ved at folk trekker seg ut av arbeidslivet. Det er derfor vanskelig å tenke seg systemer som sørger for at de tar disse virkningene fullt ut innover seg i sin fastsettelse av skattøren. Ulike skattesatser i ulike kommuner vil også gi rom for tilpasninger som ikke er effektivitetsfremmende, bl.a. fordi verdien av rentefradraget vil variere mellom kommuner.
+
+Enkelte teoretiske bidrag har påpekt at kommunal eiendomsskatt kan ha spesielt gunstige effekter på effektiviteten i kommunene (Glaeser 1996, Hoxby 1999). Kommunal eiendomsskatt er en skatteform der kommunen direkte kan møte innbyggernes avveiinger mellom økte tjenester og økt skattebelastning, samtidig som man unngår de fleste ulempene som er knyttet til økt skatt på alminnelig inntekt for personer. Blant annet er eiendommer et godt skattegrunnlag fordi de er immobile og tilpasningsmulighetene er begrensede, samtidig som det er mulig å ta fordelingsmessige hensyn gjennom et bunnfradrag. Beskatning av eiendom påvirker heller ikke arbeidstilbudet og rokker ikke ved de sentrale målene for skattereformen. Sammenlignet med situasjonen i mange andre OECD-land, og særlig land som USA og Storbritannia, er eiendom forholdsvis lavt beskattet i Norge.
+
+Eiendomsskatt er samtidig politisk omstridt. I 2014 var eiendomsskatt innført i 341 av kommunene. Både antall kommuner med eiendomsskatt og samlet proveny har økt kraftig over tid. 199 kommuner hadde i 2014 eiendomsskatt i hele kommunen, mot 177 kommuner året før. En betydelig andel av kommunene har differensierte satser, med lavere sats for boliger og fritidseiendommer enn for verk og bruk, bunnfradrag før beregning av eiendomsskatt for boliger og fritidseiendommer og/eller fritak for eiendomsskatt et gitt antall år for nye boliger.
+
+Siden eiendomsskatten i Norge er en frivillig skatt for kommunene som ikke omfattes av inntektsutjevningen, er norske data godt egnet for å teste hypotesen om gunstige effektivitetseffekter av kommunal eiendomsskatt. Fiva og Rønning (2008) finner at kommuner med eiendomsskatt har bedre elevprestasjoner i grunnskolen enn andre kommuner, mens Borge og Rattsø (2008) finner at kommuner med eiendomsskatt har lavere enhetskostnader i avløpssektoren. Begge studiene kontrollerer for andre faktorer (bl.a. kommunestørrelse og bosettingsmønster) og sannsynliggjør at effekten kan være kausal. Det er likevel ikke opplagt hvordan effekten skal tolkes. Borge og Rattsø (2008) argumenterer for at eiendomsskatten er en synlig kommunal skatt som skaper større engasjement og interesse for kommunal tjenesteproduksjon blant velgerne.
+
+1.  **Den statlige reguleringen av kommunesektoren**
+
+Det kan reises spørsmål ved om den statlige styringen på en del områder er blitt for detaljert og for rigid, og at dette vanskeliggjør en effektiv ressursbruk i kommunesektoren. Direktoratet for forvaltning og IKT (Difi) har kartlagt utviklingstrekk i statlig regelstyring av kommunene fra 1999 til 2009 innenfor grunnskole, kommunale helse- og omsorgstjenester og miljøvern med unntak av plansaker (Difi 2010).
+
+På utdanningsområdet reguleres kommunene i hovedsak av én lov, opplæringsloven. Gjennom lovendringer og forskrifter har kommunene likevel i løpet av de senere år blitt pålagt en lang rekke nye oppgaver. Kommunene skal for eksempel sørge for at det er skolemiljøutvalg på hver skole og at elevene ikke blir utsatt for reklame. Eksempler på større ordninger er grunnskoleopplæring for voksne, skolefritidsordning før og etter skoletid for 1. til 4. årstrinn og for barn med særskilte behov fra 1. til 7. årstrinn, samt språkopplæring for språklige minoriteter.
+
+På helse- og omsorgsområdet styres kommunenes virksomhet av et stort antall lover og forskrifter. Rapporten fra DIFI viser at det i 2010 var 13 ulike lover som regulerte virksomheten på Helse- og omsorgsdepartementets ansvarsområde. Fra 1999 til 2007 kom det syv nye lover, bl.a. om pasientrettigheter, helsepersonell, helsemessig og sosial beredskap, helseregister, pasientskade og om sprøyterom. Antall virksomme forskrifter på området økte fra 16 i 1999 til 56 i 2009. I tillegg kommer rundskriv og veiledere.
+
+For miljøvernoppgavene i kommunene var det status quo eller en svak nedgang i de kommunale oppgavene i den kartlagte perioden, men i ettertid har en ny lov om naturmangfold trådt i kraft.
+
+I tillegg til de juridiske virkemidler som denne rapporten redegjør for, lanserer statlige organer fra tid til annen handlingsplaner som forutsetter medvirkning fra kommuner og fylkeskommuner på mer eller mindre frivillig grunnlag.
+
+Difi oppsummerer sin undersøkelse slik:
+
+«Vår undersøkelse dokumenterer en sterk økning i rettighetslovgivningen både på utdannings- og helseområdet. Våre informanter i kommunene har vært opptatt av at dette fører med seg prioriteringsvridninger. Noen interesser blir beskyttet ved at de har fått en lovfestet rett til bestemte ytelser, mens andre interesser ikke har fått en slik beskyttelse.
+
+Rettighetslovgivningen – og for så vidt også økningen i kommunale plikter – snevrer på denne måten inn det kommunale handlingsrommet. Det blir mindre rom for lokale tilpasninger og for lokalpolitiske prioriteringer, og det svekker forutsetningen for mål- og resultatstyring av kommunene.»
+
+Difi påpeker også at det er blitt et mer rigid rapporterings- og evalueringsregime, med økt vekt på tilsyn og kontroll. Statlige regler og veiledninger fastsetter ikke bare målene som skal oppnås, men i stor grad også prosedyrene som skal følges ved behandling av sakene.
+
+Kommunal- og regionaldepartementet konkluderte i 2012 med at regelstyringen av kommunene samlet sett har økt de siste 10 – 15 årene, både i omfang og i detaljeringsgrad, jf. Meld. St. 12 (2011 – 2012): «Resultatet er at regelverket som er retta mot kommunane, no er meir finmaska enn det var på 1990-talet, sjølv om prinsippet om at den einskilde kommunen har fridom til å velje modellar for intern organisering, ligg fast.»
+
+Likhetshensyn og økt vekt på den enkelte brukerens rettigheter trekker i retning av økt detaljstyring. For den enkelte sektor kan det også være en fordel med spesifikke krav, ettersom det blir vanskeligere å nedprioritere denne sektoren sammenlignet med andre sektorer. Det er derfor rasjonelt for en rekke aktører å arbeide for detaljert regulering på sine områder. Samtidig innebærer sterk detaljstyring at det blir vanskeligere å tilpasse det samlede tilbudet til lokale forhold og til å se ulike tjenester i sammenheng.
+
+Ifølge Difi har det vært en overgang fra detaljkrav til funksjonskrav i den statlige styringen. Det innebærer at det blir lagt vekt på at kommunene skal ha et forsvarlig system, og så er det opp til kommunene å begrunne og dokumentere at det systemet de har utviklet, tilfredsstiller kravet til forsvarlighet. Difi peker på to forutsetninger for at en slik styringsmåte skal lykkes. For det første må kommunene ha nødvendig handlingsrom til å foreta reelle prioriteringer, og for det andre må de ha tilstrekkelig kompetanse og kapasitet. Direktoratet stiller spørsmål ved om begge deler er tilfelle i mange kommuner (Difi, 2010). Rapporten peker på to mulige svar på utfordringene. Enten må kapasiteten og kompetansen i kommunene økes. Det kan skje ved kommunesammenslåing eller ved økt interkommunalt samarbeid. Alternativt må oppgaveomfanget reduseres, enten ved at oppgaver overføres til stat, fylkeskommune eller privat sektor, eller ved at detaljeringsnivået reduseres. Rapporten hevder at statlige myndigheter ser ut til å ha en overdreven tro på lov som virkemiddel: «Til tross for at utallige tilsynsrapporter, evalueringer og rapporteringer viser at kommunene ikke gjennomfører alle lovpålagte krav, så synes medisinen mot dette stadig å være enda sterkere lovregulering.»
+
+Stor grad av detaljregulering begrenser kommunenes mulighetsrom. Mange og sammensatte mål gjør situasjonen ekstra krevende, jf. omtale i kapittel 15. Selv om insentivene til effektiv ressursbruk er til stede, kan det derfor bli vanskeligere å realisere gevinstene. Ekspertutvalget for kommunereformen (2014) peker på at det er grunn til å tro at kommunene som mottakere av statlige veiledere i noen tilfeller kan ha vanskeligheter med å skille hva som er rettslig bindende og hva som er ment som faglige råd og veiledning. For små kommuner kan imidlertid deler av reguleringen og veilederne øke den administrative kapasiteten, ved at kommunene ikke selv trenger å ta stilling til alle problemstillinger. Rapporteringsplikter vil trekke i motsatt retning.
+
+Sterk regulering er ikke alltid det mest effektive virkemiddelet for å oppnå statlige mål. Et eksempel er endringen i kontrollen av kommunenes økonomistyring. Fra 2001 er det bare kommuner som er i økonomisk ubalanse som må ha godkjenning for å kunne foreta gyldige vedtak om låneopptak eller langsiktige leieavtaler. Før 2001 måtte alle kommuner ha slik godkjenning. Til tross for at dette formelt sett var en oppmyking av reglene, ser effekten ut til å ha vært at kommuner med underskudd gjør en større innsats for å komme i økonomisk balanse (Borge og Hopland, 2014). Registeret over kommuner i økonomisk ubalanse (ROBEK) fungerer som en skammekrok, der oppmerksomheten rettet mot dårlig drift ser ut til å virke sterkere enn den tidligere ensartede reguleringen av alle kommuner. Gjeldsgraden i kommunesektoren har riktignok økt betydelig siden 2001, men dette har særlig skjedd i kommuner som i utgangspunktet hadde forholdsvis lite gjeld.
+
+1.  **Handlingsplaner og øremerking**
+
+Øremerkede inntekter binder kommunene til å bruke midlene sine i tråd med nasjonale prioriteringer og kan fra et sektorperspektiv være en effektiv måte å sikre sin sektor gode rammer på.
+
+Handlingsplaner innebærer gjerne statlige tilskudd, men disse knyttes vanligvis til en faktisk utbygging av tjenestetilbudet, dvs. at eksisterende tjenestetilbud ikke omfattes. Hovedproblemet med handlingsplaner slik de i hovedsak har vært utformet til nå, er at de belønner kommuner som har prioritert den aktuelle tjenesten lavt. I situasjoner hvor kommunene forventer at det kommer handlingsplaner på et bestemt tjenesteområde, vil de kunne være tilbakeholdende med å prioritere tjenesteområdet høyt. Ved å prioritere tjenesteområdet høyt, risikerer de i mindre grad å kunne dra fordel av en eventuell statlig handlingsplan. Tjenestetilbudet vil dermed i mindre grad tilpasses innbyggernes behov og ønsker. På denne måte bidrar handlingsplaner til å redusere prioriteringseffektiviteten.
+
+Dersom kommunene i noen grad har sammenfallende forventninger, kan det oppstå en spillsituasjon mellom staten og kommunene. Kommunale forventninger om en framtidig handlingsplan fører til nedprioritering av tjenestetilbudet, noe som øker sannsynligheten for at staten iverksetter en handlingsplan. En studie av Håkonsen og Løyland (2000) indikerer at forventningene er relativt koordinerte. På slutten av 1990-tallet, da handlingsplan for eldreomsorg nylig var igangsatt, var det om lag 50 pst. av rådmennene som forventet at skolesektoren ville stå for tur. Flere rådmenn ga uttrykk for at kommunen som følge av dette nedprioriterte nybygg og vedlikehold av skoler.
+
+På grunn av forventningseffekten vil det ikke nødvendigvis være slik at handlingsplaner over tid bidrar til å øke kommunenes ressursbruk på bestemte tjenesteområder. Dette er studert i en teoretisk modell av Borge og Rattsø (2005). De sammenligner en situasjon med handlingsplaner med en situasjon med rammefinansiering. Under bestemte forutsetninger vil en forventet handlingsplan over tid gi samme tjenestetilbud som under rammefinansiering, men handlingsplanen har den ulempen at tjenestetilbudet blir mer ustabilt over tid.
+
+Handlingsplanen for eldreomsorgen er studert empirisk av Borge og Haraldsvik (2006), der de særlig undersøker ikke-tilsiktede effekter. De finner at kommuner som utnyttet handlingsplanen for eldreomsorg i stor grad, ikke overraskende, hadde en svakere utvikling i barnehagedekningen enn andre kommuner. Et mer overraskende funn er at kommunene som utnyttet handlingsplanen i stor grad, også opplevde en svekkelse av netto driftsresultat. Dette kan tolkes som at handlingsplanene leder til økt tjenestetilbud, men mindre oppmerksomhet om økonomisk balanse på kort sikt. Dette kan være en rasjonell tilpasning til én enkeltstående handlingsplan, men kan være mer problematisk som en tilpasning til en serie av handlingsplaner.
+
+Det finnes også ulike refusjonsordninger for kommunesektoren hvor utgiftene over statsbudsjettet bestemmes av aktivitetsnivået i tjenesten. Slike ordninger gir begrenset statlig kontroll over utgiftsnivået. Dette illustreres godt av utviklingen innenfor ordningen med statlig toppfinansiering av utgifter til særlig ressurskrevende helse- og omsorgstjenester. Ordningen innebærer at staten refunderer deler av kostnadene knyttet til disse tjenestene. Begrunnelsen for ordningen er at det ikke finnes objektive kriterier i inntektssystemet som fanger opp variasjonene i utgiftene mellom kommunene. I tillegg til å gi svake insentiver til effektiv ressursbruk i kommunene, bryter ordningen med prinsippet om at de som fatter en beslutning, bør bære kostnadene ved den. Siden ordningen ble innført, har statens utgifter til ordningen økt betydelig. Både antall tjenestemottakere og kostnader per tjenestemottaker i ordningen har økt.
+
+Øremerking kan også føre til uønsket vridning i ressursbruken i kommunene, ved at kommuner nedprioriterer tjenester der de ville ha satt inn ekstra ressurser ved fri bruk av de samme midlene, eller ved at de påvirker sammensetningen av tjenestene. Enkelte øremerkede ordninger, slik som for eksempel investeringstilskudd, vil innebære økte driftskostnader for kommunene framover. Videre vil øremerking medføre økte administrative kostnader sammenlignet med rammeoverføringer. Blant annet vil øremerking kreve søknads- og rapporteringsordninger til tilskuddene.
+
+Betydelige inntektsforskjeller og tilhørende forskjeller i tjenestetilbud bidrar ofte til å utløse handlingsplaner. Inntektsforskjellene er i stor grad et resultat av sentrale beslutninger om skattefinansiering og overføringssystem. Det vil være en fordel med større samsvar mellom inntektsforskjeller og de forskjeller i tjenestetilbud som kan aksepteres.
+
+1.  **Kommunereform**
+
+    1.  **Arbeidet med kommunereform**
+
+Norske kommuner er små gitt de oppgavene de har ansvar for. Norge består av 428 kommuner, som gir et gjennomsnittlig folketall på knapt 12 000 innbyggere. Dette er ikke spesielt lavt i europeisk sammenheng, jf. Prop. 95 S (2013 – 2014). Kommunene i Norge har imidlertid på samme måte som i de øvrige nordiske kommunene ansvar for langt flere tjenester enn de fleste andre europeiske kommuner. Det gir derfor liten mening å sammenligne norske velferdskommuner med andre europeiske kommuner. Kommunene i våre skandinaviske naboland er derimot mer sammenlignbare med de norske, med et betydelig ansvar for innbyggernes velferd. Sammenlignet med Sverige og Danmark er norske kommuner relativt små, jf. tabell 16.3.
+
+1.  Innbyggere i skandinaviske kommuner. Årsskiftet 2013/2014
+
+|         |                 |        |              |         |       |
+|---------|-----------------|--------|--------------|---------|-------|
+|         | Antall kommuner | Median | Gjennomsnitt | Størst  | Minst |
+|         |                 |        |              |         |       |
+| Norge   | 428             | 4 661  | 11 937       | 634 463 | 211   |
+| Sverige | 290             | 15 281 | 33 258       | 897 700 | 2 436 |
+| Danmark | 98              | 43 097 | 57 420       | 569 557 | 1 808 |
+|         |                 |        |              |         |       |
+
+Kommunal- og moderniseringsdepartementet (2014).
+
+Variasjonen mellom norske kommuner er samtidig stor, med innbyggertall som spenner fra 211 til over 630 000. Over halvparten av kommunene har færre enn 5 000 innbyggere, mens over 60 pst. av befolkningen bor i kommuner med over 20 000 innbyggere og nesten 40 pst. i kommuner med over 50 000 innbyggere.
+
+Folketallet i Norge har økt med 32 pst. siden 1970 og 22 pst. siden 1985. Bosettingsmønsteret har også endret seg betydelig. Økningen i folketallet har vært størst i de store kommunene, mens det har falt i kommuner som nå har under 4 000 innbyggere, jf. figur 16.8. En stadig større andel av befolkningen lever i eller nær større bysentra. Alderssammensetningen av befolkningen varierer også mye mellom kommunene. Typisk har små kommuner en høyere andel eldre enn store kommuner.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Prosentvis endring i befolkning etter kommunestørrelse<sup>1</sup> fra 1985 til 2013
+
+<sup>1</sup> Kommuner som har blitt slått sammen etter 1985 er her regnet som om sammenslåingen allerede hadde skjedd i 1985.
+
+Statistisk sentralbyrå og Finansdepartementet.
+
+Urbaniseringen kan også illustreres ved hjelp av tall for Statistisk sentralbyrås arbeidsmarkedsregioner. De ti største arbeidsmarkedsregionene har om lag halvparten av befolkningen i 2014, men to tredjedeler av befolkningsveksten i perioden 1970 – 2014 og 70 pst. av veksten siden 2000 (Rattsø 2014).
+
+Samtidig er kommunestrukturen i Norge i hovedsak uendret siden kommunereformen i 1964. Da ble antall kommuner redusert fra 744 til rundt 450 etter noen år. Kommunestrukturen som ble etablert på 1960-tallet, var bl.a. motivert ut fra at kommunene skulle kunne ha ansvaret for grunnskolen da denne ble utvidet fra syv til ni år. Siden den gang har kommunenes oppgaver blitt utvidet på en rekke områder. Innenfor helse- og omsorgstjenestene gjelder det bl.a. sykehjem, omsorg for psykisk utviklingshemmede, samhandlingsreformen og økt ansvar for forebyggende arbeid. Oppgavene innenfor den pedagogisk-psykologiske tjenesten (PPT) og barnevernstjenesten er utvidet, og det er innført full barnehagedekning. Det stilles også økte krav til kommunal og regional planlegging.
+
+Oslo har både kommunale og fylkeskommunale oppgaver. For øvrig gjelder generalistkommuneprinsippet med noen små unntak. Det innebærer at alle kommuner har ansvar for de samme tjenestene, uavhengig av størrelse. Ekspertutvalget for kommunereformen peker på at kommunene er svært forskjellige med hensyn til bl.a. folketall, folketallsutvikling, avstander og sentralitet, og kommunene vil derfor ha ulike forutsetninger for å fylle disse funksjonene (Delrapport fra ekspertutvalget for kommunereformen, 2014).
+
+Mange kommuner har etter hvert inngått interkommunalt samarbeid for å kunne løse oppgavene på en effektiv måte og for å levere gode tjenester til innbyggerne. Det er nærliggende å se denne utviklingen i sammenheng med endringene i kommunesektorens oppgaver og befolkningsutviklingen. Staten har lagt til rette for interkommunalt samarbeid ved å opprette nye modeller for slikt samarbeid, som også omfatter offentlig myndighetsutøvelse. Staten har videre satt i verk flere tiltak for å støtte små fagmiljøer i kommunene, og for å utjevne tilbudet mellom små og store kommuner. Blant annet har fylkesmannen en viktig rolle som veileder overfor kommuner som trenger spesiell oppfølging.
+
+NIVI analyse (2013) oppsummerte det de mente er de seks viktigste svakhetene ved dagens kommuneinndeling i prioritert rekkefølge:
+
+1.  Hovedstadsområdet Oslo og Akershus er splittet opp i elleve kommuner og tre fylker uten noen formell samordnende forvaltningsmyndighet.
+
+<!-- -->
+
+1.  I ni andre byområder er det sentrale tettstedet splittet opp på til sammen 26 kommuner. Med noen få unntak er samtlige øvrige byregioner i landet berørt av andre former for tett integrasjon mellom flere kommuner.
+
+2.  Mindre tettsteder deles opp av kommunegrenser i 35 tilfeller.
+
+3.  Mange kommuner er små i folketall selv om kommunikasjonsutbygging har ført til at reiseavstanden til nabokommunen ikke er særlig stor.
+
+4.  Det finnes 25 mikrokommuner, dvs. kommuner med under 1 000 innbyggere. Også her har et mindretall en klar avstandsbegrunnelse.
+
+5.  I tillegg kommer andre uhensiktsmessige avgrensinger av kommuner, der noen av innbyggerne tilhører feil kommune utfra dagens kommunikasjoner, lokale tjenesteleveranser eller kulturelle identitetsbånd. Dette mener NIVI berører de fleste av landets kommuner.
+
+NIVI konkluderte med at det er behov for betydelige endringer, og foreslo et nytt kommunekart med 105 regionkommuner. I dette forslaget ble landets minste kommune Setesdal med om lag 7 000 innbyggere.
+
+Økt behov for kapasitet og kompetanse i kommunene, samt uhensiktsmessige kommunegrenser, er en viktig bakgrunn for at Regjeringen har varslet at den vil gjennomføre en kommunereform hvor det sørges for at nødvendige vedtak blir fattet i inneværende stortingsperiode. Den vektlegger at kommunereformen er en reform for styrket lokaldemokrati, bedret tjenestetilbud og mer rettsriktig og effektiv forvaltning, og at en kommunereform bør innrettes slik at kommunene er robuste i flere tiår framover (Prop. 95 S (2013 – 2014)). Som et ledd i reformprosessen satte Kommunal- og moderniseringsdepartementet i januar 2014 ned et ekspertutvalg for kommunereformen. Utvalget har levert en delutredning om kriterier for kommunestruktur gitt dagens oppgaver, og 1. desember i 2014 leverte utvalget sin sluttrapport med vurdering av kriterier kommunene bør oppfylle for å ivareta mulige nye oppgaver.
+
+Også ekspertgruppen for kommunereformen sier klart at dagens struktur ikke er hensiktsmessig. Utvalget foreslår tolv kriterier for en framtidig kommunestruktur (Ekspertgruppen for kommunereform (2014) – delrapporten):
+
+Kriterier for kommunene:
+
+1.  Tilstrekkelig kapasitet
+
+<!-- -->
+
+1.  Relevant kompetanse
+
+2.  Tilstrekkelig distanse
+
+3.  Valgfrihet
+
+4.  Effektiv tjenesteproduksjon
+
+5.  Økonomisk soliditet
+
+6.  Funksjonelle samfunnsutviklingsområder
+
+7.  Høy politisk deltakelse
+
+8.  Lokal politisk styring
+
+9.  Lokal identitet
+
+Kriterier for staten:
+
+1.  Bred oppgaveportefølje
+
+2.  Statlig rammestyring
+
+Basert på disse kriteriene foreslår ekspertutvalget kommunesammenslutninger både i distriktene og i byområder. Utvalget mener fagmiljøene i de minste kommunene må styrkes for å oppnå tilstrekkelig kvalitet i oppgaveløsningen, og sier at kommunene bør ha minst 15 000 – 20 000 innbyggere for å sikre god oppgaveløsning. Den konkrete minstestørrelsen er avledet fra valgene kommunene selv har gjort ved etablering av interkommunalt samarbeid for spesialiserte tjenester innen barnevern, PPT og helse. Utvalget framhever at hensynet til en god oppgaveløsning må ses opp mot ulempene avstander vil gi for demokratiet, og at det først og fremst er i Finnmark det kan være aktuelt å fravike anbefalingen om et minste innbyggertall.
+
+Utvalget peker på at fagmiljøer med tilstrekkelig kapasitet og relevant kompetanse er nødvendig for å ivareta alle kommunenes fire roller: tjenesteyter, myndighetsutøver, samfunnsutvikler og demokratisk arena. Dagens størrelse på de minste kommunene framheves som et problem særlig for tilbudet av spesialiserte tjenester og for myndighetsutøvelsen, men utvalget mener økt minstestørrelse også vil være fordelaktig for kvalitetsutviklingen innenfor de store tjenesteområdene.
+
+Den andre anbefalingen er at kommunestrukturen i større grad bør nærme seg funksjonelle samfunnsutviklingsområder. I byområder skaper dagens kommunestruktur særskilte utfordringer, selv med kommuner som oppfyller minstestørrelsen på 15 000 – 20 000 innbyggere. Flere kommuner har vokst ut over sine nåværende grenser, noe som vanskeliggjør helhetlig areal- og transportplanlegging. Den tredje anbefalingen er at staten bør redusere detaljstyringen, og det må utvikles ordninger for politisk deltakelse for å sikre gode og slagkraftige demokratiske arenaer. Utvalget anslår selv at disse anbefalingene innebærer at antall kommuner vil komme ned mot 100.
+
+Det kan innvendes at gevinsten ved kommunesammenslutninger vil være begrenset fordi kommunene allerede har løst mange av utfordringene gjennom interkommunalt samarbeid. Ekspertutvalget viser til at interkommunalt samarbeid har vært nødvendig for å løse oppgavene med dagens kommunestruktur, men mener at omfanget av interkommunalt samarbeid har blitt for stort og at samarbeid gir dårligere løsninger enn kommunesammenslutninger. Interkommunale samarbeidsordninger er i mindre grad underlagt folkevalgt styring, og det er vanskelig for velgerne å holde politikerne ansvarlige når et stort antall tjenester organiseres i ulike samarbeidskonstellasjoner. Økonomistyring og samarbeid på tvers av tjenestene innad i kommunene blir også vanskeligere. Også interkommunale plansamarbeid har vist seg å være krevende. For eksempel kan det være vanskelig å gjennomføre helhetlige arealplaner som minimerer transportomfanget, fordi kommunene kjemper om å få størst mulig andel av den regionale veksten. Endelig bør det påpekes at det på enkelte områder er mange små kommuner som ikke deltar i interkommunalt samarbeid. For eksempel er det om lag 100 kommuner med færre enn fem ansatte i barnevernet som ikke har interkommunalt barnevernssamarbeid.[^131]
+
+I ekspertutvalgets sluttrapport har utvalget sett på hvilke kriterier kommunene bør oppfylle for å kunne ta på seg nye oppgaver. Utvalget har også vurdert eksempler på oppgaver det kan være aktuelt å overføre til større og mer robuste kommuner. Utvalget mener at kommuner med minst 15 000 – 20 000 innbyggere kan være i stand til å overta ansvaret for nye oppgaver innenfor flere av de ti områdene utvalget har vurdert. Dette gjelder habiliterings- og rehabiliteringstjenestene, statlige oppgaver tilknyttet fosterhjem og barneverninstitusjoner, hjelpemidler til personer med nedsatt funksjonsevne, arbeidsmarkedstiltak i skjermet sektor og virkemidler for lokal nærings- og samfunnsutvikling. Videre mener utvalget at kommuner med minst 100 000 innbyggere isolert sett kan være i stand til å overta enkelte andre oppgaver, som videregående opplæring og kollektivtransport, forutsatt at de også utgjør funksjonelle samfunnsutviklingsområder. Utvalget har tydeliggjort kriteriet og anbefalingen om geografisk funksjonalitet. Utvalget mener at et tettsted i sin helhet bør ligge i én kommune. Dette inkluderer både tilfeller der tettsteder har vokst ut over sine kommunegrenser, samt der to tettsteder har vokst sammen. Videre mener utvalget at et tett integrert arbeidsmarked bør utgjøre én kommune. Utvalget mener at et arbeidsmarkedet er tett integrert når rundt 25 pst. eller flere av de sysselsatte bosatt i en kommune jobber i regionens senterkommune(r).
+
+Utvalget har skissert fordeler og ulemper med tre mulige kommunemodeller, en videreføring av dagens generalistkommuneprinsipp som innebærer at alle kommuner har ansvaret for de samme oppgavene, eller to ulike modeller med oppgavedifferensiering mellom kommuner etter kommunestørrelse der de største kommunene kan få flere oppgaver, enten ved at alle kommuner utenom Oslo inngår i fylket/region eller en modell der storkommuner utgjør et eget fylke/region (Oslo-status). Utvalget har vurdert alle modellene, men ikke gitt en klar anbefaling.
+
+Utvalget peker på at generalistkommuneprinsippet gir en enhetlig og oversiktlig kommuneforvaltning. Styrings- og finansieringssystemet vil være det samme for alle kommuner, og lovgivningen gir de samme rammene for statlig tilsyn og kontroll med kommunene. Utvalget mener at en enhetlig oppgavefordeling bidrar til et likeverdig lokalt selvstyre i alle deler av landet, mens likebehandling i den statlige styringen sikrer at alle kommuner har samme frihet i forholdet til staten.
+
+Utvalget viser til at en hovedutfordring ved generalistkommuneprinsippet er at oppgaveporteføljen bestemmes ut fra hvilke oppgaver de minste kommunene kan bære, mens større kommuner kan bære flere oppgaver enn i dag. Både av hensyn til oppgaveløsningen og lokaldemokratiet i de største kommunene er det en ulempe at det kommunale ansvaret begrenses av hensynet til de minste kommunene.
+
+Utvalget peker også på at oppgavedifferensiering vil gi større fleksibilitet i overføring av oppgaver til kommunene. Storkommunene kan da tilføres flere oppgaver tilpasset lokale forutsetninger i geografi og befolkningsgrunnlag. En utvidet oppgaveportefølje styrker lokaldemokratiet, ved at innbyggerne i de større kommunene får økt innflytelse over tjenestetilbud og samfunnsutvikling i sitt nærområde. Dersom storkommunene får et helhetlig ansvar for alle oppgaver, vil det være lettere å drive en helhetlig planlegging og utvikling når det gjelder arealbruk, transport og tjenesteproduksjon.
+
+Utvalget peker imidlertid på at en modell med oppgavedifferensiering kan innebære at det bli mer krevende for staten/fylkeskommunene å gi et godt tilbud til resten av fylket. Samtidig peker utvalget på at kostnadseffektiviteten i administrasjonen av tjenestene som omfattes av oppgavedifferensieringen kan bli mindre som følge av reduserte stordriftsfordeler. En slik løsning vil også kreve mer oppgavespesifikk statlig styring. Samtidig peker utvalget på at modellen med oppgavedifferensing der storkommunene samtidig skal inngå i fylket vil føre til at innbyggerne i storkommunene får større påvirkning gjennom lokalvalgene. Disse innbyggerne vil både ha en større oppgaveportefølje i sin kommune samtidig som de kan påvirke løsningen av oppgavene for innbyggere i andre kommuner i restfylket. Modellen med flere storkommuner, som har både primærkommune og fylkeskommuneoppgaver, vil ifølge utvalget kunne forsterke ulempene knyttet til samhandling og koordinering mellom storkommuner og tilstøtende regioner.
+
+Parallelt med arbeidet med å gi kommunene flere oppgaver skal også oppgavene til fylkeskommunene vurderes. Amdam m.fl. (2014) har sammenstilt og vurdert mulige modeller for et nytt regionalt folkevalgt nivå ut fra tidligere utredninger av regionspørsmålet. I utredningen skisseres fem alternativer for regioninndeling. De fem ulike modellene er:
+
+- *Samme fylkeskommunestruktur som i dag, men reduksjon i antall kommuner til om lag 300.* Det påpekes at dette alternativet trolig ikke vil fungere med klart færre kommuner enn 300, siden det blir vanskeligere for små fylker å forholde seg til store kommuner med betydelige ressurser. I rapporten vurderes dette alternativet som svakt negativt.
+
+- *Antallet fylkeskommuner reduseres til mellom 10 og 15 og antallet kommuner til om lag 300.* En slik organisering kan fungere også med færre og større kommuner, siden fylkene blir større. Fylkene kan også i en slik situasjon overta flere oppgaver fra staten enn i dag. En slik endring vurderes i rapporten som positiv.
+
+- *En endring til 7 regioner og 80 store kommuner.* Dette alternativet anses i rapporten som bedre enn dagens situasjon, men det vises til enkelte utfordringer. Blant annet pekes det på konkurranse og manglede samarbeid mellom byer innad i de foreslåtte regionene. Ut fra slike hensyn kan 10 til 12 regioner være mer hensiktsmessig.
+
+- *Generalistkommuneprinsippet forlates og antall kommuner blir om lag 150. Av disse er det 4 – 6 kommuner med storbystatus og totalansvar tilsvarende Oslo-modellen, 10 – 15 med byregionstatus og over 50 kommuner som er små distriktskommuner. Fylkeskommunene har ansvar utenom storbyene.* I rapporten pekes det på at dette alternativet kan være mer kostnadseffektivt enn dagens situasjon, men kompleksiteten øker.
+
+- *Generalistkommuneprinsippet forlates og landet deles inn i 10 til 15 regioner med overordnet ansvar for regionplanlegging og utvikling i regionen. Oppgavene til kommunene varier med størrelsen på kommunen.* Dette alternativet innebærer størst forandring fra dagens situasjon. Det gir stor fleksibilitet, og dersom en lykkes i å utvikle et godt samarbeid, kan dette alternativet være klart bedre enn dagens løsning.
+
+I utredningen til Amdam m.fl.er det bare vurdert modeller der det regionale nivået består. I NOU 2000: 22 *Om oppgavefordelingen mellom stat, region og kommune* konkluderte utvalget med at det er en rekke offentlige oppgaver som klart løses best i et geografisk perspektiv som ligger mellom landet som helhet og den avgrensing som kommunene bør representere. Oppgavene på regionalt nivå kan løses av en regional statsforvaltning, et folkevalgt regionalt nivå eller av flere kommuner i samarbeid. Det styrende organet til et folkevalgt regionalt nivå kan enten være valgt gjennom direkte valg eller gjennom indirekte valg i de enkelte kommunestyrer. Utvalget pekte også på at både en rekke oppgaver som naturlig skal løses på kommunenivå, og en del oppgaver som i dag må løses i et regionalt perspektiv, mange steder i landet kunne blitt bedre ivaretatt ved en endring i kommuneinndelingen. I det videre arbeidet med å forbedre den offentlige sektors evne til å ivareta sine sentrale funksjoner, må spørsmålet om kommuneinndeling stå sentralt.
+
+Regjeringen har framhevet at den i arbeidet med kommunereformen vil legge stor vekt på god lokal forankring. Samtidig pekes det på at det i utarbeidelsen av beslutningsgrunnlaget for Stortinget vil bli lagt til grunn at enkeltkommuner ikke skal kunne stanse endringer som er ønskelige og hensiktsmessige ut fra regionale og nasjonale hensyn. I proposisjonen vil Regjeringen dermed kunne foreslå andre sammenslåinger av kommuner enn det som følger av de lokale vedtakene.
+
+1.  **Kommisjonenes vurdering av kommunereform**
+
+Kommisjonen mener at det er behov for å vurdere dagens styringssystem for kommunesektoren – både funksjonsfordeling, finansiering, statlig regulering og kommunestruktur. Kommisjonen mener en omfattende reform av kommunestrukturen framstår som helt sentral for å få til en effektiv bruk av ressursene i sektoren. Fraværet av en hensiktsmessig kommunestruktur er det viktigste hinderet for en god utnyttelse av ressursene i kommunesektoren. Det handler dels om de små kommunene: Mange av dagens kommuner er for små til å ha tilstrekkelig kapasitet og kompetanse til å drive nødvendig utviklingsarbeid, og statlig regulering tvinger seg fram som følge av dette. I tillegg er små kommuner lite robuste overfor endringer i lokale behov. Det gjør det nødvendig med spesialordninger, slik som for eksempel toppfinansieringsordningen for særlig ressurskrevende helse- og omsorgstjenester.
+
+I et samfunnsøkonomisk perspektiv er det en bedre kommunestruktur i byområder som gir de største gevinstene. Det skyldes at det er her de fleste innbyggerne bor og her de fleste ressursene brukes. Kommunegrenser som avviker sterkt fra naturlige bo- og arbeidsområder, gir betydelig administrativt merarbeid knyttet til samarbeid, felles avklaringer, kjøp av tjenester, planlegging av kollektivtransport osv. Det er klare styringsutfordringer i norske byområder knyttet til helhetlige areal- og transportløsninger. Byområdene består av flere kommuner, som innebærer fragmentert ansvar og myndighet for arealplanlegging i regioner som naturlig danner felles arbeidsmarkeder. Videre er ansvaret for transportløsninger delt mellom ulike sektormyndigheter og forvaltningsnivå. Enkeltkommuners ønsker om lokal vekst kan komme i konflikt med hensynet til et effektivt utbyggingsmønster og transportsystem for byområdet/regionen som helhet. Kommunesammenslåinger kan gi bedre styringsmuligheter på dette området. I de største arbeidsmarkedsregionene må dette suppleres med sterkere regional samordning.
+
+Urbanisering med særlig konsentrasjon av personer med høyere utdanning i urbane strøk er et kjennetegn ved økonomisk vekst, jf. Rattsø (2014) og kapittel 7 om urbanisering. Byvekst gir også nye muligheter for å utvikle samfunnsplanlegging og tjenestetilbud som ikke utnyttes ved dagens kommunesystem. En vellykket vekst i byene vil således kunne legge til rette for framtidig vekst i Norge. En byreform vil kunne etablere utvidede oppgaver og større handlingsrom for de 20 største byregionene, også sammenlignet med dagens løsning for Oslo. Det vil omfatte to tredjedeler av befolkningen før eventuelle endringer i bosettingen. Øvrige kommuner vil i en slik modell ivaretas ved en kombinasjon av regionkommuner og et nytt og enklere mellomnivå sammenlignet med dagens fylker. Trengsel og kø i byområder kan gi agglomerasjonsulemper og effektivitetstap. En areal- og transportpolitikk som legger til rette for høy kollektivdekning i byområder er sentralt for et kostnadseffektivt transportsystem. Dette krever økt fortetting innenfor eksisterende bystruktur, særlig rundt trafikknutepunkt og satsing på kollektivtransport i byområder.
+
+Mye av den mest høylytte motstanden mot kommunereform er knyttet til små kommuner med lange reiseavstander. Samtidig er det løsningene for de mer sentrale kommunene som er viktigst målt i antall berørte personer og i samlede kostnader og gevinster for samfunnet. Kommisjonen vil framheve at hensynet til enkeltkommuner med særlig store avstandsulemper ikke må hindre en helhetlig reform. Hvis det er fare for dette, kan det være gode grunner til heller å vurdere unntak fra generalistkommuneprinsippet, eller i ytterste konsekvens revurdere hele prinsippet. En oppmyking av generalistprinsippet vil også gi muligheter for å legge flere og større oppgaver til de store kommunene enn det som gjøres i dag.

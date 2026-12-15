@@ -1,1140 +1,334 @@
-# Meld. St. 14 (2020–2021), del 13 av 27 (side 146–156)
+# Meld. St. 14 (2020–2021), del 13 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 146]
-
-144
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-avskoging står for om lag ¾ av de globale klimagassutslippene. Øvrige klimagassutslipp som
-metan, lystgass og fluorholdige gasser kommer i
-hovedsak fra jordbruk og industri. Verdens samlede utslipp av klimagasser anslås til rundt 53
-mrd. tonn CO2-ekvivalenter i 2019, se figur 6.1 A.
-Det er om lag 60 pst. over nivået i 1990 og 120 pst.
-over nivået i 1970. Regnet som gjennomsnitt per
-person i verden var utslippene knapt 7 tonn i 2019,
-som er om lag samme nivå som i 1970. Til sammenlikning var utslippene i EU på 8,6 tonn CO2ekvivalenter i 2019. For Norge var utslippene eksklusive netto opptak i skog og annen arealbruk
-om lag 10 tonn per innbygger. Medregnet opptak i
-skog og annen arealbruk er utslippene i Norge i
-overkant av 5 tonn CO2-ekvivalenter per innbygger.
-Frem til og med de første tiårene etter andre
-verdenskrig var det industrilandene som stod for
-størstedelen av klimagassutslippene. Etter 1990
-har imidlertid utslippene fra utviklingsland og
-fremvoksende økonomier økt sterkt. Disse står nå
-for nær 70 pst. av verdens klimagassutslipp. Regnet per innbygger er utslippene størst i de rike
-landene, men forskjellen har blitt mindre i løpet av
-de siste tiårene. Utslipp av klimagasser per innbygger i 1990 var for eksempel nærmere fire ganger høyere i EU enn i Kina. I 2017 var imidlertid
-utslipp per person i Kina litt høyere enn i EU, se
-figur 6.1 B.
-Utbruddet av koronapandemien og de tiltakene som er gjennomført for å begrense smitten,
-har bidratt til et sterkt fall i aktivitetsnivået i verden. Det er usikkert hvor stor reduksjonen i aktivitetsnivå og utslipp av klimagassutslipp ble i 2020
-og i hvor stor grad utslippene i årene fremover
-blir berørt. IEA anslår at utslipp av klimagasser i
-2020 falt med om lag 7 pst. fra året før som følge
-av denne krisen. FNs miljøprogram (UNEP)2
-anslo i desember 2020 samme nedgang i utslippene i 2020 som IEA. IEA legger til grunn at koronapandemien isolert sett bare vil medføre relativt
-små reduksjoner i utslippsutviklingen på lengre
-sikt. IEA peker på at redusert antall reiser med fly
-delvis vil kunne motvirkes av at privatbil i noen
-grad erstatter offentlig transport. Andre institusjoner anslår en noe større varig effekt på utslippene.
-Blant annet peker enkelte på at vi kan få litt lavere
-vekst i reiser enn tidligere antatt. I en studie publisert av det nederlandske miljøbyrået (PBL) anslås
-globale utslipp, på bakgrunn av IMFs økonomiske
-fremskrivinger fra april 2020, å kunne bli 4–7 pst.
-2
-
-UNEP (2020). Emissons Gap Report 2020. Nairobi: United
-Nations Enviornment Programme.
-
-2020–2021
-
-lavere i 2030 sammenlignet med anslag fra før
-pandemien. Samtidig viser oppdaterte anslag fra
-Carbon Brief at Kinas utslipp allerede i mai var tilbake på trend, etter en nedgang på 25 pst. i perioden rett etter nedstengningen. Klimaendringene
-vil også ramme ulike områder, samfunnsfunksjoner og næringer i Norge ulikt.
-Dersom utviklingen i verdens utslipp fortsetter som det siste tiåret, kan globale utslipp ifølge
-FNs miljøorganisasjon (UNEP) øke til om lag 60
-mrd. tonn i 2030, se figur 6.1 A. En slik utvikling
-kan gi en temperaturøkning på opp mot 4 °C i
-2100 sammenlignet med førindustriell tid. Det vil
-føre til at breer smelter og gi økt globalt havnivå.
-Videre kan det bli mer tørke i tørre områder og
-hyppigere forekomst av ekstremvær. Faren for
-uforutsette endringer i klimasystemet med alvorlige konsekvenser øker. Endringene kan få negative følger for matproduksjonen og bidra til økt
-spredning av sykdommer. De fattigste landene er
-mest utsatt for negative konsekvenser, men også
-rike land som Norge kan oppleve konsekvenser
-av klimaendringer både direkte og indirekte som
-følge av klimaendringer i andre land.
-Klimautfordringen er global. Utslippene av klimagasser har samme virkning uavhengig av hvor
-i verden de skjer. Siden det koster å redusere
-utslipp, vil hvert enkelt land isolert sett kunne
-være tjent med å overlate til andre land å redusere
-utslippene. Store utslippsreduksjoner globalt er
-ikke mulig hvis ikke de store økonomiene i verden bidrar. De samlede kostnadene ved å nå et
-gitt utslippsmål blir dessuten lavere jo flere land
-som deltar. Det skyldes at man da kan se et stort
-antall tiltak i sammenheng og gjennomføre de
-rimeligste tiltakene først. Klimautfordringen kan
-derfor bare løses gjennom et bredt internasjonalt
-samarbeid om utslippsreduksjoner.
-Det sentrale rammeverket for det internasjonale klimaarbeidet er FNs klimakonvensjon.
-Hovedformålet med konvensjonen er å stabilisere
-konsentrasjonen av klimagasser i atmosfæren på
-et nivå som er lavt nok til å hindre farlig
-menneskeskapt påvirkning av jordens klima. For
-å styrke gjennomføringen av klimakonvensjonen
-ble så godt som alle verdens land i 2015 enige om
-Parisavtalen. Per i dag har 197 land undertegnet
-klimakonvensjonen, og 189 av disse har ratifisert
-avtalen. Avtalen har som mål å holde gjennomsnittlig temperaturøkning godt under 2 °C sammenlignet med førindustrielt nivå, og tilstrebe å
-begrense temperaturøkningen til 1,5 °C. For å nå
-det langsiktige temperaturmålet ble partene enige
-om å sikte mot at de globale klimagassutslippene
-skal nå en topp så snart som mulig og deretter
-
-[Side 147]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-reduseres raskt, for å oppnå balanse mellom
-menneskeskapte utslipp og opptak av klimagasser
-i andre halvdel av dette århundret (klimanøytralitet).
-De siste årene har flere land presentert mål
-eller planer som skal begrense utslippene til disse
-nivåene. Frankrike, Tyskland, Danmark, Sverige
-og New Zealand har lovfestet mål om netto null
-utslipp av CO2 eller klimagasser innen 2050. I EU
-har Det europeiske råd vedtatt at EU skal være
-klimanøytralt innen 2050, og i oktober 2020
-annonserte Kinas president, Xi Jinping, at landet
-skal være karbonnøytralt i 2060, se også boks 6.2.
-Rapporten om 1,5 graders global oppvarming
-fra FNs klimapanel viser at det er mulig, men
-svært krevende, å begrense global oppvarming til
-1,5 °C. Det vil kreve raske og omfattende utslippsreduksjoner, og betydelige tiltak for å øke opptak i
-økosystemene. De globale klimagassutslippene
-må da reduseres med 40–50 pst. innen 2030 sammenlignet med 2010, se figur 6.1 A. Rundt midten
-av dette hundreåret må utslippene av CO2, som
-står for om lag 2/3 av klimagassutslippene, være
-netto null. Det er også nødvendig å redusere
-utslipp av andre klimagasser.
-Alle store sektorer som energi, industri, transport, bygg, jordbruk og skogbruk og annen arealbruk må redusere utslippene sine. Skog- og jordbruk og annen arealbruk må også medvirke til å
-øke opptaket av klimagasser. I de sektorene der
-det er relevant, kan utslipp det ikke er mulig å fase
-ut, kompenseres for ved å fjerne CO2 fra atmosfæren. Det kan blant annet gjøres gjennom forbrenning av biomasse i kraftverk kombinert med løsninger for CO2-håndtering3, eller ved økt opptak i
-skog og andre landarealer. Det er knyttet usikkerhet til hvordan utslippsreduksjoner og økt opptak
-vil fordele seg mellom sektorer, land og regioner.
-Det samme gjelder hvordan ulike teknologier, løsninger og metoder vil medvirke til utslippsreduksjoner. Det er likevel noen klare hovedtrekk i en
-global lavutslippsutvikling som er skissert i
-hovedrapportene og spesialrapportene fra FNs
-klimapanel.4
-Størstedelen av de globale klimagassutslippene kommer fra fossil energibruk. En utvikling i
-tråd med Parisavtalens mål forutsetter derfor
-3
-
-4
-
-CO2-håndtering er teknologi for å fange karbondioksid
-(CO2) fra utslippskilder som kraftverk eller industri, transportere og lagre det (f.eks. i geologiske formasjoner under
-bakken) i stedene for å slippe det ut i atmosfæren.
-FNs klimapanel, 2014, «IPCC Fifth Assessment Report
-(AR5)», FNs klimapanel, 2018, «Global warming of 1,5
-degrees» og FNs klimapanel, 2019, «Climate Change and
-land».
-
-145
-
-store reduksjoner i utslipp av klimagasser fra fossil energibruk. Et kjennetegn ved utslippsbaner
-som er konsistente med å avgrense global oppvarming både til 2 og 1,5 °C, er tilnærmet utslippsfri
-kraftproduksjon rundt midten av dette hundreåret. Det er derfor spesielt viktig med store
-utslippsreduksjoner fra kraftproduksjon få tiår
-frem i tid, både fordi dette er en stor global
-utslippskilde i dag og fordi utslippsreduksjoner i
-andre sektorer forutsetter økt tilgang på utslippsfri elektrisitet. Det er samtidig viktig å redusere
-behovet for energi gjennom energieffektivisering.
-Avskoging og forringelse av skog, jordbruk og
-annen arealbruk står for om lag enn fjerdedel av
-menneskeskapte utslipp. Økt opptak av karbon i
-skog, redusert avskoging og mindre kvalitetstap
-på skog utgjør en del av løsningen sammen med
-bærekraftig bruk av biomasse som erstatning for
-fossil energi og fossile produkter.
-I scenarioer FNs klimapanel har vurdert, og
-hvor oppvarmingen begrenses til 1,5 °C, preges
-utvikling av energisektoren av en sterk økning i
-produksjon av energi fra vind, sol og bærekraftig
-biomasse. Det er også en rask oppskalering av
-karbonfangst og lagring av CO2. Flesteparten av
-scenarioene som er i tråd med 1,5 graders oppvarming, forutsetter at CO2 kan fjernes fra atmosfæren, men i svært ulikt omfang. FNs klimapanel
-legger vekt på at det innebærer en stor risiko å
-basere seg på bruk av løsninger for å fjerne CO2
-fra atmosfæren, blant annet fordi det er usikkert
-om teknologien kan tas i bruk i en så stor skala
-som noen av scenarioene baserer seg på.
-En rapport fra Det internasjonale Høynivåpanelet for en bærekraftig havøkonomi (Havpanelet)5 peker på mulige tiltak innenfor fem områder:
-fornybar energi, transport, kystnære og marine
-økosystemer, mat fra havet og lagring av CO2
-under havbunnen. Tiltakene anslås å kunne bidra
-med om lag 17 pst. av nødvendige utslippsreduksjoner for å nå Parisavtalens temperaturmål. Regner vi med anslått potensial for fangst og lagring
-av CO2, kommer det samlede potensialet opp i 21
-pst.
-Parisavtalen oppfordrer industriland til å gå
-foran ved å påta seg absolutte utslippsmål som
-dekker hele økonomien. Nesten alle land som er
-part i avtalen, har levert inn nasjonale bidrag. Parisavtalen forplikter det enkelte land til å melde inn
-nye eller oppdaterte nasjonalt fastsatte bidrag
-hvert femte år. Bidragene som til nå er meldt inn,
-5
-
-Hoegh-Guldberg, O. et al. (2019). The Ocean as a Solution
-to Climate Change: Five Opportunities for Action. World
-Resource Institute. Report.
-
-[Side 148]
-
-146
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 6.2 Langsiktige målsettinger
-Japan, Sør-Korea, Canada, Argentina og SørI Norge har vi lovfestet målet om å bli et lavutAfrika er andre store utslippsland som har klislippssamfunn i 2050, se omtale i punkt 6.3.1.
-manøytralitetsmål for 2050. Kina og Brasil
-Ifølge Parisavtalen bør partene melde inn langannonserte høsten 2020 at de vil være klimanøysiktige utslippstrategier, og mange av landene
-trale innen 2060. Biden-administrasjonen har
-som har vedtatt langsiktige mål, har også levert
-signalisert at de ønsker at USA skal bli klimainn slike strategier.
-nøytrale innen 2050. Til sammen betyr dette,
-Mange land har de senere årene satt seg
-ifølge beregninger fra FN, at 65 pst. av verdens
-langsiktige klimamål. Flere store utslippsland
-CO2 utslipp og 70 pst. av verdensøkonomien vil
-har satt seg eller planlegger mål om klimanøytralitet eller såkalte netto null-mål i 2050. Et mål
-være underlagt et mål om netto null utslipp eller
-om klimanøytralitet eller «netto null» betyr at
-karbonnøytralitet fremover.
-utslipp og opptak av klimagasser er null. Et flerEn del land, deriblant Storbritannia, Franktall av G20- landene har i dag et klimanøytralirike, Danmark og New Zealand, har også lovfestetsmål. EU har vedtatt et mål om å være klimatet sine 2050-mål. Flere land er i prosess med å
-nøytrale innen 2050, og arbeider nå med å lovgjøre det samme. Ifølge Parisavtalen oppfordres
-feste dette målet i en europeisk klimalov. Flere
-partene til å melde inn langsiktige utslippsstrateav EUs medlemsland har i tillegg langsiktige
-gier, og mange av landene som har vedtatt langnasjonale klimamål.
-siktige mål, har også levert inn slike strategier.
-
-har ulik form og ambisjon. Mange land har mål
-om bestemte utslippsreduksjoner innen 2030,
-mens andre har mål om å redusere utslippsintensitet eller andelen fossile kilder i energiforsyningen. Om lag en tredel av de innmeldte bidragene
-har betingelser, for eksempel at landene får tilgang til teknisk og finansiell støtte.
-De samlede nasjonalt innmeldte bidragene til
-Parisavtalen er langt fra tilstrekkelige til å bringe
-globale utslipp på en bane i tråd med Parisavtalens temperaturmål. Ifølge FNs miljøprogram vil
-de innmeldte nasjonale bidragene kunne gi en
-utslippsreduksjon på om lag 6 mrd. tonn innen
-2030 sammenlignet med en situasjon uten ny politikk.6 Det svarer bare til vel 30 pst. av de reduksjonene som er nødvendige for å begrense temperaturøkningen til 2 °C, og under 20 pst. av det som
-må til for å begrense temperaturøkningen til
-1,5 °C.
-Parisavtalen forplikter landene til å bekrefte,
-melde inn nye eller forsterkede nasjonalt fastsatte
-bidrag hvert femte år, første gang i 2020. Disse
-skal utgjøre en progresjon fra tidligere mål og
-utgjøre landets høyeste ambisjon. Flere land har
-varslet at de vil revidere eller forsterke sine mål
-under Parisavtalen. Norge meldte som det første
-vestlige landet inn et forsterket utslippsmål for
-6
-
-UNEP (2019). Emissions Gap Report 2019. Nairobi: United
-Nations Environment Programme.
-
-2030. Flere land har meldt inn et forsterket
-bidrag. Mange land har utformet langsiktige målsettinger, se boks 6.2.
-
-6.2.1 Det må koste å slippe ut klimagasser
-Klimautfordringen kan bare løses gjennom internasjonalt samarbeid. Den mest effektive tilnærmingen er å sette en pris på utslipp av klimagasser
-slik at forurenser må betale for negative virkninger. Det gir insentiver til at produksjon og forbruk
-vris i mer klimavennlig retning gjennom omstilling, rensing av utslipp eller andre tiltak blant husholdninger og bedrifter. En lik pris på alle utslipp
-vil føre til at de utslippskuttene som er rimeligst
-og enklest å gjennomføre, tas først, og at omstillingen skjer til lavest mulig kostnad. Prising av
-utslipp kan oppnås igjennom en direkte CO2-avgift
-eller igjennom et kvotesystem se boks 6.4. Frem
-mot 2030 vil regjeringen gradvis øke det generelle
-nivået på avgiftene på ikke-kvotepliktige utslipp til
-om lag 2 000 2020-kroner per tonn CO2. Dette
-innebærer en samlet økning på om lag 1 400 kroner fra nivået i 2021, og vil være et av de viktigste
-tiltakene for å nå våre internasjonale forpliktelser
-og regjeringens ambisjoner på klimaområdet. En
-del utslipp kan av ulike årsaker være vanskelig å
-prise. For slike utslipp kan det være behov for
-annen regulering eller andre virkemidler som
-utslipps- eller teknologistandarder, informasjon og
-
-[Side 149]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-økonomisk støtte for å få utslippene ned. Helhetlig
-arealplanlegging og planlegging av infrastruktur
-må også ta hensyn til utslippsmål.
-Når det innføres prising av utslipp, vil det også
-være mer lønnsomt å utvikle og ta i bruk ny og
-mer klimavennlig teknologi. Siden ny teknologi
-og nye løsninger også vil kunne tas i bruk av
-andre enn utvikleren, vil det i et uregulert marked
-normalt settes inn for lite ressurser på forskning
-og utvikling. Både prising av utslipp og støtte til
-forskning, utvikling og innovasjon kan motvirke
-dette. Andre virkemidler i regjeringens klimaplan,
-som direkte reguleringer, klima- og miljøkrav ved
-offentlige anskaffelser og informasjon, vil også
-kunne bidra til at ny teknologi blir utviklet og til at
-kostnadene ved klimavennlige teknologier bringes ned. For sol- og vindkraft har støtte til utbygging i mange land bidratt til at kostnadene er
-redusert raskere. I Norge kan krav om utslippsfrie/elektriske ferger ved nye offentlig anbud ha
-bidratt til teknologiutvikling. Støtte til kjøp og
-bruk av elbiler, blant annet i Norge, kan ha bidratt
-til å bringe produksjonskostnaden for batterier
-ned. En pris på utslipp eller tilsvarende regulering
-vil likevel være det mest effektive virkemidlet for
-at mer klimavennlig teknologi skal bli tatt i bruk.
-Det er stor usikkerhet om hvor høy den globale prisen på utslipp av klimagasser må være for
-at verden skal oppnå Parisavtalens temperaturmål. Det er likevel stor grad av enighet om at
-prisen vil måtte stige mye fra dagens nivå, se
-omtale i boks 6.3.
-
-6.2.2
-
-Skade av klimaendringer og kostnader
-ved klimatiltak og -tilpasning
-Utgangspunktet for FNs klimapanel og arbeidet
-for å begrense global oppvarming er at kostnadene ved at verden lar være å redusere utslipp av
-klimagasser, langt overgår kostnaden ved å redusere utslipp. Det er gjort flere forsøk på å tallfeste
-de økonomiske virkningene av klimaendringer,
-men FNs klimapanel understreker at disse beregningene er usikre. Klimapanelet refererer til studier som anslår reduksjonen i globalt BNP som
-følge av 2½ graders oppvarming, relativt til en
-situasjon uten klimaendringer, til å ligge mellom
-0,2 og 2,0 pst. Klimapanelet understreker at usikkerheten i anslagene er stor, særlig for scenarioer
-med høy global temperaturøkning. Viktige faktorer, blant annet skadene menneskeskapte klimaendringer kan påføre økosystemer og tap av økosystemtjenester, er i mange tilfeller utelatt fra
-
-147
-
-anslåtte kostnader. Det indikerer at beregningene
-undervurderer konsekvensene av global oppvarming.
-OECD har studert noen sentrale kostnadskomponenter av klimaendringer på økonomien.7 I
-et tenkt tilfelle uten utslippsreduserende tiltak
-eller investeringer i tilpasning til klimaendringene, er den økonomiske skaden i år 2100
-anslått å kunne komme opp i 11 pst. av globalt
-BNP. Det er sammenlignet med en tenkt referanse uten klimaendringer. OECD har da ikke tallfestet for eksempel kostnadene ved å overskride
-vippepunkter i klimasystemet, eller effekter som
-ikke er mulig å tallfeste. Hvor omfattende klimaendringene blir, avhenger av hvor mye vi klarer å
-redusere utslippene. Med optimale investeringer
-både i tilpasning og i utslippsreduksjoner anslås
-det at summen av skader og kostnader til utslippsreduksjoner kunne bringes ned fra 11 pst, til
-rundt 4 pst. av BNP, dvs. en reduksjon i netto kostnader på om lag 7 pst. av globalt BNP. Denne kostnadsreduksjonen tilsvarer 3–5 års vekst i inntekt
-for alle innbyggere i verden.
-Skal verden nå klimamålene i Parisavtalen, er
-det behov for at både offentlige og private investeringer vris i en mer bærekraftig retning, særlig
-innenfor produksjon og bruk av energi, infrastruktur og andre investeringer med lang levetid.
-Dette er reflektert i Parisavtalens formål, hvor det
-blant annet heter at avtalen skal bidra til å gjøre
-finansstrømmene forenlige med en bane mot lavutslippsutvikling og klimarobust utvikling. OECD
-peker på at dersom verden fortsetter å investere i
-utslippsintensive løsninger, vil det gjøre omstillingen til lavutslippssamfunnet både dyrere og vanskeligere siden kraftsystemer, veier og vannsystemer, samt bygninger har lang levetid.8 Samtidig må vi forberede oss på og tilpasse oss klimaendringene i måten vi innretter og bygger samfunnet. God samfunnsplanlegging og arealforvaltning
-samt tydelige signaler om retning for tiltak globalt
-og nasjonalt er derfor viktig for samfunnsutviklingen generelt og for utviklingen av lavutslippssamfunnet spesielt. Kapittel 12 om offentlige investeringer omtaler blant annet at klimaendringer og
-behov for klimatilpasning kan innvirke på behovet
-for samferdselsinvesteringer.
-
-7
-8
-
-OECD (2015). The Economic Consequences of Climate
-Change. Paris: OECD Publishing
-OECD (2017). Investing in Climate, Investing in Growth.
-Paris: OECD Publishing.
-
-[Side 150]
-
-148
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 6.3 Globale CO2-priser og Parisavtalen
-Medianen av disse scenarioene er en utslippDet er gjennomført mange studier av hvilke prispris på nærmere 1 300 kroner i 2030 og 4 250
-ser som må til for å nå ulike utslippsmål. Slike
-kroner per tonn CO2 i 2050 i scenarier der globeregninger kan være en nyttig illustrasjon på
-hvor store globale utslippsreduksjoner som
-bal temperaturøkning holdes under 2 °C, og på
-trengs for å nå et gitt mål for begrensning av gloom lag 2 450 i 2030 og 9 000 kroner i 2050 per
-bal oppvarming. Resultatene i slike scenarioer
-tonn CO2 i de scenarioene som begrenser opper følsomme for valg av forutsetninger i modelvarmingen til 1,5 °C. Spennet i scenarioene er
-lene, både om teoretiske sammenhenger, teknomeget stort. Scenarioer som har høye priser har
-logimuligheter, kostnader, befolkningsvekst og
-ofte forutsetninger om begrensede muligheter
-økonomisk vekst.
-for teknologiutvikling, og med et stort tilhøEn slik studie er gjort av Det internasjonale
-rende behov for fangst og lagring av CO2 eller
-energibyrået (IEA1). I byråets rapport «World
-opptak av karbon i skog. Rundt halvparten av
-scenarioene har imidlertid priser i størrelsesorEnergy Outlook 2020» presenteres et bæreden med medianen (+/- 50 pst.).
-kraftscenario (Sustainable Development ScenaThe Network for Greening the Financial Sysrio). Dette scenarioet har, i tillegg til målet om å
-tem (NGFS) presenterte våren 2020 flere klibegrense global oppvarming, som utgangspunkt
-mascenarioer for stresstestingsformål. NGFS er
-at FNs energirelaterte bærekraftsmål skal nås;
-et nettverk av 66 sentralbanker og finanstilsynstilgang på ren og rimelig energi for alle og
-myndigheter, herunder Norges Bank og Finansreduksjon i negative helsevirkninger av luftforutilsynet. Scenarioene er basert på mange av de
-rensning. Scenarioet er tilpasset slik at det ifølge
-samme modellene som har blitt brukt og vurIEA er 66 pst. sannsynlighet for å begrense temdert i forbindelse med Klimapanelets rapporter.
-peraturøkningen til 1,8 °C og 50 pst. sannsynligNGFS gir sammen med scenarioene fri tilgang
-het for at temperaturøkningen begrenses til
-på en database3 der brukere kan trekke ut data
-1,65 °C. I scenarioet legger byrået til grunn en
-CO2-pris på om lag 940 kroner per tonn i 2030
-som ligger til grunn for scenarioene på en rekke
-parametere, herunder olje- og gasspris, befolkog om lag 1 300 kroner i 2040 i avanserte økononingsvekst, karbonpriser, utslipp av klimagasser
-mier. Prisen i utvalgte fremvoksende økonomier
-og utviklingen i forskjellige geografiske regioer på om lag 700 og 1 150 kroner i henholdsvis
-ner. NGFS har laget totalt åtte scenarier med
-2030 og 2040. Scenarioet og dets hovedtrekk er
-ulike forutsetninger. NGFS trekker frem flere
-omtalt i kapittel 6.2.
-utviklingsbaner der temperaturøkningen begrenDet internasjonale valutafondet (IMF) preses til under 2 °C. Noen av banene representesenterte et lignende scenario i sin oktoberutrer en langsiktig omstilling, mens andre beskrigave av «Fiscal Monitor» i 2019. Der anslås det
-ver en omstilling som først skyter fart etter 2030
-at det trengs en global karbonpris på om lag 700
-og der tiltak må gjennomføres raskere. Det prekroner i 2030 for å begrense den globale oppvarsenteres også ulike scenarioer som begrenser
-mingen til 2 °C eller mindre.
-temperaturøkningen til 1,5 °C. Disse baserer
-I FNs klimapanels spesialrapport fra 2018
-seg på henholdsvis store eller mer begrensede
-om 1,5 graders oppvarming vurderte FNs
-mengder opptak av CO2 som fangst og lagring
-klimapanel en rekke scenarioer konsistent med
-å begrense oppvarmingen til 1,5 °C. Scenarioav CO2 eller opptak i skog. I tabellen under er
-ene er resultater fra datamodeller som tilhører
-karbonprisbaner relatert til tre av disse
-ulike forskningssentre. Rapporten vurderer
-utviklingsbanene presentert.
-over 50 scenarioer2 der oppvarmingen begren1
-IEA er et energisamarbeid hvor Norge deltar sammen
-ses til 1,5 °C med minst 50 pst. sannsynlighet,
-med 28 andre OECD-land. Organisasjonens målsetning
-samtidig som det i ingen eller liten grad blir
-er å bidra til forsyningssikkerhet for deltakerlandene og
-fremme en mer bærekraftig energibruk.
-overskridelse av målet innen 2100. Samtidig ble
-2
-50–66 pst. sannsynlighet for å holde temperaturøkningen
-over 70 scenarioer som holder temperaturøknintil under 1,5 °C gjennom det 21. århundre (9 scenarioer)
-gen under 2 °C med minst 66 pst. sannsynlighet
-og 50–66 pst. sjanse for midlertidig overskride dette måvurdert. Scenarioene har et tidsperspektiv ut
-let med 0,1 °C eller mindre (44 scenarioer).
-3
-NGFS Scenario Explorer, IIASA
-århundret.
-
-[Side 151]
-
-2020–2021
-
-149
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 6.3 forts.
-Tabell 6.1 Prisbaner for klimagasser, kroner per tonn CO2-ekvivalent. Temperaturstigning 2 °C
-IEA WEO (Sustainable Development Scenario)
-50 pst. sannsynlighet for å begrense global oppvarming til
-1,65 grader.
-
-2025
-
-2030
-
-2040
-
-750
-
-950
-
-1 300
-
-IMF
-Begrenser den globale oppvarmingen til 2 °C.
-
-2050
-
-710
-
-FNs klimapanel (Median – under 2 °C)
-Mer enn 66 pst. sannsynlighet til å begrense oppvarming til
-under 2 °C. Basert på over 70 scenarioer.
-
-570
-
-1 230
-
-2 440
-
-4 080
-
-NGFS – 2 °C4
-
-530
-
-740
-
-1 260
-
-2 060
-
-NGFS – Forsinket utvikling – 2 °C5
-
-140
-
-150
-
-3 730
-
-7 310
-
-2025
-
-2030
-
-2040
-
-2050
-
-FNs klimapanel (Median – 1,5 °C)6
-50 pst. sannsynlighet for å begrense oppvarmingen til 1,5 °C
-med ingen eller liten overskridelse av målet innen 2100. Basert
-på 50 scenarier.
-
-1 580
-
-2 340
-
-5 700
-
-8 680
-
-NGFS – 1,5 °C
-
-1 410
-
-2 810
-
-5 260
-
-10 070
-
-Tabell 6.2 Globale prisbaner for klimagasser. Temperaturstigning 1,5 °C
-
-Kilder: IEA, IMF, FNs klimapanel, NGFS, IIASA, og Klima- og miljødepartementet og Finansdepartementet.
-
-Verden har foreløpig ikke kommet langt i å prise
-utslipp, men det har vært en sterk vekst i andelen av utslippene globalt som er priset de siste
-femten årene. I 2004 var det bare åtte land som
-hadde prising av utslipp, og andelen utslipp med
-karbonpris dekket bare en meget liten andel av
-de globale utslippene. I dag har om lag 40 land
-prising av klimagassutslipp. Om lag halvparten
-av utslippene i disse landene er priset, og de prisede utslippene utgjør om lag 13 pst. av verdens
-utslipp. Ytterligere om lag 20 land tatt initiativ til
-å prise utslipp.7 Medregnet planlagte tiltak
-anslås andelen av utslipp som er priset å komme
-opp i 22 pst. Ifølge IMF var gjennomsnittsprisen
-på alle utslipp i verden bare om lag 2 dollar per
-tonn CO2 i 2019.
-IMF anslår at en karbonpris på om lag 700
-kroner per tonn CO2 i 2030 vil være forenlig
-med å begrense global oppvarming til 2 °C. Det
-fordrer at en samtidig stimulerer utvikling av og
-
-investering i ny og utslippsvennlig teknologi.
-Justert for at temperaturmålet i IMFs scenario
-er noe høyere enn i IEAs bærekraftscenario, kan
-en si at de to organisasjonene har om lag samme
-vurdering av hvilket nivå for global CO2-pris
-som trengs for å nå målene i Parisavtalen.
-IMFs analyse illustrerer betydningen av å
-prise utslipp. Analysen viser at hvis en tenker
-seg en referanse hvor verden har innført en felles global CO2-pris som når om lag 450 kroner
-per tonn CO2 i 2030, kan kostnaden ved å oppnå
-like store utslippsreduksjoner ved hjelp av andre
-virkemidler øke med anslagsvis 40 pst.
-4
-5
-6
-7
-
-Gjennomsnitt av scenarioer omtalt av NGFS som «Immediate 2C with CDR (orderly, Rep)».
-Scenarioet omtalt av NGFS som «Delayed 2C with limited
-CDR (disorderly, Rep)».
-Gjennomsnitt av scenarioer omtalt av NGFS som «Immediate 1,5C with limited CDR (disorderly, alt)».
-World Bank (2019). State and Trends of Carbon Pricing
-2019. Washington, DC: World Bank.
-
-[Side 152]
-
-150
-
-6.3
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Norsk klimapolitikk
-
-Norske utslipp av klimagasser var 50,3 mill. tonn
-CO2-ekvivalenter i 2019, det laveste nivået siden
-1993. Det er nesten 12 pst. lavere enn i toppåret
-2007, og 2,3 pst. under 1990-nivået på 51,5 mill.
-tonn. Samtidig har befolkningen økt med over
-1 mill. personer, og BNP er doblet siden begynnelsen av 90-tallet. Dermed er utslippene per person
-redusert med knapt 23 pst. siden 1990, mens
-utslipp per krone verdiskaping (utslippsintensitet)
-er mer enn halvert. Blant annet skyldes det at
-norsk produksjon og forbruk er dreid i retning av
-varer og tjenester med lavere klimaavtrykk. I tallene over for norske utslipp er nettoopptak fra
-skog og annen arealbruk ikke medregnet. Det
-årlige nettoopptaket av CO2 i norske skoger og
-landarealer er anslått til 23,7 mill. tonn i 2018. I
-årene fremover er nettopptaket i sektoren forventet å ligge på rundt 20–25 mill. tonn CO2-ekvivalenter. Til sammenligning tilsvarer dette det årlige
-utslippet til om lag 10–12 mill. gjennomsnittlige
-konvensjonelle personbiler.
-
-6.3.1 Norges klimamål for 2030 og 2050
-Norge har ambisiøse klimamål. Under Parisavtalen har Norge meldt inn til FN et forsterket klimamål om å redusere utslippene av klimagasser med
-minst 50 pst. og opp mot 55 pst. i 2030 sammenlignet med utslippsnivået i 1990. Gjennom klimaavtalen med EU har Norge forpliktet seg til å samarbeide med EU om å redusere utslippene med
-minst 40 pst. innen 2030 sammenlignet med
-utslippsnivået i 1990. Regjeringen ønsker også å
-oppfylle det forsterkede målet sammen med EU.
-Norge har også et mål om å være klimanøytralt fra
-og med 2030.
-EU vedtok i desember 2020 å forsterke sitt klimamål fra minst 40 pst. reduksjon i klimagassutslippene til minst 55 pst. reduksjon i nettoutslippene av klimagasser i 2030 sammenlignet med
-1990. Det nye målet er ikke helt sammenlignbart
-med det tidligere 40 pst.-målet og Norges forsterkede mål siden hele nettoopptaket i skog og areal
-tas med. Kommisjonen anslår at EU ligger an til å
-måtte redusere utslippene utenom skog og arealbruk med mellom 52 og 53 prosent innen 2030
-med målet EU nå har vedtatt.
-For 2050 er målet at Norge skal bli et lavutslippssamfunn. Målet er lovfestet i klimaloven.
-Med lavutslippssamfunn menes et samfunn hvor
-klimagassutslippene, ut fra beste vitenskapelige
-grunnlag, utslippsutviklingen globalt og nasjonale
-omstendigheter, er redusert for å motvirke skade-
-
-2020–2021
-
-lige virkninger av global oppvarming som beskrevet i Parisavtalen. I loven står det at målet skal
-være at klimagassutslippene reduseres med i størrelsesorden 80–95 pst. sammenlignet med nivået i
-1990. Ved vurdering av måloppnåelse skal det tas
-hensyn til effekten av norsk deltakelse i kvotesystemet. Regjeringen har i lavutslippsstrategien
-sagt at den vil endre utslippsintervallet i det lovfestede klimamålet for 2050, slik at målet blir å
-redusere klimagassutslippene med 90–95 pst., se
-Prop. 1 S (2019–2020) for Klima- og miljødepartementet. Strategien er et svar på Parisavtalens oppfordring om at alle land bør utvikle langsiktige lavutslippsstrategier. Strategien beskriver hva som
-må til for at verden skal bli et lavutslippssamfunn,
-og de globale, regionale og nasjonale rammene
-for lavutslippsutvikling i Norge.
-Norge som lavutslippssamfunn er avhengig av
-at verden rundt oss beveger seg i samme retning,
-slik at vår evne til full og effektiv bruk av arbeidskraft og andre ressurser opprettholdes, og at vi
-samtidig kan nå våre klima- og miljøpolitiske mål.
-Dersom politikken globalt ikke strammes til slik
-at utslippsutviklingen fremover nærmer seg en
-bane som er i samsvar med Parisavtalens mål, vil
-utviklingen av klimavennlig teknologi gå tregt.
-Dermed vil også kostnadene ved å redusere
-utslipp i Norge bli høye, og det blir mer krevende
-å nå Norges klimamål. Samtidig vil behovet for og
-kostnadene ved å tilpasse Norge til et klima som
-endrer seg, øke. Med en utvikling i globale utslipp
-i tråd med temperaturmålet i Parisavtalen vil også
-Norge være et samfunn med lave utslipp i alle sektorer i 2050.
-
-6.3.2
-
-Samarbeid med EU om oppfyllelse
-av utslippsmålet for 2030
-Norge inngikk i oktober 2019 en avtale med EU og
-Island om å samarbeide om å oppfylle utslippsmålet for 2030 om å redusere utslippene med minst
-40 pst. sammenlignet med 1990. Avtalen innebærer
-at Norge deltar i de deler av EUs gjeldende klimaregelverk for perioden 2021–2030 som er relevant
-for oppfyllelse av utslippsmålet for 2030. Klimaregelverket består av tre pilarer: kvotesystemet, forordningen om innsatsfordeling (for ikke-kvotepliktige utslipp) og regelverket for bokføring av skogog annen arealbruk, se figur 6.2.
-Gjennom EØS-avtalen har Norge deltatt i EUs
-kvotesystem (EU ETS) siden 2008. Deltakelse i
-kvotesystemet er sentralt i oppfyllelsen av Norges
-klimamål. Årlige reduksjoner i antall kvoter som
-utstedes, gjør at kvotesystemet vil bidra til vesentlig reduksjon av utslippene for de deltakende lan-
-
-[Side 153]
-
-2020–2021
-
-151
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Norges deltakelse i EUs klimarammeverk 2021–2030
-Utslippsmål: - 40 pst. i 2030 i forhold til 1990
-
-Kvotesystemet
-Kvotepliktige
-Utslipp:
-- 43 pst. i forhold
-til 2005 i
-kvotesystemet
-samlet
-
-Forordningen om
-innsatsfordeling
-Ikke-kvotepliktige
-utslipp:
-- 40 pst. i forhold
-til 2005
-
-Regelverk for
-bokføring av
-skog- og arealbruk
-(LULUCF)
-Utslipp og opptak:
-Netto 0
-
-Figur 6.2 Pilarene i EUs klimarammeverk1
-1
-
-Begrenset fleksibilitet mellom pilarene og tilnærmet full fleksibilitet innad i hver pilar.
-Kilder: Europakommisjonen og Finansdepartementet.
-
-dene sett under ett. Norske bedrifter bidrar dermed på lik linje med bedrifter i EU til å redusere
-samlet utslipp innenfor kvotesystemet, se boks 6.4.
-Med den nye avtalen utvides samarbeidet i
-perioden frem til 2030. Avtalen med EU er basert
-på et samarbeid om å redusere utslippene med 40
-pst i 2030 sammenlignet med utslippene i 1990.
-EUs forsterkede klimamål under Parisavtalen vil
-føre til endringer i EUs klimaregelverk. Det kan
-gjelde både EU ETS og regelverket som inngår i
-klima-avtalen med Norge og Island. Det vil
-påvirke rammen for norsk klimapolitikk. Kommisjonen tar sikte på legge frem forslag til endringer
-i EUs klimarammeverk i juni 2021.
-Forordningen om innsatsfordeling innebærer
-at hvert land tildeles et mål om å redusere ikkekvotepliktige utslipp med mellom 0 og 40 pst. i
-2030 sammenlignet med nivået i 2005. Måltallet
-settes på bakgrunn av BNP per innbygger, men
-tar også hensyn til at kostnadene ved å redusere
-utslipp er ulike mellom land. Kommisjonen har
-fastsatt et mål for Norge om å redusere ikke-kvotepliktige utslipp med 40 pst. sammenlignet med
-2005. Landenes utslippsmål vil i 2020 omgjøres til
-et bindende utslippsbudsjett for hvert av årene i
-perioden 2021–2030. Regjeringen har som mål å
-redusere de ikke-kvotepliktige utslippene i Norge
-med 45 pst. til 2030. Det er 5 prosentenheter mer
-enn våre forpliktelser i avtalen med EU. I Meld.
-St. 13 (2020–2021) har regjeringen lagt frem en
-plan som viser hvordan dette er planlagt gjennomført, blant annet ved at CO2-avgiften skal økes
-gradvis til 2 000 2020-kroner i 2030.
-
-EUs regelverk åpner for flere former for fleksibilitet, blant annet for å gjøre det mulig å gjennomføre utslippsreduksjonene effektivt på europeisk
-nivå. Blant annet kan land som overoppfyller sin
-forpliktelse, selge overskuddet av utslippsreduksjoner til andre land. I tillegg kan enkelte land,
-med utslippsmål vesentlig over gjennomsnittet og
-der kostnadene ved å redusere utslipp er særlig
-høye, bruke et begrenset antall kvoter fra EUs
-kvotesystem til å oppfylle forpliktelsen i ikke-kvotepliktig sektor. Norge vil kunne benytte i underkant av 6 mill. kvoter fra EU ETS over tiårsperioden. Å si ja til å konvertere kvoter fra EU ETS innebærer ikke nødvendigvis at disse kvotene faktisk
-vil bli benyttet under innsatsfordelingsordningen.
-Regelverket for bokføring av utslipp og opptak
-i skog og andre arealer inneholder en forpliktelse
-om at samlede utslipp fra sektoren ikke skal overstige opptaket i sektoren («netto null-forpliktelsen»). Regelverket gjelder for perioden 2021–
-2030, og utslipp og opptak beregnes i tråd med
-EUs bokføringsregelverk for skog- og annen arealbruk. Med utgangspunkt i en referansebane for
-forvaltet skog, utarbeidet av hvert land, blir avvik
-fra banen bokført som henholdsvis utslipp eller
-opptak. Dersom et land ikke oppnår forpliktelsen
-om at utslipp ikke skal overstige opptak gjennom
-nasjonale tiltak i skog- og annen arealbruk9, må
-det bokførte utslippet dekkes inn ved kjøp av
-skog- og arealkreditter fra andre europeiske land,
-ved ytterligere reduksjon i andre ikke-kvoteplik9
-
-Annen arealbruk utgjøres av bruk av dyrket mark, beitemark, myr, annen utmark og bebygde arealer.
-
-[Side 154]
-
-152
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 6.4 Det europeiske kvotehandelssystemet
-med har vi ikke de samme rimelige tiltakene for
-Norge ble del av det europeiske kvotehandelssyså redusere utslipp fra kraftproduksjon som
-temet (EU ETS) i 2008. Om lag halvparten av normange andre europeiske land. Dette er hovedske utslipp, det vil si det meste av utslippene fra
-grunnen til at norske kvotepliktige utslipp hittil
-petroleumssektoren, industrien og luftfarten,
-ikke har gått ned slik som kvotepliktige utslipp i
-omfattes av EU ETS. Kvotesystemet innebærer at
-mange land i EU.
-det settes et tak på samlet utslipp i de sektorene
-Det har over tid, særlig etter finanskrisen,
-som omfattes. Kvotene er omsettelige og kan spabygget seg opp et stort overskudd av kvoter i
-res. Hvert år må bedriftene levere kvoter tilsvaEU-ETS. Den store mengden oppsparte kvoter i
-rende utslippene sine det foregående året. Årlig
-sirkulasjon ga utslag i en lav kvotepris. I 2018
-utstedes nye kvoter etter en forhåndsbestemt
-vedtok EU en slettemekanisme. Mekanismen er
-regel. Disse auksjoneres ut eller tildeles
-strengt regelstyrt og innebærer at en gitt andel
-vederlagsfritt til bedriftene. Antall nye kvoter som
-av kvoteoverskuddet slettes dersom overskudutstedes, reduseres gradvis hvert år, og i 2030 vil
-det overstiger et visst nivå. Vedtaket har bidratt
-mengden kvoter som utstedes regnet i tonn CO2til en vesentlig stigning i kvoteprisen.
-ekvivalenter være 43 pst. lavere enn utslippene i
-Slettemekanismen innebærer også at kvote2005. Om nedtrappingen av kvotemengden forttaket i en periode kan påvirkes noe av nasjonale
-setter i samme takt etter 2030, vil antall kvoter
-tiltak. Nasjonale tiltak overfor kvotepliktige
-som gjøres tilgjengelig for bedriftene være 86 pst.
-utslipp, for eksempel en nasjonal CO2-avgift på
-lavere i 2050 enn utslippet i 2005. På denne måten
-vil kvotesystemet sikre store utslippsreduksjokvotepliktige utslipp, kan føre til at kvoteoverner på felleseuropeisk nivå.
-skuddet øker og dermed til at noen flere kvoter
-Hensikten med kvotesystemet er at utslipp
-slettes så lenge kvoteoverskuddet er over terskal reduseres der det koster minst. Bedrifter
-skelnivået for sletting. Hvor stor nedgangen i
-som deltar i EU ETS, blir stilt overfor valget om
-samlet kvotemengde er sammenliknet med
-å redusere egne utslipp eller kjøpe kvoter, uavreduksjon i etterspørsel av kvoter fra bedriftene
-hengig av hvor bedriftene er lokalisert. Om
-som omfattes av det nasjonale tiltaket, er derfor
-utslippsreduksjonene faktisk skjer i bedrifter
-avhengig av størrelsen på kvoteoverskuddet.
-lokalisert i Norge eller i EU, har ingen betydHvor lenge det vil være et stort kvoteoverning for den globale oppvarmingen eller for Norskudd i EU ETS, er usikkert og avhenger av
-ges måloppnåelse. Fra 2012 til 2019 er de samutviklingen i de kvotepliktige bedriftenes samlede utslippene i EU ETS (utenom luftfart) redulede utslipp. Når overskuddet av kvoter kommer
-sert med om lag 22 pst. Reduksjonen har i
-under terskelnivået for sletting, vil ikke lenger
-hovedsak funnet sted i kraftproduksjon. Kraftekstratiltak overfor kvotepliktige utslipp ha
-produksjonen i den norske fastlandsøkonomien
-noen virkning på samlet utslipp fra de kvotepliker i all hovedsak basert på utslippsfrie energikiltige bedriftene. Da vil alle frigjorte kvoter som
-der. Utslipp fra kraftproduksjon offshore er gjenfølge av nasjonale tiltak, over tid brukes av
-nomgående vesentlig mer kostbare å redusere
-andre kvotepliktige virksomheter.
-enn fossilbasert kraftproduksjon på land. Der-
-
-tige utslipp nasjonalt eller ved kjøp av utslippsenheter fra andre europeiske land.
-EU fører en ambisiøs klimapolitikk som skiller
-seg ut i global sammenheng. Vårt samarbeid med
-EU om 2030-målet er viktig. Norske virksomheter
-som deltar i EU ETS, stilles overfor samme klimaregulering som sine europeiske konkurrenter. Dermed reduseres utslipp kostnadseffektivt, og faren
-for karbonlekkasje innad i EØS-området reduseres.
-I tillegg gir EUs klimarammeverk mulighet til
-å utvide samarbeidet mellom land til også å gjelde
-
-ikke-kvotepliktige utslipp. Siden alle land er forskjellige, gjør et samarbeid om utslippsreduksjoner det mulig å redusere utslippene mer enn om
-landene måtte gjøre det hver for seg.
-Norge skiller seg i dag på viktige områder fra
-hovedtyngden av EU-land. For eksempel er energiforsyning i Norge i all hovedsak utslippsfri,
-mens utslipp fra produksjon av elektrisitet og
-varme utgjør den største andelen av klimagassutslippene i EU, se figur 6.3 A. Samtidig har Norge
-mye høyere utslipp fra industriproduksjon og pro-
-
-[Side 155]
-
-2020–2021
-
-153
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Utslipp av klimagasser. Tonn per person
-A. Kvotepliktige utslipp
-
-B. Ikke- kvotepliktige utslipp
-
-5
-
-5
-
-5
-
-5
-
-4
-
-4
-
-4
-
-4
-
-3
-
-3
-
-3
-
-3
-
-2
-
-2
-
-2
-
-2
-
-1
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-Energiforsyning
-
-Industri og
-petroleum
-EU
-
-0
-Oppvarming
-
-Transport
-
-Jordbruk
-
-Andre
-kilder
-
-Norge
-
-Figur 6.3 Utslipp av klimagasser fordelt på sektorer i 2017. Tonn per person.
-Kilder: Det europeiske miljøbyrået og Finansdepartementet.
-
-duksjon av olje og gass enn EU. De norske industriutslippene må ses i sammenheng med vår
-omfattende produksjon av metaller for eksport,
-herunder aluminium. Utslippene fra kraftproduksjon, industri og petroleum er i hovedsak omfattet
-av det europeiske kvotesystemet, se boks 6.4.
-De største utslippsreduksjonene i EU så langt
-har funnet sted i energiproduksjon IEA venter
-betydelige utslippsreduksjoner fra kraftproduksjon også de nærmeste årene. Kvotesystemet vil,
-hvis det videreføres i sin nåværende form utover
-2030, bare gi rom for beskjedne utslipp i 2050. Det
-innebærer at også norske bedrifter vil måtte omstille seg.
-Norge har tilnærmet ikke utslipp fra energiproduksjon i fastlandsøkonomien, se figur 6.3. Vi
-har derfor ikke hatt en tilsvarende nedgang i kvotepliktige utslipp. De største utslippene i kvotepliktig sektor i Norge er i petroleumsproduksjon.
-Her er utslippene i tillegg til kvoteplikt ilagt en
-nasjonal CO2-avgift. CO2-avgiften på kvotepliktige
-utslipp fra olje- og gassutvinning skal økes i takt
-med avgiften på ikke-kvotepliktige utslipp, slik at
-den samlede karbonprisen i 2030 er på om lag
-2 000 kroner per tonn CO2 målt i 2020-kroner. Det
-innebærer en høy samlet utslippspris, noe som gir
-selskapene sterke insentiver til å redusere sine
-utslipp. For øvrig ventes det frem mot 2050 et kraftig fall i Norges petroleumsproduksjon på om lag
-65 pst. Næringen har nylig selv lagt frem omfattende planer for å elektrifisere kraftforsyningen til
-sokkelen. Gjennom støtten til Hyvind-prosjektet
-
-har myndighetene bidratt til muligheten for å realisere planene.
-Ikke-kvotepliktige utslipp omfatter utslipp fra
-transport og oppvarming av bygg, i tillegg til
-utslipp fra jordbruk, avfall og en rekke mindre kilder. Norge bruker i all hovedsak strøm til oppvarming av bygg. Dermed har vi langt lavere utslipp
-fra oppvarming av bygg enn de fleste EU-land, som
-i større grad benytter fossile brensler til oppvarming, se figur 6.3 B. Mot 2030 vil reduksjoner i
-utslipp fra oppvarming av bygninger fortsatt være
-viktig for de fleste EU-land, mens Norge har mindre å hente på dette området. Når det gjelder veitransport, har Norge lavere utslipp per person enn
-EU, og vi har hatt en kraftigere nedgang enn EUlandene. Dette må blant annet ses i sammenheng
-med de sterke økonomiske insentivene som er innført for å redusere utslippene fra veitrafikk. På den
-annen side har Norge relativt mye høyere utslipp
-fra andre transportformer, som innenriks sjøfart
-og fiske, enn gjennomsnittet for EU-landene. Samtidig er det store variasjoner også mellom landene
-i EU. Samlet utgjør ikke-kvotepliktige utslipp fra
-transport en høyere andel i Norge enn i EU. Det er
-gjennomgående relativt dyrt å redusere utslipp i
-transportsektoren sammenlignet med en del
-andre sektorer, som for eksempel oppvarming av
-bygg. Norges sammensetning av utslipp trekker
-dermed i retning av at kostnadene ved utslippsreduksjoner er klart høyere i Norge enn samlet for
-EU. Frem mot 2050 er det rimelig å anta at
-utslippsstrukturen i EU og Norge vil bli likere.
-
-[Side 156]
-
-154
-
-6.3.3 Virkemidlene i klimapolitikken
-Norge har tatt i bruk omfattende virkemidler for å
-redusere utslippene av klimagasser. Over 80 pst.
-av klimagassutslippene i Norge er dekket av sektorovergripende økonomiske virkemidler i form
-av kvoteplikt og CO2-avgift. Disse virkemidlene
-bidrar til at produksjon og forbruk vris i en mer
-klimavennlig retning. I tillegg til kvoter og avgifter
-brukes direkte regulering, standarder, avtaler,
-subsidier til utslippsreduserende tiltak, herunder
-støtte til forskning og teknologiutvikling og ulike
-informasjonsvirkemidler.
-Ikke-kvotepliktige utslipp utgjør rundt halvparten av norske utslipp og består i all hovedsak av
-utslipp fra transport, jordbruk og avfall, samt
-utslipp av fluorgassen HFK som blant annet brukes i kjøleanlegg. Nesten 70 pst. av de ikke-kvotepliktige utslippene er i dag ilagt avgift.10 For 2021
-er det generelle nivået på avgift på utslipp av klimagasser 593 kroner per tonn CO2-ekvivalenter.
-Jordbrukets utslipp av lystgass og metan er
-ikke omfattet av avgift, og det er få virkemidler
-som er særskilt utformet for å redusere disse
-utslippene. I juni 2019 inngikk regjeringen en
-intensjonsavtale med jordbrukets organisasjoner
-om å redusere utslippene av klimagasser fra jord10
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Avgiften omfatter tilnærmet all ikke-kvotepliktig bruk av
-fossile drivstoff samt bruk av fluorgassene HFK og PFK.
-
-bruket og å øke opptaket av karbon. Det er satt et
-mål om at disse utslippene samlet skal reduseres
-med 5 mill. tonn CO2-ekvivalenter over perioden
-2021–2030, hvorav 4 mill. tonn skjer i jordbrukssektoren i utslippsregnskapet.
-Innenfor skog- og annen arealbruk er virkemidlene rettet mot å redusere utslippene fra nedbygging av skog, myr og andre grønne arealer, og
-å øke opptaket i skog. Opptaket i skog kan økes
-ved å rette virkemidler mot eksisterende forvaltet
-skog og ved å legge til rette for skogplanting på
-nye arealer, med klare miljøkriterier. Økt bruk av
-råstoff fra skog, slik som trevirke og biobrensel,
-bidrar til utslippsreduksjoner i andre sektorer.
-Den andre halvdelen av norske utslipp, i
-hovedsak fra industri og petroleumsvirksomhet,
-er omfattet av det europeiske kvotesystemet for
-bedrifter og luftfart. Siden sommeren 2017 har
-kvoteprisen økt betydelig, og den har det siste
-året svingt mellom 200 og 300 kroner per tonn
-CO2-ekvivalenter.
-Petroleumsvirksomhet
-og
-innenriks luftfart er i tillegg til kvoteplikt også
-ilagt CO2-avgift. Nivået på klimaavgiftene har økt,
-se figur 6.4. I 2013 var for eksempel CO2-avgiften
-på diesel rundt 250 kroner per tonn CO2 (blå
-linje), mens den for 2020 er økt til om lag 590 kroner per tonn (rød linje).
-Klimapolitikken er strammet betydelig til
-under denne regjeringen. Flere avgiftsfritak og
-lave satser er opphevet slik at en større del av
-
-Karbonpris
-Kroner per
-tonn CO2
-
-Kroner per
-tonn CO2
-900
-
-900
-
-Innenriks,
-Kvotepliktig luftfart
-
-800
-
-Bensin, autodiesel,
-mineralolje, gass
-og HFK
-
-700
-600
-
-700
-Kvotepliktige utslipp,
-Olje- og gassutvinning
-
-Ikke-kvotepliktige utslipp,
-olje- og gassutvinning
-
-500
-
-Autodiesel,
-mineral-olje,
-gass og HFK
-
-Minstesats gass
-
-200
-100
-
-Kvotepliktig industri
-(inkl. prosessindustri)
-
-Utslipp
-uten pris
-
-0
-0
-
-Bensin
-
-400
-300
-
-Innenriks, ikkekvotepliktig
-luftfart
-
-200
-100
-
-Fiske og fangst
-10
-
-600
-500
-
-400
-300
-
-800
-
-20
-
-30
-
-0
-40
-
-Millioner tonn CO2-ekvivalenter
-
-Pris 2020
-
-Pris 2013 (2020-kroner)
-
-Figur 6.4 Pris på utslipp i 2013 og 2021 i Norge. 2020-kroner
-Kilder: Statistisk sentralbyrå, Miljødirektoratet og Finansdepartementet.
-
-50
+# Muligheter og levekår
+
+## Innledning
+
+Å utrydde alle former for fattigdom og å redusere ulikhet i og mellom land er to av FNs bærekraftsmål. Bærekraftsmålene er universelle og skal oppfylles også i Norge. Tillit, små forskjeller og likhet i muligheter er viktige verdier i det norske samfunnet. Like muligheter innebærer at innsats, interesser og talent skal bety mer for den enkeltes levekår og samfunnsinnflytelse enn sosial bakgrunn. Like muligheter er et sentralt rettferdighetsprinsipp med bred oppslutning som også bidrar til en rekke andre samfunnsgoder, herunder mellommenneskelig tillit og tiltro til styringsinstitusjoner. Gratis utdanning, satsing på barn og unges oppvekstsvilkår, progressiv personbeskatning, trygde- og overføringsordninger og et inkluderende arbeidsliv bidrar til sosial mobilitet og utjevning av forskjeller.
+
+Norge er blant landene med lavest ulikhet. Det gjelder både når vi ser på offisiell statistikk for fordeling av inntekt, og på bredere indikatorer for fordelingen av levekår og livskvalitet. I Norge, som i de fleste andre land, har imidlertid inntektsulikheten økt noe de siste 30 årene. Økt konsentrasjon av kapitalinntekter, en noe skjevere fordeling av lønnsinntekter og endringer i demografien er forhold som har bidratt til en skjevere fordeling av inntektene. Internasjonale *megatrender* som globalisering og digitalisering har også betydning for inntektsfordelingen. Blir den økonomiske ulikheten for stor, kan det skape utfordringer. Stor økonomisk ulikhet kan for eksempel forringe enkeltes muligheter, skape sosial uro og svekke tilliten til viktige samfunnsinstitusjoner. Statistisk sentralbyrås (SSB) befolkningsundersøkelse om livskvalitet i Norge viser at det er variasjoner i livskvalitet mellom enkeltgrupper. Livskvaliteten er gjennomgående høyere blant personer med høy utdanning og høy inntekt enn blant personer med lav utdanning og lav inntekt.
+
+I Mulighetsmeldingen, Meld. St. 13 (2018–2019) *Muligheter for alle – Fordeling og sosial bærekraft,* presenterte regjeringen sin strategi for å motvirke ulikhet og skape muligheter for alle. Der fremgår det at en velfungerende fordelingspolitikk ikke bare handler om omfordeling gjennom skatte- og overføringssystemet. Fordelings- og inkluderingspolitikken må også rette seg mot utdanning, kompetanse, arbeid og bedre integrering. Regjeringens strategi for å motvirke ulikhet følges opp blant annet i stortingsmeldinger og gjennom tiltak og bevilgninger over de årlige budsjettene, se nærmere omtale i punkt 5.5. Samtidig må en god fordelingspolitikk verne om de grunnleggende betingelsene for økonomisk vekst og stabilitet. Innsats, arbeid og vilje til å ta risiko ved oppstart av nye bedrifter og arbeidsplasser skal lønne seg. Det samme skal investeringer i og videreutvikling av humankapital, som er viktige drivkrefter for økonomisk omstilling, nye ideer og utvikling, og dermed også økonomisk vekst.
+
+## Fordeling av levekår i et internasjonalt perspektiv
+
+### Ekstrem fattigdom og inntektsfordeling i og mellom land
+
+På verdensbasis har økonomisk vekst og utvikling gjennom de siste 30 årene bidratt til en tydelig reduksjon i omfanget av ekstrem fattigdom, definert som at en har mindre enn 1,90 dollar, justert for kjøpekraft, å leve for om dagen. Figur 5.1 nedenfor viser befolkningsandelen og antallet som levde i ekstrem fattigdom i ulike verdensregioner i perioden 1990–2015. På 1990-tallet bodde det store flertallet av verdens fattige i land i Øst-Asia og i Stillehavsregionen. Sterk økonomisk vekst i disse regionene, blant annet som følge av økt handel, er en viktig årsak til reduksjonen i ekstrem fattigdom på verdensbasis. Den ekstreme fattigdommen er nå mer konsentrert i Afrika, særlig i området sør for Sahara. Svakere vekstforutsetninger og begrenset institusjonell kapasitet i denne regionen gir grunn til å tro at reduksjonen i ekstrem fattigdom ikke vil være like rask i tiden fremover.[^99] Verdensbanken anslår videre at koronapandemien, gjennom dens innvirkning på den økonomiske veksten, kan føre til at 71 millioner mennesker skyves ut i ekstrem fattigdom.[^100]
+
+Andeler og antall i verden som lever for mindre enn 1,90 internasjonale dollar om dagen.<sup>1,2</sup> 1990–2015
+
+<sup>1</sup> Den stiplete linjen viser andelen av verdens befolkning som lever på mindre enn 1,90 internasjonale dollar om dagen, og må leses av på høyre akse. De øvrige linjene viser antall millioner mennesker som lever for mindre enn 1,90 internasjonale dollar om dagen, og må leses av på venstre akse.
+
+<sup>2</sup> Tall for Europa og Sentral-Asia for 1990, og Sør-Asia for 1999 og 2015 er beregnet.
+
+Verdensbanken.
+
+Gjennom bærekraftsmålene er Norge forpliktet til å arbeide for å redusere fattigdom og ulikheter i og mellom land. Norge arbeider for utvikling og redusert ulikhet blant annet gjennom å støtte internasjonale organisasjoner, herunder Verdensbankens arbeid for å redusere fattigdom. I tillegg bidrar Norge til finansiering av Den afrikanske utviklingsbankens arbeid for inkluderende og grønn vekst i fattige land i Afrika.
+
+Sterk økonomisk vekst i enkelte verdensregioner har bidratt til å redusere inntektsforskjellene mellom land. Figur 5.2 viser befolkningen i ulike verdensregioner som andel av samlet verdensbefolkning i 1980 og i 2016, og hvordan verdens samlede bruttonasjonalinntekt (BNI) er fordelt i de samme årene. Som figuren viser, er det den sterke økonomiske veksten i Asia i perioden fra 1980 til 2016 som har gitt det største bidraget til økonomisk utjevning på tvers av regioner. Denne veksten har også bidratt til å bevege det geopolitiske tyngdepunktet østover. Dette har stor betydning for Norge og norsk næringsliv, og omtales nærmere i kapittel 2 om internasjonale utviklingstrekk.
+
+Befolkningsandeler og andel av samlet bruttonasjonalinntekt. 1980 og 2016
+
+World Inequality Report. 2018. World Inequality Database.
+
+Økonomisk vekst og utjevning mellom land gir også utslag i andre levekårsindikatorer. Indeksen for menneskelig utvikling (Human Development Index – HDI) måler landenes prestasjoner vurdert etter indikatorer for inntekt, levealder og skolegang, og brukes til å rangere landenes levestandard og sosiale utvikling på en skala fra 0 til 1. Siden 1990 har HDI for verden sett under ett økt med 0,72 pst. i gjennomsnitt hvert år. Langs indikatorene for forventet levealder og bruttonasjonalinntekt (BNI) per innbygger er også avstanden mellom de landene som skårer høyest og de landene som skårer lavest, tydelig redusert.
+
+Noen drivkrefter bak endringer i inntektsfordelingen
+
+Inntektsfordelingen innad i et land bestemmes av et samspill mellom faktorer sentrert rundt markedene for arbeid, kapital, varer og tjenester. Utviklingen i fordelingen av inntekt før skatt henger blant annet sammen med hvordan den samlede verdiskapingen fordeler seg på lønnsmottakere og eiere. Økt inntektsulikhet i flere land knyttes til dels opp mot en gradvis nedgang i lønnsandelen, dvs. den andelen av verdiskapingen som tilfaller arbeidstakerne.<sup>1</sup> De forholdene som hyppigst trekkes frem for å forklare en nedadgående lønnsandel i mange industriland er internasjonale *megatrender,* som teknologisk utvikling og globalisering. Teknologisk utvikling og globalisering har blant annet økt mulighetene for å erstatte arbeidskraft med kapital i produksjonen og å flytte arbeidsintensiv produksjon til land hvor tilgangen på arbeidskraft er stor.<sup>2,3</sup> Det internasjonale valutafondet (IMF) argumenterer for at teknologisk utvikling forklarer halvparten av den observerte nedgangen i lønnsandelen i de gamle industrilandene etter 1900. Globalisering forklarer en betydelig del av den andre halvparten.<sup>4</sup> Samtidig har disse megatrendene bidratt til å løfte millioner ut av ekstrem fattigdom.
+
+Reduserte lønnsandeler knyttes også opp mot økt markedskonsentrasjon og såkalte «vinneren-tar-alt»-markeder og kapitalintensive «superstjerne-firmaer». Slike firmaer vokser frem fordi teknologisk utvikling og globalisering muliggjør global distribusjon av varer og tjenester til en marginalkostnad tilnærmet null. Avkastningen for de få som lykkes i å utnytte de nye teknologiene og distribusjonsmulighetene, kan bli svært høye, mens inntektene til andre stagnerer eller faller.
+
+Endringer i arbeidsmarkedet kan også påvirke inntektsfordelingen, og spørsmålet om hvorvidt automatisering og globalisering påvirker sysselsettingen i avanserte økonomier, er viet mye oppmerksomhet. Økt handel kan føre til at land skifter produksjon fra virksomhet hvor de har en konkurransemessig ulempe til virksomhet der de har et konkurransemessig fortrinn. I en større metastudie som belyser forholdet mellom handel og sysselsetting, viser imidlertid Newfarmer og Sztajerowska at handel også kan spille en viktig rolle i å skape flere og bedre jobber, gitt forutsetninger om stabil makroøkonomisk politikk, fullverdige eiendomsrettigheter og offentlige investeringer.<sup>5</sup> Parallelt med dette peker flere studier på at teknologisk utvikling og globalisering har hatt en negativ innvirkning for enkeltgrupper og bidratt til å redusere jobbmulighetene for personer med midlere kvalifikasjoner, uten at dette i seg selv har bidratt til økt lønnsspredning, se nærmere omtale i kapittel 8. Global markedsintegrasjon har også bidratt til en sterk tilstrømning av arbeidsinnvandrere i mange land. Effekten av slik arbeidsinnvandring på lønnsnivåene i mottakerlandet er imidlertid omdiskutert.<sup>6,7,8</sup>
+
+Andre demografiske endringer innenfor hvert enkeltland kan også virke inn på inntektsfordelingen. Inntekten varierer for eksempel med alder. Unge som er under utdanning eller tidlig i karriereforløpet, har ofte lavere inntekter enn personer som har vært et par tiår i arbeidslivet. Alderspensjonister har igjen typisk lavere inntekter enn yrkesaktive. Aldersbaserte inntektsforskjeller innebærer at forskyvninger i befolkningens alderssammensetning kan gi utslag i inntektsfordelingen. Inntektene varierer også typisk mellom befolkningsgrupper. Mange innvandrere kan ha svakere forutsetninger for å komme inn og delta i arbeidslivet, særlig i land hvor slik deltakelse i stor grad forutsetter formell kompetanse. På denne måten kan innvandring gi økt ulikhet. Videre påvirkes fordelingen av disponibel inntekt også av utformingen av skatte- og overføringssystemet. I en del OECD-land har skatte- og overføringssystemet blitt mindre omfordelende siden midten av 1990-tallet. Denne utviklingen skyldes både innstramminger i overføringssystemene og en lempeligere skattlegging av kapitalinntekter. På skattesiden har det også vært en trend i retning av at de maksimale satsene for skattlegging av personlige inntekter settes ned.<sup>9</sup>
+
+<sup>1</sup> IMF (2017). *World Economic Outlook.* April 2017. Washington, DC: IMF.
+
+<sup>2</sup> Dao, M.C. et al. (2017). Why is labor receiving a smaller share of global income? Theory and empirical evidence. *IMF Working Paper.* Nr. WP/17/169.
+
+<sup>3</sup> OECD (2018). *OECD Employment Outlook 2018.* Paris: OECD Publishing.
+
+<sup>4</sup> Gini-koeffisienten er et vanlig mål på den generelle inntektsulikheten i et samfunn. Dersom alle har lik inntekt, er Gini-koeffisienten null. Dersom kun én person har hele inntekten i samfunnet, er Gini-koeffisienten 1.
+
+<sup>5</sup> Newfarmer, R. & M. Sztajerowska (2012). Trade and employment in a fast-changing world. D. Lipholdt (Red.). *Policy Priorities in International Trade and Jobs.*
+
+<sup>6</sup> Jaumoette. F., K. Kolskova & C.S. Sweta (2016). Impact of migration on income levels in advanced economies. *IMF Spillover Notes*. Nr. 16/08.
+
+<sup>7</sup> Guerin, B. (2013). Demography and inequality: How Europe’s changing population will impact on income inequality. *RAND Europe Publications*.
+
+<sup>8</sup> Cappelen-utvalget diskuterte denne problemstillingen for norske forhold, se NOU 2016: 15 Lønnsdannelsen i lys av nye økonomiske utviklingstrekk. Se nærmere omtale under punkt 5.3.1.
+
+<sup>9</sup> Causa, O., A. Vindicis & O. Akgun (2018). An empirical investigation on the drivers of income redistribution across OECD countries. *OECD Economics Department Working Papers*. Nr. 1488.
+
+\[Boks slutt\]
+
+Samtidig som inntektene i mange land har fått et betydelig løft og de økonomiske forskjellene mellom land er redusert, har inntektsulikheten innad i mange land økt. Figur 5.3 viser Gini-koeffisienten[^101] for disponibel inntekt i et utvalg medlemsland i Organisasjonen for økonomisk samarbeid og utvikling (OECD) i 1985 (eller første tilgjengelige år) og i 2018 (eller siste tilgjengelige år). I flere land økte inntektsulikheten mest i perioden fra midten av 1990-tallet til midten av 2000-tallet. Det er imidlertid store forskjeller mellom land, både når det gjelder hvor mye ulikheten har økt og fra hvilket utgangspunkt. De nordiske landene er blant landene med lavest ulikhet, men også her har ulikheten økt de siste 30 årene. I Finland og Sverige har ulikheten økt relativt mye, men fra svært lave nivåer. Land som USA, Tyrkia og Mexico har betydelig høyere ulikhet i disponibel inntekt enn det som er vanlig i Europa. Mange fremvoksende økonomier utenfor OECD har også en svært ujevn fordeling av inntektene, og ulikhetene har økt i en del av landene.
+
+Gini-koeffisienter for inntekt etter skatt.<sup>1</sup> 1985 eller første tilgjengelige år og 2018 eller siste tilgjengelig år. OECD-skala
+
+<sup>1</sup> Definisjonen av inntekt kan variere mellom land og mellom år. Tallene fra OECD støtter seg på datagrunnlaget for offisiell inntekts- og skattestatistikk. I denne statistikken er det inntektene som skattes på personlig hånd, det vil si de inntektene som blir oppgitt i personenes skattemeldinger (selvangivelser), som utgjør datagrunnlaget sammen med skattefrie overføringer og personskatter. Derfor kan endringer i skatteregler på tvers av land svekke sammenlignbarheten av inntektsulikhet mellom land og over tid for et gitt land.
+
+OECD.
+
+## Ulikhet og fordeling i Norge
+
+### Fordeling av inntekt og levekår
+
+Norge er blant landene i Europa med lavest ulikhet. Dette gjelder både når man ser på offisiell statistikk for fordelingen av inntekter, og når man ser på indikatorer for fordelingen av ikke-materielle levekår.[^102] Den enkeltes levekår påvirkes av sentrale samfunnsinstitusjoner, herunder utdanningssystemet, arbeidsmarkedet og skatte- og trygdesystemet. Høy grad av likhet i Norge og i de nordiske landene settes gjerne i sammenheng med en sterk satsing på barn og unges oppvekstsvilkår, gratis utdanning, små lønnsforskjeller, progressiv skatt og et velorganisert arbeidsliv. Dette er også forhold som bidrar til å forklare hvorfor inntektsforskjeller i mindre grad går i arv i Norge enn i de fleste andre land.
+
+Inntekt og tilgang på økonomiske ressurser gir muligheter for konsum og investeringer, og er viktige forutsetninger for høy livskvalitet. Sett under ett har inntektene til norske husholdninger fått et betydelig løft de siste 30 årene. Samtidig er inntektsfordelingen blitt noe skjevere enn det som var tilfellet på midten av 1990-tallet. Figur 5.4 viser utviklingen i ulike inntektsgruppers realinntekt etter skatt i perioden 1995–2018. *Desiler* viser til tideler av befolkningen, rangert etter inntektsnivå. I denne perioden har median[^103] realinntekt etter skatt økt med i underkant av 70 pst., og husholdninger fra 2. til 9. desil har også hatt inntektsvekst i nærheten av dette nivået. Inntektsutviklingen for den nederste desilen har imidlertid vært svakere enn for øvrige grupper, mens utviklingen i inntektene for den øverste desilen har vært sterkere.
+
+Vekst i realinntekt etter skatt for ulike posisjoner i inntektsfordelingen. 1995–2018. Indeks. 1995=100<sup>1</sup>
+
+<sup>1</sup> Den sterke inntektsveksten for desil 10 frem mot 2005 og i 2015 er i stor grad et resultat av tilpasninger til endringer i den skattemessige behandlingen av utbytte, som ga sterke insentiver til å ta ut utbytte i 2005 og 2015.
+
+Finansdepartementet og Statistisk sentralbyrå.
+
+Mål på nivået og fordelingen av inntekt baserer seg på den offisielle skattestatistikken som er utarbeidet på bakgrunn av skattemeldingen. Hva som omfattes av inntektsbegrepet, avhenger derfor til enhver tid av skattesystemets avgrensninger. Flere former for inntekt omfattes ikke av den offisielle inntektsstatistikken. Det gjelder blant annet verdien av offentlige tjenester som husholdningene mottar, verdien av ubetalt arbeid i hjemmet og verdien av å eie egen bolig. Studier har vist at inntektsulikheten (målt basert på inntekt etter skatter og overføringer) i Norge reduseres med om lag 20 pst. dersom verdien av statlige og kommunale tjenester legges til husholdningenes inntekter.[^104]<sup>,</sup>[^105] SSB publiserte nylig en studie som vurderer hvordan inntektsfordelingen påvirkes dersom man legger til grunn et utvidet inntektsbegrep som også omfatter tilbakeholdt overskudd.[^106]
+
+Fordelingen av inntekter i befolkningen bestemmes av et samspill mellom flere faktorer. Fordelingen av inntekt før skatt og overføringer (markedsinntekter) påvirkes blant annet av befolkningens kompetanse og utdanningsnivå, arbeidsmarkedets organisering og evne til å inkludere, og den konjunkturelle utviklingen. Norge er også en del av de internasjonale *megatrendene* som har bidratt til økt inntektsulikhet i mange land, se boks 5.1. Det er imidlertid indikasjoner på at digitalisering og globalisering ikke har hatt samme innvirkning på inntektsfordelingen i de nordiske landene som i mange andre land.[^107]<sup>,</sup>[^108] Koordinerte systemer for lønnsdannelse, sammenpresset lønnsstruktur og høy organisasjonsgrad trekkes her frem som mulige forklaringer. Næringsstrukturen kan også spille en rolle, siden Norge trolig har mindre produksjon av de varer hvor Kina og andre fremvoksende økonomier har økt sin eksport. Norsk produksjon av petroleum, metaller, fisk og andre råvarer har samtidig blitt sterkt etterspurt internasjonalt.
+
+I inntektsstatistikken skilles det mellom lønnsinntekter, næringsinntekter, kapitalinntekter og overføringer. Den offisielle statistikken viser at lønnsulikhetene i Norge har økt, se figur 5.5, og at dette har gitt et tydelig bidrag til endringene i Gini-koeffisienten. En skjevere fordeling av kapitalinntekter har bidratt mer til økt inntektsulikhet i perioden 1995–2018, enn endringene i fordelingen av lønnsinntektene. Den observerte skjevfordelingen av kapitalinntekter må ses i lys av at formuesfordelingen er skjevere enn inntektsfordelingen.
+
+Gini-koeffisient for lønnstakere.<sup>1</sup> 1997–2018
+
+<sup>1</sup> Det er brudd i tidsserien i 2015 og 2008.
+
+Teknisk beregningsutvalg og Statistisk sentralbyrå.
+
+I en del OECD-land kan økt inntektsulikhet delvis forklares med at skatte- og overføringssystemene har blitt mindre omfordelende over tid. Det norske skattesystemet har tydelige progressive elementer som sikrer en direkte omfordeling fordi de som tjener mest, også bidrar mer. Skattesystemet påvirker også fordelingen av inntekter indirekte, fordi de kan endre insentivene til arbeid, sparing og risikotaking. Dessuten er skattesystemets viktigste oppgave å finansiere offentlige utgifter, som også virker omfordelende. Samtidig har skattesystemet klare begrensninger som fordelingspolitisk virkemiddel, blant annet fordi mange av de med lavest inntekt ofte ikke betaler skatt, og fordi andre faktorer som utdanning spiller en viktig rolle.
+
+Det er bred politisk oppslutning om de grunnleggende prinsippene for utformingen av det norske skattesystemet. Det omfordelende bidraget fra det norske skattesystemet har vært relativt stabilt de siste 30 årene, og reduserer ulikheten med om lag 40 pst. Overføringene har blitt noe mindre omfordelende over perioden 1995–2018. Etter 2017 er imidlertid engangsstøtten økt, noe som kan ha trukket i motsatt retning.
+
+Økonomiske kriser og deres innvirkning på inntektsfordelingen
+
+Økonomiske kriser og nedgangskonjunkturer påvirker hele økonomien, og kan også virke inn på fordelingen avhusholdningenes inntekter og formuer. Andre verdenskrig medførte i sin tid en betydelig reduksjon i formuesulikhet. I etterkrigstiden var veksten sterk og inntektsforskjellene ble betydelig utjevnet, i takt med utbyggingen av omfattende velferdsordninger. Det finnes imidlertid ikke entydig dokumentasjon på hvordan økonomiske kriser virker inn på inntektsulikheten. På den ene siden er det godt dokumentert at samtlige økonomiske kriser som rammet land i Latin Amerika og Øst-Asia på 1990-tallet bidro til økt ulikhet. På den andre siden viser Gokmen og Morin (2019) i sin studie av økonomiske kriser i 70 land i perioden 1973–2006, at virkninger på inntektsfordelingen avhenger av krisens art og ikke minst myndighetenes respons.<sup>1</sup> Gokmen og Morin (2019) viser at for avanserte økonomier har ulikheten tendert til å gå ned i etterkant av aksjemarkedskriser, mens ulikheten har tendert til å øke i etterkant av inflasjonskriser. Økonomiske kriser kan i tillegg ha skjevfordelte konsekvenser som ikke fanges opp i inntektsstatistikken og dermed i konvensjonelle ulikhetsmål, på kort sikt. Dette gjelder for eksempel virkninger på befolkningens investeringer i humankapital og befolkningens fysiske og mentale helse. Videre kan arbeidsledighet og bortfall av inntekt også oppleves som mer utfordrende for enkelte inntektsgrupper enn for andre.
+
+De siste to tiårene har Norge blitt rammet av flere økonomiske sjokk og tilbakeslag, herunder finanskrisen i 2008, oljeprisfallet i 2014 og det internasjonale utbruddet av koronaviruset i 2020. Den internasjonale finanskrisen som startet i 2008, førte til en langvarig økonomisk nedgangskonjunktur. I et internasjonalt perspektiv hadde krisen også klare fordelingsvirkninger. I OECD-landene sett under ett falt husholdningenes reelle markedsinntekter med 2 pst. hvert år i perioden 2007–2010, først og fremst som følge av økt arbeidsledighet og reduserte reallønninger.<sup>2</sup> For OECD-landene økte ulikheten i markedsinntekter med 1,4 pst. fra 2007 til 2010. For de 17 OECD-landene som har tilgjengeliggjort detaljerte data, var den observerte endringen i ulikhet i markedsinntekter i perioden 2007–2010 større enn det som ble observert i de 12 årene før krisen. Ulikheten i husholdningenes disponible inntekt holdt seg derimot om lag uendret i de fleste land som følge av endringer i skatte- og overføringspolitikken. Unntak er Slovakia og Spania, hvor ulikheten i disponibel inntekt økte markant, og Island, Portugal, Polen og New Zealand, hvor ulikheten falt.
+
+Norske myndigheter møtte den internasjonale finanskrisen og det kraftige tilbakeslaget i verdensøkonomien med omfattende tiltak. Pengepolitikken ble raskt lagt om i ekspansiv retning, og budsjettpolitikken ga kraftige stimulanser til den samlede etterspørselen. I Norge økte ulikheten i markedsinntekter litt i etterkant av finanskrisen. I 2008 lå Gini-koeffisienten for markedsinntekter på om lag 0,391, mens den i årene 2010–2012 lå på om lag 0,401. Gini-koeffisienten for inntekt etter skatt gikk derimot ned i samme periode, fra om lag 0,240 i 2008 til mellom 0,236–0,239 i årene 2010–2012. Finanskrisen hadde en mer synlig innvirkning på inntektsfordelingen dersom man legger til grunn et inntektsbegrep som også omfatter tilbakeholdt overskudd i selskap. At bedrifter holder tilbake overskudd kan imidlertid være positivt for bedriftenes evne til å finansiere nye investeringer og kan bidra til at flere bedrifter står seg bedre gjennom kriser.
+
+I 2014 ble norsk økonomi rammet av et kraftig fall i oljeprisen. Redusert aktivitet i oljesektoren dempet den økonomiske veksten og førte til høyere arbeidsledighet og redusert realinntektsvekst i årene som fulgte. Fra 2014 til 2016 falt norske husholdningers gjennomsnittsinntekt med 1,4 pst. Fra 2014 til 2015 var det kun de nederst i inntektsfordelingen som opplevde en (svak) reduksjon i kjøpekraft, mens de øverste inntektsdesilene fortsatt hadde realinntektsvekst. Fra 2015 til 2016 var det derimot en realinntektsnedgang i alle inntektsdesiler. For å møte tilbakeslaget førte regjeringen en ekspansiv økonomisk politikk. I 2017 kom flere i jobb, og arbeidsledigheten gikk ned, og fra 2016 til 2018 var det igjen realinntektsvekst i alle inntektsdesiler. Realinntektsveksten har imidlertid ikke vært sterk nok til å kompensere fullt ut for nedgangen i kjøpekraft i de foregående årene. Fra 2014 til 2016 økte Gini-koeffisienten for markedsinntekter fra 0,410 til 0,422 og Gini-koeffisienten for disponibel inntekt fra 0,247 til 0,252. I 2017 og 2018 var Gini-koeffisienten om lag uendret sammenlignet med 2016.
+
+Koronapandemien har hatt sterk innvirkning på verdensøkonomien. Norge står bedre rustet enn mange andre land til å håndtere pandemien. Dette skyldes blant annet at vi generelt har god helse og et godt helsevesen som er tilgjengelig for alle, godt utbygde velferdsordninger og et velfungerende arbeidsmarked. I tillegg har vi som nasjon betydelige oppsparte midler. De langsiktige virkningene av pandemien på økonomi og arbeidsmarked er likevel svært usikre. Statistikken over dagpengesøkere viser at risikoen for å bli permittert eller sagt opp i forbindelse med pandemien har vært større for personer i lavinntektsgruppen enn for personer med høyere utdanning og høyere inntekt. Mange grupper som i utgangspunktet er sårbare, er blitt ekstra hardt rammet. Personer med funksjonsnedsettelse har opplevd reduserte tjenester og at tilbud om praktisk bistand, dagtilbud og avlastningstilbud har blitt endret eller falt bort. For mange betyr det at de også har mistet viktige sosiale arenaer og hverdagsrutiner. Barn og unge med vedtak om spesialundervisning er også særlig rammet av pandemien. Etter gjenåpningen av skolene rapporterte Barne-, ungdoms- og familiedirektoratet (Bufdir) at det etter flere uker fortsatt var barn som ikke hadde fått det spesialpedagogiske tilbudet de har vedtak om.
+
+Regjeringen har iverksatt en rekke tiltak for å motvirke at sårbare grupper rammes av krisen og for å gi flere mulighet til å styrke sin kompetanse. Dette omfatter blant annet tiltak i skolen og muligheten til utdanning med dagpenger og tiltak for styrket integrering.
+
+For å redusere de inntektsmessige konsekvensene av utviklingen på arbeidsmarkedet under pandemien, innførte regjeringen og Stortinget midlertidige endringer i dagpengeregelverket. De midlertidige endringene innebar at flere lavtlønnede enn tidligere fikk rett til dagpenger. Videre ble kompensasjonsgraden i dagpengeordningen økt, særlig for personer med lav inntekt. Permitterte med inntekt inntil 6 ganger grunnbeløpet i folketrygden (G) vil nå opprettholde full lønn mellom dag 3 og dag 20 av permitteringen. I resten av dagpengeperioden er kompensasjonsgraden for inntekt opptil 3 G økt til 80 pst., mens kompensasjonsgraden for inntekt mellom 3 og 6 G fortsatt er 62,4 pst. Lønnsreduksjonen som følger av permittering vil altså være større for personer med høye inntekter enn for personer med lave inntekter.
+
+Pandemien understreker betydningen av de norske inntektssikringsordningene som forsikring for husholdningene, og som system for å bidra til utjevning ved uforutsette hendelser. På lengre sikt vil trolig de mest omfattende fordelingseffektene av virusutbruddet avhenge av i hvilket omfang og hvor raskt permitterte arbeidstakere kan returnere til faste, ordinære jobber. Dersom permitteringsperioden i stor grad blir kortvarig, vil trolig de negative fordelingskonsekvensene være begrensede. Risikoen for å miste fotfestet i arbeidsmarkedet som følge av permittering, og følgelig oppleve en mer permanent inntektsreduksjon, er imidlertid større for personer med ingen eller lite formell utdanning og lavere inntekt enn for personer med høyere utdanning og høyere inntekt. Ulike studier, både nasjonale og internasjonale, viser blant annet at det å gå arbeidsledig over lengre tid kan gi negative langsiktige konsekvenser for videre tilknytning til arbeidslivet og utsiktene til å få jobb. Det øker også sannsynligheten for overgang til ulike helserelaterte trygdeytelser.
+
+Utviklingen på arbeidsmarkedet og i inntektsfordelingen er nært knyttet til utviklingen i norsk næringsliv. Flere kapitaleiere har opplevd en betydelig inntektsreduksjon som følge av pandemien. Isolert sett kan dette bidra til å trekke inntektsulikheten ned. Samtidig utgjør det store aktivitetsfallet i næringslivet en risiko for mange arbeidsplasser. Flere av tiltakene som regjeringen og Stortinget har innført, har som mål å kompensere bedriftenes inntektsbortfall og forbedre bedriftenes likviditet og soliditet, slik at arbeidsplasser trygges og økonomien raskere kan hente seg inn når smitteverntiltakene fjernes. Tiltak som sikrer arbeidsplasser og som gir insentiver til å hente inn permitterte arbeidstakere, vil kunne redusere de langsiktige fordelingsvirkningene av skjevfordelt permitteringsrisiko.
+
+Pandemien bringer også opp et fordelingsspørsmål av en annen karakter. De økonomiske mottiltakene innebærer store utgifter for staten. Tapene i verdiskaping og statens budsjettunderskudd må bæres av noen. Tiltak som finansieres med overføringer fra Statens Pensjonsfond Utland innebærer en fordeling av byrder mellom nåværende og fremtidige generasjoner, se nærmere omtale i kapittel 7.
+
+<sup>1</sup> Gokmen, G. & A. Morin (2019). Inequality in the aftermath of financial crises: Some empirical evidence. *Applied Economic Letters.* 26(19): 1558–1562.
+
+<sup>2</sup> OECD (2013). *Crisis Squeezes Income and Puts Pressure on Inequality and Poverty: Results from the OECD Income Distribution Database (May 2013).* Paris: OECD Publishing.
+
+\[Boks slutt\]
+
+En studie fra SSB har vurdert nærmere om skattesystemet er mindre omfordelende i 2019 enn i 2013. Studien vurderer endringer i både inntekts- og formuesskatt, skatt på forbruk og endringer i arbeidstilbudet. Studien konkluderer med at skattesystemet er blitt litt mindre omfordelende i 2019, enn med reglene fra 2013. Endringer i formuesskatten har hatt tilnærmet ingen effekt på inntektsfordelingen. Dette er fordi formuesskattelettelsene også har gått til personer i de laveste inntektsdesilene, altså til personer med forholdsvis lave inntekter og høye formuer. Den enkeltendringen som har bidratt mest til svakere omfordeling av inntekt, er den reduserte satsen på alminnelig inntekt, mens innføring av trinnskatt og justering av eierinntekter har trukket i motsatt retning. Mye av denne reduksjonen i skattesatsen på alminnelig inntekt var del av et bredt skatteforlik på Stortinget som hadde som formål å styrke norsk konkurranseevne. SSBs studie omfatter ikke fordelingsvirkningene av å avvikle arveavgiften. I Mulighetsmeldingen, Meld. St. 13 (2019–2020) *Muligheter for alle – Fordeling og sosial bærekraft,* redegjøres det imidlertid for hvorfor arveavgiften, slik den var utformet, ikke var et kraftfullt virkemiddel for omfordeling. Det skyldtes blant annet at verdsettingen av enkelte formuesobjekter, herunder børsnoterte aksjer, ikke reflekterte de reelle verdiene, og at det var forholdsvis gode muligheter for å tilpasse seg reglene slik at man unngikk avgift på hele eller deler av arven.
+
+Demografiske forhold kan også bidra til å forklare deler av endringene i inntektsfordelingen i Norge. Pareliussen et al. (2018) viser at endringer i husholdningssammensetningen, aldring, sortering gjennom ekteskap[^109], og en økende andel av studenter har bidratt til å øke Gini-koeffisienten i Norge.[^110]<sup>,</sup>[^111] Endringer i husholdningssammensetning har bidratt mer til økt ulikhet i Norge enn i de øvrige nordiske landene.[^112] Fordi alderspensjonister gjennomgående har lavere inntekter enn yrkesaktive, noe som er et sentralt trekk ved pensjonssystemer i alle land, vil en aldrende befolkning isolert sett også trekke i retning av økt inntektsulikhet i tiden fremover.
+
+Arbeidsinnvandrere tilfører det norske samfunnet viktig kompetanse og bidrar til å dekke mangel på arbeidskraft i flere sektorer. Med EØS-avtalen og EFTA-konvensjonen er Norge med i et felles europeisk arbeidsmarked, og med EU-utvidelsene i 2004 og 2007 opplevde Norge en forholdsvis sterk tilstrømning av arbeidsinnvandrere. Selv om betydningen av dette for økonomien under ett trolig har vært positiv, kan det ha hatt negativ betydning for fordelingen. Det er særlig i etterkant av den første EU-utvidelsen at realinntektsveksten for 1. desil har avtatt. Personer med innvandringsbakgrunn er overrepresentert i denne inntektsdesilen, og i Mulighetsmeldingen vises det til at inntektsforskjellene er mindre i den norske befolkningen dersom personer med innvandringsbakgrunn holdes utenfor.
+
+Gjennom flere studier har forskere fra Frischsenteret vist at lønnsnivået for nordmenn som er utsatt for konkurranse fra arbeidsinnvandrere, har utviklet seg svakt relativt til lønnen for andre arbeidstakere.[^113]<sup>,</sup>[^114]<sup>,</sup>[^115] Arbeidskraft som ble utsatt for økt konkurranse, var konsentrert i yrker med lave kompetansekrav og dermed lav lønn. Samtidig har høytlønte grupper tjent på arbeidsinnvandringen. Også Cappelen-utvalget viste i NOU 2016: 15 *Lønnsdannelsen i lys av nye økonomiske utviklingstrekk* til at reallønnsveksten har vært langt svakere i næringer med høy andel sysselsatte innvandrere, og at ytterligere tilstrømming av arbeidsinnvandrere, flyktninger og asylsøkere kan skape et press nedover på lønningene. Utvalget pekte også på at det er en utfordring at organisasjonstilknytningen blant innvandrere er lavere enn i befolkningen for øvrig. Arbeidsinnvandring kan også ha bidratt til andre former for økonomisk ulikhet, blant annet gjennom å forsterke og skape nye former for useriøsitet og utnyttelse i arbeidsmarkedet. Dette har gjort det nødvendig med kraftfulle tiltak mot sosial dumping og arbeidslivskriminalitet, se nærmere omtale i kapittel 8.
+
+### Lavinntekt
+
+De fleste i Norge tilhører husholdninger med relativt god økonomi, og omfanget av fattigdom i absolutt forstand er begrenset. Likevel er det noen som lever med en inntekt og levestandard som ligger betydelig lavere enn den generelle levestandarden i samfunnet. *Vedvarende lavinntekt* er et mål på andelen av befolkningen som lever i husholdninger hvor samlet husholdningsinntekt gjennom tre år er lavere enn 60 pst. av medianinntekten, etter å ha tatt hensyn til ulikheter i husholdningsstørrelse. Sammenlignet med andre europeiske land er forekomsten av vedvarende lavinntekt relativt liten i Norge. Sett perioden 1996–2011 under ett var andelen personer (utenom studenter) som tilhørte lavinntektshusholdninger forholdsvis stabil. Siden 2011 har imidlertid andelen økt litt, se figur 5.6. Andelen barn under 18 år som tilhører lavinntektshusholdninger, har også økt betydelig over tid. Fra og med perioden 2012–2014 har barn større sannsynlighet for å tilhøre en lavinntektshusholdning, enn det som er tilfellet for den øvrige befolkningen. Det er særlig blant barn med innvandringsbakgrunn at vi har sett en økning i lavinntektsandelen.
+
+Andel med vedvarende lavinntekt.<sup>1</sup> 1996–2018. Prosent
+
+<sup>1</sup> EU-skala 60 pst. Omfatter ikke studenter.
+
+Statistisk sentralbyrå.
+
+Det er ikke de samme befolkningsgruppene som utgjør lavinntektsgruppen over tid, se figur 5.7. En større andel innvandrere tilhører lavinntektshusholdninger i 2018 enn det som var tilfellet på slutten av 1990-tallet. Samtidig har det blitt færre eldre i lavinntektsgruppen. Det skyldes blant annet økt yrkesaktivitet blant eldre, høyere pensjonsgrunnlag blant nye pensjonistkull og tiltak for å styrke pensjonistenes økonomi de siste årene. Personer i enslig forsørgerhusholdninger og aleneboende under 35 år er overrepresentert i lavinntektsstatistikken, og lavinntekt er blitt mer utbredt blant disse. Geografisk var omfanget av vedvarende lavinntekt i 2017, både blant barn og voksne, klart størst i Oslo, dernest i Østfold og Telemark. Fylkende med lavest omfang av vedvarende lavinntekt var Akershus, Sogn og Fjordane og Rogaland.
+
+Andel personer som lever i vedvarende lavinntekt<sup>1</sup> i ulike befolkningsgrupper. 1997–1999 og 2016–2018. Prosent
+
+<sup>1</sup> EU-skala 60 pst.
+
+Statistisk sentralbyrå.
+
+For personer i yrkesaktiv alder er det nær sammenheng mellom det å stå utenfor arbeidslivet over flere år, og det å ha vedvarende lavinntekt.[^116] Å inkludere flere i arbeidslivet er avgjørende for å bevare et samfunn med små forskjeller, og er det viktigste elementet i regjeringens strategi for bærekraften i offentlig finanser, se nærmere omtale i kapittel 9. Det er først når en tilhører en husholdning der minst ett medlem har en stabil tilknytning til arbeidslivet, at sannsynligheten for å ha vedvarende lavinntekt blir drastisk redusert. Det er også nær sammenheng mellom en persons utdanningsnivå og lavinntektsrisiko. Personer som har utdanning på grunnskolenivå eller lavere er sterkt overrepresentert i lavinntektsstatistikken, sammenlignet med personer som har fullført videregående opplæring. Yrkestilknytningen blant unge aleneboende med lavinntekt blir stadig svakere, og flere i denne gruppen har lav utdanning enn tidligere. Sammenhengen mellom yrkestilknytning og lavinntekt er ikke like klar når vi ser på innvandrerbefolkningen isolert. Personer med innvandrerbakgrunn har svakere tilknytning til arbeidsmarkedet enn andre personer. Korrigerer en imidlertid for utdanningsnivå, har ikke innvandrere vesentlig lavere arbeidstilknytning enn resten av befolkningen.
+
+Enslige forsørgere har svakere yrkestilknytning enn andre barnefamilier. Nesten 30 pst. av dem som bodde i en husholdning med enslig forsørger, hadde ingen yrkestilknyttede i husholdningen i 2017. Til sammenligning var denne andelen på 4,7 pst. i parhusholdninger. Enslige forsørgere har også oftere lite formell utdanning enn personer som bor i parhusholdninger med barn. En annen grunn til at aleneforsørgere er overrepresentert i lavinntektsstatistikken, er at slike husholdninger nettopp bare har én inntekt å leve av. Forbruksmulighetene per person blir dermed lavere enn i husholdninger med to forsørgere. Figur 5.8 nedenfor viser utviklingen i lavinntektsgrenser for ulike husholdningstyper over tid. Som figuren viser, kan enslige forsørgere med flere barn ha en forholdsvis høy inntekt og likevel havne i lavinntektsgruppen. På samme måte kan svakere yrkestilknytning, særlig blant kvinner i enkelte innvandrergrupper, i kombinasjon med barnerike familier, bidra til å forklare hvorfor innvandrere og barn med innvandrerbakgrunn er overrepresentert i lavinntektsstatistikken.[^117]
+
+Utviklingen i lavinntektsgrenser<sup>1</sup> for ulike husholdningstyper. 2009–2018. 2018-kroner
+
+<sup>1</sup> EU-skala 60 pst.
+
+Statistisk sentralbyrå og Finansdepartementet.
+
+Inntektsutviklingen til aleneforsørgere har vært svakere enn for øvrige barnefamilier og for befolkningen samlet. Det er imidlertid verdt å merke seg at fra 2004 er det kun barnebidrag underlagt en offentlig avtale som inngår i inntektsstatistikken. Det anslås at om lag 55 pst. av foreldrene inngår privat avtale om bidrag. Den relative inntektsutviklingen for gruppen enslige forsørgere i den aktuelle perioden ville blitt mindre negativ dersom inntektsstatistikken også tok hensyn til privat fastsatte bidrag.
+
+Vanskeligstilte på boligmarkedet og sosial ulikhet i helse
+
+Personer med vedvarende lavinntekt har ofte flere økonomiske utfordringer enn andre. Personer i lavinntektsgruppene opplever i større grad dårlige boforhold enn befolkningen i stort. Det er også langt flere i lavinntektsgruppen som ikke klarer å betale en utforutsett utgift enn i befolkningen som helhet. Klart flere i lavinntektsgruppen rapporterer om mangler av grunnleggende materielle eller sosiale goder som følge av sin økonomiske situasjon. I 2019 bodde 179 000 av personene i lavinntektshusholdninger også trangt og/eller hadde høy gjeldsbelastning. Disse anses som *vanskeligstilte på boligmarkedet.* Siden 2015 har antall vanskeligstilte på boligmarkedet økt med rundt 22 000 personer. Det innebærer en økning fra 3,2 til 3,5 pst. av befolkningen (i 2019). 60 000 personer var i 2019 *vedvarende vanskeligstilte på boligmarkedet*. Dette er personer som siden 2017 har tilhørt en husholdning som er vanskeligstilt på boligmarkedet.
+
+Personer som er bostedsløse kommer i tillegg til antall vanskeligstilte på boligmarkedet.<sup>1</sup> Mange av dem som er bostedsløse, har vedvarende og sammensatte problemer og sliter særlig med rusavhengighet og psykiske lidelser. Bostedsløse kartlegges regelmessig i egne undersøkelser, og de siste tallene er fra 2016. Tallene viser en nedgang fra 6 200 bostedsløse i 2012 til 3 900 i 2016. Ekstra sterk var nedgangen blant barn, fra 679 barn i 2012 til 229 barn i 2016. Resultatet av neste kartlegging kommer første halvår i 2021.
+
+Det er en klar korrelasjon mellom det å ha lav inntekt og det å ha dårlig helse. Over tid har det vært en økning i sosiale forskjeller i helse. Figur 3.8 viser korrelasjonen mellom husholdningsinntekt og forventet levealder for 40-åringer. Som figuren viser, er forventet levealder for et hvert inntektsnivå høyere for kvinner enn for menn. Figuren viser også at for både menn og kvinner stiger forventet levealder med husholdningsinntekten. For de 15–20 pst. av befolkningen med de laveste inntektene er forventet levealder tydelig lavere enn for befolkningen for øvrig. Dette gjelder særlig for menn, hvor gjennomsnittlig forventet levealder for de 15 pst. med lavest husholdningsinntekt var om lag 75,3 år i perioden 2011–2015, mens forventet levealder for de 85 pst. med høyest husholdningsinntekt var om lag 82,5 år i samme periode. At en relativt stor gruppe faller utenfor samfunnet på denne måten, har en høy samfunnskostnad og kan være med på å svekke den sosiale bærekraften. I Meld. St. 19 (2018–2019) – *Folkehelsemeldinga* er utjevningen av sosiale helseforskjeller ett av tre forsterkede innsatsområder. Det fremgår der at regjeringen vil legge til rette for å oppfylle kravene i folkehelseloven og utredningsinstruksen om å vurdere konsekvenser for folkehelsen der det er relevant, gjennom en systematisk vurdering av hvordan tiltak og strategier påvirker fordeling av helse, sosialt og geografisk.
+
+Forventet levealder og husholdningsinntekt (persentiler). 2011–2015
+
+Kinge, J.M., et.al. (2019). Association of Household Income with Life Expectancy and Cause-Specific Mortality in Norway, 2005–2015. *JAMA 2019, 321* (19): 1916–1925.
+
+Koronapandemien har aktualisert spørsmålet om helserisiko og sosioøkonomisk status. Utfordringer med kobling av data gjør at Folkehelseinstituttet (FHI) vet lite om sosioøkonomiske forskjeller i koronasmitte, men FHI antyder likevel at det er rimelig å anta at lavinntektsgrupper er noe overrepresentert blant de koronasmittede, også i Norge. Det kan ha sammenheng med at lavinntektsgrupper oftere har jobber som krever fysisk kontakt med andre, eksempelvis i serviceyrker. Sosial ulikhet i helse mer generelt er godt dokumentert, også i Norge.<sup>2,3</sup> Sosial ulikhet i helse henger tett sammen med forhold som har vist seg relevant i forbindelse med koronapandemien. For eksempel gir fedme en betydelig risiko for alvorlige følger av korona,<sup>4</sup> og forskning viser at fedme er mer utbredt blant personer med lav utdannelse og lav inntekt.<sup>5</sup>
+
+<sup>1</sup> Bostedsløse omfatter personer som ikke disponerer en egen bolig og er henvist til tilfeldige og midlertidige botilbud, personer som bor midlertidig hos venner, kjente eller slektninger, personer som skal skrives ut/løslates fra institusjoner eller kriminalomsorgen innen to måneder og er uten bolig, samt personer som sover ute.
+
+<sup>2</sup> Folkehelseinstituttet (2014) Folkehelserapporten: Sosiale helseforskjeller i Norge. Nettpublikasjon.
+
+<sup>3</sup> SSB (2020). Økonomi, helse og livskvalitet. En analyse av Levekårsundersøkelsen EU-SILC 2017. SSB Rapporter 2020/29
+
+<sup>4</sup> Yang, J., J. Hu & C. Zhu (2021). Obesity aggravates COVID-19: A systematic review and meta-analysis. *Journal of Medical Virology*. 93(1): 257–261.
+
+<sup>5</sup> Folkehelseinstituttet (2014) Folkehelserapporten: Sosiale helseforskjeller i Norge. Nettpublikasjon.
+
+\[Boks slutt\]
+
+Regjeringens førsteprioritet i sosialpolitikken er å bekjempe fattigdom, særlig blant barnefamilier. Regjeringen har også gitt barnefamilienes økonomi et generelt løft ved å blant annet øke barnetrygden og engangsstønaden ved fødsel, og ved å innføre gratis kjernetid i barnehage og redusert foreldrebetaling i SFO. Disse tiltakene og flere er nærmere beskrevet i kapittel 9. Arbeidsmarkedet er den viktigste arenaen for opptjening og fordeling av inntekt. Som det kommer frem av tallene ovenfor, er det nær sammenheng mellom det å stå utenfor arbeidsmarkedet og det å ha vedvarende lavinntekt. Regjeringens tiltak for å øke yrkesdeltakelsen spenner over flere områder, herunder trygdepolitikken, pensjonspolitikken, skattepolitikken og integreringspolitikken, se nærmere omtale i kapittel 9. Store deler av det norske arbeidsmarkedet krever høy formell kompetanse. Det er viktig både for fordelingen av de økonomiske ressursene og for produktiviteten at elever og studenter er rustet for fremtidens arbeidsmarked. Gjennom flere tiltak har regjeringen lagt til rette for at flere kan fullføre og bestå videregående skole, og styrket fagskolenes og universitetets arbeid med å tilpasse tilbudet av utdanning til arbeidslivets behov, se nærmere omtale i kapittel 5.5 og i kapittel 3.
+
+## Fordeling av muligheter: Sosial mobilitet i Norge
+
+Tilgangen på økonomiske ressurser har betydning for den enkeltes levekår og livskvalitet. SSB gjennomførte i 2020 en undersøkelse om livskvaliteten i den norske befolkningen.[^118] Undersøkelsen viser at de fleste i Norge er tilfredse med livet. Det er imidlertid forskjeller mellom grupper. Et gjennomgående funn i SSBs rapport er at yngre oppgir mindre tilfredshet med livet enn eldre. Personer med lav utdanning og lav inntekt oppgir også jevnt over mindre tilfredshet på ulike livskvalitetsmål enn de med høyere utdanning og inntekt. Rapporten viser også at personer med nedsatt funksjonsevne skårer gjennomgående lavt på livskvalitetsvariablene. Også personer som har oppgitt at deres seksuelle orientering er homofil, lesbisk, bifil eller annet i spørreskjemaet skårer signifikant lavere enn hele befolkningen på alle livskvalitetsvariablene.
+
+Den sosiale mobiliteten i et samfunn sier noe om hvor sterk sammenheng det er mellom levekårene en nyter som voksen og oppvekstsvilkårene en hadde som barn. Graden av inntektsmobilitet mellom generasjoner, det vil si sammenhengen mellom foreldre og barns inntektsnivåer i en gitt alder, er en av flere indikatorer for sosial mobilitet. Inntektsmobiliteten varierer mye mellom land, blant annet som følge av forskjeller i familiepolitikk, utdanningspolitikk, organisering av arbeidsmarkedet og arbeidsmarkedspolitikken. I Norge er inntektsmobiliteten mellom generasjoner høy.[^119] Høy inntektsmobilitet kan i noen grad tilskrives en aktiv familiepolitikk med vekt på full barnehagedekning og et system med gratis eller sterkt subsidiert utdanning som bidrar til å utjevne forskjeller mellom barn og unge. Ser vi på andre land hvor tilgangen på utdanning er mer begrenset og i større grad avhengig av foreldrenes økonomiske situasjon, som for eksempel USA, er inntektsmobiliteten betydelig lavere.
+
+Til tross for at Norge generelt har høy inntektsmobilitet, går levekår i noen grad også i arv. Oppvekst i lavinntekt er forbundet med lite formell utdanning og lavere inntekt som voksen, tidligere overgang inn i arbeidslivet, høyere risiko for arbeidsledighet, lengre varighet av arbeidsledighet, lavere alder for inngåelse av parforhold og lavere alder for foreldreskap.[^120] Det er også dokumentert at sannsynligheten for å ha enkelte levekårsutfordringer som voksen er høyere hvis familien man vokser opp i sliter med økonomi eller mangel på ressurser, og at det er utfordrende å hente inn en negativ utvikling som har begynt i småbarnsperioden.[^121]
+
+Utdanning gir grunnlag for sosial mobilitet og er viktig for å redusere sosiale og økonomiske forskjeller i samfunnet. Samtidig har familiebakgrunn stor betydning for elevenes skoleprestasjoner, og det bidrar til at ulikhet går i arv. I Norge brukes det store offentlige ressurser på utdanning – blant annet med mål om å redusere sosiale forskjeller. Langs flere indikatorer som måler utdanningssystemets bidrag til å motvirke ulikhet, gjør Norge det bedre enn mange OECD-land.[^122] I Norge har det blitt investert stadig mer for at alle barn uavhengig av bakgrunn skal få like muligheter: Utbyggingen av barnehagetilbudet på 2000-tallet, innføringen av maksimalpris i foreldrebetalingen og moderasjonsordninger for lavinntektsgrupper har særlig økt barnehagedeltakelsen i grupper som erfaringsmessig har det vanskeligste utgangspunktet for å lykkes med utdanning. Også i grunnskolen og i videregående opplæring har det vært en positiv utvikling i resultater og gjennomføringsgraden blant elever med de svakeste forutsetningene, elever som har dårligere karakterer fra grunnskolen, elever med foreldre uten høyere utdanning eller med innvandrerbakgrunn. Hva gjelder høyere utdanning er mobiliteten høyere i Norge enn i gjennomsnittet for OECD-landene i den forstand at det er flere som har tatt en høyere utdanning, til tross for at foreldrene ikke har høyere utdanning. I likhet med de fleste andre OECD-landene har utdanningsmobiliteten i Norge økt over tid.[^123]
+
+Alternative lavinntektsmål
+
+*Vedvarende lavinntekt* er et relativt lavinntektsmål, som betyr at man tar utgangspunkt i fattigdom som et sosialt fenomen og sammenligner den enkeltes inntekt og levekår med den generelle levestandarden i samfunnet. En relativ tilnærming til lavinntekt innebærer at dersom det generelle inntektsnivået i befolkningen øker, må også husholdningsinntektene til personene nederst i fordelingen øke tilsvarende for at det ikke skal bli flere med lavinntekt. En vanlig kritikk mot dette målet er at man overser eventuell inntektsvekst for dem som faller under lavinntektsgrensen. Ved å prisjustere lavinntektsgrensen fra et gitt år får man i større grad belyst inntektsutviklingen til dem som befinner seg nederst i fordelingen. Dersom den prisjusterte lavinntektsgrensen fra 2005 legges til grunn, reduseres andelen med årlig lavinntekt i 2017 fra 11,2 pst. til 4,9 pst.
+
+«Lavinntektsgapet» er en alternativ tilnærming for å beskrive inntektsforholdene til de nederst i inntektsfordelingen, og viser hvor mye inntekt personer i gruppen med årlig lavinntekt i gjennomsnitt mangler for å bli løftet over lavinntektsgrensen. Lavinntektsgapet har vært forholdsvis stabilt siden 2005 og ligget på mellom 16 og 17 pst. Rundt 2000-årsskiftet var imidlertid gapet noe lavere. Når lavinntektsgapet er på 17 pst., slik det var i 2017, betyr dette at om lag halvparten av alle personer i lavinntektsgruppen hadde en inntekt som tilsvarte minst 83 pst. av lavinntektsgrensen.
+
+En tredje alternativ tilnærming er å knytte fattigdom opp mot forbruk, fremfor inntekt. Forbruksinstituttet SIFO har med utgangspunkt i sitt referansebudsjett for forbruksutgifter utviklet et minimumsbudsjett. Kostnadene ved å dekke dette minimumet forstås som et uttrykk for hvilken inntekt som må til for å tilegne seg dette minimumet. Med denne tilnærmingen reduseres andelen «fattige» til 5,1 pst. i 2015. Andelen barn i «fattige» familier reduseres til 4 pst. i samme år.<sup>1</sup>
+
+Det vedvarende lavinntektsmålet kan også kritiseres for å ikke ta hensyn til befolkningens oppsparte midler, som gir konsummuligheter i perioder med lavere inntekter. Tall fra 2017 viser at dersom man ekskluderer personer med finansformue per forbruksenhet over lavinntektsgrensen (for en enslig person ble dette beløpet satt lik 221 000 kroner i 2017), reduseres andelen med årlig lavinntekt fra 11,2 pst. til 9,3 pst. Den største reduksjonen er blant aleneboende minstepensjonister.
+
+Mål på vedvarende lavinntekt tar heller ikke høyde for tilskuddet til kjøpekraft som norske husholdninger mottar gjennom det offentlige tjenestilbudet. Alternativet til å få gratis eller subsidierte tjenester fra det offentlige vil være å dekke disse tjenestene av egen lomme. Behovet for, og forbruket av, offentlige tjenester vil variere med husholdningenes sammensetning. Barnefamilier vil for eksempel ha større behov for barnehage og skole, mens husholdninger med to voksne ikke har behov for dette. Forskere i Statistisk sentralbyrå har forsøkt å kartlegge hva det betyr for den målte inntektsulikheten at enkelte tjenester betales eller subsidieres av det offentlige. Tjenestene som dekkes i disse studiene, er barnehager/førskole, grunnskole og videregående skole, primærhelsetjenesten og omsorg for eldre og funksjonshemmede. Studiene viser at andelen som lever med lavinntekt i Norge mer enn halveres, fra 9,5 til 4,2 pst., dersom verdien av kommunale tjenester regnes med.<sup>2,3</sup>
+
+<sup>1</sup> Borgeraas, E. (2017). Forbruksbasert fattigdomsmål – forbrukstilnærming til barnefattigdom. SIFO Prosjektnotat. Nr. 7/2017
+
+<sup>2</sup> Aaberge, R., A. Langørgen & P. Lindgren (2017). The Distributional Impact of Public Services. A. B. Atkinson, A. C. Guido & E. Marlier (Red.). *Monitoring social Europe.* Kap. 8. Luxembourg: Eurostat.
+
+<sup>3</sup> Forfatternes oppdaterte tall for 2012 viser en reduksjon på 45 pst. Og for 2015 på 40 pst. Tallene for 2015 kan være påvirket av unormalt høyt uttak av utbytte som følge av tilpasning til endring i skattesystemet.
+
+\[Boks slutt\]
+
+Institutt for samfunnsforskning (ISF) har i et større prosjekt belyst den sosiale mobiliteten blant norskfødte med innvandrerforeldre.[^124] De siste 40 årene har Norges befolkning økt betydelig, blant annet som følge av innvandring. I 2017 utgjorde personer med innvandrerbakgrunn[^125] om lag 17 pst. av befolkningen. Innvandrere totalt sett har lavere utdanning og sysselsettingsgrad enn majoritetsbefolkningen, og er overrepresentert i lavinntektsstatistikken. ISFs studie viser imidlertid at etterkommere av innvandrere gjør det betydelig bedre enn innvandrere i utdanningssystemet – de har lavere frafall fra videregående skole, og tar i langt større grad høyere utdanning. Sammenlignet med den øvrige befolkningen ser man samtidig store forskjeller blant etterkommerne. Innvandrerne har høyere frafall fra videregående enn majoriteten, og de er også overrepresentert i høyere utdanning. Det er særlig kvinners deltakelse i høyere utdanning som bidrar til å trekke opp mobiliteten blant etterkommerne. Også når man ser på yrkesdeltakelse, gjør etterkommere av innvandrere det vesentlig bedre enn innvandrerne sett under ett.
+
+Muligheter og levekår i Norge 1980–2020
+
+Den enkeltes levekår som voksen påvirkes av hvilke muligheter man har i livet, og hvordan den enkelte evner å benytte seg av disse. Over tid har nordmenns muligheter langs mange dimensjoner blitt bedre – det gjelder blant annet innenfor utdanning, helse, fritid, forbruk, inntekt og boforhold. Figur 5.10 viser hvordan en rekke levekårsindikatorer har utviklet seg for norske menn og kvinner de siste 40 årene. Figuren viser gjennomsnittlige verdier for norske menn, kvinner og husholdninger fra et år rundt henholdsvis 1980, 2000 og 2020. Unntaket er tallene for tid brukt på husarbeid som er fra henholdsvis 1970, 1990 og 2010, og boutgifter hvor nyeste oppdaterte tall er fra 2012.
+
+På 1980-tallet var det et fåtall av både kvinner og menn som hadde høyere utdanning – under 10 pst. for kvinner, og litt over 13 pst. for menn. Over halvparten av kvinnene hadde grunnskole som høyeste fullførte utdanning på denne tiden, og over 40 pst. av mennene. De fleste, 74 pst., eide sin egen bolig. 14 pst. av forbruksutgiftene i en vanlig husholdning gikk med til bolig, mens 20 pst. av inntekten ble brukt på mat. Det var betydelige forskjeller mellom kvinner og menn: Menn var i større grad yrkesaktive, de tjente mer og brukte mindre tid på husarbeid. Samtidig kunne menn forvente å leve betydelig kortere: drøyt 72 år, mot nesten 80 år for kvinner. Om lag 10 pst. av befolkningen hadde så lav inntekt at de kunne regnes som en del av gruppen med vedvarende lavinntekt.
+
+20 år senere, på 2000-tallet, hadde flere fått høyere utdanning, og det var like store andeler med høyere utdanning blant kvinner og menn. Dette gjenspeiles i stor grad i at andelen som avsluttet skolegangen etter grunnskolen, hadde gått ned sammenlignet med 1980-tallet. Noe færre menn enn i 1980, men flere kvinner, var i jobb. Pensjonsgivende inntekt for menn hadde økt i realverdi med 20 pst. sammenlignet med 1980, mens kvinners pensjonsgivende inntekt hadde økt med 67 pst. Dermed hadde kvinnene hentet inn en del av mennenes inntektsforsprang. Også på hjemmebane hadde ting jevnet seg noe ut – menn brukte litt mer tid på husarbeid enn 20 år tidligere, men viktigst var det at kvinner hadde redusert sin tidsbruk på husarbeid med over en time per dag i løpet av 20-årsperioden fra 1970 til 1990. Til gjengjeld brukte kvinner en knapp time mer enn i 1970 på inntektsgivende arbeid i løpet av en gjennomsnittsdag.
+
+Når vi nærmer oss 2020-tallet,<sup>1</sup> ligger pensjonsgivende inntekt for menn om lag 45 pst. over 1980-nivået, målt i realverdi. Kvinners pensjonsgivende inntekt har økt med om lag 150 pst., og utgjør dermed to og en halv gang nivået fra 1980. Menns inntektsforsprang har krympet fra 52 pst. til 18 pst.<sup>2</sup> Om lag 13 pst. av befolkningen regnes som en del av lavinntektsgruppen. Det er mange og sammensatte grunner til at andelen med vedvarende lavinntekt har økt, disse er omtalt i kapittel 5.3.2. Menn kan forvente å leve i drøyt 81 år, 9 år lenger enn i 1980, og kvinner i 85 år, fem år lenger enn i 1980. Nå har flere kvinner enn menn høyere utdanning: 39 mot 30 pst. Andelen med bare grunnskole har sunket til om lag 25 pst. for begge kjønn. 77 pst. eier sin egen bolig. På 2020-tallet er det fortsatt en noe høyere andel menn enn kvinner som er sysselsatt, og tidsbruken i inntektsgivende arbeid en gjennomsnittsdag er om lag en time mer for menn enn for kvinner (2010-tall). Både menn og kvinner har mer fritid i 2010 enn i 1990 og 1970. Fritiden økte fra om lag fem timer per dag i 1990 til over seks timer per dag i 2010. Menn og kvinner bruker nå nesten like mye tid på husarbeid.
+
+Generelt sett ser vi da at nordmenn lever lenger, har høyere utdanning og inntekt, og har mer fritid i dag enn på 1970- og 1980-tallet. Nordmenns gjeldsbelastning og andel av forbruket som benyttes til bolig har økt, mens andel av inntekten som går til mat, har gått ned. Til tross for at vi gjennom de siste 30 årene har sett noen tendenser til økt inntektsulikhet på makronivå, har det vært en betydelig utjevning av tilgangen på økonomiske ressurser mellom enkeltgrupper, særlig mellom menn og kvinner. Jevnere fordeling av muligheter kan bidra til bedre levekår for flere.
+
+Muligheter i Norge 1980–2020.<sup>1</sup>
+
+<sup>1</sup> Listen nedenfor gir en nærmere beskrivelse av indikatorene som er gjengitt i figur 5.10.
+
+– Forventet levealder: Forventet levealder ved fødsel. 1976–1980, 1996–2000 og 2019.
+
+– I jobb: Andel sysselsatte. AKU. 15–74 år. Prosent. 1980, 2000 og 2019.
+
+– Høyere utdanning: Andel personer 16 år og over med universitets- og høyskolenivå som høyeste fullførte utdanning. 1980, 2000 og 2019.
+
+– Timer brukt på husarbeid: Antall timer og minutter i løpet av et døgn brukt på husarbeid, vedlikeholdsarbeid og omsorgsarbeid. SSBs tidsbruksundersøkelse. 1970, 1990 og 2010.
+
+– Andel barn i barnehage: Barnehagedekning, 1–5år. 1980, 2000 og 2019.
+
+– Matutgifter: Utgifter til matvarer som andel av husholdningenes disponible inntekt. 1978, 2000, 2019.
+
+– Boutgifter: Utgift til bolig, lys og brensel per husholdning, som andel av forbruksutgifter. 1974–1976, 2000 og 2012.
+
+– Pensjonsgivende inntekt: Median pensjonsgivende inntekt. Fra 2015 er uføretrygd pensjonsgivende inntekt. 1986–2018. 2018-kroner.
+
+– Andel personer med lavinntekt: Andel personer med lavinntekt. EU-skala 60 pst.1986–2018. Prosent.
+
+Statistisk sentralbyrå.
+
+<sup>1</sup> Tallene gjelder 2018/2019.
+
+<sup>2</sup> Forspranget er regnet som differansen mellom menns og kvinners inntekter som andel av mennenes inntekt.
+
+\[Boks slutt\]
+
+Frischsenteret har gjennom flere artikler dokumentert endringer i den sosiale mobiliteten i Norge over tid. I studien *Economic Mobility Under Pressure,* sammenlignes den sosiale mobiliteten til barn født i Norge i årskullene 1952–1957 og 1970–1975. Sosial mobilitet er i denne studien operasjonalisert som samvariasjonen mellom foreldenes inntekter og sønnene og døtrenes utfall langs flere sosioøkonomiske variabler, herunder inntekt, sysselsetting, familieformasjon og dødelighet. For gutter født i perioden 1952–1975 har det vært en relativ stabil utvikling i inntektsmobiliteten, mens den har falt for jenter i de samme kohortene. Svekket inntektsmobilitet blant jenter må ses i sammenheng med kvinners inntog i arbeidsmarkedet som løftet inntektsmobiliteten for kvinner født på 50-tallet. Uavhengig av kjønn finner studien samtidig at det har vært en gradvis forverring i den økonomiske mobiliteten for de som er født i de fattigste familiene. Et eksempel er sysselsetting: For gutter født i 1952 som tilhørte de 5 pst. av husholdningene med lavest inntekt, var sannsynligheten for sysselsetting i alderen 34–40 år 9 pst. lavere enn for de som tilhørte de 5 pst. av husholdningene med høyest inntekt. For barn født i 1975 var denne forskjellen økt med 10 prosentenheter, til 19 pst.
+
+Graden av inntektsmobilitet varierer ikke bare mellom de ulike inntektsgruppene. Én studie viser at det også er synlige forskjeller i inntektsmobiliteten på tvers av kommuner, særlig for barn som vokser opp i lavinntektsfamilier.[^126]<sup>,</sup>[^127] Studien viser at inntektsmobiliteten, i absolutt forstand, er lavere i mer sentrale kommuner enn i mindre sentrale kommuner. Studien fra 2018 viser at kommunene med høyest absolutt mobilitet var konsentrert i vestlandsfylkene Rogaland, Hordaland, Sogn og Fjordane og Møre og Romsdal. Dette er kommuner hvor inntektene har økt forholdsvis mye de siste 30 årene, blant annet som følge av petroleumsvirksomheten. Studien viser også at kommunene med høy inntektsmobilitet ofte hadde mindre inntektsulikhet, mindre frafall fra videregående opplæring, mindre voldskriminalitet og færre enslige forsørgere.
+
+## Økonomisk ulikhet, tillit og samfunnsinstitusjonenes funksjonsmåte
+
+I faglitteraturen er det gjort flere forsøk på å belyse mulige sammenhenger mellom fordelingen av økonomiske ressurser og andre samfunnsforhold som for eksempel graden av tillit, politisk polarisering og økonomisk vekst. Det er krevende å avdekke slike koblinger, blant annet fordi man må kontrollere for et bredt spekter av bakenforliggende faktorer. Stor institusjonell variasjon mellom land kan også innebære at resultater fra ett land ikke er direkte overførbare til et annet.
+
+En studie av et utvalg OECD-land avdekker en samvariasjon mellom inntektsulikheten i et land og graden av inntektsmobilitet, se figur 5.11. Som figuren viser, er det oftere en svakere sammenheng mellom far og sønns inntekt som voksne i land med små inntektsforskjeller (for eksempel Danmark, Finland og Norge), enn i land med store inntektsforskjeller (for eksempel Brasil, Kina og USA). Det kan være flere årsaker til dette. For det første innebærer større inntektsspredning at man må gjøre et større inntektshopp for å utvise mobilitet. For det andre viser OECD[^128] at befolkningens utdanningsvalg påvirkes av inntektsulikheten: Gjennomsnittsmål for OECD-landene viser at en økning i inntektsulikheten reduserer sannsynligheten for at et barn fra en familie med lav utdanning gjennomfører høyere utdanning. I land hvor ulikheten er høy, pleier også matematikk- og leseferdighetene å være lavere blant barn med lavt utdannede foreldre. OECD finner også negativ samvariasjon mellom inntektsulikhet og arbeidsmarkedstilknytning, det vil si at høyere ulikhet går sammen med en lavere sannsynlighet for at personer med lavt utdannede foreldre har lønnsinntekt.
+
+Inntektselastisitet<sup>1</sup> mellom far og sønn og Gini-indeks for inntekt etter skatt.<sup>2</sup>
+
+<sup>1</sup> Inntektselastisiteten antar enn verdi mellom 0 og 1 og er her et mål på samvariasjonen mellom far og sønns inntekt i en gitt alder. En høy elastisitet mellom far og sønns inntekt innebærer at sønner av fedre med høy (lav) inntekt ofte selv har høy (lav) inntekt i voksen alder, og at denne samvariasjonen er sterk relativ til variasjonen i foreldres inntekt. Høy elastisitet utrykker følgelig lav mobilitet mellom generasjoner. En lav elastisitet peker i retning av høy mobilitet.
+
+<sup>2</sup> Gini-indeksen beskriver inntektsfordelingen i det aktuelle landet på midten av 1980-tallet eller begynnelsen av 1990-tallet. Figuren antyder at det er svakere sammenheng mellom far og sønns inntekt i en gitt alder, i land hvor ulikheten (Gini-indeksen) er lav.
+
+OECD (2018). A Broken Social Elevator? How to Promote Social Mobility.
+
+Økonomisk vekst er en sentral forutsetning for økt levestandard. Økonomisk vekst alene er imidlertid ikke tilstrekkelig for å sikre en likere fordeling. Forholdet mellom økonomisk vekst og fordeling er viet mye oppmerksomhet. I de nordiske landene har man i lang tid klart å kombinere økonomisk vekst og relativt jevn fordeling av inntektene. I andre land, som for eksempel USA, har medianinntekten nesten ikke økt siden 1990, mens de høyere inntektene har økt markant og den økonomiske veksten har vært relativt høy. Forholdet mellom økonomisk vekst og fordeling er sammensatt og påvirkes av sosiale og institusjonelle forhold i det enkelte land. På den ene siden kan utsiktene til høy fortjeneste styrke insentivene til å jobbe, investere i humankapital, ta risiko og drive frem innovasjon. På den andre siden kan store inntektsforskjeller blant annet føre til underinvestering i utdanning. Det gjør isolert sett at den samlede økonomiske aktiviteten blir lavere.
+
+Mellommenneskelig tillit og tillit til styringsinstitusjoner er viktig for den sosiale bærekraften i et samfunn. Gjennom koronapandemiens første faser har flere land med høyere mellommenneskelig tillit og tillit til styringsinstitusjoner hatt mindre omfattende smittespredning og lavere dødelighet, enn i land hvor tilliten er lav. Samhold og tillit reduserer kostnadene til kontroll og rettshåndhevelse og legger til rette for at markeder, demokrati og rettsstat kan fungere effektivt.
+
+I en rekke OECD-land har man over tid observert avtakende tillitsnivåer. Om dette er direkte resultat av økende inntektsulikhet, er imidlertid vanskelig å stadfeste. En studie fra IMF som baserer seg på data fra USA og en rekke europeiske land, konkluderer likevel med at økonomisk ulikhet har tydelig innvirkning både på graden av mellommenneskelig tillit og tilliten til styringsinstitusjonene i et land, særlig hvis det oppstår store forskjeller mellom personer med ellers like kvalifikasjoner.[^129]
+
+Store forskjeller i de sosioøkonomiske rammebetingelsene i et samfunn kan også gi enkeltpersoner makt og innflytelse som strider mot demokratiske idealer. Studier fra USA viser for eksempel at politikkutfall i liten grad sammenfaller med de politiske preferansene til personer med lave inntekter.[^130]<sup>,</sup>[^131] Ulik ivaretakelse av politiske interesser på tvers av økonomiske skillelinjer trekkes frem som en mulig forklaring på økende mistillit mot de sentrale amerikanske styringsinstitusjonene. Enkelte studier har også knyttet økt inntektsulikhet opp mot gryende mistillit mot internasjonale organisasjoner og samarbeidsavtaler, og økt innslag av proteksjonistisk politikk i noen land.[^132] Andre peker på at økt ulikhet reduserer samfunnets sammenbindingskrefter (den sosiale kohesjonen[^133]), samfunnsmedlemmenes opplevelse av «å være i samme båt» og deres støtte til kollektive prosjekter.
+
+Oppslutningen om sentrale styringsinstitusjoner avhenger av at befolkningen kan orientere seg om samfunn og politikk. Informasjonskløfter oppstår når folk har ulik tilgang på relevant informasjon. Digital teknologi er i dag blitt avgjørende for informasjonstilgang på mange områder. Studier peker på at digital kompetanse og digitale brukermønstre i noen grad følger sosiale bakgrunnsvariabler, særlig utdanning, og at dette kan bidra til forskjeller i enkeltgruppers gjennomslagskraft i det politiske systemet.[^134] Fra skoleåret 2020/2021 tas nye læreplaner for grunnskolen og videregående opplæring i bruk. Læreplanene legger opp til å styrke elevenes digitale ferdigheter og vektlegger kritisk tenkning og digital dømmekraft.
+
+Nordmenn og nordiske borgere har generelt stor tillit til ulike politiske institusjoner sammenlignet med andre europeere, men også hos oss har tilliten falt. Flere forskere har påpekt at det er kortere avstand mellom politikere og befolkningen i de nordiske landene enn i en del europeiske land, og at høye tillitsnivåer i noen grad kan forklares av disse landenes egalitære kulturer, og relativt små forskjeller i kombinasjon med sjenerøse velferdsordninger. Til tross for at nordmenn er i tillitstoppen i Europa, er det imidlertid synlige forskjeller i tilliten til de politiske institusjonene. Personer med lav utdanning og lave inntekter har generelt lavere tillit til styringsinstitusjonene enn de med høyere utdanning og høyere inntektsnivåer. Mellommenneskelig tillit og tillit til styringsinstitusjonene er også vesentlige forutsetninger for oppslutningen om likhetsskapende institusjoner som den norske velferdsmodellen.[^135] I den norske modellen rettferdiggjør inntektssikringsordningene og utjevnende velferdstjenester et forholdsvis høyt skattenivå. Dersom velferdssystemets evne til å jevne ut forskjeller i muligheter, deltakelse og levekår reduseres, kan også oppslutningen om skattenivået svekkes.[^136]
+
+## Strategier for å skape muligheter, motvirke ulikhet og utenforskap
+
+Regjeringen vil fortsette å jobbe for et samfunn med tillit, små forskjeller og muligheter for alle. Blir ulikheten i fordelingen av de økonomiske ressursene for stor, kan dette bidra til å forringe den enkeltes muligheter i livet og svekke viktige samfunnsinstitusjoner. Det er derfor et mål å redusere ulikhet og øke mulighetene for den enkelte til å delta og bidra i arbeids- og samfunnsliv.
+
+Regjeringens strategi for å bevare et samfunn med små forskjeller er presentert i Granavolden-plattformen og i flere stortingsmeldinger, og fulgt opp i de årlige budsjettene. Regjeringen prioriterer å bekjempe fattigdom, særlig blant barnefamilier. Regjeringen har målrettet tatt tak i faktorene som bidrar til utenforskap og inntektsulikhet, og systematisk prioritert kunnskap, kompetanse og tiltak rettet mot de som står utenfor arbeidslivet. Statistikken viser at det er en klar sammenheng mellom økonomisk utenforskap og deltakelse i arbeidslivet. For å beholde et samfunn med små forskjeller er det avgjørende at de som kan arbeide, i størst mulig grad er i jobb. Utdanning gir kvalifikasjoner for å delta i arbeidsliv og grunnlag for sosial mobilitet. I et ulikhetsperspektiv er det også viktig at alle har grunnleggende kompetanse og ferdigheter, og at skole- og utdanningssystemet gir folk de kvalifikasjonene som arbeidslivet etterspør. Innvandrere er overrepresentert i lavinntektsstatistikken. Blant enkelte innvandrergrupper er utdanningen og sysselsettingen lav. God integrering er et viktig tiltak mot ulikhet og utenforskap, og utdanning betyr mer for sysselsetting i innvandrergruppen enn selve innvandringsbakgrunnen. En vellykket integreringspolitikk er avgjørende for bærekraften i vårt velferdssamfunn, se nærmere omtale i kapittel 9. Regjeringen tar sikte på å legge frem en stortingsmelding med en helhetlig politikk for å forebygge utenforskap og fremme inkludering av flere i arbeids- og samfunnsliv våren 2021.
+
+Regjeringen vil følge opp FNs bærekraftsmål og egne målsetninger om å bevare et samfunn med små forskjeller og muligheter for alle med følgende strategi:
+
+- *Tidlig innsats som metode:* Barn og unge som sliter må få hjelp tidlig, slik at ingen blir hengende etter. Tidlig innsats i barnehage og skole er nøkkelen til kunnskap og mestring.
+
+- *Flere må fullføre og bestå:* I et samfunn som krever stadig mer formell kompetanse er det nødvendig at flere elever fullfører og består videregående opplæring. Regjeringen har som mål at 9 av 10 skal fullføre og bestå i 2030.
+
+- *Lære hele livet:* Skolesystemet skal gi alle en god grunnutdanning og den nødvendige kompetansen for å delta i arbeidslivet. Muligheter for kompetanseutvikling i løpet av arbeidslivet er viktig for at flere skal kunne stå lenger i jobb.
+
+- *Høy sysselsetting og lav ledighet:* Høy sysselsetting og et fleksibelt arbeidsliv er viktig for samlet verdiskapning og avgjørende for å redusere andelen som lever med lavinntekt. Inntektssikringsordningene må også utformes slik at de stimulerer til arbeid.
+
+- *Vellykket integrering:* Det viktigste for innvandrernes integrering er å styrke norskkunnskapene og kvalifikasjonene slik at de kan delta og bidra i arbeid og samfunnslivet.
+
+- *Utjevning av sosiale helseforskjeller:* Tiltak skal vurderes med hensyn til hvordan de påvirker livskvaliteten og helse i befolkningens og den sosiale fordelingen av helse.
+
+- *Et godt og effektivt skattesystem:* Skattesystemets viktigste bidrag til omfordeling er å finansiere brede og gode velferdstjenester og ordninger til sikring av inntekt. Skattesystemet skal også være vekstfremmende og legge til rette for styrket konkurransekraft og at det skapes flere nye og lønnsomme arbeidsplasser.
+
+- *Et velfungerende trygdesystem:* Trygdeordningene skal være et sosialt sikkerhetsnett. Samtidig må de ikke legge hindre i veien for deltakelse i arbeidslivet.
+
+- *Høy tillit og åpenhet:* Høy tillit, både mellom folk og til myndigheter, er viktig for en velfungerende økonomi og for den enkeltes livskvalitet. Åpenhet om myndighetenes arbeid bidrar til at befolkningen har tillit til beslutningene som tas.

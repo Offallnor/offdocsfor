@@ -1,1190 +1,250 @@
-# NOU 2015: 1, del 12 av 37 (side 139–150)
+# NOU 2015: 1, del 12 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 139]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-fra 1992 til 2013, og lengden varierer fra byområde
-til byområde (Hjorthol m.fl. 2014).
-Venables (2007) påpeker at dersom et infrastrukturtiltak i en by fører til at flere arbeidstakere kan pendle til byen, innebærer det at byen
-funksjonelt blir større. En produktivitetsgevinst
-kan da regnes som en positiv netto ringvirkning
-av transporttiltaket. En fullstendig analyse av
-transporttiltaket må også inkludere negative virkninger av økt trengsel og kødannelse, som vil
-trekke i motsatt retning. Dette vil særlig være tilfelle i større byområder der det allerede er stor
-trafikk og innpendling, og der de marginale gevinstene fra et større arbeidsmarked kanskje er mindre enn effekten ville vært for mindre arbeidsmarkeder.
-Den samfunnsøkonomiske nytten av en infrastrukturinvestering blir gjerne vurdert i en nyttekostnadsanalyse, som oppsummerer effekten for
-aktører som er direkte berørt av et tiltak, målt i
-kroner. Noen prosjekter vil imidlertid kunne gi
-ringvirkninger av en viss betydning i andre markeder enn transportmarkedene, som for eksempel
-i arbeidsmarkedet, eiendomsmarkedet og i markeder for de varer og tjenester som bruker transporttjenester (NOU 2012: 16).
-Transporttiltak i et område med uutnyttede
-stordriftsfordeler kan for eksempel gi opphav til
-produktivitetsvirkninger av økt geografisk tetthet.
-Slike virkninger kan komme som følge av et mer
-velfungerende arbeidsmarked, bedre markedskoplinger i verdikjeden, og kunnskapsspredning i
-nettverk (Duranton og Puga 2004).
-Skogstrøm m.fl. (2013) sammenligner tre konkrete veiutbygginger (Lofast, Eiksundsambandet,
-E18 Grimstad-Kristiansand) med kontrollgrupper
-av kommuner som ikke ble berørt av utbygginger.
-De ser på forskjeller i verdiskaping per ansatt i
-kommuner som er berørt av veiutbygging (treatment-gruppen) og kommuner som ikke er berørt
-(kontroll-gruppen).19 De konkluderer med at det
-er sterke produktivitetseffekter for både E18
-Grimstad-Kristiansand og Eiksundsambandet,
-«selv om sistnevnte effekt er preget av at de
-berørte kommunene har en underliggende produktivitetsvekst som er høyere enn resten av regionen» (Skogstrøm m.fl. 2013).20 For Lofast finner
-de ingen produktivitetsgevinster ved utbyggin19
-
-Menon bruker verdiskaping per sysselsatt i faste priser
-som produktivitetsmål (dvs. bruttoprodukt eller differenansen mellom omsetning og vare- og tjenestekostnadene).
-20
-Menon viser til at det er utfordringer knyttet til å finne relevante treatment- og kontrollgrupper, uten at dette problematiseres nærmere.
-
-139
-
-Kapittel 7
-
-gen, til tross for redusert reisetid. De konkluderer
-med at utbygginger som forbinder små kommuner med lange reisetider har lavere gevinster enn
-utbygginger som binder kommuner sammen til
-ett funksjonelt arbeidsmarked eller øker samhandlingen i et eksisterende arbeidsmarked.
-Henderson og Wang (2007) argumenterer for
-at kommunale myndigheter må stimulere til utvikling av nye byer, bl.a. gjennom bedre arealutvikling og finansiering av ny infrastruktur slik at
-eksisterende småbyer kan vokse til større byer.
-
-7.3.2 Agglomerasjonsulemper og transport
-Som nevnt kan urbanisering også skape agglomerasjonsulemper. Konsentrasjon av foretak og folk
-skaper trengsel, press på infrastruktur og tjenester, samt kostnader i form av høye lønninger og
-eiendomspriser (Puga 2010). Slike agglomerasjonsulemper kan redusere produktivitetsgevinstene ved urbanisering. Flere studier påpeker at
-det er grenser for agglomerasjonsfordeler (Rizov
-m.fl. 2012), fordi trengsel påvirker produktivitetsvekst negativt. Trengsel og kø i urbane transportsystemer er en kilde til ineffektivitet for den
-enkelte arbeidstaker gjennom økt pendlertidsbruk (Urbanet Analyse 2011). Andre ulemper
-med urbanisering kan være forurensing og økt
-kriminalitet (Glaeser og Gottlieb 2008). For
-mange typer økonomisk aktivitet er det ikke optimalt med en svært urbanisert lokalisering.
-Norges bystruktur er relativt unik i internasjonal sammenheng, med mange småsteder og småbyer og kun én storby. Likevel ser man også her
-tendenser til agglomerasjonsulemper i form av
-økende trafikkproblemer, særlig i Osloregionen
-(Urbanet Analyse 2011, Røed Larsen og Sommervoll 2003). Pöyry (2012) har beregnet at kostnadene for næringslivet ved kø og forsinkelser på
-E18-vestkorridoren beløper seg til 30 mrd. kroner
-fram mot 2030. Hvis ikke byområdenes transportsystem fungerer godt nok, gir dette køkostnader
-for arbeidspendlere og godstransporten (Urbanet
-Analyse 2011, Pöyry 2012).
-En viktig forklaring på trafikkøkning i de store
-byområdene er at befolkningen vokser og at veikapasiteten samtidig øker. Forskningen er tydelig
-på at utvidet veikapasitet genererer ny trafikk
-utover det befolkningsveksten skulle tilsi (Downs
-2004, Lian 2005). Bedre veier gjør det mer attraktivt å velge bil framfor andre transportformer. På
-sikt vil et bedret overordnet veisystem og nye
-veier gjøre det mer attraktivt å bruke personbil til
-pendling over lengre avstander og kunne bidra til
-byspredning gjennom å påvirke lokaliseringsvalg
-
-[Side 140]
-
-140
-
-Kapittel 7
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-(Strand og Langmyr 2011). Kapasitetsøkninger i
-en del av transportsystemet vil kunne medføre
-kødannelse i andre flaskehalser og forverre situasjonen i hele området (Braess 1969). Dagens
-bypakker inneholder til dels tiltak som vil gi økt
-veikapasitet på enkelte strekninger, men mange
-av tiltakene på vei er miljøtiltak, for eksempel å
-bygge tunnel eller bedre framkommeligheten for
-kollektivtransport, sykkel og gange.
-Hvor stor effekten av kapasitetsutvidelser vil
-være, vil også avhenge av andre tiltak, slik som
-forbedret kollektivtilbud, tilgang på parkeringsplasser og fortetting i byggesonen og nær sentrum. Dette forklarer hvorfor Oslopakke 2 og 3
-ikke førte til like stor økning i trafikken som Bergenspakken (Lian 2005).
-Ovenstående er eksempler på at det oppstår
-effektivitetstap i transporten ved mye bilbruk og
-dårlig utbygd kollektivtilbud. Bypolitikk og arealplanlegging som legger til rette for riktig lokalisering av boliger og arbeidsplasser og gir grunnlag
-for høy kollektivdekning, er derfor helt sentralt
-for et kostnadseffektivt transportsystem. Dette er
-en forutsetning for å kunne ta ut produktivitetspotensialet uten agglomerasjonsulemper i store og
-tette byer.
-Dette er en strategi som også nylig er vektlagt
-av den internasjonale kommisjonen for økonomi
-og klima. De legger vekt på at byer er en nøkkel
-til økt produktivitet globalt, og understreker at «to
-unlock a new wave of sustained, long-term urban
-productivity improvements, cities will need to
-shift to compact, connected and coordinated
-urban development, termed the «3C model of
-urban development»21. En slik vekst innebærer
-fortetting og funksjonsblanding med sosialt blandede nabolag og nærhet til det man trenger i hverdagslivet. Investeringer i infrastruktur må knyttes
-opp mot smartere transportsystemer som kan forbinde og utnytte de økonomiske fordelene mer
-kompakte byer gir. Betydningen av god koordinering mellom ulike styringsnivå understrekes som
-særlig viktig for en samordnet planlegging, både i
-offentlig, privat og sivil sektor.
-En byutvikling som legger opp til fortetting
-rundt trafikknutepunkt, vil gi mindre bilbruk og
-bilkø, som igjen reduserer kostnadene for de som
-er på veiene. Med effektiv arealplanlegging, framkommelighet for kollektivtransporten og restriksjoner på biltrafikken kan man også redusere klimautslippene betydelig (Urbanet Analyse 2012).
-
-21
-
-The Global Commision on Economy and Climate 2014:9
-Ch. 2 Cities http://newclimateeconomy.report/
-
-Arealplanlegging som tar hensyn til effekten
-av kommende klimaendringer, er dessuten en
-nøkkelfaktor for reduksjon av økonomiske kostnader ved global oppvarming (European Environment Agency 2012, Rhodium Group 2014).
-
-7.3.3
-
-Styringsutfordringer i byområder
-knyttet til areal og transport
-Den sterke befolkningsveksten som er ventet i
-byområdene de nærmeste årene, øker behovet for
-rask og helhetlig planlegging av arealbruk, transport, infrastruktur, næringsområder og boligområder.22
-Mesteparten av befolknings- og sysselsettingsveksten har kommet og er ventet å komme i områder med sterkt fragmentert kommuneinndeling.
-Flerkommunale byområder skaper særlig utfordringer med å legge til rette for areal- og transportløsninger som ser boligbygging, næringsetableringer og transportløsninger i sammenheng.
-Videre er ansvaret for virkemidler for en samordning av areal-, bolig- og transportplanlegging fordelt på flere sektormyndigheter og forvaltningsnivåer. Det er fylkeskommunen som har ansvar for
-kollektivtransporten og fylkesveiene, mens store
-statlige aktører som Statens vegvesen, Jernbaneverket og NSB har ansvar for nasjonale vei- og
-baneløsninger. Samferdselsdepartementet har i
-sin tur ansvar for kjøp av togtjenester (Ekspertutvalg for kommunestruktur 2014).
-Når planer og tiltak som berører større funksjonelle regioner skal behandles og vedtas i flere
-kommuner, setter det store krav til gode planprosesser. Ellers kan planprosessene bli krevende og
-langvarige. OECD (2014f) viser at mange kommuner i et funksjonelt storbyområde reduserer produktiviteten. Utregninger indikerer at sammenlignet med byregioner på samme størrelse og i
-samme land, så vil en byregion med dobbelt så
-mange kommuner ha 3,4 pst. lavere produktivitet,
-sammenlignet med byregionen med halvparten så
-mange kommuner. Denne effekten kan bli redusert gjennom forekomsten av et styringsorgan for
-storbyområdet, med særlig ansvar for transport,
-areal og regional utvikling.
-For de ulike byområdene i Norge er det ulike
-organisatoriske utfordringer knyttet til en samordnet areal- og transportplanlegging:
-– I hovedstadsområdet skjer planleggingen på
-fylkesnivå og i de 22 kommunene i Oslo og
-Akershus. Kollektivtransporten er organisert
-gjennom et felles selskap, Ruter, eid av Oslo
-22
-
-Jf. Ekspertruppe for Kommunereform (2014).
-
-[Side 141]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-–
-
-–
-
-kommune og Akershus fylkeskommune, mens
-NSB er ansvarlig for regionale togruter. Gjennom Plansamarbeidet mellom Oslo og Akershus utarbeides en felles areal- og transportplan
-for Oslo og Akershus. I Akershus vedtas planen i fylkestinget, og denne planen vil da være
-retningsgivende for kommunene i Akershus.
-Utfordringen for hovedstadsregionen vil bl.a.
-være i hvilken grad de regionale føringene følges opp i de enkelte kommunene, og i hvilken
-grad de kommunale arealplanene bygger opp
-under et kollektivtilbud med hyppige avganger
-og kortere og mer effektive reiseveier gjennom fortetting i sentrale kollektivknutepunkter. Dette reiser særlige utfordringer for organisering av oppfølgingen av den regionale
-areal- og transportplanen.
-Regionsentrene i Norge er større byer med en
-tydelig rolle som dominerende bykommune i
-regionen, slik som Bergen, Trondheim,
-Stavanger, Kristiansand og Tromsø. Disse regionene har flere mindre kommuner rundt regionsentra med betydelig innpendling. I disse
-byregionene vil det kunne være konflikt mellom fortetting og sentrumsnær utbygging i den
-dominerende bykommunen og bosetting og
-lokalisering av større arbeidsplasser i omlandskommunene. Samtidig vil regionsenteret med
-sin dominerende stilling kunne være en tydelig
-vekstmotor for hele byregionen. Utfordringen
-knyttet til areal- og transportplanleggingen i
-disse områdene vil, med dagens kommunestruktur, særlig være avveiningen mellom
-omegnskommunenes ønske om etableringer i
-egen kommune og tilrettelegging for effektiv
-arealbruk i byregionen. Samtidig vil disse byregionene måtte avklare prioriteringen av midler
-til kollektivtransport i fylket, mellom bysentra
-med godt trafikkgrunnlag på enkelte strekninger, kollektivdekning mellom sentrene i regionene og fylkesdekkende kollektivtransport.
-Byregioner med flere mindre byer vil typisk
-være regioner med flere små og mellomstore
-byer i en arbeidsmarkedsregion, slik som Vestfoldbyene, Grenland, Buskerudbyene og
-Nedre Glomma. I disse byene vil det være for
-liten befolkning til å skape et godt kollektivtilbud internt i kommunene, hvor de fleste reiser
-foregår (Strand m.fl. 2009). Bilandelen av reiser dominerer derfor. Samtidig er avstanden
-mellom byene i disse regionene så stor at byregionen framstår som lite tett og for langt unna
-de regionale senterne til at disse vil kunne
-være vekstmotor for byene. Utfordringen knyttet til areal- og transportplanleggingen i disse
-
-141
-
-Kapittel 7
-
-byregionene vil, med dagens kommunestruktur, særlig være samordning av arealplanleggingen på tvers av kommunegrensene og konkurranse om lokalisering av boliger, handel og
-arbeidsplasser. I slike byregioner vil det være
-færre felles og flere motstridende interesser
-knyttet til regional planlegging.
-Det er en utfordring at enkelte av de mellomstore
-byene og mindre tettsteder kan ha lokale interesser for lokal vekst og bosetting som samsvarer
-dårlig med regionens mer overordnede interesse
-for et effektivt transportsystem. Det er dyrt å tilrettelegge for et godt kollektivtransportsystem i
-områder i storbyområdenes utkant med lite trafikkgrunnlag, og det er også dyrt å sikre bilbasert
-tilgjengelighet (Urbanet Analyse 2011). Byer
-rundt hovedstaden som ikke prioriterer fortetting,
-bidrar i prinsippet til mindre produktivitet ved at
-de skaper behov for mer kostnadskrevende transportløsninger, enten ved økt veikapasitet og tilknytningskostnader, eller ved at tilskuddsbehovet
-per kollektivreisende blir høyere (Bekken m.fl.
-2003).
-Mange norske studier viser at det er en
-avstand mellom nasjonale mål for samordnet
-areal- og transportplanlegging og hva som er oppnådd på området, og at norske bysentra har en
-relativt lav fortetting (Nielsen m.fl. 2000, Leite
-m.fl. 2008, Civitas 2014, Asplan Viak 2013). En vertikal og horisontal segmentering i transportsektoren kan forklare hvorfor en ikke oppnår en slik
-samordning av areal- og transportplanleggingen.
-Den vertikale segmenteringen fører til at transportmyndighetenes ansvar er delt på ulike nivåer
-(kommune, fylke og stat), mens den horisontale
-segmenteringen innebærer at ulike sektorer på
-samme nivå har ansvar for hvert sitt delområde.
-Regional samstyring er av betydning for å redusere avstanden mellom nasjonale mål og det som
-faktisk blir bestemt, men et sterkere regionalt
-nivå er ikke uten videre tilstrekkelig. Det knytter
-seg mange utfordringer til ulike regionale styringsmodeller som hjelpemiddel til å nå nasjonale
-mål om en mer bærekraftig utvikling innen arealog transportplanlegging (Leite m.fl. 2008).
-Ekspertutvalget for kommunestruktur (2014)
-la avgjørende vekt på at kommunene måtte
-utgjøre funksjonelle områder, og at de hadde en
-viktig rolle i areal- og transportplanleggingen.
-Utvalget konkluderte med at dagens samarbeidsformer ikke gir gode helhetlige løsninger, og
-anbefalte kommunesammenslåinger i flerkommunale byområder, ved at
-
-[Side 142]
-
-142
-
-NOU 2015: 1
-
-Kapittel 7
-
-–
-–
-
-Produktivitet – grunnlag for vekst og velferd
-
-Et tettsted (slik dette er definert i Statistisk
-sentralbyrås tettstedsdefinisjon) i sin helhet
-bør ligge i én kommune.
-Et tett integrert arbeidsmarked bør utgjøre én
-kommune.
-
-Utvalget mente at juridisk forpliktende interkommunalt samarbeid, økt myndighet til det regionale
-nivået eller økt bruk av statlig plan, er dårlige
-alternativer til kommunesammenslåing. Samtidig
-vil det, uavhengig av kommunestruktur, også i
-framtiden være nødvendig med samordning på
-tvers av forvaltningsnivåer og sektorer for å motvirke agglomerasjonsulemper som skyldes
-byspredning,23 og mangelfull samordning mellom
-arealplanlegging og transport. Dette siste gjelder
-23
-
-Det vil si at byene vokser ut i flere retninger og legger
-beslag på stadig større areal, ofte med lav utnyttelsesgrad.
-
-særlig i Osloområdet, der det også etter eventuelle endringer i kommunestruktur vil være flere
-primærkommuner innenfor et felles bo- og
-arbeidsmarked.
-Gjennom Nasjonal transportplan for 2014–
-2023 er det vedtatt å inngå helhetlige bymiljøavtaler med de største byregionene som nytt virkemiddel for å sikre samordning av virkemidler for å
-nå klimaforlikets mål om at veksten i persontransport i storbyområdene skal skje med kollektivtransport, bruk av sykkel og til fots (Meld. St. 26
-(2012–2013)). For å inngå bymiljøavtale må byområdene ha en regional eller interkommunal arealog transportplan som bidrar til å nå målene om
-nullvekst i biltrafikken. Vektlegging av arealdimensjonen i bymiljøavtalene er ny i forhold til
-dagens virkemidler knyttet til bypakker og belønningsordning for miljøvennlig bytransport, jf.
-kapittel 18 om samferdselssektoren.
-
-[Side 143]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-143
-
-Kapittel 8
-
-Kapittel 8
-
-Omstilling og vekst i norsk næringsliv
-Økonomien er i stadig endring. Utviklingen i teknologi, endringer i organisasjonsformer, endrede etterspørsels- og konkurranseforhold samt endringer i
-økonomiske rammebetingelser, fører til at bedrifter
-vokser eller avtar i betydning og at næringsstrukturen endres over tid. Siden 1970 har nesten all vekst
-i sysselsettingen skjedd i privat og offentlig tjenesteyting i Norge. Åtte av ti jobber i dag i tjenesteytende
-sektor. Denne utviklingen ventes å fortsette, også
-som et resultat av vekst i omsorgssektoren. Dette er
-gjerne jobber der relasjoner mellom mennesker er
-det sentrale, og der mulighetene for økt produktivitet
-kan være mer begrensede. I mange øvrige deler av
-tjenestesektoren er imidlertid potensialet for økt produktivitet trolig like stort som i vareproduksjon.
-Varehandel har for eksempel hatt sterkere produktivitetsvekst enn industriproduksjon siden 1970. Det
-er bygget opp en petroleumsrettet industri gjennom
-de siste tiårene, mens tradisjonell eksportindustri
-har avtatt i betydning. Dette har gjort Norge sårbart for svingninger i aktivitetsnivået på norsk sokkel. Når aktiviteten i petroleumsrettede næringer
-etter hvert avtar, må andre eksportnæringer bygges
-opp. På lengre sikt kan Norge være avhengig av å
-omstille økonomien mot mer sammensatte og komplekse verdikjeder. Det er allerede sterk vekst på nye
-områder i industri og eksport som lover godt for
-framtidig omstilling.
-Overføring av arbeidskraft fra virksomheter
-eller sektorer med lav produktivitet til virksomheter
-eller sektorer med høyere produktivitet gir grunnlag
-for bedre utnyttelse av samfunnets ressurser. Slike
-omstillingsprosesser, sammen med intern vekst i
-foretak, er viktige kilder til produktivitetsvekst og
-velstandsutvikling. Nyere forskning er opptatt av
-betydningen av bedriftsledelse og generelt arbeidsmiljø for produktivitet.
-Norge har fram til nå lykkes godt med å omstille
-økonomien til skiftende omstendigheter. En godt
-utdannet og omstillingsvillig arbeidsstyrke og rammevilkår for næringslivet som støtter opp under
-omstilling, har vært viktig. Samtidig er det bekymringsfullt at mange står utenfor arbeidsmarkedet.
-Noe av dette kan skyldes at omstillingene har gjort
-
-det vanskeligere for de med en løsere tilknytning til
-arbeidsmarkedet å få innpass. Med omstillingene
-norsk økonomi står overfor i årene framover, blir
-det viktig å sikre at omstillingskostnader ved at
-mange forblir utenfor arbeidsmarkedet reduseres.
-
-8.1
-
-Næringssammensetningen er
-i stadig endring
-
-Som i andre industrialiserte land har både sysselsetting og verdiskaping innen tjenesteytende
-næringer økt de siste tiårene i Norge, mens primærnæringene og industrien har avtatt i betydning, jf. figur 8.1. I dag er de tjenesteytende næringene klart størst, målt ved både verdiskaping og
-sysselsetting. Nesten all sysselsettingsvekst siden
-1970 har skjedd i offentlig sektor eller privat tjenesteyting. Teknologisk utvikling og stadig tettere
-økonomiske forbindelser med andre land har
-vært viktige drivkrefter bak denne utviklingen. I
-tillegg har økt inntekt og levestandard bidratt til
-økt etterspørsel etter tjenester. Økt kvinnelig
-yrkesdeltakelse har også gjort at mye tjenesteproduksjon er flyttet fra hjemmene til markedet. Sysselsettingsveksten har vært særlig sterk i kunnskapsbaserte næringer.
-Målt som andel av sysselsettingen utgjorde
-industrien om lag 20 pst. i 1970 mot rundt 10 pst. i
-2013. Mer effektive produksjonsmetoder, automatisering og bruk av ny teknologi har ført til at
-færre ansatte er direkte knyttet til industriproduksjonen. Samme utvikling har gjort seg gjeldende
-hvis man ser på industriens andel av samlet bruttonasjonalprodukt, jf. figur 8.2. Enkelte tjenester
-som tidligere ble utført av egne ansatte, som rengjøring og kantinedrift, har i økende grad blitt
-kjøpt fra selskaper i tjenesteytende sektor. I tillegg
-er arbeidsintensiv produksjon i Norge blitt flyttet
-til lavkostland.
-Det har også vært endringer i sammensetningen av industrien. Det har blitt bygget opp en leverandørindustri til petroleumsnæringen de siste tiårene som har vokst, mens den tradisjonelle
-
-[Side 144]
-
-144
-
-NOU 2015: 1
-
-Kapittel 8
-
-Produktivitet – grunnlag for vekst og velferd
-
-Endringer i sysselsetting
-Primærnæringer
-2000 - 2013
-
-Industri og bergverk
-
-1970 - 2013
-
-Bygg og anlegg
-Varehandel og reparasjon av motorvogn
-Informasjon og kommunikasjon
-Finansierings- og forsikringsvirksomhet
-Faglig, vitenskapelig og teknisk tjenestyting
-Forretningsmessig tjenesteyting
-Offentlig forvaltning
-Resten
--200
-
--100
-
-0
-
-100
-
-200
-
-300
-
-400
-
-500
-
-600
-
-Figur 8.1 Endring i sysselsetting i periodene 1970–2013 og 2000–2013. 1 000 personer
-Kilde: Statistisk sentralbyrå.
-
-Næringssammensetning i Norge1
-
-Næringssammensetning i de private
-tjenesteytende næringene2
-4,9
-5,2
-2,6
-
-19,8
-
-18,6
-7,8
-
-23,5
-
-1,6
-
-14,2
-
-12,8
-7,7
-40,7
-
-8,0
-
-10,4
-
-7,8
-3,6
-
-Utvinning av råolje og naturgass, rørtransport og
-utenriks sjøfart
-Primærnæringer
-Industri og bergverk
-Annen vareproduksjon ekskl. primærnæringer
-Tjenester inkl. boligtjenester
-Offentlig forvaltning
-
-10,8
-
-Varehandel
-Bank og forsikring
-Informasjon og kommunikasjon
-Samferdsel
-Overnatting og servering
-Omsetning og drift av fast eiendom
-Faglig, vitenskapelig og teknisk tjenesteyting
-Forretningsmessig tjenesteyting
-Kultur, underholdning og annen tjenesteyting
-Undervisning, helse og omsorg
-Tjenester tilknyttet olje og gassutvinning
-
-Figur 8.2 Næringssammensetning i Norge og i privat tjenesteytende næringer 2013
-1
-
-Prosent av BNP.
-Prosent av samlet bruttoprodukt i private tjenesteytende fastlandsnæringer (ekskl. boligtjenester).
-Kilde: Statistisk sentralbyrå.
-2
-
-[Side 145]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-eksportindustrien har avtatt i betydning. Om lag
-halvparten av de ansatte i industrien arbeider i
-dag i verfts- og verkstedsnæringene, der mange
-er leverandører til petroleumssektoren, og i
-underkant av 10 pst. jobber i den tradisjonelle
-eksportindustrien. Den tilsvarende sysselsettingsandelen for den norske næringsmiddelindustrien,
-som i stor grad er en skjermet næring, er om lag
-20 pst., som er om lag dobbelt så høyt som i Sverige der denne næringen i større grad er utsatt for
-internasjonal konkurranse.
-Petroleumsnæringens betydning for norsk
-økonomi har vokst kraftig siden begynnelsen av
-1970-tallet. Næringen er både svært lønnsom og
-kapitalintensiv. I 2013 sto næringen for rundt en
-firedel av den samlede verdiskapingen i Norge,
-mens andelen av sysselsettingen var på vel 1 pst.
-Ringvirkningene av næringen er imidlertid store,
-og ifølge beregninger gjort i Statistisk sentralbyrå
-av Eika m.fl. (2010) var rundt 8 pst. av alle sysselsatte i Norge i 2009 enten direkte eller indirekte
-knyttet til leveranser til petroleumsvirksomheten
-og i selve petroleumsvirksomheten. Utsikter til
-lavere aktivitet i petroleumsnæringen, bl.a. som
-følge av en lavere oljepris, vil påvirke andre deler
-av norsk næringsliv og kreve omstillinger i økonomien, jf. nærmere omtale i kapittel 3.
-Som påpekt i kapittel 4 er det vanskelig å
-beregne produktiviteten i petroleumssektoren
-ettersom tømmingen av olje og gass, som er ikkefornybare naturressurser, ikke regnes med i faktorinnsatsen, og en stor del av produksjonsverdien i næringen er såkalt grunnrente.
-Rystad Energy (2014) har analysert produksjons- og sysselsettingsutviklingen i olje- og oljeserviceselskaper i Norge fra oppstarten i 1970 og
-til i dag. Totalproduksjon per sysselsatt har
-utviklet seg gjennomgående svakt siden 1970-tallet, med unntak av tiåret fra 1990 til 2000, som var
-preget av et hardt kostnadspress i oljeindustrien
-og stor oppmerksomhet om effektivitet blant operatørene. En del av fallet i produksjonen per sysselsatt på 2000-tallet kan ifølge Rystad Energy
-skyldes økte krav til dokumentasjon, rotasjonsordninger som krever flere ansatte og økte krav til
-helse, miljø og sikkerhet. Utover på 2010-tallet
-skyldes fallet i produksjon per sysselsatt i tillegg
-at feltene som bygges ut er mindre og mer kostnadskrevende per utvunnet enhet, og at utnyttelsen av produksjonskapasiteten på flere av de store
-feltene går ned etter hvert som produksjonen
-reduseres.
-Den senere tiden har petroleumsselskapene
-hatt økt oppmerksomhet på kostnadskontroll og
-økt effektivitet i produksjonen. Dette har bl.a.
-
-145
-
-Kapittel 8
-
-sammenheng med utsiktene til lavere aktivitet
-framover og i den senere tid lavere oljepriser, jf.
-nærmere omtale i kapittel 3. Når selskapene ser ut
-til å kunne kutte kostnadene betydelig, kan det
-tyde på at noe av den sterke kostnadsveksten og
-den svake produktivitetsutviklingen de siste årene
-har vært knyttet til svak kostnadskontroll og
-svært god lønnsomhet i lang tid. Blant annet kan
-riggrater reagere raskt på endringer i oljeprisen,
-slik vi bl.a. så i 2014. Det kan være vanskeligere å
-redusere andre kostnadskomponenter, som lønn
-og kostnader knyttet til arbeidstidsordninger, like
-raskt og like mye.
-Ifølge Rystad Energy (2014) må man forvente
-en fortsatt negativ utvikling i produksjon per sysselsatt i petroleumssektoren de neste tiårene.
-Samtidig finnes det mulige tiltak for å bremse
-denne nedgangen. Ett slikt tiltak er å innføre nye
-kontraktsmodeller som gir insentiver til hurtighet
-og effektivitet. I mange prosesser tar dokumentasjonsarbeidet svært mye tid. Det er få standardiseringer, og leverandører må ofte tilpasse seg fordyrende krav som egentlig ikke er vesentlig for
-anvendelsen. Videre pekes det på at borehastigheten kan økes gjennom økt bruk av parallellitet i
-arbeidsprosessene, teknologisk innovasjon som
-sikrer kontinuerlig framdrift og belønningstiltak
-som stimulere ansatte til hurtighet og presisjon.
-Både Rystad Energy (2014) og Riggutvalget
-(2012) trekker fram at mer fleksible arbeidstidsordninger kan gi økt produktivitet og lønnsomhet,
-jf. omtale i kapittel 12.
-Tjenesteytende næringer har stått for den største veksten i eksporten fra fastlandsøkonomien de
-senere årene, særlig siden 2000. Samtidig er
-norsk eksport blitt stadig mer knyttet opp mot
-petroleumsvirksomhet, og den er derfor i økende
-grad blitt sårbar for svingninger i oljeprisen. Leverandørbedriftene eksporterte ifølge Mellbye m.fl.
-(2012) for 107 mrd. kroner i 2011, tilsvarende
-18,5 pst. av den samlede eksporten utenom råolje
-og naturgass. En del av eksporten fra disse bedriftene går trolig som innsats i produksjon på verft i
-andre land som eksporteres til norsk sokkel.
-Dette forsterker leverandørbedriftenes avhengighet av aktiviteten på norsk sokkel og utviklingen i
-oljeprisen.
-I The Atlas of Economic Complexity (2013)
-pekes det på at nivået på økonomisk kompleksitet
-i dag kan bidra til å predikere framtidig økonomisk vekst. Som omtalt i kapittel 5, kommer
-Norge et godt stykke ned på rangeringen for økonomisk kompleksitet. Resultatene indikerer at
-Norge er særlig sårbar for reduksjon i aktivitet i
-oljesektoren, ettersom Norge har færre ulike
-
-[Side 146]
-
-146
-
-NOU 2015: 1
-
-Kapittel 8
-
-Produktivitet – grunnlag for vekst og velferd
-
-eksportprodukter enn landene med høyest kompleksitet i undersøkelsen. På lengre sikt, med fall i
-oljerelatert eksport, indikerer studien at økonomisk vekst i Norge kan avhenge av en omstilling
-mot produksjon og eksport av mer komplekse
-produkter enn i dag.
-Den markerte veksten i både verdiskaping og
-sysselsetting i tjenesteytende næringer de siste
-tiårene gjør produktivitetsutviklingen i disse
-næringene særlig viktig for den samlede produktivitetsveksten i økonomien.
-Som beskrevet i kapittel 4, er det særlig de private tjenesteytende næringene som har bidratt til
-nedgangen i produktivitetsveksten i fastlandsnæringene etter 2005. Det var også i disse næringene
-produktivitetsveksten var særlig sterk på 1990-tallet. Nedgangen i produktivitetsveksten rundt 2005
-kan ha både strukturelle og konjunkturelle årsaker. De underliggende årsakene til nedgangen er
-viktige for produktivitetsveksten framover.
-Gjennom å skille ut noen tjenesteytende sektorer som har hatt særlig sterk produktivitetsvekst,
-kan man få et bedre bilde av om utviklingen i produktiviteten i tjenesteyting domineres av noen få
-sektorer, eller om utviklingen er nokså lik i de
-ulike tjenesteytende sektorene.
-Som figur 8.3 illustrerer har veksten i produktiviteten siden 1970 i tjenesteytende næringer blitt
-holdt oppe av sektorene varehandel, bank og forsikring og IKT. For hele sektoren privat tjenestey-
-
-Produktivitetsutvikling i privat
-tjenesteyting
-300
-280
-260
-240
-220
-
-300
-Privat tjenesteyting
-
-280
-
-Privat tjenesteyting
-utenom varehandel, IKT
-og bank og forsikring
-
-260
-240
-220
-
-200
-
-200
-
-180
-
-180
-
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-100
-
-1970
-
-1980
-
-1990
-
-2000
-
-2013
-
-Figur 8.3 Utvikling i arbeidsproduktivitet i private tjenesteytende fastlandsnæringer. Indeks
-1970 = 100
-Kilde: Statistisk sentralbyrå.
-
-ting var den gjennomsnittlige, årlige produktivitetsveksten fra 1971 til 2013 2,3 pst. og utenom
-disse tre sektorene bare 0,9 pst. De tre sektorene
-utgjør om lag halvparten av verdiskapingen i private tjenesteytende fastlandsnæringer, jf. figur 8.2.
-Den sterke veksten i produktiviteten i varehandelen på 1990-tallet kan knyttes til hardere konkurranse, kjededannelse, avvikling av småbutikker til
-fordel for store kjøpesentre og økt bruk av IKT i
-næringen, som omtalt i kapittel 4. Dette er en
-utvikling Norge deler med mange andre land,
-men fordi den trolig startet fra et lavere produktivitetsnivå i Norge, var mulighetene til å ta ut slike
-gevinster større i Norge enn i mange andre land,
-og produktivitetsnivået i varehandelen har nærmet seg nivåene i de landene som har ligget lengre framme, jf. Brasch (2014). Også for bank og
-forsikring er det tatt ut store produktivitetsgevinster gjennom 1990-tallet og første halvdel av 2000tallet. Dette skyldes trolig i noen grad engangsgevinster ved innføring av elektronisk betalingsformidling og nettbank.
-Et annet viktig forhold som trolig har trukket
-opp produktivitetsveksten i privat tjenesteyting er
-en økende spesialisering i produksjon av en rekke
-tjenester som rengjøring, kantinedrift og regnskap. Dette var tjenester som før i større grad ble
-produsert innenfor foretakene, men som gjennom
-de siste tiårene er blitt flyttet ut til store tjenesteleverandører. Denne formen for «outsourcing»
-har gjort det mulig å hente ut stordriftsfordeler og
-organisere tjenesteproduksjonen på en mer effektiv måte enn tidligere.
-Ettersom etterspørselen etter tjenester gjerne
-øker raskere enn inntektene, kan en forvente at
-andelen sysselsatte i tjenesteytende næringer vil
-øke også i framtiden. Som Baumol og Bowen
-(1966) pekte på kan tjenesteytende næringer ha et
-lavere potensiale for produktivitetsvekst enn vareproduksjon og privat sektor for øvrig fordi
-arbeidsinnsats utgjør en stor del av sluttproduktet.
-Tjenesteytende næringer som er særlig arbeidsintensive og som i liten grad kan nyttiggjøre seg den
-teknologiske utviklingen, vil dermed ha lavere
-potensial for å øke produktiviteten enn andre
-næringer. Et eksempel på dette er overnatting og
-servering, som har hatt nedgang i produktiviteten
-siden 1970. Potensialet for vekst i produktiviteten i
-Norge framover vil bl.a. avhenge av hvordan produktivitetsutviklingen i de tjenesteytende næringene utvikler seg og om teknologiinnholdet i tjenestene fortsetter å øke slik det har gjort de siste
-årene. I tillegg vil den samlede produktivitets-
-
-[Side 147]
-
-147
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Produktivitetsutvikling i private
-tjenesteytende næringer
-180
-
-Bidrag til produktivitetsvekst
-6
-180
-
-Danmark
-Tyskland
-Norge
-Sverige
-
-160
-
-160
-
-140
-
-140
-
-120
-
-120
-
-100
-
-Kapittel 8
-
-100
-
-6
-Virksomhetsdynamikk
-
-5
-4
-
-Intern vekst i foretakene
-Vekst per år
-
-4
-
-3
-
-3
-
-2
-
-2
-
-1
-
-1
-
-0
-
-0
-
--1
-
--1
-
--2
-1993 1996 1999 2002 2005 2008 2011 2013
-
-Figur 8.4 Utvikling i arbeidsproduktivitet i
-private tjenesteytende næringer utenom boligtjenester i utvalgte land. Indeks 1993 = 100
-Kilde: OECD.
-
-5
-
--2
-Fastlandsnæringer
-
-Tjenester
-Annen
-Industri og
-ekskl.
-varebergverk
-bolig- produksjon
-tjenester
-
-Figur 8.5 Bidrag til gjennomsnittlig årlig produktivitetsvekst i utvalgte næringer. 1995–2012.
-Prosent. Faste priser
-Kilde: Statistisk sentralbyrå.
-
-veksten påvirkes av hvilke næringer som vil vokse
-og hvilke som vil oppleve nedgang.
-Veksten i produktiviteten i privat tjenesteyting
-i Norge de siste tiårene har vært om lag på linje
-med utviklingen i Sverige, men klart høyere enn i
-Danmark og Tyskland, jf. figur 8.4.
-
-8.2
-
-Bidrag til produktivitetsutvikling
-i norske foretak
-
-Økonomen Joseph Schumpeter beskrev i 1912 det
-han kalte kreativ destruksjon, der nye teknologier
-og prosesser som tar i bruk teknologiske og økonomiske nyvinninger erstatter eksisterende løsninger. Etablerte og mindre produktive foretak
-legges ned eller omstilles, og nye foretak kommer
-til. Slik kreativ destruksjon kan være en viktig
-drivkraft for produktivitetsvekst.
-Analyser av mikrodata utført av Statistisk sentralbyrå1 på oppdrag fra kommisjonen bekrefter at
-det er store forskjeller i produktivitetsvekst mellom foretak2 og næringer. Under er produktivi1
-
-2
-
-Mikrodata på aggregerte nivå avviker fra nasjonalregnskapstallene bl.a. fordi nasjonalregnskapet bruker timeverk og ikke antall ansatte i beregningen av produktivitetsvekst og bruk av ulike deflatorer. Foretak med manglende
-eller ingen ansatt eller bruttoprodukt er ikke med i utvalget.
-Inkluderer kun aksjeselskap.
-
-tetsveksten dekomponert i produktivitetsvekst
-som skjer internt i foretak og vekst som følge av
-reallokering av arbeidskraft gjennom bedriftsetablering og -avvikling. Det siste har vi kalt virksomhetsdynamikk.
-Figur 8.5 illustrerer at virksomhetsdynamikk
-bidrar positivt til produktivitetsutvikling, men at
-det er forskjeller i størrelsen på dette bidraget
-mellom næringer. Bidraget fra virksomhetsdynamikk oppstår ved at nyetablerte foretak i gjennomsnitt er mer produktive enn foretakene som
-avvikles. Den interne veksten i foretakene bidrar
-imidlertid til over to tredeler av den samlede produktivitetsveksten i fastlandsnæringene. Dette
-tyder på at det skjer vesentlige endringer internt
-som øker foretakenes produktivitet.
-Kauhann og Maliranta (2014) sammenligner
-konkurranseevne og arbeidsproduktivitet i industrien for de nordiske landene fra 1995 til 2010, jf.
-figur 8.6. De finner at produktivitetsveksten oppstår både som følge av forbedringer innen virksomhetene og fra reallokering fra mindre til mer
-produktive virksomheter. Norge skiller seg fra de
-andre nordiske landene med en betydelig høyere
-produktivitetsvekst ved slik reallokering. Dette
-stemmer godt med figur 8.5.
-Figur 8.7 viser spredning i produktivitetsutviklingen mellom foretak i samme næring i perioden
-1995 til 2012. Som figuren viser har den gjennom-
-
-[Side 148]
-
-148
-
-NOU 2015: 1
-
-Kapittel 8
-
-Produktivitet – grunnlag for vekst og velferd
-
-Dekomponering av produktivitetsvekst i industrien1
-B. Produktivitetsvekst fra viksomhetsdynamikk
-
-A. Produktivitetsvekst innen hver bedrift
-120
-
-120
-
-115
-
-115
-
-110
-
-110
-
-105
-
-105
-
-100
-
-100
-
-112
-
-112
-Danmark
-
-108
-
-Danmark
-
-95
-
-Norge
-
-100
-
-96
-
-96
-
-90
-85
-
-Sverige
-1995
-
-2000
-
-2005
-
-104
-
-100
-
-Norge
-85
-
-Sverige
-
-104
-
-95
-
-Finland
-
-90
-
-108
-
-Finland
-
-1995
-
-2011
-
-2000
-
-2005
-
-2011
-
-Figur 8.6 Dekomponering av vekst i arbeidsproduktivitet i Norden i industribedrifter.1 1995–2010
-1
-
-Basert på separate analyser for ti industri- og åtte tjenesteytende bransjer. Aggregert med felles bruttoproduktandeler beregnet
-for elleve OECD-land i perioden 1995 til 2010.
-Kilde: Kauhann og Maliranta (2004).
-
-snittlige årlige produktivitetsveksten vært konsentrert rundt null for de fleste næringene, men det
-har vært varierende grad av spredning i de ulike
-
-næringene. Halene til venstre viser gruppen foretak som har hatt en gjennomsnittlig negativ produktivitetsutvikling, mens halene til høyre viser
-
-Spredning i produktivitetsvekst
-15
-
-15
-Fastlandsnæringer
-Industri og bergverk
-Annen vareproduksjon1
-
-10
-
-10
-
-Tjenester ekskl. boligtjenester
-
-5
-
-5
-
-0
-
-0
--10
-
-0
-
-10
-Prosent
-
-20
-
-30
-
-Figur 8.7 Spredning i gjennomsnittlig årlig vekst i produktivitet.2 1995–2012. Faste priser
-1
-
-Annen vareproduksjon defineres som primærnæringer, kraftforsyning og bygg og anlegg.
-Den horisontale aksen angir produktivitetsvekst, mens den vertikale aksen angir tetthet av foretak på hvert nivå. Observasjonene med produktivitetsvekst i laveste og høyeste fem persentiler er fjernet. Kun foretak som er med hele perioden er med i
-utvalget.
-Kilde: Statistisk sentralbyrå.
-2
-
-[Side 149]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-foretakene som har hatt en gjennomsnittlig positiv
-produktivitetsutvikling. Jo lenger halen mot høyre
-er, desto flere foretak har hatt en positiv produktivitetsutvikling. Noen, men relativt få, foretak, har
-hatt en svært høy produktivitetsvekst og på den
-måten bidratt til å trekke opp den samlede veksten. Den delen av produktivitetsutviklingen som
-skyldes at eksisterende foretak legges ned og nye
-etableres er ikke fanget opp i figur 8.7.
-Stor spredning mellom virksomheter i samme
-næringer kan tyde på at ressursene ikke flyttes
-raskt dit de kaster mest av seg. Samtidig kan det
-være mye å hente på å flytte ressurser fra bedrifter med svak produktivitetsutvikling til virksomheter der produktiviteten utvikler seg bedre.
-Ifølge Syverson (2011) er store og vedvarende
-produktivitetsforskjeller mellom virksomheter, et
-trekk man finner igjen i mange land. Forskjell i
-ledelse, kvalitet på arbeidskraft og kapital samt
-bruk av IKT er blant de mange forklaringene som
-trekkes fram. Det konkluderes imidlertid med at
-man vet lite om hva som ligger bak slike produktivitetsforskjeller.
-
-8.3
-
-Hvor omstillingsdyktig er norsk
-næringsliv?
-
-En omstillingsdyktig økonomi karakteriseres ved
-at ressurser lett kanaliseres dit de kaster mest av
-seg og ved at ledige ressurser raskt fanges opp i
-alternative anvendelser. God omstillingsevne gir
-lavere kostnader ved konjunktursvingninger og
-endringer i de økonomiske rammebetingelsene.
-Omstillingsevne har dermed stor betydning for
-inntektsnivået på lang sikt.
-Norge har i stor grad lykkes med omstillinger.
-De siste fire tiårene har dette i noen grad skjedd
-ved at en del av næringslivet er blitt store leverandører til petroleumssektoren. Denne omstillingen
-har bidratt til innovasjon og ny teknologi. Drahjelpen fra petroleumsvirksomheten har samtidig
-langt på vei skjermet norsk økonomi fra lav aktivitet og høy arbeidsledighet under og i kjølvannet
-av finanskrisen fra 2008, slik mange andre land i
-Europa erfarer.
-Norsk økonomi står imidlertid overfor omstillinger framover, etter hvert som oljevirksomheten
-bygges ned. Om denne nedbyggingen skjer gradvis over lang tid, vil disse omstillingene trolig
-være overkommelige. Utfordringene vil bli større
-hvis aktiviteten reduseres raskt, for eksempel
-som følge av en varig lav oljepris. Norsk økonomi
-vil da være meget sårbar, jf. omtalen i kapittel 3.
-
-149
-
-Kapittel 8
-
-En godt utdannet og omstillingsdyktig
-arbeidsstyrke, virksom konkurranse og velfungerende finansmarkeder som bidrar til at kapitalen
-blir kanalisert dit den kaster mest av seg vil bidra
-til å lette omstillingskostnadene i økonomien. Et
-fleksibelt og inkluderende arbeidsmarked som
-reduserer risikoen for at utsatte grupper faller ut
-av arbeidsmarkedet, er viktig.
-
-8.3.1
-
-Mobilitet i arbeidsmarkedet og
-kostnader ved omstilling
-
-En mobil arbeidsstyrke er en forutsetning for
-arbeidsmarkedet skal fungere godt. God utnyttelse av arbeidskraften fordrer et godt samsvar
-mellom tilbud og etterspørsel i regionale arbeidsmarkeder. Mobilitet er ikke bare viktig når bedrifter legges ned og nye oppstår, men også når det
-skjer endringer innad i bedriftene.
-Størrelsen på arbeidsledigheten og yrkesdeltakelsen gir en indikasjon på en økonomis omstillingsevne. Norge har siden årtusenskiftet hatt
-lavere arbeidsledighet og høyere yrkesdeltakelse
-enn nesten alle andre OECD-land, jf. figur 3.10 i
-kapittel 3.
-I OECDs mobilitetsindeks fra 2009 er Norge
-blant de landene som har høyest mobilitet i
-arbeidsmarkedet, målt bl.a. ved arbeidsledighet,
-flytting av arbeidskraft og forskjeller i arbeidsledighet mellom næringer. Disse resultatene samsvarer godt med andre funn. I Holden I-utvalgets
-rapport fra 2000 (jf. NOU 2000: 21 En strategi for
-sysselsetting og verdiskaping) pekes det bl.a. på at
-den geografiske mobiliteten blant arbeidsledige i
-Norge også under nedgangsperioden på slutten
-av 1980-tallet og under oppgangsperioden midt på
-1990-tallet var relativt høy.
-Flere internasjonale studier viser at flyttetilbøyeligheten øker med utdanningsnivået. Machin
-m.fl. (2011) finner bl.a. at lengden på den obligatoriske utdannelsen øker mobiliteten mellom regioner. Regionene med størst arbeidskraftmobilitet
-ser også ut til å ha høyest sysselsettingsvekst, jf.
-Stambøl (2005). Denne sammenhengen er sterkest for høyt utdannet arbeidskraft. En viktig
-årsak til dette er trolig at høyt utdannede har god
-tilgang til det nasjonale arbeidsmarkedet. Siden
-mye av omstillingene framover trolig vil være
-knyttet til vekst i kunnskapsintensive tjenestenæringer, er det viktig at utdanningsinstitusjonene
-produserer gode kandidater med relevant utdanning.
-Globalisering har bidratt til at arbeidskraft har
-blitt mer mobil på tvers av landegrenser. Særlig
-siden EU-utvidelsen i 2004 har det vært en kraftig
-
-[Side 150]
-
-150
-
-Kapittel 8
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-arbeidsinnvandring til Norge, jf. omtale i kapittel
-3. Norske studenter har samtidig fått økte muligheter til å utdanne seg i utlandet, samtidig som
-antallet utenlandske studenter i Norge har økt.
-Som det pekes på i kapittel 10 er mobilitet i
-arbeidsmarkedet en viktig kilde til kunnskapsspredning.
-Salvanes m.fl. (2009) analyserer kostnader på
-kort og lang sikt for de som mister jobben ved
-store nedbemanninger og bedriftsnedleggelser i
-Norge. De finner at det skjer en betydelig overgang fra jobb til varige trygdeytelser i slike situasjoner, men at omstillingene i liten grad påvirker
-lønnsnivået for de som jobber. Resultatene stemmer godt overens med tidligere studier for Norge
-og Europa for øvrig.
-Den største kostnaden ved omstilling er at
-noen langvarig faller ut av arbeidsstyrken etter en
-bedriftsnedleggelse. Salvanes m.fl. (2009) finner
-at om lag 12 pst. av de som mistet jobben ved en
-bedriftsnedleggelse i perioden 1991–2000, var ute
-av arbeidsstyrken fem år etter. Dette er om lag 3,5
-prosentenheter høyere enn for en kontrollgruppe
-som ikke ble omfattet av bedriftsnedleggelser i
-samme periode. Huttunen m.fl. (2011) finner at
-om lag 18 pst. ikke var i arbeid syv år etter en
-bedriftsnedleggelse i industrien og at majoriteten
-av disse, nærmere 13 pst. av de opprinnelig
-oppsagte, står utenfor arbeidsstyrken. Også Rege
-m.fl. (2009) viser at det er en markant økning i
-uføretrygding i etterkant av bedriftsnedleggelser
-og nedbemanninger. Fulltidsansatte som i 1995
-arbeidet i en bedrift som ble lagt ned mellom 1995
-og 2000 hadde 24 pst. høyere sannsynlighet for å
-være ufør i 2001 enn andre arbeidstakere.
-En viktig årsak til at bedrifter legges ned er
-økt konkurranse fra utlandet. Balsvik m.fl. (2014)
-finner at økt importkonkurranse fra Kina har medført lavere industrisysselsetting i lokale arbeidsmarkeder. Nesten 10 pst. av reduksjonen i sysselsettingen i industrien fra 1996 til 2007 kan ifølge
-denne studien forklares av økt importkonkurranse fra Kina. Virkningen har vært særlig stor for
-ufaglært arbeidskraft, som i større grad har blitt
-arbeidsledige eller falt permanent ut av arbeidsstyrken og blitt varige stønadsmottakere. Ifølge
-analysene påvirkes ikke lønnsnivået av nedbemanning eller bedriftsnedleggelse.
-Endringer i valutakursen kan også være en
-viktig drivkraft for omstilling. Ekholm m.fl. (2011)
-ser på effekten av et valutakurssjokk på sysselsetting, produksjon, investering og produktivitet i
-industrien. Hypotesen er at en styrking av kronen
-(realappresiering) kan øke konkurransepresset
-og tvinge fram restrukturering i industrien, som
-
-igjen vil gi produktivitetsgevinster. I hvilken grad
-konkurransepresset i en næring påvirkes av et
-sjokk i valutakursen, avhenger av hvor konkurranseutsatt næringen er. Forfatterne studerer perioden 2002 til 2004 da kronen styrket seg kraftig og
-sysselsettingen i industrien falt med 11 pst.
-Nesten halvparten av fallet skjedde i bedrifter som
-fortsatte virksomheten. Omstillingen førte til at
-arbeidsproduktiviteten i norsk industri økte med
-hele 24 pst. i perioden. En dekomponering av produktivitetsveksten viste at veksten i hovedsak var
-knyttet til bedret produktivitet innad i bedrifter, og
-en stor del av dette kunne tilskrives styrkingen av
-kronen. Produktivitetsøkningen var større jo
-større andel av bedriftens salg som var eksport og
-desto mindre andel av innsatsfaktorene som var
-importert. Studien bekrefter at økt konkurransepress fra utlandet bidrar til å stimulere effektivitet
-og produktivitet.
-Ifølge Norman og Ulltveit-Moe (2008) omstiller norsk økonomi seg i stor grad fra industri til
-kunnskapsintensive tjenester. Bedriftsintern vekst
-og nedbemanninger gir en nettoøkning i jobber
-for personer med høyere utdanning og en nettoreduksjon i jobber for personer med lavere utdanning. Omstillinger kan dermed føre til at jobber
-utført av lavt utdannede faller bort. Samtidig skjer
-det meste av veksten i kunnskapsintensive næringer i store byer og hovedstadsområdet. Det er
-derfor grunn til å forvente at omstillinger framover vil bidra til ytterligere urbanisering. Hvordan
-urbanisering kan fremme produktivitet er omtalt
-nærmere i kapittel 7.
-Måten det norske arbeidsmarkedet fungerer
-på, med universelle og sjenerøse velferdsordninger, begrenser usikkerheten for arbeidstakere
-som blir berørt av omstillinger. Dette bidrar til
-større risikovillighet og høyere evne til omstilling
-og innovasjon. Et system med lokale forhandlinger i industrien der produktivitetsvekst er ett av
-kriteriene for lønnsvekst, bidrar også til å redusere motstanden mot omstillinger. Det kan imidlertid være store kostnader ved omstilling for den
-enkelte arbeidstaker, for bedrifter og for samfunnet som helhet. I noen grad kan kostnadene ved
-omstilling reduseres gjennom tiltak for å sikre
-fleksibilitet i arbeidsmarkedet og gjennom å ha
-gode institusjoner og systemer for å følge opp de
-som faller utenfor.
-I 2013 mottok i overkant av 300000 personer
-uførepensjon. Om lag 80 pst. av disse var helt
-uføre, mens de resterende mottok en gradert
-ytelse. Det høye uførenivået er bl.a. en konsekvens av at det er vanskelig å omstille seg til
-andre yrker for mange av de som faller ut av
+Internasjonalt rangeres norsk næringsliv om lag midt på treet for innovasjonsevne. Det er gjerne EUs Innovation Union Scoreboard som er hovedreferansen for slike rangeringer.[^64] I 2014-undersøkelsen ble Norge rangert på 17.-plass blant 34 EU- og EFTA-land på en samleindikator som både skal si noe om faktisk innovasjon og betingelsene for innovasjon, jf. figur 9.1. Dette er samme plassering som året før. Rapporten deler landene inn i fire grupper etter innovasjonsevne, og Norge ligger øverst sammen med land som Italia, Portugal og Spania i gruppen kalt *moderate innovatører*. Blant EU-landene topper Sverige den ledende gruppen sammen med Danmark, Tyskland og Finland. Sveits oppnår i likhet med året før, den høyeste poengsummen.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Rangering i EUs samleindikator for innovasjon 2014
+
+EU-kommisjonen.
+
+Samleindikatoren består av en omfattende rekke enkeltindikatorer. Figur 9.2 viser en oppsplitting av indikatoren på hovedgrupper av enkeltindikatorer. Norge skiller seg mest fra EU-landene på finansieringssiden, omfanget av immaterielle verdier, samt foretaksetableringer og vekstforetak.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  EUs samleindikator for innovasjon. Områder der Norge skiller seg fra EU
+
+EU-kommisjonen.
+
+Utvikling av varer og tjenester krever ressursbruk knyttet til produkt- og prosessinnovasjon. Statistisk sentralbyrå har etablert oversikt over dette gjennom FoU- og innovasjonsundersøkelsene.[^65] Statistisk sentralbyrås Innovasjonsundersøkelse blir gjennomført hvert annet år. Den er en del av Community Innovation Survey (CIS) i Eurostat, og den brukes også av OECD. I Norge er Innovasjonsundersøkelsen obligatorisk og besvares av alle foretak med mer enn 50 ansatte, og et representativt utvalg av foretak med færre ansatte.
+
+Noen hovedfunn fra disse undersøkelsene er:
+
+- Det har gjennom de siste årene vært fall i andelen foretak som svarer at de har gjennomført produkt- og/eller prosessinnovasjon. I den siste undersøkelsen, som dekker perioden 2010 – 2012, var andelen produktinnovatører i næringslivet redusert fra 19 til 16 pst. fra forrige undersøkelse (2008 – 2010). I undersøkelsen for 2006 – 2008 var den 21 pst. Det er altså en langvarig tendens til at færre foretak rapporterer om innovasjonsaktiviteter.
+
+- Norske foretak svarer i hovedsak at det er produkt- og prosessinnovasjon som dominerer blant innovasjonsaktivitetene. Men mens disse områdene har nedgang, jf. strekpunktet over, er det stabilitet eller økning i andelene som rapporterer om organisasjons- og markedsinnovasjon.
+
+- I underkant av 14 pst. av produktinnovatørenes omsetning i 2012 var et resultat av nye eller vesentlig forbedrede produkter, i form av varer eller tjenester (produktinnovasjoner) introdusert i løpet av perioden 2010 – 2012. Dette er en liten nedgang fra 15,5 pst. i 2010 for innovasjoner introdusert i perioden 2008 – 2010. Det tilsvarer om lag 5 pst. av samlet omsetning i næringslivet.
+
+Fra undersøkelsen framgår det også at omsetning fra varer og tjenester som er nye for foretakenes marked, er høyere enn for varer og tjenester som bare er nye for foretaket. Norske foretak har altså ikke bare kopiert produkter som alt finnes i det relevante markedet, men selv utviklet produktet eller adoptert og videreutviklet det fra andre markeder.
+
+Både blant foretak med og uten innovasjonsaktivitet har det vært en økning i andelen foretak som rapporterer at en eller flere faktorer har hemmet innovasjonsaktiviteten. Økonomiske faktorer er viktigst, og *For høye innovasjonskostnader* og *Mangel på finansiering* er mest rapportert. Faktoren som har økt mest gjennom de siste undersøkelsene, har imidlertid vært *Problemer med å holde på eller rekruttere kvalifisert personell*. To forhold som hemmer innovasjonsaktiviteten synes dermed å være finansiering og kvalifikasjoner.
+
+Innovasjonsinvesteringene øker samlet sett. Samlede kostnader til utvikling av nye eller vesentlig forbedrede produkter eller prosesser, utgjorde 34,5 mrd. kroner i 2012, en klar økning fra om lag 29 mrd. ved forrige måling. Næringslivets FoU-utgifter i Norge var 21,2 mrd. kroner i 2012, og FoU er dermed den viktigste kostnadskomponenten. Over tid er det et lite fall i den relative betydningen av FoU for samlet innovasjonsaktivitet (fra 83,0 pst. i 2008 til 78,5 pst. i 2012). Observasjonene fra undersøkelsen inkluderer at de som gjennomfører ulike former for innovasjon, får resultater i form av økt omsetning. Likevel ser det ut til at det over tid er en lavere andel av foretakene som gjennomfører slike omstillingsstrategier.
+
+1.  **En eksperimentell innovasjonsundersøkelse fra 2014**
+
+Statistisk sentralbyrå la i 2014 fram en spesialundersøkelse om innovasjon i næringslivet. Tradisjonelt gjennomføres Innovasjonsundersøkelsen hvert annet år som en kombinert FoU- og innovasjonsundersøkelse. I enkelte andre land er disse undersøkelsene separate. Dersom undersøkelsen av innovasjonsaktivitet kombineres med FoU-undersøkelsen, vil dette kunne påvirke svarene ved at det i hovedsak er foretakene som også har FoU-aktivitet som svarer (Wilhelmsen, 2012). Den eksperimentelle undersøkelsen ble gjennomført *separat* fra FoU-undersøkelsen, for første gang i Norge.
+
+Undersøkelsen viser at ulike måter å utforme undersøkelsen på, vil påvirke svarene mer enn tidligere antatt. En betydelig større del av det norske næringslivet rapporterte om innovasjonsaktivitet i løpet av den siste treårsperioden enn hva tidligere undersøkelser har vist. For visse typer av innovasjon er andelen innovatører mer enn fordoblet. Utslagene er størst for produktinnovasjon av typen *nye tjenester* og *nye prosesser*. Andelene som rapporterer om disse innovasjonstypene, er mer enn fordoblet i denne separate undersøkelsen i forhold til forrige, ordinære undersøkelse. Ofte fokuseres det på produkt- og prosessinnovasjon (såkalt PP-innovasjon), og andelen foretak med PP-innovasjon stiger fra 21 pst. i de ordinære undersøkelsene, til 35 pst. i spesialundersøkelsen. Både anslagene for næringslivets samlede innovasjonsinvesteringer og anslagene for omsetning som kommer fra nye og forbedrede produkter er markant høyere enn i den kombinerte undersøkelsen for 2012.
+
+Det er som nevnt først og fremst EUs Innovation Union Scoreboard som sammenligner innovasjonsaktivitet og innovasjonsevne mellom land. Tidligere undersøkelser har vist at andelen innovatører er lavere i Norge enn i de andre nordiske landene. I denne spesialundersøkelsen blir forskjellene i hovedsak utjevnet. Men EUs Scoreboard består av 25 enkeltindikatorer, og bare fire av dem kommer fra de berørte dataene i innovasjonsundersøkelsen. Det er derfor grunn til å vente en begrenset norsk forbedring i disse rangeringene. Mens Norge i dag karakteriseres som en *moderat innovatør* i undersøkelsene, er det grunn til å tro at vi kan rykke opp til den nest høyeste gruppen – *innovasjonsfølgere* – i rangeringen.
+
+Årsakene til det store avviket er under vurdering i Statistisk sentralbyrå, og mer informasjon fra undersøkelsen vil bli publisert senere, jf. Cappelen (2014). De foreløpige observasjonene inkluderer at det er mer «småskala-innovasjon» som rapporteres inn med den nye metoden. Dette bidrar til at andelen som har innovasjonsaktivitet i perioden øker. Samtidig har en del aktører som var store i de tradisjonelle undersøkelsene, rapportert inn større beløp enn de gjorde tidligere. Det kan synes som om disse nå rapporterer inn et bredere, men mindre tydelig avgrensede kostnader av et vidt sett aktiviteter.
+
+Blant andre OECD-land som har kombinerte undersøkelser, er både Danmark og USA. Det er derfor ikke en spesiell praksis Statistisk sentralbyrå så langt har fulgt, og det må forventes at de internasjonale rangeringene vil endres dersom flere land velger å gjennomføre separate undersøkelser. Statistisk sentralbyrå understreker at det ennå ikke finnes tilstrekkelig informasjon til å trekke konklusjoner om hvordan det samlede, målte innovasjonsnivået vil utvikle seg over tid dersom alle undersøkelsene hadde vært gjennomført separat. Det blir gjennomført en innovasjonsundersøkelse etter de samme prinsippene i første halvår 2015, og det vil gi et bedre grunnlag for å vurdere hvor robust funnene er.
+
+1.  **FoU som kanal for utvikling og kunnskapsfordyping**
+
+Forskning og utviklingsarbeid er en viktig kilde til utvikling og innovasjon i næringslivet. Figur 9.3 viser FoU-investeringer i norsk næringsliv sammenlignet med andre land. Norge kommer lavt ut sammenlignet med de store aktørene og med gjennomsnittet for OECD-landene og EU. I norsk næringsliv ser det ut til å være vanskelig å finne den aktive og bevisste bruken av FoU til utvikling av produkter og prosesser som man ser i mange andre land, for eksempel i Sverige, Danmark og Finland.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Næringslivets forskningsinvesteringer. 2007 og 2012. Prosent av BNP
+
+OECD.
+
+Kombineres de tradisjonelle innovasjons- og FoU-undersøkelsene, går det fram at kostnader til egenutført og innkjøpt FoU utgjør hoveddelen av de samlede innovasjonskostnadene i norsk næringsliv. Næringslivet står for 44 pst. av total forskningsinnsats og er dermed en større aktør innen FoU enn både instituttsektor og universitets- og høyskolesektor.[^66] Likevel er ikke norsk næringsliv blant de som gjeninvesterer mye av verdiskapingen i FoU, sammenlignet med andre land.
+
+Den viktigste kilden til informasjon om forskningsaktivitetene i næringslivet er FoU-statistikken fra Statistisk sentralbyrå.[^67] Andelen med FoU-investeringer øker med foretaksstørrelse. Foretak med minst 50 sysselsatte utførte til sammen FoU for om lag 17 mrd. kroner i 2013, eller tre firedeler av næringslivets samlede FoU-investeringer. De store forskningsaktørene i Norge er industrielle konsern som Kongsberg Gruppen og Norsk Hydro og petroleumsaktører som Statoil, samt tjenestevirksomheter som Telenor. FoU-kostnadene i tjenesteytende næringer utgjør nå 51 pst. av næringslivets samlede FoU-kostnader. For ti år siden, i 2001, var det industrien som var den største FoU-aktøren i norsk næringsliv. Nå er industriens andel 37 pst. til tross for en realøkning det siste året.
+
+Selv om næringslivets FoU-utgifter har økt, har andelen bedrifter som utfører FoU gått ned. Lien og Knudsen (2012, 2014) oppsummer et omfattende arbeid om nivå og sammensetning av kunnskapsinvesteringer i foretakene gjennom finansuroen. De viser at mange foretak kuttet i FoU og innovasjonsinvesteringer under uroen, og isteden ekspanderte opplæringen av ansatte, utviklet organisatoriske løsninger og effektiviserte prosesser. Lien og Knudsen forklarer dette med at etterspørselsbortfallet bedriftene opplevde under finansuroen, medførte ledig kapasitet og dermed lav alternativkostnad for disse aktivitetene. Samtidig betyr dette at aktiviteter som var rettet mot å utnytte eksisterende kunnskap bedre, dominerte over aktiviteter rettet mot å generere ny kunnskap. På kort sikt vil bedre utnyttelse av eksisterende ressurser drive opp produktiviteten, men på lengre sikt er det et spørsmål om tilgangen på ny kunnskap, nye produkter og nye prosesser blir god nok til å opprettholde produktivitetsveksten.
+
+I 2006 presenterte OECD en sammenligning av næringslivets forskningsinnsats i et utvalg av medlemsland, der det ble justert for ulikheter i enkeltnæringenes størrelse («Going for Growth», OECD (2006) basert på data fra 1999 – 2002). Dette slo kraftig ut for Norge, som etter korrigering ble rangert blant de fire ledende landene. OECDs oppdateringer av denne såkalte næringsjusterte forskningsintensiteten, viser at dette ikke lenger slår kraftig ut. Endringene mellom 2006- og 2013-publiseringene skyldes både at beregningene er gjennomført for flere land, og at det i Norge og i de andre OECD-landene har skjedd endringer i næringsstrukturen, bl.a. som følge av Kinas framvekst over perioden. Mens Norge i sammenligninger av virkelig FoU-intensitet havner på 17. plass blant de 26 landene som inngår i rangeringen, bidro justeringene i 2013 bare til å heve rangeringen til 11. plass. Også etter korrigering for forskjeller i næringsstruktur ligger Norge lavere enn OECD-gjennomsnittet.
+
+Boks 9.2 inkluderer en sammenligning av FoU-innsatsen i norsk næringsliv med nabolandene. Det framgår at det særlig er i gruppen store foretak at norsk innsats er lav, og at dette henger sammen med at vi har færre store foretak enn de andre landene.
+
+1.  **Hva skiller næringslivets FoU-arbeid i Norge fra nabolandenes?**
+
+Næringslivets forskningsarbeid utgjør en lavere andel av samlet verdiskaping i Norge enn i våre naboland Sverige, Danmark og Finland. Hva karakteriserer foretakene som står for mesteparten av næringslivets FoU, og hva skiller norske foretak fra foretak i disse landene?
+
+Figur 9.4 viser FoU-investeringene i norsk, dansk, svensk og finsk næringsliv i perioden 1981 – 2012. Det er slående hvordan Sverige i lang tid skilte seg fra de øvrige nordiske landene, og gjennom det siste tiåret har konvergert mot de øvrige landene. Norge hadde forskningsinvesteringer på samme nivå som Finland og Danmark fram til om lag starten på 1990-tallet, men har siden da ikke hatt samme vekst som de andre tre landene.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Forskningsinvesteringer i nordisk næringsliv. 1981 – 2012. Prosent av bruttoproduktet i næringslivet
+
+OECD.
+
+Det er verdt å understreke forskjellene i reaksjonsmønster mellom de ulike landene etter at finansuroen slo inn i 2007 – 2008. I Danmark og Finland økte investeringene i ny kunnskap og FoU gjennom krisen, mens det ikke skjedde i Sverige og Norge. Samtidig er det i Sverige og Norge at produktiviteten har kommet seg best etter krisen, men spørsmålet er igjen om dette legger godt nok grunnlag for langsiktig vekst i verdiskaping og produktivitet.
+
+Det er to forhold som slår igjennom i slike sammenligninger: andel FoU-aktører og gjennomsnittsstørrelsen på FoU-investeringene. Bare en mindre andel av alle foretak har forskningsaktivitet – i Norge mellom 15 og 20 pst. avhenging av om en ser på foretak eller bedrifter og til hvilket tidspunkt. Mellom enkeltnæringene varerier den mye mer, fra næringer der omtrent ingen aktører har FoU-virksomhet («transport og lagring» og «bygge- og anleggsvirksomhet») til næringer der tilnærmet alle har det («bioteknologi»).
+
+Figur 9.5 viser en sammenligning av andel foretak med FoU etter antall sysselsatte. Andelen øker med foretakets størrelse, fra under 15 pst. blant de minste til over 50 pst. blant de største. Gjennomsnittsinvesteringene blant FoU-aktørene i hver størrelsesgruppe øker også klart med antall sysselsatte, og de er svært mye høyere blant de store enn blant de små.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  BNP Andel og gjennomsnittsinvestering for FoU etter antall sysselsatte. 2012. Prosent og kroner
+
+Statistisk sentralbyrå.
+
+De siste årene har EU presentert oversikt over de største FoU-foretakene i verden, jf. «2013 EU Industrial R&D Investment Scoreboard». Oversikten er basert på regnskapsopplysninger, og fordi regnskapsreglene ikke er identiske med de statistiske retningslinjene som offisiell FoU-statistikk bygger på, er ikke tallene direkte sammenlignbare med de tallene som er anvendt i avsnittet her. Blant annet betyr konsernbegrepet at FoU innen konsernet, men spredd over flere land, i regnskapet forbindes med morselskapets hjemland. Oversikten fra 2013 omfatter 2000 selskaper, og det framgår at antall store FoU-aktører er vesentlig større i Sverige (40), Danmark (25) og Finland (20), enn i Norge (11). Våre naboland har altså alle flere store aktører enn oss, og de aller største aktørene er markant større enn de største norske aktørene.
+
+1.  **Forskningsrådet og de største støtteordningene**
+
+Rammebetingelsene for forsknings- og utviklingsarbeid – «den store innovasjonspolitikken» – omfatter bl.a. tilgang til kvalifiserte kandidater fra utdanningssystemet, kapital til utvikling og investeringer, skattesystemet og andre reguleringer, jf. foran. «Den lille innovasjonspolitikken» omfatter de direkte virkemidlene som direkte tilskudd og støtte til foretak. Sistnevnte gruppe har betydning for det mindretallet av foretakene i næringslivet som kommer inn under ordningene.
+
+*Skattefunn* er den største enkeltordningen for støtte til FoU i næringslivet. Ordningen ble innført for små og mellomstore foretak fra 1. januar 2002, og for alle foretak fra 1. januar 2003. Gjennom Skattefunn-ordningen gis det et ekstra skattefradrag for kostnader knyttet direkte til godkjente forsknings- og utviklingsprosjekter i tillegg til vanlig fradragsrett for disse kostnadene. Dersom skattefradraget er høyere enn utlignet skatt, blir det overskytende beløpet utbetalt i forbindelse med skatteoppgjøret. Skatteutgiften for 2014 er anslått til om lag 1,8 mrd. kroner. Med en økning av taket for årlige kostnader og i timesatsen i 2014, er den forventet å øke framover. Opprettelsen av Skattefunn fulgte anbefalingene fra Hervik-utvalget i NOU 2000: 7 Ny giv for nyskaping.
+
+Flere begrunnelser kan gis for denne ordningen, jf. Cappelen (2014). For det første er det ønskelig å bidra til at FoU-innsats i norsk næringsliv øker siden den er relativt lav. Dessuten er det viktig å nå ut med virkemidler til små og mellomstore foretak som ikke er FoU-aktive. Poenget er å få flere aktører på banen, ikke bare øke FoU-innsatsen til de foretakene som allerede driver med FoU. Skattefunn skulle således komplettere virkemidlene for FoU og nå utover de relativt få virksomhetene som Norges forskningsråd normalt vil kunne nå gjennom sine støtteordninger. Ordningen har ekstra stimulans for samarbeid mellom foretak og forskningsinstitusjoner slik teoribakgrunnen anbefaler.
+
+*Brukerstyrt innovasjonsarena*, eller BIA på kortform, er det største enkeltprogrammet for tilskudd til næringslivets FoU og det største programmet i Norges forskningsråd (400 mill. kroner i 2013). Hensikten med BIA var å etablere en åpen arena for forskning, der prosjektsøknader konkurrerer om midler uavhengig av prosjektenes tematiske innhold og bransjetilknytning. BIA ble formelt opprettet fra høsten 2005, etter sammenslåing av flere andre brukerstyrte innovasjonsprogrammer. Prosjektene organiseres i konsortier hvor bedrifter og norske og utenlandske forskningsmiljøer samarbeider om prosjektet og resultatene. Bedriftene som deltar i prosjektene, deler således på kunnskapen, samtidig som det bygges kompetansemiljøer i Norge.
+
+Gjennom lengre tid har flere ordninger basert på *senterdannelse* blitt tatt i bruk, inkludert Senter for fremragende forskning (SFF), Senter for miljøvennlig energi (FME) og Senter for forskningsbasert innovasjon (SFI). Formålet med SFF-ordningen er å etablere tidsbegrensede akademisk orienterte forskningssentre med målrettet og langsiktig forskningsinnsats på høyt internasjonalt nivå. Vertsinstitusjoner for SFF er normalt universiteter og tilsvarende. Formålet med FME-ordningen er å etablere tidsbegrensede forskningssentre for å løse utpekte utfordringer på energiområdet. Et SFF ledes av forskningsinstitutter eller universiteter og har deltakelse fra næringslivet. Formålet med SFI-ordningen er forskning i samarbeid mellom FoU-aktive bedrifter og fremstående forskningsmiljøer. I 2014 ble det utpekt 17 nye sentre i SFI-ordningen med en samlet bevilgning på 1,6 mrd. kroner over de neste åtte årene.
+
+Utover disse store ordningene er det en rekke andre ordninger som bidrar med støtte til næringslivets FoU, jf. tabell 9.1. Det er i hovedsak Norges forskningsråd som forvalter disse ordningene. De fleste av disse, avhengig av alder og størrelse, har vært gjennom eksterne evalueringer en eller flere ganger. For de store ordningene som BIA og Skattefunn, finner evalueringene at de i hovedsak fungerer etter hensikten.
+
+1.  Noen store, næringsrelevante forskningsprogrammer i Norges forskningsråd
+
+|                                                                           |                                                           |
+|---------------------------------------------------------------------------|-----------------------------------------------------------|
+| Brukerstyrt innovasjonsarena (BIA)                                        | Nærings-ph.d                                              |
+|                                                                           |                                                           |
+| Maritim og offshore (Maroff-programmet)                                   | IKT2025                                                   |
+|                                                                           |                                                           |
+| Bærekraftig verdiskaping i mat og biobaserte næringer (Bionær-programmet) | Økt verdiskaping i naturgass-kjeden (Gassmaks-programmet) |
+|                                                                           |                                                           |
+| Nano2021                                                                  | EnergiX                                                   |
+| Biotek2021                                                                | Havbruk – en næring i vekst                               |
+| Havet og kysten                                                           | Klimaforsk – Stort program for klima                      |
+| Andre programmer                                                          |                                                           |
+|                                                                           |                                                           |
+
+Nærings- og fiskeridepartementet.
+
+1.  **Finansiering av utvikling, entreprenørskap og foretaksvekst**
+
+Både finansiering av innovasjonsaktiviteter, foretaksvekst og etablering av nye foretak krever tilgang til finansiering. I kapittel 5 omtales Verdensbankens rapport «Doing Business 2015», der det framgår at det norske kredittmarkedet rangeres som godt over gjennomsnittet blant verdens land.[^68]
+
+Det har vært bedre tilgang til normal bankkreditt i Norge enn i de fleste andre europeiske land de siste 6 – 7 årene. Bankene er den viktigste eksterne finansieringskilden for investeringer i mange foretak, og samlede banklån økte vesentlig i perioden fra 1997 til 2012 tross en liten tilbakegang i 2009. Dette henger bl.a. sammen med at norske banker kom bedre gjennom finanskrisen enn banker i mange andre land. Hetland og Mjøs (2014) viser likevel at lån til nyetablerte bedrifter er redusert fra 2007. Rentemarginene som bedriftene betaler på sine lån, har økt etter krisen og varierer også mer mellom ulike bedrifter (herunder mellom SMB og mellom SMB og store). Hetland og Mjøs finner også at mens redusert kredittilgang til norske bedrifter reduserte investeringene for store bedrifter under selve finanskrisen, påvirket mangel på kreditt under krisen i mindre grad langsiktig vekst etter krisen. Det var foretakene som opplevde redusert etterspørsel fra sine markeder som fikk langsiktig lavere omsetningsvekst gjennom og etter krisen.
+
+Som allerede omtalt, oppgir bedrifter at finansielle faktorer har hindret eller begrenset foretakenes innovasjonsaktiviteter. Finansieringsbegrepet inkluderer både formell og uformell finansiering:
+
+- Tradisjonell bankfinansiering har de siste årene vært påvirket av den internasjonale finanskrisen, og det er en pågående diskusjon om hvordan ny regulering framover kan påvirke finansieringen av ulike grupper låntakere. Det har vært enn klar tendens til at risiko er blitt priset høyere, selv om dette er mindre markert nå enn i de første årene etter finanskrisen. Næringslivet har i økende grad tydd til obligasjonsmarkedet i stedet for å låne i bank. Små og mellomstore bedrifter, og særlig tjenesteforetak, har i mindre grad tilgang til lån, pantesikring og obligasjonsmarkedet, enn store bedrifter. Kapitlet går ikke nærmere inn på slike forhold.
+
+- Ekstern finansiering i oppstartsfasen kalles gjerne forretningsengler (formuende privatpersoner), fulgt av mer profesjonell venture-finansiering når bedriftene kommersialiserer sine produkter og fram mot at nye eiere overtar ut fra bedre forutsetninger eller mot børsnotering. Andre kilder til eierkapital er institusjonelle investorer som forsikringsselskaper, og direkte investeringer fra utenlandske investorer.
+
+Norske forretningsengler er som i andre land. På verdensbasis er slik finansiering en større kilde til finansiering enn venturekapitalfond (eierfond). En utredning fra Menon (2010) viser at om lag 2 400 forretningsengler i Norge har investert i 4 500 bedrifter. Antallet stemmer godt overens med tall fra en tilsvarende kartlegging i Sverige. Utredningen viser også at omfanget i Norge ligger på nivå med de fleste europeiske land.[^69] Målt i antall eierposisjoner er norske forretningsengler involvert i om lag seks ganger så mange bedrifter som eierkapital- eller venturefond.
+
+Utviklingen i eierkapital eller venturefondene skiller seg fra andre land. Utviklingen de siste årene i de norske fondene er beskrevet av Menon (2014). Fondene er i hovedsak investert innenfor IT/telekom, olje/energi og bioteknologi, mange med utspring i norske FoU-miljøer, og nesten 70 000 personer er sysselsatt i disse virksomhetene. Det er altså et omfattende eierskap gjennom slike fond i eksisterende foretak allerede. I 2013 investerte norske og utenlandske aktive eierfond om lag 13 mrd. kroner i norske selskaper. Aktiviteten i et eierfond kan deles i såkorn- eller førstegangs- og oppfølgingsinvesteringer på den ene siden, og «buyout»-investeringer i etablerte foretak på den andre. Siktemålet med «buyout»-investeringer er å overta styringen av et eksisterende foretak, ofte med børsnotering som formål. Omfanget av slike investeringer har økt markert fram til 2013 og utgjør den overveiende delen av eierfondselskapenes investeringer. Året 2013 hadde det laveste antallet førstegangs- og oppfølgingsinvesteringer fra norske eierfond siden starten av statistikken i 2007 – den gangen var det om lag 160 såkorninvesteringer (førstegangsinvesteringer), mens det i 2013 var 15. Tilsvarende hadde fondene oppfølgingsinvesteringer i om lag 70 selskaper i 2007, mot bare to i 2013.
+
+Institusjonelle eiere som banker, har sin hovedaktivitet i lånemarkedet, og ikke i markedet for egenkapital. Andre kilder til egenkapital inkluderer bl.a. forsikringsselskaper, pensjonskasser og andre store investorer. Et stort norsk livsforsikringsselskap som DNB liv holdt i størrelsesorden 2 pst. av forvaltningskapitalen som unoterte akser og andre eierposisjoner (Private Equity-kapital, PE), og har altså liten betydning som finansieringskilde av nyskaping og oppstartsvirksomhet. Det kan synes å være rom for at langsiktige investorer kan bidra med mer kapital til investeringer i små, men voksende foretak, enn i dag.
+
+Utenlandske investeringer i Norge kan gi overføring av teknologi og kunnskap, og bidra til sterkere konkurranse. Utenlandske direkteinvesteringer i Norge utgjorde 1115 mrd. kroner ved utgangen av 2012, i hovedsak fra europeiske land.[^70] De er ofte rettet mot større og etablerte foretak. Heum og Braunerhjelm har i ulike artikler målt vekst og internasjonalisering i de til enhver tid 30 største industribedrifter i Norge og de til enhver tid 30 største foretak i privat sektor. En oppdatering av datasettet av Heum (2013) viser at stadig flere orienterer seg internasjonalt, og de største foretakene vokser først og fremst utenfor Norge. De siste 25 årene har stadig flere norske storforetak kjøpt og etablert datterselskap i utlandet. Foretak har en relativt høyere andel av sine ansatte i utlandet jo større de er og jo mer engasjert de er i FoU.
+
+Studier av utenlandsk eierskap konkluderer som oftest med at virksomheter som eies av utlendinger drives mer effektivt og fører til større verdiskaping enn andre nasjonalt eide virksomheter (Benito, 2007). Sammenligninger av utenlandske versus innenlandske oppkjøp – dvs. selskaper som er kjøpt opp av utlendinger versus selskaper som er kjøpt opp av innenlandske investorer – viser også at utenlandskeide selskaper ofte er mer effektive og profitable enn tilsvarende innenlandsk eide selskaper. Etter en jevn økning de siste årene eier utenlandske investorer midt i 2014 om lag 37 pst. av markedsverdien og er den største eiergruppen på Oslo Børs.
+
+Kapitaltilførsel fra det offentlige kan skje gjennom tilskudd, skattefradrag eller gjennom markedsbasert finansiering. Tilskudd kommer bl.a. gjennom ordninger som forvaltes av Norges forskningsråd, Innovasjon Norge og Enova. Markedsbasert finansiering inkluderer bl.a. såkornfond, Innovasjon Norges lavrisikolån, eksportkreditter gjennom Eksportkreditt Norge, eksportgarantier gjennom Garanti-instituttet for eksportkreditt og egenkapital gjennom Investinor og Argentum. Det er de senere årene blitt lagt større vekt på støtte til markedsnær kommersialisering og på egenkapitalinstrumenter.
+
+EØS-avtalen forbyr i utgangspunktet direkte støtte til næringslivet, men det er relevante unntaksområder innenfor statsstøttereglene for finansiering av bedrifter. Det gjelder reglene for tilgang til finansiering for SMB, spesielt oppstartsstøtte til unge, innovative bedrifter og risikokapital i gruppeunntaket, retningslinjene for risikokapitalstøtte og forordningen om bagatellmessig støtte. Årsaken til at disse er særlig viktig i tidlig fase er at de åpner for driftstøtte, og at det er relativt begrensede krav til privat medfinansiering. I tillegg kan staten finansiere det den vil så lenge den opptrer etter markedsinvestorprinsippet, det vil si på samme måte som en privat investor ville gjort. Argentum er et eksempel på at staten benytter markedsinvestorprinsippet.
+
+Videre er det de siste årene etablert en *ny generasjon offentlige såkornfond*. Disse investerer egenkapital i tidlig fase, etter at selskapet er etablert. Typiske investeringsobjekter for slike fond er prosjekter som kan skaleres, har høy risiko knyttet til teknologi og marked, middels stort kapitalbehov, men samtidig høyt verdiskapingspotensial. Prosjektene er i liten grad egnet for bankfinansiering fordi det som regel er liten sikkerhet i prosjektene og fordi en normal rente på vellykkede investeringer ikke vil kunne dekke tapene i dårlige prosjekter. Den siste (tredje) generasjonen såkornfond er basert på at staten deltar med egenkapital og en enkel risikoavlastning gjennom overføring av eierandeler fra staten til private, for å sikre like insentiver mellom staten og private, og relativt store fond (mer enn 350 mill. kroner under forvaltning) for å sikre robust og profesjonell forvaltning. Fondene kan investere i hele landet for å kunne rette oppmerksomheten mot bransjer, ulikt tidligere hvor det ofte var landsdelsbindinger. Fondene fylles ikke på slik at det vil bli behov for å vurdere et eventuelt nytt initiativ når de er fullinvestert. Sommeren 2014 ble to nye såkornfond satt i drift for prosjekter innen IKT og energi, finansieringen av to til ble vedtatt under behandlingen av Statsbudsjettet for 2015, og det er varslet at ytterligere to fond vil bli opprettet. Økte midler til kommersialisering kan bidra til å få mer næringsaktivitet ut av forskningen, noe som igjen kan bidra til å øke verdiskapingen.
+
+Ved endringen av EUs statsstøtteregler på 2000-tallet til også å omfatte eksperimentell utvikling, ble anledningen til å støtte markedsnær utvikling større også i Norge. Innenfor miljøretningslinjene er det også åpnet for såkalt *investeringsstøtte*. Dette handlingsrommet ble tatt i bruk høsten 2009 med forslag om bevilgning til en ny ordning for *miljøteknologi*. Innovasjon Norge fikk i oppgave å forvalte bevilgningen som en støtteordning for pilot- og demonstrasjonsprosjekter innenfor utvikling av miljøteknologi. Ordningen ble evaluert i 2014 av Menon. Ved siden av dette har Innovasjon Norge ansvar for en rekke andre finansieringsordninger, herunder lån og garantier, egenkapitalverktøy og direkte tilskudd.
+
+I samsvar med det såkalte klimaforliket i Stortinget er det opprettet et *klima- og energifond til teknologiutvikling* som får ned klimagassutslippene. Fondet skal gradvis økes til 50 mrd. kroner i 2020. Dette innebar nye oppgaver for Enova, som i utgangspunktet ble opprettet for å stimulere fornybar energi og energieffektivisering bl.a. i hushold. Som følge av den store usikkerheten som er knyttet til FoU og innovasjon, har myndighetenes politikk vært at klima- og miljøsatsingen via Enova skal rettes mot spesifikke teknologier og foretak, jf. Enovas satsing på å utvikle Norsk Hydro som «nasjonal champion» på aluminiumsområdet.[^71] Satsingen på Norsk Hydro og anlegget på Karmøy utgjør mellom tre og fire ganger den årlige bevilgningen til BIA.
+
+Virkemiddelapparatet i Norge har gjennom langt tid blitt konsentrert om noen få offentlige aktører, i motsetning til mange andre land som har valgt modeller der ulike offentlige aktører har ansvar for forskjellige fag eller næringer, ofte med betydelig grad av overlapping. De store aktørene i Norge er i dag *Norges forskningsråd*, som har ansvar for hoveddelen av de offentlige bevilgningene til næringslivets FoU (jf. omtale foran), Innovasjon Norge og Enova. NFR ble senest evaluert i 2012 av Technopolis og Innovasjon Norge ble evaluert av Econ Pöyry m.fl. i 2010.
+
+1.  **Tilgang til kvalifisert personell og samarbeidspartnere**
+
+Vi hadde en mer kunnskapsintensiv økonomi og et mer kunnskapsintensivt næringsliv i 2013 enn fem år tidligere, målt i antall sysselsatte med utdannelse fra universitet og høyskole. I 2013 hadde drøyt 1 million sysselsatte utdannelse fra universitet og høyskole. Men kunnskapsintensiteten er ujevnt fordelt. I 2013 hadde 57 pst. av de sysselsatte i offentlig sektor høyere utdanning i 2013, mot 29 pst. i næringslivet.[^72] Over tid er bildet motsatt: De siste fem årene har sysselsettingsveksten vært størst i offentlig sektor, men veksten blant høyt utdannede har vært størst i næringslivet. Forskjellene var altså større før.
+
+Mobilitet i arbeidsmarkedet er også kilde til kunnskapsspredning mellom bedrifter. I internasjonale analyser finner man stort sett at økt tilgang på utenlandsk arbeidskraft øker produktiviteten, jf. drøftingen i kapittel 5. Norge skiller seg i denne sammenheng fra mange andre OECD-land, fordi innvandringen hos oss har hatt en tendens til å føre til at flere går på ulike trygdeytelser og økende lavlønnskonkurranse for arbeidstakere med relativt lav utdanning, jf. kapittel 6 i Holden III-utvalgets rapport. Men også i Norge er det eksempler på immigrasjon av høykompetent arbeidskraft, bl.a. av ingeniører og forskere ved universitetene og hos næringslivets store forskningsaktører.
+
+Den store kanalen for personmobilitet og kunnskap er studenter som studerer i utlandet. Samlet har antall norske studenter i utlandet økt de siste årene, etter en lengre periode med nedgang. I studieåret 2011 – 2012 var det ifølge Statens lånekasse for utdanning om lag 23 000 norske studenter ved utenlandske studiesteder, opp fra 18 000 i 2006 – 2007. Storbritannia og Danmark er de mest populære studiestedene. Det har også vært en liten oppgang siden 2007 – 2008 til USA, en gang det store målet for norske utenlandsstudenter. Men trenden bort fra de tunge landene og over mot land uten etablert akademisk tyngde, ser ut til å være brutt, og de tradisjonelt sterke utenlandske fagmiljøene tiltrekker seg igjen norske studenter. Samtidig har antallet utenlandske studenter ved norske studiesteder økt betydelig det siste tiåret. Nesten halvparten av alle doktorgradsstudenter i Norge er fra utlandet, og i realfag er det over halvparten.
+
+Selv om antallet sysselsatte med universitets- eller høyskoleutdanning vokste kraftig i femårsperioden 2008 – 2013, har det ikke slått ut i økt bruk av kunnskapsarbeidere i svært avansert anvendelse. Foretakene fortsetter å etterlyse kvalifisert personell i FoU- og innovasjonsundersøkelsene. Det tilsier at blant kandidatene som utdanningssystemet produserer, er det en andel som ikke er relevant for næringslivet. Det er en utfordring for utdanningssystemet igjen å bli relevant for verdiskapingen i Norge.
+
+Samarbeid med andre foretak om innovasjonsaktiviteter er en annen viktig overføringskanal for ny kunnskap og forretningsmessige impulser i næringslivet. Rapportering om samarbeidskonstellasjoner skjer i hovedsak gjennom de regelmessige innovasjonsundersøkelsene fra Statistisk sentralbyrå, jf. avsnitt 9.1. Cappelen (2014) understreker at det i tillegg er verdt å merke seg omfanget og betydningen av ulike eksterne kilder, som i stor grad er kunder, leverandører og konkurrenter. Det betyr at mye av innovasjonsvirksomheten foregår ganske åpent. Kontakten med typiske FoU-institusjoner er også av en viss betydning, men ikke dominerende. Samarbeid, særlig om FoU, kan ligge i skjæringen mellom kunnskapsoverføring og samarbeid som er ugreit i konkurransemessig sammenheng.[^73] Hvorvidt innskjerpinger av konkurranselovgivningen fører til at utveksling og overføring av kunnskap mellom foretak avtar, er derfor et relevant spørsmål.
+
+Tabell 9.2 viser at mens over 40 pst. av de innovative foretakene rapporterte om samarbeid i 2004 – 2006, er andelen nå nede i underkant av 30 pst. Nedgangen slår igjennom i alle hovednæringene.
+
+1.  Samarbeid over tid. Prosentandel innovative foretak med samarbeid<sup>1</sup>
+
+|                         |             |             |             |             |
+|-------------------------|-------------|-------------|-------------|-------------|
+|                         | 2004 – 2006 | 2006 – 2008 | 2008 – 2010 | 2010 – 2012 |
+|                         |             |             |             |             |
+| Næringslivet totalt     | 43,6        | 36,5        | 30,5        | 29,0        |
+| Industri                | 47,5        | 41,9        | 33,7        | 30,8        |
+| Tjenesteytende næringer | 39,4        | 30,8        | 27,2        | 25,0        |
+| Andre næringer          | 46,6        | 46,1        | 34,1        | 41,8        |
+|                         |             |             |             |             |
+
+<sup>1</sup> Bare foretak med ti eller flere ansatte er inkludert.
+
+Statistisk sentralbyrå.
+
+Tabell 9.3 viser hvordan dette samarbeidet fordeler seg internasjonalt. Fordi hvert foretak kan ha mange samarbeidsforhold, summerer dette seg til mer enn 100 pst. Verden utenfor Norge og Norden er relativt godt representert. Blant de som samarbeider er det flere kontaktpunkter nå enn tidligere. Mens andelen innovative foretak med samarbeid faller, øker antall kontaktpunkter, særlig i fjernere områder. Det betyr at de som er aktive er stadig mer aktive, samtidig som en økende andel er passive. Tjenestenæringene har minst samarbeid, særlig i de framvoksende landene i Asia, som Kina og India.
+
+1.  Geografisk fordeling av samarbeid
+
+|                         |                           |              |        |                       |     |                  |       |
+|-------------------------|---------------------------|--------------|--------|-----------------------|-----|------------------|-------|
+|                         | Lokalt/ regionalt i Norge | Norge ellers | Norden | EU/EFTA utenom Norden | USA | Kina eller India | Andre |
+|                         |                           |              |        |                       |     |                  |       |
+| Næringslivet totalt     | 70                        | 59           | 38     | 41                    | 19  | 7                | 11    |
+| Industri                | 70                        | 64           | 41     | 49                    | 21  | 10               | 15    |
+| Tjenesteytende næringer | 69                        | 54           | 38     | 40                    | 20  | 5                | 8     |
+| Andre næringer          | 79                        | 69           | 30     | 25                    | 12  | 11               | 15    |
+|                         |                           |              |        |                       |     |                  |       |
+
+Statistisk sentralbyrå.
+
+Gruppen «andre næringer» har minst samarbeid internasjonalt, samtidig som de rapporterer om mer samarbeid nasjonalt enn de andre hovednæringene.[^74] Gruppen inkluderer bl.a. petroleumsutvinning og fiskeoppdrett, samt byggenæringen. Dersom disse store næringene ikke mottar internasjonale impulser i samme grad som andre næringer, vil det være mindre grunnlag for utvikling og produktivitetsvekst i disse næringene. Internasjonale impulser kan imidlertid også komme gjennom underleverandører og gjennom andre organisatoriske konstruksjoner – som akademiske kanaler knyttet til biologisk forskning i fiskeoppdrett.
+
+Andelen av innovative foretak som rapporterer om samarbeid har altså falt jevnt det siste tiåret. Samtidig har de offentlige ordningene i perioden krevd eller belønnet samarbeid, og særlig internasjonalt samarbeid. Det er uklart hvorfor andelen har falt så systematisk, og det er et signal om at innflytelsen av ideer og produkter som adopteres i Norge, kan være fallende.
+
+1.  **Lav norsk innovasjons- og FoU-aktivitet**
+
+Til tross for en forholdsvis god samlet produktivitetsutvikling, jf. kapittel 4, kommer Norge som vist over nokså dårlig ut langs flere dimensjoner av innovasjon og FoU. For noen av disse størrelsene kan tallene tyde på at utviklingen går i feil retning.
+
+- Innovasjonsaktiviteten er jevnt over lavere i norsk næringsliv enn i EU og OECD, og vi er langt etter de beste landene. Mindre oppmerksomhet og bruk av immaterielle rettigheter, færre kontaktflater og lavere innovasjonsinvesteringer betyr mindre utvikling av produkter, prosesser og organisasjoner.
+
+- Et av de sentrale områdene for kunnskapsutvikling og innovasjonsaktivitet, FoU-investeringer i næringslivet, er også lavere i norsk næringsliv enn i det som er vanlig i EU og OECD, og vi er langt etter de mest aktive landene. FoU betyr bedre produkter og prosesser, mindre ressursbruk, større konkurranseevne og stordriftsfordeler der produktivitetsvekst gir priser.
+
+- Avansert kunnskapsbruk forutsetter tilgang til høyt kvalifiserte medarbeidere. Næringslivet konkurrerer med offentlig sektor om kandidater, og ekspansjonen som har brakt offentlig forskning opp mot 1 pst. av BNP har nødvendigvis betydd at offentlig sektor legger beslag på en større andel av nye kandidater fra utdanningssystemet. Samtidig har næringslivet rekruttert fra utlandet, men den sterke depresieringen av kronen fra høsten 2014 betyr at en gitt avlønning i norske kroner ikke lenger er like attraktiv for utenlandsk arbeidskraft og vil gi et press også på denne rekrutteringskanalen. Næringslivet kan stå overfor rekrutteringsutfordringer framover.
+
+- Sammenlignet med OECD og EU er nyetableringer av foretak i Norge på et relativt lavt nivå. Andelen hurtigvoksende bedrifter er også lav, jf. kapittel 7. Voksende bedrifter er produktive bedrifter.
+
+- Kapitaltilgangen til norske oppstartsselskaper ser ut til å være en viktig faktor bak den lave innovasjonsaktiviteten. Venture-kapital bidrar mindre til å finansiere nye foretak i Norge enn det som er vanlig i EU og OECD. Voksende bedrifter trenger kapitaltilførsel, uten det kan de ikke vokse eller de må vokse saktere.
+
+- Investeringer i ulike former for bedriftsspesifikk kunnskapskapital (immaterielle verdier) er lavere i Norge enn i de fleste andre OECD-land. I flere andre land er slike investeringer nå viktigere for verdiskapingen enn tradisjonelle investeringer i fysisk kapital. Kunnskapsintensive, produktive bedrifter utvikles gjennom kunnskapsinvesteringer. Lave investeringer betyr at det blir færre og mindre slike bedrifter.
+
+OECDs spør i siste landrapport for Norge (OECD 2014) om det norske systemet har frambrakt en tilstrekkelig sterk entreprenørskapskultur til å sikre etablering og verdiskaping i framtiden. En lav etableringsrate og lav andel hurtigvoksende foretak vil trolig ikke gi en betydelig vekst i verdiskaping og sysselsetting fra nye entreprenører i framtiden.
+
+1.  **Sammenhengen mellom virkemidler og utfordringer**
+
+Offentlige tiltak bør underlegges løpende vurdering og stadig måles mot alternative tiltak og anvendelser. Evalueringer er et virkemiddel for dette, men gode evalueringer av næringsvirksomhet krever avanserte metoder og stor datatilgang. Det er derfor viktig å utforme ordninger med klare mål og systemer som genererer relevante data.
+
+1.  **Hva vet vi om de direkte virkemidlene for innovasjon i næringslivet?**
+
+I begynnelsen av 1990-tallet ble det lagt opp til å knytte FoU og innovasjonspolitikken til eksisterende næringer som petroleumsvirksomhet og oppdrettsvirksomhet (Cappelen 2014). Samtidig ble utformingen av virkemidlene mer generelle og mindre direkte foretaksspesifikke. Narula (2002) kritiserte det norske systemet for «innlåsningseffekter», dvs. at eksisterende og ikke ny næringsvirksomhet fikk hoveddelen av støtten. Med økende satsing på de brukerstyrte ordningene, der det er prosjektets samlede kvaliteter og ikke forhåndsvalg av tema eller teknologier som ligger til grunn for prioriteringene, er systemet nå utformet slik at det ikke foretas avgrensinger og utpekinger i utformingsprosessen. Fordelingen av FoU-kostnader i Skattefunn, den overlegent største enkeltordningen for støtte til FoU i næringslivet, avviker for eksempel fra næringsstrukturen i Norge på mange måter, og fordelingen har også endret seg over tid. De store næringene er representert i Skattefunn uten at disse næringene dominerer. Dette tilsier at dagsorden og støtte ikke settes av eksisterende aktører som kan holde nye utenfor. Slike innlåsningseffekter framstår derfor ikke som en utfordring i dag. Framveksten av nye støtteordninger (for eksempel energi) reiser derimot spørsmål om det er mulig å trekke på kunnskap og oversikt hos etablerte aktører uten at det går på bekostning av framtidens næringslivs interesser og tilgang til ordningene.
+
+NOU 2000: 7 Ny giv for nyskaping var et eksempel på nyorientering av politikken, jf. Cappelen (2014). For det første, og helt i tråd med tidligere utredninger på feltet, argumenteres det for nytten av økt satsing på FoU og innovasjon. Man var opptatt av at politikken burde favne vidt og ikke være for spesifikk. Det ble oppmerksomhet om innovasjonssamarbeid, og ikke bare på det enkelte foretak. Som følge av den store usikkerheten som er knyttet til FoU og innovasjon, bør man ikke satse på spesifikke teknologier eller foretak. Det påpekes også hvor viktig det er å se helheten i innovasjonssystemet og ta i betraktning mulig komplementaritet i systemet. Dette har vært hovedlinjene nærings- og innovasjonspolitikken siden utredningen ble lagt fram.
+
+Virkemidlene skal virke utløsende, dvs. innrettes slik at de bidrar til ny aktivitet framfor å belønne eksisterende aktivitet. I mange av de store ordningene er det ganske tydelig at dette skjer, jf. de omfattende evalueringene. Men det finnes også eksempler på det motsatte. Man vet ikke hvordan opphevingen av det såkalte «lærerunntaket» og etableringen av TTO’er har virket. Lærerunntaket ble opphevet i 2003. Dette var en særregel som ga akademisk ansatte rett til selv å utnytte immaterielle verdier knyttet til funn og resultater som var gjort i arbeidsforholdet. Hovedregelen er nå at arbeidsgiver har retten til de innovative resultater en ansatt finner i arbeidstiden. Med dette fikk universiteter og høyskoler også behov for et apparat for kommersialisering, og dette har fått betegnelsen TTO’er etter det amerikanske «technology transfer offices» (teknologioverføringskontorer). TTO’ene skal bistå forskere innen et bredt spekter av teknologier og sektorer med å videreutvikle ideer med sikte på kommersialisering.[^75] Ved bedriftsetableringer vil ofte TTO-ene selv også gå inn på eiersiden.
+
+Det foreligger ikke oversikt over akademisk ansattes deltakelse i etablering og kommersialisering før dette ble gjort. OECDs Science, Technology and Industry Scoreboard indikerer fortsatt at Norge skårer dårlig på indikatoren for internasjonale patenter tatt ut av universiteter og offentlige forskningsinstitutter. Først nylig ble det utlyst en konkret evaluering av TTO-ordningen, og den er ikke ferdigstilt.[^76] I Hvide (2014) vises det bl.a. at akademisk ansattes deltakelse i næringsvirksomhet har falt etter opphevingen av lærerunntaket, altså motsatt av tilsiktet effekt. På samme måte har akademisk ansattes deltakelse i patentsøknader og etablering av andre kunnskapsverdier falt. Det synes dermed ikke som om reformen har fungert etter hensikten.
+
+Det er viktig at utformingen av virkemidlene evalueres og forbedres løpende. Det er også pekt på at det kan se ut til å være et misforhold mellom hvor mye midler som bevilges til forskning og hvor lite som bevilges til å ta resultater og funn i bruk og bringe dem til markedet. Økte midler til kommersialisering, slik TTO-systemet bør gi, kan bidra til å få mer næringsaktivitet ut av forskningen, noe som igjen kan bidra til å øke verdiskapingen. Dette vil kunne øke verdien av forskningsinnsatsen både i offentlig og privat sektor.
+
+I en analyse som forklarer om en prosjektsøknad får støtte basert på data fra Forskningsrådets saksbehandlingssystem («eVurdering»), finner Hervik et al. (2014) at samfunnsøkonomisk nytteverdi er signifikant med stor effekt. I tillegg er risiko og relevans, innovasjons- og forskningsgrad, verdiskapingspotensial og addisjonalitet også signifikante for å forklare om et prosjekt får støtte. Disse resultatene tilsier at systemet er godt egnet til å støtte de beste prosjektene, et funn som ikke så mange andre land kan vise til for sine ordninger. Men som det framgår over, har det også vært lagt større vekt på å utvikle det konkurransebaserte prioriteringssystemet i Norge.

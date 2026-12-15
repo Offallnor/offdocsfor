@@ -1,1813 +1,270 @@
-# Meld. St. 29 (2016–2017), del 3 av 18 (side 26–38)
+# Meld. St. 29 (2016–2017), del 3 av 17
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2017/d6328393-meld-st-29-20162017.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/
 - Original-PDF: https://www.regjeringen.no/contentassets/aefd9d12738d43078cbc647448bbeca1/no/pdfs/stm201620170029000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 18 tabeller, 126 figurer, 740 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 26]
+Menneskeskapte føringer for sosial, politisk eller økonomisk atferd styrer våre valg. Innenfor samfunnsvitenskapene defineres disse føringene gjerne som institusjoner i samfunnet. De består i insentiver og pålegg, så vel som begrensninger og forbud. Institusjoner organiserer dermed anvendelsen av ressursene i samfunnet.
 
-26
+Det institusjonelle rammeverket spenner fra overordnede prinsipper for styresett ned til uformelle normer og verdier som virker inn på våre valg. Det omfatter prinsipper om demokrati og rettsstat og gjennomføringen av disse. Store deler av det offentliges virksomhet vil være institusjoner, herunder utdanningssystemet, helsevesenet og tilrettelegging av offentlig infrastruktur, ved at de rammer inn mulighetene og legger føringer for hvordan vi lever sammen. Viktig er også organiserende forhold som næringslivs- og konkurransepolitikk, lovverk, eiendomsrett og håndheving av rettsregler, konkurransetilsyn og markedskontroll, organisering av arbeidslivet, innretningen av skattesystemet, offentlig tjenester og overføringer. I tillegg påvirkes vår atferd av uformelle institusjoner som normer og kulturelle forhold, herunder tradisjoner, trosbaserte verdier, grad av likestilling og grad av samhold og tillit.
 
-2016–2017
+Gode institusjoner kan understøtte effektiv bruk av samfunnets ressurser og dermed over tid løfte økonomiens evne til å skape velstand. Omvendt kan dårlige institusjoner medføre at bruken av samfunnets ressurser vris bort fra produktive aktiviteter og lede til økonomisk stagnasjon eller nedgang. Hvor godt organisert myndighetsorganene er, og hvor god kompetanse og motivasjon menneskene som fyller dem har, er også av stor betydning.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+I boka «Why Nations Fail»<sup>1</sup> skilles det mellom inkluderende og utbyttende institusjoner. Inkluderende institusjoner fyller sitt samfunnsoppdrag, åpner muligheter og legger til rette for at transaksjoner finner sted. Utbyttende institusjoner er utformet som virkemidler den styrende elite kan benytte til å berike seg selv.
 
-Globaliseringsperioder i verdensøkonomien
-250
+I et samfunn der institusjonene understøtter en produktiv økonomi arbeider folk i formell sektor, skatt betales i henhold til skattereglene, medisiner når fram til sykehusene og skoler har ressurser til å fange opp og utdanne elevene. Lover håndheves likt, kriminell aktivitet blir slått ned på og korrupsjon bekjempes. Sikkerhet ivaretas. Aktivitet som er lønnsom eller på annen måte samfunnsnyttig, gjennomføres. Annen aktivitet bygges ned. Reguleringen av markedene fremmer effektiv produksjon av varer og tjenester som innbyggerne etterspør, samtidig som de holder nede kostnadene ved å delta i økonomiske transaksjoner. Omfordelende strukturer legger til rette for høy deltakelse i arbeidsliv og annen samfunnsaktivitet og bidrar til at grunnleggende behov i det brede lag av befolkningen blir tilfredsstilt.
 
-250
-Befolkning
+I «Why Nations Fail» illustreres hvilken kraft det institusjonelle rammeverket har for økonomisk utvikling ved å bruke eksempler fra landområder der grensene er trukket gjennom folkerike områder. På den koreanske halvøy får befolkning med identisk bakgrunn og med tilgang til samme ressursgrunnlag livene formet i svært ulike retninger avhengig av om de lever nord eller sør for grensen som skiller det fattige og autoritære Nord-Korea fra det velstående Sør-Korea. Andre eksempler er forskjeller i levestandard i grenseområdene mellom USA og Mexico og noen områder i Afrika.
 
-BNP per innbygger
+Til tross for at kvaliteten på institusjonene er av fundamental betydning for økonomisk fremgang, er det vanskelig å tallfeste slike sammenhenger. Kvaliteten på institusjoner kan være vanskelige å måle, og årsakssammenhengene kan være uklare og sammensatte. Institusjoner bygges over tid og endres i samspill med øvrig økonomisk, politisk og sosial utvikling. Land som har kommet lengst i den økonomiske utviklingen, har gjerne modne institusjoner. Det gjør det vanskelig å trekke klare slutninger om årsak og virkning.
 
-200
+Samtidig ser vi at et høyt velstandsnivå kun opptrer i land der kvaliteten på viktige institusjoner er høy. Blant annet er en velfungerende rettsstat og begrenset korrupsjon helt vesentlig for å nå et høyt velstandsnivå, se figur 2.5A. Indikatorer for forretningsklima viser et tilsvarende bilde av sammenhengen mellom den institusjonelle og den økonomiske utviklingen, se figur 2.5B. I flere store fremvoksende økonomier som Russland og land i Latin-Amerika og Asia, kan veksten bli begrenset av institusjonelle svakheter. I store deler av Afrika sør for Sahara utgjør korrupsjon og svake institusjoner et alvorlig hinder for økonomisk utvikling. Den nasjonale politikken i mange fattige land må styrkes om disse landene skal lykkes i å omsette de teknologiske og handelsmessige mulighetene i verdensmarkedet til velstand for det store flertallet av befolkningen.
 
-200
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-150
+1.  <u>Institusjoner og velstand</u>
 
-150
+<sup><u>1</u></sup><u> The World Justice Project’s «Rule of law index». Sammenveiing etter folketall.</u>
 
-100
+<sup><u>2</u></sup><u> Verdensbankens indeks «Doing business, distance to frontier». Sammenveiing etter folketall.</u>
 
-100
+<sup><u>3</u></sup><u> Hong Kong, Singapore, Sør-Kore og Taiwan.</u>
 
-50
+<u>World Justice Project, Verdensbanken, FN, IMF og Finansdepartementet.</u>
 
-50
+<sup><u>1</u></sup><u> Acemoglu, Daron og James A. Robinson (2012). «Why Nations Fail».</u>
 
-0
+**<u>\[Boks slutt\]</u>**
 
-0
-1870
+Handel og investeringer foregår for en stor del regionalt. De fleste land handler langt mer med land i nærheten enn med land lenger unna. Tendensen til at mange land inngår frihandelsavtaler med land i egen region som de allerede handler mye med, kan også bidra til at fjerntliggende markeder vil fremstå som mindre åpne.
 
-1950
+Flere forhold enn geografi påvirker i hvilken grad land samhandler. Barrierer reises av kultur og tradisjon, forskjeller i reguleringer, ulike juridiske systemer, politiske hensyn etc. OECD finner at forskjeller knyttet til regulering hemmer handel i tjenester mer enn rene handelsrestriksjoner. For eksempel har forskjeller i rettstradisjoner en markert handelshemmende effekt. Terskelen for å lykkes i land med fremmed kultur og tradisjon er gjerne høyere.
 
-2000
+Når markeder utenfor Europa tiltar i betydning, innebærer det at en økende andel av handel og investeringer skjer med land der rammene for samhandlingen i mindre grad er regulert gjennom regionale eller bilaterale handels- og investeringsavtaler, og i stedet regulert av WTO og bindingene de respektive landene har påtatt seg der. Der bilaterale handelsavtaler er forhandlet fram, er de langt mindre omfattende og dynamiske enn Avtalen om det europeiske økonomiske samarbeidsområdet (EØS) som regulerer store deler av Norges handel med Europa. Videre er fremvoksende økonomier i dag generelt mer lukket enn de avanserte økonomiene. Tjenestesektorer som er viktige for land som Norge, møter vesentlig mer omfattende restriksjoner i markeder som Kina, India, Brasil, Indonesia, Russland og Sør-Afrika, enn i OECD-land.
 
-Nord-Amerika og
-utkant-Europa blir
-integrert
+Utviklingen går i retning av at land med ikke-vestlige tradisjoner og kanskje svakere institusjoner får økende økonomisk innflytelse. I enkelte land er innslaget av statlig styring sterkt. I andre land kan manglende regelverk eller evne til å håndheve lover og regler innebære begrensninger. Korrupsjon, politisk uro og vilkårlig bruk av rettslige virkemidler er forhold som bidrar til å skape uforutsigbarhet for handel og investeringer.
 
-Japan blir
-integrert
+Land som blir stående på utsiden av større handelssamarbeid, kan oppleve en relativ forverret adgang til markedene på innsiden. På den annen side kan økt aktivitet som følger av tettere integrasjon, også komme tredjeland til gode i form av økt etterspørsel etter varer og tjenester produsert utenfor det regionale samarbeidet. I den grad handelssamarbeidet innebærer godkjenning eller harmonisering av reguleringer og standarder, kan det også falle heldig ut for tredjeland ved at kostnadene ved å tilpasse seg nye markeder faller når kravene er likere mellom de ulike eksportmarkedene. Harmonisering kan bidra til global konvergens mot felles standarder og regelverk over tid, noe som kommer alle til gode.
 
-Kina og India
-blir integrert
+1.  **<u>Viktige organisasjoner for </u><u>ø</u><u>konomisk samarbeid og handel</u>**
 
-Figur 2.2 Globaliseringsperioder i verdensøkonomien. Befolkning og BNP per innbygger i land som
-integreres i verdensøkonomien i forhold til tilsvarende størrelser i landene som allerede er integrert.
-Prosent
-Kilde: OECD.
+Utviklingen av internasjonale samarbeidsinstitusjoner har spilt en viktig rolle for økonomisk integrasjon. Fremveksten av dette har hatt særlig stor betydning for små og mellomstore åpne økonomier som Norge.
 
-har også økt, men det må ses på bakgrunn av at
-landet reeksporterer varer til resten av Europa.
-En sammenligning av hvilke produktgrupper
-Norge bytter med omverdenen illustrerer noe av
-det vi vinner på å handle, se figur 2.3C og D. Den
-ulike sammensetningen av import og eksport gjenspeiler at Norge er en ressursrik nasjon med stor
-eksport av olje og gass. Samtidig foregår mye handel innen de ulike produktgruppene i figurene.
-Inntektene fra eksporten gir oss mulighet til å
-importere varer og tjenester som norske husholdninger og bedrifter etterspør. Det bidrar ikke bare
-til bredere utvalg, men også til lavere pris og høyere kvalitet enn om Norge skulle vært selvforsynt.
-Handelen har åpnet for spesialisering, sterkere
-konkurranse, adgang til større markeder og ny
-teknologi. Dette har styrket produktiviteten, konkurranseevnen og lønnsevnen i norsk næringsliv.
-Vridning av import mot nye handelspartnere, særlig Kina, men også andre lavkostland, har senket
-prisen på store deler av de varene norske husholdninger og bedrifter kjøper. For eksempel har
-Kinas andel av norsk import av klær og sko økt
-markant i de siste tiårene. Økt import fra lavkostnadsland gjenspeiles i at prisene på klær i Norge
-har falt siden begynnelsen av 1990-tallet og er nå
-på nivå med tidlig 1980-tallet.
+Grunnlaget ble lagt på Bretton Woods-konferansen i 1944. Der drøftet de allierte i 2. verdenskrig, herunder Norge, hvordan man kunne gjenoppbygge det internasjonale økonomiske systemet. Med et felles mål om å unngå den økonomiske miseren som kjennetegnet mellomkrigstiden, og som mange mente hadde bidratt til å legge grunnlag for 2. verdenskrig, var viljen til enighet stor. Enigheten omfattet opprettelsen av nye multilaterale organisasjoner, regler og prosedyrer for regulering av det internasjonale monetære systemet, og innebar opprettelsen av Det internasjonale valutafondet (IMF) og Den internasjonale banken for gjenoppbygging og utvikling (IBRD). Sistnevnte er i dag kjernen i Verdensbanken.
 
-Omstilling og tilpasning til endring i relative
-priser har bidratt til at verdien av norsk eksport er
-større enn den ellers ville vært.
-Samtidig som politiske endringer har ført til
-åpnere økonomier, har den teknologiske utviklingen tillatt flere land å hente ut større gevinster av
-verdenshandelen. Avansert informasjons- og kommunikasjonsteknologi har gjort det mulig å organisere mer av produksjonen i internasjonale verdikjeder, se boks 2.1. Utviklingen har også tillatt at
-produksjon og konsum av tjenester som før
-krevde geografisk nærhet, nå kan leveres globalt.
-Internett har gjort grensekryssende handel
-enklere, og særlig åpnet for økt tjenestehandel.
-Tjenester er en nødvendig komponent i mye
-vareproduksjon, særlig varer med høyt teknisk
-innhold. Opplæring, vedlikehold, oppdateringer
-og modifikasjoner vil ofte være nødvendig for handel med teknisk avanserte varer. Bedre muligheter for handel med tjenester legger derfor også til
-rette for økt handel med varer. Tjenester utgjør
-dessuten en vesentlig del av handelen i internasjonale verdikjeder og en stor og økende andel av
-globale direkteinvesteringer. De største handelsnasjonene, USA og Kina, utgjør også de største
-aktørene innen global tjenestehandel. Samtidig
-tiltar betydningen av land som Singapore, Irland
-og India når man ser på deres andel av verdens
-tjenestehandel.
+IBRD og IMF ble opprettet i 1945 og har i dag 189 medlemsland. Norge har vært medlem siden starten. IMF skal fremme samarbeid om det internasjonale monetære systemet, styrke finansiell stabilitet globalt og regionalt og støtte opp under internasjonal handel. IMFs tre hovedoppgaver er å overvåke økonomien i medlemslandene for å forebygge økonomiske ubalanser og kriser, å gi teknisk assistanse til medlemslandene og å gi lån til medlemsland som har problemer med betalingsbalansen. Medlemmenes rettigheter og plikter skal avspeile deres relative posisjon i verdensøkonomien.
 
-[Side 27]
+Verdensbanken bidrar med finansielle ressurser og faglig rådgivning til utviklingsland og mellominntektsland. Medlemslandene skyter inn kapital i bankene etter sin relative størrelse i verdensøkonomien. I tillegg gis frivillige bidrag til ulike utviklingsfond som gir gavebistand eller lån på svært gunstige vilkår til de fattigste landene.
 
-2016–2017
+Bretton Woods-konferansen forhandlet i tillegg fram rammen for en internasjonal handelsorganisasjon (ITO) som skulle redusere barrierer og arbeide for enighet innen andre handelsrelaterte tema. Da blant annet USA valgte å ikke bli medlem av ITO, ble initiativet liggende på tegnebrettet. I stedet gikk USA, Norge og 21 andre allierte land sammen og underskrev i 1947 Generalavtalen for tolltariffer og handel – GATT. GATT ble raskt utvidet til å omfatte flere land og bidro i årene som fulgte til omfattende multilateral nedbygging av barrierer for handelen med varer. Først i 1995 ble GATT omdannet til Verdens handelsorganisasjon (WTO), slik det opprinnelig var tenkt. WTO har i dag 164 medlemmer.
 
-27
+Overordnede prinsipper og spilleregler for internasjonal handel reguleres i stor grad av WTO. Avtaletekstene som medlemslandene har undertegnet, angir prinsippene for verdenshandelen. Avtalene regulerer handel med varer, tjenester, veterinære- og plantesanitære tiltak, tekniske handelshindre, handelstiltak som anti-dumping og subsidier, handelsrettslige aspekter innen immaterielle rettigheter, blant mye annet. WTO er både en forhandlingsarena for nytt avtaleverk og en forvalter av regelverket medlemslandene har bundet seg til. Det enkelte medlemsland kan kreve det de opplever som urimelige adgangsbegrensninger eller forskjellsbehandling, behandlet i WTOs tvisteløsningsmekanisme.
 
-Meld. St. 29
-Perspektivmeldingen 2017
+Da Organisasjonene for økonomisk samarbeid og utvikling (OECD) ble opprettet i 1961 var det som en videreføring av Organisasjonen for europeisk økonomisk samarbeid (OEEC)som ble etablert få år etter krigen for å administrere og gjennomføre Marshallplanen til oppbygging av det krigsherjede Europa. Planen ble også et viktig instrument for å fremme integrasjon i Europa, ved at den inneholdt vilkår om medlemskap i OEEC og om nedbygging av handelsbarrierer og reguleringer.
 
-Norsk import og eksport
-A. Norsk import av varer etter handelspartner.
-Prosent av total vareimport
+I dag er OECD et internasjonalt samarbeid mellom land både innenfor og utenfor Europa der utforming av økonomisk politikk og erfaringsutveksling utgjør kjernen av virksomheten. Formålet er stadig å stimulere til økonomisk utvikling og åpne markeder. Blant de mange politikkområdene OECD er engasjert i, har organisasjonen fått en særlig viktig posisjon innen skattesamarbeid. Blant annet har OECD utviklet en modell for skatteavtaler som brukes i bilateralt samarbeid for å unngå dobbeltbeskatning og fremme informasjonsutveksling om skatteforhold. Andre viktige initiativ er arbeidet for å gjøre slik utveksling av skatteinformasjon automatisk og tiltak for å redusere mulighetene for internasjonal skatteplanlegging, se nærmere omtale i avsnitt 2.6.3.
 
-B. Norsk eksport av tradisjonelle varer etter
-handelspartner. Prosent av tradisjonell eksport
-18
+Erfaringene med krig og konflikt i Europa var også bakteppet da Frankrike, Vest-Tyskland, Italia og Be-Ne-Lux-landene i 1951 gikk sammen om å danne Den europeiske kull- og stålunionen. Dette var forløperen til Den europeiske union (EU). Utviklingen fra et økonomisk samarbeid til en omfattende politisk union med per dato 28 medlemmer har knyttet Europa sammen politisk, økonomisk og sosialt. Integrasjonsprosessene har ført til gjennomgripende forandringer i Europa gjennom etterkrigstiden. Aller viktigst er at ingen EU-land noensinne har gått til krig mot hverandre. Norge er koplet på det europeiske samarbeidet gjennom EØS-avtalen og en rekke andre avtaler med EU.
 
-18
+For Norges del bidro EØS-medlemskap fra 1994, med deltakelse i det indre marked i EU, til en vesentlig nedbygging av handelsbarrierer overfor viktige handelspartnere. Hensikten med EUs indre marked har vært å etablere et felles marked i Europa der grenser og nasjonalitet ikke skal legge restriksjoner på handel, investeringer og arbeidsmuligheter. I tillegg til å lette bevegelse av varer, tjenester, personer og kapital, hviler konstruksjonen av et indre marked på at regelverk harmoniseres, blant annet for å legge til rette for like konkurransevilkår.
 
-15
+EØS-avtalen er den mest omfattende og dyptgripende internasjonale avtalen Norge har, og sikrer blant annet adgang til det europeiske indre markedet på samme vilkår som øvrige EU- og EØS-land. Fisk og landbruk er i hovedsak unntatt fra avtalen. Avtalen er dynamisk og videreutvikles i takt med utviklingen av EUs indre marked og regelverk. Det gjør at norske bedrifter i sektorene som inngår i avtalen, ikke bare står overfor samme rammebetingelser som bedrifter i EU i dag, men også vil gjøre det fremover. Avtalen har vært svært viktig for utviklingen i Norge siden den trådte i kraft i 1994.
 
-15
+Det internasjonale handelssystemet består også av en rekke bilaterale frihandelsavtaler og avtaler mellom et avgrenset antall land som supplerer landenes globale forpliktelser og rettigheter. Mellom 1990 og 2010 økte antallet frihandelsavtaler på verdensbasis fra 70 til 300. Lenge var slike frihandelsavtaler utenom GATT i all hovedsak avgrenset til å utdype samarbeidet innen geografiske regioner. Slike regionale handelsavtaler ble på 1990-tallet gradvis supplert av interkontinentale frihandelsavtaler, en tendens som tiltok utover 2000-tallet. I de siste årene har antallet avtaler som inngås, avtatt. Til gjengjeld er en del av avtalene som inngås mer omfattende og har ofte flere avtaleparter.
 
-12
+Begrenset fremgang innenfor WTO har bidratt til at forhandlinger om handel i større grad enn tidligere føres utenfor den etablerte multilaterale arenaen. Dette er uheldig sett med norske øyne. Blant annet risikerer små land å bli stående på utsiden av større handelssamarbeid. Bilaterale frihandelsavtaler kan også føre til at vi importerer varer og tjenester fra land hvor produksjonen i utgangspunktet er lite effektiv, men der importen blir konkurransedyktig av at konkurrenter møter høyere toll og kostnadsdrivende handelsbarrierer. Handelsvridning mot mindre effektiv produksjon gjør at innsatsvarer og arbeidskraft ikke finner beste anvendelse og kan utgjøre en svakhet ved bilaterale avtaler.
 
-12
+Når resultatene av multilateralt samarbeid er små eller uteblir, blir det likevel viktig å forhandle fram avtaler med enkeltland. Slikt handelssamarbeid kan også åpne for dypere liberalisering. I sum bidrar nettverket av frihandelssamarbeid utenom det multilaterale til å redusere omfanget av effektivitetsdempende reguleringer. Norge inngår i et vidtrekkende nettverk av frihandelsavtaler, og forhandler med en rekke viktige partnere for å sikre markedsadgang og bedre forutsigbarhet for handel og investeringer. Ulempene ved å stå utenfor handelssamarbeid der viktige handelsnasjoner inngår, gjør det viktig for Norge å utvide dette avtalenettverket.
 
-12
+1.  **<u>Globaliseringen m</u><u>ø</u><u>ter motstand</u>**
 
-12
+    1.  **<u>Avtakende vekst i handel og investeringer</u>**
 
-9
+Kreftene som driver globaliseringen er sterke. Mulige gevinster som ligger i adgang til større markeder, teknologideling, økt spesialisering og arbeidsdeling, bærer i seg potensialet for store effektivitetsforbedringer. I de seneste årene har også strukturpolitiske, snarere enn konjunkturpolitiske, virkemidler fremstått som mer aktuelle på grunn av det begrensede handlingsrommet i penge- og finanspolitikken i mange land. Det har gjort det mer aktuelt å fremme vekst gjennom å liberalisere og forbedre internasjonale markeder. Videre har mange fremvoksende og fattige økonomier så langt kun i begrenset grad hentet ut gevinstene av å åpne mot omverdenen.
 
-9
+Likevel ser det ut til at bevegelsen mot en tettere sammenvevd verden har stoppet opp de senere årene. Fra å vokse om lag dobbelt så raskt som globalt BNP fra slutten av 1980-tallet og fram til finanskrisen, har internasjonal handel vokst om lag i takt med øvrig økonomisk aktivitet i de seneste årene. Nyere statistikk antyder nå at veksten har avtatt ytterligere. Det er også tegn til at veksttakten for internasjonale verdikjeder har avtatt i de seneste årene. IMF og andre har pekt på at svak økonomisk vekst og svært lav investeringstakt kan forklare mye av reduksjonen i handelsveksten de siste årene.
 
-9
+Samtidig har liberaliseringen avtatt. Nedbyggingen av tollbarrierer som har pågått over flere tiår, har stoppet opp. Dette skjer etter at gjennomsnittlig tollsats for alle økonomier i tiåret fram til 2008 falt med om lag en halv prosentenhet i året, se figur 2.6A.
 
-9
+Det multilaterale samarbeidet i WTO om videre handelsliberalisering har i de seneste tiårene levert begrensede resultater. En årsak er at handelspolitikk er blitt betydelig mer komplisert og griper mer direkte inn i nasjonal regulering. Også utenfor WTO er det vanskelig å enes om omfattende handelsavtaler, særlig når forhandlingene pågår mellom mange parter.
 
-6
+Integreringen av markeder har gått i bølger, med kraftig vekst i perioder og tilbakeslag i andre. Proteksjonistiske argumenter, gjerne knyttet til beskyttelse av egne arbeidsplasser, har for tiden bred oppslutning i opinionen i flere store handelsnasjoner. Presidentvalget i USA og utfallet av Storbritannias folkeavstemning om å melde seg ut av EU har vist oss at integrasjon ikke behøver å være en kontinuerlig og entydig prosess, og at tilbakeslag kan reversere utviklingen. Den nye Trump-administrasjonen har tatt til orde for økt importvern for USA og sagt nei til å inngå den ferdigforhandlede handelsavtalen rundt Stillehavet. I de seneste årene har handelshemmende tiltak som importrestriksjoner, diskriminerende tiltak innen offentlige anskaffelser, krav om lokalt innhold og handelsvridende subsidier, økt og mer enn oppveiet for liberaliserende tiltak, se figur 2.6B.
 
-6
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-6
+1.  <u>Handelspolitikk</u>
 
-6
+<u>IMF.</u>
 
-3
+Tjenester vil utgjøre en større andel av nye handelsstrømmer. For de industrialiserte landene er potensielle gevinster ved videre integrasjon utenfor EØS størst innen tjenestesektoren og for såkalte direkteinvesteringer i annet land. Liberalisering av tjenestehandel er krevende. Barrierene er gjerne mer kompliserte og sammensatte enn for varer. Forskjeller i reguleringer, kvalifikasjonskrav, lisensprosedyrer etc. bremser handelen og skaper tilpasningskostnader. Tjenestehandel bremses også av tiltak som hemmer grensekryssende etableringer og midlertidige personbevegelser.
 
-3
+Harmonisering av regelverk og standarder kan være komplisert. Til tross for mulige handelsvridende effekter, kan reguleringer og standarder være ønskelige av andre hensyn enn de handelspolitiske. Dette forsterkes når vi handler mer med land som er svært ulike oss selv.
 
-3
+Ikke all motstand mot videre handelsliberalisering handler derfor nødvendigvis om frykt for økte handelsstrømmer eller om at økonomiske gevinster ikke anerkjennes, men baserer seg i stedet på mer verdibaserte argumenter. Den verdibaserte motstanden retter seg gjerne mot bestemmelser i moderne handelsavtaler som berører nasjonale, regulatoriske forhold.
 
-3
+Handels- og investeringsavtaler inneholder i økende grad også bestemmelser som kun indirekte kan knyttes til handel, for eksempel opphavsrettigheter, offentlige anskaffelser, konkurransepolitikk og arbeids- og miljøstandarder. Dette utvider avtalens virkeområde til felt der andre hensyn kan spille inn. Videre kan dypere integrasjon, særlig når den omfatter personbevegelser, være mer kontroversiell enn tradisjonell handel med varer og reise problemstillinger langt utover de handelspolitiske.
 
-0
+Handel og teknologisk utvikling innebærer gevinster for alle land som deltar. Snarere enn å utgjøre nullsumspill, bidrar handel til å løfte de økonomiske mulighetene for alle handelspartnere. Økende globaliseringsmotstand har rettet søkelyset mot at gevinstene fra mange år med teknologi- og globaliseringsdrevet vekst har blitt skjevt fordelt i mange land. Grupper internt i land har tapt på utviklingen. Institusjoner som reduserer kostnadene for den enkelte og omfordeler gevinstene, er derfor avgjørende for å omsette gevinster til økt allmenn velferd.
 
-0
+Skjevfordeling av gevinstene bidrar til å øke motstanden mot åpne grenser. Erfaringen viser likevel at kostnaden ved handelshindringer først og fremst bæres av befolkningen i eget land. Skulle USA nå bryte ut av det internasjonale handelssamarbeidet, er det ut fra erfaring den amerikanske befolkningen som vil bære de største kostnadene ved dette. Dersom andre land skulle følge etter og svare med nye handelshindringer, vil det trolig øke kostnadene ytterligere, både i USA og andre land.
 
-0
+1.  **<u>Ulikhet</u>**
 
-0
+Globalisering og teknologisk utvikling har gitt et enormt løft i inntektene for store deler av verdens befolkning. Bare i løpet av de siste tiårene har svært mange mennesker under og rundt den globale middelinntekten opplevd et betydelig løft i realinntekten, se figur 2.7A. Dette reflekterer den raske inntektsveksten i store befolkningsgrupper i fremvoksende økonomier, særlig i Kina. Også den aller rikeste gruppen i den globale inntektsfordelingen har opplevd kraftig vekst i dette tidsrommet. Samtidig har grupper mellom median- og toppinntektssjiktene opplevd en langt svakere inntektsutvikling. Denne delen av kurven reflekterer blant annet at lønnsutviklingen for lavere middelklasse i en del avanserte økonomier har vært svak og langt svakere enn inntektsveksten for tilsvarende grupper i fremvoksende økonomier. Omveltingene i tidligere sovjetstater og den svake økonomiske utviklingen i Japan i denne perioden bidrar til å trekke kurven ytterligere ned i dette inntektssjiktet.
 
-18
-1996
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-15
+1.  <u>Utvikling i ulikhet</u>
 
-1996
+<sup><u>1</u></sup><u> Heltrukket linje angir innteksvekst for hver inntektspersentil globalt. Stiplet linje viser inntektsutvikling for den enkelte inntektsgruppe i hvert land, kontrollert for forskjeller i befolkningsvekst.</u>
 
-sk
-la
-S v nd
-er
-ig
-e
-Ki
-na
-U
-D SA
-a
-n
-St
-o r ma
-b r rk
-ita
-N nn
-ed i a
-er
-la
-nd
-Po
-Fr l e
-an n
-kr
-ik
-e
-Ita
-lia
+<sup><u>2</u></sup><u> 26 OECD-land. Sammenveiing etter folketall.</u>
 
-Sv
-e
-Ty rige
-sk
-N lan
-e
-St d e d
-o r rla
-b r nd
-ita
-nn
-ia
-D US
-an A
-m
-ar
-k
-Ki
-na
-Po
-Fr le
-an n
-k
-Sø rike
-r-K
-or
-ea
+<u>Lakner, Christoph, and Branko Milanovic (2016). «Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession», World Bank Economic Review 30, World Bank Research Digest, Volume 11, No. 2, Winter 2017, OECD og Finansdepartementet.</u>
 
-2016
+Industrialiseringen i de vestlige landene gjorde at global inntektsulikhet ble nært knyttet til inntektsulikhet mellom land. Slik er det fortsatt, men betydningen av ulikhet internt i land er tiltakende. Samtidig som fremvoksende økonomier har redusert forspranget til de rikeste landene, har forskjeller i inntektsutviklingen mellom grupper internt i land ført til økende ulikhet innad både i mange fremvoksende og avanserte økonomier.
 
-Ty
+I OECD-landene samlet sett har inntekten til de med lavest inntekt økt mindre enn til de med høyest inntekt, og store grupper i befolkningen har hatt ingen eller svak vekst i sin levestandard de siste 20 årene, se figur 2.7B. Lavere vekst i inntektene enn i BNP per innbygger indikerer at kapitalens andel av landenes inntekt har økt. Figur 2.7C illustrerer at svak inntektsutvikling i grupper med i utgangspunktet lavt inntektsnivå og sterk utvikling for grupper med høyt inntektsnivå opptrer i en rekke land. I Frankrike, USA og flere nordiske land har inntektene til de rikeste dratt kraftig fra de seneste tiårene. I en del land har også medianinntekten økt mer enn inntekten for de med lav inntekt. Det betyr at den relative fattigdommen, som måles som andelen med inntekt under en viss andel av medianinntekten, har økt. I USA, Japan, Tyskland, Nederland, Tsjekkia og Hellas har i tillegg medianinntekten økt klart mindre enn BNP-veksten. Årsakene til differansen varierer mellom landene, men stort avvik antyder at produksjonsveksten i landet legger til rette for en større velstandsøkning enn det som tilfaller husholdingene. I Norge har store bytteforholdsgevinster bidratt til at medianinntekten har økt mer enn BNP per innbygger. Likevel er det også i Norge en tendens til at lavlønnsgruppene sakker akterut. Se kapittel 7 for mer om utviklingen i ulikhet i Norge.
 
-2016
+Den kraftige utvidelsen av det globale tilbudet av arbeidskraft som følge av Kinas og andre fremvoksende økonomiers inntog på verdensmarkedet, har hatt stor betydning for arbeidsmarkedet og spredningen av lønnsinntekter. For EØS-landene bidro også utvidelsen av EU i 2004 til å gjøre en større arbeidsstyrke tilgjengelig.
 
-18
+Til tross for at antallet høyt utdannede har gått opp i de fleste avanserte økonomier, har tiltakende spesialisering i kunnskapsintensive næringer og økningen i det globale tilbudet av lavt utdannet arbeidskraft gjort at grupper med lite utdannelse har sakket akterut internt i mange avanserte økonomier. Konkurransen fra lavkostland har ført til at arbeidsintensiv produksjon i avanserte økonomier har blitt lagt ned og flyttet til land med billig arbeidskraft, mens mer kapitalintensiv produksjon har økt. Høyere arbeidsinnvandring har intensivert konkurransen om arbeidsplassene og bidratt til å presse lønningene ned.
 
-C. Norsk import etter produktgruppe.
-Prosent av total import
+Stadig mer forskning antyder imidlertid at teknologisk utvikling er en viktigere forklaringsfaktor bak lavere etterspørsel etter de med middels kvalifikasjoner enn økt integrasjon. Automatisering av arbeidsoppgaver gir økt produktivitet, men kan også gjøre det mer krevende for arbeidstakere med kort utdanning eller svak kompetanse å finne nytt arbeid. I USA har for eksempel mange av de som tidligere utførte rutineoppgaver i vareproduserende næringer, måttet finne seg arbeid i tjenesteytende næringer med lavere lønninger enn det de hadde tidligere, mens arbeidsoppgaver som er vanskeligere å automatisere, som for eksempel vakthold og servering, er mindre berørt. Kunnskapsbasert teknologisk endring og en voksende kunnskapsintensiv tjenestesektor trekker i retning av økt etterspørsel etter høyt utdannet arbeidskraft. Samtidig tilsier en aldrende befolkning og økende betalingsvilje for tjenester at mye av sysselsettingsveksten fremover vil komme innen personlig tjenesteyting.
 
-D. Norsk eksport etter produktgruppe.
-Prosent av total eksport
+Den teknologiske utviklingen vil trolig fortsette å legge press på yrkesgrupper i lav- og mellomsjiktet av lønnsskalaen og bidra til å endre betingelsene for enda større grupper. Å skjerme økonomien for internasjonal konkurranse og teknologisk utvikling synes som en lite farbar vei. Snarere vil det være viktig å oppnå effektivitets- og produktivitetsgevinster og skape grunnlag for nye arbeidsplasser. Nasjonale institusjoner og systemer må innrettes slik at gevinstene kan komme også utsatte grupper til gode.
 
-70
+Tegn til økende ulikhet i mange avanserte økonomier er tema for debatt blant ledende fagøkonomer internasjonalt, der enkelte peker på faren for at konsentrasjon av inntekt på færre hender kan dempe den økonomiske veksten fremover. Blant annet vises det til at personer med høy inntekt vil bruke en lavere andel av løpende inntekter til konsum, noe som bidrar til at etterspørselen blir lavere enn om inntektene var jevnere fordelt. Økonomisk ulikhet vil også kunne gi seg utslag i at mulighetene for å utvikle evner og tilegne seg kunnskap blir ulike. Det samfunnsøkonomiske tapet av at humankapital ikke realiseres kan være stort, og større når økonomien går mot å bli mer kunnskapsintensiv.
 
-70
+1.  **<u>Finansiering av velferd i en globalisert </u><u>ø</u><u>konomi</u>**
 
-70
+Finansiering av velferdsordningene spiller en helt sentral rolle når velstand skal omformes til velferd. Når verden veves tettere sammen, blir også skattegrunnlagene mer mobile. Internasjonal skattetilpasning, som blant annet innebærer at virksomheter organiserer seg i kompliserte strukturer for å minimere skattebyrden, er blitt en betydelig utfordring. Bevisst tilsløring av skatterelevante opplysninger om verdikjeder og viktige innsatsfaktorer i produksjonen gjør også at offentlige inntekter går tapt. Et økende innslag av tjenester og immaterielle verdier i produksjonen gjør det enda mer komplisert å fastslå hvor verdiskapningen skjer. Fremveksten av grensekryssende aktivitet hvor immaterielle verdier er en sentral innsatsfaktor, bringer inn nye utfordringer for skattesystemet. Tjenesteyting gjennom digitale plattformer er et eksempel på dette.
 
-70
+Flere internasjonale avtaler legger til rette for økt samarbeid knyttet til utveksling av skatteopplysninger. Avtalene skal bidra til å gjennomføre den beskatningen som landenes interne rett og skatteavtaler legger opp til. USA har undertegnet såkalte FATCA[^7]-avtaler med en rekke land, herunder Norge. Avtalene legger opp til automatisk utveksling av finansielle kontoopplysninger mellom partene. OECD og Europarådet har utarbeidet en tilsvarende avtale som legger til rette for automatisk utveksling av finansielle kontoopplysninger der 87 land deltar, blant annet Norge. Videre pågår det et prosjekt i regi av OECD og G20 for å koordinere tiltak mot internasjonal skatteplanlegging. Prosjektet som har tittelen «Base Erosion and Profit Sharing (BEPS)», har lagt fram flere tiltak som skal redusere muligheten til å utnytte forskjeller i lands interne skatteregler og skatteavtalenettverk til å flytte overskudd. Ett av tiltakene er automatisk utveksling mellom skattemyndigheter av nøkkelinformasjon om inntekter og skattebetaling i store internasjonale konsern.
 
-60
+Norge har forhandlet fram et av verdens mest omfattende nettverk av bilaterale skatteavtaler, som i dag teller om lag 90 avtaler. Avtalene har først og fremst til hensikt å unngå dobbeltbeskatning for å fremme virksomhet over landegrensene og samtidig forebygge skatteomgåelse og skatteunndragelse.
 
-60
+Internasjonalt har det vært en bevegelse mot lavere selskapsskattesats samtidig som det gjennomføres tiltak for å beskytte skattegrunnlaget mot uthuling og overskuddsflytting. Økende ulikhet er ofte knyttet til at inntektene til den rikere delen av befolkningen i stigende grad kommer fra kapital, fremfor arbeid. Dersom den teknologiske utviklingen går i retning av å erstatte arbeidskraft med kapital, vil betydningen av kapitalinntekt øke. Siden kapital er blant skattegrunnlagene som med størst letthet kan flytte over landegrenser, vil samarbeid om skattespørsmål mellom land være minst like viktig fremover som i dag.
 
-1996
+1.  **<u>Internasjonale vekstutsikter</u>**
 
-60
+På lang sikt avgjør utviklingen i produktivitet og arbeidsinnsats velstandsveksten i befolkningen. Arbeidsproduktiviteten angir mengden varer og tjenester som produseres per enhet arbeid som settes inn. Arbeidsinnsatsen tilsvarer arbeidsmengden befolkningen bidrar med. Veksten i arbeidsproduktiviteten er over tid nært knyttet til teknologiutviklingen. Utviklingen i arbeidsinnsats henger blant annet sammen med endringer i alderssammensetningen i befolkningen og kvinners deltakelse i arbeidslivet. Utviklingen av et mer regulert arbeidsliv med kortere arbeidsuker og lengre ferier har også påvirket arbeidsinnsatsen. Andre reformer i arbeidslivs- og pensjonsordninger og forhold på arbeidsmarkedet har også betydning for arbeidsinnsatsen.
 
-50
+Over tid har arbeidsproduktiviteten økt kraftig i de avanserte økonomiene. Veksten i arbeidsproduktiviteten var høy gjennom store deler av 1900-tallet og nådde i mange avanserte økonomier en topp i tiårene like etter andre verdenskrig. I de seneste tiårene har veksten avtatt og har vært særlig svak i det siste tiåret, se figur 2.8. Forholdsvis små endringer i arbeidsinnsatsen i samme periode, gjør at utviklingen i arbeidsproduktiviteten i stor grad kan forklare at velstandsveksten har avtatt.
 
-2016
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-50
+1.  <u>Utvikling i velstand, arbeidsproduktivitet og arbeidsinnsats (timeverk per innbygger) i 20 avanserte økonomier. Prosentvis årlig vekst</u><sup><u>1</u></sup><u> </u>
 
-50
+<sup><u>1</u></sup><u> Veksten i arbeidsproduktivitet og arbeidsinnsats utgjør i sum veksten i BNP per innbygger.</u>
 
-2016
+<u>OECD, Statistisk sentralbyrå og Finansdepartementet.</u>
 
-50
+Det råder ingen konsensus om hvorvidt nedgangen er forbigående eller vil vedvare. Store finanskriser har historisk blitt fulgt av lav vekst over minst ti år.[^8] Om utviklingen etter den globale finanskrisen som brøt ut i 2008 følger samme mønster, skulle vi forvente at veksten i verdensøkonomien ville ta seg opp fremover. Flere år med svak økonomisk vekst i de avanserte økonomiene, har likevel gitt grobunn for diskusjoner om oppbremsingen i produktivitetsveksten er innledningen til en periode med vedvarende lav vekst.
 
-40
+De som tror at rask teknologisk utvikling vil løfte veksten i produktiviteten fremover, viser gjerne til at digitalisering, automatisering og kunstig intelligens nå utvikles svært raskt og vil ha vidtrekkende effekter innenfor et bredt spekter av økonomisk aktivitet. Andre understreker at omfanget av de teknologiske endringene vi i dag er vitne til, er langt mer begrenset enn av de teknologiske endringene som fulgte av store, industrielle revolusjoner som løftet produktiviteten gjennom store deler av 1900-tallet.[^9] Ifølge dette perspektivet vil den teknologiske utviklingen i mindre grad evne å løfte veksten fremover. Debatten reiser spørsmålet om hvilken historisk referanse som bør legges til grunn for å anslå betydningen av teknologisk utvikling for produktiviteten fremover: de store innovasjonsdrevne løftene i produktivitet og levestandard i de avanserte økonomiene gjennom deler av 1900-tallet, eller det svake gjennomslaget informasjons- og kommunikasjonsteknologi har hatt på produktivitetsveksten det siste tiåret.
 
-40
+Svakere produktivitetsutvikling forsterkes av at bidragene til økonomisk vekst fra en gunstig utvikling i demografi og arbeidsdeltakelse har avtatt eller snudd i mange avanserte økonomier. Fra midten av 1960-tallet bidro de store fødselskullene fra etterkrigstiden til å øke andelen av befolkningen i arbeidsdyktig alder. Siden den tid har fødselsratene i de fleste avanserte økonomiene avtatt, og fødselskullene fra etterkrigstiden har nådd pensjonsalder. I de siste par tiårene har arbeidsinnsatsen avtatt noe. Fremover vil aldringen av befolkningen trekke i retning av lavere økonomisk vekst. Også vedvarende høy arbeidsledighet kan svekke økonomiens vekstevne. Langtidsledige vil ofte etter hvert miste kompetanse og tilknytting til arbeidsmarkedet.
 
-40
+Skal den langsiktige økonomiske veksten holde seg høy i avanserte økonomier, vil veksten i produktiviteten måtte ta seg kraftig opp og mer enn motvirke det negative vekstbidraget fra en aldrende befolkning. Produktivitetsutviklingen og demografiske endringer i Norge drøftes henholdsvis i kapittel 6 og 8 i denne meldingen.
 
-40
+Rommet for makroøkonomiske tiltak som kan stimulere veksten er blitt mindre. Høy statsgjeld og store underskudd på offentlige budsjetter under og etter den globale finanskrisen har begrenset de avanserte økonomienes handlefrihet i finanspolitikken de siste årene. Til tross for svak vekst har USA og euroområdet sett under ett ført en kontraktiv finanspolitikk over flere år. Samtidig har mange land ført en svært ekspansiv pengepolitikk for å stimulere økonomien. Mange sentralbanker i de avanserte økonomiene har siden finanskrisen redusert styringsrentene til rekordlave nivåer, i flere tilfeller under null. Sentralbankene i USA, Storbritannia, euroområdet, Japan og Sverige er blant dem som i tillegg har tatt i bruk ekstraordinære tiltak som kjøp av obligasjoner i markedet. På et tidspunkt ble en tredel av verdens noterte obligasjoner handlet til negativ rente.
 
-30
+En lang periode med svært lave renter øker faren for uønskede bivirkninger som feilallokeringer og finansielle bobler. Særlig i Europa kan de lave rentene ha redusert bedrifters og bankers vilje til å erkjenne og bokføre tap, slik at ulønnsomme prosjekter og virksomheter videreføres. Kapital blir da bundet opp i lite lønnsomme prosjekter i stedet for å kanaliseres inn i mer produktiv virksomhet, noe som gir lavere økonomisk vekst over tid. På samme måte kan lave statsrenter gjøre det enklere for myndighetene å utsette tiltak som er nødvendige for å gjøre statsfinansene bærekraftig over tid.
 
-30
+De lave rentene har i noen land bidratt til en kredittvekst som gjør bedrifter og husholdninger sårbare for renteøkning. I tillegg kan de ha bidratt til sterk oppgang i aksje- og eiendomsmarkeder, og drevet pensjonsfond og livselskap til å søke mer risikofylte investeringer for å opprettholde avkastningen. Det er usikkert hvordan finansmarkedene vil reagere når pengepolitikken etter hvert strammes inn.
 
-30
+Rentene i de avanserte økonomiene har aldri vært lavere, verken nominelt eller reelt. Den svært ekspansive pengepolitikken har så langt ikke lykkes i å løfte aktivitetsnivået tilstrekkelig til å utnytte ledige ressurser fullt ut, og inflasjonen har lenge ligget under ønsket nivå i mange land. Pengepolitikkens evne til å stimulere økonomien avtar når inflasjonsforventningene blir svært lave. Det blir da vanskelig å få realrenten tilstrekkelig lav til å gi den ønskede økonomiske stimulansen. Faren for å bli fanget i en situasjon med lav vekst og lav inflasjon er trolig større for Japan og euroområdet enn for USA og Storbritannia. Både IMF og OECD peker på at myndigheter med finanspolitisk handlingsrom bør utnytte de rekordlave lånekostnadene for å finansiere samfunnsøkonomisk lønnsomme investeringer, blant annet i infrastruktur. Sammen med strukturpolitiske tiltak mener institusjonene at det vil bidra til å løfte vekstpotensialet i landene på mellomlang sikt.
 
-30
+IMF anslår at veksten i euroområdet vil holde seg rundt 1½ pst. årlig fram til 2021, se figur 2.9, mot en gjennomsnittlig årsvekst på 2,4 pst. i tiåret før finanskrisen. Fremskrivinger fra OECD antyder at veksttakten blir liggende om lag på samme nivå også i de påfølgende tiårene. For USA anslås veksten til rundt 2 pst. fram mot 2021 og om lag 2½ pst. i det neste tiåret, mot et gjennomsnitt på drøyt 3 pst. i tiåret forut for krisen. De avanserte økonomiene sett under ett ventes å vokse med i underkant av 2 pst. per år i tiårene som kommer, mot et gjennomsnitt på 2,8 pst. i tiåret før finanskrisen. Også for Norges handelspartnere antas veksten å bli liggende rundt 2 pst. fremover.
 
-20
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-20
+1.  <u>Anslag for vekst i BNP på mellomlang og lang sikt</u>
 
-20
+<sup><u>1</u></sup><u> Avanserte økonomier: USA, eurolandene, Japan, Storbritannia, Canada, Australia, Tsjekkia, Danmark, Island, Israel, Korea, New Zealand, Norge, Sverige, Sveits.</u>
 
-20
+<sup><u>2</u></sup><u> Fremvoksende økonomier refererer her til Argentina, Brasil, Kina, India, Indonesia, Russland og Sør-Afrika.</u>
 
-10
+<sup><u>3</u></sup><u> Norges 23 viktigste handelspartnere sammenveid med andelen av norsk eksport av tradisjonelle varer i 2016.</u>
 
-10
+<u>IMF, OECD og Finansdepartementet.</u>
 
-10
+Fremskrivingene antyder at veksten i Kina vil avta fremover og i gjennomsnitt ligge rundt 5 pst. årlig fram mot 2030, for deretter å avta gradvis fram mot 2060. På sikt ventes fremvoksende økonomier som India og andre folkerike land i Asia og Afrika å gi viktige bidrag til vekst i verdensøkonomien. Sammenliknet med Kina har disse landene lavt inntektsnivå, lite samhandel med utlandet, fordelaktig demografi og stort potensial for å ta i bruk mer effektive produksjonsmetoder. I likhet med Kina vil India være avhengig av import for å møte sitt raskt voksende energibehov. Landet er allerede blant de største importørene av olje i verden.
 
-10
+For fremvoksende økonomier samlet anslår OECD en markert høyere vekst enn i de avanserte økonomiene i tiårene som kommer. Over tid vil veksttakten gradvis avta, men fortsatt være høy nok til å redusere avstanden til de rikeste landene. På mellomlang sikt trekker utsikter til høy vekst i land som India og Indonesia anslaget opp, mens utsiktene for Russland og Brasil trekker ned.
 
-0
+En bærekraftig utvikling krever at veksten fremover skjer innenfor de rammer miljø- og klimautfordringene setter. En omstilling av verdensøkonomien i retning av et slikt grønt skifte vil endre produksjons- og forbruksmønstre. Grønn konkurransekraft innebærer at norsk næringsliv har evne til å konkurrere internasjonalt i en tid hvor sterkere virkemidler tas i bruk i klimapolitikken.
 
-0
+For å bidra til en bærekraftig utvikling vedtok FN i 2015 nye bærekraftsmål for verden for perioden fram mot 2030. Alle land er forpliktet til å følge opp målene. De 17 målene og 169 delmålene berører de fleste samfunnsområder. Det overordnede målet er å utrydde fattigdom og sult. Dette forutsetter fremgang i forhold til en rekke andre universelle mål, blant annet menneskerettigheter, naturmiljøet, økonomisk utvikling og mindre ulikhet. En hovedhensikt med bærekraftmålene er at sektorer og politikkområder i større grad skal ses i sammenheng. Målene har fått globalt gjennomslag som felles referanse og rammeverk for dialog. For å vurdere måloppnåelse trengs det et globalt indikatorsett og bedre datagrunnlag. Se boks 2.3 for oversikt over bærekraftsmålene, og nærmere drøfting av klima- og miljødimensjonen i kapittel 4.
 
-0
+1.  **<u>FNs b</u><u>æ</u><u>rekraftm</u><u>å</u><u>l for 2030</u>**
 
-0
+<!-- -->
 
-r-
+1.  <u>Utrydde alle former for fattigdom i hele verden</u>
 
-re
+2.  <u>Utrydde sult, oppnå matsikkerhet og bedre ernæring og fremme bærekraftig landbruk</u>
 
-Va
+3.  <u>Sikre god helse og fremme livskvalitet for alle, uansett alder</u>
 
-ip
+4.  <u>Sikre inkluderende, rettferdig og god utdanning og fremme muligheter for livslang læring for alle</u>
 
-jo
+5.  <u>Oppnå likestilling og styrke jenters og kvinners stilling</u>
 
-re
+6.  <u>Sikre bærekraftig vannforvaltning og tilgang til vann og gode sanitærforhold for alle</u>
 
-Va
+7.  <u>Sikre tilgang til pålitelig, bærekraftig og moderne energi til en overkommelig pris</u>
 
-Sk Ol
-je
-ip
-og
-,p
-jo
-l
-a
-rd
-ttf gas
-br
-or
-.,
-m s
-sk
-e
-o g r, f
-ly
-br
-In ., fi
-s
-du
-ke
-s
-U
-t e triv
-D
-nr
-ar
-iv
-er
-i
-er
-se ks
-s
-jø
-ol
-f
-je
-tje art
-Fi
-ne
-na
-st
-ns
-er
--o
-R
-g
-e
-fo
-rre S a m i s e
-tn
-in f e r d
-gs
-s
-tje e l
-ne
-st
-er
-
-1996
-
-O
-l
-, p je o
-rd latt g g
-a
-br
-f
-., orm ss
-sk
-er
-og
-,
-br fly
-In ., fi
-du s k
-e
-st
-U
-riv
-te
-D
-ar
-nr
-iv
-er
-ik
-er
-s
-se
-sj
-øf
-ol
-ar
-je
-Fi
-tje
-t
-na
-ne
-ns
-st
--o
-er
-g
-R
-fo
-e
-S
-rre a m i s e
-tn
-in f e r d
-gs
-s
-tje e l
-ne
-st
-er
-
-60
-
-r-
-
-Sk
-
-15
-
-Figur 2.3 Norsk import og eksport
-Kilde: Statistisk sentralbyrå.
-
-Også veksten i utenlandsinvesteringene har
-tiltatt kraftig i de siste par tiårene og vokst langt
-raskere enn globalt BNP. Målt i beholdning utgjør
-de om lag 35 pst. av BNP, opp fra 10 pst. på begynnelsen av 1990-tallet.
-Fremover kan retningen på den teknologiske
-utviklingen sette preg på videre globalisering.
-Flere kjente forskere1 fremholder at lavt betalt
-arbeidskraft i mindre grad enn tidligere er et konkurransefortrinn for fremvoksende økonomier.
-Ny teknologi tillater maskiner å utføre arbeids-
-
-oppgaver mer pålitelig og til lavere pris. Avanserte
-roboter, 3D-printing og annen ny teknologi kan
-redusere behovet for fysisk handel og investeringer, samtidig som nærhet til teknologiutvikling og
-markeder kan få økt betydning. En slik utvikling
-vil kunne innebære at avanserte økonomier henter deler av industriproduksjonen hjem igjen.
-1
-
-Se bl.a. Brynjolsson og McAfee (2014). «The second
-machine age: Work, progress, and prosperity in a time of
-brilliant technologies».
-
-[Side 28]
-
-28
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-Boks 2.1 Internasjonale verdikjeder og fordeling av verdiskaping mellom land
-Tall for handel i merverdi gir et annet bilde
-Utviklingen av informasjons- og kommunikaav bilaterale handelsstrømmer og handelsbalansjonsteknologi har redusert kostnadene ved
-ser enn tradisjonell handelsstatistikk. For
-koordinering av sammenvevde prosesser. Det
-eksempel fremstår verdien av kinesisk eksport
-har i økende grad gjort det mulig å splitte opp
-til USA som langt lavere målt på denne måten
-produksjon i komponenter som produseres forenn hva bruttotallene i handelsstatistikken viser.
-skjellige steder i verden. Bedriftene kan legge
-USAs underskudd i handelen med Kina redusede ulike stadiene i produksjonsprosessen dit de
-res med om lag en firedel for perioden fra 2000
-får rett kvalitet til lavest pris.
-til i dag. Det skyldes at Kina er en stor ferdigvaFremveksten av slike internasjonale verdireprodusent basert på importerte innsatsvarer,
-kjeder har bidratt til en mer geografisk spredt
-og at merverdien lagt til i siste ledd gjerne er
-industriproduksjon. Det har også gitt en kraftig
-begrenset.
-økning i verdenshandelen, ved at innsatsvarer
-Tilsvarende viser beregning av merverdi
-og halvfabrikata krysser grenser gjentatte ganhøyere tall for eksporten fra Japan og Sør-Korea
-ger. Om lag halvparten av verdenshandelen
-til USA, fordi disse landene driver utstrakt
-foregår i dag innen internasjonale verdikjeder,
-eksport av innsatsfaktorer til ferdigvarer som
-mot drøyt en tredel i 1995.
-produseres i Kina før de selges til det amerikanOppdeling av verdikjeden har gjort det
-ske markedet.
-enklere for mindre bedrifter å få adgang til gloStort innslag av import i produksjonen for
-bale markeder uten å måtte bygge opp hele vereksport gjør at lave barrierer for import gagner
-dikjeden til et produkt. Det har skapt nye muliglandets eksportbedrifter ved at innsatsvarer blir
-heter for fremvoksende økonomier. For mange
-billigere og lettere tilgjengelige. Samtidig kan
-av disse har deltakelse i internasjonale verdikjehandelsbarrierer være mer uheldig for den kostder vært helt sentralt for industriutviklingen.
-nadsmessige konkuranseevnen enn man tror,
-Blant annet har mange land i Øst-Europa og Sørfordi toll eller andre hindringer knyttet til grenAsia spesialisert seg på visse stadier av produksepassering utgjør en relativt større kostnad når
-sjonen.
-merverdien er lavere enn totalverdien.
-Oppstykkede verdikjeder innebærer at en
-Tjenester har en spesiell stilling i internasjoøkende andel av lands eksport er produsert ved
-nale verdikjeder. Effektiv levering av logistiske
-hjelp av importerte innsatsfaktorer. Tradisjonell
-og finansielle tjenester, så vel som tjenester
-handelsstatistikk registrerer bruttoverdien av
-knyttet til kommunikasjon og koordinering på
-varer og tjenester hver gang de krysser en
-tvers av landegrenser, er en forutsetning for at
-grense. Det innebærer at verdien telles flere
-komplekse verdikjeder fungerer. Slike tjenester
-ganger ettersom fremveksten av internasjonale
-smører hjulene i internasjonale produksjonsproverdikjeder har økt. Både OECD og WTO har
-sesser. Anslag på handel i merverdi gir tjenester
-lagt ned betydelig innsats for å beregne handel i
-en dobbelt så høy andel av den samlede vermerverdi, og slik fange opp de faktiske bidradenshandelen som det en finner i tradisjonell
-gene fra enkeltland til den globale produksjohandelsstatistikk.
-nen.
-
-2.4
-
-Forskyvning av tyngdepunktet
-i verdensøkonomien
-
-Den raske veksten i fremvoksende økonomier har
-ført til forskyvning av tyngdepunktet for både produksjonen av og etterspørselen etter varer og tjenester. Til tross for vekst i de avanserte økonomiene har deres andel av den totale verdiskapingen i
-verden vært synkende over mange år, og tendensen tiltok markert fra inngangen til dette årtusenet,
-se figur 2.4A. Høy vekst har ført til at Asias andel av
+8.  <u>Fremme varig, inkluderende og bærekraftig økonomisk vekst, full sysselsetting og anstendig arbeid for alle</u>
 
-verdens verdiskaping har gått fra om lag en firedel
-ved årtusenskiftet til om lag en tredel i dag.
-Forskyvning av tyngdepunktet mot fremvoksende økonomier og utviklingsland anslås å fortsette i årene fremover. Beregninger fra OECD
-viser at den økonomiske betydningen av Asia og
-Afrika ventes å tilta på bekostning av de avanserte
-økonomiene. Beregningene hviler på en antakelse
-om at veksten i fremvoksende økonomier vil være
-høyere enn i OECD-landene, men at forskjellen
-avtar over tid.
+9.  <u>Bygge robust infrastruktur, fremme inkluderende og bærekraftig industrialisering og bidra til innovasjon</u>
 
-[Side 29]
+10. <u>Redusere ulikhet i og mellom land</u>
 
-2016–2017
+11. <u>Gjøre byer og bosettinger inkluderende, trygge, motstandsdyktige og bærekraftige</u>
 
-29
+12. <u>Sikre bærekraftige forbruks- og produksjonsmønstre</u>
 
-Meld. St. 29
-Perspektivmeldingen 2017
+13. <u>Handle umiddelbart for å bekjempe klimaendringene og konsekvensene av dem</u>
 
-Verdiskaping og befolkning
-A. Geografisk fordeling av verdens BNP. Prosent
-100
+14. <u>Bevare og bruke hav og marine ressurser på en måte som fremmer bærekraftig utvikling</u>
 
-100
+15. <u>Beskytte, gjenopprette og fremme bærekraftig bruk av økosystemer, sikre bærekraftig skogforvaltning, bekjempe ørkenspredning, stanse og reversere landforringelse samt stanse tap av artsmangfold</u>
 
-80
+16. <u>Fremme fredelige og inkluderende samfunn for bærekraftig utvikling, sørge for tilgang til rettsvern for alle og bygge velfungerende, ansvarlige og inkluderende institusjoner på alle nivåer</u>
 
-80
-USA
+17. <u>Styrke gjennomføringsmidlene og fornye globale partnerskap for bærekraftig utvikling</u>
 
-60
+**<u>\[Boks slutt\]</u>**
 
-60
+Norges viktigste handelspartnere er i Europa. Svak vekst i disse landene vil ha negative virkninger også for oss. Lavere vekst i etterspørselen etter norsk eksport svekker aktiviteten i norsk økonomi. På sikt vil også den teknologiske utviklingen i Norge kunne påvirkes, fordi teknologifronten internasjonalt kan bevege seg saktere fremover når en stor del av verdensøkonomien opplever svak vekst over tid. Dersom veksten hos mange av Norges tradisjonelle handelspartnere holder seg lav kan vi ha mye å hente på å vri handelen ytterligere mot fremvoksende økonomier der veksten er høyere.
 
-Vesten ellers1
-Kina
+Den økonomiske utviklingen ute har stor betydning også for norske statsfinanser. Avkastning på formuesplasseringer i utlandet er med på å bestemme størrelsen på inntektene til Statens pensjonsfond utland. Over tid vil størrelsen på inntektene til fondet være bestemmende for det finanspolitiske handlingsrommet vi henter fra petroleumsinntektene, noe som drøftes nærmere i kapittel 11.
 
-40
+1.  **<u>St</u><u>ø</u><u>rre risikoer internasjonalt</u>**
 
-40
+Denne meldingen drøfter utviklingstrekk så mye som femti år fram i tid. Store ødeleggende kriger og alvorlige økonomiske kriser er begivenheter med store samfunnsmessige kostnader, men med liten sannsynlighet for å inntreffe på kort sikt. I langsiktige, økonomiske fremskrivinger ser man stort sett bort fra slike begivenheter. Det betyr ikke at man kan basere seg på at slike begivenheter ikke kan inntreffe.
 
-India
-Verden ellers
+Historien har vist at demokrati og åpenhet reduserer faren for og forekomsten av væpnet konflikt. Samtidig kan en tettere sammenvevd verden gjøre at kriser får større ringvirkninger, og at hendelser ute rammer oss hardere, raskere og på nye måter. Å søke å redusere faren for slike uønskede og ødeleggende begivenheter er en viktig del av norsk og internasjonal politikk. Det er samtidig på det rene at mindre stater som Norge har begrenset mulighet for å påvirke den allmenne utviklingen. Det understreker betydningen av folkerett og godt internasjonalt samarbeid innenfor rammen av multinasjonale organisasjoner som blant annet FN, EU, NATO, OSSE, IMF og WTO. Disse er viktige for å nedfelle felles spilleregler og for å øke motstandskraften overfor alternative utviklingsforløp. Det gjelder også i den økonomiske politikken, der en særlig må være oppmerksom på forløp som innebærer store samfunnsøkonomiske kostnader.
 
-20
+*<u>V</u><u>æ</u><u>pnet konflikt</u>*
 
-20
+Siden den kalde krigen er antallet væpnede konflikter i verden redusert, se figur 2.10A. Antallet mennesker som dør i trefninger, justert for at befolkningen øker, har vist en fallende trend over flere tiår, se figur 2.10B. En rekke mellomstatlige kriger har blitt utkjempet etter 2. verdenskrig, men frekvensen har falt og har det siste tiåret vært nærmest fraværende. Den dominerende formen for væpnet konflikt er i dag borgerkriger, selv om noen av disse utkjempes med involvering fra andre stater eller grupperinger.
 
-0
-0
+**<u>\[:figur:figX-X.jpg\]</u>**
 
-1600
+1.  <u>Kriger og konflikter</u>
 
-1900
+<u>PRIO.</u>
 
-1970
+Fra en situasjon hvor krig fremsto som staters legitime virkemiddel for å løse konflikt, førte to verdenskriger på 1900-tallet til økt innsats for å unngå militær konflikt. Mye av dette arbeidet kom til uttrykk gjennom Folkeforbundet i mellomkrigstiden og FN etter 1945. Selv under den kalde krigen, som var dominert av supermaktrivalisering, dannet FN en slags referanseramme for folkerett, internasjonalt samarbeid og nedrustning. Med avslutningen av den kalde krigen rundt 1990, fremsto det som om den vestlig-liberale verdensorden hadde vunnet fram. Dette kom til uttrykk gjennom en større vekt på fredsbevarende operasjoner, spesielt i regi av FN, og en kraftig reduksjon i antallet væpnede konflikter. Avslutning av den kalde krigen førte også til at mange land reduserte bevilgningene til militære formål, midler som kunne anvendes til andre formål som økte velferden. Denne frigjøringen av midler ble omtalt som en fredsdividende.
 
-2010
+Siden inngangen til dette årtusenet har den positive utviklingen på 1990-tallet stoppet opp. I de seneste årene har antallet borgerkriger og kamprelaterte dødsfall steget noe igjen. Et dramatisk uttrykk for dette er konflikten i Syria, som er den dødeligste og mest ødeleggende siden slutten av den kalde krigen. Det viser også at kriger i Europas periferi kan ha store følgekonsekvenser, ikke bare for Midtøsten-regionen, men også for Europa.
 
-2000
+Med forskyvningen av det økonomiske tyngdepunktet mot fremvoksende økonomier, vokser det også fram en ny maktpolitisk verdensorden. Vestens dominans i de første 10–15 årene etter den kalde krigen er i ferd med å erstattes av en verdensorden med flere maktpoler, der USA og Kina er sentrale aktører, men der også Russland og andre middelmakter gjør seg gjeldende. Det gjør verden mindre forutsigbar og kan utfordre deler av folkeretten og annet internasjonalt samarbeid.
 
-2020
-
-2030
-
-2040
-
-2050
-
-0
-2060
-
-B. Geografisk fordeling av verdens befolkning. Prosent
-100
-
-100
-Asia
-Oseania
-80
-
-80
-
-Nord-Amerika
-Latin-Amerika
-
-60
-
-60
-
-Europa
-Afrika
-
-40
-
-40
-
-20
-
-20
-
-0
-
-0
-0
-
-1000 1500 1600 1700 1820 1870 1900 1920 1950
-
-1970
-
-1990
-
-2010
-
-2030
-
-2060
-
-C. Befolkningsutvikling i verden. Milliarder
-12
-
-12
-
-10
-
-10
-
-8
-
-8
-
-6
-
-6
-
-4
-
-4
-
-2
-
-2
-
-0
-0 1000
-
-1500
-
-1800
-
-1900
-
-1950
-
-1980
-
-2000
-
-2020
-
-Figur 2.4 Verdiskaping og befolkning
-1
-Vesten er her definert som land i Vest-Europa, Nord-Amerika, Australia, New Zealand og Japan.
-Kilder: Angus Maddison (figur A fram til 2010), OECD (figur A etter 2010) og FN.
-
-2040
-
-0
-2060
-
-[Side 30]
-
-30
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-2016–2017
-
-Boks 2.2 Institusjoner og økonomisk vekst
-I et samfunn der institusjonene understøtter
-Menneskeskapte føringer for sosial, politisk
-en produktiv økonomi arbeider folk i formell
-eller økonomisk atferd styrer våre valg. Innenfor
-sektor, skatt betales i henhold til skattereglene,
-samfunnsvitenskapene defineres disse førinmedisiner når fram til sykehusene og skoler har
-gene gjerne som institusjoner i samfunnet. De
-ressurser til å fange opp og utdanne elevene.
-består i insentiver og pålegg, så vel som
-Lover håndheves likt, kriminell aktivitet blir slått
-begrensninger og forbud. Institusjoner organined på og korrupsjon bekjempes. Sikkerhet ivaserer dermed anvendelsen av ressursene i samretas. Aktivitet som er lønnsom eller på annen
-funnet.
-måte samfunnsnyttig, gjennomføres. Annen aktiDet institusjonelle rammeverket spenner fra
-vitet bygges ned. Reguleringen av markedene
-overordnede prinsipper for styresett ned til uforfremmer effektiv produksjon av varer og tjenesmelle normer og verdier som virker inn på våre
-ter som innbyggerne etterspør, samtidig som de
-valg. Det omfatter prinsipper om demokrati og
-holder nede kostnadene ved å delta i økonorettsstat og gjennomføringen av disse. Store
-miske transaksjoner. Omfordelende strukturer
-deler av det offentliges virksomhet vil være instilegger til rette for høy deltakelse i arbeidsliv og
-tusjoner, herunder utdanningssystemet, helseannen samfunnsaktivitet og bidrar til at grunnvesenet og tilrettelegging av offentlig infrastrukleggende behov i det brede lag av befolkningen
-tur, ved at de rammer inn mulighetene og legger
-blir tilfredsstilt.
-føringer for hvordan vi lever sammen. Viktig er
-I «Why Nations Fail» illustreres hvilken kraft
-også organiserende forhold som næringslivs- og
-det institusjonelle rammeverket har for økonokonkurransepolitikk, lovverk, eiendomsrett og
-misk utvikling ved å bruke eksempler fra landhåndheving av rettsregler, konkurransetilsyn og
-områder der grensene er trukket gjennom folkemarkedskontroll, organisering av arbeidslivet,
-rike områder. På den koreanske halvøy får
-innretningen av skattesystemet, offentlig tjenesbefolkning med identisk bakgrunn og med tilter og overføringer. I tillegg påvirkes vår atferd
-gang til samme ressursgrunnlag livene formet i
-av uformelle institusjoner som normer og kultusvært ulike retninger avhengig av om de lever
-relle forhold, herunder tradisjoner, trosbaserte
-nord eller sør for grensen som skiller det fattige
-verdier, grad av likestilling og grad av samhold
-og autoritære Nord-Korea fra det velstående
-og tillit.
-Sør-Korea. Andre eksempler er forskjeller i leveGode institusjoner kan understøtte effektiv
-standard i grenseområdene mellom USA og
-bruk av samfunnets ressurser og dermed over
-Mexico og noen områder i Afrika.
-tid løfte økonomiens evne til å skape velstand.
-Til tross for at kvaliteten på institusjonene er
-Omvendt kan dårlige institusjoner medføre at
-av fundamental betydning for økonomisk frembruken av samfunnets ressurser vris bort fra
-gang, er det vanskelig å tallfeste slike sammenproduktive aktiviteter og lede til økonomisk
-henger. Kvaliteten på institusjoner kan være
-stagnasjon eller nedgang. Hvor godt organisert
-vanskelige å måle, og årsakssammenhengene
-myndighetsorganene er, og hvor god kompekan være uklare og sammensatte. Institusjoner
-tanse og motivasjon menneskene som fyller
-bygges over tid og endres i samspill med øvrig
-dem har, er også av stor betydning.
-økonomisk, politisk og sosial utvikling. Land
-I boka «Why Nations Fail»1 skilles det melsom har kommet lengst i den økonomiske utviklom inkluderende og utbyttende institusjoner.
-lingen, har gjerne modne institusjoner. Det gjør
-Inkluderende institusjoner fyller sitt samfunnsdet vanskelig å trekke klare slutninger om årsak
-oppdrag, åpner muligheter og legger til rette for
-og virkning.
-at transaksjoner finner sted. Utbyttende institusjoner er utformet som virkemidler den sty1
-Acemoglu, Daron og James A. Robinson (2012). «Why
-rende elite kan benytte til å berike seg selv.
-Nations Fail».
-
-[Side 31]
-
-2016–2017
-
-31
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Boks 2.2 forts.
-land i Latin-Amerika og Asia, kan veksten bli
-begrenset av institusjonelle svakheter. I store
-deler av Afrika sør for Sahara utgjør korrupsjon
-og svake institusjoner et alvorlig hinder for økonomisk utvikling. Den nasjonale politikken i
-mange fattige land må styrkes om disse landene
-skal lykkes i å omsette de teknologiske og handelsmessige mulighetene i verdensmarkedet til
-velstand for det store flertallet av befolkningen.
-
-Samtidig ser vi at et høyt velstandsnivå kun opptrer i land der kvaliteten på viktige institusjoner
-er høy. Blant annet er en velfungerende rettsstat
-og begrenset korrupsjon helt vesentlig for å nå et
-høyt velstandsnivå, se figur 2.5A. Indikatorer for
-forretningsklima viser et tilsvarende bilde av
-sammenhengen mellom den institusjonelle og
-den økonomiske utviklingen, se figur 2.5B. I flere
-store fremvoksende økonomier som Russland og
-
-Institusjoner og velstand
-A. Grad av rettstat og BNP per innbygger i land og landgrupper. 2016.
-Indeksverdi1 og kjøpekraftsjusterte dollar
-0,9
-Skandinavia
-Japan,
-Hong Kong,
-Sør-Korea
-
-0,8
-
-UK,
-Tyskland,
-Østerrike,
-Nederland,
-Belgia
-
-Frankrike,
-Spania,
-Portugal
-
-0,7
-Øvrige asiatiske,
-fremvoksende
-økonomier
-
-0,6
-
-Sør-Afrika
-
-Øst-Europa
-(i EU)
-
-USA,
-Canada
-
-Italia,
-Hellas
-
-Argentina,
-Brasil
-
-0,5
-
-India
-Kina
-Øvrig Afrika sør for Sahara
-
-0,4
-0
-
-10 000
-
-Russland
-20 000
-
-30 000
-
-40 000
-
-50 000
-
-60 000
-
-B. Forretningsklima og BNP per innbygger i land og landgrupper. 2016.
-Indeksverdi2 og kjøpekraftsjusterte dollar
-90
-NIC3
-
-85
-Øst-Europa
-(i EU)
-
-80
-Øvrige asiatiske,
-fremvoksende
-økonomier
-
-75
-70
-
-Russland
-Sør-Afrika
-
-65
-
-Norden og UK
-Japan
-
-Italia,
-Hellas
-
-Vest- og
-øvrige deler
-av Sør-Europa
-
-USA,
-Canada
-
-Kina
-
-60
-55
-
-Argentina,
-Brasil
-
-India
-
-50
-
-Øvrig Afrika sør for Sahara
-45
-0
-
-10 000
-
-20 000
-
-30 000
-
-40 000
-
-50 000
-
-Figur 2.5 Institusjoner og velstand
-1
-
-The World Justice Project’s «Rule of law index». Sammenveiing etter folketall.
-Verdensbankens indeks «Doing business, distance to frontier». Sammenveiing etter folketall.
-3
-Hong Kong, Singapore, Sør-Kore og Taiwan.
-Kilder: World Justice Project, Verdensbanken, FN, IMF og Finansdepartementet.
-2
-
-60 000
-
-[Side 32]
-
-32
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Demografiske forhold er en sterkt medvirkende årsak til at det økonomiske tyngdepunktet
-forskyves mot sør og øst. I tiårene vi har bak oss
-er det særlig Asia som har bidratt til høy befolkningsvekst, se figur 2.4B. Siden 1950 har over 60
-pst. av befolkningsveksten skjedd i denne delen
-av verden. Kinas befolkningsvekst har kommet
-ned på om lag samme nivå som i Nord-Europa og
-anslås å bli negativ rundt 2030. Ifølge FNs
-mellomalternativ vil befolkningsveksten i Asia
-utenom Kina utgjøre en drøy tredel av verdens
-befolkningsvekst fram mot 2060.
-Den høyeste prosentvise befolkningsveksten
-har likevel i mange år funnet sted i Afrika. Fra
-midten av 2020 vil Afrika, ifølge FN, bli den verdensdelen som bidrar mest til befolkningsveksten
-også i antall personer. Afrika sør for Sahara vil
-alene stå for godt over halvparten av befolkningsveksten i verden fram mot 2060, som da vil bestå
-av drøyt 10 milliarder mennesker, se figur 2.4C.
-FNs fremskrivinger innebærer at fram mot 2100
-vil befolkningene i Asia og Afrika bli nær like
-store og til sammen utgjøre om lag 80 pst. av verdens befolkning.
-Den sterke befolkningsveksten i Afrika skyldes blant annet at folkehelseforbedringer der så
-langt ikke har ført til samme fall i fertiliteten som
-en har sett i andre deler av verden. En så kraftig
-befolkningsvekst som anslått av FN, vil trolig sette
-en kraftig demper på velstandsveksten for det
-store flertallet. Produktive arbeidsplasser vil
-neppe kunne vokse fram i et like høyt tempo som
-befolkningsveksten, spesielt med tanke på de
-utfordringene mange afrikanske økonomier allerede står overfor. Samtidig må svært begrensede
-ressurser til sanitære tjenester, infrastruktur og
-utdannelse fordeles på enda flere. Behovet for en
-bedre politisk og økonomisk utvikling er derfor
-stort. Utsiktene til at den økonomiske veksten i
-mange afrikanske land ikke vil holde tritt med FNs
-befolkningsfremskrivinger gjenspeiles i OECDs
-langsiktige fremskrivinger av BNP i figur 2.4A.
-I Nord-Amerika og Nord-Europa, inkludert
-Norge, ventes befolkningen å øke litt gjennom
-dette århundret. I Japan og i Sør- og Øst-Europa
-anslås folketallet å falle, mens det vil være nokså
-stabilt i Vest-Europa. Avtakende befolkningsvekst
-i disse delene av verden bidrar til at medianalderen i verden har steget fra litt over 20 år tidlig på
-1970-tallet til om lag 30 i dag og vil, ifølge FNs
-fremskrivinger, være godt over 40 år når vi nærmer oss 2100.
-Sammensetningen av befolkningen har stor
-betydning for den økonomiske utviklingen. I
-mange av OECD-landene og i Kina vil aldringen av
-
-2016–2017
-
-befolkningen kunne trekke ned den økonomiske
-veksten fremover. I land med offentlig finansiering
-av helsestell, pensjoner og omsorgstjenester vil
-aldringen av befolkningen også medføre store
-finansieringsutfordringer for offentlig forvaltning,
-se drøfting av dette for Norges del i kapittel 11.
-De siste tiårene har vist at rask innhenting av
-deler av forspranget til de rikere landene er mulig.
-Fra årtusenskiftet til i dag opplevde godt over tre
-firedeler av utviklingslandene å hente inn noe av
-forspranget til de avanserte økonomiene. BNP per
-innbygger i fremvoksende økonomier og utviklingsland utgjør i dag i underkant av en firedel av
-nivået i de rikere landene, mot en sjudel ved inngangen til 2000-tallet.
-Fremvoksende økonomier befinner seg likevel
-fortsatt et godt stykke fra teknologifronten, og de
-er fortsatt mer lukkede for handel og investeringer enn mer avanserte økonomier. Det gjenstår
-også store strukturpolitiske grep som kan bidra til
-mer effektiv ressursutnyttelse.
-Trolig er det også langs disse dimensjonene
-utviklingen vil drives fremover. Mange fremvoksende økonomier vil se seg tjent med å bygge ned
-handelshindre og ytterligere øke sin deltakelse i
-verdensøkonomien. Tettere integrasjon regionalt
-og globalt vil fortsette å bidra til at dagens lav- og
-mellominntektsland får en mer sentral plass i den
-globale økonomien. Flere land vil tre inn i internasjonale verdikjeder, som igjen legger til rette for
-raskere overføring av kunnskap og teknologi og
-bringer lav- og mellominntektslandene nærmere
-teknologifronten.
-I hvilken grad raskt fremvoksende økonomier
-lykkes i å foreta strukturelle omstillinger som kan
-underbygge vekstpotensialet og styrke nasjonale
-institusjoner, vil ha stor betydning for om landene
-vil opprettholde vekstevnen på sikt. Det er flere
-eksempler på land som har opplevd å havne i en
-«mellominntektsfelle» der evnen til å foreta omstillinger som fremmer produktivitet og nyskaping,
-ikke holder tritt med høyinntektsland. Det institusjonelle rammeverket er ikke egnet til å understøtte de krevende omstillingene som skal til. I
-mange av landene er politiske og rettslige institusjoner som skal sikre eiendomsrett og gi forutsigbare og velfungerende rammer for næringslivet,
-mangelfullt utviklet. Institusjonelle forskjeller mellom land gjør at mulighetene som økonomisk integrasjon åpner, i svært ulik grad realiseres. Internasjonale rangeringer viser at land som gjerne
-omtales som fremvoksende økonomier, scorer
-nokså lavt på viktige institusjonelle forhold, se
-boks 2.2.
-
-[Side 33]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Handel og investeringer foregår for en stor del
-regionalt. De fleste land handler langt mer med
-land i nærheten enn med land lenger unna. Tendensen til at mange land inngår frihandelsavtaler
-med land i egen region som de allerede handler
-mye med, kan også bidra til at fjerntliggende markeder vil fremstå som mindre åpne.
-Flere forhold enn geografi påvirker i hvilken
-grad land samhandler. Barrierer reises av kultur
-og tradisjon, forskjeller i reguleringer, ulike juridiske systemer, politiske hensyn etc. OECD finner at forskjeller knyttet til regulering hemmer
-handel i tjenester mer enn rene handelsrestriksjoner. For eksempel har forskjeller i rettstradisjoner
-en markert handelshemmende effekt. Terskelen
-for å lykkes i land med fremmed kultur og tradisjon er gjerne høyere.
-Når markeder utenfor Europa tiltar i betydning, innebærer det at en økende andel av handel
-og investeringer skjer med land der rammene for
-samhandlingen i mindre grad er regulert gjennom
-regionale eller bilaterale handels- og investeringsavtaler, og i stedet regulert av WTO og bindingene de respektive landene har påtatt seg der. Der
-bilaterale handelsavtaler er forhandlet fram, er de
-langt mindre omfattende og dynamiske enn Avtalen om det europeiske økonomiske samarbeidsområdet (EØS) som regulerer store deler av Norges handel med Europa. Videre er fremvoksende
-økonomier i dag generelt mer lukket enn de avanserte økonomiene. Tjenestesektorer som er viktige for land som Norge, møter vesentlig mer
-omfattende restriksjoner i markeder som Kina,
-India, Brasil, Indonesia, Russland og Sør-Afrika,
-enn i OECD-land.
-Utviklingen går i retning av at land med ikkevestlige tradisjoner og kanskje svakere institusjoner får økende økonomisk innflytelse. I enkelte
-land er innslaget av statlig styring sterkt. I andre
-land kan manglende regelverk eller evne til å
-håndheve lover og regler innebære begrensninger. Korrupsjon, politisk uro og vilkårlig bruk av
-rettslige virkemidler er forhold som bidrar til å
-skape uforutsigbarhet for handel og investeringer.
-Land som blir stående på utsiden av større
-handelssamarbeid, kan oppleve en relativ forverret adgang til markedene på innsiden. På den
-annen side kan økt aktivitet som følger av tettere
-integrasjon, også komme tredjeland til gode i
-form av økt etterspørsel etter varer og tjenester
-produsert utenfor det regionale samarbeidet. I
-den grad handelssamarbeidet innebærer godkjenning eller harmonisering av reguleringer og standarder, kan det også falle heldig ut for tredjeland
-ved at kostnadene ved å tilpasse seg nye marke-
-
-33
-
-der faller når kravene er likere mellom de ulike
-eksportmarkedene. Harmonisering kan bidra til
-global konvergens mot felles standarder og regelverk over tid, noe som kommer alle til gode.
-
-2.5
-
-Viktige organisasjoner for
-økonomisk samarbeid og handel
-
-Utviklingen av internasjonale samarbeidsinstitusjoner har spilt en viktig rolle for økonomisk integrasjon. Fremveksten av dette har hatt særlig stor
-betydning for små og mellomstore åpne økonomier som Norge.
-Grunnlaget ble lagt på Bretton Woods-konferansen i 1944. Der drøftet de allierte i 2. verdenskrig, herunder Norge, hvordan man kunne gjenoppbygge det internasjonale økonomiske systemet.
-Med et felles mål om å unngå den økonomiske
-miseren som kjennetegnet mellomkrigstiden, og
-som mange mente hadde bidratt til å legge grunnlag for 2. verdenskrig, var viljen til enighet stor.
-Enigheten omfattet opprettelsen av nye multilaterale organisasjoner, regler og prosedyrer for regulering av det internasjonale monetære systemet, og
-innebar opprettelsen av Det internasjonale valutafondet (IMF) og Den internasjonale banken for
-gjenoppbygging og utvikling (IBRD). Sistnevnte er
-i dag kjernen i Verdensbanken.
-IBRD og IMF ble opprettet i 1945 og har i dag
-189 medlemsland. Norge har vært medlem siden
-starten. IMF skal fremme samarbeid om det internasjonale monetære systemet, styrke finansiell
-stabilitet globalt og regionalt og støtte opp under
-internasjonal handel. IMFs tre hovedoppgaver er
-å overvåke økonomien i medlemslandene for å
-forebygge økonomiske ubalanser og kriser, å gi
-teknisk assistanse til medlemslandene og å gi lån
-til medlemsland som har problemer med betalingsbalansen. Medlemmenes rettigheter og plikter skal avspeile deres relative posisjon i verdensøkonomien.
-Verdensbanken bidrar med finansielle ressurser og faglig rådgivning til utviklingsland og mellominntektsland. Medlemslandene skyter inn
-kapital i bankene etter sin relative størrelse i verdensøkonomien. I tillegg gis frivillige bidrag til
-ulike utviklingsfond som gir gavebistand eller lån
-på svært gunstige vilkår til de fattigste landene.
-Bretton Woods-konferansen forhandlet i tillegg fram rammen for en internasjonal handelsorganisasjon (ITO) som skulle redusere barrierer
-og arbeide for enighet innen andre handelsrelaterte tema. Da blant annet USA valgte å ikke bli
-medlem av ITO, ble initiativet liggende på tegne-
-
-[Side 34]
-
-34
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-brettet. I stedet gikk USA, Norge og 21 andre allierte land sammen og underskrev i 1947 Generalavtalen for tolltariffer og handel – GATT. GATT
-ble raskt utvidet til å omfatte flere land og bidro i
-årene som fulgte til omfattende multilateral nedbygging av barrierer for handelen med varer.
-Først i 1995 ble GATT omdannet til Verdens handelsorganisasjon (WTO), slik det opprinnelig var
-tenkt. WTO har i dag 164 medlemmer.
-Overordnede prinsipper og spilleregler for
-internasjonal handel reguleres i stor grad av
-WTO. Avtaletekstene som medlemslandene har
-undertegnet, angir prinsippene for verdenshandelen. Avtalene regulerer handel med varer, tjenester, veterinære- og plantesanitære tiltak, tekniske
-handelshindre, handelstiltak som anti-dumping og
-subsidier, handelsrettslige aspekter innen immaterielle rettigheter, blant mye annet. WTO er både
-en forhandlingsarena for nytt avtaleverk og en forvalter av regelverket medlemslandene har bundet
-seg til. Det enkelte medlemsland kan kreve det de
-opplever som urimelige adgangsbegrensninger
-eller forskjellsbehandling, behandlet i WTOs tvisteløsningsmekanisme.
-Da Organisasjonene for økonomisk samarbeid
-og utvikling (OECD) ble opprettet i 1961 var det
-som en videreføring av Organisasjonen for europeisk økonomisk samarbeid (OEEC)som ble etablert få år etter krigen for å administrere og gjennomføre Marshallplanen til oppbygging av det
-krigsherjede Europa. Planen ble også et viktig
-instrument for å fremme integrasjon i Europa, ved
-at den inneholdt vilkår om medlemskap i OEEC
-og om nedbygging av handelsbarrierer og reguleringer.
-I dag er OECD et internasjonalt samarbeid
-mellom land både innenfor og utenfor Europa der
-utforming av økonomisk politikk og erfaringsutveksling utgjør kjernen av virksomheten. Formålet er stadig å stimulere til økonomisk utvikling og
-åpne markeder. Blant de mange politikkområdene
-OECD er engasjert i, har organisasjonen fått en
-særlig viktig posisjon innen skattesamarbeid.
-Blant annet har OECD utviklet en modell for skatteavtaler som brukes i bilateralt samarbeid for å
-unngå dobbeltbeskatning og fremme informasjonsutveksling om skatteforhold. Andre viktige
-initiativ er arbeidet for å gjøre slik utveksling av
-skatteinformasjon automatisk og tiltak for å redusere mulighetene for internasjonal skatteplanlegging, se nærmere omtale i avsnitt 2.6.3.
-Erfaringene med krig og konflikt i Europa var
-også bakteppet da Frankrike, Vest-Tyskland, Italia
-og Be-Ne-Lux-landene i 1951 gikk sammen om å
-danne Den europeiske kull- og stålunionen. Dette
-
-2016–2017
-
-var forløperen til Den europeiske union (EU).
-Utviklingen fra et økonomisk samarbeid til en
-omfattende politisk union med per dato 28 medlemmer har knyttet Europa sammen politisk, økonomisk og sosialt. Integrasjonsprosessene har
-ført til gjennomgripende forandringer i Europa
-gjennom etterkrigstiden. Aller viktigst er at ingen
-EU-land noensinne har gått til krig mot hverandre. Norge er koplet på det europeiske samarbeidet gjennom EØS-avtalen og en rekke andre
-avtaler med EU.
-For Norges del bidro EØS-medlemskap fra
-1994, med deltakelse i det indre marked i EU, til
-en vesentlig nedbygging av handelsbarrierer
-overfor viktige handelspartnere. Hensikten med
-EUs indre marked har vært å etablere et felles
-marked i Europa der grenser og nasjonalitet ikke
-skal legge restriksjoner på handel, investeringer
-og arbeidsmuligheter. I tillegg til å lette bevegelse
-av varer, tjenester, personer og kapital, hviler konstruksjonen av et indre marked på at regelverk
-harmoniseres, blant annet for å legge til rette for
-like konkurransevilkår.
-EØS-avtalen er den mest omfattende og dyptgripende internasjonale avtalen Norge har, og sikrer blant annet adgang til det europeiske indre
-markedet på samme vilkår som øvrige EU- og
-EØS-land. Fisk og landbruk er i hovedsak unntatt
-fra avtalen. Avtalen er dynamisk og videreutvikles
-i takt med utviklingen av EUs indre marked og
-regelverk. Det gjør at norske bedrifter i sektorene
-som inngår i avtalen, ikke bare står overfor
-samme rammebetingelser som bedrifter i EU i
-dag, men også vil gjøre det fremover. Avtalen har
-vært svært viktig for utviklingen i Norge siden
-den trådte i kraft i 1994.
-Det internasjonale handelssystemet består
-også av en rekke bilaterale frihandelsavtaler og
-avtaler mellom et avgrenset antall land som supplerer landenes globale forpliktelser og rettigheter. Mellom 1990 og 2010 økte antallet frihandelsavtaler på verdensbasis fra 70 til 300. Lenge var
-slike frihandelsavtaler utenom GATT i all hovedsak avgrenset til å utdype samarbeidet innen geografiske regioner. Slike regionale handelsavtaler
-ble på 1990-tallet gradvis supplert av interkontinentale frihandelsavtaler, en tendens som tiltok
-utover 2000-tallet. I de siste årene har antallet avtaler som inngås, avtatt. Til gjengjeld er en del av
-avtalene som inngås mer omfattende og har ofte
-flere avtaleparter.
-Begrenset fremgang innenfor WTO har
-bidratt til at forhandlinger om handel i større grad
-enn tidligere føres utenfor den etablerte multilaterale arenaen. Dette er uheldig sett med norske
-
-[Side 35]
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-øyne. Blant annet risikerer små land å bli stående
-på utsiden av større handelssamarbeid. Bilaterale
-frihandelsavtaler kan også føre til at vi importerer
-varer og tjenester fra land hvor produksjonen i
-utgangspunktet er lite effektiv, men der importen
-blir konkurransedyktig av at konkurrenter møter
-høyere toll og kostnadsdrivende handelsbarrierer.
-Handelsvridning mot mindre effektiv produksjon
-gjør at innsatsvarer og arbeidskraft ikke finner
-beste anvendelse og kan utgjøre en svakhet ved
-bilaterale avtaler.
-Når resultatene av multilateralt samarbeid er
-små eller uteblir, blir det likevel viktig å forhandle
-fram avtaler med enkeltland. Slikt handelssamarbeid kan også åpne for dypere liberalisering. I
-sum bidrar nettverket av frihandelssamarbeid
-utenom det multilaterale til å redusere omfanget
-av effektivitetsdempende reguleringer. Norge inngår i et vidtrekkende nettverk av frihandelsavtaler,
-og forhandler med en rekke viktige partnere for å
-sikre markedsadgang og bedre forutsigbarhet for
-handel og investeringer. Ulempene ved å stå utenfor handelssamarbeid der viktige handelsnasjoner
-inngår, gjør det viktig for Norge å utvide dette
-avtalenettverket.
-
-2.6
-
-Globaliseringen møter motstand
-
-2.6.1
-
-Avtakende vekst i handel og
-investeringer
-
-Kreftene som driver globaliseringen er sterke.
-Mulige gevinster som ligger i adgang til større
-markeder, teknologideling, økt spesialisering og
-arbeidsdeling, bærer i seg potensialet for store
-effektivitetsforbedringer. I de seneste årene har
-også strukturpolitiske, snarere enn konjunkturpolitiske, virkemidler fremstått som mer aktuelle på
-grunn av det begrensede handlingsrommet i
-penge- og finanspolitikken i mange land. Det har
-gjort det mer aktuelt å fremme vekst gjennom å
-liberalisere og forbedre internasjonale markeder.
-Videre har mange fremvoksende og fattige økonomier så langt kun i begrenset grad hentet ut gevinstene av å åpne mot omverdenen.
-Likevel ser det ut til at bevegelsen mot en tettere sammenvevd verden har stoppet opp de
-senere årene. Fra å vokse om lag dobbelt så raskt
-som globalt BNP fra slutten av 1980-tallet og fram
-til finanskrisen, har internasjonal handel vokst om
-lag i takt med øvrig økonomisk aktivitet i de
-seneste årene. Nyere statistikk antyder nå at veksten har avtatt ytterligere. Det er også tegn til at
-veksttakten for internasjonale verdikjeder har
-avtatt i de seneste årene. IMF og andre har pekt
-
-35
-
-på at svak økonomisk vekst og svært lav investeringstakt kan forklare mye av reduksjonen i handelsveksten de siste årene.
-Samtidig har liberaliseringen avtatt. Nedbyggingen av tollbarrierer som har pågått over flere
-tiår, har stoppet opp. Dette skjer etter at gjennomsnittlig tollsats for alle økonomier i tiåret fram til
-2008 falt med om lag en halv prosentenhet i året,
-se figur 2.6A.
-Det multilaterale samarbeidet i WTO om
-videre handelsliberalisering har i de seneste tiårene levert begrensede resultater. En årsak er at
-handelspolitikk er blitt betydelig mer komplisert
-og griper mer direkte inn i nasjonal regulering.
-Også utenfor WTO er det vanskelig å enes om
-omfattende handelsavtaler, særlig når forhandlingene pågår mellom mange parter.
-Integreringen av markeder har gått i bølger,
-med kraftig vekst i perioder og tilbakeslag i andre.
-Proteksjonistiske argumenter, gjerne knyttet til
-beskyttelse av egne arbeidsplasser, har for tiden
-bred oppslutning i opinionen i flere store handelsnasjoner. Presidentvalget i USA og utfallet av Storbritannias folkeavstemning om å melde seg ut av
-EU har vist oss at integrasjon ikke behøver å være
-en kontinuerlig og entydig prosess, og at tilbakeslag kan reversere utviklingen. Den nye Trumpadministrasjonen har tatt til orde for økt
-importvern for USA og sagt nei til å inngå den ferdigforhandlede handelsavtalen rundt Stillehavet. I
-de seneste årene har handelshemmende tiltak
-som importrestriksjoner, diskriminerende tiltak
-innen offentlige anskaffelser, krav om lokalt innhold og handelsvridende subsidier, økt og mer
-enn oppveiet for liberaliserende tiltak, se figur
-2.6B.
-Tjenester vil utgjøre en større andel av nye
-handelsstrømmer. For de industrialiserte landene
-er potensielle gevinster ved videre integrasjon
-utenfor EØS størst innen tjenestesektoren og for
-såkalte direkteinvesteringer i annet land. Liberalisering av tjenestehandel er krevende. Barrierene
-er gjerne mer kompliserte og sammensatte enn
-for varer. Forskjeller i reguleringer, kvalifikasjonskrav, lisensprosedyrer etc. bremser handelen og
-skaper tilpasningskostnader. Tjenestehandel
-bremses også av tiltak som hemmer grensekryssende etableringer og midlertidige personbevegelser.
-Harmonisering av regelverk og standarder
-kan være komplisert. Til tross for mulige handelsvridende effekter, kan reguleringer og standarder
-være ønskelige av andre hensyn enn de handelspolitiske. Dette forsterkes når vi handler mer
-med land som er svært ulike oss selv.
-
-[Side 36]
-
-36
-
-2016–2017
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Handelspolitikk
-A. Toll i avanserte og fremvoksende
-økonomier. Sats i prosent
-
-35
-
-Toll i avanserte
-økonomier
-
-30
-25
-
-Toll i fremvoksende
-økonomier og
-utviklingsland
-
-20
-
-B. Handelstiltak. Antall produkter. Tusen
-35
-
-6
-
-6
-
-30
-
-4
-
-4
-
-2
-
-2
-
-0
-
-0
-
--2
-
--2
-
--4
-
--4
-
-25
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-
--6
--8
-
-Diskriminerende
-Liberaliserende
-
--6
--8
-
-Netto
-0
-
-0
-1980 1985 1990 1995 2000 2005 2010 2015
-
--10
-
--10
-2009 2010 2011 2012 2013 2014 2015
-
-Figur 2.6 Handelspolitikk
-Kilde: IMF.
-
-Ikke all motstand mot videre handelsliberalisering handler derfor nødvendigvis om frykt for
-økte handelsstrømmer eller om at økonomiske
-gevinster ikke anerkjennes, men baserer seg i stedet på mer verdibaserte argumenter. Den verdibaserte motstanden retter seg gjerne mot bestemmelser i moderne handelsavtaler som berører
-nasjonale, regulatoriske forhold.
-Handels- og investeringsavtaler inneholder i
-økende grad også bestemmelser som kun indirekte kan knyttes til handel, for eksempel opphavsrettigheter, offentlige anskaffelser, konkurransepolitikk og arbeids- og miljøstandarder.
-Dette utvider avtalens virkeområde til felt der
-andre hensyn kan spille inn. Videre kan dypere
-integrasjon, særlig når den omfatter personbevegelser, være mer kontroversiell enn tradisjonell
-handel med varer og reise problemstillinger langt
-utover de handelspolitiske.
-Handel og teknologisk utvikling innebærer
-gevinster for alle land som deltar. Snarere enn å
-utgjøre nullsumspill, bidrar handel til å løfte de
-økonomiske mulighetene for alle handelspartnere. Økende globaliseringsmotstand har rettet
-søkelyset mot at gevinstene fra mange år med teknologi- og globaliseringsdrevet vekst har blitt
-skjevt fordelt i mange land. Grupper internt i land
-har tapt på utviklingen. Institusjoner som reduserer kostnadene for den enkelte og omfordeler
-gevinstene, er derfor avgjørende for å omsette
-gevinster til økt allmenn velferd.
-
-Skjevfordeling av gevinstene bidrar til å øke
-motstanden mot åpne grenser. Erfaringen viser
-likevel at kostnaden ved handelshindringer først
-og fremst bæres av befolkningen i eget land.
-Skulle USA nå bryte ut av det internasjonale handelssamarbeidet, er det ut fra erfaring den amerikanske befolkningen som vil bære de største kostnadene ved dette. Dersom andre land skulle følge
-etter og svare med nye handelshindringer, vil det
-trolig øke kostnadene ytterligere, både i USA og
-andre land.
-
-2.6.2 Ulikhet
-Globalisering og teknologisk utvikling har gitt et
-enormt løft i inntektene for store deler av verdens
-befolkning. Bare i løpet av de siste tiårene har
-svært mange mennesker under og rundt den globale middelinntekten opplevd et betydelig løft i
-realinntekten, se figur 2.7A. Dette reflekterer den
-raske inntektsveksten i store befolkningsgrupper
-i fremvoksende økonomier, særlig i Kina. Også
-den aller rikeste gruppen i den globale inntektsfordelingen har opplevd kraftig vekst i dette tidsrommet. Samtidig har grupper mellom medianog toppinntektssjiktene opplevd en langt svakere
-inntektsutvikling. Denne delen av kurven reflekterer blant annet at lønnsutviklingen for lavere middelklasse i en del avanserte økonomier har vært
-svak og langt svakere enn inntektsveksten for tilsvarende grupper i fremvoksende økonomier.
-Omveltingene i tidligere sovjetstater og den svake
-
-[Side 37]
-
-2016–2017
-
-37
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-Utvikling i ulikhet
-A. Vekst i realinntekt etter globalt inntektsnivå mellom 1988 og 2008.
-Prosentvis endring per inntekstspersentil.1 2005 PPP-dollar
-80
-
-80
-
-70
-
-70
-
-60
-
-60
-
-50
-
-50
-
-40
-
-40
-
-30
-
-30
-
-20
-
-Vekst i realinntekt
-
-20
-
-10
-
-Vekst i realinntekt gitt opprinnelig inntektsplassering
-
-10
-
-0
-
-0
-0
-
-5
-
-10
-
-15
-
-20
-
-25
-
-30
-
-35
-
-40
-
-45
-
-50
-
-55
-
-60
-
-65
-
-70
-
-75
-
-80
-
-85
-
-90
-
-95
-
-99 100
-
-B. Vekst i husholdningenes disponible inntekt og BNP per innbygger i OECD.2
-Årlig prosentvis endring fra 1995-2011
-1,6
-
-1,6
-
-1,4
-
-1,4
-
-1,2
-
-1,2
-
-1
-
-1
-
-0,8
-
-0,8
-
-0,6
-
-0,6
-
-0,4
-
-0,4
-
-0,2
-
-0,2
-
-0
-
-0
-BNP per
-innbygger
-
-Lav inntekt
-
-Mellomlav inntekt
-
-Medianinntekt
-
-Mellomhøy inntekt
-
-Høy inntekt
-
-C. Vekst i husholdningenes disponible inntekt og kjøpekraftsjustert BNP per innbygger i noen OECD-land.
-Årlig prosentvis endring fra midten av 1990-tallet til første halvdel av 2010-tallet
-4
-3
-
-4
-20 pst. med lavest inntekt
-
-Medianinntekt
-
-20 pst. med høyest inntekt
-
-BNP per innbygger
-
-3
-
--2
-
--2
-
-U
-SA
-
--1
-
-Sv
-er
-ig
-e
-
--1
-
-N
-or
-ge
-
-0
-
-Ja
-pa
-n
-N
-ed
-er
-la
-nd
-
-0
-
-Ita
-li a
-
-1
-
-H
-el
-la
-s
-
-1
-
-C
-an
-ad
-a
-Ts
-je
-kk
-ia
-Ty
-sk
-la
-nd
-D
-an
-m
-ar
-k
-Fi
-nl
-an
-d
-Fr
-an
-kr
-ik
-St
-e
-or
-br
-ita
-nn
-ia
-
-2
-
-Au
-st
-ra
-lia
-
-2
-
-Figur 2.7 Utvikling i ulikhet
-1
-
-Heltrukket linje angir innteksvekst for hver inntektspersentil globalt. Stiplet linje viser inntektsutvikling for den enkelte inntektsgruppe i hvert land, kontrollert for forskjeller i befolkningsvekst.
-2
-26 OECD-land. Sammenveiing etter folketall.
-Kilder: Lakner, Christoph, and Branko Milanovic (2016). «Global Income Distribution: From the Fall of the Berlin Wall to the Great
-Recession», World Bank Economic Review 30, World Bank Research Digest, Volume 11, No. 2, Winter 2017, OECD og Finansdepartementet.
-
-[Side 38]
-
-38
-
-Meld. St. 29
-Perspektivmeldingen 2017
-
-økonomiske utviklingen i Japan i denne perioden
-bidrar til å trekke kurven ytterligere ned i dette
-inntektssjiktet.
-Industrialiseringen i de vestlige landene
-gjorde at global inntektsulikhet ble nært knyttet
-til inntektsulikhet mellom land. Slik er det fortsatt,
-men betydningen av ulikhet internt i land er tiltakende. Samtidig som fremvoksende økonomier
-har redusert forspranget til de rikeste landene,
-har forskjeller i inntektsutviklingen mellom grupper internt i land ført til økende ulikhet innad
-både i mange fremvoksende og avanserte økonomier.
-I OECD-landene samlet sett har inntekten til
-de med lavest inntekt økt mindre enn til de med
-høyest inntekt, og store grupper i befolkningen
-har hatt ingen eller svak vekst i sin levestandard
-de siste 20 årene, se figur 2.7B. Lavere vekst i inntektene enn i BNP per innbygger indikerer at
-kapitalens andel av landenes inntekt har økt.
-Figur 2.7C illustrerer at svak inntektsutvikling i
-grupper med i utgangspunktet lavt inntektsnivå
-og sterk utvikling for grupper med høyt inntektsnivå opptrer i en rekke land. I Frankrike, USA og
-flere nordiske land har inntektene til de rikeste
-dratt kraftig fra de seneste tiårene. I en del land
-har også medianinntekten økt mer enn inntekten
-for de med lav inntekt. Det betyr at den relative
-fattigdommen, som måles som andelen med inntekt under en viss andel av medianinntekten, har
-økt. I USA, Japan, Tyskland, Nederland, Tsjekkia
-og Hellas har i tillegg medianinntekten økt klart
-mindre enn BNP-veksten. Årsakene til differansen varierer mellom landene, men stort avvik
-antyder at produksjonsveksten i landet legger til
-rette for en større velstandsøkning enn det som
-tilfaller husholdingene. I Norge har store bytteforholdsgevinster bidratt til at medianinntekten har
-økt mer enn BNP per innbygger. Likevel er det
-også i Norge en tendens til at lavlønnsgruppene
-sakker akterut. Se kapittel 7 for mer om utviklingen i ulikhet i Norge.
-Den kraftige utvidelsen av det globale tilbudet
-av arbeidskraft som følge av Kinas og andre fremvoksende økonomiers inntog på verdensmarkedet, har hatt stor betydning for arbeidsmarkedet
-og spredningen av lønnsinntekter. For EØS-landene bidro også utvidelsen av EU i 2004 til å gjøre
-en større arbeidsstyrke tilgjengelig.
-Til tross for at antallet høyt utdannede har gått
-opp i de fleste avanserte økonomier, har tiltakende spesialisering i kunnskapsintensive næringer og økningen i det globale tilbudet av lavt
-utdannet arbeidskraft gjort at grupper med lite
-utdannelse har sakket akterut internt i mange
-
-2016–2017
-
-avanserte økonomier. Konkurransen fra lavkostland har ført til at arbeidsintensiv produksjon i
-avanserte økonomier har blitt lagt ned og flyttet til
-land med billig arbeidskraft, mens mer kapitalintensiv produksjon har økt. Høyere arbeidsinnvandring har intensivert konkurransen om
-arbeidsplassene og bidratt til å presse lønningene
-ned.
-Stadig mer forskning antyder imidlertid at teknologisk utvikling er en viktigere forklaringsfaktor bak lavere etterspørsel etter de med middels
-kvalifikasjoner enn økt integrasjon. Automatisering av arbeidsoppgaver gir økt produktivitet, men
-kan også gjøre det mer krevende for arbeidstakere med kort utdanning eller svak kompetanse å
-finne nytt arbeid. I USA har for eksempel mange
-av de som tidligere utførte rutineoppgaver i vareproduserende næringer, måttet finne seg arbeid i
-tjenesteytende næringer med lavere lønninger
-enn det de hadde tidligere, mens arbeidsoppgaver
-som er vanskeligere å automatisere, som for
-eksempel vakthold og servering, er mindre
-berørt. Kunnskapsbasert teknologisk endring og
-en voksende kunnskapsintensiv tjenestesektor
-trekker i retning av økt etterspørsel etter høyt
-utdannet arbeidskraft. Samtidig tilsier en aldrende
-befolkning og økende betalingsvilje for tjenester
-at mye av sysselsettingsveksten fremover vil
-komme innen personlig tjenesteyting.
-Den teknologiske utviklingen vil trolig fortsette å legge press på yrkesgrupper i lav- og mellomsjiktet av lønnsskalaen og bidra til å endre
-betingelsene for enda større grupper. Å skjerme
-økonomien for internasjonal konkurranse og teknologisk utvikling synes som en lite farbar vei.
-Snarere vil det være viktig å oppnå effektivitetsog produktivitetsgevinster og skape grunnlag for
-nye arbeidsplasser. Nasjonale institusjoner og
-systemer må innrettes slik at gevinstene kan
-komme også utsatte grupper til gode.
-Tegn til økende ulikhet i mange avanserte
-økonomier er tema for debatt blant ledende fagøkonomer internasjonalt, der enkelte peker på
-faren for at konsentrasjon av inntekt på færre hender kan dempe den økonomiske veksten fremover. Blant annet vises det til at personer med høy
-inntekt vil bruke en lavere andel av løpende inntekter til konsum, noe som bidrar til at etterspørselen blir lavere enn om inntektene var jevnere
-fordelt. Økonomisk ulikhet vil også kunne gi seg
-utslag i at mulighetene for å utvikle evner og tilegne seg kunnskap blir ulike. Det samfunnsøkonomiske tapet av at humankapital ikke realiseres
-kan være stort, og større når økonomien går mot
-å bli mer kunnskapsintensiv.
+Mens fascisme og kommunisme var drivende for konflikt i det forrige århundret, har politisk radikal islam vokst fram som en viktig trussel mot fred i dette århundret. Blant de mest dødelige konfliktene som utkjempes i dag, herunder borgerkrigene i Syria, Irak og Afghanistan, tilkjennegir minst en av partene tilhørighet til politisk radikalt islam.[^10] Tiltakende radikalisering har også økt faren for terrorhandlinger i land som ikke er i krig. Fremveksten av høyrepopulistiske partier og bevegelser i Europa kan også representere en sikkerhetstrussel.

@@ -1,902 +1,234 @@
-# Meld. St. 14 (2020–2021), del 26 av 27 (side 295–306)
+# Meld. St. 14 (2020–2021), del 26 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 295]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-293
-
-Boks 12.1 Raske endringer i samferdselssektoren
-met som åpner seg. Dette kan gi mer miljøvennTeknologisk utvikling og klimautfordringene
-lige løsninger, bedre mobilitet og reduserte
-forventes å påvirke transportsektoren i stor
-kostnader i transportsektoren. Utviklingen
-grad fremover. Regjeringen satte derfor ned et
-endrer også hvilke virkemidler som er best
-ekspertutvalg for teknologi og fremtidens transegnet til å løse enkelte underliggende samfunnsportinfrastruktur. I sin rapport fra 2019 pekte
-utfordringer. En stigende andel nullutslippskjøekspertutvalget på fire hovedtrender:
-retøy på veiene reduserer for eksempel klima– Elektrifisering
-fordelen av investeringer i jernbane.
-– Selvkjørende transport – automatisering/
-Samtidig kan bedret mobilitet gi økt etterautonomi
-spørsel etter transport. Disse gjennomgripende
-– Samhandlende intelligente transportsysendringene kan ha stor betydning i en sektor
-temer
-der investeringer tar lang tid å planlegge, og ofte
-– Nye forretningsmodeller
-skal gi samfunnsnytte i mange år. Dette stiller
-nye krav til fleksibilitet, og kan gi økt fare for feilDe teknologiske endringene forventes å påvirke
-investeringer. Utvalget peker derfor blant annet
-hvordan transporten foregår og egenskapene til
-på muligheten for å tilpasse utbyggingen til
-de ulike transportformene. Overgang fra fossile
-mulige fremtidige transportløsninger og fleksidrivstoff til elektrisitet gir bedre energiutnytbel bruk.
-telse og vil redusere utslippene av klimagasser
-Også andre utviklingstrekk preger utviklinog andre miljøskadelige stoffer betydelig. Allegen i sektoren. Økonomisk vekst nasjonalt og
-rede i dag utgjør helelektriske biler i overkant
-internasjonalt samt en større befolkning har hisav halvparten av nybilsalget av personbil, og
-torisk sett økt etterspørselen etter transport.
-innen 2025 er det et mål om at alle nye personbiSom et utgangspunkt forventes det samme for
-ler og lette varebiler skal være nullutslippskjørefremtiden. Håndteringen av koronapandemien
-tøy. Per desember 2020 utgjorde helelektriske
-har imidlertid vist potensialet for å utnytte transpersonbiler 12 pst. av personbilparken. Det skjer
-portinfrastrukturen mer fleksibelt. Det gjenstår
-også en rask utvikling for tyngre kjøretøy,
-likevel å se om det kommer varige endringer
-eksempelvis er det tilgjengelige helelektriske
-løsninger for bybuss og lettere varebiler. Kolleksom påvirker sammenhengen mellom økonomisk vekst og etterspørsel etter transport.
-tivselskapet Ruter i Oslo og deler av Viken
-Endringer i bosettingsmønstre og næringsutvikpeker på at bybuss-segmentet nå skifter over til
-ling er også viktige faktorer som påvirker transelektrisk drivkraft fordi det er forretningsmesportomfang og fordeling på ulike transportmidsig lønnsomt. Ulike bilprodusenter utvikler også
-ler. Befolkningsveksten forventes å bli svært
-løsninger for tungtransport som kan gi tilsvaujevnt fordelt geografisk. Veksten ventes å bli
-rende store endringer.
-sterkest i og omkring de største byområdene,
-Andre teknologier, som automatiserte kjøreog vil avta i øvrige kommuner.
-tøy og samhandlingssystemer, vil kunne øke
-Samferdselssektoren er inne i en periode
-transportsikkerheten og potensielt bedre kapamed store og raske endringer. Samtidig planlegsitetsutnyttelsen av dagens infrastruktur, øke
-ges det mange nye prosjekter med levetid på
-effektiviteten i transportsystemet og tilby nye
-opp mot 75 år. Det gir økt fare for feilinvesterintransportløsninger.
-ger, som kan binde opp ressurser i prosjekter
-Kapasitetsbegrensninger, klimahensyn og
-man får lite nytte av. Infrastrukturen for samtrafikksikkerhet har vært sentrale drivere for
-ferdsel må kunne tilpasses fremtidige transportinvesteringer i samferdselssektoren. Utviklinløsninger og endringer i behov. Det stiller nye
-gen som utvalget beskriver, innebærer at mange
-krav til fleksibilitet i det enkelte prosjekt og i
-samfunnsproblemer som tidligere har blitt løst
-porteføljen av prosjekter.
-med dyre investeringer, fremover kan møtes
-med å utnytte det teknologiske mulighetsrom-
-
-[Side 296]
-
-294
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-12.3.2 Prosjektkostnader øker for mye
-i planleggingsfasen
-I hovedsak har store statlige investeringer de siste
-årene blitt gjennomført innenfor den kostnadsrammen som Stortinget har vedtatt. Slik sett har
-det vært rimelig god kostnadskontroll i gjennomføringen av prosjektene, se boks 12.2. Det må jobbes for å opprettholde slik god styring i gjennomføringen av statlige investeringer.
-Det største potensialet for forbedring finnes
-trolig i fasen før prosjektene legges frem for Stortinget for endelig beslutning om gjennomføring. I
-planleggingsfasen oppstår mange store og kostbare endringer i prosjektene. I gjennomsnitt har
-prosjektkostnadene over mange år økt med mer
-enn 40 prosent fra regjeringen har valgt konseptuell løsning til prosjektet står klart til investeringsbeslutning, se boks 12.3. Høye kostnader bidrar til
-at mange statlige investeringer ikke har vært samfunnsøkonomisk lønnsomme.
-Kostnader må vurderes opp mot den nytten tiltakene gir til samfunnet. Dersom kostnadene i
-prosjektene øker uten at det står i forhold til nytten, gjør det prosjektene mindre samfunnsøkonomisk lønnsomme. I boks 12.4 beskrives rammeverket for samfunnsøkonomiske analyser i staten
-som fastsetter hvordan slike avveininger skal gjøres i statlige utredninger. Endringer i nytte er
-gjennomgående dårligere dokumentert enn
-endringer i kostnadene.9 Det finnes derfor ikke
-9
-
-Jordal, H.A. (2019). Kostnad- og nytteutvikling i tidligfasen.
-For prosjekter som har gjennomgått KS1 og KS2. NTNU.
-Concept-rapport. Nr. 2019-4.
-
-2020–2021
-
-noen systematisk gjennomgang av hvordan nyttesiden i prosjektene bakover i tid har blitt påvirket
-av endringene i prosjektene på samme måte som
-man har for kostnadene. De få prosjektene der
-dette har vært mulig å vurdere er alle samferdselsprosjekter, og der har nytte og kostnad endret
-seg i samme retning for noen, mens kostnaden
-går opp og nytten ned for andre.
-Kostnadsestimat i planleggingen fastsettes på
-et overordnet nivå og vil ofte være basert på generaliserte kostnader fra sammenlignbare prosjekter. Videre i planleggingen vil man få mer kunnskap, for eksempel om grunnforhold, kulturminner, naturmangfold mv. Tidlige estimater har derfor nødvendigvis stor usikkerhet.
-Tidlige estimater er gjennomgående lavere
-enn sluttresultatet. Det er sammensatte årsaker til
-slik kostnadsvekst i planleggingsfasen, og det
-skyldes både kontrollerte og ukontrollerte
-endringer i prosjektene. Det kan være at kostnadsestimatet var for lavt tidlig i planleggingen på
-bakgrunn av forutsetningene som ble lagt til
-grunn. En sentral kilde til kostnadsøkningen i
-planleggingsfasen er samtidig at forutsetningene
-endres ved at selve prosjektet utvides på bakgrunn av nye krav og ønsker. Krav og ønsker kan
-blant annet oppstå i form av nasjonalt initierte lovendringer, ønsker fra brukere om funksjonalitet,
-krav om utforming som stilles i reguleringsplanarbeidet eller internasjonale bestemmelser som
-Norge er forpliktet til å følge. Ikke alle slike krav
-og ønsker er mulig å forutse tidlig i planleggingen. Det har også vært begrenset oppmerksomhet om det å holde investeringskostnaden på linje
-med tidlige estimater. Endringer som følger av
-
-Boks 12.2 Kostnadskontroll i gjennomføringsfasen av statlige investeringer
-trollen i gjennomføringsfasen av de norske, statAv 85 norske statlige prosjekter hvor kostlige investeringsprosjektene er god, og langt
-nadsanslaget hadde gjennomgått ekstern kvalibedre enn hva man ser i de fleste andre land.
-tetssikring (KS2), viser en gjennomgang at nærDet betyr at når Stortinget har tatt sin endelige
-mere 75 pst. av prosjektene holdt seg innenfor
-investeringsbeslutning, har de budsjettmessige
-kostnadsrammen som Stortinget hadde vedtatt.1
-forutsetningene i hovedsak holdt. Resultatene
-Kostnadsrammene settes slik at det skal være
-har derfor fått oppmerksomhet internasjonalt.
-85 pst. sannsynlighet for at kostnadene i et proFlere land har vist interesse for statens prosjektsjekt holder seg innenfor denne. Andelen promodell med ekstern kvalitetssikring, blant annet
-sjekter med en sluttkostnad innenfor kostnadsStorbritannia, Sverige, Danmark og Canada.
-rammen er fortsatt litt lavere enn man kan forvente i et stort utvalg av prosjekter.
-1
-Welde, M. et al. (2019). Estimering av kostnader i store
-Det er en tendens til at færre prosjekter holstatlige prosjekter: Hvor gode er estimatene og usikkerder seg innenfor kostnadsrammen de seneste
-hetsanalysene i KS2-rapportene? NTNU. Concept-rapport.
-Nr. 59.
-årene. Hovedbildet er likevel at kostnadskon-
-
-[Side 297]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-295
-
-Boks 12.3 Kostnadsvekst i planleggingsfasen av statlige investeringer
-En markert kostnadsvekst i planleggingsfasen
-av statlige investeringer er godt dokumentert.
-Kostnadsutvikling i store statlige
-Dokumentasjonen inkluderer:
-investeringer. Investeringskostnad,
-– En studie gjennomført av forskningsproindeks=100 ved start forprosjekt
-grammet Concept ved NTNU i 2019 tok sys150
-150
-tematisk for seg alle de 34 prosjektene som
-både hadde kvalitetssikret konseptvalget
-140
-140
-(KS1) og kostnadsramme og gjennomføringsstrategi (KS2). Av disse kunne man
-130
-130
-måle kostnadsutviklingen i 27 av prosjektene
-og fant at kostnadsanslagene i snitt hadde økt
-120
-120
-med 43 pst. i faste priser, se figur 12.2.1
-– En rapport så nærmere på utviklingen i kost110
-110
-nadsestimatene mellom KS1 og KS2 i fire
-byggeprosjekter i statlig sivil sektor fra perio100
-100
-den 2005–2015. For disse fire prosjektene
-KonseptInvesteringsSluttvalg
-beslutning
-kostnad
-økte estimatene i gjennomsnitt 67 pst. målt i
-2
-faste priser.
-– Veiprosjektene som er prioritert i Nasjonal
-Figur 12.2 Kostnadsutvikling i store statlige
-transportplan 2018–2029, og som også var
-investeringer*
-prioritert i den foregående planen for perio* Utvikling i planleggingsfasen (fra konseptvalg til investeden 2014–2023, har hatt en gjennomsnittlig
-ringsbeslutning) er basert på alle 27 statlige prosjekter
-som både har kvalitetssikret konseptvalget (KS1) og
-kostnadsøkning på om lag 40 pst. fra anslaget
-kostnadsramme og gjennomføringsstrategi (KS2). Utviki den første planen målt i faste priser. Tilsvaling i gjennomføringsfasen (fra investeringsbeslutning til
-rende kostnadsøkning for de store jernbanesluttkostnad) er basert på alle 83 prosjekter der kostnadsramme ved investeringsbeslutning har vært kvalitetsprosjektene har vært på om lag 30 pst. Samlet
-sikret (KS2) og hvor det foreligger data om sluttkostnad.
-var dette kostnadsøkninger på nær 43 mrd.
-Kilder: Jordal, H.A. (2019)1, Welde, M. et al. (2019)4.
-3
-kroner.
-– Kostnadsøkning i planleggingsfasen omtales
-1
-Jordal, H.A. (2019). Kostnad- og nytteutvikling i tidligfaogså av Produktivitetskommisjonen (NOU
-sen. For prosjekter som har gjennomgått KS1 og KS2.
-2015: 1) og Børmer-utvalget (NOU 2015: 14).
-NTNU. Concept arbeidsrapport. Nr. 2019-4.
-2
-
-Det er mange år fra planlegging til sluttføring av
-investeringsprosjekter, og kunnskapen om kostnadsutvikling gjennom denne prosessen bygger derfor på prosjekter bakover i tid. Flere av
-de tiltakene regjeringen har gjennomført for
-bedre investeringer og som omtales i dette
-kapitlet, er gjort i lys av funnene over. Det vil bli
-viktig å følge med på hvilken effekt disse grepene har på kostnadsveksten fremover.
-
-3
-4
-
-Ulstein, H. et al. (2015). Kostnadsutvikling mellom KS1
-og KS2 i byggeprosjekter. Menon. Menon-Publikasjon.
-Nr. 38/2015.
-Meld. St. 33 (2016–2017) Nasjonal transportplan 2018–
-2019.
-Welde, M. et al. (2019). Estimering av kostnader i store
-statlige prosjekter: Hvor gode er estimatene og usikkerhetsanalysene i KS2-rapportene? NTNU. Concept-rapport.
-Nr. 59.
-
-[Side 298]
-
-296
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 12.4 Samfunnsøkonomisk analyse skal belyse alle viktige virkninger av tiltaket
-– Flere kan jobbe som følge av tiltak rettet mot
-Utredningsinstruksen angir hvordan staten skal
-personer med nedsatt funksjonsevne.
-utrede nye tiltak. Den slår fast at statlige virk– Mindre luftforurensing der folk bor som
-somheter skal utarbeide samfunnsøkonomiske
-følge av regelverk om arealbruk.
-analyser av alle tiltak som kan forventes å gi
-vesentlige nytte- eller kostnadsvirkninger. For at
-Eksempler på negative virkninger som fanges
-slike analyser skal være mest mulig sammenopp av en samfunnsøkonomisk analyse utover
-lignbare er det fastsatt noen felles prinsipper
-den konkrete offentlige utgiften:
-gjennom et eget rundskriv (R-109). Disse er
-– Økt tidsbruk hos næringslivet som følge av
-basert på utredningen til et offentlig ekspertutnytt regelverk.
-valg, NOU 2012: 16 Samfunnsøkonomisk analyse.
-– Redusert arbeidstilbud i samfunnet ved økt
-Den samfunnsøkonomiske analysen utgjør en
-skattlegging av inntekt.
-sentral del av konseptvalgutredningen, med til– Underforbruk av en ny vei hvis man krever
-hørende ekstern kvalitetssikring (KS1) i statens
-bompenger på en vei uten kø.
-prosjektmodell for store investeringer.
-– Økt CO2-utslipp som følge av økt veitrafikk.
-I en samfunnsøkonomisk analyse skal man
-identifisere ulike tiltak som kan bidra til å løse
-problemet man står overfor, og tiltakene skal
-Hvordan enkeltvirkninger bidrar til samfunnssammenlignes med en situasjon der man har en
-økonomisk lønnsomhet illustreres best ved konforsvarlig videreføring av dagens situasjon. Anakrete eksempler. Nedenfor presenteres tre prolysen skal omfatte alle vesentlige positive og
-sjekter som i etterkant er vurdert å være samnegative virkninger for alle berørte grupper
-funnsøkonomisk lønnsomme:
-over tiltakets levetid. Flest mulig virkninger skal
-– I perioden 2001–2008 ble E6 i Østfold utvidet
-verdsettes i kroner, men også virkninger som
-til firefelts motorvei med midtdeler, herikke kan prissettes skal komme frem og inngå i
-under blant annet ny Svinesundbru, Sandevurderingen. Samfunnsøkonomisk lønnsomhet
-sund Bru og nytt tunnelløp for Eidettunnelen.
-betyr at nytten av å gjennomføre et tiltak er
-Utbyggingen ble gjennomført i flere delprostørre enn kostnadene.
-sjekter og ble finansiert med bompenger og
-statlige midler. Bakgrunnen for prosjektet
-Hvis tiltaket som vurderes har viktige fordelingsmessige virkninger, eksempelvis for ulike
-var at veien var svært ulykkesbelastet og
-inntektsgrupper, kjønn eller steder, eller reiser
-kapasiteten var for lav til å håndtere trafikkprinsipielle spørsmål, skal dette også klarlegges
-mengden. I 2017 kom en evaluering av utbygog drøftes.
-gingen som viser at prosjektet på til sammen
-Eksempler på positive nyttevirkninger som
-5,6 mrd. kroner (2015-priser) samlet blir vurfanges opp av en samfunnsøkonomisk analyser:
-dert som samfunnsøkonomisk lønnsom. De
-– Mer fritid som følge av raskere reisevei til
-viktigste bidragene til lønnsomhet kommer
-jobb. Dess flere folk og bedrifter som bruker
-av at trafikksikkerheten er betydelig forbedret på hele strekningen, reisetiden er reduveien og dess mer tid de sparer, jo høyere
-verdi.
-sert betydelig og kostnadene ble lavere enn
-– Tid spart som følge av digitale selvbetjeforventet.1
-ningsløsninger og bortfall av krav om oppmøte på et kontor.
-
-[Side 299]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-297
-
-Boks 12.4 forts.
-–
-
-–
-
-Kjøp og salg av bil innebærer en del kommunikasjon med myndighetene. Det er nå blitt
-en heldigital og sømløs tjeneste for brukerne.
-Det har skjedd gjennom en kostbar offentlig
-investering i utbedring av IT-systemet Autosys
-kjøretøy, som brukes til å administrere kjøretøyparken i Norge. Med over 8 000 brukere
-hvert eneste døgn er gevinstene likevel store.
-Brukerne sparer både tid og penger på en
-enklere, raskere og sikrere prosess ved å sømløst få gjort det de trenger gjennom selvbetjeningsløsningen for publikum (vegvesen.no),
-forhandlerløsningen for kjøretøybransjen og
-saksbehandlerløsningen i Statens vegvesen.
-Statens vegvesen har redusert egen ressursbruk med 50 årsverk. Systemet har
-videre medført økt likebehandling og kvalitet
-i tjenestene. Et konservativt anslag på prissatte gevinster er 550 mill. kroner hvert år.
-Samfunnet er også spart for unødig trafikk og
-forurensning, ved at folk slipper å dra til trafikkstasjonen. For dette fikk Statens vegvesens løsning for enklere kjøp og salg av bil
-«Bedre stat-prisen» fra Direktoratet for forvaltning og økonomistyring (DFØ) i 2020.2
-EFFEKT var et stort IKT- og endringsprogram i utlendingsforvaltningen som ble gjen-
-
-krav og ønsker er en del av et prosjekts modning,
-men hvis kravene som tas inn i stor grad øker
-kostnadene uten å gi tilsvarende nytteøkning,
-svekkes prosjektets samfunnsøkonomiske lønnsomhet. Det er derfor viktig å systematisk se etter
-kostnadseffektive løsninger på behov som identifiseres og vurdere om samfunnsnytten av å imøtekomme ønskene står i forhold til kostnadene.
-Kostnadsøkning i planleggingsfasen kan innebære at politiske beslutninger tidlig i planleggingsprosessen blir tatt på feil grunnlag. Det kan
-gjelde konseptvalg etter gjennomført kvalitetssikring av konseptvalgsutredninger (KS1) eller prioriteringer i langsiktige investeringsplaner som
-Nasjonal transportplan. Systematisk undervurderte kostnadsanslag i planleggingsfasen gjør
-langsiktig planlegging og prioritering krevende.
-Det kan skape urealistiske forventninger om
-hvilke prosjekter som kan gjennomføres innenfor
-
-nomført i perioden 2007–2013. I en evaluering fra 2019 anslås den samfunnsøkonomiske lønnsomheten til prosjektet å ha vært
-5 mrd. kroner i 2019. Dette er 1,9 mrd. kroner
-høyere enn forventet da programmet ble
-besluttet. Det var spesielt redusert saksbehandlingstid, økt direkte saksbehandlingsproduktivitet og mindre kø for søkere i
-arbeidssaker og familiesaker som ga stor
-samfunnsmessig nytte. Offentlige virksomheter kunne jobbe mer effektivt, bedrifter
-som ønsket arbeidsinnvandring slapp å vente
-like lenge og enkeltpersoner sparte tid gjennom søknad på nett. Evalueringen viser at
-økningen i lønnsomhet sammenlignet med
-hva man la til grunn opprinnelig i hovedsak
-kan tilskrives at reduksjonen i saksbehandlingstid i arbeidssaker i UDI har vært større
-enn antatt.3
-1
-
-2
-
-3
-
-Ulstein, H. et al. (2017). Evaluering av E6 Østfold. Delprosjektene Åsgård-Halmstad og Svingeskogen-Åsgård,
-samt samlet utbygging. Menon-publikasjon. Nr. 4/2017.
-DFØ (2020). Tidligere vinnere. 2020: Statens vegvesen
-for enklere kjøp og salg av bil. Artikkel fra DFØ. 8. november 2020.
-Ulstein, H. et al. (2019). Evaluering av EFFEKT-programet. Menon-publikasjon. Nr. 99/2019.
-
-en gitt ramme, og svekke tilliten til beslutningssystemet.
-
-12.4 Strategier for bedre investeringer
-12.4.1 God utredning og tilstrekkelig
-beslutningsgrunnlag må til for å løse
-samfunnsutfordringer effektivt
-For å kunne finne det prosjektet som best vil bidra
-til produktivitet og vekst, må beslutningstakere ha
-oversikt over hvilke alternative løsninger som finnes. Beslutningstakere må ha god forståelse av
-hva de ulike alternativene kan bidra med av nytte,
-og hva det vil koste å gjennomføre dem. Det krever systematisk forarbeid og planlegging.
-Utredningsinstruksen stiller krav til god utredning av alle offentlige tiltak, og kravene skjerpes
-med størrelsen på beslutningen som skal tas. Et
-
-[Side 300]
-
-298
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-hovedprinsipp er at offentlige tiltak skal løse sentrale samfunnsutfordringer, og at anbefalt tiltak
-skal være den beste måten å håndtere utfordringen på. Tidlig i planleggingen bør man gå bredt ut
-for å se overordnet på hvilke forskjellige måter et
-problem kan løses på, og ikke begrense seg til én
-spesifikk løsning. Da er det større sjanse for å
-finne de beste løsningene.
-Samfunnsøkonomiske analyser gjør det mulig
-å sammenlikne ulike alternative løsninger på en
-systematisk måte, og skal gjennomføres for alle
-tiltak med vesentlige kostnads- eller nyttevirkninger, se boks 12.4.
-
-2020–2021
-
-De største statlige investeringene skal gjennomføres innenfor statens prosjektmodell. Den
-stiller omfattende krav til hvordan prosjektene
-utredes og planlegges. Det skal gi beslutningstakere tilstrekkelig grunnlag for å vurdere ulike
-prosjekter opp mot hverandre og ivareta kostnadskontroll og god styring av prosjektgjennomføringen, se boks 12.5 nedenfor. I byggeprosjekter
-i statlig sivil sektor stilles det i tillegg særskilte
-krav i egen instruks om håndtering av bygge- og
-leiesaker som ble revidert i 2017.
-Det er forhold som gjør offentlige investeringer mer krevende enn private, og som taler for
-særlig tydelige krav til utredning og kvalitetssik-
-
-Boks 12.5 Statens prosjektmodell for store investeringer (KS-ordningen)
-eksperter gjennom en kvalitetssikring (KS1)
-Statens prosjektmodell stiller krav til utredning,
-før regjeringen beslutter hvilken konseptuell
-planlegging og kvalitetssikring av statlige invesløsning det eventuelt skal planlegges videre
-teringsprosjekter med anslått samlet kostnadsmed.
-ramme over 1 mrd. kroner. For digitaliserings– Forprosjekt. I forprosjektet skal det utarbeiprosjekter gjelder kravene når samlet anslått
-des styringsunderlag og kostnadsanslag for
-kostnadsramme overstiger 300 mill. kroner.1
-det valgte konseptet. Dette er dokumenter
-Kravene innebærer at prosjektene skal gjennomgå
-som beskriver hvordan prosjektet kan gjenekstern kvalitetssikring før beslutningsundernomføres ved å planlegge nærmere hva som
-laget legges frem for regjeringen og Stortinget.
-skal bygges eller utvikles, utarbeide mer
-Rammeverket for kvalitetssikring av store
-detaljerte kostnadsanslag og vurdere hvor
-statlige investeringer ble introdusert i 2000. Krausikre kostnadsanslagene er. Det skal beskrivene til utredning er forankret i rundskriv Rves hvordan prosjektet skal styres for å ha
-108/19 Statens prosjektmodell – Krav til utredkontroll på kostnadene og nå målene som er
-ning, planlegging og kvalitetssikring av store
-satt. Det skal også vurderes hva slags koninvesteringsprosjekter i staten. Det legges til
-trakter som gir mulige leverandører riktige
-grunn at store statlige investeringsprosjekter
-insentiver til å levere det prosjektet trenger.
-gjennomføres med en klar faseinndeling, som
-Styringsunderlag og kostnadsoverslag skal
-illustrert i figur 12.3. Fasene er:
-også kvalitetssikres (KS2) før forslag om en
-– Idéfasen. Denne omfatter det tidligste arbeiinvesteringsbeslutning og kostnadsramme
-det med å avklare at det er, eller vil oppstå, et
-kan fremmes for Stortinget.
-problem som kan tilsi at det offentlige skal
-– Gjennomføring. Etter investeringsbeslutning
-iverksette tiltak og vurdere hvordan dette bør
-i Stortinget kommer gjennomføringsfasen,
-utredes videre.
-der investeringen skal bygges, utvikles eller
-– Konseptfasen. Her beskrives problemet tiltaanskaffes.
-ket skal løse, hvilke fremtidige behov samfunnet vil ha og hvilke mål som skal oppnås
-1
-I vei- og jernbaneprosjekter der Nye Veier AS og Bane
-med å gjennomføre tiltak. Ulike løsninger og
-Nor SF står for forprosjekteringen, er de pålagt å selv
-tiltak som er konseptuelt forskjellig fra hvergjennomføre en kvalitetssikring av kostnadsanslag og
-styringsunderlag før endelig investeringsbeslutning legandre, skal vurderes og sammenlignes gjenges frem for Stortinget. Deres metodikk skal følge kvalinom en samfunnsøkonomisk analyse. Det
-tetssikringen i staten for øvrig. Helseforetakene har en
-skal anbefales hvilket tiltak som bør gjenegen kvalitetssikringsordning for sine prosjekter. Investeringer i olje- og gassvirksomheten offshore i regi av
-nomføres og hva som er viktige forutsetninSDØE er unntatt. Det samme gjelder statlige foretak eller
-ger i den videre planleggingen for å lykkes.
-statlig eide aksjeselskaper som er ansvarlige for sine
-Dette kalles en konseptvalgutredning (KVU).
-egne investeringer og selv må sørge for et godt beslutningsunderlag før de fatter en investeringsbeslutning.
-Utredningen gjennomgås av uavhengige
-
-[Side 301]
-
-2020–2021
-
-299
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 12.5 forts.
-For byggeprosjekter i statlig sivil sektor er det i
-tillegg innført en avklaringsfase etter at regjeringen har valgt konsept. Denne fasen gir regjeringen muligheten til å stanse prosjektet eller stille
-nærmere krav til byggeprosjektet før oppstart
-
-av forprosjektering. Ny informasjon om kostnader og nytte skal loggføres igjennom forprosjekteringen og løftes til regjeringen dersom det er
-vesentlige endringer.
-
-Statens prosjektmodell for store investeringer
-
-Konseptvalg
-(Regjering)
-
-Idefase
-
-Konseptfase
-
-Departement/etat utarbeider
-konseptvalgutredning (KVU)
-med vekt på konseptvalg
-
-KS1
-
-Ekstern
-kvalitetssikring
-
-Styringsramme (P50) og
-kostnadsramme (P85)
-(Regjeringen)
-(Stortinget)
-
-Forprosjekt
-
-KS2
-
-Prosjektet planlegger og utarbeider
-forprosjekt
-
-Gjennomføring
-
-Eﬀekt
-
-Ekstern
-kvalitetssikring
-av forprosjektet
-
-Figur 12.3 Fasene og kontrollpunktene i statens prosjektmodell med kvalitetssikring av konseptvalget
-(KS1) og av styringsunderlag samt kostnadsoverslag (KS2)
-Kilde: Finansdepartementet.
-
-ring av beslutningsgrunnlagene. For det første
-kommer ofte nytten av offentlige investeringer i
-form av økt velferd for individer eller økt produktivitet i privat produksjon. Dette er vanskeligere å
-måle og etterprøve enn den økte inntjening en
-investering i privat sektor normalt skal gi. En god
-beslutning krever en mest mulig objektiv vurdering av mulig nytte. For det andre vil kostnadene
-ved en offentlig investering normalt bæres av
-andre enn dem som får avkastningen. Typisk vil
-kostnadene bli spredt på en stor og lite synlig
-gruppe (skattebetalerne eller fremtidige generasjoner), mens de som har fordelen, kan være en
-mer veldefinert gruppe som er bedre organisert
-og ofte mer talefør. De siste vil ha insentiver til å
-overdrive nytten og undervurdere kostnadene.
-For det tredje tas beslutninger om offentlige
-investeringer i stor grad i prosesser som er mindre egnet for løpende kostnadskontroll, og der
-man har mindre muligheter til å stoppe eller
-revurdere beslutninger når forutsetningene
-endres sammenlignet med et bedriftsstyre. Dette
-kan gi insentiver til å fremstille kostnadene lave
-
-og nytten høy på et tidlig tidspunkt i beslutningsprosessen. Gode utredninger adresserer disse
-utfordringene ved offentlige investeringer.
-Det er viktig å prioritere utredning av tiltak
-som retter seg mot de mest sentrale samfunnsproblemene man står overfor i de ulike sektorene.
-Planleggingsressurser er begrenset og må anvendes der det er størst behov. Når man først har startet planlegging av et tiltak, kan det skapes forventninger og bindinger som vil være vanskelige å
-komme bort fra senere. På flere områder utarbeides det langsiktige sektorplaner der sentrale samfunnsproblemer som bør løses innen sektoren
-identifiseres, og retningen for videre planlegging
-legges. Nasjonal transportplan og langtidsplan for
-forsvarssektoren er eksempler på slike sektorplaner. Større konseptvalgsutredninger av fengselskapasitet i ulike landsdeler er også et eksempel på
-arbeid med å fastsette rammene og retningen for
-videre planlegging. På andre områder inngår oppgaven med prioritering av planleggingsinnsats i
-virksomhetenes oppdrag. Det gjelder for eksem-
-
-[Side 302]
-
-300
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-pel Statnetts investeringer og NVEs arbeid med
-flom- og skredsikring.
-God bruk av evaluering av iverksatte tiltak er
-viktig for å få kunnskap om virkningene av tiltakene. Evalueringsresultater kan være en sentral
-del av nødvendig styringsinformasjon, og de kan
-være en god kilde til informasjon for læring og
-utvikling. Kravet om at virksomheter skal gjennomføre evalueringer følger av statens økonomiregelverk. Målet er å få informasjon om effektivitet, måloppnåelse og resultater. I tillegg til virksomhetenes egne evalueringer gjennomfører også
-Concept-programmet ved NTNU etterevalueringer av flere prosjekter.
-
-12.4.2 Kontinuerlig forbedring av prosjekter
-gjennom god styring
-Det kan ta mange år fra planlegging starter til en
-investering er ferdig til bruk. Gjennom denne
-tiden vil både prosjektet og samfunnet rundt
-utvikle seg. Behovene som lå til grunn for prosjektet i utgangspunktet kan endre seg. Det kan også
-oppstå nye muligheter for bedre og mindre ressurskrevende løsninger. Fleksibiliteten til å gjøre
-endringer er størst i starten av et prosjekt, men
-helt frem til ferdigstillelse vil det i mange tilfeller
-kunne være muligheter til å gjøre forbedringer.
-Arbeid med kostnadskontroll og økt nytte gjennom hele prosessen kan derfor gi store gevinster.
-Kunnskapen om driverne bak økte kostnader i
-investeringsprosjekter og utfordringer med å
-hente ut så mye nytte som mulig fra offentlige prosjekter viser at måten investeringer planlegges og
-besluttes på, er viktig for resultatet. Dette gjelder
-på tvers av sektorer og forvaltningsnivåer. Premissene som legges tidlig i planleggingsfasen, innebærer at valgmulighetene er små når et investeringsforslag er ferdig utformet. For å kunne gjøre
-gode politiske valg, må planleggingsprosessen
-være slik at de riktige spørsmålene løftes på riktig
-tidspunkt og med reelle valg. Planer som løftes
-opp til politisk beslutning, skal allerede være vurdert kritisk i virksomhetene og optimert med hensyn til netto nytte. Hvis man tidlig i planleggingen
-gjennomgår de sentrale driverne for kostnad og
-nytte, og for eksempel finner at prosjektet slik det
-står ikke vil være samfunnsøkonomisk lønnsomt,
-gir det verdifull kunnskap som kan brukes for å
-forbedre prosjektet. For noen prosjektideer kan
-det være riktig å unnlate videre planlegging. Da
-vil planleggingsinnsatsen kunne rettes mot prosjekter som har bedre potensial og som det er mer
-realistisk å gjennomføre. For andre ideer kan det
-riktige være å forsøke å forbedre tiltaket slik at
-
-2020–2021
-
-kostnadene står i forhold til nytten, eller man kan
-søke andre måter å løse det identifiserte samfunnsproblemet på.
-Et eksempel er behovet for lokaler i staten.
-Departementene har ansvar for å utrede lokalbehov til virksomheter i egen sektor og vil normalt
-gi Statsbygg i oppdrag å prosjektere bygg i sivil
-sektor. Hovedregelen er at staten skal løse lokalbehovet ved å leie lokaler og kun bygge nytt dersom behovet ikke kan løses på annet vis. For å få
-en mer samlet oversikt og prioritering av byggeprosjekter i statlig sivil sektor, skal departementene ta et større ansvar for å styre sine porteføljer
-av eide og leide lokaler. Det innebærer å ha oversikt over bygge- og leieprosjekter under planlegging, kommende behov og ledige lokaler. Regjeringen har også innført en ordning for byggeprosjekter der prosjektutløsende behov skal vurderes
-av departementet med sektoransvar for bygget og
-Statsbygg, for å bidra til at behovet løses mest
-mulig kostnadseffektivt. Målet er at disse tiltakene skal gi en bedre prioritering og økt samfunnsøkonomisk lønnsomhet i prosjektene.
-Kostnadseffektivitet skal vektlegges i alle
-faser av arbeidet med et investeringsprosjekt, fra
-tidlig idefase til detaljprosjektering. Det handler
-om å finne den minst kostbare løsningen på samfunnsproblemet som er identifisert. Dette skal
-komme tydelig frem i alle overordnede strategier,
-planer og dokumenter som stadfester nasjonale
-forventninger til investeringsprosjekter. Planlegging for lønnsomhet må forankres i hele organisasjonen. Den enkelte virksomhet må vurdere hvordan den kan få dette til. Selv om kravet om kostnadseffektivitet følger av økonomiregelverket og
-gjelder for all offentlig forvaltning, krever det
-aktive tiltak for å realisere dette.
-I tillegg til kostnadseffektivitet er det viktig å
-optimalisere nytten i alle faser av investeringsprosjektene og å fjerne hindringer for optimalisering
-av nytten. Å låse seg til en bestemt løsning for tidlig i planleggingen, kan være et slikt hinder. Boks
-12.6 gir tre eksempler på prosjekter der tydelige
-krav om forbedring har gitt vesentlige kostnadsreduksjoner, og mer målrettede tiltak med høyere
-samfunnsnytte. Boks 12.7 presenterer metoden
-«design-to-cost», som anvendes i noen prosjekter
-som et virkemiddel for å skape gode insentiver til
-å jobbe systematisk med å optimalisere et prosjekt
-både i planleggings- og gjennomføringsfasen.
-Boks 12.8 redegjør for grep som er gjort for å forbedre planleggingen av samferdselsprosjekter.
-For å styre prosjekter som er i utvikling, er det
-nødvendig med systemer for å følge opp om de
-går i en positiv retning etter hvert som prosjektet
-
-[Side 303]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-301
-
-Boks 12.6 Eksempler på forbedring av prosjekter gjennom planlegging
-laboratorietjenestene. Dette resulterte i mer
-Arkivverket hadde nådd en kapasitetsgrense for
-fleksible løsninger som økte den potensielle
-lagring av historiske papirarkiv både fra staten
-samfunnsmessige nytten av laboratoriene
-og sykehusene. I utgangspunktet utredet man et
-vesentlig, samtidig som kostnadene ble noe
-nytt bygg på Tynset. Investeringskostnaden ble
-redusert. Kvalitetssikrer konkluderte med at
-anslått til 840 mill. kroner, og det ble anbefalt å
-det nye konseptet traff næringens behov bedre,
-kartlegge mulige innsparinger før man tok
-ville gi et høyere aktivitetsnivå ved senteret og
-beslutning i saken. Etter videre utredning kom
-utnytte senterets muligheter bedre. Samlet sett
-man frem til at det var vanskelig å bygge vesentanså kvalitetssikrer at aktørene hadde kommet
-lig billigere magasinbygg på Tynset, blant annet
-frem til et samfunnsøkonomisk lønnsomt konsom følge av grunnforholdene. Dette førte til at
-sept. Forprosjektet for senteret startet i januar
-det ble utviklet et alternativ der det arbeidsinten2020 og forventes å være ferdig våren 2021.
-sive digitaliseringsarbeidet ble lagt til Tynset,
-Nye Agder fengsel er landets største fengsel,
-mens arkivlageret kunne realiseres som et tilmed totalt 300 nye plasser, fordelt med 100 plaslegg til et eksisterende prosjekt for nytt sikringsser i Mandal og 200 plasser i Froland. Fengselet
-magasin for Nasjonalbiblioteket i Rana. Samlet
-åpnet sommeren 2020. Utbygging av kapasitet i
-kostnadsramme for den nye løsningen endte på
-kriminalomsorgen gjøres gjennom gjenbruk av
-om lag 460 mill. kroner. Dette er vesentlig lavere
-ensartede løsninger. Kriminalomsorgen og
-enn kostnaden man først ble forespeilet for å
-Statsbygg utviklet i 2015 en modell for fengselsløse samfunnets behov på feltet.
-bygg, kalt «Modell 2015». Denne modellen ligEt annet eksempel er utbygging av NTNU
-ger til grunn for utbyggingen i Agder. Standardiog SINTEFs forskningsanlegg for havnærinseringen av fengselsbygg har bidratt til mer tidsgene, Ocean Space Laboratories i Trondheim. I
-og kostnadseffektive planleggings- og byggepro2017 ble det gjennom statens kvalitetssikringssesser og mer kostnadseffektiv drift. Fastsatt
-ordning identifisert flere sentrale utfordringer
-kostnadsramme for byggeprosjektet Agder
-med de utbyggingsalternativene som lå på borfengsel var i overkant av 2 mrd. kroner. Prosjekdet. Ingen av alternativene ble anslått å være
-tet ble sluttført innenfor opprinnelig fastsatt tidssamfunnsøkonomisk lønnsomme. Nærings- og
-ramme og er blitt vesentlig billigere enn vedtatt
-fiskeridepartementet ga på dette grunnlaget
-kostnadsramme. Statsbygg peker på gunstige
-NTNU og SINTEF i oppdrag å levere et forbemarkedsforhold og bruk av standardisering av
-dret alternativ som kartla muligheter for redufengselsbygg blant viktige årsaker til dette.
-serte arealer og økte markedsmuligheter for
-
-og rammebetingelsene endrer seg. OECD har
-derfor anbefalt Norge å oppdatere samfunnsøkonomiske analyser av store investeringer før man
-skal fatte en endelig investeringsbeslutning.10
-Analysene vil dermed også fange opp endringer
-som har skjedd gjennom planleggingsfasen. Dette
-er nå innført som en del av kravene til oppfølging
-av store prosjekter i staten. Det er nå krav om å
-utarbeide et styringsmål for kostnader tidlig i
-utredningen, og at det deretter skal føres
-endringslogg for å ha bedre kontroll med større
-endringer underveis i planleggingen. I tråd med
-10
-
-OECD (2018). OECD Economic Surveys: Norway 2018.
-Paris: OECD Publishing.
-
-OECDs anbefaling skal alle prosjekter presentere
-et oppdatert anslag for samfunnsøkonomisk lønnsomhet før endelig investeringsbeslutning som vil
-gi informasjon om endringene gjennom planleggingen har forbedret prosjektet. For bygg i statlig
-sivil sektor er det innført et eget beslutningspunkt
-for oppstart av forprosjekt med krav om kostnadsstyrt prosjektutvikling, endringslogg og behandling i regjeringen ved større endringer. Formålet
-med disse kravene til prosess er å sikre god kontroll med prosjektutviklingen og unngå at prosjektene øker unødig i omfang. Ved å synliggjøre hvordan endringer i prosjektet påvirker kostnadsestimatet og anslått nytte, er målet å få mer igjen for
-pengene som investeres.
-
-[Side 304]
-
-302
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 12.7 Design to cost
-nok til at man hadde sikkerhet for at grunnleg«Design to cost» er en prosjektstrategi der det
-gende funksjoner og lovpålagte krav kunne reapå et tidlig tidspunkt i planleggingen fastsettes
-liseres, men stram nok til at det måtte gjøres
-en bindende ramme som prosjektet skal gjenreelle prioriteringer og til at det ga insentiver til
-nomføres innenfor. Målet er å oppnå høyest
-å finne nye og bedre måter å løse behovene på.
-mulig nytte innenfor den fastsatte rammen. For
-Prosjektet fikk i oppdrag å levere et forprosjekt
-vellykkede «design-to-cost»-prosjekter vil det
-til KS2 som med stor nok sikkerhet kunne gjenvære nødvendig å på forhånd definere hvilke
-nomføres innenfor fastsatt kostnadsramme.
-deler av prosjektet som det er viktigst å gjenDette innebar å definere et grunnprosjekt som
-nomføre. Samtidig må det planlegges for hvorvar forventet å koste en del mindre enn den fastdan prosjektet kan skaleres opp eller ned som
-satte kostnadsrammen, og med forslag til
-følge av kostnadsutviklingen. Dette gir sterke
-ekstraelementer som kunne inkluderes dersom
-insentiver til å utvikle løsninger på en mest
-gjennomføringen viste at det økonomisk lot seg
-mulig effektiv måte. Det er viktig å utrede progjøre. I forprosjektfasen ble det jobbet tett
-sjektet godt nok før bindende ramme fastsettes,
-sammen med brukerne for å identifisere de
-for å kunne fastsette den økonomiske rammen
-funksjonene som var viktigst for beredskapen
-på et nivå som gjør det mulig å løse de identifi(herunder responstid og responskvalitet) og
-serte samfunnsproblemene på en god måte. Tilhvilke områder som kunne prioriteres ned. Optinærmingen med «design to cost» har blant
-malisering av arealbruk var sentralt. I tillegg ble
-annet blitt testet ut i forprosjektfasen til politiets
-det vektlagt å holde driftskostnadene nede. I
-beredskapssenter, i IKT-moderniseringen i NAV
-både forprosjektfasen og relativt langt ut i gjenog ved strekningsvis utbedring i Statens vegnomføringsfasen har man styrt kostnadene etter
-vesen. Disse eksemplene presenteres nedenfor.
-en prioritert liste over funksjoner som kan legVed å bruke erfaringer fra gjennomførte proges til eller trekkes fra avhengig av kostnadsutsjekter kan «design to cost» videreutvikles som
-viklingen. Prosjektet ligger an til å levere innenmetodikk for å optimalisere nytte innenfor en
-for den bindende kostnadsrammen, samtidig
-gitt ramme.
-som det har klart å prioritere viktige behov for
-Utprøving av en «design to cost»-tilnærming,
-brukerne. Beredsskapssenteret ble åpnet i
-kombinert med sterk eierstyring fra Justis- og
-november 2020 og innebærer et stort løft for
-beredskapsdepartementet og en egen prosjektden nasjonale beredskapen ved at de nasjonale
-organisasjon, gjorde at staten for politiets beredberedskapsressursene nå er samlet på ett sted
-skapssenter greide å oppnå 15 pst. reduksjon i
-med gode fasiliteter for øving og samordning.
-kostnadsestimatet fra KS1 til KS2, uten at det
-har gått ut over kvalitet. Det tydelige mandatet
-1
-Metier OEC (2018) Forprosjekt Politiets nasjonale bered«mest mulig politiberedskap innenfor tildelt
-skapssenter. Overbygningsdokument. Statens prosjektramme», blir pekt på som en viktig suksessfakmodell, rapport nummer D048d. og Whist, E og Hjelmbrekke, H. (2018). Følgeforskning. Forprosjekt Politiets
-tor.1 Det ble satt en kostnadsramme med
-nasjonale beredskapssenter. Arbeidsrapport, Conceptutgangspunkt i forventet kostnad i KS1-rapporprogrammet, NTNU.
-ten fra 2015. Det var viktig at rammen var stor
-
-[Side 305]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-303
-
-Boks 12.7 forts.
-IKT-moderniseringen av NAV er delt opp i tre
-sekvensielle prosjekter med en samlet kostnadsramme på om lag 3,9 mrd. kroner. Prosjekt 1
-startet opp i 2012 og møtte betydelige utfordringer, og ble derfor planlagt på nytt i 2013 med
-redusert omfang. Prosjekt 2 startet opp høsten
-2016 og ble avsluttet våren 2019. Det leverte
-blant annet en teknisk plattform for ny vedtaksløsning for korttidsytelser og tok denne i bruk
-for foreldrepenger og engangsstønad. Prosjekt 2
-leverte løsningene til en lavere kostnad enn det
-som ble bevilget. Prosjekt 3 startet opp i 2019 og
-skal følge «design to cost»-prinsippet innenfor
-den gjenstående rammen for de tre prosjektene.
-Nedjusteringen av bevilgningen til Prosjekt 2
-medførte derfor en tilsvarende oppjustering av
-bevilgningen til Prosjekt 3. Prosjekt 3 utvikles
-etter smidige prinsipper og skal som hovedinnretning videreutvikle IT-løsninger på ny arkitektur for å modernisere sykepengeområdet. For å
-sikre god prosjektstyring har NAV definert
-hvilke funksjonaliteter som må på plass for å realisere de planlagte gevinstene. Det er også utarbeidet prioriterte lister med muligheter for utvidelser (opsjoner) og reduksjoner (kutt) i funksjonalitet. Dette forarbeidet er sentralt i styrin-
-
-gen av prosjektet i tråd med «design to cost»prinsippet. Behandling av omfangsendringer
-innenfor opsjons- og kuttlistene evalueres i
-NAVs direktørmøte, mens eventuelle endringer
-utover disse listene tas opp med Arbeids- og
-sosialdepartementet. Mindre interne endringer
-uten betydning for prosjektets mål og gevinster,
-håndteres fortløpende uten behov for ytterligere
-klarering. De prioriterte listene gir sterke insentiver for god kostnadsstyring og effektive løsninger. Det er viktig at både opsjonene og kuttene
-må kunne innarbeides fortløpende og ikke
-avhenge av tidkrevende forberedelser, samtidig
-som det ikke kan være kritisk for prosjektets
-resultat om de gjennomføres eller ikke. Slik det
-ser ut nå ligger det godt til rette for at NAV skal
-kunne legge til, fremfor å kutte, funksjonalitet.
-Statens vegvesen gjennomfører enkelte av
-sine utbedringsstrekninger etter et «design-tocost»-prinsipp. Et eksempel er utbedringen av
-E16 i Valdres, der man med mål om bedre trafikksikkerhet og framkommelighet bygger mest
-mulig vei for 500 mill. kr. Med Nasjonal transportplan 2022–2033 legges det opp til å bruke
-«design to cost»-prinsippet for flere og lengre
-strekninger.
-
-[Side 306]
-
-304
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-Boks 12.8 Bedre planlegging av transportprosjekter
-Etableringen av Nye Veier AS er et eksempel
-Regjeringen planlegger den neste nasjonale
-på nye måter å organisere statens oppgaver. Nye
-transportplanen for perioden 2022–2033 på en
-Veiers overordnede mål er å oppnå høyest mulig
-annen måte enn tidligere. Blant annet har Samsamfunnsøkonomisk lønnsomhet i selskapets
-ferdselsdepartementet bedt de statlige transveiprosjekter. Det skal legge til rette for styring
-portvirksomhetene om å vurdere all resav veiinvesteringer på et mer overordnet nivå
-sursbruk for å redusere kostnader og øke nytte
-gjennom mål og økonomiske rammer, og unngå
-av ressursbruken i sektoren.1 Virksomhetene
-detaljstyring. Selskapet har som oppgave å gjenhar i dette arbeidet gjennomført optimalisenomføre planlegging, utbygging, drift og vedliringsprosesser for alle prosjekter som kan være
-kehold av de riksveistrekninger som omfattes av
-aktuelle å prioritere i Nasjonal transportplan.
-selskapets portefølje. Organiseringen er rettet
-Som følge av optimaliseringsarbeidet anslår Stainn mot å oppnå porteføljestyring basert på samtens vegvesen kostnadsreduksjoner på 45–50
-funnsøkonomisk lønnsomhet, gode insentiver til
-mrd. kroner for den porteføljen de foreslår for
-kostnadseffektivitet og en organisasjonskultur
-Nasjonal transportplan 2022–2033. Samferdselsbasert på konkurranse om å få til gode løsnindepartementet har også bedt virksomhetene
-ger. Raskere utbygging, lavere kostnader, økt
-foreslå opplegg for dynamisk arbeid med pronytte og sikker utbygging er viktige langsiktige
-sjektoptimalisering og stresstesting for ulik tekindikatorer på om selskapet lykkes med sitt oppnologisk utvikling. Samtidig innføres et opplegg
-drag. Det foreligger per i dag ikke noen evaluefor porteføljestyring av investeringer ved gjenring av Nye Veiers resultater eller metode, men
-nomføring av Nasjonal transportplan. Dette legdet er indikasjoner på at styringen og rammebeger til rette for at prioriteringer i alle faser frem
-tingelsene for virksomheten gir insentiver for
-til byggestart tar utgangspunkt i faktiske utforlave kostnader og høy samfunnsmessig nytte.
-dringer for de reisende og næringslivet, og gir
-Selskapets beregninger ved utgangen av 2019
-konkurranse mellom tiltak om å utvikle de beste
-indikerer at den samfunnsøkonomiske lønnsomløsningene som gir mer for pengene. Med porteheten for porteføljen kan økes med 57 mrd. kroføljestyring er prosjektenes fremdrift og rekkener sammenlignet med opprinelig anslag ved tilfølge ikke gitt i NTP, og virksomhetene kan priodeling av porteføljen. Dette fordeler seg på 28
-ritere et prosjekt opp eller ned hvis det, ut fra et
-mrd. kroner i kostnadsreduksjoner og 29 mrd.
-sett av kjente og faste kriterier, får endret rangekroner i økt nytte for trafikantene. Kostnadsbering.
-sparelsen er på om lag 17 pst. fra porteføljen selTeknologiske fremskritt innenfor IKT og
-skapet overtok. Etableringen av Nye Veier er
-transport peker i retning av behov for fleksibilibare ett element i samferdselsreformene som er
-tet i prosjektplanleggingen. Ekspertutvalget for
-gjennomført de siste årene for å få mer ut av resteknologi og fremtidens transportinfrastruktur
-sursene, og som omtales i kapittel 8. Tydeligere
-anbefaler blant annet at når det vedtas konkrete
-ansvarsplassering og bedre insentiver i sektoren
-løsninger, bør det, innenfor rammene av samhar vært en viktig rettesnor.
-funnsøkonomisk lønnsomhet og risikovurdering, åpnes for å tilpasse utbyggingen til mulige
-1
-NTP 2022–2033 Oppdrag 1 (brev fra Samferdselsdeparfremtidige transportløsninger og fleksibel bruk.
-tementet til transportvirksomhetene 11. januar 2019).
-Hvis man tidlig låser seg til ett virkemiddel og
-Brevet er tilgjengelig på ntp.dep.no
-ikke tar hensyn til strukturelle endringer, øker
-risikoen for feilinvesteringer. Dette er nærmere
-omtalt i boks 12.1 Raske endringer i samferdselssektoren.
+## Strategier for en innovativ og effektiv offentlig sektor
+
+### Insentiver til innovasjon og effektiv ressursbruk i offentlig sektor
+
+Offentlige virksomheter opplever ikke konkurranse i markedet og det samme presset for innovasjon og effektivitet som private virksomheter. Det er derfor svært viktig at offentlige virksomheter også gis insentiver til innovasjon og effektiv ressursbruk. Blant annet ved å utnytte nye teknologiske muligheter og innovative løsninger kan forvaltningen oppnå flere av de samme produktivitets- og effektivitetsgevinstene som privat sektor.
+
+Avbyråkratiserings- og effektiviseringsreformen (ABE)
+
+Regjeringen bygger sin politikk på en effektiv bruk av fellesskapets ressurser. Det bør stilles klare krav om å utnytte ny teknologi og organisere arbeidet så godt som mulig, slik at vi får mest mulig igjen for skattepengene. Regjeringen innførte fra budsjettåret 2015 avbyråkratiserings- og effektiviseringsreformen (ABE-reformen) som en fast del av budsjettarbeidet. Reformen gir insentiver til mer effektiv statlig drift, og bidrar til større grad av politisk prioritering av statens utgifter.
+
+Ordningen likner eksisterende prosesser i Danmark, Finland og Sverige og bygger på anbefalinger fra OECD. Den tar sikte på at gevinster av normale produktivitetsforbedringer kommer hele det statlige fellesskapet til gode, og ikke bare forblir i de enkelte virksomhetene.
+
+Konkret innebærer reformen at bevilgningene til driftsutgifter for samtlige statlige virksomheter isolert sett reduseres med 0,5 pst. hvert år, før eventuelle midler til nye ordninger og tiltak legges til. I praksis har likevel virksomhetene i staten en nominell vekst på driftspostene som følge av at det legges inn kompensasjon for forventet pris- og lønnsvekst, som er høyere enn ABE-innsparingen. Uttrekket tilsvarer anslått gjennomsnittlig produktivitetsvekst i offentlig sektor. Midlene som frigjøres, brukes til å styrke budsjettene på politisk prioriterte områder. Selv om produktivitetsfratrekket utgjør en svært begrenset del av budsjettet til den enkelte virksomteten, er omfordelingen av budsjettmidler samlet sett beregnet til vel 1,8 mrd. kroner i 2020. Etter hvert som det budsjettmessige handlingsrommet blir trangere, vil det i større grad bli nødvendig å omfordele midler i statlige virksomheter for å få rom for nye utgifter og tiltak. Reformen legger til rette for at dette skjer på en planmessig og forutsigbar måte.
+
+Regjeringen forutsetter at alle statlige virksomheter gjennomfører tiltak for å bli mer effektive. Reformen gir et desentralisert ansvar til alle statlige virksomhetsledere til å gjennomføre systematisk effektiviseringsarbeid i et flerårig perspektiv. Reformen omfatter også sektorer som er politisk prioritert. Det er ikke mindre viktig å ha effektiv ressursbruk i prioriterte sektorer. Reformen gir virksomhetene et klart insentiv til å gå gjennom egne oppgaver og prosesser, på jakt etter oppgaver som kan utføres enklere eller som virksomheten kan slutte å utføre. Stor grad av statlig detaljstyring kan gjøre det krevende å realisere effektiviseringsgevinster, og bør derfor unngås der det er mulig. Ledere i offentlige virksomheter skal ha frihet og insentiver til å avvikle oppgaver og arbeidsformer som ikke lenger er hensiktsmessige.
+
+For å oppnå reelle produktivitetsforbedringer må tiltakene være en del av en planlagt langsiktig prosess. Reformen inngår derfor som en fast del av budsjettarbeidet. Noen virkemidler har vist seg særlig viktige i arbeidet med å effektivisere driften av statlige virksomheter:
+
+- Forenkling og forbedring av arbeidsprosesser, for eksempel gjennom standardisering og utvikling av felles retningslinjer for saksbehandling, forenkling av regelverk, og reduserte krav til rapportering.
+
+- Digitalisering og automatisering, blant annet automatisering av saksbehandling, innføring av selvbetjeningsløsninger og integrasjon av systemer både internt og på tvers av virksomheter.
+
+- Omorganisering og samordning av administrative funksjoner. Under organiseringstiltak inngår blant annet sammenslåinger, flytting av oppgaver mellom virksomheter og reduksjon i antall underliggende virksomheter. Blant tiltak som innebærer samordning av administrative funksjoner, kan eksempelvis opprettelse av felles senter for administrative tjenester som anskaffelser, IKT og arkiv trekkes frem.
+
+- Bruk av fellesstatlige tjenestetilbud, som DFØ for lønn og regnskap og Statens innkjøpssenter. Samtlige departementer og fire av fem virksomheter benytter DFØs tjenester.
+
+- Bruk av private leverandører og innkjøpssamarbeid kan bidra til effektivisering, både gjennom å konkurranseutsette tjenester og gjennom sammenslåing av anskaffelsesfunksjoner på tvers av virksomheter og sektorer.
+
+Regjeringen har utviklet flere verktøy som kan bidra til at virksomhetene lettere kan gjennomføre effektiviseringstiltak:
+
+- Gjennom *medfinansieringsordningen,* som ble opprettet i 2016, kan digitaliseringsprosjekter i staten få inntil 50 pst. støtte, avgrenset til 15 mill. kroner. Prosjektene må være samfunnsøkonomisk lønnsomme og levere forpliktende gevinstrealiseringsplaner.
+
+- Digitaliseringsrådet hjelper virksomhetsledere i å lykkes med digitaliseringsprosjekter. Dette er et rådgivningstilbud til alle statlige virksomhetsledere.
+
+- Finansdepartementet har utviklet en veileder til støtte for design og gjennomføring av digitaliseringsprosjekter innenfor statens prosjektmodell.
+
+- Digitaliseringsprosjekter over 300 mill. kroner skal kvalitetssikres og følge statens prosjektmodell for store investeringer.
+
+- Områdegjennomganger er et verktøy for å forbedre ressursbruken over statsbudsjettet og skape økt handlingsrom.
+
+- Nøytral merverdiavgift for statlig sektor ble innført i 2015 og for helseforetakene i 2017. Betalt merverdiavgift blir utgiftsført på et sentralt budsjettkapittel og dekkes ikke over virksomhetenes driftsbudsjett. Etter innføringen vil virksomhetene vurdere det nøytralt om en ny oppgave skal løses ved egenregi eller kjøp i markedet. Ordningen er ikke en del av mva-systemet.
+
+Finansdepartementet og Kommunal- og moderniseringsdepartementet legger i tillegg til rette for benchmarking, beslutningsstøtte og informasjonsdeling som grunnlag for effektivisering i staten. Det er blant annet avklart et standard opplegg for måling av antall ansatte, avtalte årsverk og utførte årsverk i statlige virksomheter og publisering av slike data på «statsregnskapet.no» for å legge til rette for slike analyser.
+
+\[Boks slutt\]
+
+Som Produktivitetskommisjonen pekte på i NOU 2015: 1 *Produktivitet grunnlag for vekst og velferd – Produktivitetskommisjonens første rapport*, er det viktig at offentlig forvaltning utnytter handlingsrommet for omprioriteringer innenfor eget ansvarsområde. Det innebærer også å avvikle oppgaver og enheter som er lite effektive til fordel for tiltak som gir større nytte for innbyggerne. Avbyråkratiserings- og effektiviseringsreformen (ABE-reformen) gir en forutsigbar forventning til statlige ledere om å arbeide langsiktig for effektiv ressursbruk, se boks 10.4. ABE-reformen gir også et langsiktig insentiv for innovasjon i statlig sektor som likner det private virksomheter opplever gjennom konkurranse i markedet, og sørger samtidig for at gevinster av produktivitetsvekst i staten fordeles gjennom de politiske prioriteringsprosessene. For at dette skal lykkes, må statlige virksomheter gis stor fleksibilitet til å tilpasse organisasjonen og utnytte effektiviseringsmulighetene.
+
+Ledere og ansatte i offentlig forvaltning kan påvirke produktivitetsvekst og effektiviseringsmuligheter. Det omfatter å ta strategiske og operative beslutninger, motivere medarbeidere og legge til rette for gode prosesser og riktig disponering av ressurser. Ledere må skape kultur for endring og evne å prioritere mellom oppgaver, herunder nedprioritere noen oppgaver når nye kommer til. Dette forutsetter frihet til å omdisponere ressurser og priortiere mellom oppgaver for å nå virksomhetens mål.
+
+Produktivitetskommisjonen skriver at de største begrensningene av virksomhetenes handlefrihet synes å gjelde bruk av arbeidskraft og lokalisering av aktiviteter. Med behov for store omstillinger i offentlig sektor blir det viktig at arbeidsgiver gis mulighet til å ta ut effektiviseringsgevinster, også gjennom nedbemanning og eventuelt sammenslåing av kontorsteder der det vurderes som hensiktsmessig.
+
+Nedenfor gis det en nærmere redegjørelse for regjeringens strategi for en effektiv og innovativ offentlig sektor, herunder ansvarsplassering på riktig forvaltningsnivå, organisering som er tilpasset ny teknologi og endrede arbeidsformer, samordning og brukerorientering, styring og ledelse for innovasjon og gevinstrealisering.
+
+### Ansvarsplassering på riktig forvaltningsnivå
+
+Riktig ansvarsplassering er et sentralt mål for styring av offentlig forvaltning. Offentlige ressurser utnyttes mest effektivt når forvaltningsnivået som er ansvarlig for å løse en oppgave, selv kan vurdere hvordan oppgaven best bør løses for å imøtekomme brukernes behov. Det følger også av kommuneloven § 2-2 andre ledd at offentlige oppgaver fortrinnsvis bør legges til det forvaltningsnivået som er nærmest innbyggerne. *Det finansielle ansvarsprinsippet* innebærer at forvaltningsnivået eller enheten som har beslutningsmyndighet på et gitt område, også skal bære kostnadene ved beslutningene som tas. Det legger til rette for gode avveiinger av nytte og kostnad ved beslutningene, samtidig som det bidrar til å plassere beslutningen i en helhet. Finansieringsordninger bør legge opp til helhetlige avveininger av hvordan knappe ressurser skal fordeles.
+
+Kommunene og fylkeskommunene har ansvar for et bredt sett av offentlige tjenester. Mesteparten av velferdstjenestene ligger på dette forvaltningsnivået. Rammestyring er hovedprinsippet for finansiering av kommuneforvaltningen. Det gir effektiv ressursbruk fordi kommunene får mulighet til selv å vurdere hvilke behov innbyggerne har, prioritere mellom ulike oppgaver og bestemme hvordan kommunens oppgaver skal løses innenfor rammene av lover og annet regelverk. Frihet til å utføre oppgavene i samsvar med lokale forhold og vilkår gir gode forutsetninger for innovasjon og effektiv drift. Bemanningskrav og andre krav og føringer for hvordan kommunene skal løse gitte oppgaver, virker i motsatt retning.
+
+Arbeidet med en fremtidsrettet og helhetlig kommunestruktur er viktig for å sikre en fortsatt desentralisert oppgaveløsning og sterkt lokalt selvstyre i Norge. Arbeidet med kommunesammenslåinger må derfor fortsette gjennom positive insentiver og verktøy for gode lokale prosesser. Bedre kommunestruktur i byområder kan gi betydelige gevinster. Kommunegrenser som avviker sterkt fra naturlige bo- og arbeidsområder, gir betydelig administrativt merarbeid knyttet til blant annet samarbeid mellom kommunene ved kjøp av tjenester.
+
+Et utvalg som har utredet konsekvensene av demografiutredninger i distriktene, peker på at staten bør føre en politikk som støtter opp om gode tjenester og et verdiskapende næringsliv, men at enkeltkommuner må ta ansvar for sin egen utvikling. Utvalget peker videre på at kommunene bør finne løsninger sammen med næringsliv, frivillige organisasjoner, bygdelag, enkeltpersoner og andre som blir berørt for å finne løsninger som passer den enkelte kommune.
+
+Prinsippene om juridisk og økonomisk rammestyring ble også nylig lovfestet i ny kommunelov. Her slås det fast at det kommunale og fylkeskommunale selvstyret ikke bør begrenses mer enn det som er nødvendig for å ivareta nasjonale mål.
+
+Størrelsen på kommunene har betydning for hvilke oppgaver som kan legges til det kommunale nivået. Oppgave- og ansvarsfordelingen mellom stat og kommune bygger på generalistkommuneprinsippet, som legger til grunn at alle kommuner skal kunne løse samtlige oppgaver som er lagt til deres forvaltningsnivå. Det betyr at de minste kommunene i praksis setter en øvre grense for hvilke oppgaver som kan legges til kommunene. Et sterkt lokalt selvstyre fordrer kommuner med kompetanse og kapasitet til å ivareta et bredt spekter av oppgaver. Regjeringen har satt ned et offentlig utvalg som skal vurdere generalistkommunesystemet og eventuelle alternativer til dette.
+
+Regjeringen har på flere områder arbeidet for en mer hensiktsmessig ansvarsplassering, med sikte på bedre rammebetingelser for prioriteringer og effektiv ressursutnyttelse. Å kunne se en tjeneste eller ytelse i sammenheng med alternative tjenester bidrar til gode prioriteringer. Et eksempel på dette er ansvar for legemidler. Siden 2006 har finansieringsansvaret for flere legemidler blitt overført fra folketrygden til de regionale helseforetakene, for å plassere finansierings- og prioriteringsansvaret hos de som har forskrivings- og behandlingsansvaret. Dette er nærmere beskrevet i boks 10.5.
+
+Finansieringsansvar for legemidler – et eksempel på forbedringer av ansvarsforhold
+
+Siden 2006 har finansieringsansvaret for en rekke legemidler blitt overført fra folketrygden til de regionale helseforetakene, slik det blant annet er omtalt i Legemiddelmeldingen, Meld. St. 28 (2014–2015), og Prioriteringsmeldingen, Meld. St. 34 (2015–2016). Også i statsbudsjettet for 2020 er finansieringsansvaret for flere legemidler overført fra folketrygden til de regionale helseforetakene. Hensikten har vært å plassere finansieringsansvaret for legemidler hos den aktøren som har forskrivings- og behandlingsansvaret. Blant annet har finansieringsansvaret for legemidler til behandling av kreft, hepatitt C, HIV og alvorlig astma blitt overført til helseforetakene de siste årene. At den som har behandlingsansvaret også har finansieringsansvar, legger til rette for gode prioriteringer.
+
+Sykehusinnkjøp HF gjennomfører anskaffelser på vegne av de regionale helseforetakene og innhenter tilbud på legemidler som brukes i helseforetakene. Gjennom anbudsprosesser oppnår man priskonkurranse på legemidler som kan gi lavere priser på konkurrerende legemidler og mer effektiv utnyttelse av ressursene. De regionale helseforetakene har oppnådd til dels store rabatter på legemidler som de har finansieringsansvar for. Beregninger gjort av Sykehuskjøp viser at samlede rabatter anslagsvis har vært på 2–6 mrd. kroner årlig i perioden 2016–2019.<sup>1</sup> Besparelsen det enkelte år vil blant annet være avhengig av hvilke anbud som gjennomføres og om patentperioden på legemidler utløper. Legemiddelkostnadene i spesialisthelsetjenesten samlet sett har økt betydelig det siste tiåret.
+
+<sup>1</sup> Besparelsen er differansen mellom kostnader i apotekets maksimale utsalgspris (AUP) og avtalepris (rabattert AUP) inkludert mva.
+
+\[Boks slutt\]
+
+### Hensiktsmessig organisering av statlig virksomhet
+
+Hensiktsmessig organisering er nødvendig for å få til en effektiv og god offentlig forvaltning. Dette gjelder organiseringen både internt i den enkelte virksomhet, mellom virksomheter, mellom ulike forvaltningsnivåer og geografisk organisering. Gjennom organiseringen etableres ansvarsforhold og arbeidsdeling, og oppgaver knyttes sammen eller løses opp. Ved hjelp av nye organiseringsformer og teknologi vil regjeringen legge til rette for at offentlige kompetansearbeidsplasser fortsatt kan lokaliseres utover i landet. Samarbeid om nye løsninger, også med frivillig og privat sektor, vil bli stadig viktigere. Måten oppgavene løses på, må gjenspeile samfunnsutviklingen og innbyggernes og næringslivets forventninger om en fremtidsrettet og brukerorientert forvaltning. Samtidig er det forventninger om statlig tilstedeværelse i hele landet. Ulike forventninger og krav må avveies mot hverandre slik at befolkningens behov ivaretas på en effektiv måte innenfor rammene av det som er økonomisk bærekraftig og forsvarlig.
+
+Digitale løsninger kan gi et redusert behov for ansatte i deler av offentlig forvaltning fremover, særlig innen administrasjon og saksbehandling. Samtidig vil det etter alt å dømme bli økende etterspørsel etter arbeidskraft innenfor helse- og omsorgssektoren. Digitalisering og mer effektiv ressursbruk bør ikke bare lede til bedret kvalitet på tjenestene, men også til at arbeidskraft og budsjettmidler frigjøres slik at det blir tilgjengelige ressurser å sette inn der behovene øker.
+
+En slik utvikling gjør det ofte mer rasjonelt å samle administrative og faglige arbeidsoppgaver og arbeidsplasser på færre steder. Det legger til rette for større fagmiljøer, bedre kvalitet og lavere kostnader. Difi har vist til at det har pågått en regional sentralisering av statlig forvaltning over tid.[^250] Teknologi og digitalisering trekkes frem som en sentral drivkraft. Behovet for stedlig tilstedeværelse blir mindre, samtidig som kompetansekravet til arbeidstakerne blir høyere. Det forsterker behovet for større fagmiljøer som kan ha lettere for å rekruttere og beholde spisskompetanse.
+
+I Norge er det et tverrpolitisk mål å opprettholde statlige kompetansearbeidsplasser over hele landet, og lokalisering av statlige arbeidsplasser blir ofte et politisk spørsmål. Forvaltningen skal levere effektivt med høy faglig standard og kvalitet, og brukere skal likebehandles over hele landet. Lokalisering styres derfor både ut fra hensynet til kostnader og ut fra muligheten for å rekruttere stabil og kompetent arbeidskraft. Nødvendig kompetanse er viktig både for å opprettholde tillit til de offentlige tjenestene og for å holde god kvalitet. Regjeringen har utviklet en plan for lokalisering av statlige arbeidsplasser som skal sikre god kvalitet i de statlige tjenestene, effektiv bruk av fellesskapets ressurser og en forsvarlig omstilling for de som berøres av det. Mange av tiltakene i planen er gjennomført, og regjeringen vil følge opp planen videre.
+
+Det har over tid pågått en «desentral konsentrasjon» av statlige arbeidsplasser. Det betegner en utvikling mot færre, men større, enheter regionalt. Utviklingen følger både av store samfunnstrender, som spesialisering og urbanisering, og av politiske føringer om blant annet kostnadseffektivitet.[^251]
+
+Statlige arbeidsplasser er kompetansearbeidsplasser som kan bidra til at regionale arbeidsmarkeder har en bred og balansert sammensetning av både kompetanse og jobber. Samtidig vil man i økende grad ha utfordringer med å rekruttere relevant kompetanse mange steder i landet. Et svar på dette er å legge til rette for utvikling av regionale sentre, der fagmiljøene blir store nok til å løse komplekse oppgaver og tiltrekke seg spisskompetanse. Regjeringen vil sette i gang en pilotordning med «Statens hus», der hensikten er å samle små avdelinger av statlige forvaltningsmiljøer i et område på samme sted. Det kan bygge opp under sterke regionale knutepunkt med gode fagmiljøer.
+
+Økt bruk av funksjonell organisering kan også legge til rette for spredning av statlige kompetansearbeidsplasser. Dette er beskrevet i boks 10.6 og 10.7. Tidligere var de fleste regionkontorer av statlige virksomheter organisert som egne enheter, med samtlige fag- og støttefunksjoner på hvert sted. De senere årene har flere store etater gått bort fra en slik duplisering, og over til en struktur basert på funksjon. Regionkontorene har blitt endret til funksjonelle sentre, som har kunnet spesialisere seg og tilby tjenester til hele landet. Denne formen for organisering bidrar til sterkere kompetansemiljøer, økt likebehandling og lavere driftskostnader.
+
+Funksjonell organisering
+
+Flere statlige virksomheter har valgt å legge om til en funksjonsorganisering. Et eksempel på dette er Statens vegvesen. 1. januar 2020 gikk Statens vegvesen fra en regional organisering til en organisering med seks divisjoner og et Vegdirektorat. Statens vegvesen er nå organisert etter funksjoner og oppgaver. Divisjonene er spredt geografisk, med ledelsen plassert i Tromsø, Trondheim, Bergen, Arendal, Drammen og Moss. Divisjonene har ansvar for henholdsvis drift og vedlikehold, transport og samfunn, utbygging, trafikant og kjøretøy, IT og fellesfunksjoner.
+
+Et annet eksempel er Skatteetaten. Etaten hadde frem til 2019 fem regioner, alle med egne avdelinger innen veiledning, fastsetting, kontroll og rettsanvendelse, skattekrim og innkreving. En slik organisering ga delvis overlappende ansvar, fagmiljøer og oppgaveløsing, og dermed risiko for ulik behandling. Mulighetene som ligger i digitalisering, sammen med økt kompleksitet i oppgavene, gir behov for større, mer spesialiserte miljøer. Fra 1. januar 2019 har derfor Skatteetaten blitt omorganisert til seks divisjoner med landsdekkende ansvar for hvert sitt fagområde. Den nye organiseringen endrer ikke hvor i Norge etaten er lokalisert. Omleggingen i etaten flytter på ansvar, men påvirker ikke etatens tilstedeværelse.
+
+Direktoratet for forvaltning og økonomi (DFØ) og Arkivverket er også organisert etter funksjoner, med ulike landsdekkende avdelinger rundt omkring i landet.
+
+\[Boks slutt\]
+
+Effektivisering av trafikant- og kjøretøytjenester i Statens vegvesen
+
+Statens vegvesen har de senere årene jobbet mye med digitalisering og utvikling av selvbetjeningsløsninger. Målet har vært å oppnå enklere og mer tilgjengelige tjenester for brukerne over digitale plattformer og internett. Når flere tjenester blir digitalisert eller tilbys via selvbetjeningsløsninger, reduseres krav til fysisk oppmøte. Som en naturlig følge av dette kan tjenestestrukturen effektiviseres ytterligere ved å redusere antall tjenestesteder. Digitalisering og selvbetjeningsløsninger fjerner imidlertid ikke behov for oppmøte for alle typer tjenester.
+
+Regjeringen har besluttet en reform av trafikant- og kjøretøyområdet med mål om mer effektive og mer tilgjengelige tjenester for innbyggerne. Denne reformen innebærer ny tjenestemodell- og struktur. Reformen ivaretar et godt tjenestetilbud over hele landet for tjenester som fortsatt krever oppmøte på et tjenestested, men det blir noen færre steder hvor det tilbys førerprøve for motorsykkel og for tunge kjøretøy, og noen færre steder som tilbyr skranketjenester og hallkontroll av kjøretøy. Reformen skal være gjennomført innen utgangen av 2024.
+
+\[Boks slutt\]
+
+Funksjons- eller fagorganisering innebærer at det rapporteres etter funksjonelle eller faglige styringslinjer, og ikke etter geografisk struktur. I praksis medfører dette at en del regionale ledelsesfunksjoner opphører. Samtidig gis det plass til mer spesialiserte og robuste fagmiljøer. Det er avgjørende at lokale fagmiljøer ikke blir for små til å kunne ivareta nødvendige krav til kvalitet, likebehandling og håndtering av mer komplekse saker. Det kan for eksempel løses igjennom å plassere fagdivisjoner på steder der det lokale arbeidsmarkedet har andre fagmiljøer, for eksempel knyttet til utdanningsinstitusjoner eller fagdivisjoner fra andre virksomheter. Utvikling i en retning som denne bidrar til at offentlige kompetansearbeidsplasser i større grad kan lokaliseres over hele landet.
+
+### Samordning og brukerorientering
+
+Offentlig sektor skiller seg fra privat sektor fordi offentlige virksomheter i liten grad er i konkurranse med hverandre. Dette gjør det nødvendig med andre mekanismer for å spre gode løsninger, for eksempel mellom kommunale virksomheter som har de samme oppgavene på ulike steder i landet. Spredning, tilpasning og skalering av løsninger med dokumentert effekt er viktige tiltak for å øke innovasjonstakten. Kommuner går i mange tilfeller sammen om å utvikle eller anskaffe nye løsninger. Et eksempel er samarbeid om innovative anskaffelser gjennom Leverandørutviklingsprogrammet. Programmet har tatt initiativ til og koordinert flere nettverk for kommuner for å gjennomføre innovative anskaffelser av blant annet bygg, velferdsteknologi og andre digitale løsninger.
+
+Staten kjøper varer og tjenester for om lag 270 mrd. kroner årlig. I Meld. St. 22 (2018–2019) *Smartere innkjøp* beskrives et stort potensial for å effektivisere offentlige anskaffelser gjennom lavere transaksjonskostnader, bedre priser og bedre behovsdekning. Koordinering av statlige innkjøp kan også bidra til vesentlige besparelser. Kjøp av konsulenttjenester utgjør om lag 16–20 pst. av innkjøp i staten, innenfor et bredt tjenestespekter. For å legge til rette for mer effektiv ressursbruk, vil regjeringen utvikle retningslinjer for kjøp av konsulenttjenester i staten.
+
+Ansvaret for innovasjon og digitalisering følger det grunnleggende prinsippet om at hvert departement har ansvar for sin sektor. Dette *sektoransvarsprinsippet* innebærer en entydig ansvarsplassering hos den enkelte statsråd. Brukerne på sin side ønsker gode offentlige tjenester uavhengig av hvilke myndigheter som har ansvaret. Dersom tjenester er dårlig eller lite koordinert mellom sektorer og forvaltningsnivå, for eksempel i møte med livshendelser som å få barn eller miste og finne jobb, er det uheldig for brukerne og også lite hensiktsmessig fra et samfunnsperspektiv. I mange tilfeller vil et helhetlig tjenestetilbud innebære bruk av ordninger og virkemidler fra ulike sektorer og forvaltningsnivåer samtidig. Da er det nødvendig å samordne og samarbeide. Dette behovet er særlig tydelig på digitaliseringsområdet, der investeringskostnadene ofte er store og potensialet for økt nytte gjennom samarbeid stort. I dag er digitalisering på tvers av sektorer og forvaltningsnivåer langt på vei basert på frivillighet, noe som kan føre til at digitale tjenester i mindre grad oppleves som helhetlige for brukerne, og at det utvikles konkurrerende eller overlappende ordninger innad i offentlig sektor.
+
+Produktivitetskommisjonen pekte på at styringen og organiseringen av digitaliseringstiltak på tvers av sektorer og forvaltningsnivåer ikke fungerer godt nok. Målene som settes for etatene, legger i for liten grad vekt på samhandling med andre virksomheter og derigjennom den totale samfunnsnytten. Sektorene må samarbeide om å lage helhetlige løsninger der enkelttjenester settes sammen i tjenestekjeder tilpasset brukernes behov og livssituasjoner. Dette innebærer blant annet at det må finnes hjemler for gjenbruk av opplysninger i de ulike delene av en tjenestekjede. Det er et stort behov for felles begrepsbruk i lovverket på tvers av sektorer for å kunne ivareta behovet for elektronisk kommunikasjon mellom offentlige etater og mellom det offentlige og private, og for å sikre gjenbruk av informasjon på tvers av etater. I lys av dette arbeides det med bedre modeller for samhandling innen digitalisering. For eksempel tar digitaliseringsstrategien for offentlig sektor fra 2019 utgangspunkt i livshendelser, se boks 10.8. Selve arbeidet med strategien markerer også et skille; for første gang har regjeringen og KS gått sammen om å lage en felles strategi for digitalisering, med mål om å få brukerne til å oppleve én digital offentlig sektor.
+
+Digitaliseringsstrategien: Viktige livshendelser
+
+Viktige situasjoner og livshendelser for innbyggerne er i Digitaliseringsstrategien for offentlig sektor 2019–2025 valgt som utgangspunkt for utvikling av sammenhengende tjenester. Ved å ta utgangspunkt i en livshendelse settes brukeren i sentrum; det er brukerens behov som er utgangspunkt for utforming av en tjenestekjede, ikke ansvarsplasseringen innad i offentlig sektor. Digitaliseringsstrategien peker ut syv livshendelser der utvikling av sammenhengende tjenester skal prioriteres først. Det gjelder
+
+- å få barn
+
+- få et alvorlig sykt barn
+
+- miste og finne jobb
+
+- være ny i Norge
+
+- starte og drive bedrift
+
+- dødsfall og arv
+
+- starte og drive en frivillig organisasjon
+
+\[Boks slutt\]
+
+OECD har i sin gjennomgang av Norges digitaliseringspolitikk pekt på at det er behov for en mer helhetlig og samordnet styring av digitaliseringspolitikken.[^252] Dette bildet understøttes av Riksrevisjonens gjennomgang av digitaliseringspolitikken i staten.[^253] OECD anbefalte blant annet at det burde etableres en bedre styringsstruktur. OECD trakk også frem at ansvaret til Kommunal- og moderniseringsdepartementet (Difi) og Nærings- og fiskeridepartementet (Brønnøysundregistrene) innenfor digitaliseringsområdet bør ses i sammenheng, og pekte på at det var to alternative hovedkanaler for kommunikasjon mellom det offentlige og innbyggere/næringslivet: Digital postkasse til innbyggerne (Difi) og Altinn (Brønnøysundregistrene). Digitaliseringsdirektoratet ble opprettet 1. januar 2020 for å bidra til en mer samordnet gjennomføring av digitaliseringspolitikken. De to løsningene Digital postkasse til innbyggerne og Altinn er samlet under Digitaliseringsdirektoratet og dermed er også kompetanse fra Difi og deler av Brønnøysundregistrene samlet i ett fagmiljø.
+
+Riksrevisjonen har vist at kommunene henger etter i digitaliseringsarbeidet, at mange av kommunene ifølge egne vurderinger ikke har tilstrekkelig kompetanse på området, og at digitalisering ikke blir prioritert fordi kostnadene anses som for høye.[^254]<sup>,</sup> [^255] Et flertall av kommunene oppgir videre at de ikke har et systematisk arbeid for å realisere gevinster av digitalisering. Produktivitetskommisjonen konkluderer med at selv om man i Norge i stor grad overlater digitaliseringsarbeidet i kommunal sektor til kommunene, er det ikke noe formelt i veien for en strammere statlig styring av kommunenes digitaliseringsarbeid. En sterkere styring bør ha som mål at tjenestene til innbyggerne skal bli enklere, og at kostnadene ved utvikling, drift og forvaltning av systemene skal bli lavere. De seneste årene har flere initiativ bidratt til økt samordning på digitaliseringsområdet i kommunal sektor. Et eksempel er KommIT-rådet, et rådgivende organ under KS innen digitalisering og teknologi, som blant annet skal bidra til samordning og utvikling av felles løsninger.
+
+Kommuner og fylkeskommuner, gjennom KS, har i samarbeid med regjeringen etablert DigiFin, en ordning for å utvikle nye, felles digitale løsninger for kommunesektoren. Det er bevilget midler til å sette fart i kommunenes digitaliseringsarbeid og utarbeidet en digitaliseringsstrategi for offentlig sektor som oppfølging av *Digital agenda* (Meld. St. 27 (2015–2016)). Strategien skisserer flere tiltak som skal bidra til bedre samarbeid mellom stat og kommune i digitaliseringsarbeidet, for eksempel nye samarbeidsmodeller og prinsipper for kostnadsdeling av tverrgående digitale tjenester. Det kan være krevende å finne gode modeller for styring, kostnads- og ansvarsdeling i digitaliseringsprosjekter som går på tvers av forvaltningsnivåer. Fellesløsninger kan likevel være hensiktsmessig der behovene er likeartede og investeringskostnaden er høy og/eller nytteverdien i form av nettverkseffekter er stor. Et eksempel på samarbeid mellom stat og kommune om digitale løsninger, Fiks-plattformen, er beskrevet i boks 10.9.
+
+Fiks-plattformen
+
+Kommunene har i regi av KS utviklet en felles digital plattform, FIKS. Dette er en form for standardisering av digital infrastruktur, som skal gjøre det lettere å gjenbruke og samarbeide.
+
+FIKS-plattformen er felles digital arkitektur som blant annet gjør det mulig å kommunisere på tvers av forvaltningsnivå. Plattformen skal i hovedsak levere skybaserte applikasjonstjenester som er helhetlige og modulbaserte, og i størst mulig grad sektoruavhengige.
+
+KS viser til at målet med samordning av kommunal sektor på digitaliseringsområdet blant annet er å kunne forhandle frem avtaler på vegne av kommunal sektor, utvikle fellesløsninger og bidra til bedre koordinering i prosjekter på tvers av forvaltningsnivåene.
+
+\[Boks slutt\]
+
+Tverrgående digitaliseringstiltak vil ofte stille store krav til utrednings- og samordningsprosesser. Sammenlignet med andre prosjekter har digitaliseringsprosjekter ofte høy kompleksitet og risiko. Prosjektene griper oftere inn i hvordan arbeidsprosesser og organisasjoner organiseres, og det kan kreve store organisatoriske endringer å ta investeringen i bruk på en god måte. Prosjektene har derfor også stor påvirkning på fremtidige driftsutgifter, slik at de kan ha større økonomiske konsekvenser enn investeringskostnaden tilsier. Nye utredningsformer som tjenestedesign og skrittvis utvikling er derfor tatt i bruk. Regjeringen har også tilpasset prosjektmodellen for store statlige investeringer slik at særskilte krav til utredning og ekstern kvalitetssikring gjelder for alle digitaliseringsprosjekter med samlet anslått kostnadsramme over 300 mill. kroner. Dette vil gi et bedre grunnlag for å prioritere og utvikle de riktige prosjektene og stille tydeligere krav til kostnadskontroll og gevinstrealisering. Det er utviklet en veileder for digitaliseringsprosjekter i statens prosjektmodell for å støtte arbeidet med å utrede, planlegge og kvalitetssikre disse prosjektene. Dette legger også til rette for smidig utvikling og innovasjon i gjennomføringen av prosjektet. Prosjektmodellen for store statlige investeringer er nærmere omtalt i kapittel 12.
+
+Digital selvbetjening kan gi både reduserte driftskostnader og større brukertilfredshet på samme tid. Akkurat som banker og andre private tjenesteytere har overført mange av sine oppgaver til kundene på en måte som gir bedre tilgjengelighet, er det nå flere offentlige virksomheter som frigjør ressurser ved at innbyggere, brukere og næringsliv selv kan «gjøre jobben» hjemmefra og når det passer dem.
+
+### Styring og ledelse for innovasjon
+
+Offentlig sektor må endre seg i takt med samfunnsutviklingen. I juni 2020 la regjeringen frem en melding til Stortinget om innovasjon i offentlig sektor. Her presenterer regjeringen tre prinsipper for å fremme innovasjon i offentlig sektor:
+
+- Politikere og offentlige myndigheter må gi handlingsrom og insentiver til innovasjon.
+
+- Ledere må utvikle kultur og kompetanse for innovasjon, der man har mot til å tenke nytt og lærer av feil og suksesser.
+
+- Offentlige virksomheter må søke nye former for samarbeid.
+
+Handlingsrom og insentiver for innovasjon
+
+Frihet og fleksibilitet i styring og rapportering er nødvendig for å kunne drive innovasjonsarbeid. Det er vanskelig å utvikle nye måter å løse oppgaver på samtidig som en måles på innsatsfaktorer i eksisterende oppgaveløsing. I tråd med de gjeldende prinsippene for mål- og resultatstyring i staten bør styring og rapportering i hovedsak knyttes til mål, ikke til innsatsfaktorer, aktiviteter eller metoder. Det viser seg likevel ikke alltid å være like enkelt å få til i praksis. Regjeringen har derfor siden 2013 arbeidet systematisk med dette, blant annet gjennom *Program for bedre styring og ledelse*, se boks 10.10. Nødvendigheten av overordnet styring er særlig tydelig i innovasjons- og digitaliseringsprosjekter. Mulighetsrommet og løsningsalternativene endrer seg gjerne gjennom et prosjekt. Da er det viktig at prosjektet styres og evalueres etter hvorvidt målet for arbeidet er oppnådd, og ikke på hvilken måte det er oppnådd, så lenge kostnadsrammene overholdes.[^256]
+
+Program for bedre styring og ledelse
+
+Regjeringen har siden 2013 jobbet med å fornye, forenkle og forbedre offentlig sektor, blant annet gjennom Program for bedre styring og ledelse i staten (2014–2017). Programmet hadde fokus på gjennomføringskraft og resultatorientering. Temaområdene i programmet var bedre styring, ledelse, og samordning, samt strategisk IKT og bedre beslutningsgrunnlag.
+
+Erfaringsrapporten fra Program for bedre styring og ledelse i staten viser at flere virksomheter opplever å bli styrt for detaljert, og derfor mangler handlingsrom til å løse oppdraget sitt på nye måter og samarbeide med andre aktører. Detaljstyring og økt rapportering og kontroll kan virke hemmende for ledere og medarbeidere som ønsker å finne de beste løsningene for samfunnet og brukerne. Ifølge et forskningsprosjekt ved Universitetet i Oslo er antall styringskrav redusert med 24 pst. fra 2012 til 2015.<sup>1</sup> Samtidig viser undersøkelsen at det fremdeles er et betydelig antall virksomheter, først og fremst større virksomheter med stor politisk betydning, som blir «dobbelt-styrt». Det vil si at de blir underlagt både høy grad av aktivitetsstyring og resultatstyring, og dermed totalt relativt mange styringskrav. En oppdatering av studien med tall fra tildelingsbrev fra 2020 gjennomført på oppdrag av Kommunal- og moderniseringsdepartementet, viser at reduksjonen i antall styringskrav er reversert, og at virksomhetene i snitt hadde flere styringskrav i 2020 sammenlignet med 2015. Sammenlignet med 2012 har det fortsatt vært en svak nedgang i antall styringskrav.<sup>2</sup> Dette viser at det er behov for en kontinuerlig bevissthet for å holde antall styringskrav ned og vise en tydelig prioritering.
+
+<sup>1</sup> Kjærvik, J. & J. Askim (2015). Etatsstyring i praksis: En analyse av departementenes målstyring av underliggende virksomheter, 2012–2015. Institutt for statsvitenskap. Universitetet i Oslo. Rapport.
+
+<sup>2</sup> Kommunal- og moderniseringsdepartementet (2020). Etatsstyring i praksis: En analyse av departementenes tildelingsbrev til underliggende virksomheter (2012–2020). Rapport.
+
+\[Boks slutt\]
+
+Frihet er også viktig i den økonomiske styringen. Ettersom offentlige budsjetter blir trangere, vil hovedvekten av innovasjons- og utviklingstiltak i tiden fremover måtte finansieres innenfor kommuners og virksomheters eksisterende budsjettrammer. Det vil stille strengere krav til å omdisponere midler på eget område.
+
+Statlige virksomheter har adgang til å overskride driftsbevilgninger med inntil fem pst. til investeringsformål mot tilsvarende innsparing i løpet av de tre følgende budsjettår. Ordningen er ment å bidra til at mindre utviklingsprosjekter, herunder digitaliseringsprosjekter, kan dekkes innenfor virksomhetenes ordinære rammer. Børmer-utvalget foreslo i NOU 2015: 14 *Bedre beslutningsgrunnlag, bedre styring – Budsjett og regnskap i staten*, å utvide ordningen fra tre til for eksempel fem år, med en lengre periode for investering og gevinstrealisering før tilbakebetaling starter opp, og fra 2017 har Stortinget vedtatt en prøveordning med utvidet innsparingsperiode. Prøveordningen innebærer også to års «avdragsfrihet» ved at innsparingen først må starte i år tre etter at investeringen er gjort. Ifølge Børmer-utvalget kan ordningen bidra til god likviditetsstyring og rasjonell fremdrift i mindre prosjekter.
+
+Tilstrekkelig fleksibilitet er også viktig for effektivitet og innovasjon lokalt. Økonomisk og juridisk rammestyring er hovedprinsippet for styring av kommunesektoren. Økonomisk rammestyring fremmer effektiv ressursbruk fordi kommunene får mulighet til selv å vurdere hvilke behov innbyggerne har, prioritere mellom ulike oppgaver og bestemme hvordan kommunens oppgaver skal løses. Juridisk rammestyring innebærer at Stortinget fastsetter i lov hvilke oppgaver kommunene skal ivareta, men uten å innta bestemmelser i loven om hvordan oppgavene skal løses. Dette gir kommunene mulighet til lokalt å velge en hensiktsmessig og effektiv måte å løse oppgavene på. Det er også viktig for å kunne se tjenester i sammenheng og kunne gi et helhetlig tjenestetilbud til innbyggerne, basert på lokale behov og forutsetninger. En områdegjennomgang av øremerkede tilskuddsordninger til kommunene viser at det finnes 250 slike ordninger der staten har definert behov og prioritering for kommunene. Det er satt i gang tiltak for å redusere antallet og øke treffsikkerheten av slike ordninger, som i mange tilfeller går på tvers av handlefriheten til lokal innovasjon som rammestyring legger til rette for.
+
+Kultur og kompetanse for innovasjon
+
+Innovasjon handler om nye måter å tilnærme seg et problem eller nye måter å organisere arbeidet på. Det krever en kultur preget av åpenhet, hvor man lærer av feil og suksesser. Det finnes ikke én oppskrift på hvordan en offentlig virksomhet bygger innovasjonskultur, og kultur for innovasjon og endring kan være svært forskjellig i ulike virksomheter. Ledere har et særlig ansvar for å jobbe strategisk og systematisk med innovasjon, kultur, endring og kompetanse, og å gi medarbeiderne handlingsrom til å tenke nytt og jobbe på nye måter.
+
+Riktig kompetanse er også avgjørende for å få mer innovasjon. Det er viktig at offentlige virksomheter rekrutterer og utvikler nødvendig kompetanse gjennom strategisk styring. Videre må universiteter og høyskoler tilby utdanning som gir arbeidstakerne relevant kompetanse. Regjeringen jobber med en arbeidsrelevansmelding som vil legges frem for Stortinget våren 2021.
+
+Nye former for samarbeid
+
+Innovasjon i offentlig sektor krever ofte samarbeid på tvers av forvaltningsnivåer, sektorer, næringsliv, sivilsamfunn, herunder sosiale entreprenører og utdannings- og forskningsmiljøer, samt samarbeid med innbyggerne. Det kan bringe nye perspektiver og idéer inn i utviklingen av offentlig sektor, og bidra til at ressursene utnyttes på best mulig måte. Regjeringen vil systematisere og spre erfaringer fra ulike typer samarbeid om innovative løsninger. Blant annet vil arbeidet med syv livshendelser, se boks 10.8, og arbeidet med bærekraftsmålene være en viktig kilde til læring.
+
+Samarbeid mellom offentlig sektor, næringsliv, frivillig sektor og sosiale entreprenører kan både bidra til innovasjon i offentlig sektor og til å løse utfordringer som offentlig sektor ikke kan løse alene. Sosiale entreprenører bidrar i dag til å løse viktige samfunnsutfordringer. For eksempel bidrar mange til at flere klarer overgangen fra utenforskap til fast arbeid, redusert ungdomsledighet eller bidrar til bedre integrering. Gjennom tilrettelegging for innkjøp, tilskudd og juridiske rammer kan sosiale entreprenører fortsette å bidra til innovasjon og til å løse sosiale utfordringer. Frivillig sektor er mangfolding og rommer mange aktører, fra store organisasjoner med bredt innsatsfelt til små og mellomstore organisasjoner innen ulike sektorer. Det er mange eksempler på at frivillige organisasjoner bidrar til utvikling av nye løsninger for samfunnet, og særlig kommunene har en viktig rolle som aktiv samarbeidspartner for frivilligheten.
+
+Næringslivet er en sentral samarbeidspartner for offentlig sektor gjennom anskaffelser, tjenesteleveranser, partnerskap og andre samarbeidsformer. Samlet kjøper det offentlige varer og tjenester for over 560 mrd. kroner årlig. Offentlig sektor bør både samarbeide med etablerte selskaper og nyttiggjøre seg av innovasjonskraften i oppstartsbedrifter og hos sosiale entreprenører.
+
+Regjeringen vil at offentlige anskaffelser skal bidra til innovasjon og omstilling i norsk økonomi. Erfaringer viser likevel at offentlige oppdragsgivere ofte spesifiserer i detalj løsningene de ønsker seg når de lyser ut oppdrag, i stedet for å definere problemet som skal løses, eller effekten som ønskes oppnådd. Dette bidrar til at oppstartsselskaper og andre små aktører med innovative løsninger på offentlige behov, sjelden blir aktuelle. For å gjøre det enklere og tryggere både for offentlige oppdragsgivere og små oppstartselskaper å inngå utviklingssamarbeid har regjeringen etablert et program som skal tilrettelegge for dette. *StartOff* administreres av DFØ og utføres i samarbeid med Leverandørutviklingsprogrammet og Digitaliseringsdirektoratet.
+
+### Gevinstrealisering og frigjøring av ressurser
+
+Innovasjon og digitalisering av offentlig virksomhet kan gi mer brukervennlige og tilgjengelige tjenester for innbyggere og en bedre arbeidshverdag for ansatte. Innovasjon og digitalisering kan øke produksjonen av tjenester til samme eller lavere ressursbruk. Samtidig krever det ofte betydelige investeringer. For at innovasjon og digitalisering skal kunne bidra til å møte økte behov og trangere budsjettmessig handlingsrom, kreves det at gevinster realiseres også i virksomhetenes budsjetter.
+
+Innovasjon innebærer ofte et betydelig innsparingspotensial ved at ressurser kan frigjøres og omdisponeres. Virksomhetsutvikling gjennom digitalisering skal gi effektive arbeidsprosesser som er samfunnsøkonomisk lønnsomme. For å oppnå dette må virksomhetene kartlegge gevinstmuligheter, inngå forpliktende gevinstavtaler og jobbe systematisk med å realisere og rapportere gevinstene. Dette er som regel en avgjørende forutsetning for å oppnå besparelser. Konkret innebærer gevinstrealisering å planlegge og organisere arbeidet med et tiltak eller en satsing med tanke på å hente ut gevinstene av endringen, og deretter følge opp at de positive virkningene faktisk blir realisert. For noen typer tiltak skjer dette enkelt: Når en ny barnehage er bygget, og nye barnehageplasser tildelt, tilfaller gevinsten både foreldrene, ved at de kan gå på jobb, og barna, ved at de får et pedagogisk tilbud. Samfunnet på sin side oppnår gevinsten av at flere arbeidstakere kan komme over i lønnet arbeid, og på lengre sikt gevinsten ved at barna både sosialiseres og settes bedre i stand til å lære. I andre tilfeller krever gevinstrealisering nøye planlegging, god gjennomføring og tett oppfølging, for eksempel når en virksomhet skal ta i bruk en ny teknologi for å jobbe mer effektivt, og gevinstene i hovedsak er knyttet til innføring av nye arbeidsprosesser og omorganisering. For å lykkes i sistnevnte tilfelle, må offentlige virksomheter gis fleksibilitet til å endre både organisering og arbeidsprosesser.
+
+Flere rapporter, for eksempel fra Riksrevisjonen, har vist at gevinstrealisering fra digitaliseringsprosjekter er utfordrende for offentlige virksomheter. Dette gjelder i særlig grad realiseringen av de gevinstene som kan gi budsjettmessige besparelser. En spørreundersøkelse fra SSB viser at mens 25 pst. av statlige virksomheter i 2015 forventet nedbemanning som følge av nye IKT-systemer, var det i 2017 kun 7 pst. som faktisk hadde redusert bemanningen som følge av de siste to års IKT-prosjekter. Produktivitetskommisjonen konkluderte med at det vil være store samfunnsmessige gevinster ved å øke digitaliseringen, men at dette samtidig krever tett oppfølging av at effektiviseringsgevinstene hentes ut underveis. Produktivitetskommisjonen pekte også på at sannsynligheten for gevinstrealisering øker dersom det i større grad budsjetteres med forventede gevinster, slik at det skapes et press på både ledelsen og organisasjonen til å faktisk realisere gevinstene. Et krav om forpliktende gevinstrealisering vil gi insentiver til bedre planlegging, kvalitetssikring og oppfølging av gevinster. Et slikt krav vil også gi økt realisme i de samfunnsøkonomiske og budsjettmessige vurderingene før iverksettelse av et tiltak, og til sist kunne frigjøre ressurser til nye tjenester som befolkningen og samfunnet har behov for.
+
+Samtidig er det viktig å sørge for at virksomhetsledere og andre har insentiver til å drive effektiviseringsarbeid, og å legge til rette for at gevinstene realiseres i henhold til forutsetningene. I flere ordninger legges det opp til en deling av gevinstene, der halvparten forblir i virksomheten, mens den andre halvparten realiseres i form av lavere budsjettrammer. På denne måten vil digitalisering og effektivisering i offentlig sektor kunne bidra til å øke handlingsrommet fremover, samtidig som virksomhetene vil ha en egeninteresse av å initiere og følge opp effektiviseringsprosjekter.
+
+Medfinansieringsordningen under Digitaliseringsdirektoratet er en ordning der statlige virksomheter kan søke om inntil 50 pst. medfinansiering av små og mellomstore IKT-prosjekter. I tillegg til 50 pst. egenfinansiering av tiltaket, er det et krav om at halvparten av netto gevinster hos prosjekteier skal realiseres ved reduksjon av fremtidige budsjettrammer. Digitaliseringsdirektoratet har flere verktøy som kan benyttes ved gjennomføring av digitaliseringstiltak, for eksempel Prosjektveiviseren, veileder i internkontroll for informasjonssikkerhet, samt veiledning knyttet til offentlige anskaffelser på portalen anskaffelser.no.

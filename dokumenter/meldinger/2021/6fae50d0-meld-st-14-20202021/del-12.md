@@ -1,1293 +1,276 @@
-# Meld. St. 14 (2020–2021), del 12 av 27 (side 134–145)
+# Meld. St. 14 (2020–2021), del 12 av 31
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/meldinger/2021/6fae50d0-meld-st-14-20202021.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/meld.-st.-14-20202021/id2834218/
 - Original-PDF: https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 13 tabeller, 108 figurer, 559 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra Word-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 134]
-
-132
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-vandrere og barn med innvandrerbakgrunn er
-overrepresentert i lavinntektsstatistikken.19
-Inntektsutviklingen til aleneforsørgere har
-vært svakere enn for øvrige barnefamilier og for
-befolkningen samlet. Det er imidlertid verdt å
-merke seg at fra 2004 er det kun barnebidrag
-underlagt en offentlig avtale som inngår i inntektsstatistikken. Det anslås at om lag 55 pst. av foreldrene inngår privat avtale om bidrag. Den relative
-inntektsutviklingen for gruppen enslige forsørgere i den aktuelle perioden ville blitt mindre
-negativ dersom inntektsstatistikken også tok hensyn til privat fastsatte bidrag.
-19
-
-Furuberg, J., et al. (2018). Lavinntekt og levekår i Norge:
-Tilstand og utviklingstrekk – 2018. NAV-rapport. Nr. 3/
-2018.
-
-2020–2021
-
-Regjeringens førsteprioritet i sosialpolitikken
-er å bekjempe fattigdom, særlig blant barnefamilier. Regjeringen har også gitt barnefamilienes
-økonomi et generelt løft ved å blant annet øke barnetrygden og engangsstønaden ved fødsel, og ved
-å innføre gratis kjernetid i barnehage og redusert
-foreldrebetaling i SFO. Disse tiltakene og flere er
-nærmere beskrevet i kapittel 9. Arbeidsmarkedet
-er den viktigste arenaen for opptjening og fordeling av inntekt. Som det kommer frem av tallene
-ovenfor, er det nær sammenheng mellom det å stå
-utenfor arbeidsmarkedet og det å ha vedvarende
-lavinntekt. Regjeringens tiltak for å øke yrkesdeltakelsen spenner over flere områder, herunder
-trygdepolitikken, pensjonspolitikken, skattepolitikken og integreringspolitikken, se nærmere
-
-Boks 5.3 Vanskeligstilte på boligmarkedet og sosial ulikhet i helse
-Det er en klar korrelasjon mellom det å ha
-Personer med vedvarende lavinntekt har ofte
-lav inntekt og det å ha dårlig helse. Over tid har
-flere økonomiske utfordringer enn andre. Persodet vært en økning i sosiale forskjeller i helse.
-ner i lavinntektsgruppene opplever i større grad
-Figur 3.8 viser korrelasjonen mellom husholddårlige boforhold enn befolkningen i stort. Det
-ningsinntekt og forventet levealder for 40-åriner også langt flere i lavinntektsgruppen som
-ger. Som figuren viser, er forventet levealder for
-ikke klarer å betale en utforutsett utgift enn i
-et hvert inntektsnivå høyere for kvinner enn for
-befolkningen som helhet. Klart flere i lavinnmenn. Figuren viser også at for både menn og
-tektsgruppen rapporterer om mangler av grunnkvinner stiger forventet levealder med husholdleggende materielle eller sosiale goder som
-ningsinntekten. For de 15–20 pst. av befolkninfølge av sin økonomiske situasjon. I 2019 bodde
-gen med de laveste inntektene er forventet leve179 000 av personene i lavinntektshusholdninalder tydelig lavere enn for befolkningen for
-ger også trangt og/eller hadde høy gjeldsbelastøvrig. Dette gjelder særlig for menn, hvor gjenning. Disse anses som vanskeligstilte på bolignomsnittlig forventet levealder for de 15 pst.
-markedet. Siden 2015 har antall vanskeligstilte
-med lavest husholdningsinntekt var om lag 75,3
-på boligmarkedet økt med rundt 22 000 persoår i perioden 2011–2015, mens forventet levealner. Det innebærer en økning fra 3,2 til 3,5 pst.
-der for de 85 pst. med høyest husholdningsinnav befolkningen (i 2019). 60 000 personer var i
-tekt var om lag 82,5 år i samme periode. At en
-2019 vedvarende vanskeligstilte på boligmarkedet.
-relativt stor gruppe faller utenfor samfunnet på
-Dette er personer som siden 2017 har tilhørt en
-denne måten, har en høy samfunnskostnad og
-husholdning som er vanskeligstilt på boligmarkan være med på å svekke den sosiale bærekrafkedet.
-ten. I Meld. St. 19 (2018–2019) – FolkehelsemelPersoner som er bostedsløse kommer i tildinga er utjevningen av sosiale helseforskjeller
-legg til antall vanskeligstilte på boligmarkedet.1
-ett av tre forsterkede innsatsområder. Det fremMange av dem som er bostedsløse, har vedvagår der at regjeringen vil legge til rette for å opprende og sammensatte problemer og sliter særfylle kravene i folkehelseloven og utredningsinlig med rusavhengighet og psykiske lidelser.
-struksen om å vurdere konsekvenser for folkeBostedsløse kartlegges regelmessig i egne
-helsen der det er relevant, gjennom en systemaundersøkelser, og de siste tallene er fra 2016.
-tisk vurdering av hvordan tiltak og strategier
-Tallene viser en nedgang fra 6 200 bostedsløse i
-påvirker fordeling av helse, sosialt og geo2012 til 3 900 i 2016. Ekstra sterk var nedgangen
-grafisk.
-blant barn, fra 679 barn i 2012 til 229 barn i 2016.
-Resultatet av neste kartlegging kommer første
-halvår i 2021.
-
-[Side 135]
-
-2020–2021
-
-133
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 5.3 forts.
-
-Husholdningsinntekt og forventet levealder
-Forventet levealder
-90
-88
-86
-84
-82
-80
-78
-76
-74
-
-Menn
-
-Kvinner
+## Potensialet for høyere arbeidsinnsats
 
-80
+### Høy sysselsetting, men noe svakere utvikling etter 2000
 
-90
+Norge har relativt høy sysselsettingsandel sammenlignet med andre OECD-land, se figur 4.10A. De siste ti årene har andelen sysselsatte utviklet seg noe svakere i Norge enn i andre land, se figur 4.10B. Andelen sysselsatte varierer med konjunkturene, og det kan forklare noe av forskjellen mellom utviklingen her hjemme og ute i denne perioden. Den særnorske nedgangskonjunkturen som følge av oljeprisfallet i 2014 bidro til å trekke andelen sysselsatte ned i 2015 og 2016, mens andre land ikke opplevde tilsvarende nedgang. Sysselsettingsandelen i Norge økte igjen fra 2017, og var ved inngangen til 2020 om lag på samme nivå som for 10 år siden.[^74]
 
-72
-70
-0
-
-10
-
-20
-
-30
-
-40
-
-50
-
-60
-
-70
-
-100
-
-Husholdningsinntekt (persentiler)
-
-Figur 5.9 Forventet levealder og husholdningsinntekt (persentiler). 2011–2015
-Kilde: Kinge, J.M., et.al. (2019). Association of Household Income with Life Expectancy and Cause-Specific Mortality in Norway, 2005–2015. JAMA 2019, 321 (19): 1916–1925.
-
-Koronapandemien har aktualisert spørsmålet
-om helserisiko og sosioøkonomisk status. Utfordringer med kobling av data gjør at Folkehelseinstituttet (FHI) vet lite om sosioøkonomiske
-forskjeller i koronasmitte, men FHI antyder likevel at det er rimelig å anta at lavinntektsgrupper
-er noe overrepresentert blant de koronasmittede, også i Norge. Det kan ha sammenheng
-med at lavinntektsgrupper oftere har jobber
-som krever fysisk kontakt med andre, eksempelvis i serviceyrker. Sosial ulikhet i helse mer
-generelt er godt dokumentert, også i Norge.2,3
-Sosial ulikhet i helse henger tett sammen med
-forhold som har vist seg relevant i forbindelse
-med koronapandemien. For eksempel gir fedme
-en betydelig risiko for alvorlige følger av
-korona,4 og forskning viser at fedme er mer
-
-omtale i kapittel 9. Store deler av det norske
-arbeidsmarkedet krever høy formell kompetanse.
-Det er viktig både for fordelingen av de økonomiske ressursene og for produktiviteten at elever
-og studenter er rustet for fremtidens arbeidsmarked. Gjennom flere tiltak har regjeringen lagt til
-
-utbredt blant personer med lav utdannelse og
-lav inntekt.5
-1
-
-2
-3
-
-4
-
-5
-
-Bostedsløse omfatter personer som ikke disponerer en
-egen bolig og er henvist til tilfeldige og midlertidige botilbud, personer som bor midlertidig hos venner, kjente eller slektninger, personer som skal skrives ut/løslates fra
-institusjoner eller kriminalomsorgen innen to måneder
-og er uten bolig, samt personer som sover ute.
-Folkehelseinstituttet (2014) Folkehelserapporten: Sosiale
-helseforskjeller i Norge. Nettpublikasjon.
-SSB (2020). Økonomi, helse og livskvalitet. En analyse av
-Levekårsundersøkelsen EU-SILC 2017. SSB Rapporter
-2020/29
-Yang, J., J. Hu & C. Zhu (2021). Obesity aggravates COVID-19: A systematic review and meta-analysis. Journal of
-Medical Virology. 93(1): 257–261.
-Folkehelseinstituttet (2014) Folkehelserapporten: Sosiale
-helseforskjeller i Norge. Nettpublikasjon.
-
-rette for at flere kan fullføre og bestå videregående skole, og styrket fagskolenes og universitetets arbeid med å tilpasse tilbudet av utdanning til
-arbeidslivets behov, se nærmere omtale i kapittel
-5.5 og i kapittel 3.
-
-[Side 136]
-
-134
-
-5.4
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Fordeling av muligheter: Sosial
-mobilitet i Norge
-
-Tilgangen på økonomiske ressurser har betydning for den enkeltes levekår og livskvalitet. SSB
-gjennomførte i 2020 en undersøkelse om livskvaliteten i den norske befolkningen.20 Undersøkelsen
-viser at de fleste i Norge er tilfredse med livet. Det
-er imidlertid forskjeller mellom grupper. Et gjennomgående funn i SSBs rapport er at yngre oppgir
-mindre tilfredshet med livet enn eldre. Personer
-med lav utdanning og lav inntekt oppgir også jevnt
-over mindre tilfredshet på ulike livskvalitetsmål
-enn de med høyere utdanning og inntekt. Rapporten viser også at personer med nedsatt funksjonsevne skårer gjennomgående lavt på livskvalitetsvariablene. Også personer som har oppgitt at
-deres seksuelle orientering er homofil, lesbisk,
-bifil eller annet i spørreskjemaet skårer signifikant lavere enn hele befolkningen på alle livskvalitetsvariablene.
-Den sosiale mobiliteten i et samfunn sier noe
-om hvor sterk sammenheng det er mellom levekårene en nyter som voksen og oppvekstsvilkårene
-en hadde som barn. Graden av inntektsmobilitet
-mellom generasjoner, det vil si sammenhengen
-mellom foreldre og barns inntektsnivåer i en gitt
-alder, er en av flere indikatorer for sosial mobilitet. Inntektsmobiliteten varierer mye mellom land,
-blant annet som følge av forskjeller i familiepolitikk, utdanningspolitikk, organisering av arbeidsmarkedet og arbeidsmarkedspolitikken. I Norge
-er inntektsmobiliteten mellom generasjoner
-høy.21 Høy inntektsmobilitet kan i noen grad tilskrives en aktiv familiepolitikk med vekt på full
-barnehagedekning og et system med gratis eller
-sterkt subsidiert utdanning som bidrar til å
-utjevne forskjeller mellom barn og unge. Ser vi på
-andre land hvor tilgangen på utdanning er mer
-begrenset og i større grad avhengig av foreldrenes økonomiske situasjon, som for eksempel
-USA, er inntektsmobiliteten betydelig lavere.
-Til tross for at Norge generelt har høy inntektsmobilitet, går levekår i noen grad også i arv.
-Oppvekst i lavinntekt er forbundet med lite formell utdanning og lavere inntekt som voksen, tidligere overgang inn i arbeidslivet, høyere risiko
-for arbeidsledighet, lengre varighet av arbeidsledighet, lavere alder for inngåelse av parforhold og
-lavere alder for foreldreskap.22 Det er også doku20
-
-SSB (2020). Livskvalitet i Norge 2020. SSB Rapporter
-2020/35.
-21
-OECD (2018). A Broken Social Elevator? How to Promote
-Social Mobility. Paris: OECD Publishing.
-
-2020–2021
-
-mentert at sannsynligheten for å ha enkelte levekårsutfordringer som voksen er høyere hvis familien man vokser opp i sliter med økonomi eller
-mangel på ressurser, og at det er utfordrende å
-hente inn en negativ utvikling som har begynt i
-småbarnsperioden.23
-Utdanning gir grunnlag for sosial mobilitet og
-er viktig for å redusere sosiale og økonomiske forskjeller i samfunnet. Samtidig har familiebakgrunn stor betydning for elevenes skoleprestasjoner, og det bidrar til at ulikhet går i arv. I Norge
-brukes det store offentlige ressurser på utdanning – blant annet med mål om å redusere sosiale
-forskjeller. Langs flere indikatorer som måler
-utdanningssystemets bidrag til å motvirke ulikhet,
-gjør Norge det bedre enn mange OECD-land.24 I
-Norge har det blitt investert stadig mer for at alle
-barn uavhengig av bakgrunn skal få like muligheter: Utbyggingen av barnehagetilbudet på 2000tallet, innføringen av maksimalpris i foreldrebetalingen og moderasjonsordninger for lavinntektsgrupper har særlig økt barnehagedeltakelsen i
-grupper som erfaringsmessig har det vanskeligste utgangspunktet for å lykkes med utdanning.
-Også i grunnskolen og i videregående opplæring
-har det vært en positiv utvikling i resultater og
-gjennomføringsgraden blant elever med de svakeste forutsetningene, elever som har dårligere
-karakterer fra grunnskolen, elever med foreldre
-uten høyere utdanning eller med innvandrerbakgrunn. Hva gjelder høyere utdanning er mobiliteten høyere i Norge enn i gjennomsnittet for
-OECD-landene i den forstand at det er flere som
-har tatt en høyere utdanning, til tross for at foreldrene ikke har høyere utdanning. I likhet med de
-fleste andre OECD-landene har utdanningsmobiliteten i Norge økt over tid. 25
-Institutt for samfunnsforskning (ISF) har i et
-større prosjekt belyst den sosiale mobiliteten
-blant norskfødte med innvandrerforeldre.26 De
-siste 40 årene har Norges befolkning økt betyde22
-
-23
-24
-
-25
-
-26
-
-Hyggen, C., I. Brattbakk & E. Borgeraas (2018). Muligheter og hindringer for barn i lavinntektsfamilier. En kunnskapsoppsummering. NOVA Rapport 11/18.
-Barne-, ungdoms- og familiedirektoratet. (2017). Økte forskjeller – gjør det noe? Oppvekstrapporten 2017.
-OECD (2017). Educational Opportunity for All: Overcoming
-Inequality Throughout the Life Course. Paris: OECD Publishing,
-Se nærmere beskrivelse av utdanningsmobilitet i Norge i
-Meld. St. 13 (2018–2019) Muligheter for alle – fordeling og
-sosial bærekraft.
-Studien dekker innvandrere og etterkommere fra Pakistan,
-India, Marokko og Tyrkia. Innvandrere fra disse landene
-utgjorde de største gruppene av «fremmedarbeidere» på
-1970-tallet.
-
-[Side 137]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-135
-
-Boks 5.4 Alternative lavinntektsmål
-Vedvarende lavinntekt er et relativt lavinntektsDet vedvarende lavinntektsmålet kan også
-mål, som betyr at man tar utgangspunkt i fattigkritiseres for å ikke ta hensyn til befolkningens
-dom som et sosialt fenomen og sammenligner
-oppsparte midler, som gir konsummuligheter i
-den enkeltes inntekt og levekår med den geneperioder med lavere inntekter. Tall fra 2017 viser
-relle levestandarden i samfunnet. En relativ tilat dersom man ekskluderer personer med
-nærming til lavinntekt innebærer at dersom det
-finansformue per forbruksenhet over lavinngenerelle inntektsnivået i befolkningen øker, må
-tektsgrensen (for en enslig person ble dette
-også husholdningsinntektene til personene
-beløpet satt lik 221 000 kroner i 2017), redusenederst i fordelingen øke tilsvarende for at det
-res andelen med årlig lavinntekt fra 11,2 pst. til
-ikke skal bli flere med lavinntekt. En vanlig kri9,3 pst. Den største reduksjonen er blant alenetikk mot dette målet er at man overser eventuell
-boende minstepensjonister.
-inntektsvekst for dem som faller under lavinnMål på vedvarende lavinntekt tar heller ikke
-tektsgrensen. Ved å prisjustere lavinntektsgrenhøyde for tilskuddet til kjøpekraft som norske
-sen fra et gitt år får man i større grad belyst innhusholdninger mottar gjennom det offentlige
-tektsutviklingen til dem som befinner seg
-tjenestilbudet. Alternativet til å få gratis eller
-nederst i fordelingen. Dersom den prisjusterte
-subsidierte tjenester fra det offentlige vil være å
-lavinntektsgrensen fra 2005 legges til grunn,
-dekke disse tjenestene av egen lomme. Behovet
-reduseres andelen med årlig lavinntekt i 2017
-for, og forbruket av, offentlige tjenester vil varifra 11,2 pst. til 4,9 pst.
-ere med husholdningenes sammensetning. Bar«Lavinntektsgapet» er en alternativ tilnærnefamilier vil for eksempel ha større behov for
-ming for å beskrive inntektsforholdene til de
-barnehage og skole, mens husholdninger med
-nederst i inntektsfordelingen, og viser hvor mye
-to voksne ikke har behov for dette. Forskere i
-inntekt personer i gruppen med årlig lavinntekt i
-Statistisk sentralbyrå har forsøkt å kartlegge
-gjennomsnitt mangler for å bli løftet over lavinnhva det betyr for den målte inntektsulikheten at
-tektsgrensen. Lavinntektsgapet har vært forenkelte tjenester betales eller subsidieres av det
-holdsvis stabilt siden 2005 og ligget på mellom
-offentlige. Tjenestene som dekkes i disse studi16 og 17 pst. Rundt 2000-årsskiftet var imidlertid
-ene, er barnehager/førskole, grunnskole og
-gapet noe lavere. Når lavinntektsgapet er på 17
-videregående skole, primærhelsetjenesten og
-pst., slik det var i 2017, betyr dette at om lag
-omsorg for eldre og funksjonshemmede. Studihalvparten av alle personer i lavinntektsgruppen
-ene viser at andelen som lever med lavinntekt i
-hadde en inntekt som tilsvarte minst 83 pst. av
-Norge mer enn halveres, fra 9,5 til 4,2 pst., derlavinntektsgrensen.
-som verdien av kommunale tjenester regnes
-En tredje alternativ tilnærming er å knytte
-med.2,3
-fattigdom opp mot forbruk, fremfor inntekt. For1
-Borgeraas, E. (2017). Forbruksbasert fattigdomsmål –
-bruksinstituttet SIFO har med utgangspunkt i
-forbrukstilnærming til barnefattigdom. SIFO Prosjektnositt referansebudsjett for forbruksutgifter
-tat. Nr. 7/2017
-2
-utviklet et minimumsbudsjett. Kostnadene ved å
-Aaberge, R., A. Langørgen & P. Lindgren (2017). The Distributional Impact of Public Services. A. B. Atkinson, A.
-dekke dette minimumet forstås som et uttrykk
-C. Guido & E. Marlier (Red.). Monitoring social Europe.
-for hvilken inntekt som må til for å tilegne seg
-Kap. 8. Luxembourg: Eurostat.
-3
-dette minimumet. Med denne tilnærmingen
-Forfatternes oppdaterte tall for 2012 viser en reduksjon
-på 45 pst. Og for 2015 på 40 pst. Tallene for 2015 kan være
-reduseres andelen «fattige» til 5,1 pst. i 2015.
-påvirket av unormalt høyt uttak av utbytte som følge av
-Andelen barn i «fattige» familier reduseres til 4
-tilpasning til endring i skattesystemet.
-1
-pst. i samme år.
-
-lig, blant annet som følge av innvandring. I 2017
-utgjorde personer med innvandrerbakgrunn27 om
-lag 17 pst. av befolkningen. Innvandrere totalt sett
-27
-
-Det vil si personer som selv har innvandret og norskfødte
-med innvandrerbakgrunn.
-
-har lavere utdanning og sysselsettingsgrad enn
-majoritetsbefolkningen, og er overrepresentert i
-lavinntektsstatistikken. ISFs studie viser imidlertid at etterkommere av innvandrere gjør det betydelig bedre enn innvandrere i utdanningssystemet – de har lavere frafall fra videregående
-
-[Side 138]
-
-136
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-skole, og tar i langt større grad høyere utdanning.
-Sammenlignet med den øvrige befolkningen ser
-man samtidig store forskjeller blant etterkommerne. Innvandrerne har høyere frafall fra videregående enn majoriteten, og de er også overrepresentert i høyere utdanning. Det er særlig kvinners
-deltakelse i høyere utdanning som bidrar til å
-trekke opp mobiliteten blant etterkommerne.
-Også når man ser på yrkesdeltakelse, gjør etter-
-
-2020–2021
-
-kommere av innvandrere det vesentlig bedre enn
-innvandrerne sett under ett.
-Frischsenteret har gjennom flere artikler
-dokumentert endringer i den sosiale mobiliteten i
-Norge over tid. I studien Economic Mobility Under
-Pressure, sammenlignes den sosiale mobiliteten til
-barn født i Norge i årskullene 1952–1957 og
-1970–1975. Sosial mobilitet er i denne studien
-operasjonalisert som samvariasjonen mellom for-
-
-Boks 5.5 Muligheter og levekår i Norge 1980–2020
-1980, mens kvinners pensjonsgivende inntekt
-Den enkeltes levekår som voksen påvirkes av
-hadde økt med 67 pst. Dermed hadde kvinnene
-hvilke muligheter man har i livet, og hvordan
-hentet inn en del av mennenes inntektsforden enkelte evner å benytte seg av disse. Over
-sprang. Også på hjemmebane hadde ting jevnet
-tid har nordmenns muligheter langs mange
-seg noe ut – menn brukte litt mer tid på husardimensjoner blitt bedre – det gjelder blant annet
-beid enn 20 år tidligere, men viktigst var det at
-innenfor utdanning, helse, fritid, forbruk, innkvinner hadde redusert sin tidsbruk på husartekt og boforhold. Figur 5.10 viser hvordan en
-beid med over en time per dag i løpet av 20-årsperrekke levekårsindikatorer har utviklet seg for
-ioden fra 1970 til 1990. Til gjengjeld brukte kvinnorske menn og kvinner de siste 40 årene. Figuner en knapp time mer enn i 1970 på inntektsgiren viser gjennomsnittlige verdier for norske
-vende arbeid i løpet av en gjennomsnittsdag.
-menn, kvinner og husholdninger fra et år rundt
-Når vi nærmer oss 2020-tallet,1 ligger penhenholdsvis 1980, 2000 og 2020. Unntaket er tallene for tid brukt på husarbeid som er fra hensjonsgivende inntekt for menn om lag 45 pst.
-holdsvis 1970, 1990 og 2010, og boutgifter hvor
-over 1980-nivået, målt i realverdi. Kvinners pennyeste oppdaterte tall er fra 2012.
-sjonsgivende inntekt har økt med om lag 150
-På 1980-tallet var det et fåtall av både kvinner
-pst., og utgjør dermed to og en halv gang nivået
-og menn som hadde høyere utdanning – under
-fra 1980. Menns inntektsforsprang har krympet
-10 pst. for kvinner, og litt over 13 pst. for menn.
-fra 52 pst. til 18 pst.2 Om lag 13 pst. av befolkninOver halvparten av kvinnene hadde grunnskole
-gen regnes som en del av lavinntektsgruppen.
-som høyeste fullførte utdanning på denne tiden,
-Det er mange og sammensatte grunner til at
-og over 40 pst. av mennene. De fleste, 74 pst.,
-andelen med vedvarende lavinntekt har økt,
-eide sin egen bolig. 14 pst. av forbruksutgiftene i
-disse er omtalt i kapittel 5.3.2. Menn kan foren vanlig husholdning gikk med til bolig, mens
-vente å leve i drøyt 81 år, 9 år lenger enn i 1980,
-20 pst. av inntekten ble brukt på mat. Det var
-og kvinner i 85 år, fem år lenger enn i 1980. Nå
-betydelige forskjeller mellom kvinner og menn:
-har flere kvinner enn menn høyere utdanning:
-Menn var i større grad yrkesaktive, de tjente
-39 mot 30 pst. Andelen med bare grunnskole
-mer og brukte mindre tid på husarbeid. Samtihar sunket til om lag 25 pst. for begge kjønn. 77
-dig kunne menn forvente å leve betydelig korpst. eier sin egen bolig. På 2020-tallet er det forttere: drøyt 72 år, mot nesten 80 år for kvinner.
-satt en noe høyere andel menn enn kvinner som
-Om lag 10 pst. av befolkningen hadde så lav inner sysselsatt, og tidsbruken i inntektsgivende
-tekt at de kunne regnes som en del av gruppen
-arbeid en gjennomsnittsdag er om lag en time
-med vedvarende lavinntekt.
-mer for menn enn for kvinner (2010-tall). Både
-20 år senere, på 2000-tallet, hadde flere fått
-menn og kvinner har mer fritid i 2010 enn i 1990
-høyere utdanning, og det var like store andeler
-og 1970. Fritiden økte fra om lag fem timer per
-med høyere utdanning blant kvinner og menn.
-dag i 1990 til over seks timer per dag i 2010.
-Dette gjenspeiles i stor grad i at andelen som
-Menn og kvinner bruker nå nesten like mye tid
-avsluttet skolegangen etter grunnskolen, hadde
-på husarbeid.
-gått ned sammenlignet med 1980-tallet. Noe
-1
-Tallene gjelder 2018/2019.
-færre menn enn i 1980, men flere kvinner, var i
-2
-Forspranget er regnet som differansen mellom menns og
-jobb. Pensjonsgivende inntekt for menn hadde
-kvinners inntekter som andel av mennenes inntekt.
-økt i realverdi med 20 pst. sammenlignet med
-
-[Side 139]
-
-2020–2021
-
-137
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Boks 5.5 forts.
-denser til økt inntektsulikhet på makronivå, har
-det vært en betydelig utjevning av tilgangen på
-økonomiske ressurser mellom enkeltgrupper,
-særlig mellom menn og kvinner. Jevnere fordeling av muligheter kan bidra til bedre levekår for
-flere.
-
-Generelt sett ser vi da at nordmenn lever lenger,
-har høyere utdanning og inntekt, og har mer fritid i dag enn på 1970- og 1980-tallet. Nordmenns
-gjeldsbelastning og andel av forbruket som
-benyttes til bolig har økt, mens andel av inntekten som går til mat, har gått ned. Til tross for at
-vi gjennom de siste 30 årene har sett noen ten-
-
-1980
-
-2000
-
-2020
-
-Forventet levealder
-
-72,2 år 78,7 år
-
-Forventet levealder
-
-75,5 år 81,1 år
-
-Forventet levealder
-
-I jobb
-
-78,3 % 53,8 %
-
-I jobb
-
-75,1 % 66,6 %
-
-I jobb
-
-70,5 % 65,1 %
-
-Høyere utdanning
-
-13,2 %
-
-Høyere utdanning
-
-22,0 % 22,0 %
-
-Høyere utdanning
-
-30,3 % 39,0 %
-
-9,5 %
-5,6
-
-Timer brukt på husarbeid
-
-Timer brukt på husarbeid
-
-2,1
-
-4,2
-
-2,4
-
-81,2 år 84,7 år
-
-3,5
-
-3,0
-
-Timer brukt på husarbeid
-
-19,3 %
-
-19,9 %
-
-14,1 %
-
-62 %
+Sysselsettingsandeler i aldersgruppen 20–64 år i OECD-land. 1995–2019. Prosent
 
-14,6 %
+OECD.
 
-25,4 %
+Sysselsettingsandelen blant norske kvinner er høy sammenlignet med våre naboland, se figur 4.11A. Utviklingen de siste fem-seks årene er likevel noe svakere enn i våre naboland.
 
-92,2 %
+Et særtrekk ved utviklingen i sysselsettingen de siste 10–15 årene er en relativt svakere utvikling for *menn* i de mest yrkesaktive delene av livet, enn flere andre europeiske land. Tall for 2019 viser at sysselsettingen i aldersgruppen 25–54 år ikke var veldig høy sammenliknet med andre land, se figur 4.11B. Mens sysselsettingsandelen blant norske menn i alderen 25–54 år var høyere enn gjennomsnittet for OECD gjennom store deler av 2000- og 2010-tallet, lå den om lag 1½ prosentpoeng under gjennomsnittet for OECD i 2019. Sysselsettingen blant menn tok seg imidlertid opp i årene etter konjunkturbunnen i 2016, og i 2019 var om lag 86 pst. av menn i denne aldersgruppen sysselsatt i Norge. Den noe svake utviklingen blant menn i denne aldersgruppen sammenlignet med andre land må ses i sammenheng med det økonomiske tilbakeslaget i Norge fra 2014 til 2016 som følge av oljeprisfallet. Den lavere andelen sysselsatte menn har sitt motstykke i at flere deltar i utdanning, samtidig som det også er blitt flere som mottar uføretrygd. Som for andre aldersgrupper har andelen sysselsatte menn i aldersgruppen 25–54 år avtatt i 2020 som følge av utbruddet av covid-19 .
 
-10,5 %
+Sysselsetting blant menn og kvinner i aldersgruppen 25–54 år i utvalgte land. 1995–2019. Prosent av befolkningen
 
-31,2 %
+OECD.
 
-Barn i
-barnehage
+Sysselsettingen og særlig yrkesdeltakelsen for unge svinger mer med konjunkturene enn for øvrige grupper. Unge trekker seg ut av eller utsetter sin inntreden i arbeidsmarkedet i dårlige tider, gjerne til fordel for utdanning. Både under finanskrisen og det økonomiske tilbakeslaget i 2014 falt andelen sysselsatte blant ungdom. I de to siste årene frem til pandemien var utviklingen i arbeidsmarkedet for ungdom god, og andelen sysselsatte tok seg opp. I 2019 var 50,6 pst. av befolkningen i aldersgruppen 15–24 år sysselsatt. Det er på samme nivå som gjennomsnittet siste 10 år, men lavere enn på begynnelsen av 2000-tallet. Også blant ungdom har andelen sysselsatte avtatt fra 2019 til 2020.
 
-Matutgier
+Andelen ungdommer i alderen 15–29 år som verken er i arbeid eller utdanning, ligger lavt i OECD-sammenheng med 8 pst. mot OECD-gjennomsnittet på 14 pst. i 2019.[^75]<sup>,</sup>[^76] For Norges del er dette om lag samme nivå som i 2006. I rapporten *Investing in Youth: Norway* fra 2018 peker OECD på at det relativt lave nivået henger sammen med et godt arbeidsmarked og lav arbeidsledighet. Gruppen som er utenfor arbeid og utdanning i Norge, har generelt mer sammensatte utfordringer enn i andre OECD-land. Over halvparten av dem har ikke fullført videregående opplæring, og mange har helseproblemer. 70 pst. av ungdommene som er utenfor arbeid og utdanning i Norge, er inaktive, det vil si at de heller ikke leter etter jobb. Andelen inaktive i denne gruppen har økt med 7 prosentenheter de siste ti årene. I Sverige er tilsvarende andel inaktive langt lavere, med 55 pst. i 2019, mens OECD-gjennomsnittet ligger på 60 pst.
 
-Boutgier
+Både for majoritetsbefolkningen og innvandrere er sysselsettingen på et høyt nivå i Norge sammenlignet med andre land. Innvandrere i Norge har likevel en god del lavere sysselsetting enn majoritetsbefolkningen. Det er også store forskjeller mellom innvandrergrupper, avhengig av landbakgrunn, årsak til innvandringen, botid i Norge, kjønn og alder, se tabell 4.2. Generelt er sysselsettingen lav de første to årene mens flyktninger går gjennom opplæring og kvalifisering. Det kan være med på å forklare den lave sysselsettingen blant syrere, en nokså ny gruppe innvandrere i Norge. Etter sju års botid er flyktninger oppe på en sysselsettingsandel på 55,5 pst. Likevel har det vist seg at enkelte innvandrergrupper etter noen år i arbeid faller ut igjen av yrkeslivet.[^77]
 
-Matutgier
+Største innvandrergrupper og andeler som tar del i arbeidslivet. Prosent
 
-Boutgier
+08J2xt2
 
-Boutgier
+|                               |                       | Andel i jobb |      |         | Andel i jobb som arbeider 30 timer eller mer i uken |      |         |
+|-------------------------------|-----------------------|--------------|------|---------|-----------------------------------------------------|------|---------|
+|                               | Folketall<sup>1</sup> | i alt        | menn | kvinner | i alt                                               | menn | kvinner |
+| Befolkningen eks. innvandrere | 4 577 083             | 75,1         | 75,6 | 74,5    | 61,3                                                | 67,1 | 55,3    |
+| Polen                         | 101 153               | 71,8         | 73,6 | 68,5    | 61,1                                                | 67,9 | 48,5    |
+| Litauen                       | 40 632                | 73,5         | 73,9 | 72,9    | 61,5                                                | 68,3 | 51,9    |
+| Sverige                       | 35 568                | 79,6         | 79,9 | 79,3    | 69,0                                                | 73,3 | 64,4    |
+| Syria                         | 31 952                | 34,8         | 45,4 | 17,2    | 21,4                                                | 29,5 | 7,8     |
+| Somalia                       | 28 554                | 41,9         | 49,9 | 33,0    | 26,1                                                | 36,0 | 14,8    |
+| Tyskland                      | 24 953                | 74,9         | 76,1 | 73,5    | 62,7                                                | 69,5 | 55,0    |
+| Filippinene                   | 23 280                | 71,7         | 81,1 | 69,7    | 46,8                                                | 64,1 | 43,2    |
+| Irak                          | 23 260                | 48,1         | 51,1 | 44,3    | 34,7                                                | 40,2 | 27,6    |
+| Eritrea                       | 23 075                | 58,3         | 64,3 | 49,7    | 34,0                                                | 42,1 | 22,1    |
+| Pakistan                      | 21 109                | 47,3         | 57,9 | 36,5    | 35,7                                                | 47,8 | 23,3    |
 
-av alle utgier
+<sup>1</sup> Folketall 1.1. 2000. Andelene er beregnet ut fra tall for 4. kvartal 2019 for lønnstakere og for befolkningen i alder 20–66 år. Selvstendig næringsdrivende er ikke med i beregningene. Timeantall omfatter både hoved- og biarbeidsforhold.
 
-av husholdningsinntekt
+SSB og Finansdepartementet.
 
-av alle utgier
+Samlet er sysselsettingsgapet, det vil si forskjellen mellom sysselsettingsandelen for innvandrere og majoritetsbefolkningen, seks prosentenheter når man studerer alle innvandrere samlet. Ser man på innvandrere fra land utenfor EU, er sysselsettingsgapet 13 prosentenheter. Dette er en mindre forskjell enn i andre nordiske land. Sammenliknet med gjennomsnittet for OECD-landene er sysselsettingsgapet mellom innvandrere og majoritetsbefolkningen likevel høyt. Særlig for kvinner fra fattige land må det ses i sammenheng med at de norske kvinnene de sammenlignes med, har spesielt høy yrkesdeltakelse i en internasjonal målestokk. Kvinner som lever i parforhold og har barn, er heller ikke fullt så yrkesaktive som kvinner i den norskfødte befolkningen med familie.
 
-Barn i
-barnehage
+Det er sterk samvariasjon mellom sysselsetting og utdanning. Jo høyere utdanning, desto større er sannsynligheten for å være i jobb. Sysselsettingsutvalgets ekspertgruppe pekte på at høyere utdanning i befolkningen som helhet først og fremst bidrar til høyere produktivitet og verdiskaping, og at det er usikkert i hvilken grad høyere utdanningsnivå i befolkningen bidrar til høyere sysselsettingsandeler i økonomien som helhet. På individnivå er det likevel klart at utdanning bedrer sjansene på arbeidsmarkedet, og under pandemien i 2020 så vi at tilbakeslag i arbeidsmarkedet i særlig grad rammet de som har lite utdanning. Unge ble også spesielt hardt rammet av tilbakeslaget.
 
-Matutgier
+### Arbeidstiden er forholdsvis kort
 
-av husholdningsinntekt
+Gjennomsnittlig avtalt arbeidstid per uke er lav i Norge sammenliknet med andre land, se figur 4.12.[^78] Vi har litt lavere tariffbestemt arbeidstid enn de fleste andre OECD-land og forholdsvis mange jobber deltid. Ifølge OECD var deltidsandelen 20 pst. for Norge i 2019, mens gjennomsnittet for OECD-landene var 16 pst. og for Sverige i underkant av 14 pst.[^79] Det meste av deltiden er frivillig, men mange deltidsansatte ønsker også å jobbe mer. I 2019 jobbet 18,3 pst. av de deltidssysselsatte ufrivillig deltid, mens rundt 10 pst. oppfyller kravene til å bli definert som undersysselsatt.[^80]
 
-Barn i
-barnehage
+Avtalt ukentlig arbeidstid i timer per arbeidstaker og utførte timeverk per innbygger per år, utvalgte OECD-land. 2019<sup>1</sup>
 
-av husholdningsinntekt
+<sup>1</sup> Begge kjønn. Avtalt ukentlig arbeidstid er basert på tall oppgitt i AKU og omfatter lønnstakere (heltids- og deltidsansatte), men ikke selvstendige.
 
-av alle utgier
+OECD.
 
-500000
-1986
+Den høye deltidsandelen i Norge må ses i sammenheng med at yrkesdeltakelsen blant kvinner, som oftere jobber deltid, er høy. Fordi mange deltar i arbeidslivet, er antallet arbeidede timer per innbygger likevel om lag som gjennomsnittet for EU-landene. Deltidsandelen er spesielt høy i varehandel og i helse- og omsorgssektoren. Disse næringene sysselsetter mange og står for halvparten av deltidssysselsettingen totalt.
 
-1987
+For mange som av ulike grunner står utenfor arbeidslivet, vil deltidsarbeid være mer realistisk enn heltidsarbeid. En politikk for mobilisering av arbeidskraft vil derfor kunne føre til mer deltidsbruk. Det er ikke nødvendigvis et mål i seg selv at deltidsandelen skal være så lav som mulig, men det er viktig å motvirke ufrivillig deltid og legge til rette for mer heltid der deltid er utbredt i dag. Slik kan vi bedre utnytte potensialet i arbeidsstyrken.
 
-400000
+I 2015 ble det åpnet for at partene lokalt enklere skulle kunne avtale vakter opp til 12,5 timer. På den måten kan partene for eksempel avtale lange vakter i helgene og dermed dekke behovet for søndagsarbeid uten å arbeide flere helger. Etter avtale kan det nå også arbeides flere søndager og helgedager etter hverandre enn før 2015. Det skal gjøre det lettere å få til turnuser som bidrar til mindre deltid og flere arbeidstakere i hele stillinger. Bruken av deltid er først og fremst en utfordring i helse- og omsorgssektoren. Regjeringen er opptatt av å utvikle en heltidskultur i helse- og omsorgstjenestene og redusere bruken av deltid.
 
-1988
+Arbeidstidsutvalget (NOU 2016: 1) foreslo en rekke endringer i arbeidstidsbestemmelsene med sikte på større fleksibilitet. Et flertall i utvalget foreslo økt styringsrett for arbeidsgiver over arbeidstidsorganiseringen på arbeidsplassen med sikte på å redusere deltidsbruken i helse- og omsorgssektoren. Forslaget ville åpnet for at arbeidsgiver alene kan fastsette turnuser uten å være avhengig av avtale med fagforening. Flertallet viste til at selv helt ordinære skift- og turnusordninger krever at det avtales unntak fra arbeidstidsbestemmelsene gjennom tariffavtale, og at det har utviklet seg en praksis der dette blir brukt til å begrense helgevaktene for en del viktig helsepersonell til maksimalt hver tredje helg. Flertallet pekte på at helgearbeid har stor betydning for mulighetene til å tilby heltidsstillinger. Videre ble det uttrykt at når det legges begrensninger på helgearbeidet, blir arbeidet med å etablere mer heltidsarbeid krevende. Dette ble også påpekt av Skift/turnusutvalget i 2008.[^81] Produktivitetskommisjonen mente at den høye deltidsbruken i helse- og omsorgssektoren hemmer produktiviteten, og at det er et behov for større fleksibilitet i arbeidstidsbestemmelsene.
 
-1989
+Regjeringen har fulgt opp arbeidstidsutvalget gjennom flere endringer i arbeidsmiljølovens regler med sikte på å fremme fleksibilitet. Forslaget om utvidet styringsrett over skift- og turnusorganisering for arbeidsgiver har ikke blitt fulgt opp. I 2018 ble det inngått en avtale mellom Spekter og Sykepleierforbundet med sikte på å øke heltidsbruken. Spekter mente imidlertid at avtalen ikke ivaretok virksomhetenes behov, og sa opp avtalen i januar 2020. Regjeringen vil komme tilbake til Stortinget med en vurdering av situasjonen.
 
-1990
+I lys av behovet for arbeidskraft i helse- og omsorgssektoren fremover er det nødvendig å få på plass effektive virkemidler for å øke andelen heltidsstillinger i denne sektoren.
 
-Menn
+Skattesystemet har også betydning for hvilke beslutninger personer og bedrifter tar om arbeid. For eksempel gjør skatt på arbeidsinntekt det mindre lønnsomt å arbeide og reduserer arbeidstakernes insentiver til å jobbe mer. Arbeidsgiveravgift og andre forpliktelser arbeidsgivere har for sine ansatte, kan gjøre det mindre lønnsomt å ha ansatte.
 
-1991
+Brede skattelettelser i arbeidsinntekt kan bedre effektivitetsvirkningene av et grønt skatteskifte. Modellanalyser fra Statistisk sentralbyrå indikerer at de samfunnsøkonomiske konsekvensene av f.eks. økt CO<sub>2</sub>-avgift mv. reduseres betraktelig dersom provenyet benyttes til å redusere skatten på arbeidsinntekt. Dette er i tråd med internasjonale anbefalinger om såkalt grønn skatteveksling.
 
-1992
+En tilpasning i skattesystemet som muliggjør lavere skattesatser på arbeid kan bidra til bedre ressursbruk og styrke grunnlaget for verdiskaping, se boks 4.2.
 
-1993
+Endringer i skatt på arbeid – skattesystemets betydning for tilbud av arbeidskraft
 
-1994
+Marginalskatt er den skattesatsen som gjelder for den siste kronen skattyteren har tjent. Hvor mye skatten på arbeidsinntekt øker når lønnen øker med 1 krone, avhenger av hvor høy lønnen er i utgangspunktet. Det skyldes blant annet den progressive trinnskatten og at det gis ulike fradrag, som minstefradrag, personfradrag og eventuelt særfradrag. Marginalskatten er med på å påvirke hvor mange timer en arbeidstaker velger å jobbe. Dersom marginalskatten er høy, kan det svekke arbeidstakernes motivasjon til å øke arbeidsinnsatsen. Slike vridninger av arbeidstilbudet innebærer et ressurstap. Jo høyere skattesatsene er, desto større blir disse vridningene.
 
-1995
+Redusert skattesats på alminnelig inntekt for personer, kombinert med en omlegging fra toppskatt til trinnskatt, har redusert marginalskattesatsen på arbeidsinntekt siden 2013. Samlet marginalskattesats på arbeid er i denne perioden redusert med mellom 1,4 og 3,9 prosentenheter for dem som betaler trinnskatt (de som har minst 184 800 kroner i personinntekt i 2021). For personer som betaler skatt på alminnelig inntekt, men har lavere arbeidsinntekt enn trinnskattegrensen, er marginalskatten redusert med 4,5 prosentheter. Dette er endringer som vil stimulere til økt arbeidsinnsats.
 
-1996
+Når skattesatser settes ned, vil deler av det umiddelbare provenytapet generelt kunne motvirkes av at skatte- og avgiftsgrunnlagene vokser over tid. For skatt på arbeid skyldes dette at flere arbeider mer. Skattelettelser kan dermed ha en viss grad av selvfinansiering. Selvfinansieringsgraden uttrykker hvor mye av skattelettelsen staten får tilbake på grunn av økte skattegrunnlag. Det er stor usikkerhet om graden av selvfinansiering, og den vil variere mellom ulike skatter. Tabellen nedenfor gjengir anslag på selvfinansieringsgrad fra Statistisk sentralbyrås modell LOTTE-Arbeid, under ulike forutsetninger. Eksempelvis innebærer en selvfinansieringsgrad på 6 pst. (som anslått for redusert skattesats på alminnelig inntekt) at om lag 6 mill. kroner av et umiddelbart provenytap på 100 mill. kroner kommer tilbake etter en viss tid som følge av økt arbeidstilbud og dermed høyere skattegrunnlag. Det er stor usikkerhet i anslagene.
 
-1997
+Marginalskatt på lønn ekskl. arbeidsgiveravgift i de ulike trinnene for trinnskatten.<sup>1</sup> 2021
 
-1998
+05J1xt2
 
-1999
+|                     | Personinntekt Kroner | Trinnskatt 2021. Pst. | Marginalskatt 2021. Pst. | Endring i marginalskatt 2013–2021. Pst.-enheter |
+|---------------------|----------------------|-----------------------|--------------------------|-------------------------------------------------|
+| –                   | Under 184 800        | 0,0                   | 20,1                     | -4,5                                            |
+| Trinn 1<sup>2</sup> | 184 800 – 260 100    | 1,7                   | 21,8/31,9                | -2,8/-3,9                                       |
+| Trinn 2             | 260 100 – 651 250    | 4,0                   | 34,2                     | -1,6                                            |
+| Trinn 3<sup>3</sup> | 651 250 – 1 021 550  | 13,2                  | 43,4<sup>3</sup>         | -1,4                                            |
+| Trinn 4             | 1 021 550 og over    | 16,2                  | 46,4                     | -1,4                                            |
 
-2000
+<sup>1</sup> Det er lagt til grunn at skattyter har lønns- eller trygdeinntekt og kun standard fradrag, og at det betales skatt på alminnelig inntekt.
 
-2001
+<sup>2</sup> Det første tallet gjelder for dem som har inntekt under om lag 232 100 kroner (overgang fra sats til øvre grense i minstefradraget).
 
-2002
+<sup>3</sup> For skattytere i tiltakssonen Troms og Finnmark fylke er skattesatsen i trinn 3 i trinnskatten 11,2 pst. Marginalskatten blir dermed 41,4 pst. Endringen i marginalskatt over perioden utgjør -1,4 prosentenheter, som for øvrige deler av landet.
 
-2003
+Finansdepartementet.
 
-2004
+Anslag på selvfinansieringsgrader ved skattelettelser gjennom ulike endringer i skattesatser og -grenser.
 
-2005
+02J1xt2
 
-2006
+| Endring i skattesats eller -grense                     | Selvfinansieringsgrad |
+|--------------------------------------------------------|-----------------------|
+| Redusert skattesats for trinnskatt, trinn 3            | 11 pst.               |
+| Økt innslagspunkt for trinnskatt, trinn 3              | 10 pst.               |
+| Redusert skattesats på alminnelig inntekt for personer | 6 pst.                |
+| Redusert trygdeavgift på lønn/trygd og næringsinntekt  | 5 pst.                |
+| Redusert skattesats for trinnskatt, trinn 2            | 5 pst.                |
+| Økt innslagspunkt for trinnskatt, trinn 2              | 2 pst.                |
+| Økt grense for maksimalt minstefradrag i lønn/trygd    | 1 pst.                |
+| Redusert skattesats for trinnskatt, trinn 1            | 0 pst.                |
+| Økt innslagspunkt for trinnskatt, trinn 1              | 0 pst.                |
+| Økt personfradrag (i kroner)                           | -1 pst.               |
 
-2007
+Statistisk sentralbyrås modell LOTTE-Arbeid og Finansdepartementet.
 
-2008
+Det umiddelbare provenytapet i disse beregningene inkluderer alle skattytere (det vil si lønnstakere, næringsdrivende, trygdede og pensjonister mv.), mens den motvirkende effekten via økt arbeidstilbud i hovedsak bare inkluderer lønnstakere. Økt arbeidstilbud vil også påvirke andre deler av statsbudsjettet, herunder utgifter til folketrygdytelser og inntekter fra selskapsskatt og merverdiavgift. Slike effekter er heller ikke hensyntatt i disse beregningene.
 
-2009
+\[Boks slutt\]
 
-2010
+### Mange står utenfor arbeidslivet
 
-2011
+I 2019 var 19,2 pst. av personer mellom 20 og 66 år utenfor arbeidsstyrken ifølge AKU. Til sammenligning var det kun 3,3 pst. arbeidsledige i denne aldersgruppen. Det er flere årsaker til utenforskap. Figur 4.13 viser at i overkant av 40 pst. av personer utenfor arbeidsstyrken mottar arbeidsavklaringspenger eller uføretrygd.[^82] Om lag 20 pst. har ukjent status. Det er personer som verken mottar stønader fra NAV eller deltar i ordinær utdanning, og de fleste i denne gruppen blir trolig forsørget av familien. De resterende er under utdanning, deltar i arbeidsmarkedstiltak eller mottar AFP, alderspensjon eller andre ytelser fra NAV. Arbeidsuførhet er dermed en svært viktig grunn til at personer står utenfor arbeidsmarkedet i Norge. Siden 1990-tallet har stadig færre av de ikke-sysselsatte vært registrerte arbeidsledige, mens andelen ikke-sysselsatte med nedsatt arbeidsevne har økt. Et bekymringsfullt trekk er at de som står uten arbeid, i større grad er personer som har stått lenge utenfor arbeidsmarkedet eller som aldri har vært i arbeid.[^83]
 
-Kvinner
+Personer 20–66 år som er utenfor arbeidsstyrken.<sup>1</sup> 2019. Prosent
 
-2014
+<sup>1</sup> Tallene omfatter kun personer utenfor arbeidsstyrken. Arbeidsledige regnes som deltakere i arbeidsstyrken, noe som betyr at registrerte arbeidsledige ikke er med. Personer som mottar enten alderspensjon, AFP, arbeidsavklaringspenger eller uføretrygd og samtidig er i jobb, regnes som sysselsatte og er heller ikke med i figuren. Det samme gjelder personer som studerer og samtidig er i jobb. For personer som er registrert i flere aktiviteter/ytelser samtidig, er status prioritert i følgende rekkefølge: deltaker på arbeidsmarkedstiltak, under ordinær utdanning, mottaker av arbeidsavklaringspenger, mottaker av uføretrygd, mottaker av AFP, mottaker av alderspensjon og annet (sosialhjelp, kontantstøtte, ukjent status). En person som både mottar arbeidsavklaringspenger og deltar i et arbeidsmarkedstiltak, vil bli registrert som deltaker på arbeidsmarkedstiltak. Ukjent status er personer utenfor arbeidsstyrken som ikke mottar en stønad fra NAV eller deltar i utdanning eller opplæring (f.eks. hjemmeværende), men kan også omfatte personer som har utvandret fra Norge uten at dette er fanget opp i folkeregisteret.
 
-2015
+SSB, system for persondata (SFP).
 
-2016
+Andel mottakere av helserelaterte trygdeordninger og antall sykefraværsdager per fulltidsansatt.
 
-500000
-2017
+Panel A. Helserelaterte trygdeordninger inkluderer uføretrygd og arbeidsavklaringspenger for Norge.
 
-2018
+Panel B. Antall sykefraværsdager er basert på tall fra AKU som måler om intervjuobjektene var borte fra jobben deler av eller hele referanseuken grunnet sykdom eller skade. Tallene i figuren er ikke korrigert for at AKU-tall som regel undervurderer sykefraværet sammenlignet med administrative data. Nivået på sykefraværsdagene avviker dermed fra tallene OECD bruker i sin landrapport om Norge (OECD Economic Survey – Norway 2019), der OECD gjør slike korrigeringer.
 
-300000
+OECD.
 
-Pensjonsgivende inntekt
+Ifølge OECD har Norge *høyest andel av personer på varige og midlertidige uføreytelser og høyest sykefravær* blant landene i OECD, se figur 4.14. Andelen arbeidsledige er samtidig lavere enn i mange andre land. I OECDs siste landrapport om Norge pekes det på at vi skårer dårligere enn OECD-snittet når det gjelder å inkludere personer med funksjonsnedsettelser i arbeidslivet. Selv om funksjonsnedsettelser ikke nødvendigvis innebærer nedsatt arbeidsevne eller inntektsevne, kan det bidra til å forklare at andelen mottakere av helserelaterte ytelser er høy i internasjonal sammenheng. Andelen mottakere av helserelaterte ytelser økte kraftig på slutten av 1990-tallet og begynnelsen av 2000-tallet, og har siden holdt seg på et høyt nivå. Mens antallet mottakere av uføretrygd, arbeidsavklaringspenger og sykepenger utgjorde om lag 13 pst. av befolkningen i aldersgruppen 18–66 år på midten av 1990-tallet,[^84] var tilsvarende andel om lag 17 pst. i 2019. Mange av dem som har langvarig sykefravær og etter hvert får arbeidsavklaringspenger, ender opp som uføretrygdede. Det er svært få som vender tilbake til arbeidslivet når de først har fått innvilget uføretrygd. Av dem som sluttet å motta uføretrygd i 2019, gikk om lag 75 pst. over til alderspensjon og kun i overkant av 3 pst. over i jobb. Andelen som går ut av uføretrygd og over i arbeid, er lav sammenlignet med andre europeiske land.[^85]
 
-200000
+Økningen i andelen på helserelaterte ytelser har vært særlig stor blant unge under 30 år. Ved utgangen av 2019 var det mer enn 40 000 personer under 30 år som mottok uføretrygd eller arbeidsavklaringspenger. Andelen unge som mottar slike ytelser, har økt med om lag 50 pst. siden 2000. I denne gruppen står mange i fare for å falle varig ut av arbeidsmarkedet.
 
-200000
-100000
+Personer med lite formell utdanning og manglende kvalifikasjoner er overrepresentert blant dem som er arbeidsledige og uføre. Manglende formell kompetanse og ikke fullført videregående utdanning gir store utfordringer med å komme i arbeid. Dette kjennetegner mange unge personer på AAP eller uføretrygd. Denne tendensen ser ut til å ha forsterket seg over tid.[^86]
 
-100000
-1994
+Det er godt dokumentert at økonomiske insentiver har betydning for bruken av helserelaterte trygdeytelser. Det er derfor viktig at skatte- og trygdesystemene er utformet slik at det lønner seg å være i jobb. Ved å begrense tilstrømmingen til helserelaterte trygdeytelser og få flere trygdemottakere tilbake i jobb vil arbeidstilbudet øke og offentlige finanser styrkes. I kapittel 9 omtales regjeringens strategier for å få flere i arbeid.
 
-2002
+## Store endringer i arbeidsmarkedet fremover
 
-2010
+### Fra petroleum til helse og omsorg
 
-12
+Norsk økonomi er åpen mot omverdenen, og handel med utlandet har ført til store næringsomstillinger og økt velstand gjennom mange tiår. Se nærmere omtale i kapittel 2 og 3. Petroleumsnæringen og etter hvert havbruk har vokst frem som viktige eksportnæringer basert på naturressursutvinning. Vi har gått fra å produsere en del industrivarer selv til å importere dem fra utlandet. Dermed har vi fått tilgang til slike varer til langt lavere priser. Det har frigjort kjøpekraft til andre formål, og i særlig grad til tjenester som hotell- og restaurantbesøk, reiser mv. Offentlig sektor har blitt bygget ut. Omstillingene har endret bruken av arbeidskraften vesentlig. Færre jobber i industri, og flere i tjenestenæringene. Parallelt har det vært økende mekanisering og bruk av teknologi. Overgangen til tjenesteytende næringer forsterkes av at konsumet vris fra varer til tjenester når velstanden øker, og det er grunn til å tro at denne vridningen vil fortsette.
 
-0
-2018
-15
-12
+I tiden som kommer, vil investeringsaktiviteten i petroleumsvirksomheten avta. Arbeidskraften som frigis, vil i mange tilfeller ha høy kompetanse og kunne finne annet arbeid raskt, men trolig ikke med like høyt lønnsnivå. Omstillingen vil også kunne bli krevende for ansatte i leverandørindustrien.[^87]
 
-9
-1986
+Den demografiske utviklingen vil gi betydelig økt personellbehov i helse- og omsorgssektoren de neste tiårene. Forskere fra SSB har fremskrevet dette arbeidskraftbehovet i ulike scenarier.[^88] Forutsatt en viss fortsatt bedring i tjenestetilbudet (såkalt standardvekst) på 1 pst. per år vil det i disse fremskrivingene være behov for i overkant av 110 000 flere årsverk i helse og omsorgssektoren i 2035 sammenlignet med 2018, og i underkant av 260 000 flere årsverk i 2060, se figur 11.5 i kapittel 11.
 
-2013
+Disse anslagene innebærer at helse- og omsorgssektoren vil komme til å legge beslag på hhv. 18 og 31 pst. av årsverkene i 2035 og 2060, mot 13 pst. i dag. Selv om kvaliteten og omfanget av helse- og omsorgstilbudet holdes på samme nivå som i dag, vil over halvparten av nye sysselsatte ifølge fremskrivingene måtte komme i denne sektoren frem til 2035, gitt forutsetningene i basisforløpet i denne meldingen. I og med at befolkningen i arbeidsdyktig alder ikke ventes å vokse mellom 2035 og 2060, vil et økt arbeidskraftbehov i helse- og omsorgssektoren måtte dekkes med en betydelig overgang fra andre næringer. En del av det økte behovet vil også kunne dekkes dersom heltidsbruken i sektoren tar seg kraftig opp.[^89] Dersom helsen blant eldre bedres eller vi klarer å iverksette tiltak som reduserer behovet for tjenester som for eksempel ved å ta i bruk ulike former for velferdsteknologi, vil det bremse veksten i sektoren relativt mye. Dersom standarden i helse- og omsorgssektoren holdes på dagens nivå, vil det bremse, men ikke stoppe, veksten i personellbehovet, se nærmere omtale i kapittel 11.
 
-400000
+### Et høyteknologisk arbeidsliv
 
-300000
+Teknologisk utvikling og digitalisering har stor betydning for produktivitetsveksten i økonomien og er derfor en viktig forutsetning for fremtidig velstandsvekst. Digitalisering og automatisering har ført til endringer i både etterspørselsmønstre og produksjonen av varer og tjenester, noe som har bidratt til omstillinger i arbeidslivet. Robotteknologi inntar stadig flere sektorer, og digitale tjenester brer om seg. Ny teknologi vil kunne erstatte noen arbeidsoppgaver, men skaper også nye. Automatisering vil i tillegg kunne frigjøre arbeidskraft som kan brukes andre steder.[^90] Gjennom omstillinger og innovasjon kan arbeidskraftressurser frigjøres og flyttes til potensielt mer produktive og mer lønnsomme arbeidsplasser, som kan danne grunnlag for høyere avlønning. Det er derfor viktig å legge til rette for god omstillingsevne både blant virksomheter og individer, slik at en unngår å låse ressurser inne i virksomheter med lav produktivitet eller at personer blir gående ledige over lengre perioder.
 
-0
-1986
-15
+Kompetansebehovsutvalget pekte på at digitalisering vil få store konsekvenser for kompetansebehovene fremover. Blant annet vil det gi flere yrker et annet innhold og andre kompetansekrav enn i dag. Det er i hovedsak rutinejobber som i størst grad er utsatt for endringer, men også arbeidsoppgaver som krever høyere kompetanse kan bli erstattet med ny teknologi. Selv om risikoen for at mange mennesker mister jobben som følge av automatisering eller digitalisering er lav i Norge, vil mange kunne få nye arbeidsoppgaver, og den teknologiske utviklingen kan innebære at kompetansekravene endres. Blant annet pekte sysselsettingsutvalgets ekspertgruppe på at etterspørselen etter arbeidskraft i økende grad kan komme til å vri seg mot personer med yrkeskompetanse eller høyere utdanning, og at fravær av relevant utdanning i større grad kan redusere mulighetene i arbeidslivet i tiårene fremover. I løpet av de siste ti årene har nesten hele sysselsettingsveksten kommet blant personer med universitets- eller høyskoleutdanning. I den samme perioden har antall sysselsatte med bare grunnskoleutdanning blitt redusert med 16 pst. Utfordringen med å inkludere personer med lav kompetanse er allerede relativt store i Norge. Det kan ha sammenheng med at nivået på de laveste lønningene i arbeidsmarkedet er forholdsvis høyt, og at det er forholdsvis få sysselsatte i yrker med lave eller ingen utdanningskrav.
 
-2012
+Når digitalisering og automatisering fører med seg økt produktivitet, vil prisene kunne reduseres og samlet inntekt og forbruksmuligheter øke. Det vil igjen kunne øke etterspørselen etter varer og tjenester og gi jobbvekst. Se nærmere omtale i boks 4.3. Fordelingen av gevinstene fra bedret produktivitet vil ha betydning for hvor stor veksten blir.[^91] Anslag på totalvirkningen av ny teknologi på sysselsettingen fremover er usikre og varierer mye.
 
-9
+Sysselsettingsvirkningene av ny teknologi
 
-Andel personer med lavinntekt
-1994
+Mekanisering og ulike teknologiske fremskritt har historisk gitt effektivisering av ulike arbeidsoppgaver og produksjonsmetoder, og dermed frigjort arbeidskraft til andre oppgaver, gjennom flere hundre år. Det har endret arbeidslivet betydelig. For eksempel arbeidet 38 pst. av de sysselsatte i jordbruket på begynnelsen av 1900-tallet, mens denne næringen i dag sysselsetter under 2 pst. Næringen produserer likevel mer mat enn den gang som følge av en sterk produktivitetsøkning. Ser vi bakover i historien, er det tydelig at mekanisering og teknologiske endringer har gitt økt spesialisering, men ikke samlet sett færre jobber.
 
-2002
+Økonomisk teori gir ikke et klart svar på hva nettoeffekten av fremtidig teknologisk utvikling på sysselsetting vil bli. Ifølge Acemoglu og Restrepo finnes det to former for teknologisk utvikling med ulik effekt på arbeidsmarkedet.<sup>1</sup> Den første formen for teknologi setter mennesker i stand til å utføre ulike oppgaver raskere og/eller bedre. Eksempler på dette er ulike typer programvare og verktøy (enabling technology). Den andre formen teknologi erstatter mennesker i utførelsen av oppgaver (replacing technology), for eksempel industriroboter.
 
-2010
+Den første typen teknologi øker produktiviteten til arbeidstakerne som bruker teknologien. Den økte produktiviteten bedrer inntektsmulighetene og gir rom for kostnads- og prisreduksjoner. Dermed stiger etterspørselen rettet mot både den bransjen som har innført teknologien, og mot andre bransjer. Denne typen teknologi har utelukkende positive effekter på sysselsettingen.
 
-2018
+Teknologi som erstatter menneskelig arbeidskraft, virker i første runde negativt inn på sysselsettingen. På den annen side øker også denne teknologien produktiviteten, noe som kan bidra til økt samlet etterspørsel og økt sysselsetting. I tillegg vil ny teknologi generelt endre produksjonsprosesser og -metoder og gi opphav til nye produkter og tjenester, slik at det skapes nye jobber.
 
-Figur 5.10 Muligheter i Norge 1980–2020.1
-1
+Totaleffekten på sysselsettingen avhenger dermed av hvilken effekt som er sterkest – erstatningseffekten eller virkningene via produktivitetsforbedring, etterspørselsvekst og fremveksten av nye jobber. Acemoglu og Restrepo finner at erstatningseffekten av ny teknologi har tiltatt i betydning i USA i løpet av de siste tre tiårene, og dermed gått sammen med svak vekst i sysselsettingen. OECD finner derimot at digitalisering og automatisering så langt har gått sammen med høyere sysselsetting i OECD-landene, heller enn lavere.<sup>2</sup>
 
-Listen nedenfor gir en nærmere beskrivelse av indikatorene som er gjengitt i figur 5.10.
-– Forventet levealder: Forventet levealder ved fødsel. 1976–1980, 1996–2000 og 2019.
-– I jobb: Andel sysselsatte. AKU. 15–74 år. Prosent. 1980, 2000 og 2019.
-– Høyere utdanning: Andel personer 16 år og over med universitets- og høyskolenivå som høyeste fullførte utdanning.
-1980, 2000 og 2019.
-– Timer brukt på husarbeid: Antall timer og minutter i løpet av et døgn brukt på husarbeid, vedlikeholdsarbeid og omsorgsarbeid. SSBs tidsbruksundersøkelse. 1970, 1990 og 2010.
-– Andel barn i barnehage: Barnehagedekning, 1–5år. 1980, 2000 og 2019.
-– Matutgifter: Utgifter til matvarer som andel av husholdningenes disponible inntekt. 1978, 2000, 2019.
-– Boutgifter: Utgift til bolig, lys og brensel per husholdning, som andel av forbruksutgifter. 1974–1976, 2000 og 2012.
-– Pensjonsgivende inntekt: Median pensjonsgivende inntekt. Fra 2015 er uføretrygd pensjonsgivende inntekt. 1986–2018.
-2018-kroner.
-– Andel personer med lavinntekt: Andel personer med lavinntekt. EU-skala 60 pst.1986–2018. Prosent.
-Kilde: Statistisk sentralbyrå.
+Forskere har gitt svært ulike anslag på sysselsettingsvirkningene av digitalisering og automatisering. For eksempel anslo Frey og Osborne i 2013 (med senere oppdatering i 2017) i en mye sitert studie at nesten halvparten av jobbene i det amerikanske arbeidsmarkedet kunne erstattes av digitalisering eller automatisering i løpet av 10 til 20 år.<sup>3</sup> Med samme metode ble det anslått at om lag en tredjedel av jobbene i Norge kunne erstattes.<sup>4</sup> Disse studiene har blitt kritisert for å overdrive antallet jobber som kan erstattes, ved at de tar utgangspunkt i at hele yrkesgrupper vil forsvinne som følge av automatisering. Arntz m.fl. argumenter for at en slik tilnærming overser at selv yrker med høy risiko for automatisering inneholder oppgaver som vanskelig kan automatiseres.<sup>5</sup> Nedelkoska og Quintini anslår for eksempel at fremover har kun om lag 14 pst. av eksisterende jobber i OECD-land høy risiko for å forsvinne som følge av ny teknologi, og at om lag en tredjedel av eksisterende jobber vil endres med nye arbeidsoppgaver og arbeidsformer.<sup>6</sup> Ifølge Nedelkoska og Quintini er andelen av jobber som kan forsvinne som følge av automatisering lavest i Norge ved at kun 6 pst. av jobbene har høy risiko for å bli erstattet av teknologi. Anslagene for hvor stor andel av jobbene som kan forsvinne sier likevel ingenting om hvor mange jobber som vil bli skapt fremover. De kan derfor ikke brukes til å anslå den samlede sysselsettingseffekten av ny teknologi.
 
-eldenes inntekter og sønnene og døtrenes utfall
-langs flere sosioøkonomiske variabler, herunder
-inntekt, sysselsetting, familieformasjon og dødelighet. For gutter født i perioden 1952–1975 har
-det vært en relativ stabil utvikling i inntektsmobili-
+<sup>1</sup> Acemoglu, D. & P. Restrepo (2019). Automation and new tasks: How technology displaces and reinstates labor. *Journal of Economic Perspectives*. 33(2): 3–30.
 
-teten, mens den har falt for jenter i de samme
-kohortene. Svekket inntektsmobilitet blant jenter
-må ses i sammenheng med kvinners inntog i
-arbeidsmarkedet som løftet inntektsmobiliteten
-for kvinner født på 50-tallet. Uavhengig av kjønn
+<sup>2</sup> OECD (2019). *OECD Employment Outlook 2019 – The Future of Work.* Paris: OECD Publishing.
 
-[Side 140]
+<sup>3</sup> Frey, C.B. & M.A. Osborne (2017). The future of employment: How susceptible are jobs to computerisation? *Technological Forecasting and Social Change*. 114(C): 254–280.
 
-138
+<sup>4</sup> Pajarinen, M., P. Rouvinen & A. Ekeland (2015). Computerization threatens one-third of Finnish and Norwegian employment. *ETLA Briefs*. Nr. 34. The Research Institute of the Finnish Economy.
 
-2020–2021
+<sup>5</sup> Arntz, M., T. Gregory & U. Zierahn (2017). Revisiting the risk of automation. *Economics Letters.* 159(Juli): 157–160.
 
-Meld. St. 14
-Perspektivmeldingen 2021
+<sup>6</sup> Nedelkoska, L.& G. Quintini (2018). Automation, skills use and training. *OECD Social, Employment and Migration Working Papers*. Nr. 202.
 
-finner studien samtidig at det har vært en gradvis
-forverring i den økonomiske mobiliteten for de
-som er født i de fattigste familiene. Et eksempel er
-sysselsetting: For gutter født i 1952 som tilhørte
-de 5 pst. av husholdningene med lavest inntekt,
-var sannsynligheten for sysselsetting i alderen
-34–40 år 9 pst. lavere enn for de som tilhørte de 5
-pst. av husholdningene med høyest inntekt. For
-barn født i 1975 var denne forskjellen økt med 10
-prosentenheter, til 19 pst.
-Graden av inntektsmobilitet varierer ikke bare
-mellom de ulike inntektsgruppene. Én studie
-viser at det også er synlige forskjeller i inntektsmobiliteten på tvers av kommuner, særlig for barn
-som vokser opp i lavinntektsfamilier.28,29 Studien
-viser at inntektsmobiliteten, i absolutt forstand, er
-lavere i mer sentrale kommuner enn i mindre sentrale kommuner. Studien fra 2018 viser at kommunene med høyest absolutt mobilitet var konsentrert i vestlandsfylkene Rogaland, Hordaland,
-Sogn og Fjordane og Møre og Romsdal. Dette er
-kommuner hvor inntektene har økt forholdsvis
-28
+\[Boks slutt\]
 
-Nordberg-Schultz, M. & S. Østhus (2018). Geografiske forskjeller i inntektsmobilitet i Norge. Samfunnsøkonomisk
-analyse. Rapport nr. 31-2018.
-29
-Studien er basert på personer født i årene 1978–1985.
+En lav andel av jobbene i det norske arbeidsmarkedet er industrijobber eller andre jobber som er relativt enkle å automatisere. Norge har allerede gjennomført mye digitalisering og automatisering som venter i andre land. Det gjenspeiles i at en høy andel av jobbene er ikke-rutinejobber og har høyt innslag av IKT, se figur 4.15.
 
-mye de siste 30 årene, blant annet som følge av
-petroleumsvirksomheten. Studien viser også at
-kommunene med høy inntektsmobilitet ofte
-hadde mindre inntektsulikhet, mindre frafall fra
-videregående opplæring, mindre voldskriminalitet
-og færre enslige forsørgere.
+Andel ikke-rutinebaserte jobber og IKT-intensitet i arbeidsoppgavene, 2012 eller 2015.<sup>1</sup>
 
-5.5
+<sup>1</sup> Figuren viser korrelasjoner mellom ikke-rutinejobber (y-aksen) og jobber med høyt innslag av IKT (x-aksen). β viser helningen på kurven.
 
-Økonomisk ulikhet, tillit og
-samfunnsinstitusjonenes
-funksjonsmåte
+OECD (2019). Economic Surveys: Norway 2019.
 
-I faglitteraturen er det gjort flere forsøk på å
-belyse mulige sammenhenger mellom fordelingen av økonomiske ressurser og andre samfunnsforhold som for eksempel graden av tillit, politisk
-polarisering og økonomisk vekst. Det er krevende
-å avdekke slike koblinger, blant annet fordi man
-må kontrollere for et bredt spekter av bakenforliggende faktorer. Stor institusjonell variasjon mellom land kan også innebære at resultater fra ett
-land ikke er direkte overførbare til et annet.
-En studie av et utvalg OECD-land avdekker en
-samvariasjon mellom inntektsulikheten i et land
-og graden av inntektsmobilitet, se figur 5.11. Som
-figuren viser, er det oftere en svakere sammen-
+Digitaliseringen påvirker kompetanse- og lønnsfordelingen i arbeidsmarkedet. Parallelt med den teknologiske utviklingen i de fleste land har vi sett en kraftig oppgang i andelen arbeidstakere med høyere utdanning. Etterspørselen etter arbeidskraft med utdanning på grunnskolenivå eller lavere har samtidig holdt seg oppe, blant annet som følge av vekst i servicenæringene. Utviklingen henger både sammen med at forbrukerne etterspør tjenester fra servicesektoren i takt med velstandsøkningen, og med at produksjonen i disse næringene til nå har vist seg å være nokså uberørt av automatiseringen. Jobbene krever kundekontakt og er ikke rutinepregede. Eksempler er ufaglært arbeidskraft innenfor eldreomsorg og i barnehager. Samtidig har digitalisering begynt å erstatte rutinejobber som krever noe kompetanse, blant annet oppgaver innenfor regnskapsføring og enklere saksbehandling. Polarisering i arbeidsmarkedet ved at «jobber i midten» forsvinner, ser vi i de fleste OECD-land. I Norge er det fremdeles forholdsvis høy etterspørsel etter visse grupper i midtsjiktet i kompetansehierarkiet, slik som håndverkere og helsefagarbeidere. En studie fra Fafo finner en viss støtte for at det har forekommet polarisering i det norske arbeidsmarkedet i perioden 2000–2010, men ikke i årene etter.[^92]
 
-Inntektsulikhet og inntektsmobilitet
-Inntektselastisitet mellom far og sønn
-0,8
-COL
-0,7
-BRA
+Det er usikkert hvordan den teknologiske utviklingen vil påvirke arbeidsmarkedet fremover. Ved en eventuelt økt tendens til polarisering ved at jobbmulighetene for personer med middels kvalifikasjoner svekkes, kan arbeidstakere med denne typen kompetanse måtte ta jobber som i utgangspunktet krever lavere kompetanse. Det øker konkurransen om disse jobbene. Personer som stiller svakere på arbeidsmarkedet – personer uten fullført videregående opplæring, flyktninger og asylsøkere samt personer med ulike helseutfordringer eller hull i CV-en – kan dermed bli enda mer utsatt.
 
-UNG
+Når arbeidslivet skal ta i bruk ny teknologi, er det viktig at arbeidstakere, også de med høyere utdanning, oppgraderer og fornyer sin kompetanse. Det vil bidra til at flere vil ha kvalifikasjoner som er tilpasset arbeidsgivernes behov. En slik utvikling av kompetansen vil lette nødvendige omstillinger i arbeidsmarkedet og bidra til økt andel sysselsatte i befolkningen.
 
-0,6
+### Endringer i arbeidsforhold
 
-KIN
+Endringene i arbeidslivet som følge av ny teknologi kan endre ikke bare hvilke typer jobber som finnes, men også forholdende på arbeidsplassen. I et langsiktig historisk perspektiv har den teknologiske utviklingen ført til bedre arbeidsforhold. Farlige og belastende arbeidsoppgaver har blitt mekanisert og automatisert. Teknologi- og produktivitetsutvikling som har gitt grunnlag for vekst, har også ført til at arbeidstiden har blitt satt ned. Hensynet til arbeidstakernes sikkerhet og helse er tillagt mer vekt. Å slippe fysisk tungt eller risikofylt arbeid gjør det lettere for eksempel for eldre å stå lenger i arbeid.
 
-TYS
+Det er nå økende oppmerksomhet internasjonalt om at nye forretningsmodeller som følger i kjølvannet av dagens teknologiske utvikling, slik som plattformøkonomi (delingsøkonomi mv.), svekker rettighetene til dem som arbeider. Et eksempel er at det oppstår en gråsone mellom det å være selvstendig næringsdrivende og arbeidstaker I en del land har slike gråsonearbeidere svake rettigheter, eller deres rettigheter er uklare.
 
-FRA
-TSJ
-STB
-ITA
-USA
-ØST
-NED
-IRL
-POR
-BEL
-OECD24
+Omstilling i retning av høyere sysselsetting i tjenestenæringene kan også innebære endrede arbeidsforhold. I mange OECD-land har de som arbeider i tjenestenæringene usikker tilknytning til arbeidslivet, varierende arbeidstid eller er undersysselsatt. Organisasjonsgraden i slike næringer er ofte svak. Forskyvning fra industri til tjenestenæringer har dermed flyttet arbeidstakere over i mer kortvarige eller usikre jobber i en del land.
 
-0,5
-0,4
-0,3
+Det er så langt få tegn til at økt ustabilitet og løse tilknytningsformer har satt sitt preg på norsk arbeidsliv.[^93]<sup>,</sup>[^94]<sup>,</sup>[^95] Vi har blant annet forholdsvis streng regulering av adgangen til å ansette midlertidig, og organisasjonsgraden er høyere i Norge enn i mange andre land. Det er grunn til å tro at reguleringer, fagorganisering og partssamarbeid forebygger tendensene vi har sett i andre land på dette området. Regjeringen har satt ned et utvalg som skal vurdere bruken av ulike tilknytningsformer i arbeidslivet, blant annet for å kunne møte en fremtidig utvikling på dette området også i Norge.
 
-KAN
-
-SVE
-0,2
-
-IND
-CHI
-ARG
-
-HEL
-
-FIN
-NOR
-
-0,1
-
-DAN
-
-0,0
-0
-
-10
-
-20
-
-30
-
-40
-
-50
-
-60
-
-70
-
-Gini-indeks for inntekt etter skatt
-
-Figur 5.11 Inntektselastisitet1 mellom far og sønn og Gini-indeks for inntekt etter skatt.2
-1
-
-Inntektselastisiteten antar enn verdi mellom 0 og 1 og er her et mål på samvariasjonen mellom far og sønns inntekt i en gitt alder. En høy elastisitet mellom far og sønns inntekt innebærer at sønner av fedre med høy (lav) inntekt ofte selv har høy (lav) inntekt i voksen alder, og at denne samvariasjonen er sterk relativ til variasjonen i foreldres inntekt. Høy elastisitet utrykker følgelig
-lav mobilitet mellom generasjoner. En lav elastisitet peker i retning av høy mobilitet.
-2
-Gini-indeksen beskriver inntektsfordelingen i det aktuelle landet på midten av 1980-tallet eller begynnelsen av 1990-tallet. Figuren
-antyder at det er svakere sammenheng mellom far og sønns inntekt i en gitt alder, i land hvor ulikheten (Gini-indeksen) er lav.
-Kilde: OECD (2018). A Broken Social Elevator? How to Promote Social Mobility.
-
-[Side 141]
-
-2020–2021
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-heng mellom far og sønns inntekt som voksne i
-land med små inntektsforskjeller (for eksempel
-Danmark, Finland og Norge), enn i land med
-store inntektsforskjeller (for eksempel Brasil,
-Kina og USA). Det kan være flere årsaker til dette.
-For det første innebærer større inntektsspredning
-at man må gjøre et større inntektshopp for å
-utvise mobilitet. For det andre viser OECD30 at
-befolkningens utdanningsvalg påvirkes av inntektsulikheten: Gjennomsnittsmål for OECD-landene viser at en økning i inntektsulikheten reduserer sannsynligheten for at et barn fra en familie
-med lav utdanning gjennomfører høyere utdanning. I land hvor ulikheten er høy, pleier også
-matematikk- og leseferdighetene å være lavere
-blant barn med lavt utdannede foreldre. OECD
-finner også negativ samvariasjon mellom inntektsulikhet og arbeidsmarkedstilknytning, det vil
-si at høyere ulikhet går sammen med en lavere
-sannsynlighet for at personer med lavt utdannede
-foreldre har lønnsinntekt.
-Økonomisk vekst er en sentral forutsetning
-for økt levestandard. Økonomisk vekst alene er
-imidlertid ikke tilstrekkelig for å sikre en likere
-fordeling. Forholdet mellom økonomisk vekst og
-fordeling er viet mye oppmerksomhet. I de nordiske landene har man i lang tid klart å kombinere
-økonomisk vekst og relativt jevn fordeling av inntektene. I andre land, som for eksempel USA, har
-medianinntekten nesten ikke økt siden 1990,
-mens de høyere inntektene har økt markant og
-den økonomiske veksten har vært relativt høy.
-Forholdet mellom økonomisk vekst og fordeling
-er sammensatt og påvirkes av sosiale og institusjonelle forhold i det enkelte land. På den ene siden
-kan utsiktene til høy fortjeneste styrke insentivene til å jobbe, investere i humankapital, ta risiko
-og drive frem innovasjon. På den andre siden kan
-store inntektsforskjeller blant annet føre til underinvestering i utdanning. Det gjør isolert sett at
-den samlede økonomiske aktiviteten blir lavere.
-Mellommenneskelig tillit og tillit til styringsinstitusjoner er viktig for den sosiale bærekraften i
-et samfunn. Gjennom koronapandemiens første
-faser har flere land med høyere mellommenneskelig tillit og tillit til styringsinstitusjoner
-hatt mindre omfattende smittespredning og lavere
-dødelighet, enn i land hvor tilliten er lav. Samhold
-og tillit reduserer kostnadene til kontroll og rettshåndhevelse og legger til rette for at markeder,
-demokrati og rettsstat kan fungere effektivt.
-
-I en rekke OECD-land har man over tid observert avtakende tillitsnivåer. Om dette er direkte
-resultat av økende inntektsulikhet, er imidlertid vanskelig å stadfeste. En studie fra IMF som baserer
-seg på data fra USA og en rekke europeiske land,
-konkluderer likevel med at økonomisk ulikhet har
-tydelig innvirkning både på graden av mellommenneskelig tillit og tilliten til styringsinstitusjonene
-i et land, særlig hvis det oppstår store forskjeller
-mellom personer med ellers like kvalifikasjoner.31
-Store forskjeller i de sosioøkonomiske rammebetingelsene i et samfunn kan også gi enkeltpersoner makt og innflytelse som strider mot demokratiske idealer. Studier fra USA viser for eksempel at politikkutfall i liten grad sammenfaller med
-de politiske preferansene til personer med lave
-inntekter.32,33 Ulik ivaretakelse av politiske
-interesser på tvers av økonomiske skillelinjer
-trekkes frem som en mulig forklaring på økende
-mistillit mot de sentrale amerikanske styringsinstitusjonene. Enkelte studier har også knyttet økt
-inntektsulikhet opp mot gryende mistillit mot
-internasjonale organisasjoner og samarbeidsavtaler, og økt innslag av proteksjonistisk politikk i
-noen land.34 Andre peker på at økt ulikhet reduserer samfunnets sammenbindingskrefter (den sosiale kohesjonen35), samfunnsmedlemmenes opplevelse av «å være i samme båt» og deres støtte til
-kollektive prosjekter.
-Oppslutningen om sentrale styringsinstitusjoner avhenger av at befolkningen kan orientere seg
-om samfunn og politikk. Informasjonskløfter oppstår når folk har ulik tilgang på relevant informasjon. Digital teknologi er i dag blitt avgjørende for
-informasjonstilgang på mange områder. Studier
-peker på at digital kompetanse og digitale brukermønstre i noen grad følger sosiale bakgrunnsvariabler, særlig utdanning, og at dette kan bidra til
-forskjeller i enkeltgruppers gjennomslagskraft i
-det politiske systemet.36 Fra skoleåret 2020/2021
-31
-
-32
-33
-
-34
-
-35
-36
-
-30
-
-OECD (2015). In it Together: Why Less Inequality Benefits
-All. Paris: OECD Publishing.
-
-139
-
-Gould, E. & A. Hizjen (2016). Growing apart, losing trust?
-The impact of inequality on social capital. IMF Working
-Paper Series. Nr. 16/176.
-Gilens, M. (2009). Preference gaps and inequality in representation. PS: Political Science and Politics. 42(2): 335–341.
-Gilens, M. & I. B. Page (2014). Testing Theories of American Politics: Elites, Interest Groups, and Average Citizens.
-Perspectives on Politics. 12(03): 564–581.
-Mayda, M.A. & D. Rodrik (2005). Why are some people
-(and countries) more protectionist than others? European
-Economic Review. 49(6): 1393–1430.
-Kohesjon er en vid samlebetegnelse for begreper som samhold, samhørighet og samfunnsmessigsolidaritet.
-Eimhjellen, I. & J. Ljungren (2017). Kollektiv handling i
-digitale medier: Nye digitale skillelinjer? Senter for
-forskning på sivilsamfunn og frivillig sektor. Rapport
-2017:3.
-
-[Side 142]
-
-140
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-tas nye læreplaner for grunnskolen og videregående opplæring i bruk. Læreplanene legger opp til
-å styrke elevenes digitale ferdigheter og vektlegger kritisk tenkning og digital dømmekraft.
-Nordmenn og nordiske borgere har generelt
-stor tillit til ulike politiske institusjoner sammenlignet med andre europeere, men også hos oss
-har tilliten falt. Flere forskere har påpekt at det er
-kortere avstand mellom politikere og befolkningen i de nordiske landene enn i en del europeiske
-land, og at høye tillitsnivåer i noen grad kan forklares av disse landenes egalitære kulturer, og
-relativt små forskjeller i kombinasjon med sjenerøse velferdsordninger. Til tross for at nordmenn
-er i tillitstoppen i Europa, er det imidlertid synlige
-forskjeller i tilliten til de politiske institusjonene.
-Personer med lav utdanning og lave inntekter har
-generelt lavere tillit til styringsinstitusjonene enn
-de med høyere utdanning og høyere inntektsnivåer. Mellommenneskelig tillit og tillit til styringsinstitusjonene er også vesentlige forutsetninger for oppslutningen om likhetsskapende institusjoner som den norske velferdsmodellen.37 I den
-norske modellen rettferdiggjør inntektssikringsordningene og utjevnende velferdstjenester et forholdsvis høyt skattenivå. Dersom velferdssystemets evne til å jevne ut forskjeller i muligheter,
-deltakelse og levekår reduseres, kan også oppslutningen om skattenivået svekkes.38
-
-5.6
-
-Strategier for å skape muligheter,
-motvirke ulikhet og utenforskap
-
-Regjeringen vil fortsette å jobbe for et samfunn
-med tillit, små forskjeller og muligheter for alle.
-Blir ulikheten i fordelingen av de økonomiske ressursene for stor, kan dette bidra til å forringe den
-enkeltes muligheter i livet og svekke viktige samfunnsinstitusjoner. Det er derfor et mål å redusere
-ulikhet og øke mulighetene for den enkelte til å
-delta og bidra i arbeids- og samfunnsliv.
-Regjeringens strategi for å bevare et samfunn
-med små forskjeller er presentert i Granavoldenplattformen og i flere stortingsmeldinger, og fulgt
-opp i de årlige budsjettene. Regjeringen prioriterer å bekjempe fattigdom, særlig blant barnefamilier. Regjeringen har målrettet tatt tak i faktorene
-som bidrar til utenforskap og inntektsulikhet, og
-systematisk prioritert kunnskap, kompetanse og
-tiltak rettet mot de som står utenfor arbeidslivet.
-37
-38
-
-NOU 2017: 2 Integrasjon og tillit.
-NOU 2009: 10 Fordelingsutvalget.
-
-2020–2021
-
-Statistikken viser at det er en klar sammenheng
-mellom økonomisk utenforskap og deltakelse i
-arbeidslivet. For å beholde et samfunn med små
-forskjeller er det avgjørende at de som kan
-arbeide, i størst mulig grad er i jobb. Utdanning
-gir kvalifikasjoner for å delta i arbeidsliv og grunnlag for sosial mobilitet. I et ulikhetsperspektiv er
-det også viktig at alle har grunnleggende kompetanse og ferdigheter, og at skole- og utdanningssystemet gir folk de kvalifikasjonene som arbeidslivet etterspør. Innvandrere er overrepresentert i
-lavinntektsstatistikken. Blant enkelte innvandrergrupper er utdanningen og sysselsettingen lav.
-God integrering er et viktig tiltak mot ulikhet og
-utenforskap, og utdanning betyr mer for sysselsetting i innvandrergruppen enn selve innvandringsbakgrunnen. En vellykket integreringspolitikk er
-avgjørende for bærekraften i vårt velferdssamfunn, se nærmere omtale i kapittel 9. Regjeringen
-tar sikte på å legge frem en stortingsmelding med
-en helhetlig politikk for å forebygge utenforskap
-og fremme inkludering av flere i arbeids- og samfunnsliv våren 2021.
-Regjeringen vil følge opp FNs bærekraftsmål
-og egne målsetninger om å bevare et samfunn
-med små forskjeller og muligheter for alle med
-følgende strategi:
-– Tidlig innsats som metode: Barn og unge som
-sliter må få hjelp tidlig, slik at ingen blir
-hengende etter. Tidlig innsats i barnehage og
-skole er nøkkelen til kunnskap og mestring.
-– Flere må fullføre og bestå: I et samfunn som krever stadig mer formell kompetanse er det nødvendig at flere elever fullfører og består videregående opplæring. Regjeringen har som mål at
-9 av 10 skal fullføre og bestå i 2030.
-– Lære hele livet: Skolesystemet skal gi alle en
-god grunnutdanning og den nødvendige kompetansen for å delta i arbeidslivet. Muligheter
-for kompetanseutvikling i løpet av arbeidslivet
-er viktig for at flere skal kunne stå lenger i jobb.
-– Høy sysselsetting og lav ledighet: Høy sysselsetting og et fleksibelt arbeidsliv er viktig for samlet verdiskapning og avgjørende for å redusere
-andelen som lever med lavinntekt. Inntektssikringsordningene må også utformes slik at
-de stimulerer til arbeid.
-– Vellykket integrering: Det viktigste for innvandrernes integrering er å styrke norskkunnskapene og kvalifikasjonene slik at de kan delta og
-bidra i arbeid og samfunnslivet.
-– Utjevning av sosiale helseforskjeller: Tiltak skal
-vurderes med hensyn til hvordan de påvirker
-livskvaliteten og helse i befolkningens og den
-sosiale fordelingen av helse.
-
-[Side 143]
-
-2020–2021
-
-–
-
-–
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-Et godt og effektivt skattesystem: Skattesystemets viktigste bidrag til omfordeling er å
-finansiere brede og gode velferdstjenester og
-ordninger til sikring av inntekt. Skattesystemet
-skal også være vekstfremmende og legge til
-rette for styrket konkurransekraft og at det
-skapes flere nye og lønnsomme arbeidsplasser.
-Et velfungerende trygdesystem: Trygdeordningene skal være et sosialt sikkerhetsnett. Samti-
-
-–
-
-141
-
-dig må de ikke legge hindre i veien for deltakelse i arbeidslivet.
-Høy tillit og åpenhet: Høy tillit, både mellom
-folk og til myndigheter, er viktig for en velfungerende økonomi og for den enkeltes livskvalitet. Åpenhet om myndighetenes arbeid bidrar
-til at befolkningen har tillit til beslutningene
-som tas.
-
-[Side 144]
-
-142
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-2020–2021
-
-6 Grønn fremtid
-6.1
-
-Innledning
-
-Verdens befolkning og inntekt per innbygger har
-økt sterkt gjennom det siste århundret, og det har
-vært en betydelig nedgang i antallet personer som
-lever i ekstrem fattigdom. Samtidig har presset på
-verdens naturgrunnlag økt gjennom nedbygging
-og omforming av naturområder, utslipp av klimagasser og forurensning av vann, jord og luft. Den
-globale gjennomsnittstemperaturen har økt med
-om lag 1 °C siden førindustriell tid. Om lag ¾ av
-jordas landareal er betydelig endret av mennesker, og artsmangfoldet blir redusert raskere enn
-noen gang før i menneskenes historie. Verdens
-befolkning ventes å øke fra 7,8 mrd. i dag til om
-lag 10 mrd. i 2050, for deretter mer eller mindre å
-flate ut. FN mener global matsikkerhet er blant de
-største utfordringene.
-
-FNs 17 bærekraftsmål dreier seg om å sikre at
-fattigdom utryddes og velstanden økes, samtidig
-som klima- og miljøutfordringene løses, se boks
-6.1. Dette krever at de som forurenser eller på
-andre måter forringer naturen, stilles overfor
-avgifter, kvotepriser eller andre reguleringer som
-gjør at miljøbelastningene begrenser seg til et miljømessig bærekraftig nivå. På noen områder har
-Norge oppnådd gode resultater, mens det på
-andre områder er et godt stykke igjen. Dette gjelder ikke minst de to største globale miljøutfordringene – klimaendringer og tap av naturmangfold.
-Mangelfull regulering av markeder resulterer i
-overforbruk og overbelastning av en del naturressurser. Strategier for å gjøre utviklingen bærekraftig, ofte omtalt som grønn vekst, bygger på at økonomiske beslutninger må ivareta miljøhensyn slik
-at nytten av å bruke ressursene veies mot skaden
-på miljøet, og slik at atmosfæren og økosys-
-
-Boks 6.1 Miljødimensjonen i bærekraftsmålene
-fold og punkt 6.7 om forurensninger har begge
-FNs 2030-agenda omfatter de 17 bærekraftsmåtilknytning til bærekraftsmålene 14 og 15. Andre
-lene, med 169 tilknyttede delmål, som skal intebærekraftsmål har også betydning for miljøgrere den økonomiske, sosiale og miljømessige
-spørsmål. Det gjelder mål 6 om å sikre bæredimensjonen i bærekraftig utvikling. Noen av
-kraftig vannforvaltning og tilgang til gode sanimålene handler eksplisitt om å løse påtrengende
-tærforhold for alle, og mål 12 om å sikre bæremiljøutfordringer:
-kraftig produksjon og forbruk. I tillegg omhand– Mål 13 består i å handle umiddelbart for å
-ler mål 7 og 11 henholdsvis pålitelig, bærekrafbekjempe klimaendringene og konsekventig og moderne energi til en overkommelig pris
-sene av dem.
-for alle og bærekraftige byer og bosettinger. Mål
-– Mål 14 handler om å bevare og bruke havet
-16 om regelstyrte samfunn med blant annet klaog marine ressurser på en måte som fremgeadgang, åpne institusjoner, involverende
-mer bærekraftig utvikling.
-beslutningsprosesser og allmenn tilgang til
-– Mål 15 dreier seg om å beskytte, gjenoppinformasjon, er også viktig for klima og miljø. I
-rette og fremme bærekraftig bruk av økotillegg finnes mange klima- og miljørelaterte delsystemer, sikre bærekraftig skogforvaltning,
-mål under andre bærekraftsmål, på samme måte
-bekjempe ørkenspredning, stanse og reversom de direkte miljørettede målene har delmål
-sere landforringelse samt stanse tap av artssom integrerer den sosiale og økonomiske
-mangfold.
-dimensjonen.
-I punktene 6.2–6.5 omtales utfordringer knyttet
-til bærekraftsmål 13. Punkt 6.6 om naturmang-
-
-[Side 145]
-
-2020–2021
-
-143
-
-Meld. St. 14
-Perspektivmeldingen 2021
-
-temene fortsatt kan gi grunnlag for menneskers
-velferd.
-Dette kapitlet drøfter sentrale miljøutfordringer: klimaendringer, tap av naturmangfold og forurensninger. Global oppvarming kan få store
-negative konsekvenser hvis utviklingen ikke snus.
-Punktene 6.2–6.4 handler om klimautfordringen,
-mens punkt 6.5 dreier seg om å avdekke og redusere klimarisiko i Norge. Naturmangfoldet er
-menneskers livsgrunnlag, og forringelse av dette
-grunnlaget skjer mange steder i et høyt og
-økende tempo. Forurensing av luft, jord og hav
-skaper store kostnader både lokalt og internasjonalt. Punkt 6.6 handler om tap av naturmangfold
-og punkt 6.7 om forurensninger. Felles for flere av
-miljøutfordringene er at det er krevende og ofte
-kostbart å gjøre noe med dem på kort sikt, men
-enda dyrere hvis håndteringen skyves ut i tid. Selv
-om den samlede gevinsten for verden er større
-enn kostnadene ved tiltakene, vil kostnadene og
-gevinstene ofte være ulikt fordelt. Det gjelder særlig om miljøproblemet er av global karakter og om
-størstedelen av gevinstene kommer langt frem i
-tid.
-
-6.2
-
-Klimautfordringen
-
-Utslipp av klimagasser har over tid bidratt til å øke
-den globale gjennomsnittstemperaturen. FNs
-klimapanel vurderer den største delen av temperaturøkningen til å skyldes utslipp av klimagasser.
-Siden førindustriell tid, ofte betegnet som fra
-omkring 1850, har konsentrasjonen av CO2 økt
-sterkt,1 og den globale gjennomsnittstemperaturen har økt med om lag 1 °C. Dersom dagens globale utslippstrend fortsetter, vil det kunne ha betydelige negative virkninger. Å redusere verdens
-samlede utslipp i tråd med Parisavtalen og FNs
-bærekraftsmål vil derfor være viktig for å hindre
-svekkelse av livsgrunnlaget for mennesker, dyr og
-planter og gi store gevinster for verden.
-Utslipp av klimagasser er nært knyttet til økonomisk aktivitet. Sterk vekst i inntekt per innbygger kombinert med høy befolkningsvekst har
-krevd økt bruk av energi og landareal. Siden 1950
-er verdens energiforbruk om lag femdoblet. I
-samme periode har verdens befolkning blitt rundt
-tre ganger større. Det aller meste av veksten i
-energiforbruk er kommet fra fossile kilder.
-Utslipp av CO2 ved bruk av fossil energi samt
-1
-
-Økning fra 280 ppm. i førindustriell tid til over 400 ppm.
-Ppm står for parts per million, og 400 ppm. tilsvarer 0,04
-pst.
-
-Utslipp av klimagasser
-A. Globale utslipp av klimagasser
-Mrd. tonn CO2-ekvivalenter
-80
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-
-0
-
-0
-
-1970 1980 1990 2000 2010 2020 2030 2040 2050
-
-B. Utslipp av klimagasser
-Tonn per innbygger
-25
-
-25
-
-20
-
-20
-
-15
-
-15
-
-10
-
-10
-
-5
-
-5
-0
-
-0
-USA
-
-Kina
-
-EU
-
-Verden
-
-Historiske utslipp og fremskriving
-2 graders bane
-1,5 graders bane
-
-Figur 6.1 Utslipp av klimagasser
-Kilder: UNEP og Finansdepartementet.
-
-1990
-
-2017
-
-India
+Arbeidsinnvandringen har økt produksjonskapasiteten i norsk økonomi og løftet verdiskapingen. For mange har utslagene av arbeidsinnvandringen på arbeidsforholdene imidlertid også vært merkbare. Visse grupper har blitt utsatt for konkurranse som har svekket deres lønnsutvikling og sysselsetting, se omtale i punkt 4.3.1. I andre tilfeller kan økt tilgang på arbeidskraft gjennom arbeidsinnvandring ha løftet etterspørselen etter visse yrkesgrupper blant nordmenn. Dette gjelder særlig høyt utdannede grupper som utfyller kompetansen til arbeidsinnvandrerne.
+
+For å hindre uakseptable lønns- og arbeidsvilkår for grupper av innvandrere og konkurransevridning til ulempe for bedrifter med norske arbeidstakere, har flere tariffavtaler innen ulike bransjer blitt allmenngjort til å omfatte alle arbeidstakere. En slik allmenngjøring bidrar til å holde lønningene oppe og sikrer innvandrere avlønning mer på linje med innenlandske arbeidstakere.
+
+Næringer med stor andel av utenlandske arbeidstakere har også utfordringer knyttet til arbeidslivskriminalitet. Som del av regjeringens *Strategi mot arbeidslivskriminalitet*, som ble lagt frem i 2015, revidert i både 2017 og i 2019 og som skal revideres i 2021, legges det bl.a. vekt på målrettet informasjon til utenlandske arbeidstakere og virksomheter som utfører oppdrag i Norge for å forebygge arbeidslivskriminalitet og useriøse arbeidsforhold. Et viktig mål er at utenlandske arbeidstakere kjenner sine rettigheter og plikter, vet hva de kan kreve av sin arbeidsgiver, samt hvilke rettigheter de har til bistand og beskyttelse dersom de er utsatt for straffbare forhold. For å få bukt med arbeidslivskriminalitet legger strategien også vekt på samarbeid med partene i arbeidslivet, bevisstgjøring av forbrukere og innkjøpere i privat og offentlig sektor, kontroll og oppfølging fra offentlige organer, bedring i registreringsordninger og identitetsforvaltning, samt internasjonalt samarbeid.
+
+### Omstillingsdyktigheten i det norske arbeidsmarkedet
+
+Gjennom omstilling oppnår vi høyere produktivitet, og det norske arbeidsmarkedet har over tid vist seg å være omstillingsdyktig. Om lag 10 pst. av jobbene skiftes ut årlig.[^96] Omstillingsdyktigheten viste seg blant annet etter oljeprisfallet i 2014. Også etter pandemien kan det være nødvendig at deler av næringslivet omstilles. Det er en styrke ved den norske arbeidslivsmodellen at det er forholdsvis enkelt for bedrifter å nedbemanne når de har behov for det, og at vi har gode trygdeordninger for å fange opp arbeidstakere som blir rammet. På den måten fremmes omstillinger, samtidig som behovet for sosial trygghet ivaretas. I tillegg har vi en aktiv arbeidsmarkedspolitikk som tar sikte på å få arbeidsledige raskt tilbake i jobb. Det er likevel vist at bedriftsnedleggelser og nedbemanninger øker sannsynligheten for å bli uføretrygdet.[^97] Selv om fleksibilitet i arbeidsmarkedet er bra for økonomien, kan det også være store kostnader ved omstilling dersom det leder til flere på uføretrygd. Det er knyttet stor usikkerhet til de langsiktige effektene av pandemien. Dersom det økonomiske tilbakeslaget vi nå er inne i fører til at mange blir gående lenge uten å komme i arbeid, øker det risikoen for at de kan falle varig ut av arbeidsmarkedet. Pandemien vil dermed kunne medføre langsiktige negative konsekvenser for arbeidsmarkedet gjennom såkalte hystereseeffekter. Det innebærer at det kan ta tid før sysselsettingen vender tilbake til nivået før pandemien. Regjeringen legger stor vekt på å føre en aktiv politikk for å motvirke frafall fra arbeidslivet. Kompetanse- og arbeidsmarkedspolitikken spiller i denne sammenhengen en viktig rolle. Regjeringen har sendt på høring forslag om å utvide mulighetene til å kombinere utdanning med dagpenger. Det er nærmere omtalt i kapittel 9.
+
+Omstilling fremover vil kreve at bedrifter tar i bruk ny teknologi. Da må arbeidstakerne være i stand til å lære seg nye arbeidsverktøy og metoder. De nordiske landene topper internasjonale rangeringer for bruk av ny teknologi, internettilgang, IKT-ferdigheter og innovasjon, herunder fornyelse av produksjon og arbeidsprosesser gjennom arbeidstakerdrevne innovasjoner.[^98]
+
+Det er mulig å oppnå både høyere produktivitet og flere jobber gjennom digitalisering og automatisering. Dette forutsetter en arbeidsstyrke som har den kompetansen som skal til for å utnytte og utvikle ny teknologi. Regjeringen har startet opp kompetansereformen «Lære hele livet». Den skal gjøre det lettere å kombinere arbeid og utdanning blant annet gjennom mer fleksible utdanningsprogrammer.
+
+Vridning i etterspørselen etter arbeidskraft over mot arbeidskraft med fagutdanning og høyere utdanning, kombinert med innvandring fra grupper med lavt utdanningsnivå, øker faren for at det blir hardere konkurranse om jobbene som krever mindre formell kompetanse. Det tilsier at flere må fullføre videregående skole, og mange må omskolere seg til yrker som er mer etterspurt i arbeidsmarkedet.
+
+## Regjeringens strategi for et velfungerende arbeidsmarked
+
+Høy sysselsetting og lav arbeidsledighet sikres først og fremst gjennom en god vekst og stabil økonomisk utvikling. Det legger vi til rette for ved å føre en ansvarlig økonomisk politikk. Fremtidig vekstevne i økonomien er også avhengig av at vi har en stor og kompetent arbeidsstyrke med god evne til omstilling. Samtidig må det legges til rette for etablering av nye, lønnsomme jobber i næringslivet.
+
+For å kunne sikre bærekraften i velferdsordningene må vi inkludere flere i arbeidslivet, få flere til å bli værende i arbeid lenger og øke gjennomføringen i videregående opplæring. Potensialet er størst blant innvandrere, eldre, ungdom og personer med lav utdanning.
+
+Regjeringen har satt i verk en rekke tiltak for at flere skal kunne delta i arbeidslivet. For den enkelte betyr det mye å være en del av et arbeidsfellesskap og kunne leve av egen inntekt. Lykkes vi med å inkludere flere av dem som står utenfor arbeidsmarkedet, oppnår vi samtidig økt verdiskaping, høyere skatteinntekter og lavere utgifter over trygdebudsjettet. Strategiene for å oppnå økt inkludering, herunder å bremse innstrømmingen til helserelaterte ytelser og bedre kompetansen i arbeidsstyrken, er oppsummert i kapittel 9.
+
+En politikk for mobilisering av mer arbeidskraft vil kunne bidra til mer deltidsbruk. Det er ikke nødvendigvis et mål i seg selv at deltidsandelen skal være så lav som mulig, men det er viktig å bekjempe ufrivillig deltid og legge til rette for en heltidskultur der hvor deltid er utbredt i dag. Det vil bidra til at potensialet i arbeidsstyrken utnyttes best mulig.
+
+Regjeringens strategi for høy arbeidsinnsats og et velfungerende arbeidsmarked er:
+
+- *Sikre høy sysselsetting og lav arbeidsledighet over tid gjennom en forutsigbar økonomisk politikk:* Det innebærer aktiv innsats for å jevne ut konjunktursvingninger og sikre en stabil og høy etterspørsel etter arbeidskraft.
+
+- *Bevare et omstillingsdyktig arbeidsliv:* En dynamisk økonomi avhenger av at arbeidsmarkedet er fleksibelt. Regelverk og rammebetingelser i arbeidslivet må innrettes slik at arbeidskraften kan finne ny anvendelse når økonomien utsettes for endringer. En aktiv kompetanse- og arbeidsmarkedspolitikk bidrar til omstillinger ved å gi hjelp til utsatte grupper i arbeidsmarkedet.
+
+- *Riktig og høy kompetanse:* Flere ungdommer må fullføre videregående skole, og det må gis muligheter for å «Lære hele livet».
+
+- *Et seriøst og trygt arbeidsliv*: Bevare trepartssamarbeidet, et organisert arbeidsliv og bekjempe arbeidslivskriminalitet.
+
+- *Gjennomsnittlig arbeidstid må holdes oppe*: Det er rom for å benytte arbeidskraften bedre innenfor dagens rammer. Økt fleksibilitet kan være nødvendig for å oppnå dette.
+
+- *Ufrivillig deltid skal bekjempes*: For å bedre utnytte potensialet i arbeidsstyrken er det viktig å bekjempe ufrivillig deltid og det skal legges bedre til rette for å jobbe heltid i mange yrker.

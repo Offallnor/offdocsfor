@@ -1,1234 +1,262 @@
-# NOU 2015: 1, del 20 av 37 (side 233–243)
+# NOU 2015: 1, del 20 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 233]
+*Statlig eide selskaper bør konkurrere på markedsmessige vilkår. Staten bør forhindre kryssubsidiering fra monopolvirksomhet, etterstrebe riktig prising av egenkapitalen og unngå å gi signaler som kan oppfattes som statsgaranti. Det kan likevel framstå som lite troverdig at staten kun vil svare for innskutt kapital i et eventuelt konkursscenario, særlig for selskaper med sektorpolitiske mål. For å hindre konkurransefordeler og begrense muligheten til lite lønnsom ekspansjon, kan det vurderes begrensninger av låneadgangen. Det er også viktig å skille eier- og regulatorrollen i størst mulig grad, for å unngå usikkerhet for potensielle konkurrenter. I selskaper som skal fremme sektorpolitiske mål bør det etableres et skille mellom denne virksomheten og eventuell virksomhet av kommersiell karakter. For selskaper som forvalter grunnrente er lønnsomheten særlig god, samtidig som muligheter for nye investeringer innen kjernevirksomheten ofte er begrenset. Staten bør generelt søke å hindre at grunnrenteinntektene anvendes til ekspansjon utover kjernevirksomheten.*
+
+*Det bør rettes et spesielt søkelys mot markeder der innslaget av statlig eierskap er stort eller der staten har en viktig rolle både som eier og regulator. Kommisjonen har sett nærmere på produktivitetsproblemer innenfor bank- og finanssektoren, kraftsektoren og samferdselssektoren.*
+
+*Det er et omfattende statlig engasjement i bank- og finanssektoren. Dette skyldes statlige låneordninger gjennom for eksempel Husbanken og Eksportkreditt Norge, men også mer indirekte gjennom det statlige eierskapet i DNB og Kommunalbanken. Ratingbyråene har vektlagt forventninger om støtte fra staten som eier, noe som kan påvirke konkurransen i markedet. Nye regler, med ekstra kapitalkrav for systemviktige banker, reduserer imidlertid de fordeler som ligger i å ha forventninger om statlig støtte ved finansielle problemer. Omfanget av statens samlede engasjement kan likevel svekke insentivene for nyetablering og redusere konkurransen ved at størrelsen på det øvrige norske markedet blir mindre. Det statlige engasjementet bør derfor begrenses. De statlige låneordningene bør avgrenses til områder hvor det kan påvises markedssvikt.*
+
+*Vannkraften er en viktig ressurs som kan gi grunnlag for ekstraordinær avkastning i et langt tidsperspektiv. Både nett og kraftproduksjon er i dag sterkt regulert, og det offentlige eierskapet er betydelig som følge av industrikonsesjonslovens bestemmelser (konsolideringsmodellen). Svakheter ved eierstyringen og manglende konkurranse svekker produktivitetsutviklingen. Rammene for offentlig eierskap har dessuten endret seg over tid. Kraftmarkedet er deregulert, og kraftprisen settes i markedet uavhengig av om kraftverkene eies av offentlige eller private. Både vannfall og kraftverk er stedbundne, og ønsket om at det norske folk skal sikres en betydelig del av inntektene kan ivaretas gjennom skatte- og avgiftssystemet. Dagens eiersituasjon i kraftproduksjon er fastlåst og fragmentert, med et stort antall små og store aktører. Når det gjelder nettselskaper, taler konkurransehensyn for at det naturlige monopolet bør rendyrkes og skilles fra annen konkurranseutsatt virksomhet.*
+
+*Kommisjonen ser særskilte utfordringer innenfor samferdselssektoren. I sektoren finner man selskaper som NSB, Posten og Avinor. Selskapene forvalter sentral infrastruktur for samfunnet, men har også omfattende kommersiell virksomhet. Det kan derfor være vanskelig å fastsette meningsfylte avkastningskrav, og vanskelig å skape troverdighet om at staten kun vil svare for innskutt kapital ved en eventuell konkurs. Feil prising av kapital vil kunne føre til ineffektiv allokering, samt påvirke konkurransen i markedene der selskapene har kommersiell virksomhet.*
+
+*Den omfattende kryssfinansieringen i Avinor kan gi uheldige vridninger i selskapets insentiver, bort fra effektiv lufthavndrift i retning av kommersiell virksomhet. Kryssfinansieringen innebærer også at utgifter til drift av bedriftsøkonomisk ulønnsomme lufthavner ikke framkommer på statsbudsjettet. Dette gir svakere insentiver til å gjennomføre effektiviserende endringer i lufthavnstrukturen. Vesentlige endringer i veginfrastruktur de siste årene har redusert behovet for lokale lufthavner. Samfunnsøkonomisk ulønnsomme lufthavner der det finnes gode, alternative transportmuligheter, bør legges ned. Innen jernbane er det igangsatt en reform med overordnet mål om økt effektivitet og større samfunnsøkonomisk lønnsomhet. Dette mener kommisjonen er positivt. Innføring av konkurranse om persontogtransport og drift og vedlikehold av jernbaneinfrastrukturen kan fremme effektiviteten. Samtidig kan det være utfordrende gitt statens eierskap i NSB og Flytoget. Gode prinsipper for konkurranseutsettingen vil være konkurranse på like vilkår, lave inngangsbarrierer og konkurranse på mange nok parametere. Kommisjonen ser også positivt på den varslede reformen av postsektoren, som skal innebære full konkurranseutsetting av de sektorpolitiske oppgavene som i dag tillegges Posten.*
+
+1.  **Innledning – omfang og utvikling av offentlig eierskap**
+
+Det offentlige eierskapet i Norge er omfattende. Det er derfor naturlig å drøfte effekten av dette eierskapet på produktiviteten i økonomien. Ved inngangen til 2014 var markedsverdien av offentlig eierskap i børsnoterte selskaper om lag 646 mrd. kroner. Ved inngangen til 2012 ble bokført egenkapital til alle offentlig eide foretak beregnet til 1 062 mrd. kroner (Meld. St. 27 (2013 – 2014)). Markedsverdien av disse selskapene ligger sannsynligvis betydelig høyere enn den bokførte verdien.
+
+Norge er blant landene i verden med størst offentlig eierskap. Dette viser bl.a. OECDs public ownership indicator (IMF 2014). Det samme bildet tegnes i Meld. St. 27 (2013 – 2014) Et mangfoldig og verdiskapende eierskap. Det framgår der at i Norge er om lag 35 pst. av den noterte egenkapitalen (primært eierskap forvaltet av departementene) og om lag 30 pst. av den unoterte egenkapitalen offentlig eid. Figur 14.1 viser at andelen av notert egenkapital i offentlig eie er høy og at norske private investorer eier en lav andel sammenlignet med andre land.
+
+**\[:figur:figX-X.jpg\]**
+
+1.  Noterte eierandeler per eiertype i ulike land. Målt etter verdier. Data for Norge fra 31.12.2013. Alle andre data fra 2007
+
+Meld. St. 27 (2013 – 2014).
+
+Dette kapitlet drøfter hvordan produktiviteten i økonomien kan påvirkes av statlig, direkte eierskap. Investeringene i Statens pensjonsfond omtales ikke, siden hensikten her er ren formuesplassering og hoveddelen av plasseringene er utenfor Norge. Problemer med statlig eierskap som adresseres i dette kapitlet vil også i stor grad gjelde for kommunalt og fylkeskommunalt eierskap. Kapittel 14.3.2 om kraftsektoren omhandler i stor grad også kommunalt og fylkeskommunalt eierskap.
+
+1.  **Oversikt over statens direkte eierskap**
+
+Staten ved departementene forvalter et direkte eierskap i 68 selskaper. Statens eierskap spenner fra rent kommersielle virksomheter til selskaper som er rene sektorpolitiske verktøy og som ligger tett opp til statsforvaltningen. Siden 2006 har selskapene vært delt inn i kategorier ut fra hvilke mål staten har med eierskapet:
+
+1.  Selskaper med forretningsmessige mål
+
+<!-- -->
+
+1.  Selskaper med forretningsmessige mål og nasjonal forankring av hovedkontor
+
+2.  Selskaper med forretningsmessige mål og andre spesifikt definerte mål
+
+3.  Selskaper med sektorpolitiske mål
 
-233
+Der det ikke er spesielle grunner til annen organisering, forvalter Eierskapsavdelingen i Nærings- og fiskeridepartementet selskapene med forretningsmessige mål (kategoriene 1 – 3). Forvaltningen av øvrige selskap er fordelt på sektordepartementene. Tabell 14.1 viser selskaper der staten har direkte eierskap fordelt på de ovennevnte kategorier, samt opplysninger om eierandel og departement som forvalter statens eierskap.
 
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
+1.  Statens direkte eierskap
 
-Kapittel 13
+|                                                                                         |                                      |                    |                                      |
+|-----------------------------------------------------------------------------------------|--------------------------------------|--------------------|--------------------------------------|
+|                                                                                         | Eierandel (mill. kroner)<sup>1</sup> | Eierandel (i pst.) | Departement som forvalter eierskapet |
+|                                                                                         |                                      |                    |                                      |
+| *Kategori 1 Selskaper med forretningsmessige mål*                                       |                                      |                    |                                      |
+|                                                                                         |                                      |                    |                                      |
+| Baneservice AS                                                                          | 101                                  | 100                | SD                                   |
+| Entra ASA                                                                               | 6 875                                | 49,9               | NFD                                  |
+| Flytoget AS                                                                             | 968                                  | 100                | NFD                                  |
+| Mesta AS                                                                                | 897                                  | 100                | NFD                                  |
+| Ambita AS (tidligere Norsk Eiendomsinformasjon)                                         | 78                                   | 100                | NFD                                  |
+| SAS AB                                                                                  | 733                                  | 14                 | NFD                                  |
+| Veterinærmedisinsk Oppdragssenter AS                                                    | 26                                   | 34                 | LMD                                  |
+|                                                                                         |                                      |                    |                                      |
+| *Kategori 2 Selskaper med forretningsmessige mål og nasjonal forankring av hovedkontor* |                                      |                    |                                      |
+|                                                                                         |                                      |                    |                                      |
+| Aker Kværner Holding AS                                                                 | 3 969                                | 30                 | NFD                                  |
+| DNB ASA                                                                                 | 60 086                               | 34                 | NFD                                  |
+| Kongsberg Gruppen ASA                                                                   | 7 650                                | 50                 | NFD                                  |
+| Nammo AS                                                                                | 918                                  | 50                 | NFD                                  |
+| Norsk Hydro ASA                                                                         | 19 189                               | 34                 | NFD                                  |
+| Statoil ASA                                                                             | 314 050                              | 67                 | OED                                  |
+| Telenor ASA                                                                             | 118 348                              | 54                 | NFD                                  |
+| Yara International ASA                                                                  | 26 322                               | 36                 | NFD                                  |
+|                                                                                         |                                      |                    |                                      |
+| *Kategori 3 Selskaper med forretningsmessige mål og andre spesifikt definerte mål*      |                                      |                    |                                      |
+|                                                                                         |                                      |                    |                                      |
+| Aerospace Industrial Maintenance Norway SF                                              | 342                                  | 100                | FD                                   |
+| Argentum Fondsinvesteringer AS                                                          | 7 279                                | 100                | NFD                                  |
+| Eksportfinans ASA                                                                       | 1 811                                | 15                 | NFD                                  |
+| Electronic Chart Centre AS                                                              | 15                                   | 100                | NFD                                  |
+| Investinor AS                                                                           | 2 052                                | 100                | NFD                                  |
+| Kommunalbanken AS                                                                       | 8 216                                | 100                | KMD                                  |
+| NSB AS                                                                                  | 7 676                                | 100                | SD                                   |
+| Posten Norge AS                                                                         | 6 051                                | 100                | SD                                   |
+| Statkraft SF                                                                            | 62 849                               | 100                | NFD                                  |
+| Store Norske Spitsbergen Kulkompani AS                                                  | 1 492                                | 99,9               | NFD                                  |
+| Sum kategori 1 – 3                                                                      | 664 906                              |                    |                                      |
+|                                                                                         |                                      |                    |                                      |
 
-Tabell 13.4 Norskprodusert andel av matvareforbruket på energibasis
-1979
+|                                                            |                                |                  |                                      |
+|------------------------------------------------------------|--------------------------------|------------------|--------------------------------------|
+|                                                            | Driftsinntekter (mill. kroner) | Eierandel (pst.) | Departement som forvalter eierskapet |
+|                                                            |                                |                  |                                      |
+| *Kategori 4 Selskaper med sektorpolitiske mål*<sup>2</sup> |                                |                  |                                      |
+| Andøya Space Center AS                                     | 94                             | 90               | NFD                                  |
+| Avinor AS 73                                               | 9 978                          | 100              | SD                                   |
+| Bjørnøen AS                                                | 0                              | 100              | NFD                                  |
+| Eksportkreditt Norge AS                                    | 99                             | 100              | NFD                                  |
+| Enova SF                                                   | 88                             | 100              | OED                                  |
+| Gassco AS                                                  | 0                              | 100              | OED                                  |
+| Gassnova SF                                                | 88                             | 100              | OED                                  |
+| Innovasjon Norge                                           | 1 276                          | 51               | NFD                                  |
+| Kings Bay AS                                               | 60                             | 100              | NFD                                  |
+| Nofima AS                                                  | 505                            | 57               | NFD                                  |
+| Norfund                                                    | 165                            | 100              | UD                                   |
+| Norges sjømatråd AS                                        | 468                            | 100              | NHD                                  |
+| Norsk Helsenett SF                                         | 271                            | 100              | HOD                                  |
+| Norsk rikskringkasting AS                                  | 5 356                          | 100              | KUD                                  |
+| Norsk samfunnsvitenskapelig datatjeneste AS                | 54                             | 100              | KD                                   |
+| Norsk Tipping AS                                           | 21 668                         | 100              | KUD                                  |
+| Petoro AS                                                  | 268                            | 100              | OED                                  |
+| Simula Research Laboratory AS                              | 135                            | 100              | KD                                   |
+| SIVA – Selskapet for industrivekst SF                      | 343                            | 100              | NFD                                  |
+| Space Norway AS                                            | 28                             | 100              | NFD                                  |
+| Statnett SF                                                | 4 561                          | 100              | OED                                  |
+| Statskog SF                                                | 339                            | 100              | NFD                                  |
+| UNINETT AS                                                 | 294                            | 100              | KD                                   |
+| Universitetssenteret på Svalbard AS                        | 134                            | 100              | KD                                   |
+| AS Vinmonopolet                                            | 12 307                         | 100              | HOD                                  |
+|                                                            |                                |                  |                                      |
 
-1989
+1 Eierandel i børsnoterte selskaper er per 31.desember 2013, som oppgitt i Statens eierberetning 2013. For Entra er det beregnet verdi per 1. desember 2014.
 
-1999
+<sup>2</sup> En del selskaper med sektorpolitiske mål er ikke tatt med, slik som Den Norske Opera og Ballett og Carte Blanche.
 
-2009
+Statens eierberetning 2013, justert for salg av statens aksjer i Cermaq og delprivatisering av Entra.
 
-2013
+Dagens statlige, direkte eierskap er i stor grad historisk betinget. Samtidig har formål med eierskapet endret seg over tid, bl.a. på grunn av endringer i markedene, politiske skifter, forbedret kunnskapsgrunnlag og den økonomiske utviklingen. Utvalget av selskaper og omfanget av eierskap følger av politiske vurderinger og beslutninger på ulike tidspunkt, ut fra et ønske om å ivareta ulike samfunnsmessige interesser. Nedenfor følger noen hovedtrekk i utviklingen i det statlige eierskap.
 
-Norskprodusert i alt
+I årene etter andre verdenskrig ble det opprettet flere statsaksjeselskaper i industrisektoren. Kapitalmarkedet i Norge var begrenset, samtidig som det var et politisk ønske om industribygging. Dette medvirket til at staten bidro med langsiktig kapital til industriutvikling. Statens rolle i selskaper som Årdal og Sunndal Verk (1947), Norsk Jernverk (1955) og Norsk Koksverk (1960) må ses i lys av dette.
 
-49
+Ønsket om et sterkere eierskap i utvinning av naturressurser var begrunnelsen for statens eierskap i Statoil og et økt eierskap i Norsk Hydro på 1970-tallet. Dette oppstod samtidig med at utvinning av olje og gass på norsk sokkel startet. Eierskapet gjorde også at store inntekter fra verdiskapingen knyttet til utvinning av felles naturressurser (grunnrenten) tilfalt fellesskapet.
 
-50
+Et politisk ønske om å ta vare på virksomheter som ble ansett som strategisk viktige for sikkerhet og beredskap, har vært begrunnelse for statlig eierskap i flere tilfeller. Dette gjelder statens engasjement i Raufoss Ammunisjonsfabrikker (senere Raufoss ASA, og i 1998 ble ammunisjonsvirksomheten skilt ut i Nammo), Kongsberg Våpenfabrikk (avviklet 1987, men selskapets forsvarsvirksomhet er videreført og inngår nå i Kongsberg Gruppen) og Horten Verft (akkord i 1987).
 
-47
+Bankkrisen på 1990-tallet kan forklare statens eierskap innenfor banksektoren. Staten overtok aksjene i flere norske banker for å avverge en mer alvorlig bankkrise med uoversiktlige og potensielt store negative realøkonomiske konsekvenser. Bankene ble senere privatisert gjennom flere aksjesalg, mens staten har beholdt en eierandel på 34 pst. i DNB. Nedsalgene førte til at den nest største banken, Kredittkassen (nå Nordea), ble overtatt av svenske eiere og styrt fra Stockholm. Den tredje største forretningsbanken, Fokus, ble etter hvert filial av Danske Bank og styrt fra København. Motivet for å beholde 34 pst. i DNB har vært ønsket om å ha hovedkontor for landets største bank i Norge.
 
-48
+Flere av selskapene som eies av staten, er et resultat av omfattende regulatoriske reformer, der virksomhet som tidligere var organisert som en del av staten, har blitt skilt ut i selskaper. Eksempler på dette er Statkraft og Statnett (tidligere Statkraftverkene, utskilt i 1992) og Telenor (tidligere Televerket, utskilt i 1994).
 
-46
+På 2000-tallet har det vært en reorganisering av eierskapet. Forvaltningen av statens forretningsmessige eierskap er i stor grad sentralisert og noen selskaper har blitt privatisert. Eksempler på privatisering er Arcus (2001/2003), BaneTele (2006/2009), Secora (2012) og Cermaq (2014). Videre er statens eierandel i flere selskaper redusert ved børsnotering, i Telenor (2000), Statoil (2001) og Entra (2014). I samme periode er flere sektorpolitiske selskaper etablert ved utskillelse av virksomhet som tidligere var innenfor forvaltningen, ved sammenslåinger eller ved nyetableringer. Enova (opprettet i 2001), Innovasjon Norge (2004), Gassnova (2007) og Eksportkreditt Norge (2012) er eksempler på selskaper som er etablert for å forvalte økonomiske virkemidler for staten. Andre eksempler på selskaper som er opprettet for å ivareta sektorpolitiske hensyn er Simula Research Laboratory (2001), Universitetssenteret på Svalbard (2002), Nofima (2008) og Norsk Helsenett (2009). Petoro ble opprettet i 2001 for å forvalte Statens direkte økonomiske engasjement (SDØE) i petroleumsvirksomheten på norsk sokkel. Gassco ble opprettet samtidig tid for å være operatør for gassrørledninger og transportrelaterte gassbehandlingsanlegg (Meld. St. 27 (2013 – 2014)).
 
-Produsert jordbruket
+1.  **Prinsipper for eierskapsforvaltning**
 
-41
+Forvaltningen av statens eierskap har utviklet seg over tid. På slutten av 1970-tallet og begynnelsen av 1980-tallet ble det stilt kritiske spørsmål om statens involvering i flere større industriprosjekter, bl.a. Tandberg Radio, Emden og Tofte. Det var særlig spørsmål rundt statens ansvar for selskapene i tilfeller der driften gikk dårlig og der politiske vurderinger kunne antas å ha påvirket de økonomiske beslutningene selskapene gjorde. Første gang staten ikke dekket alle utestående fordringer for et statlig heleid selskap som gikk konkurs, var i 1984 ved den første akkorden ved Horten Verft AS. Prinsippet om at staten ikke hefter for mer enn innskutt kapital, ble gjentatt i 1986 ved Kongsberg Våpenfabrikk AS. I denne saken gikk flere fordringshavere til rettssak mot staten og tapte. Hovedspørsmålet var i hvilke tilfeller staten ble rammet av gjennomskjæringsretten i aksjelovgivningen. Det ble fastslått at staten ikke med viten og vilje kunne drive for kreditorenes regning, men at staten heller ikke var ansvarlig for usikkerhet knyttet til ordinær forretningsdrift. Med bakgrunn i dette dekket staten alle forpliktelser til kreditorer ved restruktureringen av Norsk Jernverk AS, hvor det var åpenbart at driften ikke var basert på normale forretningsmessige vurderinger.
 
-44
+Disse hendelsene viste behovet for en tydelig rolledeling mellom styre og eier. Det ble også en større forståelse for at måten staten opptrer på som eier, kan ha konsekvenser for offentlighetens og investorers tillit til det norske kapitalmarkedet. Det har derfor blitt et overordnet prinsipp for statens eierskapsutøvelse at statsråden og departementet ikke blander seg inn i, og heller ikke er økonomisk ansvarlig for, styrets forretningsmessige beslutninger. Et slikt skille innebærer at staten må utøve sin eierrolle gjennom generalforsamlingen, med respekt for den rolledelingen mellom eier, styre og daglig ledelse som selskapslovgivningen bygger på. Samtidig har det vært en utvikling i retning av at sektorpolitiske mål i større grad skilles fra selve eierutøvelsen.
 
-46
+Hovedprinsippet om utøvelse av statens eierrolle og rolledelingen med styre og daglig ledelse kan sies å ha bred politisk tilslutning. I St.meld. nr. 22 (2001 – 2002) Et mindre og bedre statlig eierskap etablerte staten for første gang egne prinsipper for god eierstyring. Regjeringens prinsipper for god eierstyring er senest presentert i Meld. St. 27 (2013 – 2014) Et mangfoldig og verdiskapende eierskap, som ble lagt fram våren 2014. Prinsippene omhandler bl.a. likebehandling av aksjonærer, åpenhet, uavhengighet, styresammensetting og styrets rolle. Prinsippene innebærer en ytterligere klargjøring av roller og bidrar til ryddighet i beslutningsprosessene. Prinsippene underbygger at statens økonomiske ansvar som eier begrenser seg til innskutt kapital, på linje med andre eiere.
 
-48
+Det statlige eierskapet anses derfor som mindre problematisk nå enn på 1970- og 1980-tallet. IMF (2014) har vurdert rammeverket for forvaltningen av det statlige eierskapet i Norge, og anser dette som faglig godt og godt etablert. IMF framhever bl.a. at regjeringen med jevne mellomrom setter mål for statens eierskap og at statlig eierskap i stor grad forvaltes av en sentral enhet. Sistnevnte bidrar til profesjonell forvaltning. Videre framheves det at staten utøver sitt eierskap i generalforsamling, med respekt for rolledelingen mellom eier, styre og daglig ledelse. IMF viser også til at statens prinsipper for god eierstyring er på linje med generelt aksepterte prinsipper for eierstyring fra Norsk utvalg for eierstyring og selskapsledelse (NUES) og OECD.
 
-45
+1.  **Prinsipper for god eierstyring**
 
-Produsert i jordbruket på norsk fôr
+Følgende prinsipper for god eierstyring følger av Meld. St. 27 (2013 – 2014) Et mangfoldig og verdiskapende eierskap:
 
-35
+1.  Aksjeeiere skal likebehandles.
 
-36
+<!-- -->
 
--
+1.  Det skal være åpenhet knyttet til statens eierskapsutøvelse og selskapets virksomhet.
 
-43
+2.  Eierbeslutninger og vedtak skal foregå på generalforsamling.
 
-37
+3.  Styret er ansvarlig for å utarbeide klare mål og strategier for selskapet innenfor rammen av vedtektene, staten stiller forventninger til selskapets resultater.
 
-Kilde: Budsjettnemnda for jordbruket.
+4.  Kapitalstrukturen i selskapet skal være tilpasset selskapets formål og situasjon.
 
-Reduksjon av jordbruksarealet framheves ofte
-som bekymringsfullt med tanke på Norges matvareberedskap og selvforsyningsevne. Klimaendringer, befolkningsvekst og ustabile internasjonale priser har bidratt til dette. Mens jordbruksarealet reduseres, vokser befolkningen i
-Norge. Norge har i dag om lag 2 dekar jordbruksareal per innbygger, noe som er lavere enn de
-fleste land i Europa, men høyere enn land som
-Storbritannia, Sveits, Korea og Japan.
-Tabell 13.5 viser at omdisponeringen av jordbruksareal til andre formål (i hovedsak arealutvikling i tettstedsområder og samferdselsprosjekter)
-fra 2000 til 2013 totalt har vært 1,1 pst. av det
-totale registrerte jordbruksarealet i 2000, eller i
-gjennomsnitt knapt 1 promille per år. Omdisponering forklarer om lag ¼ av den registrerte reduksjonen av jordbruksarealet i denne perioden. Samtidig har nydyrkingen vært 36 pst. høyere enn
-omdisponeringen.9
+5.  Styresammensetningen skal være kjennetegnet av kompetanse, kapasitet og mangfold ut fra det enkelte selskaps egenart.
 
-Nedbygging av fulldyrket matjord er blitt framstilt som en særlig trussel mot matvareberedskapen fordi inngrepene som oftest er irreversible.
-Det synes å være bred politisk enighet om behovet for et sterkt jordvern. Stortingets næringskomite har således enstemmig bedt Regjeringen om
-å utarbeide en strategi med sikte på å styrke jordvernet. Det er antakelig ikke samfunnsøkonomiske nytte-kostnadsanalyser komiteen etterlyser når den mener at det bør legges mer vekt på
-samfunnsøkonomiske kostnader i jordvernsaker,
-jf. Innst. 149 S (2013–2014): «I en slik strategi bør
-det særlig vurderes positive virkemidler og insitamenter som stimulerer kommunene til å prioritere
-jordvern, og som bidrar til at de totale samfunns9
+6.  Styret har det overordnede ansvaret for forvaltningen av selskapet og skal herunder ivareta en uavhengig kontrollfunksjon overfor selskapets ledelse på vegne av eierne.
 
-Det må samtidig tas hensyn til at omdisponering ofte gjelder arealer med relativt høyt avlingspotensial rundt byene,
-og at nydyrkede arealer ofte ikke har tilsvarende kvalitet.
-Nydyrking kan for øvrig ha negative miljøeffekter, bl.a. i
-form av klimagassutslipp.
+7.  Styret bør ha en plan for eget arbeid, arbeide aktivt med egen kompetanseutvikling og evaluere sin virksomhet.
 
-Tabell 13.5 Arealutvikling i jordbruket
-Registrert
-jordbruksareal
-(1000. dekar)
+8.  Lønns- og insentivordninger bør utformes slik at de fremmer verdiskapingen i selskapet og fremstår som rimelige.
 
-Omdisponert
-dyrket areal
-(dekar)
+9.  Selskapet skal arbeide målrettet for å ivareta sitt samfunnsansvar.
 
-Tillatt
-nydyrket
-(dekar)
+    1.  **Produktivitet og statlig eierskap**
 
-Netto nydyrket
-og omdisponert.
-i pst. av totalareal
+Selv om forvaltningen av det statlige eierskapet er basert på veletablerte og anerkjente prinsipper, er det flere årsaker til at det store statlige eierskapet kan ha negative virkninger på produktiviteten og verdiskapingen i økonomien. Slike negative virkninger drøftes nærmere i det følgende.
 
-2000
+1.  **Forvaltning av eierskapet**
 
-10 422
+Dagens statlige eierskap synes i all hovedsak å bli forvaltet i tråd med veletablerte og anerkjente prinsipper. Profesjonell forvaltning begrenser produktivitetsproblemene som kan følge av at staten er eier. Eierstyringen er bl.a. viktig for å disiplinere selskapet, som igjen vil bidra til å holde kostnader nede, samt øke verdiskaping og produktivitet i selskapene. Bøhren (2011) påpeker at en aktiv og disiplinerende eier er spesielt viktig for selskaper som opererer i markeder der det er svak eller ingen konkurranse. Flere av de statlige selskapene opererer i slike markeder. Nedenfor pekes det på noen sider ved forvaltningen av det statlige eierskapet som kan føre til at eierskapet ikke utøves på en tilstrekkelig effektiv måte.
 
-10 554
+Den tradisjonelle eierskapslitteraturen inneholder teorier om problemer ved delegering av myndighet fra eiere til styret og ledelsen. Teorien bygger på det såkalte prinsipal-agent-problemet. Problemet oppstår når en agent (styret eller ledelsen) tar beslutninger på vegne av en prinsipal (eieren), men de to aktørenes målsetninger ikke sammenfaller og agenten sitter på relevant informasjon som prinsipalen ikke har. Bøhren (2011)<sup> </sup>peker på at statlig eierskap er et særskilt krevende tilfelle av delegert kontroll. Norges innbyggere er eiere, mens eierutøvelsen er delegert til ansvarlig statsråd.
 
-9 252
+Ifølge Sørensen (2010)<sup> </sup>er det en hovedtese i faglitteraturen at offentlige eiere vil ha svakere insentiver enn private eiere til å drive effektiv overvåkning og kontroll med selskapsledelsen for å skape økt lønnsomhet og effektivitet. Politikere og embetsmenn har ingen personlige rettigheter til kontantstrømmen slik private investorer har. Dersom sannsynligheten for gjenvalg påvirkes av hvor god utøvelsen av det statlige eierskapet er, vil det kunne gi sittende regjering politiske insentiver til godt eierskap. Ifølge Sørensen er imidlertid en slik årsakssammenheng antakelig ikke særlig sterk. Ettersom velgerne heller ikke mottar direkte avkastning, gir ikke denne mekanismen et sterkt insentiv til å følge opp selskapene like nøye som private investorer har insentiver til.
 
--0,01 pst.
+Passivt eierskap kan gi administrasjonsstyrte selskaper som prioriterer andre hensyn enn avkastning. Et eksempel på dette fra Bøhren (2011) er at ledelsen vil kunne ønske å unngå personlige belastninger ved nedbemanning. Samtidig vil det være mer spennende både privatøkonomisk og sosialt å lede et stort og synlig selskap, enn å lede en mindre og mer usynlig virksomhet. En konsekvens av passivt eierskap kombinert med en ledelse som er opptatt av egne interesser framfor eiers, vil kunne være uønsket høy vekst. Bøhren peker på at investeringene ofte kommer i nye produktområder som selskapet hittil ikke har drevet med, og ikke nødvendigvis er basert på selskapets sterke sider. Dette kan være relevant for forståelsen av ekspansjonen som man kan observere i enkelte kraftselskaper, jf. kapittel 14.3.2.
 
-2001
+Aktiv styring basert på politiske føringer som ikke fremmer effektivitet, kan imidlertid være et like stort problem som passivitet. Colbjørnsen (2014a) har sett på konsernsjefers handlingsrom og gjennomføringskraft i statlig eide sektorselskaper. Han peker på at politikernes hverdag preges av skiftende mediesaker og dagsaktuelle spørsmål. Styring basert på slike politiske føringer kan innebære utydelige signaler og uklare insentiver for selskapet, noe som kan påvirke selskapets prioriteringer. Dette kan føre til feilallokering av ressurser i selskapene, ineffektiv drift og svekket konkurranse. Selskapene har behov for langsiktig planlegging.
 
-10 467
+Selskapslovgivningen skal skjerme selskapene fra politisk styring i enkeltsaker ved at eierstyringen må skje gjennom generalforsamling. Utfordringen med å sikre tilstrekkelig forutsigbarhet ligger imidlertid ikke i den formelle eierstyringen, men i politikernes vane med å uttrykke forventninger om at foretakenes ledelse skal innrette seg etter uformelle styringssignaler. Som eksempel på dette peker Colbjørnsen (2014a) på diskusjonen om hvorvidt daværende næringsminister Trond Giske forsøkte å presse Telenors daværende styreleder Harald Norvik til å, gjennom Telenors eierskap i A-pressen, hindre salg av A-pressens TV2-aksjer til Egmont. Colbjørnsen (2014b) peker i innlegg i Dagens Næringsliv på at statlige foretak ofte kommer under press fra politikere som involverer seg i den daglige driften. I Colbjørnsens innlegg pekes det på eksempler der representanter i Stortingets spørretime bl.a. har stilt spørsmål om hvorfor Vinmonopolet er utsolgt for israelsk vin, hvorfor en bestemt passasjer ble «kastet av» toget av NSB og om Postens plassering av folks postkasser.
 
-13 302
+Kombinasjonen av viktige samfunnsoppdrag og statlig eierskap gjør at foretakene får stor politisk oppmerksomhet. Ovennevnte problemer med aktiv styring gjør seg derfor særlig gjeldende for selskaper med sektorpolitiske oppgaver. Colbjørnsen (2014b) forklarer den politiske oppmerksomheten om disse selskapene bl.a. med at foretakene produserer tjenester som griper sterkt inn i velgernes hverdag, og at feil og mangler ved slike foretak er egnet som politisk profilering. Videre kan interesseorganisasjoner og tillitsvalgte bruke politiske forbindelser til å forsøke å overstyre, eller ta omkamp med, selskapets ledelse.
 
-7 492
+Colbjørnsen (2014a) peker på at demokratiske hensyn tvinger statlige selskaper inn i omstendelige og langsomme beslutningsprosesser. Et eksempel på dette er Posten, som har utviklet seg til å bli et internasjonalt logistikkselskap. Selskapets planer legges fram i en egen stortingsmelding basert på selskapets såkalte § 10-plan.[^118] Stortingets behandling kan ta lang tid, noe som kan være en ulempe for Posten sammenlignet med internasjonale konkurrenter.
 
--0,06 pst.
+Difi (2011) finner store variasjoner i hvor aktiv eierstyringen av de sektorpolitiske selskapene er og rapporterer om et visst inntrykk av passivitet eller nøling. Difi finner at selskapene i kartleggingen ga uttrykk for at eierdepartementene var mer opptatt av de sektorpolitiske hensynene enn av den forretningsmessige siden. Dette kan være negativt for effektiviteten i utøvelsen av oppgavene. Difi konkluderer bl.a. med at det er en krevende balansegang mellom sektorpolitiske og økonomiske mål. Styringsutfordringene var knyttet til uklare og motstridende mål, og/eller manglende fleksibilitet når det kom til bruken av disponible ressurser.
 
-2002
+Rattsø og Sørensen (2011) finner at de statlige selskapenes handlefrihet og ansvar er begrenset av aktiv statlig styring utover formell eierstyring. Egenvurdert handlefrihet var størst i de forretningsorienterte selskapene i undersøkelsen, mens selskaper som i stor grad er avhengig av bevilgninger over statsbudsjettet opplevde mer intensiv eierstyring og mindre handlefrihet. Generelt forventet ikke styremedlemmene å bli kastet, og en betydelig andel svarte at styret i realiteten «aldri vil bli holdt ansvarlig». I likhet med Difi (2011) finner Rattsø og Sørensen at selskaper med sektorpolitiske mål må gjøre egne avveininger, fordi sektormålene er kompliserte eller motstridende og ikke frikoblet fra det politiske systemet. Målavveininger og politisk konflikt har ifølge forfatterne konsekvenser for vektlegging av kostnadsforhold, effektivitet og vurdert måloppnåelse.
 
-10 466
+Utbytter fra statlige selskaper inngår som inntekter på statsbudsjettet. Sørensen (2010) peker på at statlig utbyttepolitikk dermed kan være motivert ut fra hensynet til kortsiktig saldering av statsbudsjettet, og for å hindre etterfølgende regjeringer i å anvende de samme ressursene. Det er ikke uvanlig at både stat og kommuner beskyldes for å saldere sine budsjetter med utbytter fra kraftselskapene.
 
-14 225
+Globalisering, raske teknologiskift og økt konkurranse gjør at betydningen av virksomheters evne til omstilling og innovasjon øker. Dette stiller også økte krav til eierskapsforvaltningen. Som følge av den økte endringstakten ser man som en generell trend i internasjonale eiermarkeder et økt omfang og mangfold av eieraktørgrupperinger, som spiller viktige og komplementerende roller i eiermarkeder; herunder børsnoterte og private investeringsselskaper, PE-fond, aktivist-investorer, statlige eierenheter, statlige investeringsfond og institusjonelle investorer. I tillegg utgjør familieeide bedrifter en stor andel av økonomien i de fleste vestlige land. Graden av operasjonell involvering varierer betydelig mellom de ulike eieraktørene.
 
-7 269
+Figur 14.2 illustrerer egenkapitalmarkedet i Norge. Eierskapsmangfoldet i Norge er vesentlig mer begrenset enn det man ser internasjonalt. Dette kan bl.a. skyldes det omfattende offentlige eierskapet, men også at skattesystemet i stor grad favoriserer privat investering i eiendom og et pensjonssystem som i større grad er basert på offentlige løpende skattefinansierte ordninger, enn på fondsbaserte ordninger, slik de har i andre land.
 
--0,07 pst.
+**\[:figur:figX-X.jpg\]**
 
-2003
+1.  Egenkapitalmarkedet i Norge. Mrd. kroner
 
-10 404
+¹ Basert på markedsverdi for alle børsnoterte aksjer registrert i VPS ved inngangen til 2014.
 
-13 457
+² Kalkulert som bokført egenkapital til alle aksjeselskaper i Norge ved inngangen til 2012, fratrukket egenkapital til noterte aksjeselskaper og egenkapitalen til offentlige unoterte foretak. Fordelingen mellom eiertyper er estimert.
 
-7 485
+³ Kalkulert som bokført egenkapital til alle offentlige eide foretak ved inngangen til 2012 (ekskludert egenkapital til offentlige forvaltningsenheter), fratrukket egenkapital til noterte offentlige foretak.
 
--0,06 pst.
+<sup>4</sup> Offentlig forvaltning regnes her som all unotert offentlig egenkapital, i fravær av kilder.
 
-2004
+Meld. St. 27 (2013 – 2014).
 
-10 397
+Eierskap har betydning for hvordan selskaper styres og drives. Eiere kan involvere seg i selskaper på ulike måter og i ulik grad, avhengig av eierskapsmodell. Et mer begrenset eierskapsmangfold kan påvirke næringslivets evne til innovasjon og omstilling over tid. Kompetente eiere, som evner å forstå markeder og et selskaps situasjon og muligheter, er av betydning for å kunne realisere selskapets verdiskapingspotensial, jf. Meld. St. 27 (2013 – 2014).
 
-7 349
+1.  **Kapitalallokering**
 
-7 961
+Høy produktivitet krever effektiv utnyttelse av innsatsfaktorene i samfunnet; arbeid og kapital. I et velfungerende kapitalmarked vil prisene gi verdifull informasjon om selskapenes forventede framtidsutsikter, fordi prisene avspeiler markedsaktørenes forventninger til selskapets framtidige resultater. Hvis all tilgjengelig informasjon er reflektert i prisene, sies markedet å være effisient. Effisiente priser bidrar til at kapitalen kanaliseres til de prosjekter som har den beste avkastnings- og risikoprofilen (NOU 1999: 3). Dersom statlige selskaper står overfor lavere priser på kapital enn avkastnings- og risikoprofilen skulle tilsi, vil det innebære en konkurransefordel og en risiko for at disse selskapenes investeringer gjennomføres på bekostning av bedre prosjekter.
 
-0,01 pst.
+Kapitalverdimodellen (CAPM) er en matematisk modell som brukes for å vurdere en kapitalplassering ved å se på sammenhengen mellom risiko og forventet avkastning, og angi et passende avkastningskrav.
 
-2005
+Bruk av kapitalverdimodellen for å vurdere kapitalplasseringer i statlige selskaper forutsetter at det er mulig å fastsette en pris på egenkapitalen som reflekterer den risikoen staten tar. For selskaper som opererer i et velfungerende marked med privateide konkurrenter, slik som de børsnoterte, er dette som regel ikke et problem, fordi markedsprisen på egenkapital kan observeres. For de sektorpolitiske selskapene er det derimot krevende å fastsette prisen på egenkapitalen, fordi den underliggende risikoen kan være vanskelig å observere. For disse selskapene er staten også opptatt av annen avkastning. Dette gjør det vanskelig å fastsette et avkastningsmål for egenkapitalen som balanserer forventet økonomisk avkastning med den risikoen staten som eier er villig til å ta. Konsekvensen er at det ikke blir noen tydelig kostnad på egenkapitalen. Dette er spesielt vanskelig for de selskapene som har flere mål, og aller mest for selskaper som har sektorpolitiske mål og samtidig kommersiell virksomhet.
 
-10 354
+I børsnoterte selskaper er aksjonærenes avkastning summen av direkteavkastning (utbytte) og verdistigning på selskapet (aksjekursen). For statlig heleide selskaper er sistnevnte ikke en enkel observerbar størrelse. Det er heller ikke en meningsfull størrelse for en del av de sektorpolitiske selskapene. Dette kompliserer vurdering av oppnådd avkastning i forhold til et fastsatt mål. Eierdepartementene har etablert avkastningsmål for flere av de statlig heleide selskapene, men det er vanskelig å si om dette i realiteten bidrar til effektivitet. Det er en risiko for at det settes romslige krav, ettersom selskapene selv i stor grad må bidra med informasjon til å fastsette kravene og til å vurdere avkastning. En relatert problemstilling er formulering av utbyttepolitikk. For mange av selskapene er det fastsatt utbyttemål som er formulert som en andel av årsresultat, uten at det etableres noen sammenheng mellom utbytte og kapitalkostnad.
 
-6 657
+Også for gjeldsfinansiering er det utfordringer knyttet til statlig eierskap. Statens økonomiske ansvar i aksjeselskaper, statsforetak og særlovselskaper begrenser seg til innskutt egenkapital, tilsvarende som for andre eiere. Til tross for dette er det flere indikasjoner i kapitalmarkedene på at aktørene vurderer sannsynligheten for konkurs som lavere når staten er eier. Det statlige eierskapet oppfattes da som en implisitt garanti. Det har heller ikke vært noen tilfeller av konkurs i statlig eide selskaper siden Kongsberg-konkursen i 1987.
 
-10 693
+En eventuell oppfatning om at selskaper hvor staten er (med)eier kan forvente mer støtte fra sin eier enn andre selskaper, er uheldig fordi det påvirker den oppfattede risikoen knyttet til selskapet. Det er fare for at långivere ikke gjør tilstrekkelig grundige vurderinger av disse selskapene, og selskapene kan få en lavere lånekostnad enn den underliggende risikoen tilsier.
 
-0,04 pst.
+Manglende eller feilaktig prising av egenkapitalen i kombinasjon med en lavere lånekostnad på grunn av en oppfattet statsgaranti, kan gjøre at selskapenes totale finansieringskostnad blir lavere enn for et tilsvarende privat selskap. Ettersom finansieringskostnaden er viktig for selskapers lønnsomhetsvurdering av investeringer, vil den påvirke hvilke investeringer som gjennomføres. En lavere finansieringskostnad for statlig eide selskaper vil kunne føre til at prosjekter som ikke ville blitt vurdert som lønnsomme med de finansieringskostnader et privat selskap ville stå overfor, likevel gjennomføres. Statlige selskaper vil således kunne ekspandere sin virksomhet uten at dette er lønnsomt for samfunnet som helhet.
 
-2006
+Feil prising av kapital er spesielt problematisk der statlige eide selskaper er i konkurranse med private selskaper. I slike tilfeller vil de statlige selskapene ha en konkurransefordel overfor private aktører, og konkurransen i markedet svekkes. Slike fordeler kan gi seg utslag både i produktmarkedet, ved at bedriftenes adferd endres, samt i kapitalmarkedet, ved at private selskaper kan oppleve en vanskeligere kredittilgang. Konkurransefordeler i produktmarkedet beskrives nærmere i kapittel 10. OECD (2012a) har anbefalt at en bør søke å unngå finansieringsfordeler som følge av det statlige eierskapet. OECD viser bl.a. til Australia, hvor det er innført en skatt på statlige selskapers opplåning som skal søke å utligne den fordelen disse selskapene oppnår.
 
-10 345
+Oppfatning om statsgaranti kan ses i sammenheng med spørsmål om ulovlig statsstøtte. For å avgjøre om statlige midler som tilføres et foretak innebærer ulovlig statsstøtte, anvendes det såkalte markedsinvestorprinsippet. Dersom det offentlige tilfører kapital på andre vilkår enn hva en sammenlignbar privat investor antas å ville ha stilt, foreligger i utgangspunktet offentlig støtte. Prinsippet innebærer at staten må kreve normal markedsmessig avkastning på kapital som er innskutt i et foretak som opererer i konkurranse med andre. Det er imidlertid i mange tilfeller vanskelig å vurdere hvordan en privat eier ville opptrådt i et gitt tilfelle.
 
-7 643
+Det er få tilfeller hvor det statlige eierskapet er blitt formelt vurdert av EFTA Surveillance Authority (ESA). ESA fattet i 2009 vedtak om at elementer i åpningsbalansen til Mesta ved utskillelsen fra Statens Vegvesen i 2003 innebar ulovlig statsstøtte. Mesta måtte som følge vedtaket tilbakebetale 129 mill. kroner inklusiv renter til staten (Prop. 125 S (2009 – 2010)). En annen sak hvor det er stilt spørsmål ved om staten opptrådte slik en privat eier ville gjort, var ved salget av Secora i 2012. Begrunnelsen for salget var at staten som eier hadde begrensede muligheter til å tilføre selskapet den industrielle kompetansen det hadde behov for (Prop. 83 S (2010 – 2011)). Staten solgte selskapet for 1 krone, samtidig som det ble gitt et statlig lån til selskapet på 50 mill. kroner begrunnet med en vanskelig økonomisk situasjon (Innst. 118 S (2012 – 2013)). Staten måtte i 2014 ta et tap på 20 mill. kroner på lånet (Prop. 93 S (2013 – 2014)). Til tross for at det ble stilt spørsmål ved mulig statsstøtte i næringskomiteens innstilling ved behandlingen av lånet, ble dette aldri formelt vurdert av ESA.
 
-11 606
+SAS er et annet selskap hvor det har blitt stilt spørsmål om mulig statsstøtte. Eksempelet kan også illustrere problemer med politisk styring som er beskrevet i kapittel 14.2.1. SAS er et børsnotert selskap hvor den svenske, danske og norske stat til sammen eier 50 pst. Dereguleringen av det europeiske luftmarkedet og lavprisselskapenes sterke vekst etter årtusenskiftet endret konkurransen betraktelig, og selskapets økonomiske resultater ble sterkt svekket. I perioden fra 2008 til 2012 gikk konsernet med store årlige underskudd. Dersom SAS skulle konkurrere på pris med lavkostselskapene ville selskapet måtte kutte i lønns- og pensjonsvilkår som var kommet på plass i en tid hvor markedet var regulert og selskapet var i en monopolsituasjon. I 2009 lanserte SAS et program for kostnadsreduksjoner. Disse måtte til dels framforhandles med 39 ulike fagforeninger. Samtidig gjennomførte selskapet i 2009 og i 2010 kapitalutvidelser som til sammen summerte seg til 11 mrd. svenske kroner, hvorav de tre eierstatene stilte opp med sine forholdsmessige andeler. De finansielle problemene var imidlertid ikke løst, og i 2012 lanserte selskapet en ny plan for innsparinger gjennom endrete lønns- og pensjonsvilkår. I pressen ble dette referert til som et være eller ikke være for SAS. Også for planen som ble lansert i 2012 var det en forutsetning at eierne, denne gangen kun de statlige og den største private aksjonæren, bidro med finansiering. Eierne inngikk i en kredittfasilitet sammen med selskapets bankforbindelser.
 
-0,04 pst.
+Professor Frode Steen ved Norges Handelshøyskole er en av mange som har påpekt at det statlige eierskapet ser ut til å ha vært en ulempe for selskapets restruktureringsprosess. I 2010 uttalte han følgende til Aftenposten om kapitaltilførselen:
 
-2007
+*«Jeg kan ikke se at SAS vil klare å restrukturere seg nok. Det er for liten vilje blant de ansatte til å gjøre noe med kostnadsnivået. Hvis ikke SAS får orden på det så er de ikke levedyktige. SAS har en utfordrende struktur i selskapet med fagforeningsdrevne kostnader som er svært høye.»*
 
-10 320
+Eiernes vilje til stadig å skyte inn ny kapital ble forstått som et ønske om å beskytte arbeidsplasser, noe som ga fagforeningene svake insentiver til samarbeid seg imellom og med ledelsen.
 
-8 510
+*«De bør spørre seg hvilke arbeidsplasser det er riktig å holde i live? Hvis de går inn og vurderer driften til SAS og ser at de bare driver dyrere enn konkurrentene, er det da riktig å subsidiere dem?»*
 
-13 119
-
-0,04 pst.
-
-2008
-
-10 245
-
-7 900
-
-14 157
-
-0,06 pst.
-
-2009
-
-10 143
-
-8 308
-
-15 153
-
-0,07 pst.
-
-2010
-
-10 060
-
-6 687
-
-19 860
-
-0,13 pst.
-
-2011
-
-9 989
-
-6 648
-
-15 875
-
-0,09 pst.
-
-2012
-
-9 929
-
-6 567
-
-13 417
-
-0,07 pst.
-
-2013
-
-9 831
-
-5 620
-
-14 557
-
-0,09 pst.
-
-Kilder: Budsjettnemnda for jordbruket og KOSTRA.
-
-[Side 234]
-
-234
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-økonomiske kostnadene ved å bygge ned matjord
-vektlegges i sterkere grad.»
-Den forrige regjeringen satte som mål å redusere omdisponeringen til under 6000 dekar årlig.
-Dette målet ble nådd i 2013. Arealer til boligbygging utgjorde da om lag 1/3 av omdisponeringen.
-Samferdselsanlegg og teknisk infrastruktur la
-beslag på en tilsvarende andel.
-Jordvernet har de senere årene fått en sterkere stilling i Plan- og bygningsloven og ved planlegging av samferdselsprosjekter. Jordvern har
-skapt konflikter og debatt i flere saker i det siste,
-bl.a. IKEA-utbyggingen i Vestby, omregulering av
-kornarealer i Trondheim, økologisk melkeproduksjon i Bodø, trasevalg for jernbane og E6 langs
-Mjøsa, trasevalg for ny RV4 på Hadeland. I Nasjonal transportplan for perioden 2010–2019 ble det
-anslått at riksvei- og jernbaneprosjekter ville legge
-beslag på 600 dekar årlig i planperioden. Det
-utgjør 0,6 promille av jordbruksarealet i løpet av ti
-år. Dette indikerer at man allerede i planleggingsfasen har lagt nærmest avgjørende vekt på å
-unngå å måtte omdisponere dyrket jord til veiformål, men uten at det kommer fram hvor mye
-dette fordyrer prosjektene, dvs. hvilken implisitt
-pris man har lagt til grunn på et dekar matjord.
-I Statens vegvesens håndbok for konsekvensanalyser ved veiutbygging er samfunnets
-kostnader ved nedbygging av matjord ikke kategorisert blant prissatte konsekvenser (utover
-erstatning til grunneier). Pettersen m.fl. (2013)
-har i forbindelse med revisjon av håndboka anbefalt at en i mangel av et presist mål for verdien av
-de eksternaliteter jordvernet skal ivareta, bør prissette matjord som kostnaden ved å opparbeide
-nye arealer. Det ville ha sikret at jordvern ble
-behandlet på en konsekvent måte i alle prosjekter,
-samt at man ville ha unngått prohibitivt høye priser som man i realiteten legger til grunn dersom
-man i planleggingen tar utgangspunkt i at dyrket
-mark skal skjermes.
-
-13.4.2 Produktivitetspotensialet
-Norsk jordbruk er karakterisert ved stor variasjon
-i tilpasningene på mikronivå. Potensialet for stordriftsfordeler er jevnt over betydelig, men med
-store geografiske variasjoner på grunn av topografi. Stordriftsfordelene er først og fremst knyttet
-til kapital- og arbeidsinnsats. Mittenzwei og Gaasland (2008) har anslått at kapitalkostnadene per
-produsert enhet i gjennomsnitt over kapitalutstyrets levetid vil være mer enn dobbelt så høye på
-melkebruk med norsk gjennomsnittsstørrelse
-som på bruk i «dansk» skala under norske for-
-
-hold. Stordriftsfordelene i arbeidsforbruket er
-enda større. Dette er trolig situasjonen i alle
-hovedproduksjoner.
-Stordriftsfordeler i arbeidsforbruket er illustrert i figur 13.11. Figuren er basert på Mittenzwei
-(2014)10 og viser arbeidsforbruk dividert på antall
-melkekyr på alle bruk med melkeproduksjon i
-Statistisk sentralbyrås totaltelling for 2010 (den
-vertikale aksen), plottet mot besetningsstørrelse
-eller areal (den horisontale aksen). Videre er en
-modellberegnet sammenheng mellom arbeidsforbruk og bruksstørrelse tegnet inn med heltrukne
-linjer, basert på totaltellingene henholdsvis for
-1999 og 2010.11
-Modellberegningene viser både arbeidsforbruk som funksjon av bruksstørrelse på et gitt
-tidspunkt, geografisk variasjon og utviklingen
-over tid. Over tid vil investeringer i ny teknologi
-føre til at arbeidsproduktiviteten øker over hele
-skalaen. I melkeproduksjonen kan det betydelige
-skiftet fra 1999 til 2010 for eksempel ha sammenheng med investeringer i løsdriftsfjøs og introduksjonen av melkeroboten (som i Norge er mer
-utbredt enn i de fleste andre land). Mange bruk
-som har investert i melkerobot har for øvrig ikke
-kunnet utnytte kapasiteten fullt ut. En typisk melkerobot har en kapasitet på opp mot 600 000 liter
-årlig, mens kvotesystemet for melk før jordbruksoppgjøret 2014 begrenset produksjonen til maksimalt 412 000 liter på enkeltbruk og 773 000 liter i
-samdrifter. Verken én eller to roboter kunne derfor utnyttes effektivt ved maksimal kvote. Som
-følge av Stortingets behandling av jordbruksoppgjøret 2014 er maksimal kvote økt til 927 000 liter,
-og det spesielle regelverket for samdrifter opphevet. Kapasiteten til to roboter kan fremdeles ikke
-utnyttes effektivt ved maksimal kvote.
-NILF har gjort tilsvarende beregninger for
-kornproduksjon og sauehold. Basert på NILFs
-modell vil en økning av gjennomsnittlig bruksstørrelse fra dagens nivå til hhv. det dobbelte og tredobbelte12 i produksjon av melk/storfekjøtt, sauekjøtt og korn innebære en reduksjon i arbeidsforbruket med anslagsvis 13 000 til 18 000 årsverk,
-tilsvarende 24 til 35 pst. av samlet arbeidsinnsats i
-10
-
-11
-
-NILF ved Klaus Mittenzwei er ansvarlig for utarbeiding av
-modellen og regresjonsanalysen. Modellen er spesifisert
-som et tredjegradspolynom som forklarer arbeidsforbruk
-per bruk som funksjon av arealinnsats, dyretall, og geografisk plassering (8 regioner).
-Spredningen i observasjonene skyldes bl.a. at det ikke er
-korrigert for arbeidsforbruk knyttet til sideproduksjoner.
-Dette har størst betydning for små og mindre spesialiserte
-bruk i kornproduksjonen. I modellberegningene er derimot forklaringsvariablene knyttet til sideproduksjoner satt
-til 0.
-
-[Side 235]
-
-235
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 13
-
-400
-
-Gjennomsnitt Norge 2010: 22 kyr
-Gjennomsnitt Danmark: 140 kyr
-350
-
-timer per melkeku
-
-300
-
-250
-Modell Jæren 2010
-200
-
-Modell Trøndelag flat 1999
-Modell Trøndelag flat 2010
-Alle observasjoner 2010
-
-150
-
-Ett årsverk
-100
-
-50
-
-0
-0
-
-20
-
-40
-
-60
-
-80
-
-100
-
-120
-
-140
-
-Melkekyr per bruk (inkl. 10 daa gras & 2 ungdyr pr ku)
-
-Figur 13.11 Arbeidsforbruk i melkeproduksjon
-Kilde: Mittenzwei (2014).
-
-sektoren i 2010. Det er grunn til å anta at det er
-potensial for betydelig reduksjon av arbeidsforbruket også i kraftfôrbasert husdyrhold (egg,
-svin, kylling) der maksimal besetningsstørrelse er
-begrenset iht. Husdyrkonsesjonsloven. Vederlag
-til arbeid og kapital utgjør om lag 1/3 av bruttoinntektene i sektoren.
-Ut over redusert arbeidsforbruk vil utnyttelse
-av stordriftsfordeler trolig kunne bidra til vesentlig lavere kapitalkostnader over tid. Kapitalkostnader (avskrivninger, leasing og gjeldsrenter) utgjør
-om lag 1/3 av kostnadene i sektoren. Vareinnsatsen per produsert enhet synes derimot i mindre
-grad å variere med produksjonsskalaen.
-Som det framgår av figur 13.11, er det tilsynelatende stor variasjon i arbeidsforbruket på like
-store bruk og stor avstand mellom gjennomsnittlig og «best practice». Utover betydningen av sideproduksjoner (først og fremst i den delen av
-spredningen som ligger over de modellberegnede
-12
-
-Mer enn halvparten av de beregnede innsparingene gjelder
-melkeproduksjonen. I melkeproduksjonen vil en tredobling fra dagens nivå på om lag 25 kyr pr bruk innebære en
-gjennomsnittlig produksjon per bruk på 60-70 pst. av maksimalt tillatt nivå i kvoteregelverket (927 000 liter).
-
-kurvene), kan variasjonen skyldes naturgitte forhold, kompetanse, kapitalinnsats (påvirket bl.a. av
-investeringstidspunkt), bondens preferanser
-(andre virksomhetsmål enn overskuddsmaksimering er trolig utbredt) og målefeil.13
-
-13.4.3 Mål, virkemidler og effektivitet
-Hovedmålene for landbrukspolitikken har i grove
-trekk endret seg lite siden 1950-tallet. Jordbrukets
-bidrag til matvareberedskap, miljøgoder (kulturlandskap og biodiversitet) og levende bygder
-(bosetting og sysselsetting over hele landet) har i
-ulike varianter stått sentralt. I tillegg har det vært
-lagt vekt på at bønder skal kunne ha en inntektsutvikling og sosiale vilkår på linje med andre grupper i samfunnet (inntektsmålet) og at produksjonen innenfor de overordnede rammene skal tilfredsstille visse krav til effektivitet og miljøstandard. Jordbruksstøtten har vært begrunnet velferdsteoretisk med at jordbruket gir opphav til
-13
-
-Tellingene er basert på bøndenes egne opplysninger om
-eget, familiens og ansattes arbeidsforbruk ett år eller mer
-etter at arbeidet er utført, uten krav til dokumentasjon og
-uten kontroll.
-
-[Side 236]
-
-236
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-kollektive goder/positive eksternaliteter som i
-stor grad er koblet til vareproduksjonen. Virkemiddelbruken, herunder skjerming fra internasjonal konkurranse, hevdes å være innrettet mot å
-nøytralisere markedssvikt.
-Etter 2011 har Stortingets behandling av
-Meld. St. 9 (2011–2012) dannet grunnlaget for
-landbrukspolitikken. Sammenlignet med tidligere styringsdokumenter legger denne meldingen relativt større vekt på selvforsyning og økt
-produksjon som mål for politikken. Mens andre
-hovedmål er lite konkrete i formen, er produksjonsmålet formulert slik: «Regjeringen vil[…]
-legge til rette for økt matproduksjon i takt med en
-økende befolknings etterspørsel.» Dette har blitt tolket som at hjemmemarkedsandelen for norsk produksjon skal opprettholdes om lag på dagens nivå.
-Distriktspolitiske hensyn framstår først og fremst
-som avledet av produksjonsmålet; skal produksjonsmålet oppfylles må hele landet tas i bruk.
-Den nåværende regjeringens landbrukspolitikk er trukket opp i Sundvolden-erklæringen.
-Også her står produksjon sentralt, men målet er
-mindre konkret, og det er lagt vekt på at kostnadene og overføringsnivået bør reduseres: Hovedformålet med landbrukspolitikken skal være en kostnadseffektiv
-matproduksjon.[Regjeringen
-vil]
-arbeide for en høyest mulig selvforsyning av mat av
-beredskapshensyn. [Regjeringen vil] gjøre jordbruket mindre avhengig av statlige overføringer, redusere jordbrukets kostnadsnivå og gi bonden nye og
-bedre inntektsmuligheter.» Stortingets behandling
-av jordbruksoppgjøret 2014 endrer ikke den
-sterke vektleggingen av produksjon.
-De viktigste økonomiske virkemidlene i landbrukspolitikken utformes i de årlige jordbruksoppgjørene i mai.14 Stortinget fatter formelle vedtak ved behandling av proposisjonen om jordbruksoppgjøret i juni, men har i praksis aldri gjort
-endringer i en framforhandlet avtale. Ved forhandlingsbrudd er det som hovedregel statens siste tilbud som går til Stortinget. Også i en slik situasjon
-har det vært tradisjon for at Stortinget ikke fatter
-vedtak som avviker mye fra regjeringens forslag.
-Jordbruksoppgjøret 2014 endte med brudd og
-proposisjonen til Stortinget ble i samsvar med etablert praksis basert på statens tilbud. Stortingsflertallet vedtok likevel et opplegg som på vesentlige punkter avvek fra proposisjonen. Blant annet
-ble budsjettstøtten økt med 250 mill. kroner og
-14
-
-I avtalen fastsettes målpriser og tilskudd. Lovgivning, avgifter/skatt og tollsatser er formelt ikke forhandlingstema,
-men blir likevel ofte berørt som en del av premissgrunnlaget for avtalen.
-
-produktivitetsfremmende strukturtiltak dempet,
-sammenlignet med regjeringens forslag. Det gjenstår å se i hvilken grad dette bruddet med etablert
-praksis kan ha svekket avtaleinstituttet framover.
-Det synes inntil videre å være bred enighet om å
-bevare instituttet i en eller annen form.
-Riksrevisjonen (2010) har undersøkt måloppnåelse og styring i jordbruket, og peker bl.a. på
-manglende klargjøring av hvordan ulike mål prioriteres mot hverandre og på områder hvor det er
-stor risiko for at dagens virkemidler ikke vil gi
-måloppnåelse. Det gjelder bl.a. målene om å opprettholde et aktivt og variert jordbruk over hele
-landet, å beskytte arealressursene og ivareta kulturlandskapet. Riksrevisjonen tar ikke stilling til
-om målene er «fornuftige» eller hva som måtte
-være effektiv virkemiddelbruk for å nå målene.
-Fra akademiske miljøer har kritikken mot
-landbrukspolitikken vært mer grunnleggende.
-Brunstad og Vårdal (2010) har f.eks. (i en kommentar til Riksrevisjonen) lagt vekt på at en velferdsteoretisk betraktning tilsier at målene ikke
-bare bør klargjøres; de bør legges betydelig om.
-De peker på at det særlig er målet om selvforsyning med matvarer som kan komme i konflikt
-med de andre landbrukspolitiske målene innenfor
-en knapp økonomisk ramme. De argumenterer
-for at landbrukspolitikken bør følge «fellesgodelinjen» (direkte premiering av identifiserte positive eksternaliteter) snarere enn «effektiviseringslinjen» (med høy andel produksjonsrettet støtte).
-Disse rådene samsvarer i stor grad med anbefalingene OECD har gitt Norge i en årrekke, og de er
-konsistent med målet for Doha-runden i WTO
-som for tiden ligger på is.
-I modellberegningene som Brunstad og Vårdal bygger på (Brunstad og Gaasland, 2006), er
-det forutsatt at importvernet bygges betydelig
-ned (som følge av en WTO-avtale), mens ulike
-betalingsvillighetsundersøkelser benyttes som
-grunnlag for å tallfeste verdien for samfunnet av
-kulturlandskap og spredt bosetting. Beredskapsmålet ivaretas ved lagerhold og en «krisemeny»
-som bl.a. krever at en viss løpende produksjon
-opprettholdes. Innenfor denne rammen optimaliseres15 virkemiddelbruken i modellen.
-Konsekvensene av «fellesgodelinjen» som
-beskrives i artikkelen, er følsom for forutsetningene, men i prinsippet er analysen relevant. Resultatene ligger imidlertid langt unna det som i dag
-må anses som politisk realistisk. I beregningen
-øker budsjettstøtten per årsverk med nær 40 pst.
-15
-
-Løsningen er ikke fullt ut teoretisk optimal så lenge noe av
-importvernet beholdes.
-
-[Side 237]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-(bl.a. for å kompensere jordbruket for bortfall av
-skjermingsstøtte). Sysselsettingen halveres, og en
-stor andel av den gjenværende aktiviteten består
-av små sauebruk og melkeproduksjonsbruk i distriktene som henter nesten all (brutto)
-næringsinntekt fra produksjonsuavhengige tilskudd.16 Forvaltningskostnadene per utbetalt
-krone vil øke. De minst produktive bøndene premieres enda sterkere enn i dag, og produktiviteten vil falle. Heltidsbonden forsvinner, mens deltidsbonden blir. Gode arealer i sentrale strøk går
-ut av produksjon, mens dårligere arealer i distriktene opprettholdes. Produksjonen av sauekjøtt og
-poteter øker, mens annen produksjon reduseres
-med mellom 40 og 70 pst. På den annen side går
-samlet støtte ned med 50 pst., herav budsjettstøtten med 30 pst.
-
-13.4.4 Vurderinger
-Landbrukspolitikken er preget av en sammensatt
-og diffus målstruktur og et komplekst virkemiddelsystem som i praksis har vært utformet ut fra
-andre hensyn og prinsipper enn å korrigere markedssvikt med lavest mulige kostnader. Politikken
-innebærer trolig et betydelig velferdstap, selv når
-det tas hensyn til at markedssvikt forekommer og
-at kompenserende tiltak kan være relevant. Dette
-forsterkes av at de samfunnsøkonomiske konsekvensene av landbrukspolitiske hensyn på andre
-politikkområder/sektorer i liten grad er erkjent
-eller tatt tilstrekkelig hensyn til i politiske beslutningsprosesser. Norges generelt gode økonomi
-og sterke statsfinanser har trolig medvirket til at
-det har vært politisk mulig å holde støtten på et
-høyt nivå.
-Diffuse mål tilslører målkonfliktene og gjør
-det vanskelig å vurdere om virkemidlene bidrar
-effektivt til velferdsforbedring ved å nøytralisere
-markedssvikt. Diffuse og/eller urealistiske styringssignaler innebærer politisk risiko som over
-tid kan bidra til betydelige feilinvesteringer i hele
-verdikjeden. Når jordbruket og næringsmiddelindustrien gradvis har blitt utsatt for økt konkurranse, har det i stor grad vært på tross av og ikke
-på grunn av landbrukspolitikken. De første tiårene etter 2. verdenskrig var rasjonalisering av
-landbruket en viktig forutsetning for den økonomiske veksten og velferdsutviklingen i Norge. Et
-stabilt utviklingstrekk i hele etterkrigsperioden
-har vært produktivitetsvekst og frigjøring av
-arbeidskraft til sektorer med høyere lønnsevne.
-Landbrukspolitikkens fremste oppgave har, med
-16
-
-Ikke handelsvridende «lovlig» støtte iht. WTO-regelverket.
-
-237
-
-Kapittel 13
-
-ulike begrunnelser og varierende styrke, i stor
-grad vært å dempe denne utviklingen.
-Jordbruksavtalesystemet er antakelig en viktig
-årsak til at politikken er konserverende, kompleks og lite transparent. Forhandlingssystemet
-gir jordbruksorganisasjonene betydelig større
-innflytelse på politikkutformingen enn de ellers
-ville hatt (på bekostning av andre interesser), og
-det begrenser Stortingets muligheter til å gjennomføre nødvendige reformer.
-Jordbruksavtalen preges av en opphopning av
-forhandlingskompromisser og omfatter om lag
-100 ulike støtteordninger med tilhørende regelverk. Kortsiktig inntektsutvikling (vederlag til
-arbeid og egenkapital per årsverk) og inntektsfordeling (mellom produksjoner, bruksstørrelser og
-geografiske områder) er de sentrale resultatmålene. Forhandlingene har derfor preg å være et
-inntektsoppgjør for en gruppe selvstendig
-næringsdrivende, snarere enn et effektivt instrument for å korrigere markedssvikt.
-Ved å legge vekt på avtaleinstituttets autonomi
-har Stortinget i praksis begrenset sin egen beslutningsmyndighet i landbrukspolitikken. Dette
-underbygges av at forhandlingstidspunktet i mai
-innebærer at tilskuddsrammen fastsettes før
-regjeringen og Stortinget foretar sine endelige
-prioriteringer og vedtak i arbeidet med statsbudsjettet for kommende kalenderår. Jordbruksavtalerammen er dermed unndratt fra helhetlig prioritering i den ordinære budsjettprosessen.
-Prinsipielt sett bør jordbruksavtalen avvikles
-og budsjettstøtten fastsettes i den ordinære budsjettprosessen i konkurranse med andre formål på
-statsbudsjettet. Et alternativ til avvikling kan være
-å flytte forhandlingstidspunktet til august slik at
-prosessen kan koordineres med regjeringens
-siste budsjettkonferanse for kommende budsjettår. En annen mulighet er å begrense forhandlingene til å gjelde målpriser og detaljert fordeling
-av visse budsjettposter som Stortinget har vedtatt
-på forhånd. Uansett bør inntektsmålet som i dag
-er hovedtema for forhandlingene, avvikles eller
-begrenses, og mål om å nøytralisere markedssvikt
-forenkles og operasjonaliseres.
-Produksjonsmålet står tilsynelatende politisk
-sterkere enn noen gang. Et slikt mål har en svak
-teoretisk begrunnelse. Landbruksproduksjon og
-næringsmiddelindustri kan ikke lenger betraktes
-som grunnmur for utviklingen av norske distrikter. Ifølge Economist Intelligence Unit (2014) er
-Norge verdens 3. mest matsikre land (etter USA
-og Østerrike). Norge er dermed antakelig bedre
-rustet til å møte en eventuell knapphetssituasjon
-eller krise i internasjonal matforsyning enn de
-
-[Side 238]
-
-238
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-fleste andre land i verden. Høy kjøpekraft, et gradvis mer velfungerende handelssystem for matvarer og Norges betydelige produksjon av sjømat er
-viktige årsaker til dette. Å begrunne verdens høyeste landbruksstøtte og tollsatser med hensynet
-til global matsikkerhet og verdens fattige gir liten
-mening i økonomisk forstand.
-Selv om man tar produksjonsmålet for politisk
-gitt, er det lite som tyder på at dagens politikk er
-effektiv. Både støtteordninger, produksjonsreguleringer og eiendomslovgivningen har hatt som
-formål eller konsekvens å hindre utnyttelse av
-stordriftsfordeler, markedsdrevet eierskap og
-geografisk konsentrasjon i næringen. Potensialet
-for økt produktivitet er trolig stort. Det er tilfelle
-også om man skulle ønske å opprettholde den
-geografiske produksjonsfordelingen.
-Stortingets behandling av jordbruksoppgjøret
-2014 endrer i liten grad nivået på landbruksstøtten,17 men innebærer en viss dreining av virkemiddelbruken som kan bidra til økt produktivitet
-over tid. Det er imidlertid lite som tyder på at
-norsk jordbruk og næringsmiddelindustris konkurransemessige utfordringer vil avta med det
-første. I EU bygges landbruksstøtten ned, melkekvotesystemet avvikles i 2015 og en eventuell handelsavtale med USA ventes å forsterke behovet for
-strukturendringer i europeisk jordbruk og matindustri.
-Næringsstøtten og effektivitetstapet den gir
-opphav til i jordbruket er relativt godt dokumentert, i motsetning til skjermingseffekter og effektivitetstap i resten av verdikjeden. Det mest virkningsfulle tiltaket for å forbedre effektiviteten i
-verdikjeden sett under ett er trolig nedbygging av
-importvernet. Et forsiktig, første skritt kunne
-være å fjerne «luft«18 i tollsatsene. I 2013 skjedde
-det motsatte da det ble innført prohibitiv prosenttoll på ost og kjøtt.
-Vern av matjord i byområder eller kostbare
-trasevalg i samferdselsprosjekter kan innebære
-en implisitt verdsetting av matjord til flere mill.
-kroner per dekar. Ett dekar gjennomsnittlig kornjord i Norge gir en årlig avling på 400 kilo som
-med dagens priser har en verdi på verdensmarkedet på om lag 800 kroner. Dette tilsvarer om lag
-halvparten av produksjonskostnaden i Norge. En
-forrentning i samsvar med alternativverdien på
-arealene ville i noen tilfeller (jf. debatten om
-17
-
-Støttenivået per årsverk vil være enda høyere i 2015 enn i
-2014 ved uendrede verdensmarkedspriser.
-18
-De formelle tollsatsene for jordbruksprodukter som produseres i Norge er med få unntak prohibitive, dvs. vesentlig
-høyere enn differansen mellom norske og internasjonale
-markedspriser.
-
-omdisponering av kornarealer i Trondheim)
-krevd en avkastning for samfunnet 50–100 ganger
-høyere enn verdensmarkedsprisen på korn. Det
-er vanskelig å se for seg noen risiko for matmangel som kan forsvare en løpende «forsikringspremie» på et slikt nivå.
-Generelt finnes det lite systematisert informasjon om samfunnsøkonomiske kostnader ved jordvern i enkeltprosjekter. Offentlige dokumenter
-som beskriver og danner grunnlag for jordvernpolitikken, har til felles at det ikke redegjøres systematisk for samfunnsøkonomiske konsekvenser av
-politikken eller regler/prinsipper for hvordan
-jordvern skal eller bør avveies mot andre hensyn.
-Det er et paradoks at en ved beregning av samfunnsøkonomisk nytte av samferdselsinvesteringer er i stand til å sette en pris på et menneskeliv,
-men ikke på et dekar matjord. Ved samferdselsprosjekter og andre planprosesser hvor det
-kan være aktuelt å omdisponere dyrket jord, bør
-man legge om praksisen og fastsette en pris per
-dekar jord som skal inngå i nytte-kostnads-beregningene. Prisen kan gjerne være høy, men ikke på
-så urealistisk høye nivåer som implisitt legges til
-grunn i mange prosjekter i dag. Kostnaden ved
-nydyrking bør være et tak for prissettingen.
-Jordbruksstøtten tilsvarer i størrelsesorden
-4000 kroner per tonn utslipp av klimagasser (CO2ekvivalenter) fra jordbruket. Støttenivå og utslippsintensitet er positivt korrelert. 80 pst. av utslippene kommer fra husdyrproduksjon basert på
-drøvtyggere. Store deler av denne produksjonen
-foregår i distriktene med svært høy støtte per produsert enhet. Økologisk produksjon er sterkere
-subsidiert enn konvensjonell produksjon og gir
-antakelig høyere utslipp av klimagasser (Grønlund 2013).
-All jordbruksproduksjon gir utslipp. Det er
-ikke et argument for ikke å integrere klimahensyn
-i landbrukspolitikken, eller å unndra jordbruket
-fra tiltak/sanksjoner som er nødvendig for effektiv måloppnåelse i klimapolitikken.
-Målkonflikten mellom klimahensyn og distrikts- og produksjonsmål i landbrukspolitikken
-kommer bl.a. til uttrykk i Miljødirektoratets analyse utviklingen av Norge som lavutslippssamfunn
-fram mot 2050 (Miljødirektoratet 2014). Her er
-landbrukspolitikken og sammensetningen av forbruk og produksjon i hovedsak forutsatt uendret.
-Dette legger sterke begrensninger på mulighetene for utslippsreduksjoner fra sektoren.
-Blandford m.fl. (2014) har analysert potensialet for reduserte klimagassutslipp fra jordbruket
-under en betingelse om uendret selvforsyning av
-jordbruksvarer på kaloribassis. Modellberegnin-
-
-[Side 239]
-
-239
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 13
-
-Støtte og klimagassutslipp fra jordbruket
-Utslipp per 1000 kcal, kg. CO2-ekvivalenter
-
-25
-Storfe, ammeku
-20
-Storfe på melkebruk
-
-15
-
-Sau
-
-10
-
-5
-Melk
-Korn
-0
-0
-
-EggGris
-Kylling
-Potet
-10
-
-20
-
-30
-
-40
-
-50
-
-60
-
-70
-
-80
-
-90
-
-Støtte per 1000 kcal, 2011-kroner
-
-Figur 13.12 Støtte og klimagassutslipp fra jordbruket. 2011
-Kilde: Blandford, Gaasland og Vårdal (2014).
-
-gene indikerer at klimagassutslippene kan reduseres med 30 pst. (om lag 1,3 mill. tonn CO2ekvivalenter) og støttenivået (skjermingsstøtte og
-budsjettstøtte) halveres dersom produksjon og
-forbruk vris i mer klimavennlig retning, det vil i
-hovedsak si mindre rødt kjøtt og mer melke- og
-planteprodukter. I modellberegningene oppnås
-dette ved at det legges til rette for effektiv produksjon og ved innføring av en CO2-avgift for alle
-utslipp fra sektoren på opp mot 2000 kroner per
-tonn CO2-ekvivalenter. «Tiltakskostnaden» er dermed isolert sett vesentlig høyere enn et kostnadseffektivt sanksjonsnivå i klimapolitikken gitt
-togradersmålet, jf. kapittel 13.7. Likevel oppnås en
-netto velferdsgevinst på om lag 8 mrd. kroner
-fordi en høy CO2-avgift i praksis innebærer redusert subsidiering av de mest støtteintensive
-delene av næringen, jf. figur 13.12. Antakelig finnes det få, om noen, klimatiltak som kan gi tilsvarende gevinster for samfunnet.
-Norge er som en liten, åpen økonomi avhengig
-av en konsistent og troverdig handelspolitikk som
-bidrar til nedbygging av handelshindre i tråd med
-utviklingen etter 2. verdenskrig. Verdenshandelen
-med matvarer er fortsatt karakterisert ved sterke
-handelshindringer som er til skade for både rike
-og fattige land. Liberalisering av handel med landbruksvarer er derfor et hovedtema i Doha-runden
-i WTO og en viktig årsak til at forhandlingene har
-stoppet opp. Verdien av norsk sjømatproduksjon
-er vesentlig større enn landbruksproduksjonen
-og vekstpotensialet er trolig stort. Det vesentlige
-av sysselsettingen i sjømatsektoren er i distrik-
-
-tene. Korrigert for næringssubsidier er verdiskapingen i landbruket negativ, mens primærproduksjonen av sjømat (som en følge av utviklingen i
-akvakulturnæringen) framstår som svært lønnsom og produktiv sammenlignet med det meste
-av annen næringsvirksomhet i landet, jf. figur
-13.13.
-
-Bruttoprodukt minus næringssubsidier per
-timeverk
-
-800
-
-800
-
-700
-
-Jordbruk og skogbruk
-
-700
-
-600
-
-Fiske, fangst og akvakultur
-
-600
-
-500
-
-500
-
-400
-
-400
-
-300
-
-300
-
-200
-
-200
-
-100
-
-100
-
-0
-
-0
-
--100
-1990
-
-1995
-
-2000
-
-2005
-
--100
-2010 2013
-
-Figur 13.13 Bruttoprodukt minus næringssubsidier1 per timeverk. Faste 2005-priser
-1
-
-Næringsstøtten til jordbruket er definert som summen av
-budsjettstøtte, skjermingsstøtte og skattesubsidier iht.
-OECD PSE-beregninger.
-Kilder: Nasjonalregnskapet og OECD.
-
-[Side 240]
-
-240
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-I WTO-forhandlingene har Norge markert seg
-blant de fremste motstanderne av liberalisering av
-handelen med jordbruksvarer og blant de fremste
-forkjemperne for liberalisering av handelen med
-sjømat. Norge hadde antakelig hatt mye å tjene på
-en mer konsistent handelspolitikk for matvarer
-der offensive fiskeriinteresser ble avveid mot
-defensive interesser på landbruksområdet. Dette
-er i tråd med anbefalinger fra Sjømatindustriutvalget (NOU 2014: 16). Ikke minst i forholdet til EU
-burde politiske koplinger mellom landbruk og sjømat kunne bidra til gjensidig fordelaktige løsninger.
-
-13.5 Sysselsettingsordningene for
-sjøfolk
-Sysselsettingsordningene for sjøfolk ble innført i
-1994, og vesentlig utvidet i 2002/2003. Tilskudd til
-sysselsetting av sjøfolk er regulert i forskrift, fastsatt av Nærings- og fiskeridepartementet (NFD).
-Av forskriften framgår det at formålet med tilskuddsordningen er å legge til rette for maritim
-virksomhet, og at tilskuddet skal sikre norsk maritim kompetanse og rekruttering av norske sjøfolk,
-samt bidra til at norske rederier får konkurransedyktige vilkår sammenlignet med andre land.
-Tilskuddsordningen består av følgende:
-a. En refusjonsordning for en prosentvis andel
-(9,3 eller 12 pst.) av rederiets lønnsutgift for
-visse grupper sjøfolk på aktuelle skip i Norsk
-Ordinært Skipsregister (NOR) og Norsk Internasjonalt Skipsregister (NIS). Med lønnsutgift
-menes brutto utbetalt lønn til sjøfolkene.
-b. En nettolønnsordning med refusjon av rederiets innbetaling av norsk skattetrekk, trygdeavgift og arbeidsgiveravgift for visse grupper av
-sjøfolk på lasteskip, brønnbåter, passasjerskip,
-slepebåter og skip i petroleumsvirksomhet
-(over 100 bruttotonn) i NOR, samt nettolønnsordning for passasjerskip i utenriksfart i NOR
-
-(Color Line) og for passasjerskip som betjener
-strekningen Bergen-Kirkenes (Hurtigruten).
-Forskjellen på de ulike nettolønnsordningene er
-hvilken type skip/oppdrag som er berettiget til
-støtte. De tre kategoriene har også noe ulike krav
-til hvilke sjøfolk som får støtte. Mens det for skip i
-NOR gis støtte til alle sjøfolk som oppfyller de
-generelle kriteriene, gis det for skip i utenriksfart
-i NOR refusjon for sjøfolk som inngår i alarminstruks og for Hurtigruten refusjon for sjøfolk som
-inngår i sikkerhetsbemanningen.
-Bevilgningen til sysselsettingsordningene er i
-2015 på 1,8 mrd. kroner. Det er lagt til grunn at
-11 800 sjøfolk omfattes av ordningen i 2015.
-For å begrense ytterligere vekst i nettolønnsordningen, ble det i forbindelse med Revidert
-nasjonalbudsjett 2008 innført et tak på refusjonsutbetalingene per sjømann per år på 198 000 kroner.
-I statsbudsjettet for 2015 er grensen for maksimal
-utbetaling økt i tråd med forventet prisvekst i
-2015 til 202 000 kroner.
-Color Line er den største enkeltmottakeren av
-refusjon og det eneste rederiet som har utenriksferger i nettolønnsordningen. Selskapet har 6 ferger som er registrert i NOR og som seiler mellom
-havner i Norge og utenlandske havner. Nettolønnen omfatter om lag 85 pst. av de ansatte på disse
-skipene, dvs. om lag 1 400 sjøfolk.
-I den politiske plattformen for Solberg-regjeringen sies det at man vil lovfeste nettolønnsordningen. Videre har Regjeringen nedsatt et partssammensatt utvalg med mandat å vurdere fartsområdebegrensningene i NIS (Norsk Internasjonalt
-Skipsregister) og innretningen av nettolønnsordningen. Utvalget leverte sin rapport 8. september
-2014. Fartsområdebegrensningene går ut på at
-skip i NIS-registeret ikke kan føre last eller passasjerer mellom norske havner, mellom norske havner og innretninger på sokkelen, eller i fast rute
-mellom norsk og utenlandsk havn. NIS-skip har
-dermed begrensninger på sin virksomhet i Norge
-
-Tabell 13.6 Tilskudd for ulike grupper fartøy i nettolønnsordningen
-Fartøygruppe
-
-Estimat sjøfolk per gruppe i 2013
-
-Utbetaling 2013
-
-Color Line
-
-1 580
-
-231 mill. kr
-
-Hurtigruta
-
-1 030
-
-118 mill. kr
-
-Offshore
-
-7 000
-
-1 050 mill. kr
-
-Kystfart
-
-1 900
-
-260 mill. kr
-
-590
-
-28 mill. kr
-
-12 100
-
-1 687 mill. kr
-
-Refusjonsordning NIS/NOR
-Sum
-Kilde: Nasjonalbudsjettet 2015.
-
-[Side 241]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-som ikke gjelder for utenlandske skip. Utvalget
-foreslår en oppmykning i fartsområdebegrensningene. Videre foreslår utvalget å styrke NOR-registerets konkurransekraft ved å bl.a. avvikle taket i
-nettolønnsordningen for NOR-skip i kystfart og
-utenriksfart og for kystruten Bergen-Kirkenes.
-Vurdering
-Tilskuddsordningene til sysselsetting av sjøfolk
-vrir ressursbruk mellom næringer og utgjør en
-betydelig utgift på statsbudsjettet.
-Econ Pöyry (2010) evaluerte sysselsettingsordningene for sjøfolk på oppdrag fra Nærings- og
-handelsdepartementet. Av rapporten framgår det
-at sysselsettingsordningene trolig har hatt en
-positiv effekt på sysselsettingen av sjøfolk. Som et
-maksimalanslag antok Econ at om lag 4 800 sjøfolk ville miste jobben om sysselsettingsordningene falt bort. For høyt spesialiserte stillinger i
-høyt betalende segmenter antas det imidlertid at
-ordningene har liten effekt. De samfunnsøkonomiske kostnadene ved ordningen er i hovedsak
-knyttet til kostnadene ved skattefinansieringen. I
-tillegg til dette kommer kostnadene forbundet
-med administrasjon av ordningen, både i staten og
-i rederiene. Econ konkluderte med at ordningene
-er samfunnsøkonomisk ulønnsomme når en vurderer effektene over en lengre periode, der en stor
-andel av sjøfolkene finner nytt arbeid. Erfaringer
-fra prosesser med bortfall av arbeidsplasser viser
-at om lag 70 pst. av arbeidstakerne relativt raskt
-finner alternativ jobb etter oppsigelse, og at svært
-få vil bli varig utstøtt fra arbeidslivet.
-Menon (2013) har vurdert at en utvidet nettolønnsordning er samfunnsøkonomisk lønnsom i et
-tiårsperspektiv. Den viktigste forskjellen sammenlignet med Econ Pöyrys beregning er at omstillingskostnader i form av arbeidsløshet og lønnstap etter eventuell avvikling av ordningen er tallfestet. Beregningene er svært følsomme for forutsetninger om avviklingsforløp, omstillingskostnader og analyseperiode. Omstillingskostnadene
-antas å være store umiddelbart etter en ev. avvikling. Etter 4–6 år vil imidlertid årlig netto nytte av
-å avvikle ordningen være klart positiv. Nåverdien
-av en avvikling vil derfor være positiv i et tidsperspektiv utover 10–12 år.
-Rederiskatteutvalget (2006) vurderte også sysselsettingsordningene for sjøfolk. Utvalgets flertall gikk inn for å avvikle tilskuddsordningene og
-sjømannsfradraget, og viste til at det ikke forelå
-særlige forhold, for eksempel knyttet til at norske
-sjøfolk har spesielt verdifull kompetanse eller er
-spesielt produktive relativt til utenlandske sjøfolk,
-
-241
-
-Kapittel 13
-
-som skiller sjømannsyrket fra andre yrkesgrupper
-som er utsatt for internasjonal konkurranse.
-Kommisjonen vurderer at en bør unngå å subsidiere anvendelse av arbeidskraftressurser i en spesiell næring. Norske sjøfolk vil bli ansatt i den grad
-de innehar verdifull kompetanse eller er tilstrekkelig produktive til å forsvare normale lønnskostnader. Dersom dette ikke er tilfelle, vil det gi en bedre
-ressursbruk å anvende denne arbeidskraften i
-andre næringer. Dette gjelder også selv om skipsfart er utsatt for internasjonal konkurranse bl.a. fra
-land med lignende støtteordninger. Svært mange
-norske næringer er utsatt for internasjonal konkurranse. Skal Norge utnytte mulighetene globaliseringen gir, må det i stor grad bygge på omstilling
-av næringsstruktur, og en bør unngå å møte krav
-til omstilling med særskilte tiltak for å beskytte
-enkelte grupper næringer og arbeidstakere.
-
-13.6 Effektivitet i klimapolitikken
-13.6.1 Innledning
-Konsentrasjonen av klimagasser i atmosfæren ligger nå 60 pst. over førindustrielt nivå. Det er særlig industrilandene som har bidratt til denne oppgangen. Framvoksende økonomier og utviklingsland står imidlertid i dag for 2/3 av de årlige
-utslippene globalt og mesteparten av utslippsveksten framover ventes å komme fra disse landene. Uten nye tiltak kan industrilandenes utslipp
-i 2050 utgjøre mindre enn ¼ av de globale utslippene. Norske utslipp utgjør 1 promille av verdens
-samlede utslipp.
-Gjennom FN er verdenssamfunnet blitt enig
-om å begrense den globale oppvarmingen til 2
-grader. Det vil kreve at verdens utslipp i 2050
-reduseres med ¾ sammenlignet med en situasjon
-uten nye tiltak. Det vil bare være mulig hvis alle
-store utslippsland reduserer sine utslipp betydelig. IEA har anslått at en global karbonpris som stiger fra om lag 200 kroner per tonn CO2 –
-ekvivalent i 2020 til om lag 750 kroner per tonn i
-2035 er forenlig med å begrense den globale oppvarmingen til 2 grader. Til sammenligning er karbonprisen om lag 50 kroner per tonn i EUs kvotemarked i dag.
-Utslipp av klimagasser har samme virkning på
-den globale temperaturen uavhengig av hvor de
-slippes ut. En samfunnsøkonomisk effektiv
-klimapolitikk krever derfor at verdien av utslippsreduksjoner er mest mulig lik uansett hvor utslippene skjer. En effektiv klimapolitikk kan defineres
-som den sammensetningen av tiltak som gir en
-bestemt samlet utslippsreduksjon til en lavest mulig
-
-[Side 242]
-
-242
-
-Kapittel 13
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-samlet kostnad. Hvor stor del av utslippsreduksjonen som tas i det enkelte land og den enkelte sektor, avhenger av hva kostnaden ved klimatiltak er i
-ulike land og sektorer. En slik kostnadseffektiv
-global klimapolitikk fordrer i praksis mulighet for
-handel med utslippsreduserende tiltak.
-Ny teknologi er sentral for å møte den globale
-klimautfordringen. Pris på utslipp er avgjørende
-både for utvikling av ny teknologi og for at denne
-skal bli tatt i bruk. Verdenssamfunnets nytte av ny
-teknologi er imidlertid normalt større enn den
-gevinsten som tilfaller de som utvikler teknologien. For å korrigere for denne positive eksternaliteten vil det, i tillegg til prising av utslipp, være
-behov for særlig støtte til utvikling av klimateknologi.
-Kyotoavtalen er den eneste internasjonale klimaavtalen som har juridisk bindende, tallfestede
-forpliktelser om utslippsreduksjoner. I den andre
-forpliktelsesperioden (2013–2020) er det kun EU,
-Sveits, Australia, Norge og noen få andre land
-som har påtatt seg forpliktelser. Avtalen dekker
-om lag 10 pst. av globale utslipp. For å innfri forpliktelsen kan partene gjennomføre tiltak i andre
-land. Norges forpliktelse i den inneværende
-Kyotoperioden (2013–2020) innebærer at de gjennomsnittlige årlige utslippene av klimagasser skal
-begrenses til 84 pst. av egne utslipp i 1990. I regi
-av FN pågår internasjonale forhandlinger med
-sikte på å oppnå en internasjonal klimaavtale i
-desember 2015. Målet er at avtalen skal omfatte
-alle land og sektorer og gjelde fra 2020. Det er
-usikkert hvor omfattende en ny avtale blir.
-
-13.6.2 EUs kvotesystems betydning for Norge
-Norge deltar i EUs kvotesystem som omfatter
-utslipp i industri, kraftforsyning og luftfart.
-Utslipp i en periode fastlegges på forhånd, men
-det er adgang til å spare kvoter til framtidige perioder. Adgangen til å spare kvoter gjør at terminmarkedet for kvoter binder sammen forventede
-priser i ulike avtaleperioder slik at prisen forventes å stige om lag i takt med aktørenes avkastningskrav.
-Prisene på utslippskvoter har det siste året ligget rundt 50 kroner per tonn mot 150–200 kroner
-i 2008, jf. figur 13.14. Fallet i kvoteprisen må ses i
-sammenheng med at finanskrisen bidro til svakere økonomisk vekst og energietterspørsel.
-Betydelig utbygging av sterkt subsidiert fornybar
-energi, særlig i Tyskland og Storbritannia, har
-også bidratt til kvoteoverskuddet. Lavere kvotepris har også gjort det mer attraktivt å kjøpe kvoter for å spare dem til framtidige perioder. Uten
-
-mulighet for slik sparing ville fallet i kvoteprisen
-vært enda større.
-
-13.6.3 Norsk klimapolitikk
-Norge legger i klimapolitikken hovedvekten på
-bruk av generelle økonomiske virkemidler som
-kvoteplikt og avgifter for å sikre kostnadseffektivitet. Norge innførte en CO2-avgift allerede i 1991. I
-dag er over 80 pst. av norske klimagassutslipp priset i form av avgifter og/eller kvoteplikt. De viktigste sektorene som ikke står overfor avgift/kvoteplikt, er landbruk og avfallsdeponi. I tillegg brukes andre virkemidler som direkte regulering,
-standarder, avtaler og subsidier av utslippsreduserende tiltak. For eksempel setter EUs direktiver
-en rekke krav til produkter som bidrar til å redusere energibruk. Dette gjelder alt fra nye biler til
-elektriske apparater. Andre eksempler er forbud
-mot fakling på sokkelen, mot deponering av visse
-typer avfall og mot bruk av oljefyr etter 2020.
-Disse tiltakene bidrar til redusert energibruk og i
-noen tilfeller til reduserte utslipp. Implisitt kan det
-ligge høye utslippspriser i slike krav. Satsing på
-forskning og utvikling er også viktig. Det er
-anslått at gjennomførte tiltak har bidratt til å redusere utslippene i 2010 med 13–15 mill. tonn CO2ekvivalenter sammenlignet med et forløp uten
-disse tiltakene. I 2020 er effekten anslått til 17–20
-mill. tonn CO2-ekvivalener, jf. figur 13.15.
-Norge oppfyller sine internasjonale forpliktelser iht. Kyotoavtalen ved en kombinasjon av
-innenlandske tiltak og kjøp av FN-godkjente kli-
-
-Pris i EUs kvotemarked
-350
-
-350
-
-300
-
-300
-
-250
-
-250
-
-200
-150
-
-Futures-priser i 2008
-Spotpris
-
-200
-150
-
-Futures priser i 2014
-100
-
-100
-
-50
-
-50
-
-0
-0
-2008 2010 2012 2014 2016 2018 2020
-
-Figur 13.14 EUs kvotepris. Kroner per tonn CO2
-Kilde: Macrobond.
-
-[Side 243]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Faktiske og beregnede utslipp
-80
-
-80
-
-60
-
-60
-
-40
-
-40
-
-20
-
-20
-Utslipp
-Beregnede utslipp uten tiltak
-
-0
-1990
-
-2000
-
-2010
-
-2020
-
-0
-2030
-
-Figur 13.15 Utslipp av klimagasser i Norge. Mill.
-tonn CO2-ekvivalenter
-Kilde: Norges 6. kommunikasjon til FNs klimapanel.
-
-243
-
-Kapittel 13
-
-makvoter i utviklingsland. I tillegg til dette har
-Norge i perioden 2008–2014 bevilget i alt 14,6
-mrd. kroner til klima- og skogsatsingen. Gjennom
-klimaforliket har partene forpliktet seg til å videreføre klima- og skogsatsingen på minst dagens
-bevilgningsnivå på om lag 3 mrd. kroner årlig til
-2020. Norges internasjonale forpliktelser er ikke
-knyttet til om reduksjonene skjer innenlands eller
-i andre land.
-I internasjonal sammenheng har Norge en
-utstrakt bruk av økonomiske virkemidler i
-klimapolitikken, og de ligger på et høyt nivå. Prisen på utslipp av klimagasser, jf. figur 13.16, varierer imidlertid mye mellom sektorer, fra null i landbruket til om lag 470 kroner per tonn CO2-ekvivalent i petroleumssektoren.
-Petroleumsproduksjon og innenlands transport er de to sektorene som står overfor de høyeste karbonprisene i Norge. CO2-avgiften på bensin svarer til om lag 400 kroner per tonn CO2,
-mens den tilsvarende avgiften for diesel er noe
-lavere. I tillegg er bensin og diesel pålagt høye veibruksavgifter. Samlet avgift på bensin og diesel
-kommer dermed opp i om lag 2 500 kroner per
-tonn CO2. Veibruksavgifter skal imidlertid også
-
-Boks 13.1 Klimaforlikene i Stortinget
-ved klimatiltak i Norge blir vesentlig høyere enn
-I klimaforliket fra 2008 ble det beskrevet hva som
-det som ble lagt til grunn for Klimaforliket.
-kunne være realistisk av utslippsreduksjoner i
-Videre har Norge hatt sterkere økonomisk vekst
-Norge fram til 2020. Basert på Statens forurensog høyere befolkningsvekst enn man så for seg i
-ningstilsyns (nå Klima- og forurensningsdirekto2008. Anslaget på befolkningen i 2020 er oppjusratet) tiltaksanalyse, de sektorvise klimahandtert med500 000 personer og BNP i fastlandslingsplanene, samt eksisterende virkemiddelbruk,
-økonomien ble i Nasjonalbudsjettet 2011 anslått
-ble det anslått som realistisk å ha et mål om å
-10 pst. høyere i 2020 enn i Nasjonalbudsjettet
-redusere utslippene i Norge med 15–17 mill. tonn
-2007. Utslippene fra petroleumsproduksjon er
-CO2-ekvivalenter i forhold til referansebanen slik
-også blitt høyere enn tidligere antatt. Dessuten
-den er presentert i Nasjonalbudsjettet for 2007,
-har man fått mindre effekt av klimavennlig teknår skog er inkludert. Dette innebærer i tilfelle at
-nologi enn forutsatt, bl.a. fordi utslippsanslagene
-om lag halvparten og opp mot to tredjedeler av
-var basert på fullskala rensing på Mongstad.
-Norges totale utslippsreduksjoner tas nasjonalt.
-Disse utviklingstrekkene var kjent da klimaSiden klimaforliket 2008 har anslag for norforliket 2012 ble inngått og var også en viktig
-ske utslipp i 2020 blitt lite redusert til tross for at
-grunn til følgende formulering i forliket: «Flerde fleste tiltakene i forliket fra 2008 er gjennomtallet har merket seg at regjeringen i stortingsført. Flere sentrale forhold har utviklet seg
-meldingen fastslår at mindre framgang enn forannerledes enn lagt til grunn: Lavere priser på
-ventet i utvikling av klimavennlig teknologi, høyutslippsreduksjoner internasjonalt kombinert
-ere kostnader ved klimatiltak innenlands, høymed vesentlig oppjusterte kostnader ved tiltak i
-ere innvandring og sterkere økonomisk vekst
-Norge. Finanskrisen og det påfølgende tilbakeog større utslipp fra oljesektoren vil ha betydslaget i internasjonale økonomi har bidratt til at
-ning for når klimamålene blir nådd, men at disse
-kvoteprisen i EU er betydelig lavere enn i 2008.
-forholdene ikke endrer ambisjonen om å reduPrisen på kvoter fra utviklingsland har nærmet
-sere de nasjonale utslippene.»
-seg null. Samtidig har det vist seg at kostnadene
+sa Steen i samme intervju (Aftenposten 2011). Finansieringen i 2012 ble gjenstand for en formell vurdering av EU-Kommisjonen og ESA. Det ble konkludert med at statenes bidrag ikke innebar ulovlig støtte (EFTA Surveillance Authority 2014). Historien om SAS illustrer imidlertid at stater kan ha andre hensyn enn private eiere og at det er vanskelig å vurdere hvilke hensyn som eventuelt vektlegges utover de rent forretningsmessige.

@@ -1,1025 +1,214 @@
-# NOU 2015: 1, del 31 av 37 (side 356–366)
+# NOU 2015: 1, del 31 av 35
 
 - Hele dokumentet med innholdsfortegnelse: dokumenter/nou/2015/4420eea4-nou-2015-1.md
 - Les hele dokumentet: https://www.regjeringen.no/no/dokumenter/nou-2015-1/id2395258/
 - Original-PDF: https://www.regjeringen.no/contentassets/ef2418d9076e4423ab5908689da67700/no/pdfs/nou201520150001000dddpdfs.pdf
-- Tekst: hentet fra PDF. OBS: 37 tabeller, 147 figurer, 1144 linjer med løsrevne tall. Tall i tabeller og figurer kan være forskjøvet eller mangle. Kontroller mot originalen før du bruker dem.
+- Tekst: fra RTF-fil lagt inn 2026-12-15, ikke fra PDF. Tabellene er med. Figurer er bare med som titler, så tall som bare finnes i en figur, må leses i originalen.
 
 ---
 
-[Side 356]
-
-356
-
-NOU 2015: 1
-
-Kapittel 17
-
-Produktivitet – grunnlag for vekst og velferd
-
-Psykisk helse
-Psykiske problemer blant ungdom fører ofte til
-frafall i videregående opplæring og medfører økt
-risiko for tidlig utstøting til trygd. Psykiske plager
-og lidelser er et stort helseproblem hos barn og
-unge, og problemet ser ut til å være økende (Folkehelseinstituttet 2014), samtidig som det er et
-stort potensial for å forebygge og behandle
-mange slike lidelser med enkle midler. Skolen kan
-være en viktig arena for forebygging av psykiske
-vansker knyttet til mobbing, sosial isolasjon og
-press, men mangler både kompetanse og ressurser til å håndtere problemet (Holen og Waagene
-2014).
-
-17.5.4
-
-Kommisjonens vurderinger:
-grunnopplæringen
-
-Kvalitetssvikten i grunnskolen, generelt og i matematikkfaget spesielt, er godt dokumentert. Denne
-kvalitetssvikten utgjør et produktivitetsproblem
-for hele økonomien, fordi den forplanter seg oppover i utdanningssystemet i form av høyt frafall og
-rekrutteringssvikt til realfagutdanninger. Det er
-etter kommisjonens syn behov for reformer som
-kan heve kvaliteten i grunnskolen. Dette vil kreve
-langsiktig innsats på mange felt.
-Omallokering av ressurser til de yngste elevene og elever fra utsatte sosioøkonomiske grupper vil antakelig øke produktiviteten i grunnskolen. Det kan for eksempel vurderes å kutte grunnskolen fra 10 til 9 år, samtidig som dagens opplegg
-med kort skoledag og SFO for de yngste erstattes
-av heldagsskole med bedre kvalitet. Den totale
-undervisningsmengden i grunnskolen kan forbli
-uendret, men legges om i tråd med prinsippene
-om høy avkastning av tidlig innsats. Dersom elevene på denne måten starter i videregående opplæring ett år tidligere, bør det samtidig vurderes å
-gjøre (deler av) videregående opplæring obligatorisk.
-En sterkere vektlegging av læring og resultater i kommunenes styring av skolene vil fremme
-bedre skoleledelse og bidra til økt produktivitet.
-Staten kan bidra til dette ved å stille strengere
-resultatkrav til kommunene. Større kommuner gir
-rom for bedre styring, selv om store kommuner
-ikke er noen garanti for god skole. Større kommuner gir også rom for mer hensiktsmessig skolestruktur i de tilfellene dagens kommunegrenser
-bidrar til en spredt og lite effektiv struktur. En
-kommunereform kan dermed bidra positivt til
-produktiviteten i grunnskolen. Urbanisering vil
-også øke produktiviteten i skolen ved at befolknin-
-
-gen flytter fra områder med små, dyre skoler, til
-områder med større skoler – forutsatt at de små
-skolene blir lagt ned.
-Styringen av skolen bør i større grad bygge på
-tiltak og virkemidler som har effekt på kvaliteten.
-Kostnadskrevende reformer uten effekt på kvaliteten har bidratt til å senke produktiviteten i
-grunnopplæringen. Dette gjelder spesielt reformer som øker lærertettheten. Gode økonomiske
-tider har svekket det politiske systemets motstandskraft mot press fra interessegrupper som
-anser at flere lærere er det viktigste tiltaket for økt
-kvalitet i skolen. Det har vært enklere å få gjennomslag for kostnadskrevende reformer enn for
-tiltak som har effekt på kvaliteten. Det ser derfor
-ut til å være behov for et kvalitetssikringssystem
-for reformer i utdanningssektoren, i tråd med det
-systemet som allerede finnes når det gjelder bygg
-og andre investeringer, for å forhindre at det gjennomføres kostnadskrevende reformer når effekten av disse reformene ikke kan sannsynliggjøres.
-Det er også behov for et system som sikrer at
-reformer implementeres på en måte som gjør det
-mulig å evaluere effektene. Det vil lette arbeidet
-med å reversere ineffektive reformer.
-Større autonomi til skolene når det gjelder det
-pedagogiske arbeidet med elevene, vil antakelig
-øke produktiviteten. På flere områder ser det ut til
-at formalkrav står i veien for effektiv ressursutnyttelse, eksempelvis når det gjelder å gi rask intensivopplæring til elever som henger etter, og når det
-gjelder å gi kontinuerlig tilbakemelding til elevene. Krav fra stat og kommune om enkeltvedtak
-og prosessdokumentasjon tar også tid og oppmerksomhet vekk fra skolens kjernevirksomhet.
-Større grad av seleksjon inn i læreryrket vil
-øke produktiviteten i grunnopplæringen. Regjeringens lærerstrategi7 er et skritt i riktig retning,
-men vil ikke ha tilstrekkelig effekt all den tid
-arbeidsmarkedet for lærere fungerer dårlig og
-konkurransen om lærerstillingene er svak.
-Lærernes samlede arbeidstid bør i større grad
-brukes til undervisning, og i mindre grad til lavproduktive aktiviteter nevnt ovenfor. Nyutdannede lærere kan ha behov for redusert undervisningsplikt, men erfarne lærere bør kunne undervise mer, i tråd med det som er vanlig i land med
-tilsvarende total arbeidstid. Dette vil redusere
-lærermangelen, men må ses i sammenheng med
-behovet for å heve lærernes lønnsnivå. For å øke
-rekrutteringen – spesielt av dyktige realfagslæ7
-
-https://www.regjeringen.no/globalassets/upload/kd/
-vedlegg/planer/kd_strategiskole_web.pdf
-
-[Side 357]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-rere – bør det etableres nye veier inn i læreryrket,
-for eksempel etter modell av britiske Teach First.
-Frafallet i videregående opplæring må ned for
-å sikre arbeidslivet nødvendig kompetanse framover. Mangelen på fagarbeidere bidrar til å senke
-produktiviteten i økonomien, og ifølge Statistisk
-sentralbyrås framskrivinger vil underdekningen
-øke framover. Polariseringen i arbeidslivet vil
-sannsynligvis svekke rekrutteringen til yrkesfagene, slik at økt fullføring blir stadig viktigere.
-Frafallet har vært stabilt høyt siden målingene
-startet i 1994, uten at myndighetene har evnet å
-iverksette effektive tiltak. Noe av årsaken til høyt
-frafall i Norge er den vedvarende høykonjunkturen med et godt arbeidsmarked, og noe skyldes
-kvalitetssvikten i grunnskolen.
-Det ser også ut til at strukturen på yrkesfag
-ikke ivaretar elevenes behov godt nok. Fagopplæringen lider under myndighetenes ambisjon om å
-holde muligheten for høyere utdanning åpen for
-alle. Selv om intensjonen var god, har det ført til
-en akademisering av fagopplæringen som både er
-til skade for skolesvake elever og som fører til
-arbeidskraftmangel i arbeidslivet. Det er behov
-for å etablere flere veier gjennom fagopplæringen,
-slik at tilbudsstrukturen tilpasses ulike elevgruppers forutsetninger og ambisjoner.
-Det innebærer sløsing med både menneskelige og økonomiske ressurser at elever får avbrutt
-opplæringen midt i utdanningsløpet på grunn av
-læreplassmangel. Det er behov for tiltak som
-garanterer alle yrkesfagelever relevant og tilstrekkelig praksis, for eksempel etter modell av profesjonsutdanningene i høyere utdanning.
-Tiltak som kan hjelpe skolen til å bedre ivareta
-elevenes psykiske helse vil heve produktiviteten i
-grunnopplæringen. Slike tiltak vil også ha store
-positive samfunnsøkonomiske konsekvenser gjennom å redusere tidlig utstøting til trygd.
-
-17.6 Høyere utdanning
-17.6.1 Styringssystemet
-De offentlige høyere utdanningsinstitusjonene
-styres gjennom lov, tildelingsbrev og finansiering
-fra staten. Innenfor særlig prioriterte områder er
-det også styring av antall studieplasser, opptakskrav og/eller innhold (lærerutdanning, helsefag og ingeniørutdanning). Mye ansvar og beslutningsmyndighet er delegert til institusjonene selv.
-Kvalitetsreformen i 2004 økte denne autonomien,
-samtidig som institusjonenes kapasitet til egenstyring ble forsøkt økt, ved at det ble gitt adgang til
-flere eksterne styremedlemmer og til å ansette
-
-357
-
-Kapittel 17
-
-rektor og instituttledere, mens staten la mer vekt
-på kontroll, som skjedde ved opprettelsen av
-NOKUT og pålegg om system for kvalitetssikring.
-Det ble samtidig etablert nytt gradssystem med
-bachelor og master, nye undervisnings- og vurderingsformer, og nye rettigheter og kontrakter for
-studentene. Studiefinansieringen ble endret slik at
-lån konverteres til stipend kun hvis studenten
-består eksamen.
-Kvalitetsreformen innførte resultatbasert
-finansiering, der deler av institusjonenes inntekter
-avhenger av produksjonen av studiepoeng og
-forskningsresultater. Institusjonene konkurrerer i
-utgangspunktet fritt om studentene, men regionalpolitiske hensyn i styringen av institusjonen
-begrenser denne konkurransen noe. Om lag 15
-pst av UH-sektorens FoU-utgifter er finansiert av
-Norges forskningsråd.
-
-17.6.2
-
-Kvalitetsreformen og
-produktivitetsutviklingen i høyere
-utdanning
-En analyse av produktiviteten i universitetene i 19
-europeiske land finner at produktiviteten er lav
-ved norsk universiteter sammenlignet med de
-fleste andre landene i undersøkelsen (Bonaccorsi
-m.fl. 2014). Både Sverige og Finland får mer igjen
-i forhold til ressursinnsatsen, i form av kandidater
-og forskningsresultater, enn Norge. Dette må ses
-i sammenheng at flere av de norske universitetene
-nylig var høyskoler, og derfor har lav forskningsproduksjon.
-Utgiftsnivået i høyere utdanning i Norge er en
-del lavere enn i de landene som bruker mest på
-dette feltet, som USA, Canada og Sveits. Det har
-heller ikke vært noen realvekst i utgiftene per student på 2000-tallet i Norge, iflg. tall fra OECD. Her
-skiller høyere utdanning seg fra grunnopplæringen, der utgiftsnivået er høyt og har vært økende.
-Når det gjelder resultatene er datatilfanget
-begrenset, særlig når det gjelder det faglige nivået
-og studentenes læringsutbytte. Kandidatproduksjonen i høyere utdanning i Norge har lenge ligget
-litt under gjennomsnittet for OECD-landene, særlig på høyere grad. Deltakelsen i høyere utdanning er nær gjennomsnittet i OECD-sammenheng, men gjennomføringen er lav. Drøyt 40 pst.
-av de som starter på en høyere utdanning, har
-ikke tatt noen grad i løpet av 10 år. Sammen med
-Sverige og USA er Norge blant landene i OECD
-med dårligst gjennomstrømning (OECD 2013c). I
-tillegg bruker flertallet av studentene som fullfører, mer enn normert tid.
-
-[Side 358]
-
-358
-
-Kapittel 17
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Sannsynligheten for å fullføre er iflg. Statistisk
-sentralbyrås statistikk sterkt korrelert med studentenes sosiale bakgrunn, målt ved foreldrenes
-utdanningsnivå. Dette reflekterer betydningen av
-studentens faglige utgangspunkt og sosiale faktorer. Studentene selv oppgir misnøye med studietilbudet, sosial mistrivsel, manglende faglig mestring og ønske om lønnsarbeid som årsaker til at
-de slutter. Norske studenter bruker mye tid på
-lønnsarbeid, som iflg. internasjonal forskning går
-ut over gjennomføringen. Lav gjennomføring kan
-også skyldes mangelfull oppfølging av spesielt nye
-studenter og at mange begynner i høyere utdanning uten å være spesielt motiverte, og heller velger å gå ut i arbeid enn å gjennomføre. Et godt
-arbeidsmarked og flat lønnsstruktur bidrar trolig
-til høyt frafall.
-Nasjonale analyser av produktivitet i UH-sektoren i perioden 2004–2013 (Edvardsen m.fl.
-2010, 2014) tyder på at produktiviteten i UH-sektoren har økt de siste ti årene, etter innføringen av
-resultatbasert finansiering. Litt avhengig av hvordan det måles, har økningen i gjennomsnitt vært
-anslagsvis 20–25 pst. Det er særlig forskningsproduksjonen som har hatt høy vekst. Antall publiserende forskere er tredoblet siden resultatbasert
-tildeling av forskningsmidler ble innført for vel ti
-år siden, mens antall FoU-årsverk har steget med
-21 pst. (Aagard mfl 2014). Det har også vært en
-viss vekst i produksjonen av studiepoeng, knyttet
-til at antall studenter har økt. Studentenes gjennomføring ser ikke ut til å ha økt som følge av kvalitetsreformen (Aamodt og Hovdhaugen 2011).
-Edvardsen m.fl. (2014) finner at det er store
-forskjeller i produktivitetsvekst mellom de ulike
-institusjonene. De aller fleste institusjonene har
-økt produktiviteten, og veksten har vært svært
-høy ved høyskolen i Molde og noen private sykepleierutdanninger. Blant de gamle universitetene
-har NTNU hatt sterkest produktivitetsvekst. Noen
-få institusjoner ser ut til å få mindre ut av ressursene nå enn i 2004. Dette gjelder hovedsakelig
-svært små private institusjoner eller kunstutdanninger der det er særlige måleproblemer fordi
-kunstnerisk utviklingsarbeid ikke er med i analysen, men det gjelder også en stor institusjon som
-Høyskolen i Oslo og Akershus. Analysen tar ikke
-hensyn til eventuelle endringer over tid i kvaliteten på kandidatene som uteksamineres.
-Det ser ikke ut til å være systematiske forskjeller mellom private og offentlige UH-institusjoner
-når det gjelder produktivitetsvekst, på tross av at
-disse institusjonene er styrt svært ulikt. For
-eksempel kommer private BI og statlige NHH likt
-ut med om lag nullvekst i produktiviteten.
-
-Effektivitet er beregnet som hvor mye en UHinstitusjon får ut av ressursene på et gitt tidspunkt
-sammenlignet med best mulig praksis. Effektivitetsmålet gir et bilde av potensialet for effektivisering. Det avspeiler store forskjeller i kvaliteten på
-det vitenskapelige personalet, inntakskvaliteten
-på studentene og hvor effektivt de ulike lærestedene er drevet. Mange statlige høyskoler har relativt lav effektivitet. Noen private profesjonsutdanninger har svært høy effektivitet, men dette gjelder også enkelte statlige, som høgskolene i Hedmark og Oppland.
-Blant de gamle universitetene ser det ut til at
-Universitetet i Bergen drives mest effektivt, men
-her understreker forskerne at usikkerheten i
-beregningene for alle de tre store universitetene
-er så høy at det ikke kan utelukkes at alle er effektive. Analyser utført av universitetene selv viser
-imidlertid for eksempel at om lag 20 pst. av forskerne ved UiT ikke publiserte noe i løpet av en
-fireårsperiode8 og 16 pst. av forskerne ved UiO
-ikke publiserte noe i løpet av en treårsperiode.9
-Dette tyder på et stort effektiviseringspotensial
-også ved universitetene. NHH og BI kommer
-omtrent likt ut med hensyn til hvor effektivt de
-bruker ressursene, men analysene tar ikke hensyn til eventuelle kvalitetsforskjeller mellom kandidater fra disse lærestedene.
-Utover at noen svært små institusjoner er for
-små til å kunne ha høy produktivitet, avdekker
-ikke produktivitets- og effektivitetsanalysene stordriftsfordeler. Dette er i tråd med annen nasjonal
-og internasjonal kunnskap på feltet, som i hovedsak finner at størrelse på institusjon eller institutt
-ikke har betydning for produktiviteten. Den
-eneste sammenhengen mellom størrelse og produktivitet synes å være på forskergruppenivå
-(Piro og Aksnes 2014, se også Reiling m.fl. 2015).
-Det har fra flere hold blitt uttrykt bekymring
-over at den resultatbaserte finansieringen i for
-stekt grad vektlegger kvantitet, og at dette kan ha
-gått på bekostning av relevans og kvalitet. Økningen i forskningsproduksjonen ser imidlertid ikke
-ut til å ha gått utover kvaliteten, målt ved antall
-siteringer per artikkel. Men selv om forskningskvaliteten ikke har falt, har den økt langt mindre
-enn i våre naboland. En rekke evalueringer tyder
-på at det er for mye politisk styring av finansieringen: En stadig større andel av forskningsmidlene
-konkurranseutsettes gjennom Norges Forskningsråd, men utlysningene er i høy grad styrt av
-8
-9
-
-http://uit.no/nyheter/artikkel?p_document_id=174639.
-http://www.uio.no/for-ansatte/arbeidsstotte/fa/cristin/
-publisering-ved-universitetet-i-oslo-2006-2011.pdf
-
-[Side 359]
-
-359
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-myndighetenes behov for tematisk relevans.
-Dette går på bekostning av forskningskvaliteten.
-Det ser heller ikke ut til at institusjonene selv styrer egne forskningsmidler etter kvalitet (Benner
-og Öquist 2014). Videre er forskningskapasiteten i
-profesjonsutdanningene (sykepleie, lærer, ingeniør) ved høyskolene svak, samtidig som tolkningen av kravet om «forskningsbasert undervisning» båndlegger en stor del av forskningsmidlene her. Resultatkomponenten i finansieringssystemet for forskning er et null-sum-spill som tilgodeser miljøene som forbedrer seg mest (gjerne
-ved høyskolene) og ikke de beste miljøene
-(hovedsakelig ved universitetene).
-På utdanningssiden gir kvalitetsreformen
-institusjonene insentiver til å tiltrekke seg flere
-studenter. Dette er antakelig en medvirkende
-årsak til at det er opprettet mange nye studietilbud etter reformen. Dersom disse studietilbudene
-ikke har god nok kvalitet eller relevans, eller dersom mange studieprogrammer medfører at det er
-få studenter i hvert program, er dette et problem
-for produktiviteten i sektoren. Finansieringsmodellen ser ut til å ha ført til at det er blitt opprettet
-mange billige studieplasser, særlig i samfunnsvitenskap og økonomisk-administrative fag, og antakelig til en lite produktiv konkurranse om studentene mellom lærestedene. Videre har denne utviklingen skjedd på bekostning av studieplasser
-innenfor realfagene, som antakelig har vært
-underpriset i finansieringssystemet. Myndighetene har kompensert for dette ved å øremerke studieplasser og forskningsmidler til realfagene
-(Langfeldt m.fl. 2014).
-Finansieringsmodellen gir institusjonene økonomiske interesser i at studentene består eksamen. Med endringene i studiefinansieringen fra
-Statens lånekasse i 2002 har også studentene fått
-sterkere insentiver til å bestå, ved at lån konverteres til stipend ved bestått eksamen. Det er imidlertid en fare for at slike insentiver kan føre til et
-press på karakterskalaen og karakterinflasjon.
-Karakterstatistikken tyder ikke på at dette har
-skjedd. Det ser heller ikke ut til at insentivene har
-endret studentenes atferd i særlig grad. Frafallet
-er like høyt som før, men studentene som ikke faller fra har blitt noe mer effektive. Lønnsarbeidet
-ved siden av studiene har økt, og det kan bidra til
-å redusere studentenes progresjon.
-Et dokumentert problem er at karaktersettingen ikke fungerer som signal for studentenes dyktighet på tvers av institusjoner. Det er store forskjeller i standarder for karaktersetting ved ulike
-universiteter og høyskoler (Strøm m.fl. 2013).
-Samme prestasjon belønnes i gjennomsnitt med
-
-Kapittel 17
-
-en hel karakter bedre ved de «snilleste» lærestedene sammenlignet med de strengeste. Det er
-uvisst om denne praksisen er blitt forsterket av
-kvalitetsreformen. Forskning fra andre land tyder
-på at studentene har en tendens til å gi god vurdering til lærere som stiller lite strenge krav og gir
-gode karakter. Lærere som bidrar mest til studentenes læring, får dårligst vurdering. Dersom institusjonene ukritisk viderefører insentivene til å tiltrekke seg mange studenter og/eller lærerne blir
-vurdert ut fra studentenes tilbakemeldinger, får
-lærerne sterke insentiver til å senke den faglige
-standarden.
-En konsekvens av kvalitetsreformen ser ut til å
-være den sterke veksten i administrasjonene ved
-UH-institusjonene, jf. figur 17.6 De administrative
-stillingenes andel av totalt antall stillinger i UHsektoren økte fra rundt 23 pst. før reformen til 26
-pst. i 2013, og veksten har vært særlig sterk etter
-2010. En analyse av Gornitzka m.fl. (2009) viser at
-denne veksten var preget av at administrasjonen
-ble utvidet på instituttnivå. Kvalitetsreformen ga
-institusjonene mer autonomi. De ble også pålagt å
-ha interne kvalitetssikringssystemer. Staten har
-bygget opp kontrollen gjennom etableringen av
-NOKUT. Økt vektlegging av kontroll internt og
-eksternt har trolig ført til at omfanget av administrative oppgaver ved institusjonene har økt, men
-kontrollsystemene ser ut til å ha lav legitimitet i
-
-Administrativ vekst
-200
-
-200
-Administrative årsverk
-
-180
-
-180
-Forsknings- og
-undervisningsårsverk
-
-160
-
-160
-
-Studenter
-(heltidsekvivalenter)
-
-140
-
-140
-
-120
-
-120
-
-100
-
-100
-
-80
-
-80
-1996
-
-1999
-
-2002
-
-2005
-
-2008
-
-2013
-
-Figur 17.6 Vekst i faglige og administrative
-årsverk og vekst i studenttallet ved offentlige
-universiteter og høyskoler 1996–2013.
-Indeks 1996 = 100
-Kilde: Database for høyere utdanning.
-
-[Side 360]
-
-360
-
-Kapittel 17
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-sektoren (Aamodt m.fl. 2014). Også økt omfang av
-eksternt finansiert forskning medfører økt administrativ arbeidsbyrde, med søknader og rapportering til Norges forskningsråd og EU, og her har
-mange læresteder ansatt administrativt personell
-for å avlaste det vitenskapelige personellet.
-
-17.6.3
-
-Kommisjonens vurderinger: høyere
-utdanning
-
-Arbeidsmarkedet for kandidatene fra høyere
-utdanning har lenge vært godt, og i hovedsak ser
-utdanningskapasiteten ut til å være tilpasset
-arbeidsmarkedets behov. Utviklingen ser også ut
-til å gå i riktig retning på de fleste områder. Ny
-forskning tyder på at utdanningssøkende gjennomgående foretar fornuftige valg blant alternativene de står overfor, og at valgene avspeiler egne
-forutsetninger. Dette har en positiv effekt på
-arbeidsmarkedsutfallene (Kirkebøen, Leuven og
-Mogstad 2014). Det kan derfor innebære en risiko
-å begrense studentenes valg mye. Myndighetene
-bør sørge for at studiesøkende får bedre informasjon om arbeidsmarkedsutsiktene ved ulike
-utdanningsvalg.
-Den resultatbaserte finansieringen har hatt
-noen uheldige konsekvenser for dimensjoneringen av undervisningstilbudet i høyere utdanning.
-Det er trolig opprettet for mange tilbud og plasser
-innenfor billige fag, hovedsakelig lavere grad studier innenfor samfunnsvitenskap og økonomiskadministrative fag, på bekostning av realfagene.
-Dette er i så fall ikke i tråd med arbeidslivets
-behov framover, og kan ha en negativ påvirkning
-på produktiviteten i økonomien. At veksten i antallet studieplasser også drar med seg forskningsmidler, er med på å forsterke den uheldige utviklingen. At karaktersettingen varierer sterkt mellom institusjonene og ser ut til å bli brukt i konkurransen om studenter, er også et alvorlig tegn
-på at dagens konkurranse om studenter har uheldige sider.
-Den vedvarende lave gjennomføringen i høyere utdanning innebærer sløsing med ressurser.
-Det ser ut til at mange studenter har for svake forkunnskaper, får for dårlig oppfølging, jobber for
-mye ved siden av studiene eller ikke er tilstrekkelig motivert for å fullføre et utdanningsløp. I og
-med at årsakene til gjennomføringsproblemene
-antakelig er sammensatte, er det etter kommisjonens vurdering behov for å iverksette flere tiltak
-for å bøte på problemene. Studentene bør få sterkere økonomiske insentiver til å ta en grad. Selv
-om dagens insentiver til studentene om å bestå
-ser ut til å ha liten virkning på gjennomstrømnin-
-
-gen, tyder forskning (Gunnes m.fl. 2013) på at
-mer målrettede virkemidler (turbostipend) har en
-god effekt og bør gjeninnføres. Kommisjonen støtter forslaget fra ekspertgruppen som har forelått
-et nytt finansieringssystem for høyere utdanning
-på dette punkt. Kommisjonen er derimot kritisk til
-ekspertgruppens forslag om å premiere lærestedene for gjennomføring (kandidatproduksjon),
-fordi dette gir lærestedene insentiver til å senke
-den faglige standarden.
-For å få ned frafallet, kan det i tillegg være
-nødvendig å heve terskelen for å komme inn i
-høyere utdanning. Studiestedene kan for eksempel få større autonomi til å fastsette opptakskrav,
-herunder opptaksprøver, som hindrer at studenter med svært lav sannsynlighet for gjennomføring blir tatt opp. Også studieavgifter kan vurderes som et mulig element i endring av studiefinansiering og forbedring av studentenes insentiver.
-Tiltak for å redusere omfanget av lønnsarbeid ved
-siden av studiene bør vurderes, herunder bedre
-studiefinansiering, studentboliger, og oppmøteplikt til undervisning. Det bør iverksettes tiltak for
-å bedre oppfølgingen av nye studenter.
-De beste studentene på de fleste fag holder
-antakelig høyt internasjonalt faglig nivå. Det sikres også ved at det er stor internasjonal utveksling
-i studiene. Det er imidlertid bekymring for kunnskapsproduksjonen i den store bredden av studentmassen. Det gjelder særlig fordi internasjonale trender i teknologi og arbeidsliv legger press
-på utdanningskompetanse på mellomnivå, jf. diskusjonen om polarisering i arbeidslivet. Det bør
-iverksettes tiltak for å framskaffe kunnskap om
-utviklingen i undervisningskvaliteten.
-Politisk overstyring av forskningsmidlene går
-på bekostning av kvaliteten i forskningen. Dette er
-uheldig, fordi forskning av lav kvalitet har liten
-samfunnsmessig verdi, uansett hvor relevant
-temaet måtte være. Den politiske profileringen av
-tematiske og strategiske satsingsområder fremmer opportunistisk atferd og bidrar til middelmådighet i sektoren ved å hindre at ressurser flyttes
-fra dårlige til gode forskningsmiljøer. Det er
-behov for tiltak som sikrer at forskningsmidlene i
-større grad kanaliseres til de beste forskerne og
-miljøene. Det er også behov for mer åpenhet om
-forskningskvaliteten ved ulike institusjoner, institutter og helst forskergrupper og enkeltforskere.
-Dette vil bidra til større grad av ansvarliggjøring i
-sektoren, men også til økt oppmerksomhet om
-norsk forskning og forskningspolitikk.
-Styringen av UH-sektoren er preget av en
-mangel på konsekvens, som hindrer en utvikling
-mot høyere kvalitet og i stedet fremmer byråkra-
-
-[Side 361]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-tisering. På den ene siden stimulerer myndighetene til konkurranse om studenter og forskningsmidler. Men samtidig er det ingen mekanismer på
-plass som sikrer at studietilbud med få søkere
-eller svake forskningsmiljøer legges ned. Heller
-ikke lærestedenes egne styrende organer ser ut til
-å ha vilje til å ta i bruk handlingsrommet de har
-fått gjennom kvalitetsreformen. Det kan se ut til at
-myndighetene møter slike svakheter med nye
-kontrollrutiner og rapporteringskrav, heller enn
-konsekvent styring. Distriktspolitiske og andre
-hensyn ser også ut til å gå foran hensynet til kvalitet og produktivitet.
-Regjeringen har varslet en sammenslåing av
-institusjoner i den kommende stortingsmeldingen
-om struktur. Dette kan i utgangspunktet være
-positivt, dersom sammenslåinger kan bidra til å
-stimulere produktiv konkurranse i sektoren, til
-
-361
-
-Kapittel 17
-
-bedre koordinering av kapasiteten og til å fjerne
-forskningsmiljøer og institusjoner som åpenbart
-er for små. Foreliggende forskning gir likevel ikke
-grunn til å tro at sammenslåinger i seg selv vil
-medføre betydelige gevinster i form av økt kvalitet
-eller reduserte kostnader. Myndighetenes styring
-må i større grad rettes mot kvalitet, og øvrige hensyn må få mindre betydning.
-Det har vært sterkere vekst i administrative
-stillinger enn i forsknings- og undervisningsstillinger de senere år. Begge stillingstyper har vokst
-mer enn studenttallet (målt i heltid). Byråkratiseringen utgjør en stadig større ressursbruk uten at
-det er sannsynliggjort at den styrker institusjonenes faglige kapasitet. Det må undersøkes nærmere hvordan administrasjonsveksten drives av
-nasjonale reguleringer og interne styringsutfordringer.
-
-[Side 362]
-
-362
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-Kapittel 18
-
-Samferdselssektoren
-Norge investerer betydelige midler i samferdselssektoren, samtidig som den samfunnsøkonomiske lønnsomheten av investeringene er lav. Vi kunne fått
-vesentlig mer ut av ressursene ved bedre prioriteringer. Dersom prosjekter skal kunne gi større nytte enn
-kostnader for samfunnet som helhet, kreves en ny og
-mer helhetlig tilnærming til hvilke prosjekter som
-velges. Beslutningsstrukturen i sektoren bør endres
-slik at valg av prosjekter i større grad gjøres ut fra
-helhetlige samfunnshensyn, og ikke som utfallet av
-interessene til enkeltaktører.
-Det framgår verken av målformuleringer i
-Nasjonal transportplan (NTP) eller av retningslinjer for arbeidet gitt av Samferdselsdepartementet at
-samferdselsetatene skal legge spesiell vekt på samfunnsøkonomisk lønnsomhet i sine forslag til prioriteringer av prosjekter i planen. I stedet presiseres det
-en rekke andre forhold som skal hensyntas. Etatenes
-prioriteringer er et viktig utgangspunkt for de endelige beslutninger om hvilke prosjekter som skal realiseres, særlig siden planprosessen pågår over mange
-år. Et nødvendig skritt på veien mot økt samfunnsøkonomisk lønnsomhet i sektoren vil være å innføre
-et mer bindende prinsipp om å vektlegge samfunnsøkonomisk lønnsomhet på etatsnivå.
-En effektiv infrastruktur er viktig for den økonomiske veksten i Norge. Dårlige prioriteringer ved
-valg av prosjekter gjør at vi får mindre igjen for
-investeringene i samferdsel enn vi kunne ha fått, og
-dette hemmer produktiviteten i næringslivet og dermed den økonomiske veksten i landet.
-
-18.1 Innledning
-Samferdselssektoren utgjør en sentral del av samfunnets infrastruktur og er derfor også viktig for
-produktivitetsveksten i et land. Det er viktig at de
-ulike transportgrenene legger til rette for de
-transporttjenestene det er mest bruk for, da dette
-vil påvirke både lønnsomhet og produktivitet for
-bedriftene.
-Når beslutninger om nye investeringer skal
-fattes, bør målet være at den samfunnsøkono-
-
-miske verdien av investeringen er større enn de
-samfunnsøkonomiske kostnadene. Dette kalles
-samfunnsøkonomisk lønnsomhet. En grunnleggende utfordring for norsk samferdselspolitikk er
-at kostnadene ved mange av de prosjekter som
-det bevilges penger til, og som gjennomføres, ofte
-er større enn verdien av den samfunnsnytte som
-kan beregnes. Dette kapitlet drøfter grunner til at
-dette skjer og peker på mulige reformer for å
-bidra til en bedre beslutningsprosess i sektoren.
-Mange av nyttevirkningene av et samferdselstiltak, for eksempel redusert tidsbruk og ulykker,
-går ikke direkte inn som vekst i BNP. Ikke desto
-mindre vil bedring på disse punktene være en forbedring for samfunnet. Det er derfor naturlig at
-de inngår i beslutningsgrunnlaget for transportpolitikken.
-Statlige bevilgninger til vei, jernbane og sjøtransport i Norge utgjør 45,8 mrd. kroner i 2014,
-tilsvarende 4,1 pst. av statsbudsjettets utgifter.
-Bevilgningene til sektoren har økt betydelig i de
-senere år. I Nasjonal transportplan 2014–2023 la
-Stoltenberg II-regjeringen til grunn en statlig økonomisk planramme til vei, jernbane og sjøtransport på 508 mrd. kroner over tiårsperioden.1
-Dette er om lag 167 mrd. kroner høyere enn en
-videreføring av bevilgningsnivået i 2013. Videre er
-det lagt til grunn om lag 98,6 mrd. kroner i bompengefinansiering over tiårsperioden, slik at den
-samlede planrammen for investering, drift og vedlikehold av vei, jernbane og kystformål beløper
-seg til 606,6 mrd. kroner i tiårsperioden 2014–
-2023.
-I statsbudsjettet 2014 ble det bevilget 23,9
-mrd. kroner til veisektoren i Norge, hvorav
-12,5 mrd. kroner til investeringer. I 2014 ble i tillegg om lag 9 mrd. kroner i bompenger stilt til disposisjon fra bompengeselskapene. Totalt ble det
-det dermed brukt 21,5 mrd. kroner til investerin-
-
-1
-
-Inkl. kompensasjon for mva. og 9,2 mrd. kroner til belønningsordningen for mindre bilbruk og mer kollektivtransport i byene.
-
-[Side 363]
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-363
-
-Kapittel 18
-
-Boks 18.1 Samfunnsøkonomisk lønnsomhet
-Det kan videre være positive netto ringvirkI en nytte-kostnadsanalyse tallfester man alle
-ninger av samferdselsprosjekter i byområder
-positive og negative virkninger av et tiltak i krosom følge av en mulig positiv sammenheng melner så langt det lar seg gjøre. Hovedprinsippet
-lom bystørrelse og produktivitet, jf. kapittel 7
-for verdsettingen er at en konsekvens er verdt
-om urbanisering. Ringvirkninger skal hensyntas
-det befolkningen til sammen er villig til å betale
-dersom de gir et bidrag til netto verdiskaping og
-for å oppnå den. Dersom betalingsvilligheten for
-ikke bare representerer en omfordeling av
-alle tiltakets nyttevirkninger er større enn de
-denne. Samfunnsøkonomiske analyser av store
-samlede kostnadene, defineres tiltaket som samprosjekter i tilknytning til et byområde der det
-funnsøkonomisk lønnsomt. Et ekspertutvalg
-kan sannsynliggjøres systematisk høyere pro(Hagen-utvalget) ferdigstilte i 2012 en oppdateduktivitet, kan utvides med en separat drøfting
-ring og gjennomgang av rammeverket for denne
-av netto ringvirkninger. En god samfunnsøkonotypen samfunnsøkonomiske analyser.
-misk analyse bør også ha en systematisk framDet er ikke alltid at alle effekter av et tiltak
-stilling av virkninger som ikke er prissatt og av
-kan måles i kroner på en god måte, og man verdsfordelingsvirkninger.
-etter da nyttevirkninger og kostnader i kroner så
-I samferdselssektoren er den samfunnsøkolangt det er faglig forsvarlig. Typisk vil enkelte tilnomiske lønnsomheten av prissatte virkninger
-tak kunne ha virkninger som man ikke uten
-en god indikator for å rangere prosjekter. Fordevidere kan verdsette ved hjelp av markedspriser.
-lingsvirkninger i denne sektoren vil typisk
-Eksempler på dette er miljøvirkninger, tidsbruk
-gjelde geografisk fordeling og ikke fordeling
-og ulykkesrisiko. Det finnes ulike verdsettingsmellom inntektsgrupper. Spørsmålet som da kan
-teknikker og metoder som kan benyttes når man
-reises, er hvordan den samfunnsøkonomiske
-skal verdsette et gode eller en ulempe som ikke
-lønnsomheten påvirkes av å ta distriktspolitiske
-omsettes i markedet. Det er videre mulig å gi en
-hensyn. Samfunnsøkonomisk lønnsomhet er
-grundig omtale av et tiltak uten å verdsette alle
-ikke en beslutningsregel, og ved valg av prosjekvirkninger i kroner. En nytte-kostnadsanalyse tar
-ter til en endelig portefølje, vil beslutningstakere
-ikke hensyn til fordelingsvirkninger.
-også skjele til annen informasjon om det enkelte
-Tiltak i samferdselssektoren er konkrete, og
-prosjekt, herunder ikke-prissatte virkninger og
-de helt sentrale virkningene tidsbruk, ulykkesrifordelingsvirkninger.
-siko og miljøvirkninger som klimautslipp, støy
-og lokal luftforurensing, verdsettes eksplisitt.
-ger i riksvei. Fylkesveier er ikke inkludert i disse
-tallene.
-Utgifter til veiinvesteringer i Norge samlet sett
-(stat, fylker, kommuner), inkl. bompenger mv. har
-ifølge OECD de siste årene tilsvart om lag 1 pst.
-av BNP for Fastlands-Norge. Dette er høyt sammenlignet med andre land. Veiinvesteringer, målt
-som andel av BNP, uavhengig av finansieringskilde, er halvparten så høye som i Norge i Sverige,
-Tyskland og USA og 25 pst. lavere i Sveits som
-også har en utfordrende topografi, jf. figur 18.1.
-Stor ressursinnsats er imidlertid ingen garanti
-for at investeringer og andre tiltak i sektoren
-bidrar til å fremme økonomiens vekstevne. En
-betydelig andel av veiprosjektene som bygges ut i
-dag, er samfunnsøkonomisk ulønnsomme. I for
-eksempel Sverige utgjør de samfunnsøkonomisk
-lønnsomme prosjektene en vesentlig større andel
-av investeringsporteføljen. Grunnlaget for valget
-av prosjekter som inngår i Nasjonal transportplan,
-
-er brede målformuleringer med til dels motstridende mål som ikke er rangert. Samfunnsøkonomisk lønnsomhet har ikke en spesielt framtredende rolle. Samlet investeringsportefølje i de to
-siste nasjonale transportplanene er anslått å være
-samfunnsøkonomisk ulønnsom.
-Årsaken til at prosjekter ikke er samfunnsøkonomisk lønnsomme i Norge, er ofte at nyttesiden
-er for liten. Med lav trafikk er potensialet for samfunnsgevinster i form av redusert reisetid og økt
-sikkerhet lite. Årsaken kan imidlertid også ligge
-på kostnadssiden. Dersom et prosjekt er uforholdsmessig dyrt å gjennomføre, vil det, alt annet
-likt, ha dårligere samfunnsøkonomisk lønnsomhet enn hvis det hadde blitt gjennomført på en
-mer kostnadseffektiv måte.
-En gjennomgang av tre sammenlignbare
-veiprosjekter for 4-felts motorvei i henholdsvis
-Norge, Sverige og Danmark, der man har forsøkt
-å korrigere for ulikt kostnadsnivå, har anslått
-
-[Side 364]
-
-364
-
-NOU 2015: 1
-
-Kapittel 18
-
-Produktivitet – grunnlag for vekst og velferd
-
-Veiinvesteringer
-1,2
-
-1,2
-
-1,0
-
-1,0
-
-0,8
-
-0,8
-
-0,6
-
-0,6
-
-0,4
-
-0,4
-
-0,2
-
-0,2
-
-0,0
-
-0,0
-1995 1997 1999 2001 2003 2005 2007 2009 2011
-Sverige
-
-Tyskland
-
-Sveits
-
-USA
-
-Spania
-
-Fastlands-Norge
-
-Figur 18.1 Samlede veiinvesteringer som andel av
-BNP, utvalgte land. 1995–2011
-Kilde: OECD.
-
-kostnad på 84 mill. norske kroner per kilometer i
-Norge, mens tilsvarende tall i Sverige og Danmark var henholdsvis 52 og 58 mill. norske kroner
-per kilometer.2 Dette er kun tre enkle tilfeller, som
-selv om de er valgt ut for å være sammenlignbare,
-ikke er tilstrekkelig til å kunne trekke generelle
-slutninger. Det gir imidlertid grunn til å peke på at
-dette er noe som bør studeres nærmere. I avsnitt
-18.3.4 drøftes de standarder og andre betingelser
-for øvrig som gjelder for veiprosjekter. Disse kan
-være kostnadsdrivende. Det kan også være andre
-kilder til høye kostnader, som for eksempel kan
-ha sammenheng med konkurranseforhold på
-utbyggersiden. Utvalget drøfter i dette kapitlet
-først og fremst «å gjøre de riktige tingene» innenfor sektoren. Når man har besluttet hva som skal
-gjøres, er det imidlertid også viktig å «gjøre tingene riktig». Kostnadstallene over viser at det kan
-være et stort potensiale innen samferdselssektoren på dette området. Av kapasitetshensyn har
-utvalget ikke gått nærmere inn på denne problemstillingen utover omtalene i avsnittene 18.3.2
-nedenfor. Utvalget vil imidlertid påpeke at en nærmere gjennomgang av kilder til kostnadsreduserende tiltak er et arbeid som framstår som viktig
-framover.
-2
-
-Opplyst i foredrag for kommisjonen av McKinsey &
-Company (2013).
-
-I internasjonale undersøkelser av vilkår for
-næringsvirksomhet i Norge trekkes ofte samferdsel fram som en av de faktorene som i størst grad
-begrenser etablering og vekst, jf. kapittel 5. Det
-internasjonale pengefondet (IMF) tilrår i en gjennomgang av norsk økonomi i 2014 økt bruk av
-nytte-kostnadsanalyser ved valg av samferdselsprosjekter, jf. IMF (2014).
-Det synes å mangle en helhetlig strategi for
-hvordan transportsystemet skal se ut i framtiden
-basert på samfunnsøkonomisk lønnsomhet. En
-slik strategi vil tilsi å bygge ut de mest lønnsomme strekningene først, og at mindre lønnsomme prosjekter utsettes til trafikkgrunnlaget
-har blitt større. Beslutningssystemet ser ut til å ha
-svak evne til å slå fast at ulønnsomme prosjekter
-som ønskes av enkelte aktører, ofte lokale interesser, ikke bør bygges ut. Dette illustrerer problemene med å balansere motstridende målsettinger,
-og der kostnadene ved ulike valg i liten grad blir
-hensyntatt.
-De økonomiske rammene til samferdselsformål veies opp mot andre formål på statsbudsjettet.
-Gitt et ønske om mange prosjekter innenfor en
-begrenset økonomisk ramme, blir resultatet
-gjerne at veiutbygging deles opp i mindre parseller/kortere strekninger. Dermed blir mange prosjekter startet opp på samme tid, med små bevilgninger til hvert prosjekt, noe som igjen skaper
-utfordringer knyttet til rasjonell framdrift utover i
-byggeperioden. Det er etter utvalgets mening
-ikke noe i det statlige budsjettsystemet som hindrer rasjonell framdrift av store prosjekter. Det er
-snarere ønsket på politisk hold om å sette i gang
-flere prosjekter enn det er midler til, som er utfordringen.
-I dette kapitlet pekes det på institusjonelle,
-organisatoriske og politiske faktorer som bidrar til
-en lite effektiv utnyttelse av ressursene som allokeres til sektoren. Kapitlet peker også på noen
-mulige reformer for å bedre beslutningsprosessene.
-Samferdselssektoren omfatter flere ulike
-transport- og kommunikasjonsformer, herunder
-vei, jernbane og luftfart, samt kyst/sjø og post- og
-telekommunikasjoner. Samferdselsdepartementet er øverste samferdselsmyndighet, med bl.a.
-Statens vegvesen, Jernbaneverket og Kystverket
-som underliggende etater (direktorater). Departementet er også eier av bl.a. Avinor AS, Posten
-Norge AS og NSB AS.
-Ved evaluering av ressursbruken i samferdselssektoren vil en mest mulig helhetlig tilnærming i utgangspunktet være å foretrekke, både
-innad i og på tvers av transportformene. De ulike
-
-[Side 365]
-
-365
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-plan (NTP). Ved utforming av etatenes faglige
-anbefaling til kommende Nasjonale transport
-(planforslaget) utarbeider etatene også en lønnsomhetsstrategi, hvor prosjekter velges ut fra
-samfunnsøkonomisk lønnsomhet. Denne viser at
-det er mulig å sette sammen en langt mer lønnsom prosjektportefølje enn det som faktisk legges
-til grunn i etatenes planforslag. Dette framgår
-som forskjellen mellom søylene til venstre og søylene i midten i figur 18.2, som er basert på NTP
-2010–2019 og NTP 2014–2023. Problemstillingen
-er også drøftet i Nasjonalbudsjettet 2015.
-Samfunnsøkonomisk netto nytte av prosjektene som faktisk inngikk i stortingsmeldingen om
-NTP 2010–2019, framgår av søylene til høyre i
-figuren. Lønnsomheten her er langt dårligere enn
-etatenes forslag. Disse søylene er imidlertid ikke
-helt sammenlignbare med de øvrige, siden den
-økonomiske rammen ble utvidet vesentlig sammenlignet med etatenes planforslag. De aller
-fleste prosjektene etatene anbefalte er prioritert,
-men stortingsmeldingen inkluderte også en hel
-
-Samfunnsøkonomisk netto nytte
-av veiinvesteringer1
-
-18.2 Manglende effektivitet
-i samferdselssektoren
-50
-
-18.2.1
-
-Begrenset utnyttelse av potensialet
-for lønnsomme investeringer
-En betydelig andel av vei- og jernbaneprosjektene
-som bygges ut i dag, er samfunnsøkonomisk
-ulønnsomme. Investeringsporteføljen kunne ha
-vært innrettet på en annen måte og i større grad
-vært samfunnsøkonomisk lønnsom dersom prioriteringene hadde vært foretatt annerledes. Planlegging av samferdselsprosjekter skjer på bakgrunn
-av prioriteringer og føringer i Nasjonal transport-
-
-50
-
-40
-
-Netto nytte NTP 2010-2019
-
-30
-
-Netto nytte NTP 2014-2023
-
-20
-
-40
-30
-20
-10
-
-0
-
-0
-
--10
-
--10
-
--20
-
--20
-
--30
-
--30
-
--40
-
--40
-
--50
-
--50
-Lønnsomhetsstrategi
-
-10
-
-Stortingsmelding
-
-Samfunnets ressurser er knappe og bør utnyttes
-mest mulig effektivt. For det første bør god – i
-betydningen samfunnsøkonomisk optimal – utnyttelse av eksisterende infrastruktur tilstrebes før
-nye investeringer iverksettes. Dernest bør en ved
-prioritering av nye prosjekter velge løsninger som
-er mest mulig samfunnsøkonomisk lønnsomme.
-Dette gjelder både i valget mellom nyinvesteringer og andre tiltak, som oppgradering og vedlikehold, og i valget mellom ulike investeringsalternativer. Endelig bør prosjektene som velges, gjennomføres så kostnadseffektivt som mulig, uavhengig av netto nytte ved prosjektet. Nedenfor belyses de to første typene av ineffektivitet, mens
-prosjektgjennomføringen drøftes i avsnitt 18.3.2.
-
-Planforslag
-
-transportformene og delene av sektoren er imidlertid organisert i ulike enheter og på forskjellige
-måter, både innenfor og utenfor statsforvaltningen. Også ansvarsforhold og finansiering varierer.
-Slike forskjeller innebærer at deler av planleggings- og beslutningsprosessen avviker mellom
-de ulike transportformene.
-Analysen i dette kapitlet begrenses i hovedsak
-til vei og jernbane, med hovedvekt på vei.
-Avgrensningen er gjort dels av kapasitetshensyn,
-men også fordi det her trolig er størst på forbedringspotensial. Kapitlet ser primært på riksveier,
-men en del av utfordringene er felles for riks- og
-fylkesveier. Utbygging, drift og vedlikehold av
-riksvei- og jernbaneinfrastrukturen ivaretas av de
-statlige forvaltningsorganene Statens vegvesen og
-Jernbaneverket. Aktiviteten er i hovedsak bevilgningsfinansiert over statsbudsjettet. I tillegg kommer bompengefinansiering i veisektoren. Hovedvekten legges her på investeringsprosjekter, men
-utfordringer knyttet til bruk og vedlikehold av
-eksisterende infrastruktur blir også belyst. Avinor
-blir omtalt i kapittel 14 om statlig eierskap.
-
-Kapittel 18
-
-Figur 18.2 Samfunnsøkonomisk netto nytte av
-investeringsprosjektene i Nasjonal transportplan
-2010–2019 og NTP 2014–2023.1 Mrd. kroner
-1
-
-Stortingsmeldingen om NTP 2014-2023 er de samfunnsøkonomiske analysene oppdatert med nye parametere og metoder i tråd med anbefalingene i Hagen-utvalgets rapport som
-da var lagt fram, jf. boks 18.1. Tallene i stortingsmeldingen
-er derfor ikke uten videre sammenlignbare med de som
-framgår av etatenes innspill.
-Kilder: Nasjonal transportplan 2010–2019 og Nasjonal transportplan 2014–2023.
-
-[Side 366]
-
-366
-
-Kapittel 18
-
-NOU 2015: 1
-Produktivitet – grunnlag for vekst og velferd
-
-rekke prosjekter utover dette. Disse prosjektene
-hadde i stor grad negativ samfunnsøkonomisk
-netto nytte.
-Også i den siste nasjonale transportplanen
-(NTP 2014–2023) gjøres en tilsvarende analyse.
-Dersom prosjektene i etatenes planforslag hadde
-blitt valgt strengt etter samfunnsøkonomisk lønnsomhet, ville etatenes forslag til NTP 2014–2023
-hatt en netto nytte på 37 mrd. kroner. Transportetatene foreslo imidlertid prioriteringer innenfor
-planteknisk ramme som ga en netto nytte på
-minus 31 mrd. kroner. Dette innebærer at et samfunnsøkonomisk tap på hele 68 mrd. kroner pga.
-de prioriteringene som Statens vegvesen og Jernbaneverket foretok mellom ulike prosjekter. Dette
-tilsvarer et årlig tap på 2,6 mrd. kroner.3
-De endelige politiske prioriteringene framgår i
-stortingsmeldingen om transportplanen, Meld. St.
-26 (2012–2013). Her er de samfunnsøkonomiske
-analysene oppdatert med nye parametere og
-metoder i tråd med anbefalingene i Hagen-utvalgets rapport som da var lagt fram, jf. boks 18.1.
-Tallene i stortingsmeldingen er derfor ikke uten
-videre sammenlignbare med de som framgår av
-etatenes innspill, og inngår derfor heller ikke i
-figur 18.2. For samferdselsprosjekter innebærer
-tilrådingene i NOU 2012: 16 at lønnsomheten av et
-normalt samferdselstiltak, alt annet likt, blir
-anslått høyere. I stortingsmeldingen er videre
-økonomisk ramme høyere enn den som lå til
-grunn i etatenes forslag.
-Med ny metode for beregning av samfunnsøkonomisk nytte er jernbaneporteføljen i stortingsmeldingen om NTP 2014–2023 anslått å ha
-en samfunnsøkonomisk netto nytte på -24 mrd.
-kroner. Utbygging av Follobanen inngår her som
-ett stort prosjekt. Her har kostnadsanslaget økt
-fra 20 mrd. kroner i NTP til om lag 24 mrd. kroner
-nå. Dette svekker lønnsomheten i jernbaneporteføljen med 4 mrd. kroner, alt annet likt. Veiporteføljen er isolert sett anslått å ha en netto lønnsomhet på om lag 20 mrd. kroner. Lønnsomheten
-kommer imidlertid nesten i sin helhet (18,4 mrd.
-kroner) fra anslag knyttet til ett prosjekt: E39 Rogfast. Statens vegvesen har i etterkant av framleggelsen av NTP gjennomgått lønnsomhetsberegningene på nytt og pekt på vesentlige svakheter i
-denne analysen. Siste anslag på lønnsomhet for
-dette prosjektet er nå 7,8 mrd. kroner (Statens
-vegvesen, 2013). Dette svekker lønnsomheten i
-veiporteføljen med 10,6 mrd. kroner, alt annet likt.
-
-3
-
-Gitt uendelig horisont og 4 pst. kalkulasjonsrente.
-
-Beslutningsprosessen for norske samferdselsprosjekter er ifølge flere slik at positiv netto
-nåverdi ikke gir signifikant forklaringskraft for om
-prosjekter faktisk blir prioritert (Fridstrøm og
-Elvik, 1997 og Odeck, 2010). Videre er det en tendens til at størst mulig geografisk spredning tillegges betydelig vekt i utformingen av en anbefalt
-prosjektportefølje for et gitt fylke. Ifølge Boge
-(2006) har veiinvesteringer i stor grad blitt brukt
-som et virkemiddel for fordeling av velstand og i
-et forsøk på å oppnå regional utvikling.
-I en sammenligning av transportetatene i
-Norge og Sverige framgår det at mens det svenske trafikkverket i arbeidet med «Nationell plan
-för transportsystemet 2010−2021» anbefalte en
-portefølje av prosjekter som hadde et forhold mellom netto nytte og bevilgningsbehov på 0,36, så
-anbefalte det norske Statens vegvesen i forslag til
-Nasjonal transportplan for 2014–2023 en portefølje der den tilsvarende brøken var -0,18, jf.
-Welde m.fl. 2013. Figur 18.3 nedenfor er hentet fra
-denne studien. Figuren tar utgangspunkt i norske
-og svenske transportetaters databaser over prosjekter der det foreligger netto-nytte-tall og som
-ligger til grunn for prioriteringsprosessen i etatene (kandidatlisten). Prosjektene er sortert fra
-mest til minst lønnsom. På y-aksen vises den gjennomsnittlige netto-nyttebrøken til prosjektene. På
-x-aksen vises ulike tenkte budsjettrammer. Som
-en illustrasjon har man markert budsjettrammen
-som trengs for å gjennomføre bundne prosjekter,
-og budsjettrammen som trengs for å gjennomføre
-prosjektplanen.4
-Av figuren kan man lese to interessante funn,
-som trekkes fram i studien:
-1. Det foreligger like lønnsomme prosjekter i
-Norge som i Sverige. Det innebærer at det ikke
-er noe som tilsier at en portefølje av veiprosjekter må være mindre lønnsom i Norge enn i Sverige.
-2. Den norske databasen inneholder en rekke
-prosjekter som er ulønnsomme eller har svært
-lav lønnsomhet. Dette er ikke tilfellet med Sverige. Dette tyder ifølge Welde m.fl. (2013) på at
-transportetaten i Sverige i større grad siler
-bort ulønnsomme prosjekter på et tidlig stadium og ikke tar dem med i det videre prioriteringsarbeidet. En slik utsiling ser ikke ut til å
-skje i Norge.
-4
-
-Bundne prosjekter er prosjekter som ut fra politiske årsaker er tatt med i investeringsporteføljen i forkant av arbeidet med nasjonale langtidsplaner for transportsystemet. I
-Sverige velges slike prosjekter ut av regjeringen. I Norge
-er bundne prosjekter definert som de prosjektene som allerede er igangsatt, jf. Welde m.fl. (2013).
+- *Reformer bør være basert på solid forskning og grundige analyser.* Gode analyser bidrar både til å bedre kvaliteten på reformer, til å øke sannsynligheten for at de får støtte og blir gjennomført og til at de forespeilede gevinstene blir realisert. Størst effekt oppnås dersom slike analyser gjøres av institusjoner med høy faglig autoritet, som er uavhengige av politiske partier og som nyter bred tillit.
+
+- *Flere reformer er blitt til gjennom formaliserte prosesser der regjeringer har invitert partene i arbeidslivet til å delta.* En klar intensjon om hva en regjering ønsker å få ut av reformen, har vært en forutsetning for å lykkes i slike prosesser. Et ris bak speilet, om at regjeringen uansett vil gå videre med arbeidet, kan være et insentiv for å få til et slikt samarbeid. Et trepartssamarbeid med partene i arbeidslivet er særlig nyttig dersom reformen gjelder et område som berører partene, og de uansett vil måtte være involvert i gjennomføringen av reformen.
+
+- *Vellykkede reformer har vært ledsaget av god kommunikasjon om hvor viktig reformen er.* I denne sammenhengen er det ikke minst viktig å få fram kostnaden for samfunnet uten en reform. Det er ofte krevende. Mens de som berøres av reformer ofte er lette å identifisere, er ikke kostnadene ved «status quo» like synlige. Det er for eksempel ikke alltid enkelt å forutse og beskrive hvilke nye bedrifter som vil oppstå eller utvikles som følge av en reform, eller hvem som vil få de nye jobbene.
+
+*Arbeid med reformer kan på denne bakgrunn være omfattende og tidkrevende*. Reformer som har lykkes, har gjerne tatt mer enn to år å forberede og gjennomføre. Før dette har det gjerne vært mange år med diskusjoner og studier, før myndighetene har konkretisert arbeidet fram mot en reform. Forsøk på reformer som har vært preget av hastverk, har ifølge Tompson ofte mislykkes.
+
+Resultater av reformarbeidet er i OECD-studien målt ved hvorvidt myndighetene har lykkes i å gjennomføre den aktuelle reformen, mens de samfunnsøkonomiske virkningene ikke inngår i studien. Samtidig pekes det på at *selv om et reformarbeid er blitt stanset eller redusert i omfang, har arbeidet ikke nødvendigvis vært mislykket*. Arbeid som er blitt gjort i en tidlig fase, kan snarere sies å ha vært et nødvendig første skritt på veien mot det som senere blir en mer omfattende reform. Utholdenhet er derfor nødvendig, ifølge studien.
+
+Press på offentlige finanser kan i utgangspunktet påskynde reformer for økt effektivitet og bedre ressursutnyttelse. Selv om reformer gir samfunnsøkonomiske gevinster over tid, vil de ofte innebære en budsjettmessig kostnad på kort sikt. En slik kostnad kan skyldes et behov for å kompensere de gruppene som kommer dårlig ut, for på den måten å bidra til å lette gjennomføringen. Dette kan gjøre det vanskeligere å iverksette reformer for land som har statsfinansielle problemer og kan trolig bidra til å forklare resultatene i flere empiriske studier som finner *klare positive sammenhenger mellom solide statsfinanser og forekomsten av strukturreformer* (se bl.a. IMF 2004 og Duval og Elmeskov 2005).
+
+Også Grüner (2013) legger vekt på *betydningen av å ta hensyn til fordelingsvirkninger av reformer*. Han ser særlig på reformer som er blitt gjennomført i enkelte gjeldsutsatte euroland de senere årene. Selv om slike reformer ofte øker verdiskapingen samlet sett, i hvert fall etter noe tid, vil gjerne noen grupper komme dårligere ut. Misnøye fra de tapende gruppene vil både gjøre det vanskeligere å gjennomføre reformene i første omgang, og i tillegg øke risikoen for at reformene vil bli reversert senere. Grüner viser i denne sammenhengen bl.a. til reformen av arbeidsmarkedet i Tyskland i årene 2003 – 2005, også kalt Hartz-reformen, som omfattet flere tiltak for å øke arbeidsstyrken, redusere pensjonskostnadene og gjøre arbeidsmarkedet mer fleksibelt. Reformen førte til økt sysselsetting og lavere ledighet, og kan ha bidratt til at Tyskland kom bedre gjennom finanskrisen i 2008 og 2009 enn mange andre land. Samtidig stagnerte imidlertid reallønningene, til ugunst for de som allerede var i arbeid. Økende misnøye i disse gruppene bidro ifølge Grüner til at den sittende regjeringen tapte det neste valget. Flere av reformtiltakene er senere delvis blitt reversert, mens andre er under press.
+
+For å gjøre reformer mer robuste er det ifølge Grüner derfor viktig å ta hensyn til fordelingseffektene. Hvis noen grupper kommer særlig dårlig ut, kan det være at de bør kompenseres. EUs landbruksreform fra 2005 trekkes fram som et eksempel der dette ble gjort.
+
+Grüner skriver videre at hensynet til fordeling kan tale for at det *i stedet for å arbeide for enkeltstående reformer, legges opp til reformpakker*. Dersom en reform slår dårlig ut for én gruppe, kan en annen reform kompensere for dette. Mens for eksempel arbeidsmarkedsreformer ofte er gunstige for kapitaleiere og ugunstige for grupper av ansatte, kan produktmarkedsreformer virke motsatt. Det kan tale for å se disse i sammenheng. Hvis dette ikke lar seg gjøre, bør kompensasjon i form av økte overføringer til grupper som taper vurderes. Dette kan imidlertid være krevende, ettersom det kan innebære en eller annen form for skattlegging av reformvinnerne og således redusere gevinsten ved reformen, eller til og med endre innrettingen av den.
+
+Den politiske situasjonen kan også spille en rolle for hvor lett det er å gjennomføre reformer. Tompson mener at enighet om reformer innad i en regjering er viktig, slik at det ikke sendes ut motstridende signaler, og at dette gjennomgående synes å være enda viktigere enn at regjeringen har et bredt parlamentarisk grunnlag. Videre synes det å være lettere å få gjennomført reformer når en regjering er ny enn når den har sittet en stund. Dette støttes også av andre studier, bl.a. Alesina m.fl. (2006). Alesina m.fl. ser i sin studie på hvorfor land venter med å iverksette tiltak for å stabilisere store og økende budsjettunderskudd og stigende inflasjon. De finner at sjansen for at tiltak settes i verk er størst under økonomiske kriser, når det kommer en ny regjering, eller når regjeringen er sterk i den forstand at de er preget av konsensus og støttes av et flertall i parlamentet. Sverige kan tjene som eksempel i denne sammenhengen, som på 1990-tallet var tidlig ute med en omfattende pensjonsreform. De meget store statsfinansielle utfordringene landet hadde på den tiden var trolig en viktig årsak til at reformen lot seg gjennomføre så raskt og så tidlig.
+
+I publikasjonen «Going for Growth» gir OECD hvert år råd til medlemslandene om reformer som landene bør iverksette. Samtidig beskrives hvordan tidligere råd er blitt fulgt opp. Ifølge OECDs rapporter har færre OECD-land gjennomført vekstfremmende reformer i toårsperioden 2012 – 2013 enn de første årene etter finanskrisen i 2008 – 2009. Reformaktiviteten har likevel fortsatt vært høy i Hellas, Portugal, Irland og Spania, som var blant de OECD-landene som ble hardest rammet av krisen. I Norden og kjernelandene i euroområdet, som ble mindre berørt av finanskrisen, har reformaktiviteten vært lav, og endog falt. Norge er blant de land som hadde lavest reformaktivitet de første årene etter finanskrisen. OECD-land som har gjennomført reformer, har prioritert utdanning og aktiv arbeidsmarkedspolitikk. Utenfor OECD-området har reformaktiviteten vært større, særlig i Kina og Mexico.
+
+Difi (2014) har vurdert reformer på virksomhetsplan i offentlig sektor i Norge, og sett på hvilke faktorer som har størst betydning for gode prosesser og et godt resultat. De legger vekt på at alle ledd er viktige i en slik sammenheng, både forberedelsen, gjennomføringen og oppfølgingen etterpå. God kvalitet på analysene i forkant av prosessen, dvs. fram mot beslutning, er avgjørende for å lykkes med reformer. Særlig viser det seg at det kan være tendenser til å operere med for lave kostnadsanslag og for høye gevinstanslag, slik at reformer startes opp uten å ha tilstrekkelige midler til gjennomføring. Dette kan skyldes en undervurdering av kompleksiteten, særlig i store reformer. Det er også eksempler på at viktige suksessfaktorer ikke er identifisert ved beslutning og iverksetting, som for eksempel behovet for gode IKT-systemer. En god prosess rundt utarbeidelsen av beslutningsgrunnlaget reduserer risikoen for at viktige forutsetninger og virkninger blir oversett.
+
+Difi peker også på at det ved en reform må settes av nok tid og ressurser til gjennomføring og kompetanseutvikling. En realistisk tidsplan for gjennomføringen bør ha innebygd en fleksibilitet som gjør det mulig å håndtere uforutsette problemer. Tidsplanen må også ta høyde for at reformer og løpende drift skal gjennomføres parallelt, og til en viss grad trekke på de samme ressursene.
+
+Det er også viktig med en tydelig rolle- og ansvarsdeling mellom forvaltningsnivåene, og mellom politisk og administrativ ledelse. Ikke minst peker Difi på betydningen av god ledelse og kommunikasjon. Selv om det kan være tids- og arbeidskrevende å basere seg på reell medvirkning fra ansatte og brukere i reformprosesser, vektlegger direktoratet at det er store fordeler med en aktiv involvering. Planlagt og tidlig involvering fremheves, særlig der reformer har store konsekvenser for ansatte i form av nedbemanning, sammenslåing og flytting av arbeidsplasser.
+
+Det er ifølge Difi viktig at reformer planlegges og gjennomføres på en måte som gir grunnlag for å vurdere effektene. Ideelt sett bør dette gjøres før reformen rulles ut i stor skala, for eksempel ved forsøksordninger som evalueres før endelig beslutning tas. Bruk av såkalte kontrollerte eksperimenter eller tidsavgrensede ordninger er mulige virkemidler, jf. omtale i boks 19.1.
+
+1.  **Erfaringer fra noen større reformer i Norge**
+
+Det er over tid blitt gjennomført en rekke reformer i Norge som har bedret konkurransen i næringslivet og økt produktiviteten i norsk økonomi. Økt konkurranse i tjenesteytende næringer har vært en viktig drivkraft for anvendelse av ny teknologi, for introduksjon av nye produkter og for forbedring av kvalitet og service. Bruk av informasjons- og kommunikasjonsteknologi og etablering av nye selskapsstrukturer med større konsern eller kjeder startet i 1980-årene og fikk bredt gjennomslag i 1990-årene. Mer hensiktsmessige reguleringer med økt vekt på konkurranse og markedsmekanismer i bl.a. finansmarkedene, kraftmarkedet, markedet for flytransport, markedene for elektronisk kommunikasjon, betalingsformidling og i dagligvarehandelen bidro til disse omstillingene og til å begrense mulighetene til å utnytte markedsmakt. Oppmyking i åpningstidsbestemmelsene for butikker i 1985 bidro til økt fleksibilitet for både kunder og bransjen selv.
+
+EØS-avtalen som trådte i kraft fra 1994, har vært av stor betydning for å gi like konkurransevilkår for næringsliv i europeiske land. Avtalen åpnet det norske markedet for europeiske varer og tjenester og de europeiske markedene for norske varer og tjenester. Norges aktive bidrag til opprettelsen av EØS-avtalen sprang ut av en frykt for at et stort indre marked i EU, som Norge risikerte å stå utenfor, kunne svekke norsk økonomi, særlig på lengre sikt. Det var forventninger til at reformene knyttet til det indre marked ville gi økt produktivitet, og det er grunn til å tro at de har hatt en slik effekt. På grunnlag av EØS-avtalen er det bl.a. laget klare retningslinjer for å regulere og begrense statsstøtte til bedrifter og næringer. EØS-avtalen har også bidratt til standardisering av produktkrav og nedbygging av ikke-tollmessige handelshindringer. Det er blitt åpnet for internasjonal konkurranse på finansmarkedet. Varehandel og finansiell tjenesteyting utmerker seg med særlig høy produktivitetsvekst på 1990-tallet.
+
+I det følgende redegjøres det for noen reformer som er gjennomført i Norge. Først følger en omtale av skattereformen i 1992 og pensjonsreformen i 2011, og deretter er sykehusreformen fra 2002, NAV-reformen fra 2005 og samhandlingsreformen fra 2012 kort beskrevet. Deretter omtales kort to omstillinger av markeder av stor betydning i privat sektor, kraftmarkedet og telemarkedet. Til sist omtales en reform som ble fremmet, men som ikke ble gjennomført; kommunereformen av 1995. Omtalene illustrerer noen viktige drivkrefter bak de ulike reformene, og hvilke forberedelser som ble gjort.
+
+1.  **Skattereformen av 1992**
+
+Utover på 1970- og 1980-tallet var det i mange kretser en økende erkjennelse av at skattesystemet hadde alvorlige svakheter. Den store verdien av rentefradraget, særlig for høyinntektsgrupper, vanskeliggjorde styringen av kredittmarkedet og medvirket til den svært kraftige kredittveksten som fulgte fjerningen av kvantitative kredittreguleringer i 1984. Høy skatt (50 pst.) på overskudd i aksjeselskaper kombinert med et utall fradragsmuligheter for distriktsinvesteringer og andre mer eller mindre gode formål, gjorde det lite lønnsomt å flytte penger mellom selskaper. Kapitalen «frøs fast» i virksomhet som ofte var mindre lønnsom. Sterk pris- og lønnsvekst hadde på 1970-tallet forsterket virkningene av skatteprogresjonen for mange grupper. «Det var jo aldri meningen at skatteprogresjonen skulle ramme våre folk» som daværende LO-formann Tor Aspengren uttrykte det.
+
+Et forsøk på skattereform fra daværende finansminister Per Kleppe (A) høsten 1979 (Nasjonalbudsjettet 1980) møtte motstand fra partier både til venstre og til høyre, og det ble ikke gjennomført vesentlige endringer.
+
+Regjeringen Brundtland oppnevnte i 1981 en bredt sammensatt skattekommisjon under ledelse av tidligere arbeiderpartistatsråd Leif Aune og med Høyres Sverre Walter Rostoft som et sentralt medlem. Kommisjonens innstilling våren 1984 inneholdt forslag til en straksløsning med reduserte skattesatser, begrensede fradragsmuligheter, lavere progresjon, samt økt bruttobeskatning gjennom økt medlemsavgift til folketrygden. Det ble også foreslått en tredobling av de reelle takstene for boliger, ved tilbakeføring til realnivået fra 1970, og fjerning av særlig sparestimulerende ordninger. Innstillingen møtte liten begeistring fra Willoch-regjeringen og mye motstand i ulike grupper som ble berørt av reduserte fradragsmuligheter.
+
+Etter regjeringsskiftet våren 1986 tok den nye Brundtland-regjeringen i statsbudsjettet for 1987 et klart skritt i retning av mer bruttobeskatning. Stortinget ble invitert til en bred drøfting av prinsippene for personbeskatningen i St.meld. nr. 35 (1986 – 87), som i stor grad bygde på Skattekommisjonens utredning. Drøftingene i Stortinget viste økende forståelse for at det var nødvendig med en bred reform av skattesystemet. Muligheten for reformer i selskapsbeskatningen var imidlertid avhengig av at man fant en teknisk modell for å dele næringsinntekt i en persondel og en næringsdel, der persondelen var underlagt ordinær personbeskatning. En ekspertgruppe ledet av professor Magnus Aarbakke bidro til å utvikle en modell for slik deling.
+
+Utredningen fra Aarbakke-gruppen ble presentert for Stortinget av regjeringen Brundtland i Nasjonalbudsjettet for 1990. Den ble så fulgt opp av finansminister Skauge i Syse-regjeringen i melding til Stortinget i 1990. Det var med visshet om bred støtte i Stortinget at en ny mindretallsregjering (Brundtland i 1991) kunne fremme de konkrete lovforslagene i skattereformen som tok til å gjelde fra og med 1992.
+
+Hovedtrekkene i reformen var en fjerning av mange fradrag, slik at skattegrunnlaget ble bredere og satsene lavere, og slik at skatteinntektene i hovedtrekk kunne opprettholdes. Det ble laget to inntektsbegreper; *alminnelig inntekt* med fradrag og en gjennomgående flat skattesats på 28 pst. og *personinntekt* uten fradrag og med progresjon i form av toppskatt på bruttoinntekter over et visst nivå. Gjennom disse endringene ble verdien av de gjenstående fradragene, herunder rentefradraget, redusert til 28 pst. For høyinntektsgruppene hadde verdien av dette fradraget tidligere i perioder vært på over 70 pst.
+
+Like viktig var en enhetlig næringsbeskatning for aksjeselskaper, andelslag og personlig drevet næringsvirksomhet. Fjerning av mange fradrag og en lav og enhetlig skattesats gjorde slutt på innlåsingen av kapital og frigjorde kapital for flytting mellom virksomheter og til investeringer i ny virksomhet.
+
+Det er gjort flere empiriske studier som viser at skattereformen ga klare bidrag til økt produksjon og velferd. En studie av Holmøy og Vennemo fra 1995 anslår gevinsten å tilsvare 0,75 pst. høyere nivå på privat konsum sammenlignet med en situasjon uten reform. Denne velferdsøkningen springer ifølge studien ut av økt produktivitet som skyldtes at reformen bidro til at investeringene ble kanalisert til de sektorer der de kastet mest av seg.
+
+Reformen bidro også til at sentralbanken kunne bruke renten mer effektivt som styringsverktøy i penge- og kredittpolitikken.
+
+Senere skattereformer har bygd videre på reformen fra 1992, men rettet opp svakheter som etter hvert kom til syne, bl.a. gjennom utnytting av mulighetene for skattefritt utbytte. Reformene har i stor grad bygd på den brede politiske plattformen som ble etablert i 1990 – 91.
+
+De faglige utredningene som ble gjort før reformen, og som viste nye muligheter i skattepolitikken, var av stor betydning for at man lyktes i å gjennomføre en bredt anlagt skattereform i 1992. Samtidig bidro det kraftige økonomiske tilbakeslaget på slutten av 1980-tallet og tegn til en begynnende bankkrise til et klima med press på det politiske miljøet for å gjennomføre reformer som kunne bidra til en opprettholdbar høyere økonomisk vekst og en mer stabil økonomisk utvikling. Dette underbygde en erkjennelse hos de to store partiene, Arbeiderpartiet og Høyre, om at det var mer å vinne på samarbeid om et nytt og mer stabilt skattesystem enn å profilere uenighet. Mellompartiene, med Kristelig Folkeparti i spissen, var også pådriver for et bredt forlik. SV og Fremskrittspartiet valgte å profilere egne standpunkter.
+
+1.  **Pensjonsreformen**
+
+Prosessen med pensjonsreformen startet med nedsettelsen av Pensjonskommisjonen i 2001. Stortinget vedtok reformen i 2009, med ikrafttredelse fra 2011. Bakgrunnen var en erkjennelse av at det norske pensjonssystemet ikke var bærekraftig over tid, bl.a. som følge av en aldrende befolkning. Til tross for at statsfinansene i utgangspunktet var gode, og at en ikke sto overfor noe akutt problem, lyktes det å lose en stor reform av pensjonssystemet gjennom det politiske systemet, med bred tilslutning fra de politiske partiene og uten å bli møtt med omfattende streiker og demonstrasjoner.
+
+Pensjonskommisjonen var sammensatt av representanter fra alle partiene på Stortinget (unntatt Kystpartiet) og fire uavhengige eksperter. Arbeidslivets parter var ikke med. I sin endelige rapport, NOU 2004: 1 Modernisert folketrygd, samlet kommisjonen seg om en reform av folketrygdens pensjonssystem som innebar tre prinsipielle endringer: a) overgang til et nytt opptjeningssystem med sterkere sammenheng mellom inntekten gjennom hele livet og opptjeningen av pensjon (alleårsregel), b) innføring av levealdersjustering som innebærer at både usikkerhet og kostnader knyttet til fremtidige økninger i levealderen bæres av pensjonistene og c) innføring av et nøytralt system for uttak av pensjon i folketrygden fra 62 år, der den enkelte selv betaler for sitt valg av uttakstidspunkt.
+
+Pensjonskommisjonen konsentrerte seg om folketrygdens pensjonssystem, mens spørsmål om tilpasning av tjenestepensjonsordningene i privat og offentlig sektor, tilpasning av skattereglene, forholdet til uførepensjonsordningen mv. ble overlatt til den videre oppfølgingsprosessen.
+
+Den politiske prosessen i regjering og Storting førte til noen justeringer sammenlignet med det opprinnelige forslaget fra pensjonskommisjonen. I stortingsforliket i 2005 ble det gitt signaler om at den sosiale fordelingsprofilen skulle forbedres, og regjeringen Stoltenberg II valgte senere å øke opptjeningsprosenten noe for å motvirke at noen inntektsgrupper skulle komme ut som tapere, samtidig som taket for pensjonsopptjening ble noe redusert. Regjeringen tok dessuten senere initiativ til å øke minstepensjonen og å innføre en delvis skjerming av uførepensjonistene mot levealdersjusteringen. Ifølge Pedersen (2014) var dette nødvendige kompromisser for å få med fagbevegelsen på reformen. Samlet bidro disse justeringene til at innsparingen ble mindre og arbeidsinsentivene svakere enn i Pensjonskommisjonens forslag. Stortingsforliket i 2005 ga imidlertid ikke klare svar på spørsmål om bl.a. tilpasning av tjenestepensjonsordningene i privat og offentlig sektor, tilpasning av skattereglene og forholdet til uførepensjonsordningen.
+
+I forbindelse med tariffoppgjøret 2008 ga regjeringen løfte om å videreføre de statlige subsidiene til AFP-ordningen og å mildne innfasingen av levealdersjusteringen for eldre alderskohorter. I tariffoppjøret i privat sektor ble partene enige om å legge om AFP-ordningen fra en ren tidligpensjonsordning for 62- til 66-åringer med pro rata-avkorting av ytelsen mot arbeidsinntekt, til en supplerende alderspensjon uten avkorting mot arbeidsinntekt, med aktuariell justering av årlig ytelse avhengig av uttaksalder.
+
+Offentlig ansatte i Norge med full pensjonsopptjening er garantert 66 pst. av sluttlønnen i alderspensjon. Dette kalles bruttogaranti-ordningen. Denne garantien strider mot prinsippet i pensjonsreformen om at pensjonen skal stå i forhold til inntekten over hele den yrkesaktive karrieren. Offentlig ansatte har også en AFP-ordning som tilsvarer den tidligere AFP-ordningen i privat sektor, med de samme disinsentivene til å fortsette i arbeid etter fylte 62 år. Offentlige ansatte kan dermed fortsatt ikke kombinere pensjon og arbeid på samme måte som ansatte i privat virksomhet.
+
+Offentlig tjenestepensjon var et tema i tarifforhandlingene i 2009, men regjeringen Stoltenberg II måtte gi opp forsøket på å tilpasse AFP-ordningen og tjenestepensjonsordningene i offentlig sektor til prinsippene om alleårsregel og nøytralt uttak. I tråd med stortingsforliket i 2005 ble det imidlertid innført levealdersjustering av de offentlige tjenestepensjonene og nye reguleringsregler for løpende pensjoner.
+
+Pensjonssystemet er dermed ulikt for offentlig og privat sektor. Dette medfører bl.a. at det er enda vanskeligere enn tidligere å bevege seg mellom privat og offentlig sektor. Spesielt vanskelig er det blitt for erfarne arbeidstakere å gå fra en offentlig til en privat arbeidsplass. Ansatte låses på den måten inne i offentlig sektor og i bedrifter med AFP-rett i privat sektor. Dette gjør at pensjonsreformen fortsatt kan anses som ufullendt.
+
+Berg m.fl. (2014) har sett på virkningen av reformen på arbeidsinnsatsen til eldre arbeidstakere, og finner at andelen som fortsetter i arbeid etter fylte 62 år er klart høyere i privat sektor med AFP enn det den var før reformen. Ved å sammenligne arbeidstakere som er omfattet av privat AFP og offentlig ansatte, som har beholdt gammel AFP-ordning, er det ifølge studien klare indikasjoner på at de endrede økonomiske insentivene er en viktig årsak til veksten i sysselsettingen blant eldre de siste årene. Arbeids- og sosialdepartementet har gitt Forskningsrådet i oppgave å evaluere pensjonsreformen opp mot de sentrale målene om økonomisk og sosialt bærekraftig pensjonssystem, å legge til rette for en fleksibel og individuelt tilpasset overgang fra arbeid til pensjon, å motivere til arbeid, god fordelings- og likestillingsprofil samt enkle hovedprinsipper og god informasjon.
+
+Pensjonsreformen bygde på grundige utredninger. Den brede politiske forankringen allerede fra starten av, ved at Pensjonskommisjonen bestod av både uavhengige eksperter og representanter fra partiene på Stortinget, bidro trolig til å lette gjennomføringen. Partene i arbeidslivet var ikke med i kommisjonen, men det var politisk kontakt med dem i den etterfølgende behandlingen i regjering og Storting. Dette bidro til en viss utvanning av kommisjonens forslag, men forhindret samtidig streiker og konflikter. Partene har fram til nå vært motvillig til å samordne pensjonssystemet i offentlig sektor med privat sektor.
+
+1.  **Sykehusreformen**
+
+Sommeren 2000 varslet daværende statsminister Jens Stoltenberg at det innen to år skulle etableres en modell for offentlig sykehusdrift som både var mer robust og mer effektiv enn gjeldende modell. Ett år senere, i juni 2001, fikk regjeringen Stoltenberg I, med støtte fra Høyre og FrP, vedtatt lov om helseforetak i Stortinget. Sykehusreformen ble gjennomført fra 1. januar 2002 og var en omfattende reform av helsesektoren.
+
+Sykehusreformen bestod av to hovedelementer:
+
+- Staten overtok eierskapet til og ansvaret for de fylkeskommunale sykehusene og andre virksomheter innenfor spesialisthelsetjenesten. Både sektoransvar, finansieringsansvar og eierskap ble dermed samlet på én hånd. Tidligere var den politiske styringen av sykehusene delt mellom de 19 fylkestingene og Stortinget, men ved innføringen av reformen ble denne lagt til Stortinget.
+
+- Sykehusene ble skilt ut av forvaltningen og organisert som regionale og lokale foretak, som ble egne juridiske subjekter med egne styrer, og derfor ikke en integrert del av den statlige forvaltningen. Dette ga sykehusene økt lokal myndighet.
+
+Det uttalte målet med reformen var å legge grunnlaget for en helhetlig og tydelig statlig styring av spesialisthelsetjenesten. Reformen skulle legge til rette for en klarere ansvars- og rollefordeling, som kunne gi bedre utnyttelse av ressursene i sektoren, og slik sikre alle grupper i befolkningen bedre helsetjenester. Foretakene fikk større frihet i organisering, investeringer og daglig drift. Mens regnskapsføringen i sykehusene tidligere var basert på kontantprinsippet, i likhet med i statsforvaltningen forøvrig, skulle de nå følge regnskapsloven.
+
+Den raske gjennomføringen må ses i lys av at det i årene forut for reformen hadde vært en tiltakende politisk og offentlig debatt om å gjøre sykehusene statlige. Både FrP og Høyre hadde programfestet dette, og politisk lå det dermed til rette for at regjeringen fikk støtte for sitt forslag. I kjølvannet av debatten hadde også muligheten for statlig eierskap og en mer fristilt organisasjonsmodell blitt utredet. Ifølge Herfindal (2008) var imidlertid *konsekvenser* av reformen på flere områder i liten grad utredet.
+
+Allerede ved Stortingets behandling av helseforetaksloven i 2001 og i forarbeidene til loven ble det forutsatt at sykehusreformen skulle evalueres. Det er blitt utført flere evalueringer av helsereformen, både om ulike sider ved organiseringen av sykehusene, av økonomistyringen og om reformen har gitt de ønskede resultatene.
+
+I Forskningsrådet (2007) oppsummeres resultatene fra flere av evalueringene. Ifølge rapporten hadde aktiviteten har økt mer for de fleste typer somatiske opphold i tiden med statlig eierskap fram til 2005 enn før reformen. Ventetider var gått ned og andelen som hadde ventet lenger enn anbefalt, var redusert. Dette indikerte ifølge studien at sykehusreformen hadde gitt somatiske pasienter bedre tilgjengelighet til spesialisthelsetjenesten. Samtidig hadde en økt sentralisering av høyt spesialiserte behandlinger bidratt til at tilgjengeligheten ikke var lik i hele landet. En slik sentralisering var tilsiktet for å øke kompetansen på slike tjenester. Ifølge evalueringen hadde sykehusreformen bidratt til å øke produktiviteten med 3 til 4 prosentenheter i årene fram til 2004. Reformen hadde ikke ført til en signifikant bedre samhandling mellom sykehus og kommuner for å redusere liggetid.
+
+Ifølge Danielsen m.fl. (2004) gir dagens styringssystem «stor vilkårlighet i sykehusenes økonomiske rammer, delvis som følge av politiske initiativ og dels som følge av mangelfulle styringsdata». De skriver at hvis det er politisk vilje til reell delegasjon til regionale helseforetak og videre til sykehusene, bør skillet mellom bestiller og tjenesteprodusent bli klarere. Kjekshus (2005) viser til at én motivasjon for reformen var å få bedre kostnadskontroll i sykehusene. Store driftsunderskudd i sykehusene *før* reformen var imidlertid blitt enda større etter reformen. Kjekshus mener «politiske og kontekstuelle forhold» var noe av forklaringen på at økonomistyringen ikke hadde vært bedre med staten som eier. Ansvarliggjøring og bedre kostnadskontroll i sykehusene forutsatte «… at sykehusene ble ansvarlige for sine budsjetter, at budsjettene ble troverdige som styringsdokumenter og at de fikk en frihet til å prioritere uten unødig innblanding fra politikere. Men fortsatt klarer man ikke å plassere ansvaret for budsjettunderskuddene, og sykehusenes funksjoner er ikke endret i betydelig grad. Istedenfor at lokalpolitikere blander seg inn i driften er det nå stortingspolitikere som blander seg inn.» Stortinget grep ifølge Kjekshus også inn i lokale avgjørelser i sykehusdriften. Han viste videre til at det særlig vil være i perioder med mindretallsregjeringer at det er vanskelig å oppfylle den nødvendige styringsstabiliteten, sikre troverdighet i budsjetter og gi sykehusene tilstrekkelig langsiktige mandat slik eierskapsreformen forutsetter. Også Danielsen m.fl. (2004) peker på at «… mediepress rundt enkeltsaker er en så sterk drivkraft bak sentrale politiske organers aktiviteter at den statlige styringsmodellen vil gi helseforetakene mindre og mindre handlefrihet – i alle fall i perioder med mindretallsregjeringer.»
+
+Mer forutsigbarhet, tydeligere krav og mer langsiktig fokus i styringen fra eier trekkes også fram av Riksrevisjonen i Dokument 3:3 (2009 – 2010), der Riksrevisjonen ser nærmere på økonomistyringen i helseforetakene. Ifølge Riksrevisjonen hadde de regionale helseforetakene store akkumulerte regnskapsmessige underskudd i perioden fra 2002 til 2008, også etter korrigering for avskrivinger og deler av pensjonskostnadene. Riksrevisjonen så det som uakseptabelt at de regionale helseforetakene over flere år ikke tilpasset seg de økonomiske rammebetingelsene fra eier. Riksrevisjonen presiserer at det var forskjeller mellom de regionale helseforetakene, der tidligere Helse Øst i stor grad tilfredsstilte eiers økonomiske styringskrav i hele perioden, mens Helse Midt-Norge tilfredsstilte eiers krav bare i årene 2007 og 2008.
+
+Riksrevisjonen viser til at staten håndterte deler av underskuddene i de regionale helseforetakene med tilleggsbevilgninger gjennom året. Gjentatte tilleggsbevilgninger kan oppfattes som at eier gir tilslutning til overskridelsene, og at budsjettet blir tilpasset faktisk aktivitet og ikke motsatt. Forventninger om tilleggsbevilgninger kan derfor øke risikoen for at planlagte og nødvendige omstillingstiltak ikke gjennomføres eller prioriteres i tilstrekkelig grad i de kliniske enhetene. Riksrevisjonens undersøkelse avdekket også at intern motstand i de enkelte enhetene i stor grad ble vurdert som en årsak til manglende økonomisk effekt av omstillingstiltakene. Undersøkelsen viser videre at helseforetakene ønsket både færre og mindre detaljerte mål, samt tydeligere krav og styring fra eier. Når oppdragsdokumentet inneholder svært mange og detaljerte mål, er det etter Riksrevisjonens vurdering en risiko for at de høyest prioriterte styringskravene ikke kommer tydelig nok fram i oppdragsdokumentet, og dermed ikke blir prioritert av helseforetakene. Riksrevisjonen etterlyser bedre budsjettplanlegging i sykehusene, bedre planlegging og styring av omstillingstiltak, bedre internkontroll og erfaringsoverføring mellom helseforetak. Ifølge Riksrevisjonen har styret en viktig rolle for å oppnå god kostnadskontroll i helseforetakene. Styret må sørge for at helseforetaket etablerer en internkontroll som sikrer gode prosesser i hele virksomheten.
+
+Ifølge Helse- og omsorgsdepartementet har det vært en positiv utvikling i økonomistyringen de senere årene. Fra en situasjon med store underskudd går nå alle de regionale helseforetakene med overskudd.
+
+Gjennomføringen av en så omfattende reform gikk uvanlig raskt og brøt i en viss forstand etablert praksis med eksterne utredninger i forkant. I løpet av vel ett år ble saken behandlet i regjeringen, lovforslag utarbeidet og sendt på høring og loven vedtatt i Stortinget. Sosial- og helsedepartementet vurderte at en rask gjennomføring var viktig fordi en lang periode med usikkerhet omkring spørsmålene knyttet til eierskap kunne være uheldig både for brukerne, eierne og de ansatte. Samtidig er det en stor risiko ved å gjennomføre en så omfattende reform uten grundige konsekvensutredninger i forkant. Evalueringene viser også at kostnadene ved de omstillingene som fulgte, har vært betydelige. Det er grunn til å tro at disse kunne vært redusert med en grundigere forberedelse. Blant annet ville en tidligere forståelse blant de involverte gitt mindre motstand i sykehusene, og gjort gjennomføringen mer effektiv. En grundigere forberedelse kunne også bidratt til en klarere rolleforståelse i det politiske system.
+
+1.  **Samhandlingsreformen**
+
+Samhandlingsreformen er en reform av helse- og sosialtjenestene i Norge som regjeringen Stoltenberg II la fram i juni 2009. Rett behandling – på rett sted – til rett tid. Reformen trådte i kraft 1. januar 2012. Gjennomføringen av reformen var en sentral del av Nasjonal helse- og omsorgsplan (2011 – 2015) fra Helse- og omsorgsdepartementet.
+
+Stortingsmeldingen om samhandlingsreformen presenterte tre utfordringer som reformen søker å løse:
+
+- Tjenestene er fragmenterte, og pasientenes behov for koordinerte tjenester dekkes ikke godt nok
+
+- Tjenestene preges av for liten innsats for å begrense og forebygge sykdom
+
+- Demografisk utvikling og endring i sykdomsbildet gir utfordringer som vil kunne true samfunnets økonomiske bæreevne
+
+Gjennom samhandlingsreformen ble kommunene fra 1. januar 2012 gitt et delansvar for sine innbyggeres behov for helsetjenester, uavhengig av om tjenestene skulle leveres av kommunal omsorgstjeneste eller av statlige sykehus. Ved å samordne ansvaret for helsetjenester, sosialomsorg og eldreomsorg i kommunene, var det et mål å skape mer koordinerte helse- og omsorgstjenester og å sikre bærekraft i tjenestene. Reformen skal bl.a. bidra til at man forebygger bedre og tar ansvar tidlig.
+
+I forbindelse med samhandlingsreformen ble statens overføringer til kommunene økt noe, og kommunene ble oppfordret til å forberede seg på reformen og det ansvaret den medfører.
+
+Ifølge St.meld. nr. 47 (2008 – 2009) hadde Helse- og omsorgsdepartementet dialogmøter med KS og et utvalg kommuner på politisk og administrativt nivå. Det ble også gjennomført møter med bl.a. helseforetak, private tjenesteytere, frivillige organisasjoner, Sametinget mv. I tillegg ga en ekspertgruppe helse- og omsorgsministeren råd i arbeidet med reformen.
+
+Et offentlig utvalg, Wisløff-utvalget, ga i NOU 2005: 3 *Fra stykkevis til helt – en sammenhengende helsetjeneste *en vurdering av utfordringer om samhandling. Utvalget skriver bl.a. «Utvalget ser ikke at dyptgripende endringer i oppgave- og ansvarsfordelingen mellom nivåene vil kunne løse samhandlingsutfordringene. Utvalgets hovedgrep for å fremme bedre samhandling er en rekke mindre forslag til endringer som i sum vil ha god effekt …».
+
+Reformen gikk lenger enn anbefalingen fra utvalget, bl.a. ved å gi kommunene større ansvar.
+
+Erfaringene så langt viser at pasientene i mindre grad enn tidligere blir liggende på sykehus og at det blir flere og bedre tilbud i kommunene. Forskningsrådet har fått i oppdrag av Helse- og omsorgsdepartementet å gjennomføre en forskningsbasert evaluering av samhandlingsreformen. En sluttrapport fra evalueringen skal foreligge i løpet av 2016.
+
+Det er foreløpig for tidlig å slå fast de samlede virkningene av samhandlingsreformen. En positiv effekt har vært at antall liggedøgn ved sykehusene er blitt redusert etter iverksettelsen av reformen. Reformen ble gjennomført uten å bygge på grundige, uavhengige konsekvensutredninger. Tvert imot ble den fagutredningen som var blitt gjennomført ikke fulgt opp. Risikoen for å pådra samfunnet store kostnader kan være unødig stor ved en for rask gjennomføring*.*
+
+1.  **NAV-reformen**
+
+Høsten 2001 ba Stortingets sosialkomité regjeringen Bondevik II om å utrede muligheten for å slå sammen Aetat, trygdeetaten og sosialtjenesten i kommunene til én felles etat, for å gi et bedre velferdstilbud til brukere som ble «kasteballer» mellom kontorene. Sosialkomitéens anmodning ble fulgt opp av regjeringen i St.meld. nr. 14 (2002 – 2003) *Samordning av Aetat, trygdeetat og sosialtjenesten*. I tillegg til å behandle «kasteballproblemet» la regjeringen vekt på å få ned antall personer i yrkesaktiv alder som sto utenfor arbeidslivet.
+
+I meldingen ble det foreslått to statlige etater. Den ene skulle ha ansvar for tjenester og ytelser til personer i arbeidsfør alder som trengte hjelp til inntektssikring. Den andre etaten skulle ha ansvaret for pensjoner. I tillegg skulle kommune og stat samarbeide om en førstelinjetjeneste for brukerne. Flertallet på Stortinget mente imidlertid at regjeringens forslag ikke ville løse kasteball-problematikken, og ba regjeringen om å utrede ulike modeller for en felles velferdsetat. På denne bakgrunn ble et offentlig utvalg med mandat å utrede ulike organisasjonsmodeller oppnevnt i august 2003.
+
+Utvalget, som ble ledet av Jørn Rattsø, la fram sin innstilling, NOU 2004: 13 *En ny arbeids- og velferdsforvaltning*, i juni 2004. Utvalget anbefalte en modell med to statlige etater; én for arbeid og inntekt og én pensjonsetat. Utvalget foreslo en videreføring av den daværende ansvarsdelingen mellom stat og kommune. Ifølge utvalget ville det være en rekke utfordringer knyttet til å samle et stort spekter av ulike oppgaver i én etat: «Utvalget finner at en slik organisering (én etat) i liten grad avhjelper svakhetene knyttet til organisering rundt flere ulike hovedformål og at utføringen av de arbeidsrettede oppgavene kan svekkes ved at forvaltningsoppgavene dominerer».
+
+Til tross for utvalgets anbefaling la regjeringen Bondevik II i mars 2005 fram St.prp. nr. 46 (2004 – 2005) *Ny arbeids- og velferdsforvaltning*, med forslag om å opprette én statlig arbeids- og velferdsetat med oppgaver fra Aetat og trygdeetaten, og at det skulle etableres felles statlige og kommunale NAV-kontorer i hver kommune. Regjeringens forslag ble behandlet i mai 2005 og fikk bred tilslutning i Stortinget. Regjeringen Stoltenberg II la i november 2006 fram St.meld. nr. 9 (2006 – 2007) «*Arbeid, velferd og inkludering*», med forslag til noen endringer i virkemidler og arbeidsmetoder i arbeids- og velferdsforvaltningen.
+
+NAV-reformens mål var:
+
+- Flere i arbeid og aktivitet, færre på stønad
+
+- Enklere for brukerne og tilpasning til brukernes behov
+
+- En helhetlig og effektiv arbeids- og velferdsforvaltning
+
+Gjennomføringen av NAV-reformen skjedde gradvis, der de første NAV-kontorene ble etablert i 2006 og det siste kontoret ble åpnet i 2011.
+
+NAV-kontoret skulle være brukernes fysiske kontaktsted og representere én inngangsdør til alle oppgaver som skulle ivaretas av den nye Arbeids- og velferdsetaten. Én felles førstelinjetjeneste i kommunen skulle sikres gjennom et lovfestet krav om hvilke kommunale oppgaver som minimum skulle tilbys i NAV-kontoret. Til å begynne med inneholdt løsningen økonomisk sosialhjelp inklusive rådgiving og arbeid med individuelle planer. Etter hvert har minimumsløsningen blitt utvidet; fra 2007 til også å omfatte kvalifiseringsprogram og fra 2010 til å omfatte hjelp til midlertidig bolig.
+
+Med data fram til og med 2010 og 2011 har Fevang, Markussen og Røed (2014) sett på om reformen har innfridd målet om å få flere i arbeid og færre på trygd. Resultatene tyder på at det var betydelige problemer i forbindelse med omstillingsprosessen, noe som førte til at det i de første årene etter at reformen ble innført var færre kom i jobb og flere ble gående lenger på stønad. Mer enn to år etter reformen ser det ut til at reformen har gått seg noe til ved at overgangen til jobb er omtrent på samme nivå som før reformen ble innført, alt annet likt. Forfatterne understreker at det likevel er for tidlig å si om målsettingen om å få flere i arbeid og aktivitet og færre på stønad er nådd.
+
+Forfatterne mener det mest alarmerende funnet i undersøkelsen er de tilsynelatende vedvarende negative effektene av reformen for unge mottakere av helserelaterte ytelser. Det kan se ut som om denne gruppen og dens jobbutsikter har vært mest skadelidende av overgangen til NAV. Veksten i antall unge mottakere av helserelaterte ytelser har lenge vært en bekymring, og det ser altså ikke ut til at etableringen av NAV har bedret situasjonen – heller tvert i mot.
+
+NAV-reformen har ført til store organisasjonsmessige utfordringer. Omstillingsprosessen var svært komplisert og kostnadene var betydelige, både for ansatte og for mange klienter. Det synes videre å gjenstå betydelige utfordringer når det gjelder effektiv bruk av IKT. Reformen ble gjennomført i strid med tilrådingene fra det utredningsarbeidet som forelå, og uten å bygge på andre, uavhengige utredninger. En slik fremgangsmåte gjør at risikoen er stor for at reformer ikke vil virke etter hensikten og at kostnadene for samfunnet kan bli store.
+
+1.  **Reform av kraftmarkedet fra 1990**
+
+Arbeidet med ny energilov ble startet på 1980-tallet på bakgrunn av en nokså bred oppfatning av at kraftsektoren ikke var organisert på en hensiktsmessig måte. For det første ble utbyggingsprosjekter basert på politiske vurderinger av framtidig forbruk og i mindre grad på kraftpriser og lønnsomhet. Prisene til forbrukere kunne bli unødig høye når lite lønnsomme prosjekter ble bygget ut. For det andre ble det fra naturvernhold vist til at politisk baserte vurderinger om framtidig forbruk kunne øke etterspørselen utover det som var nødvendig, og på den måten føre til unødvendige naturinngrep. Myndighetene ønsket bl.a. av disse grunner å endre energipolitikken for å oppnå en samfunnsøkonomisk best mulig utnyttelse av energiressursene.
+
+Regjeringen Nordli nedsatte i 1980 Energilovutvalget, som skulle vurdere om lovverket for energisektoren var tilfredsstillende for å løse de oppgavene en sto overfor. Utvalgets forslag bygde på en videreutvikling av det etablerte systemet, og det samme gjorde forslag til ny energilov som ble fremmet av regjeringen Brundtland i 1988 (Ot.prp. nr. 73 (1988 – 89)). Forslaget ble imidlertid ikke tatt opp til behandling av det sittende Storting.
+
+Regjeringen Syse, ved olje- og energiminister Eivind Reiten, fremmet så i april 1990 forslag til en ny energilov, som innebar en vesentlig omlegging der marked og konkurranse skulle bli de bærende prinsippene for produksjon og omsetning av elkraft (Ot.prp. nr. 43 (1989 – 90)). Forslaget bygde i stor grad på vurderinger og analyser utført ved Senter for anvendt forskning (SAF) ved Norges Handelshøyskole i Bergen.[^146]
+
+I regjeringens forslag ble det gitt uttrykk for at det i tiden etter Energilovutvalgets siste delutredning, NOU 1985: 9, hadde funnet sted en utvikling som på flere områder endret forutsetningene for utvalgets konklusjoner. Krafttilgangen hadde endret seg fra knapphet til overskudd, gasskraftverk kunne få konsekvenser for organiseringen av elforsyningen, og kravene til effektivitet i produksjon og investering i norsk økonomi hadde fått økt oppmerksomhet. I tillegg ble det pekt på økt interesse for markedsomsetning av kraft og endret holdning i retning av mer deregulering og konkurranse.
+
+I Ot.prp. nr. 43 (1989 – 90) var den fremste begrunnelsen for endringene å få til en mer effektiv utnyttelse av ressursene i kraftforsyningen. Dette ville gi økonomiske resultater og miljømessige gevinster for samfunnet. Det ble pekt på flere svakheter ved den eksisterende organiseringen av kraftforsyningen, herunder store geografiske prisforskjeller, lite fleksibelt forbruk, at dyre kraftutbygginger ble valgt framfor rimeligere, og at høye utbyggingskostnader ble veltet over på forbrukeren som følge av monopol, samt svak motivasjon til energiøkonomisering. Stortingets innstilling viser et bredt flertall for hovedlinjene i forslaget til ny energilov (Innst. O. nr. 67 (1989 – 90)).
+
+Den nye energiloven, jf. Lov nr. 50 av 29. juni 1990 om produksjon, omforming, overføring, omsetning og fordeling av energi m.m., la grunnlaget for omfattende endringer i norsk kraftforsyning. Med energiloven skiftet kraftsektoren i Norge fra å være forsyningsorientert til å bli markedsorientert. Alle kraftforetak, uavhengig av eierstruktur og selskapsform, reguleres gjennom energiloven. Energiloven gir kraftprodusentene insentiver til å konkurrere på pris. Prisen i markedet blir dannet på bakgrunn av tilbudet og etterspørselen etter elektrisk energi og de fysiske begrensningene i nettet. Nettvirksomhet ble underlagt monopolregulering.
+
+Norge var foregangsland for denne type organisering og deregulering av kraftforsyningen. Sverige, Finland og Danmark gjennomførte også kraftmarkedsreformer på 1990-tallet, og i dag utgjør Norden et felles kraftmarked. Også i EU er det blitt gjennomført lignende reformer.
+
+Reformen av kraftmarkedet hadde en lang forhistorie og modning i det politiske miljøet, og det var en erkjennelse av at det gjeldende systemet ikke fungerte tilfredsstillende. Da reformen ble gjennomført med virkning fra 1990, bygde den på grundige faglige utredninger. Reformen har bidratt til et mer effektivt og bedre fungerende kraftmarked i Norge.
+
+1.  **Reform i telemarkedet**
+
+I 1988 ble deler av telemarkedet liberalisert, og det opprinnelige Televerket ble delt i tre. Brukerutstyr og interne nett ble skilt ut i datterselskapet TBK, forvaltningsoppgavene ble stort sett lagt til Statens teleforvaltning og de gjenværende monopoloppgavene ble beholdt i Televerket. I de påfølgende årene skjedde en videre deregulering, bl.a. innenfor mobiltelefonmarkedet.
+
+Dereguleringen av telesektoren var først og fremst en konsekvens av internasjonal teknologisk og markedsmessig utvikling, som bl.a. førte til at en regulert telesektor smeltet sammen med en uregulert databransje. Videre var trådløs tilknytning i ferd med å bli et alternativ til det faste nettet. Regjeringen Brundtland III ga i St.prp. nr. 70 (1995 – 96) uttrykk for at en opprettholdelse av eneretten innenfor telekommunikasjon ville forsinke utviklingen i Norge på et område som var preget av sterk vekst. Økt konkurranse og opphevelse av skillene skulle stimulere til tjenesteutvikling på områder som kombinerer tale, data og bilde.
+
+Internasjonalt regelverk, bl.a. vedtak i EU om full liberalisering av telesektoren fra 1. januar 1998, virket betydelig inn på utviklingen også i Norge. Telekommunikasjon omfattes av regelverket for det indre marked, og et nytt EU-regelverk på området ville derfor være EØS-relevant. Det var en målsetting at regelverket på området skulle tre i kraft samtidig for hele EØS-området. Også innenfor WTO ble det på denne tiden forhandlet om åpning av telekommunikasjonsmarkedene.
+
+Det sentrale dokumentet i denne sammenhengen var den nye teleloven (Ot.prp. nr. 36 (1994 – 95) Om lov om telekommunikasjon). Tidligere lover på dette området hadde i stor grad vært fullmaktslover til forvaltningen, uten spesifiserte reguleringshjemler. Regjeringen ønsket å stramme dette inn, og i den nye loven ble hjemler for å regulere gjort tydeligere. Gjennom det nye regelverket ønsket man å oppnå at alle operatører og leverandører skulle bidra til å oppfylle målet om landsdekkende tjenester, at nettoperatører skulle tillate sammenknytting og samvirke mellom nett, at brukerne skulle få åpen adgang til offentlige nett, at det skulle utvikles regelverk for datasikkerhet, personvern mv. og rettferdig konkurranse.
+
+Reformen i telemarkedet og behandlingen av de endringene som ble foretatt, bar preg av en erkjennelse blant partiene på Stortinget av at det måtte gjøres endringer i lys av den teknologiske utviklingen og internasjonalt regelverk på området.
+
+1.  **Forslag til kommunereform i 1995**
+
+Blant annet på grunnlag av utredningen fra Christiansen-utvalget, NOU 1992: 15 Kommune- og fylkesinndelingen i et Norge i forandring, la regjeringen Brundtland III ved kommunalminister Gunnar Berge fram St.meld. nr. 32 (1994 – 95) med forslag til reformer i kommune- og fylkesinndelingen.
+
+Utvalget, som var ledet av tidligere (1980 – 88) fylkesmann i Buskerud Ragnar Christiansen, ble oppnevnt i 1989. Utvalgets flertall konkluderte med at det forelå et reformbehov som omfattet både kommune- og fylkesinndelingen. Fordelene ved å endre gjeldende inndeling ble vurdert som vesentlig større enn å fortsette uten endringer. Det ble antatt at det forelå en åpenbar nettogevinst i vid forstand av en reform, og særlig i hovedstadsområdet. Utvalget anbefalte at geografisk funksjonelle enheter tilpasset felles bolig- og arbeidsmarkeder ble lagt til grunn og at kommunene så vidt mulig burde ha minst 5 000 innbyggere.
+
+Stortingsmelding nr. 32 (1994 – 95) fulgte utvalgets anbefaling og fant at det var et generelt reformbehov både i kommune- og fylkesinndelingen.
+
+Ved behandlingen i Stortinget var det et flertall bestående av medlemmene fra Høyre, Senterpartiet, Sosialistisk Venstreparti og Kristelig Folkeparti som fant at meldingen ikke ga et tilstrekkelig grunnlag til at de kunne støtte forslag om kommunesammenslåinger i vesentlig omfang, jf. Innst. S nr. 225 (1995 – 96). Dette flertallet mente at det ikke var behov for en omfattende reform av kommuneinndelingen, og understreket at alle sammenslåinger måtte være bygd på frivillighet. Flertallet viste til økt interkommunalt samarbeid som alternativ til sammenslåinger. Fremskrittspartiet og Venstre var ikke representert i kommunalkomiteen.
